@@ -323,6 +323,8 @@ Three forms, all found:
 \begin{thebibliography}{9}
   \bibitem{knuth1984} ...        % entries inside the document itself
   \bibitem[Knu84]{knuth1984b} ...
+  \bibitem {knuth1986} ...       % a space before the key, which TeX skips
+  \harvarditem[Knuth]{Knuth}{1997}{knuth1997} ...   % the harvard form natbib reads; the key is last
 \end{thebibliography}
 ```
 

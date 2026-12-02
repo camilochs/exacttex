@@ -198,7 +198,13 @@ pub fn declared_in(sources: &Sources, id: SourceId) -> Declared {
     // and they are declarations there.
     for span in crate::scanner::readable_for(
         bytes,
-        &["bibliography", "addbibresource", "bibitem", "begin"],
+        &[
+            "bibliography",
+            "addbibresource",
+            "bibitem",
+            "harvarditem",
+            "begin",
+        ],
     ) {
         let region = &bytes[span.start()..span.end()];
         let base = span.start();
@@ -206,6 +212,7 @@ pub fn declared_in(sources: &Sources, id: SourceId) -> Declared {
         collect_resources(region, base, b"\\bibliography{", &mut found, true);
         collect_resources(region, base, b"\\addbibresource{", &mut found, false);
         collect_bibitems(region, &mut found);
+        collect_harvarditems(region, &mut found);
         collect_filecontents(bytes, base, region, id, &mut found);
     }
     found
@@ -343,39 +350,102 @@ fn collect_resources(
 ///
 /// Both forms occur: 483 without a label and 18 with, across the measured
 /// corpus. A reader that handled only the common one would silently lose the
-/// keys of the other.
+/// keys of the other. TeX skips the spaces after a control word and between
+/// arguments, so `\bibitem {key}` is the same entry (corpus campaign, #215).
 fn collect_bibitems(region: &[u8], found: &mut Declared) {
     let keyword = b"\\bibitem";
     let mut at = 0usize;
     while let Some(hit) = find(region, at, keyword) {
         let mut cursor = hit + keyword.len();
+        cursor = skip_spaces(region, cursor);
         // An optional [label] may precede the key.
         if region.get(cursor) == Some(&b'[') {
             let Some(i) = region[cursor..].iter().position(|b| *b == b']') else {
                 at = cursor;
                 continue;
             };
-            cursor += i + 1;
+            cursor = skip_spaces(region, cursor + i + 1);
         }
-        if region.get(cursor) != Some(&b'{') {
-            at = cursor;
-            continue;
-        }
-        let open = cursor + 1;
-        let Some(close) = region[open..]
-            .iter()
-            .position(|b| *b == b'}')
-            .map(|i| open + i)
-        else {
-            at = open;
+        let Some(close) = group_end(region, cursor) else {
+            at = cursor.max(hit + 1);
             continue;
         };
-        if let Ok(key) = std::str::from_utf8(trim(&region[open..close]))
-            && !key.is_empty()
-        {
-            found.inline_keys.insert(key.to_owned());
-        }
+        insert_key(&region[cursor + 1..close], found);
         at = close + 1;
+    }
+}
+
+/// Finds `\harvarditem[abbr]{authors}{year}{key}` in one region.
+///
+/// The entry form of the `harvard` package, which `natbib` reads as a
+/// `\bibitem`: the key is the third mandatory argument (#215).
+fn collect_harvarditems(region: &[u8], found: &mut Declared) {
+    let keyword = b"\\harvarditem";
+    let mut at = 0usize;
+    while let Some(hit) = find(region, at, keyword) {
+        at = hit + keyword.len();
+        let mut cursor = skip_spaces(region, at);
+        if region.get(cursor) == Some(&b'[') {
+            let Some(i) = region[cursor..].iter().position(|b| *b == b']') else {
+                continue;
+            };
+            cursor = skip_spaces(region, cursor + i + 1);
+        }
+        // authors, year, then the key.
+        let mut key = None;
+        for _ in 0..3 {
+            let Some(close) = group_end(region, cursor) else {
+                key = None;
+                break;
+            };
+            key = Some((cursor + 1, close));
+            cursor = skip_spaces(region, close + 1);
+        }
+        if let Some((open, close)) = key {
+            insert_key(&region[open..close], found);
+            at = close + 1;
+        }
+    }
+}
+
+/// The offset after any spaces and tabs, which TeX skips between a control
+/// word and its argument.
+fn skip_spaces(region: &[u8], mut at: usize) -> usize {
+    while matches!(region.get(at), Some(b' ' | b'\t')) {
+        at += 1;
+    }
+    at
+}
+
+/// The `}` that closes the balanced group opening at `open`, if `open` is a `{`.
+fn group_end(region: &[u8], open: usize) -> Option<usize> {
+    if region.get(open) != Some(&b'{') {
+        return None;
+    }
+    let mut depth = 0usize;
+    let mut at = open;
+    while let Some(byte) = region.get(at) {
+        match byte {
+            b'\\' => at += 1,
+            b'{' => depth += 1,
+            b'}' => {
+                depth -= 1;
+                if depth == 0 {
+                    return Some(at);
+                }
+            }
+            _ => {}
+        }
+        at += 1;
+    }
+    None
+}
+
+fn insert_key(raw: &[u8], found: &mut Declared) {
+    if let Ok(key) = std::str::from_utf8(trim(raw))
+        && !key.is_empty()
+    {
+        found.inline_keys.insert(key.to_owned());
     }
 }
 
@@ -988,6 +1058,32 @@ mod tests {
         assert_eq!(
             d.inline_keys.iter().map(String::as_str).collect::<Vec<_>>(),
             ["knuth1984"]
+        );
+    }
+
+    #[test]
+    fn a_bibitem_with_a_space_before_its_key_is_found() {
+        // arXiv 1803.01490 writes its entries this way; TeX skips the space.
+        let d = declared("\\bibitem {Forster} T. Forster.\n\\bibitem [F 48] {forster48} T.");
+        assert_eq!(
+            d.inline_keys.iter().map(String::as_str).collect::<Vec<_>>(),
+            ["Forster", "forster48"]
+        );
+    }
+
+    #[test]
+    fn a_harvarditem_declares_its_third_argument() {
+        // arXiv 1510.03966, both shapes: with and without the abbreviated
+        // citation, the authors nested in braces and broken across a line.
+        let d = declared(
+            "\\begin{thebibliography}{xx}\n\
+             \\harvarditem{Bar-Lev}{1987}{Lev:1987}\nBar-Lev, S.\n\
+             \\harvarditem[{Bar-Lev} et~al.]{{Bar-Lev}, {Bshouty} \\harvardand\\\n  {Enis}}{1991}{Lev:1991}\n\
+             \\end{thebibliography}",
+        );
+        assert_eq!(
+            d.inline_keys.iter().map(String::as_str).collect::<Vec<_>>(),
+            ["Lev:1987", "Lev:1991"]
         );
     }
 
