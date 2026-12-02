@@ -114,6 +114,13 @@ fn collect(region: &[u8], base: usize, labels: &mut BTreeMap<String, Span>) {
     let mut at = 0usize;
     while let Some(hit) = find(region, at, keyword) {
         let mut cursor = hit + keyword.len();
+        // A display body and a command's argument reach here whole, comments
+        // included; prose never carries one. A `\label` after an unescaped
+        // `%` on its line is not a declaration (#228).
+        if commented_out(region, hit) {
+            at = cursor;
+            continue;
+        }
         // `\label` is `o m`: an optional argument may precede the name.
         if region.get(cursor) == Some(&b'[') {
             let Some(close) = region[cursor..].iter().position(|byte| *byte == b']') else {
@@ -145,6 +152,24 @@ fn collect(region: &[u8], base: usize, labels: &mut BTreeMap<String, Span>) {
         }
         at = end;
     }
+}
+
+/// Whether the byte at `at` follows an unescaped `%` on its own line.
+fn commented_out(region: &[u8], at: usize) -> bool {
+    let line = region[..at]
+        .iter()
+        .rposition(|byte| *byte == b'\n')
+        .map_or(0, |newline| newline + 1);
+    (line..at).any(|i| {
+        region[i] == b'%'
+            && region[line..i]
+                .iter()
+                .rev()
+                .take_while(|byte| **byte == b'\\')
+                .count()
+                % 2
+                == 0
+    })
 }
 
 fn find(haystack: &[u8], from: usize, needle: &[u8]) -> Option<usize> {
@@ -316,6 +341,24 @@ mod tests {
         let found =
             built("% \\label{c}\n@id(x)$$a$$\n% \\label{d}\n\\begin{align}@id(y) a\\end{align}\n");
         for name in ["c", "d"] {
+            assert!(!found.contains(name), "{name} declared by {found:?}");
+        }
+    }
+
+    #[test]
+    fn a_commented_label_in_a_display_body_or_an_argument_declares_nothing() {
+        // arXiv 1504.00715: `\\begin{gather*}%\\label{eqn1}`. The comment is
+        // part of the piece there, where in prose it is a piece of its own.
+        // An escaped `\\%` comments nothing out.
+        let found = built(
+            "\\begin{gather}%\\label{eq:gone}\na = 1 \\label{eq:kept}\n\\end{gather}\n\
+             \\centerline{x % \\label{eq:arg}\n}\n\
+             \\begin{equation}50\\% \\label{eq:percent}\\end{equation}\n",
+        );
+        for name in ["eq:kept", "eq:percent"] {
+            assert!(found.contains(name), "{name} missing from {found:?}");
+        }
+        for name in ["eq:gone", "eq:arg"] {
             assert!(!found.contains(name), "{name} declared by {found:?}");
         }
     }
