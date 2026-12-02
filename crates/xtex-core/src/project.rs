@@ -1540,7 +1540,7 @@ mod appendix_tests {
             "\\begin{table}\\caption{A}\\label{tab:tbl15}\\end{table}\nTable~@ref(tab:tab15)",
             "% \\label{sec:gone}\nSection~@ref(sec:gone)",
             "\\iffalse\\section{S}\\label{sec:gone}\\fi\nSection~@ref(sec:gone)",
-            "\\caption{A% \\label{sec:gone}\n}\nSection~@ref(sec:gone)",
+            "\\ifjournal Long % \\label{sec:gone}\n\\else Short\\fi\nSection~@ref(sec:gone)",
             "See \\ref{sec:gone}, \\cref{sec:a,sec:gone} and \\hyperref[sec:gone]{there}; @ref(sec:gone)",
             "\\section{I}\\label{sec:gone-too}\n@ref(sec:gone)",
         ] {
