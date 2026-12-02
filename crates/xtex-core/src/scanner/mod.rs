@@ -607,7 +607,35 @@ pub fn scan(bytes: &[u8]) -> Vec<Piece> {
         }
     }
 
+    exclude_after_document(bytes, &mut pieces);
     pieces
+}
+
+/// Makes everything after `\end{document}` one excluded region.
+///
+/// LaTeX stops reading there, and authors keep old drafts below it. Read as
+/// prose, a reference in that text to a label long gone was a hard error on
+/// a document that builds clean, and a `\label` there resolved references
+/// LaTeX reports as undefined (arXiv 1908.08190, #221). Only an
+/// `\end{document}` the scanner read as a command counts, so one inside a
+/// comment or a verbatim body ends nothing. The boundary is the end of the
+/// file, which is known: the tail is excluded, never quarantined.
+fn exclude_after_document(bytes: &[u8], pieces: &mut Vec<Piece>) {
+    const END: &[u8] = b"\\end{document}";
+    let Some(index) = pieces.iter().position(|piece| {
+        matches!(piece, Piece::Arguments(span) if bytes[span.start()..span.end()].starts_with(END))
+    }) else {
+        return;
+    };
+    let Piece::Arguments(end) = pieces[index] else {
+        return;
+    };
+    let after = end.start() + END.len();
+    pieces.truncate(index);
+    pieces.push(Piece::Arguments(span(end.start(), after)));
+    if after < bytes.len() {
+        pieces.push(Piece::Excluded(span(after, bytes.len())));
+    }
 }
 
 /// An `@id(…)` inside a display-math body, if one starts at `at`.

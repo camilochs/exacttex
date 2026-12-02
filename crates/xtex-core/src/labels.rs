@@ -277,6 +277,14 @@ mod tests {
     }
 
     #[test]
+    fn a_label_after_end_document_declares_nothing() {
+        // pdflatex reports a reference to it as undefined (#221).
+        let found = built("\\label{sec:a}\n\\end{document}\n\\label{sec:late}\n");
+        assert!(found.contains("sec:a"));
+        assert!(!found.contains("sec:late"), "{found:?}");
+    }
+
+    #[test]
     fn a_label_between_two_sweave_blocks_is_a_declaration() {
         // arXiv 1803.08424: each block carries one `$` of R code. Read as
         // prose the two paired up as inline math around the figure (#217).
