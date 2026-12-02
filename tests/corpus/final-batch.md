@@ -1,0 +1,90 @@
+# The final batch: how its week is drawn
+
+Between issues #213 and #250 I changed the compiler in response to three batches of two hundred arXiv
+papers it had never read. Each batch showed false refusals, each was fixed, and the next batch was new.
+A count taken on those three batches is a count on papers the compiler was fitted to, so it is not the
+one I report. The one I report comes from a fourth batch, read once by a compiler that no longer changes.
+
+This file fixes, before that batch exists, the two things I could otherwise choose to my advantage.
+
+## The compiler
+
+Commit `428f48268e539d48c2950bbf38dc7193fb110d85`, main after pull request #252. Nothing merged after it
+enters the reported figures. What the batch shows wrong in the compiler is reported as found, and fixed
+afterwards.
+
+## The week
+
+The harvester takes papers submitted in one week of each year from 2014 to 2026, in six fields. The
+earlier batches used the weeks starting 03-04, 06-15, 09-10 and 11-05.
+
+The candidates are the 52 weeks that start on 1 January plus a multiple of seven days, minus every week
+whose start lies within 28 days of a week already used. 28 days is the harvester's widest window, so
+no window of the final batch overlaps one already read. That leaves 22:
+
+```
+01-01 01-08 01-15 01-22 01-29 04-02 04-09 04-16 04-23 04-30 05-07
+05-14 07-16 07-23 07-30 08-06 08-13 10-08 12-03 12-10 12-17 12-24
+```
+
+The week is decided by the pulse of the [NIST Randomness Beacon](https://beacon.nist.gov/home) whose
+timestamp is **2026-12-02T16:10:00Z**. That pulse does not exist when this file is merged. The
+candidates are ordered by the SHA-256 of `<outputValue>:<MM-DD>`, smallest first. The first is the week
+of the batch. The next ones are used, in that order, only if the weeks before them do not yield two
+hundred papers. A paper any earlier batch accepted or refused is refused.
+
+## The registration
+
+What is run, with which files, what is reported and what I predict are written in a file kept with the
+experiment, fixed before the draw. Its SHA-256 is
+`7c32ccd9a65ab85bd6155f096440270fa441e1b1c2693f2f92054b196d3dee7b`. The file is published with the results.
+
+## The script
+
+```python
+#!/usr/bin/env python3
+"""The lottery of the final batch: which week of the year the papers come from.
+
+Usage: draw.py <pulse time, UTC, e.g. 2026-12-02T17:00:00Z>
+
+The candidates are the 52 weeks that start on 1 January plus a multiple of seven days (of a year that
+is not a leap year), written MM-DD, minus every week whose start lies within 28 days of a week an
+improvement round used (03-04, 06-15, 09-10, 11-05): 28 days is the harvester's widest window, so no
+window of the final batch overlaps a window already read.
+
+The randomness is the outputValue of the NIST Randomness Beacon pulse (version 2.0) whose timeStamp is
+the time given. The candidates are ordered by SHA-256("<outputValue>:<MM-DD>"), smallest first. The
+first is the week of the final batch; the next ones are used, in that order, only if the weeks before
+them do not yield two hundred papers. Anyone can run this file again and get the same order.
+"""
+import datetime, hashlib, json, sys, urllib.request
+
+USED = ["03-04", "06-15", "09-10", "11-05"]
+
+
+def day(mmdd):
+    return datetime.date(2023, int(mmdd[:2]), int(mmdd[3:])).timetuple().tm_yday
+
+
+def candidates():
+    weeks = [(datetime.date(2023, 1, 1) + datetime.timedelta(days=7 * k)).strftime("%m-%d") for k in range(52)]
+    return [w for w in weeks if all(abs(day(w) - day(u)) >= 28 for u in USED)]
+
+
+def pulse(when):
+    ms = int(datetime.datetime.strptime(when, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=datetime.timezone.utc).timestamp() * 1000)
+    request = urllib.request.Request(f"https://beacon.nist.gov/beacon/2.0/pulse/time/{ms}", headers={"User-Agent": "research-client"})
+    p = json.load(urllib.request.urlopen(request, timeout=30))["pulse"]
+    if p["timeStamp"][:19] + "Z" != when:
+        raise SystemExit(f"the beacon answered with the pulse of {p['timeStamp']}, not {when}")
+    return p
+
+
+if __name__ == "__main__":
+    p = pulse(sys.argv[1])
+    order = sorted(candidates(), key=lambda w: hashlib.sha256(f"{p['outputValue']}:{w}".encode()).hexdigest())
+    print("pulse", p["timeStamp"], "index", p["pulseIndex"])
+    print("outputValue", p["outputValue"])
+    print("candidates", len(order))
+    print("order", " ".join(order))
+```
