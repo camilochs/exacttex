@@ -13,6 +13,13 @@ Commit `428f48268e539d48c2950bbf38dc7193fb110d85`, main after pull request #252.
 enters the reported figures. What the batch shows wrong in the compiler is reported as found, and fixed
 afterwards.
 
+**Amended before the pulse existed.** After this file was merged, a comparison with `latexmk -Werror`
+showed that the checker judges no citation in a bundle that ships its `.bbl` without the `.bib`
+(issue #255). I fix that before the batch, so the commit above is replaced: the compiler of the final
+batch is main as it stands when the pull request that closes issue #255 is merged, and its hash is
+written here before any paper of the batch is downloaded. The week is decided as stated below, by the
+same pulse. No paper of the batch exists on my disk when this amendment is merged.
+
 ## The week
 
 The harvester takes papers submitted in one week of each year from 2014 to 2026, in six fields. The
