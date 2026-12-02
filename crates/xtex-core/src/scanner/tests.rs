@@ -319,6 +319,33 @@ fn iffalse_is_a_real_conditional_and_the_exception_must_not_reach_it() {
 }
 
 #[test]
+fn a_word_that_begins_with_fi_does_not_close_a_conditional() {
+    // #271: `\fill` closed the region, the rest of the branch was read as
+    // prose, and the real `\fi` was left in the text.
+    for word in ["\\fill", "\\figurename", "\\fixme"] {
+        let input = [
+            "\\ifdraft Text ",
+            word,
+            " more @ref(hidden) \\fi @ref(after)",
+        ]
+        .concat();
+        assert_eq!(constructs(input.as_bytes()), [EntryToken::Ref], "{word}");
+        let nested = [
+            "\\ifdraft \\ifnum 1=1 ",
+            word,
+            " \\fi @ref(hidden) \\fi @ref(after)",
+        ]
+        .concat();
+        assert_eq!(constructs(nested.as_bytes()), [EntryToken::Ref], "{word}");
+    }
+    // The closing word followed by a non-letter still closes.
+    for close in ["\\fi", "\\fi%\n", "\\fi\\relax ", "\\fi}"] {
+        let input = ["\\ifdraft @ref(hidden) ", close, "@ref(after)"].concat();
+        assert_eq!(constructs(input.as_bytes()), [EntryToken::Ref], "{close:?}");
+    }
+}
+
+#[test]
 fn iff_nested_inside_a_real_conditional_does_not_deepen_it() {
     // The nested-count site shares the rule. If `\iff` counted as a
     // nested conditional, this `\fi` would close depth two of three and

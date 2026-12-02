@@ -44,7 +44,7 @@ use regions::{
     Extent, Region, command_extent, display_math_environment_opening, entry_token_at,
     environment_end, region_opening_at, text_argument_interior,
 };
-use tables::if_name_is_not_a_conditional;
+use tables::{closes_a_conditional, if_name_is_not_a_conditional};
 
 /// A stretch of the source, classified.
 #[derive(Debug, Clone, PartialEq, Eq)]
@@ -512,7 +512,7 @@ pub fn scan(bytes: &[u8]) -> Vec<Piece> {
 
             Region::Conditional { depth } => {
                 let mut depth = *depth;
-                if bytes[at..].starts_with(b"\\fi") {
+                if closes_a_conditional(&bytes[at..]) {
                     at += b"\\fi".len();
                     depth -= 1;
                     if depth == 0 {

@@ -307,7 +307,7 @@ fn else_of_the_conditional(region: &[u8]) -> Option<usize> {
     let mut at = 0usize;
     while at < region.len() {
         let here = &region[at..];
-        if here.starts_with(b"\\fi") {
+        if super::tables::closes_a_conditional(here) {
             depth = depth.checked_sub(1)?;
             at += b"\\fi".len();
         } else if depth == 1 && here.starts_with(b"\\else") {

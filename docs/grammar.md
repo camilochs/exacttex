@@ -953,7 +953,8 @@ Fixture `checking/09`.
 `\newif\iffoo` defines a conditional and opens no region: the `\if…` control word after `\newif` is the
 command's argument. Read as an opener it has no `\fi`, and the rest of the file went to quarantine with no
 diagnostic — the TACL template does this in its preamble (corpus E2, arXiv 2301.00303). A later `\iffoo …
-\fi` is a conditional region like any other.
+\fi` is a conditional region like any other. The region ends at `\fi` as a whole control
+word: `\fill`, `\figurename` and `\fixme` begin with the same letters and close nothing.
 
 **Text-bearing arguments are prose.** A caption is a sentence, so the final mandatory argument of
 `\caption`, `\footnote`, `\footnotetext`, `\emph`, `\textbf`, `\textit`, `\underline`, `\mbox`, `\abstract`,
