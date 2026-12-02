@@ -145,6 +145,28 @@ pub fn check_with_labels(
             }),
         }
     }
+    // Grammar §4: an `@id(x)` colliding with a source `\\label{x}` is a hard
+    // error blamed on the `@id`; the `\\label` is never itself the error. Only
+    // a complete inventory is evidence, as for every other use of it (#227).
+    if matches!(labels, crate::labels::Inventory::Complete(_)) {
+        for (name, declaration) in table.declarations() {
+            if labels.contains(name) {
+                diagnostics.push(Diagnostic {
+                    code: "XT1001",
+                    entity: declaration.class,
+                    name: Some(name.to_owned()),
+                    source: declaration.payload.source,
+                    span: declaration.payload.span,
+                    message: format!(
+                        "identifier `{name}` is already declared by a `\\label{{{name}}}` in the source"
+                    ),
+                    related: Vec::new(),
+                    severity: Severity::Error,
+                    blame: Blame::XtexConstruct,
+                });
+            }
+        }
+    }
     unresolved_reference_diagnostics(table, labels, &mut diagnostics);
     for (name, reference, demand, declaration) in table.inconsistent_references() {
         diagnostics.push(Diagnostic {
