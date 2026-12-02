@@ -53,6 +53,12 @@ pub enum CommentRule {
     /// applies only inside a ExactTeX block body, never to transported LaTeX,
     /// where a comment must keep meaning what TeX says it means.
     PercentAfterDigit,
+    /// `%` is an ordinary character.
+    ///
+    /// The rule of a URL: hyperref reads the argument of `\\url` and the
+    /// address of `\\href` with `%` as a letter, and `%20` is how a space is
+    /// written there.
+    Literal,
 }
 
 /// [`balanced_end`] with an explicit rule for `%`.
@@ -71,9 +77,10 @@ pub fn balanced_end_with(bytes: &[u8], open: usize, rule: CommentRule) -> Option
         if !is_escaped(bytes, at) {
             match bytes[at] {
                 b'%' => {
-                    let is_percent_sign = rule == CommentRule::PercentAfterDigit
-                        && at > 0
-                        && bytes[at - 1].is_ascii_digit();
+                    let is_percent_sign = rule == CommentRule::Literal
+                        || (rule == CommentRule::PercentAfterDigit
+                            && at > 0
+                            && bytes[at - 1].is_ascii_digit());
                     if !is_percent_sign {
                         while at < bytes.len() && bytes[at] != b'\n' {
                             at += 1;

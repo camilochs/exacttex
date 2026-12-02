@@ -369,6 +369,11 @@ citations checked (34 of 70 planted keys missed, all of them in bundles of this 
 the document declares no bibliography where the scanner reads, a `\addbibresource` inside a conditional for
 example, and the `.bbl` is there. A bundle with neither file is still unavailable, `XT2001`.
 
+Entries written in the document are read from the regions the scanner bounds. When recognition stopped
+before the end of a file (a group that never closes, for one), the entries read before that point are a
+subset, so the bibliography is unavailable and no key is called missing, `XT2001`: the same rule the label
+inventory follows. A document whose keys all come from `.bib` files is not affected.
+
 A `thebibliography` pasted into the document is read the way a `.bbl` is, whole: a label may hold a `]`
 inside braces, and the key may stand on the line after a `%`, as ACM's style writes both.
 

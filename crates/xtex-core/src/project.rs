@@ -202,7 +202,7 @@ fn check_project_inner(
 
     merge_all(&mut table, &sources, &documents);
 
-    let bibliography = bibliography_of(&mut declared, root, loader);
+    let bibliography = bibliography_of(&mut declared, root, loader, &documents);
     // The author's own `\label` commands resolve `@ref` too, so annotating a
     // document one figure at a time does not report the unannotated ones as
     // missing. Merged across the root, like every other declaration.
@@ -302,7 +302,22 @@ fn bibliography_of(
     declared: &mut Declared,
     root: &str,
     loader: &impl SourceLoader,
+    documents: &[crate::document::Document],
 ) -> Bibliography {
+    // Entries written in the document are read region by region. Where
+    // recognition stopped before the end of a file they are a subset, and a
+    // subset that looks complete turns every entry it missed into a false
+    // "not in the bibliography": 49 of them in one paper of the final batch
+    // (arXiv 2412.18030, #261). The label inventory has always said so.
+    let stopped = documents.iter().any(|document| {
+        document.iter().any(|node| {
+            matches!(node, crate::document::Node::Opaque { confidence, .. }
+                if *confidence == crate::document::ParseConfidence::OpaqueToEof)
+        })
+    });
+    if stopped && !declared.inline_keys.is_empty() {
+        return Bibliography::Unavailable(crate::bibliography::Unavailable::Quarantined);
+    }
     read_the_bbl_where_the_bib_is_absent(declared, root, loader);
     assemble(declared, |name| loader.read_aux(root, name))
 }
@@ -1172,6 +1187,39 @@ mod appendix_tests {
         assert_eq!(
             codes(&[("main.xtex", main), ("refs.bib", bib), ("main.bbl", bbl)]),
             ["XT1005 ghost", "XT1005 Lamport1994"]
+        );
+    }
+
+    #[test]
+    fn a_percent_sign_in_a_url_is_not_a_comment() {
+        // arXiv 2412.18030 (#261): entry two holds `%20` in the address of an
+        // `\href`, and the entries after it were not read.
+        let main = concat!(
+            "\\documentclass{article}\n\\begin{document}\n",
+            "@cite(one) @cite(three) @cite(four) @cite(ghost)\n\\section{S}@id(sec:s)\n",
+            "\\begin{thebibliography}{9}\n\\bibitem{one} A.\n",
+            "\\bibitem{two} B, \\href{https://example.org/A%20B.pdf}{\\em Title}.\n%\n",
+            "\\bibitem{three} C, \\url{https://example.org/C%20D}.\n\\bibitem{four} D.\n",
+            "\\end{thebibliography}\n",
+            "Section~@ref(sec:s) and Section~@ref(sec:after).\n",
+            "\\section{After}\\label{sec:after}\n\\end{document}\n",
+        );
+        assert_eq!(codes(&[("main.xtex", main)]), ["XT1005 ghost"]);
+    }
+
+    #[test]
+    fn entries_written_in_a_file_that_was_not_read_to_its_end_are_not_a_bibliography() {
+        // A group that never closes sends the rest of the file to quarantine.
+        // The entries before it are a subset: no key is called missing.
+        let main = "\\documentclass{article}\n\\begin{document}\n@cite(one) @cite(later)\n\\begin{thebibliography}{9}\n\\bibitem{one} A.\n\\mbox{never closed\n\\bibitem{later} B.\n\\end{thebibliography}\n\\end{document}\n";
+        let found = codes(&[("main.xtex", main)]);
+        assert!(
+            !found.iter().any(|code| code.starts_with("XT1005")),
+            "{found:?}"
+        );
+        assert!(
+            found.iter().any(|code| code.starts_with("XT2001")),
+            "{found:?}"
         );
     }
 
