@@ -695,7 +695,7 @@ mod appendix_tests {
 
         // A different name, or the same name only as a plain label, is no collision.
         let apart = "\\documentclass{article}\n\\begin{document}\n\\section{A}@id(sec:a)\n\\section{B}\\label{sec:b}\n\\section{C}\\label{sec:c}\n\\section{D}\\label{sec:c}\nSee @ref(sec:a), @ref(sec:b) and @ref(sec:c).\n\\end{document}\n";
-        assert!(codes(&[("main.xtex", apart)]).is_empty());
+        assert_eq!(codes(&[("main.xtex", apart)]), [] as [String; 0]);
     }
 
     #[test]
