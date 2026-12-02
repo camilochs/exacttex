@@ -409,8 +409,9 @@ enters the inventory only when it is tokenized as `\label` under default categor
 
 The inventory also reads `label` from the header options of a `lstlisting` environment, because `listings`
 runs `\label` internally for it — `\begin{lstlisting}[…, label={lst:x}]` declares `lst:x` with no `\label`
-anywhere. Only literal values; a computed one, or an option list that never closes, makes the inventory
-`Unavailable`. Only `lstlisting`: `fancyvrb`'s `label` option titles a frame and declares nothing, and
+anywhere. A `\label{…}` written inside an option value declares as well: `[caption=Example\label{lst:x}]` is
+how many authors label a listing, and `listings` typesets the caption, where that `\label` runs. Only literal
+values and names; a computed one, or an option list that never closes, makes the inventory `Unavailable`. Only `lstlisting`: `fancyvrb`'s `label` option titles a frame and declares nothing, and
 `verbatim` takes no options, so reading a `[` from its body would misread a correct document.
 
 The inventory also follows literal `\include{…}` and `\input{…}` paths in readable content, transitively.
