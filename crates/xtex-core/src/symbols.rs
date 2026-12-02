@@ -232,6 +232,9 @@ pub struct SymbolTable {
     references: Vec<(String, Reference)>,
     errors: Vec<SymbolError>,
     prefixes: PrefixMap,
+    /// Classes whose printed name the root redefined to a word of its own.
+    /// See [`renamed_float_names`].
+    renamed: Vec<EntityClass>,
 }
 
 /// Project-defined mapping from identifier prefixes to entity classes.
@@ -330,6 +333,9 @@ impl SymbolTable {
                 .get(document.source())
                 .and_then(|source| appendix_switch_at(source.bytes()))
         };
+        if let Some(source) = sources.get(document.source()) {
+            self.renamed.extend(renamed_float_names(source.bytes()));
+        }
         let floats = sources
             .get(document.source())
             .map_or_else(Vec::new, |source| float_bodies(source.bytes()));
@@ -569,6 +575,11 @@ impl SymbolTable {
         self.references.iter().filter_map(|(name, reference)| {
             let prose = reference.prose?;
             let declaration = self.declarations.get(name)?;
+            // The author's word for a class they renamed is not in the
+            // vocabulary, so the word before the reference says nothing.
+            if self.renamed.contains(&declaration.class) {
+                return None;
+            }
             (!prose.class.is_consistent_with(declaration.class)).then_some((
                 name.as_str(),
                 reference,
@@ -582,6 +593,71 @@ impl SymbolTable {
     pub fn errors(&self) -> impl Iterator<Item = &SymbolError> {
         self.errors.iter()
     }
+}
+
+/// The float classes whose printed name `bytes` redefines to a word the
+/// vocabulary does not hold.
+///
+/// LaTeX prints `\\figurename` and `\\tablename` before a float's number, and
+/// a document may redefine them: arXiv 1505.06440 sets its supplemental
+/// tables as `figure*` floats under `\\renewcommand{\\figurename}{Supplemental
+/// Table}` and cites them as "Supplemental Table" (round 2 of the corpus
+/// campaign, #242). The word before a reference to such a float cannot be
+/// judged against the fixed vocabulary. A redefinition to one of the
+/// vocabulary's own words, "Fig." say, changes nothing. Only bytes the
+/// scanner reads as commands or prose count, so one in a comment does not.
+#[must_use]
+pub fn renamed_float_names(bytes: &[u8]) -> Vec<EntityClass> {
+    let mut renamed = Vec::new();
+    for piece in crate::scanner::scan(bytes) {
+        let (crate::scanner::Piece::Text(span) | crate::scanner::Piece::Arguments(span)) = piece
+        else {
+            continue;
+        };
+        let region = &bytes[span.start()..span.end()];
+        for (name, class) in [
+            (b"\\figurename".as_slice(), EntityClass::Figure),
+            (b"\\tablename".as_slice(), EntityClass::Table),
+        ] {
+            let mut from = 0usize;
+            while let Some(hit) = region[from..]
+                .windows(name.len())
+                .position(|window| window == name)
+                .map(|at| from + at)
+            {
+                from = hit + name.len();
+                let before = region[..hit].strip_suffix(b"{").unwrap_or(&region[..hit]);
+                if ![
+                    b"\\renewcommand".as_slice(),
+                    b"\\renewcommand*",
+                    b"\\def",
+                    b"\\gdef",
+                ]
+                .iter()
+                .any(|definer| before.ends_with(definer))
+                {
+                    continue;
+                }
+                let mut open = from;
+                if region.get(open) == Some(&b'}') {
+                    open += 1;
+                }
+                let Some(close) = crate::scanner::balanced_end(region, open)
+                    .filter(|_| region.get(open) == Some(&b'{'))
+                else {
+                    continue;
+                };
+                let text = region[open + 1..close - 1].trim_ascii();
+                let own = PROSE_WORDS
+                    .iter()
+                    .any(|(word, known)| *known == class && word.as_bytes() == text);
+                if !own && !renamed.contains(&class) {
+                    renamed.push(class);
+                }
+            }
+        }
+    }
+    renamed
 }
 
 /// Class demanded by the prefix before the first colon.

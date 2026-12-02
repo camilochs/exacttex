@@ -123,6 +123,11 @@ the word. Nothing fires for a lower-case word, a word not immediately before, a 
 `@id` on unmodelled LaTeX. The reasoning, and what would reverse it:
 [`decisions/0019`](decisions/0019-prose-is-a-checked-side.md).
 
+A document may redefine the word LaTeX prints for a float: `\renewcommand{\figurename}{Supplemental Table}`.
+The author's word for that class is then one the vocabulary does not hold, so the word before a reference to
+a target of that class is not compared. A redefinition to one of the vocabulary's own words (`Fig.`) changes
+nothing, and the other classes are checked as before.
+
 ---
 
 ## 3 · When the compiler may fail
