@@ -60,6 +60,41 @@ The script below orders the candidates as follows. The week of the batch is 12-2
 12-10 10-08 05-07 01-15 04-23 12-03 01-29 01-01 12-17 01-08 04-09
 ```
 
+## The result
+
+The frozen compiler read the batch once on 2026-12-02. Two readers, working apart, labelled each of
+the 149 distinct errors it raised and agreed on 148.
+
+| | |
+|---|---|
+| Files renamed and not annotated: no diagnostic, emitted byte for byte | 850 of 850 |
+| Error records after the mechanical annotation | 208, in 33 of 200 papers |
+| A defect of the published paper | 49 records in 17 papers |
+| An annotation the conversion wrote where none is read | 96 records in 14 papers |
+| A fault of the harness | 1 record |
+| A false positive of the compiler | 62 records in 2 papers |
+
+I had predicted between 0 and 4 false positives, and that did not hold. The 62 have two causes, one
+per paper. In arXiv 2412.18030 a URL holds `%20`; the scanner read the `%` as a comment and stopped,
+and the 45 bibliography entries after it were reported missing, 49 times (#261). arXiv 2305.00349
+takes nine labels from its web appendix with the `xr` package, which the check did not read (#262).
+
+The same two readers also labelled 15 errors of the earlier batches that no reader had seen, because
+they arise after the conversion's last turn. Three of them are false, in two papers: a `\label`
+inside the argument of a macro the paper defines to discard it (#263). I had counted the earlier
+batches as clean under the frozen compiler; they were not.
+
+## A confirmation batch
+
+The final batch is the result, and it stays as it is. The three causes are fixed in commit
+`b9f1d759` of the branch that closes #261, #262 and #263. One more batch of two hundred papers, from
+the next week of the draw above, 04-30 (then 07-23, 04-02 and so on if it is short), is read once by
+that commit and reported beside the final batch, whatever it shows. No batch follows it.
+
+Its registration is fixed before any of its papers is downloaded; its SHA-256 is
+`705894a094aeca70c852749969134d95e0261f9b50efa4dc7b899ede592a6340`. This section is pushed before the
+download starts.
+
 ## The registration
 
 What is run, with which files, what is reported and what I predict are written in a file kept with the
