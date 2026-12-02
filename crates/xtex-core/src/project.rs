@@ -256,7 +256,9 @@ fn check_project_inner(
 /// bibliography of that document as it builds: a key cited and absent from
 /// it prints "[?]". They join the entries written in the document, which
 /// LaTeX matches the same way, and the `.bib` that cannot be read is no
-/// longer asked for. A bundle with neither file stays unavailable.
+/// longer asked for. A document that declares no bibliography where the
+/// scanner reads is treated the same way. A bundle with neither file stays
+/// unavailable.
 fn read_the_bbl_where_the_bib_is_absent(
     declared: &mut Declared,
     root: &str,
@@ -268,7 +270,12 @@ fn read_the_bbl_where_the_bib_is_absent(
         .iter()
         .map(|resource| declared.resource(resource, read).is_none())
         .collect();
-    if !absent.contains(&true) {
+    // No bibliography declared where the scanner reads is the same case: a
+    // `\\addbibresource` inside a conditional, with the `.bbl` shipped.
+    let none = declared.resources.is_empty()
+        && declared.inline_keys.is_empty()
+        && declared.computed.is_none();
+    if !absent.contains(&true) && !none {
         return;
     }
     let file = std::path::Path::new(root).with_extension("bbl");
@@ -1130,6 +1137,28 @@ mod appendix_tests {
         // matches its keys exactly, so a difference of case is a miss too.
         assert_eq!(
             codes(&[("main.xtex", main), ("main.bbl", bbl)]),
+            ["XT1005 ghost", "XT1005 Lamport1994"]
+        );
+        // A label may hold a `]` inside braces, and the key may stand on the
+        // line after a `%`: ACM's style writes both.
+        let acm = "\\begin{thebibliography}{1}\n\\bibitem[\\protect\\citeauthoryear{Abowd}{Abowd}{[n.\n  d.]}]%\n        {knuth1984}\nD. Knuth.\n\\bibitem[Lamport(1994)]%\n        {lamport1994}\nL. Lamport.\n\\end{thebibliography}\n";
+        assert_eq!(
+            codes(&[("main.xtex", main), ("main.bbl", acm)]),
+            ["XT1005 ghost", "XT1005 Lamport1994"]
+        );
+        // The same list pasted into the document is read the same way.
+        let pasted = main.replace("\\bibliography{refs}\n", acm);
+        assert_eq!(
+            codes(&[("main.xtex", &pasted)]),
+            ["XT1005 ghost", "XT1005 Lamport1994"]
+        );
+        // No declaration the scanner reads, and the `.bbl` shipped.
+        let undeclared = main.replace(
+            "\\bibliography{refs}\n",
+            "\\iffalse\\bibliography{refs}\\fi\n",
+        );
+        assert_eq!(
+            codes(&[("main.xtex", &undeclared), ("main.bbl", bbl)]),
             ["XT1005 ghost", "XT1005 Lamport1994"]
         );
         // With neither file nothing can be judged, as before.

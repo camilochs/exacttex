@@ -365,8 +365,12 @@ When a declared `.bib` is not there to read and the `.bbl` named after the root 
 the bibliography: LaTeX builds that document from it and from nothing else, so a key cited and absent from it
 prints "[?]" and is `XT1005`. Its keys are matched exactly, as LaTeX matches them. This is how most sources
 are uploaded to arXiv, the `.bbl` without the `.bib`; reported as unavailable, such a bundle had none of its
-citations checked (34 of 70 planted keys missed, all of them in bundles of this kind). A bundle with neither
-file is still unavailable, `XT2001`.
+citations checked (34 of 70 planted keys missed, all of them in bundles of this kind). The same holds when
+the document declares no bibliography where the scanner reads, a `\addbibresource` inside a conditional for
+example, and the `.bbl` is there. A bundle with neither file is still unavailable, `XT2001`.
+
+A `thebibliography` pasted into the document is read the way a `.bbl` is, whole: a label may hold a `]`
+inside braces, and the key may stand on the line after a `%`, as ACM's style writes both.
 
 ### Where bibliographies are declared
 

@@ -220,6 +220,18 @@ pub fn declared_in(sources: &Sources, id: SourceId) -> Declared {
         collect_harvarditems(region, &mut found);
         collect_filecontents(bytes, base, region, id, &mut found);
     }
+    // A `thebibliography` pasted into the document is a `.bbl` in the
+    // source, and is read as one. Region by region, an entry whose key
+    // stands on the line after a `%` lost it: the comment ends the region,
+    // and ACM's style writes every entry that way (#255: three bundles of
+    // eighty with a list in the document and no key read from it).
+    for (name, body) in crate::scanner::closed_environments(bytes) {
+        if &bytes[name.start()..name.end()] == b"thebibliography" {
+            found
+                .inline_keys
+                .extend(keys_in_bbl(&bytes[body.start()..body.end()]));
+        }
+    }
     found
 }
 
@@ -365,11 +377,11 @@ fn collect_bibitems(region: &[u8], found: &mut Declared) {
         cursor = skip_spaces(region, cursor);
         // An optional [label] may precede the key.
         if region.get(cursor) == Some(&b'[') {
-            let Some(i) = region[cursor..].iter().position(|b| *b == b']') else {
+            let Some(end) = optional_end(region, cursor) else {
                 at = cursor;
                 continue;
             };
-            cursor = skip_spaces(region, cursor + i + 1);
+            cursor = skip_spaces(region, end + 1);
         }
         let Some(close) = group_end(region, cursor) else {
             at = cursor.max(hit + 1);
@@ -391,10 +403,10 @@ fn collect_harvarditems(region: &[u8], found: &mut Declared) {
         at = hit + keyword.len();
         let mut cursor = skip_spaces(region, at);
         if region.get(cursor) == Some(&b'[') {
-            let Some(i) = region[cursor..].iter().position(|b| *b == b']') else {
+            let Some(end) = optional_end(region, cursor) else {
                 continue;
             };
-            cursor = skip_spaces(region, cursor + i + 1);
+            cursor = skip_spaces(region, end + 1);
         }
         // authors, year, then the key.
         let mut key = None;
@@ -420,6 +432,29 @@ fn skip_spaces(region: &[u8], mut at: usize) -> usize {
         at += 1;
     }
     at
+}
+
+/// The `]` that closes the optional argument opening at `open`.
+///
+/// TeX ends an optional argument at the first `]` outside braces, so a label
+/// may hold one inside a group. ACM's style writes an undated entry as
+/// `\\bibitem[\\protect\\citeauthoryear{A}{A}{[n. d.]}]`, and the first `]`
+/// of the line is not the end of it (corpus campaign: two keys of two
+/// papers read as absent from a `.bbl` that holds them, #255).
+fn optional_end(region: &[u8], open: usize) -> Option<usize> {
+    let mut depth = 0usize;
+    let mut at = open + 1;
+    while at < region.len() {
+        match region[at] {
+            b'\\' => at += 1,
+            b'{' => depth += 1,
+            b'}' => depth = depth.saturating_sub(1),
+            b']' if depth == 0 => return Some(at),
+            _ => {}
+        }
+        at += 1;
+    }
+    None
 }
 
 /// The `}` that closes the balanced group opening at `open`, if `open` is a `{`.
