@@ -458,6 +458,26 @@ fn insert_key(raw: &[u8], found: &mut Declared) {
 /// decide how to say that a key is missing from the `.bib` (#223).
 #[must_use]
 pub fn keys_in_bbl(bytes: &[u8]) -> BTreeSet<String> {
+    // A `%` eats the rest of its line, the line ending and the indentation
+    // of the next line, as TeX does. ACM's style writes every entry as
+    // `\\bibitem[label]%` with the key on the line below.
+    let mut text = Vec::with_capacity(bytes.len());
+    let mut at = 0usize;
+    while at < bytes.len() {
+        if bytes[at] == b'%' && (at == 0 || bytes[at - 1] != b'\\') {
+            while at < bytes.len() && bytes[at] != b'\n' {
+                at += 1;
+            }
+            at += 1;
+            while matches!(bytes.get(at), Some(b' ' | b'\t')) {
+                at += 1;
+            }
+            continue;
+        }
+        text.push(bytes[at]);
+        at += 1;
+    }
+    let bytes = text.as_slice();
     let mut found = Declared::default();
     collect_bibitems(bytes, &mut found);
     let keyword = b"\\entry{";
@@ -1114,14 +1134,16 @@ mod tests {
     #[test]
     fn a_bbl_gives_its_keys_in_both_dialects() {
         // BibTeX with natbib (arXiv 2101.00027), revtex's nested label
-        // (arXiv 1806.03841) and Biber.
+        // (arXiv 1806.03841), ACM's key on the next line (arXiv 2301.00152)
+        // and Biber.
         let bbl = b"\\bibitem[{Presser(2020)}]{bibliotik}\nPresser.\n\
                     \\bibitem [{\\citenamefont {Georges}\\ and\\ \\citenamefont\n  {Kotliar}(1992)}]{Georges1992}%\n\
+                    \\bibitem[Erkan and Radev(2004)]%\n        {LexRank}\n\
                     \\entry{knuth1984}{book}{}\n";
         let keys = keys_in_bbl(bbl);
         assert_eq!(
             keys.iter().map(String::as_str).collect::<Vec<_>>(),
-            ["Georges1992", "bibliotik", "knuth1984"]
+            ["Georges1992", "LexRank", "bibliotik", "knuth1984"]
         );
     }
 
