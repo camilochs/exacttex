@@ -336,9 +336,7 @@ impl SymbolTable {
         if let Some(source) = sources.get(document.source()) {
             self.renamed.extend(renamed_float_names(source.bytes()));
         }
-        let floats = sources
-            .get(document.source())
-            .map_or_else(Vec::new, |source| float_bodies(source.bytes()));
+        let floats = floats_in(sources, document);
         let readable = sources
             .get(document.source())
             .map_or_else(Vec::new, |source| {
@@ -817,6 +815,32 @@ fn float_bodies(bytes: &[u8]) -> Vec<(EntityClass, Span)> {
                 .map(|(_, class)| (*class, body))
         })
         .collect()
+}
+
+/// Every float of `document`: the closed float environments of its source
+/// and its typed blocks.
+///
+/// A typed block lowers to a float, so an `@id` in one of its fields is in
+/// that float as it would be in the environment. Read as the environment
+/// only, the block and the LaTeX it lowers to got two answers (#250).
+fn floats_in(sources: &Sources, document: &Document) -> Vec<(EntityClass, Span)> {
+    let mut floats = sources
+        .get(document.source())
+        .map_or_else(Vec::new, |source| float_bodies(source.bytes()));
+    document.walk(|node| match node {
+        Node::Construct {
+            kind: EntryToken::Figure,
+            span,
+            ..
+        } => floats.push((EntityClass::Figure, *span)),
+        Node::Construct {
+            kind: EntryToken::Table,
+            span,
+            ..
+        } => floats.push((EntityClass::Table, *span)),
+        _ => {}
+    });
+    floats
 }
 
 /// The class of the innermost float whose body holds `at`.

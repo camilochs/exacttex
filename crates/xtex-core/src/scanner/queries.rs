@@ -107,6 +107,33 @@ fn revision_halves(
     }
 }
 
+/// The inside of each braced field of a typed block, in source order.
+///
+/// `caption = {…}` lowers to `\\caption{…}`, and what an author writes in
+/// one is what they would write in the other. Nothing for a construct that
+/// is not a typed block, or a block that does not parse.
+fn block_fields(bytes: &[u8], kind: EntryToken, construct: Span) -> Vec<std::ops::Range<usize>> {
+    let (block, entry) = match kind {
+        EntryToken::Figure => (crate::blocks::BlockKind::Figure, b"\\figure(".len()),
+        EntryToken::Table => (crate::blocks::BlockKind::Table, b"\\table(".len()),
+        _ => return Vec::new(),
+    };
+    let at = construct.start();
+    let Ok(block) = crate::blocks::parse_block(bytes, block, at, at + entry) else {
+        return Vec::new();
+    };
+    block
+        .fields
+        .into_iter()
+        .filter_map(|field| match field.value {
+            crate::blocks::Value::Braced(value) if value.len() >= 2 => {
+                Some(value.start() + 1..value.end() - 1)
+            }
+            _ => None,
+        })
+        .collect()
+}
+
 /// What the final view of the document does not carry: the body of every
 /// `@del` and `@note`, and the old half of every `@sub`.
 ///
@@ -220,11 +247,17 @@ pub fn readable_content(bytes: &[u8]) -> Vec<Span> {
                     spans.push(*span);
                 }
             }
+            // A braced field of a typed block lowers to a command's argument
+            // and is read as one (#250).
             // What a revision keeps in the final view is content like the
             // text around it: a `\\label` in a proposed section is a
             // declaration (#249).
             Piece::Construct { kind, span, .. } => {
-                if let Some((_, kept)) = revision_halves(bytes, *kind, *span) {
+                for kept in revision_halves(bytes, *kind, *span)
+                    .map(|(_, kept)| kept)
+                    .into_iter()
+                    .chain(block_fields(bytes, *kind, *span))
+                {
                     let at = kept.start;
                     spans.extend(readable_content(&bytes[kept]).into_iter().map(|inner| {
                         Span::new(

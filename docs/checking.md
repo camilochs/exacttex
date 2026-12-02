@@ -80,6 +80,8 @@ environment (starred or not, nested `subfigure`, `minipage` and `tabular` includ
 class, and so do the floats packages add — `sidewaysfigure`, `sidewaystable`, `wrapfigure`, `wraptable`
 and `longtable`; an `@id` after `\captionof{figure}{…}` or `\captionof{table}{…}` gives the kind named in
 the first argument; an `@id` inside a display-math body gives `Equation`; anything unmodelled gives `?O`.
+A typed block is the float it lowers to: an `@id` in its `caption` field gives the block's class, and a
+`\label` written there declares its name as it would inside `\caption{…}`.
 [`grammar.md`](grammar.md) §4 has the switch, the two body rules and the caption written by hand.
 
 The reference supplies the other, and **it does so through the prefix before the first `:`**.
