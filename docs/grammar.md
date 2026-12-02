@@ -961,6 +961,10 @@ font, and `\texttt{@ref(x)}` is how prose shows the literal token. A known comma
 classification bears data, which is the conservative default. Decided in issue #83; found as Phase 0a's
 gap 3, where a construct in a caption was emitted literally into the PDF with exit 0.
 
+A construct written inside a data argument is transported like the rest of the argument, and the checker says
+so with advisory `XT2002`, naming the command ([`checking.md`](checking.md) §4). A definition's body and
+`\texttt` are exempt: nothing in the first has been typeset, and the second is how prose shows the token.
+
 The default verbatim environment set is `verbatim`, `verbatim*`, `verbatimtab`, `Verbatim`, `listing`,
 `lstlisting`, `minted`, and the `comment` package's `comment`, whose documentation says that everything
 between `\begin{comment}` and `\end{comment}` is discarded (fixture `exclusions/20`). Extended by
