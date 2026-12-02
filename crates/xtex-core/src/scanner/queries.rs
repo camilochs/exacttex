@@ -107,6 +107,105 @@ fn revision_halves(
     }
 }
 
+/// The macros `bytes` defines to throw their arguments away: at least one
+/// parameter, and a body that uses none.
+///
+/// `\newcommand{\hide}[1]{}` is how an author switches a passage off, and
+/// LaTeX never sees what `\hide{…}` holds. TeX discards an argument the body
+/// does not name, so a body with no `#` discards them all. Read from the
+/// definitions the scanner bounds: `\newcommand`, `\renewcommand` and
+/// `\providecommand` with a parameter count, and `\def` with parameter text.
+#[must_use]
+pub fn discarding_macros(bytes: &[u8]) -> Vec<Vec<u8>> {
+    scan(bytes)
+        .into_iter()
+        .filter_map(|piece| match piece {
+            Piece::Arguments(span) => discarded_by_definition_at(bytes, span.start()),
+            _ => None,
+        })
+        .collect()
+}
+
+/// The name a definition at `at` gives to a macro that discards its
+/// arguments, read from the bytes themselves: the scanner bounds
+/// `\newcommand\hide[1]{}`, with the name unbraced, short of its body.
+fn discarded_by_definition_at(bytes: &[u8], at: usize) -> Option<Vec<u8>> {
+    let letters = |from: usize| {
+        from + bytes[from..]
+            .iter()
+            .take_while(|byte| byte.is_ascii_alphabetic())
+            .count()
+    };
+    let spaces = |from: usize| {
+        from + bytes[from..]
+            .iter()
+            .take_while(|byte| matches!(byte, b' ' | b'\t'))
+            .count()
+    };
+    let command_end = letters(at + 1);
+    let command = &bytes[at + 1..command_end];
+    let counted = matches!(command, b"newcommand" | b"renewcommand" | b"providecommand");
+    if !counted && command != b"def" {
+        return None;
+    }
+    // The name: `{\hide}` or `\hide`, after an optional star.
+    let mut cursor = spaces(command_end);
+    if bytes.get(cursor) == Some(&b'*') {
+        cursor = spaces(cursor + 1);
+    }
+    let braced = bytes.get(cursor) == Some(&b'{');
+    if braced {
+        cursor = spaces(cursor + 1);
+    }
+    if bytes.get(cursor) != Some(&b'\\') {
+        return None;
+    }
+    let name_end = letters(cursor + 1);
+    let name = &bytes[cursor + 1..name_end];
+    cursor = spaces(name_end);
+    if braced {
+        if bytes.get(cursor) != Some(&b'}') {
+            return None;
+        }
+        cursor = spaces(cursor + 1);
+    }
+    // What stands before the body says whether the macro takes an argument.
+    let open = cursor + bytes[cursor..].iter().position(|byte| *byte == b'{')?;
+    let before = &bytes[cursor..open];
+    let takes_arguments = if counted {
+        before.first() == Some(&b'[') && before.get(1).is_some_and(|d| (b'1'..=b'9').contains(d))
+    } else {
+        before.contains(&b'#')
+    };
+    if before.contains(&b'\n') || name.is_empty() || !takes_arguments {
+        return None;
+    }
+    let body = &bytes[open..balanced_end(bytes, open)?];
+    (!body.contains(&b'#')).then(|| name.to_vec())
+}
+
+/// The span of every call of one of `macros` with the arguments it claims.
+#[must_use]
+pub fn calls_of(bytes: &[u8], macros: &[Vec<u8>]) -> Vec<Span> {
+    scan(bytes)
+        .into_iter()
+        .filter_map(|piece| match piece {
+            Piece::Arguments(span) => Some(span),
+            _ => None,
+        })
+        .filter(|span| {
+            let region = &bytes[span.start()..span.end()];
+            region.strip_prefix(b"\\").is_some_and(|rest| {
+                let word = rest
+                    .iter()
+                    .take_while(|byte| byte.is_ascii_alphabetic())
+                    .count();
+                macros.iter().any(|name| name.as_slice() == &rest[..word])
+            })
+        })
+        .collect()
+}
+
 /// The inside of each braced field of a typed block, in source order.
 ///
 /// `caption = {…}` lowers to `\\caption{…}`, and what an author writes in
