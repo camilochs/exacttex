@@ -271,9 +271,22 @@ impl PrefixMap {
     }
 
     fn demand_of(&self, name: &str) -> EntityClass {
-        name.split_once(':')
-            .and_then(|(prefix, _)| self.0.get(prefix).copied())
-            .unwrap_or(EntityClass::UnknownOpen)
+        let Some((prefix, rest)) = name.split_once(':') else {
+            return EntityClass::UnknownOpen;
+        };
+        let Some(first) = self.0.get(prefix).copied() else {
+            return EntityClass::UnknownOpen;
+        };
+        // `app:tab:answers` is a table in the appendix: two mapped prefixes
+        // that name different classes say where the object is and what it is,
+        // and the first alone is not a demand (#231).
+        let second = rest
+            .split_once(':')
+            .and_then(|(prefix, _)| self.0.get(prefix).copied());
+        match second {
+            Some(second) if second != first => EntityClass::UnknownOpen,
+            _ => first,
+        }
     }
 }
 
@@ -1150,6 +1163,18 @@ mod tests {
         let (_, t) = table(&[("a.xtex", "@id(a) @id(b) @autoref(a, b)")]);
         let unresolved: Vec<_> = t.unresolved_references().map(|(n, _)| n).collect();
         assert_eq!(unresolved, ["a, b"]);
+    }
+
+    #[test]
+    fn a_compound_prefix_of_two_classes_demands_nothing() {
+        // arXiv 2212.14882: `app:tab:…` labels a table in the appendix and is
+        // cited as "Table" (#231). One mapped prefix still demands its class,
+        // whatever follows it.
+        assert_eq!(demand_of("app:tab:answers"), EntityClass::UnknownOpen);
+        assert_eq!(demand_of("tab:app:answers"), EntityClass::UnknownOpen);
+        assert_eq!(demand_of("tab:answers"), EntityClass::Table);
+        assert_eq!(demand_of("sec:intro:first"), EntityClass::Section);
+        assert_eq!(demand_of("tab:tab:x"), EntityClass::Table);
     }
 
     #[test]
