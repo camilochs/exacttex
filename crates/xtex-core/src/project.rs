@@ -507,7 +507,7 @@ fn soften_names_another_command_carries(
         let carrier = documents.iter().find_map(|document| {
             let id = document.source();
             let bytes = sources.get(id)?.bytes();
-            crate::scanner::readable_content(bytes)
+            crate::labels::live_content(sources, bytes)
                 .into_iter()
                 .find_map(|span| carrier_in(bytes, span.start(), span.end(), name.as_bytes()))
                 .map(|(command, at)| (id, command, at))
@@ -1319,6 +1319,43 @@ mod appendix_tests {
             codes(&[("main.xtex", main), ("appendix.aux", twice)]),
             ["XT1003 sec:nowhere"]
         );
+    }
+
+    #[test]
+    fn a_label_in_the_argument_of_a_macro_that_discards_it_declares_nothing() {
+        // arXiv 2212.14779 and 2006.01958 (#263): a passage switched off with
+        // a macro whose body is empty still holds the label of the live one.
+        let with = |definition: &str, call: &str| {
+            [
+                "\\documentclass{article}\n",
+                definition,
+                "\n\\begin{document}\n\\section{Live}@id(sec:live)\n",
+                call,
+                "{\\section{Old}\\label{sec:live} \\label{sec:only-there}}\n",
+                "Section~@ref(sec:live) and Section~@ref(sec:only-there).\n\\end{document}\n",
+            ]
+            .concat()
+        };
+        for definition in [
+            "\\newcommand{\\hide}[1]{}",
+            "\\newcommand\\hide[1]{\\ignorespaces}",
+            "\\long\\def\\hide#1{}",
+        ] {
+            assert_eq!(
+                codes(&[("main.xtex", &with(definition, "\\hide"))]),
+                ["XT1003 sec:only-there"],
+                "{definition}"
+            );
+        }
+        // A macro that uses its argument, and one the document does not
+        // define, typeset it: the label is a second declaration.
+        for definition in ["\\newcommand{\\hide}[1]{#1}", "\\newcommand{\\other}[1]{}"] {
+            assert_eq!(
+                codes(&[("main.xtex", &with(definition, "\\hide"))]),
+                ["XT1001 sec:live"],
+                "{definition}"
+            );
+        }
     }
 
     #[test]

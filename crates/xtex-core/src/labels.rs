@@ -71,6 +71,32 @@ impl Inventory {
     }
 }
 
+/// The content of `bytes` a reader of labels may search: what
+/// [`crate::scanner::readable_content`] gives, less the calls of macros the
+/// document defines to throw their arguments away.
+///
+/// `\newcommand{\hide}[1]{}` switches a passage off, and LaTeX never sees a
+/// `\label` in `\hide{…}`. Read as content it made a second declaration of a
+/// name the live passage declares (three records in two papers of the
+/// corpus campaign, #263). The definitions are taken from every source read
+/// so far, the root's preamble first, as TeX meets them.
+#[must_use]
+pub fn live_content(sources: &Sources, bytes: &[u8]) -> Vec<Span> {
+    let discarding: Vec<Vec<u8>> = sources
+        .iter()
+        .flat_map(|source| crate::scanner::discarding_macros(source.bytes()))
+        .collect();
+    let discarded = crate::scanner::calls_of(bytes, &discarding);
+    crate::scanner::readable_content(bytes)
+        .into_iter()
+        .filter(|span| {
+            !discarded
+                .iter()
+                .any(|call| call.start() <= span.start() && span.end() <= call.end())
+        })
+        .collect()
+}
+
 /// Reads the `\label` commands `document` declares.
 #[must_use]
 pub fn inventory(sources: &Sources, document: &Document, id: SourceId) -> Inventory {
@@ -92,7 +118,7 @@ pub fn inventory(sources: &Sources, document: &Document, id: SourceId) -> Invent
     // Only prose: a `\label` inside a comment, a verbatim block, a macro body
     // or an inactive branch is not a declaration, and the scanner has already
     // separated those out.
-    for span in crate::scanner::readable_content(bytes) {
+    for span in live_content(sources, bytes) {
         collect(&bytes[span.start()..span.end()], span.start(), &mut labels);
     }
     // A listing may declare its label as a package option in its header,

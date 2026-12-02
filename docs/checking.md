@@ -458,6 +458,11 @@ The label inventory additionally follows literal `\include` and `\input` paths i
 the assembly the author already wrote without changing emission. If any such file cannot be resolved, read or
 parsed through the end, the whole inventory is unavailable and `XT1003` is silent.
 
+A macro the document defines with at least one parameter and a body that uses none throws its arguments
+away: `\newcommand{\hide}[1]{}` is how an author switches a passage off. LaTeX never sees a `\label` inside
+`\hide{…}`, and the inventory does not hold it: it is no second declaration of a name the live passage
+declares, and a reference to a name declared only there is `XT1003`.
+
 A document may import the labels of another: `\externaldocument[prefix]{file}` of `xr` and `xr-hyper`, and
 `\zexternaldocument` of `zref-xr`, read `file.aux`. The check reads it too. A name that file declares with
 `\newlabel`, the prefix in front, is declared with the unknown type, and it takes no part in the check for a
