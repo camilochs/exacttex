@@ -297,6 +297,30 @@ mod tests {
     }
 
     #[test]
+    fn a_label_beside_an_id_in_one_display_is_a_declaration() {
+        // One equation of an `align` annotated, its neighbours left as they
+        // were: before, between and after the constructs (#225).
+        let found = built(
+            "\\begin{align}\na &= 1 \\label{eq:a} \\\nb &= 2 @id(eq:b) \\\nc &= 3 \\label{eq:c} \\\nd &= 4 @id(eq:d) \\\ne &= 5 \\label{eq:e}\n\\end{align}\n",
+        );
+        for name in ["eq:a", "eq:c", "eq:e"] {
+            assert!(found.contains(name), "{name} missing from {found:?}");
+        }
+    }
+
+    #[test]
+    fn a_label_in_a_comment_before_an_id_declares_nothing() {
+        // The bytes a rule that read every excluded piece next to an `@id`
+        // would take: a comment directly before the construct, with a
+        // display body after it.
+        let found =
+            built("% \\label{c}\n@id(x)$$a$$\n% \\label{d}\n\\begin{align}@id(y) a\\end{align}\n");
+        for name in ["c", "d"] {
+            assert!(!found.contains(name), "{name} declared by {found:?}");
+        }
+    }
+
+    #[test]
     fn an_ordinary_label_is_found() {
         assert!(built("\\label{fig:x}").contains("fig:x"));
     }
