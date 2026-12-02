@@ -202,7 +202,7 @@ fn check_project_inner(
 
     merge_all(&mut table, &sources, &documents);
 
-    let bibliography = assemble(&declared, |name| loader.read_aux(root, name));
+    let bibliography = bibliography_of(&mut declared, root, loader);
     // The author's own `\label` commands resolve `@ref` too, so annotating a
     // document one figure at a time does not report the unannotated ones as
     // missing. Merged across the root, like every other declaration.
@@ -246,6 +246,65 @@ fn check_project_inner(
         root_id,
         ids,
     })
+}
+
+/// Checks citations against the `.bbl` beside the root when a declared
+/// `.bib` is not there to read.
+///
+/// A source bundle often ships the `.bbl` and not the `.bib` it was made
+/// from. LaTeX reads the `.bbl` and nothing else, so its entries are the
+/// bibliography of that document as it builds: a key cited and absent from
+/// it prints "[?]". They join the entries written in the document, which
+/// LaTeX matches the same way, and the `.bib` that cannot be read is no
+/// longer asked for. A document that declares no bibliography where the
+/// scanner reads is treated the same way. A bundle with neither file stays
+/// unavailable.
+fn read_the_bbl_where_the_bib_is_absent(
+    declared: &mut Declared,
+    root: &str,
+    loader: &impl SourceLoader,
+) {
+    let read = |name: &str| loader.read_aux(root, name);
+    let absent: Vec<bool> = declared
+        .resources
+        .iter()
+        .map(|resource| declared.resource(resource, read).is_none())
+        .collect();
+    // No bibliography declared where the scanner reads is the same case: a
+    // `\\addbibresource` inside a conditional, with the `.bbl` shipped.
+    let none = declared.resources.is_empty()
+        && declared.inline_keys.is_empty()
+        && declared.computed.is_none();
+    if !absent.contains(&true) && !none {
+        return;
+    }
+    let file = std::path::Path::new(root).with_extension("bbl");
+    let Some(bytes) = file
+        .file_name()
+        .and_then(|name| name.to_str())
+        .and_then(read)
+    else {
+        return;
+    };
+    let printed = crate::bibliography::keys_in_bbl(&bytes);
+    if printed.is_empty() {
+        return;
+    }
+    let mut absent = absent.into_iter();
+    declared
+        .resources
+        .retain(|_| !absent.next().unwrap_or(false));
+    declared.inline_keys.extend(printed);
+}
+
+/// The bibliography the citations are checked against.
+fn bibliography_of(
+    declared: &mut Declared,
+    root: &str,
+    loader: &impl SourceLoader,
+) -> Bibliography {
+    read_the_bbl_where_the_bib_is_absent(declared, root, loader);
+    assemble(declared, |name| loader.read_aux(root, name))
 }
 
 /// The reports the check softens because it cannot judge them: each rule
@@ -1067,6 +1126,52 @@ mod appendix_tests {
                 "\\figure(fig:f) { src = \"a.png\" caption = {A plot @id(y)} }\nFigure~@ref(y)\n"
             ),
             none
+        );
+    }
+
+    #[test]
+    fn a_bundle_with_the_bbl_and_no_bib_is_checked_against_the_bbl() {
+        let main = "\\documentclass{article}\n\\begin{document}\n@cite(knuth1984) @cite(ghost) @cite(Lamport1994)\n\\bibliography{refs}\n\\end{document}\n";
+        let bbl = "\\begin{thebibliography}{2}\n\\bibitem{knuth1984} D. Knuth.\n\\bibitem[Lamport(1994)]{lamport1994} L. Lamport.\n\\end{thebibliography}\n";
+        // The `.bbl` is the bibliography of the document as it builds. LaTeX
+        // matches its keys exactly, so a difference of case is a miss too.
+        assert_eq!(
+            codes(&[("main.xtex", main), ("main.bbl", bbl)]),
+            ["XT1005 ghost", "XT1005 Lamport1994"]
+        );
+        // A label may hold a `]` inside braces, and the key may stand on the
+        // line after a `%`: ACM's style writes both.
+        let acm = "\\begin{thebibliography}{1}\n\\bibitem[\\protect\\citeauthoryear{Abowd}{Abowd}{[n.\n  d.]}]%\n        {knuth1984}\nD. Knuth.\n\\bibitem[Lamport(1994)]%\n        {lamport1994}\nL. Lamport.\n\\end{thebibliography}\n";
+        assert_eq!(
+            codes(&[("main.xtex", main), ("main.bbl", acm)]),
+            ["XT1005 ghost", "XT1005 Lamport1994"]
+        );
+        // The same list pasted into the document is read the same way.
+        let pasted = main.replace("\\bibliography{refs}\n", acm);
+        assert_eq!(
+            codes(&[("main.xtex", &pasted)]),
+            ["XT1005 ghost", "XT1005 Lamport1994"]
+        );
+        // No declaration the scanner reads, and the `.bbl` shipped.
+        let undeclared = main.replace(
+            "\\bibliography{refs}\n",
+            "\\iffalse\\bibliography{refs}\\fi\n",
+        );
+        assert_eq!(
+            codes(&[("main.xtex", &undeclared), ("main.bbl", bbl)]),
+            ["XT1005 ghost", "XT1005 Lamport1994"]
+        );
+        // With neither file nothing can be judged, as before.
+        let judged: Vec<String> = codes(&[("main.xtex", main)])
+            .into_iter()
+            .filter(|code| code.starts_with("XT1005"))
+            .collect();
+        assert_eq!(judged, [] as [String; 0]);
+        // With the `.bib` there, the `.bbl` only softens, as before (#223).
+        let bib = "@book{knuth1984, title={T}}\n";
+        assert_eq!(
+            codes(&[("main.xtex", main), ("refs.bib", bib), ("main.bbl", bbl)]),
+            ["XT1005 ghost", "XT1005 Lamport1994"]
         );
     }
 

@@ -354,12 +354,23 @@ with no `\addbibresource` a key that differs only in case from a key of a `.bib`
 report is advisory `XT2005`, not an error. An entry written by hand in the document (`\bibitem{key}`) is matched
 by LaTeX itself, exactly, and a citation that differs from it in case stays `XT1005`.
 
-A `.bbl` is never part of the key set: it is what BibTeX wrote on its last run, and a key in it says the
-citation prints today and nothing about the `.bib`. It decides one thing only. When a key is missing from a
+While the `.bib` is there to read, a `.bbl` is not part of the key set: it is what BibTeX wrote on its last
+run, and a key in it says the citation prints today and nothing about the `.bib`. It decides one thing only. When a key is missing from a
 `Complete` bibliography and the `.bbl` named after the root defines it — `\bibitem` from BibTeX, `\entry`
 from Biber — the report is advisory `XT2003` and the exit code stays `0`, because the document builds with
 that citation resolved. Published sources often ship this way: a `.bbl` made from a fuller `.bib` than the
 one in the bundle (corpus campaign: five such citations in four of two hundred papers).
+
+When a declared `.bib` is not there to read and the `.bbl` named after the root holds entries, the `.bbl` is
+the bibliography: LaTeX builds that document from it and from nothing else, so a key cited and absent from it
+prints "[?]" and is `XT1005`. Its keys are matched exactly, as LaTeX matches them. This is how most sources
+are uploaded to arXiv, the `.bbl` without the `.bib`; reported as unavailable, such a bundle had none of its
+citations checked (34 of 70 planted keys missed, all of them in bundles of this kind). The same holds when
+the document declares no bibliography where the scanner reads, a `\addbibresource` inside a conditional for
+example, and the `.bbl` is there. A bundle with neither file is still unavailable, `XT2001`.
+
+A `thebibliography` pasted into the document is read the way a `.bbl` is, whole: a label may hold a `]`
+inside braces, and the key may stand on the line after a `%`, as ACM's style writes both.
 
 ### Where bibliographies are declared
 
