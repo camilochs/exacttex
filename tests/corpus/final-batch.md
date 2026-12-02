@@ -87,7 +87,7 @@ batches as clean under the frozen compiler; they were not.
 ## A confirmation batch
 
 The final batch is the result, and it stays as it is. The three causes are fixed in commit
-`b9f1d759` of the branch that closes #261, #262 and #263. One more batch of two hundred papers, from
+`b9f1d75063e91f9d4666b1ba589d3bc343691387`, on the branch that closes #261, #262 and #263. One more batch of two hundred papers, from
 the next week of the draw above, 04-30 (then 07-23, 04-02 and so on if it is short), is read once by
 that commit and reported beside the final batch, whatever it shows. No batch follows it.
 
