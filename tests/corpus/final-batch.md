@@ -1,7 +1,8 @@
 # The final batch: how its week is drawn
 
 Between issues #213 and #250 I changed the compiler in response to three batches of two hundred arXiv
-papers it had never read. Each batch showed false refusals, each was fixed, and the next batch was new.
+papers: the set it had been developed on since September, and then two batches it had never read. Each
+batch showed false refusals, each was fixed, and the next batch was new.
 A count taken on those three batches is a count on papers the compiler was fitted to, so it is not the
 one I report. The one I report comes from a fourth batch, read once by a compiler that no longer changes.
 
@@ -65,6 +66,11 @@ The script below orders the candidates as follows. The week of the batch is 12-2
 What is run, with which files, what is reported and what I predict are written in a file kept with the
 experiment, fixed before the draw. Its SHA-256 is
 `7c32ccd9a65ab85bd6155f096440270fa441e1b1c2693f2f92054b196d3dee7b`. The file is published with the results.
+
+## Corrections
+
+2026-12-02, issue #259. This file first said that the compiler had never read any of the three batches.
+The first is the set it was developed on. Nothing else in the file changed with this correction.
 
 ## The script
 
