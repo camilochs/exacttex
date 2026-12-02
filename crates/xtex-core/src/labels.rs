@@ -71,6 +71,32 @@ impl Inventory {
     }
 }
 
+/// The content of `bytes` a reader of labels may search: what
+/// [`crate::scanner::readable_content`] gives, less the calls of macros the
+/// document defines to throw their arguments away.
+///
+/// `\newcommand{\hide}[1]{}` switches a passage off, and LaTeX never sees a
+/// `\label` in `\hide{…}`. Read as content it made a second declaration of a
+/// name the live passage declares (three records in two papers of the
+/// corpus campaign, #263). The definitions are taken from every source read
+/// so far, the root's preamble first, as TeX meets them.
+#[must_use]
+pub fn live_content(sources: &Sources, bytes: &[u8]) -> Vec<Span> {
+    let discarding: Vec<Vec<u8>> = sources
+        .iter()
+        .flat_map(|source| crate::scanner::discarding_macros(source.bytes()))
+        .collect();
+    let discarded = crate::scanner::calls_of(bytes, &discarding);
+    crate::scanner::readable_content(bytes)
+        .into_iter()
+        .filter(|span| {
+            !discarded
+                .iter()
+                .any(|call| call.start() <= span.start() && span.end() <= call.end())
+        })
+        .collect()
+}
+
 /// Reads the `\label` commands `document` declares.
 #[must_use]
 pub fn inventory(sources: &Sources, document: &Document, id: SourceId) -> Inventory {
@@ -92,7 +118,7 @@ pub fn inventory(sources: &Sources, document: &Document, id: SourceId) -> Invent
     // Only prose: a `\label` inside a comment, a verbatim block, a macro body
     // or an inactive branch is not a declaration, and the scanner has already
     // separated those out.
-    for span in crate::scanner::readable_content(bytes) {
+    for span in live_content(sources, bytes) {
         collect(&bytes[span.start()..span.end()], span.start(), &mut labels);
     }
     // A listing may declare its label as a package option in its header,
@@ -106,6 +132,73 @@ pub fn inventory(sources: &Sources, document: &Document, id: SourceId) -> Invent
         Err(_) => return Inventory::Unavailable(Unavailable::UnreadableLabelOption),
     }
     Inventory::Complete(labels)
+}
+
+/// The external documents a file imports labels from: the prefix each
+/// declaration gives and the file it names.
+///
+/// `\externaldocument[prefix]{file}` of `xr` and `xr-hyper`, and
+/// `\zexternaldocument` of `zref-xr`, read `file.aux` and define each label
+/// it holds with the prefix in front. A paper and its supplement written as
+/// two documents refer to each other this way (final batch of the corpus
+/// campaign: arXiv 2305.00349, #262). Only a declaration the scanner reads
+/// as a command counts, so one in a comment or a macro body imports nothing.
+#[must_use]
+pub fn external_documents(bytes: &[u8]) -> Vec<(String, String)> {
+    let mut found = Vec::new();
+    for span in crate::scanner::readable_for(bytes, &["externaldocument", "zexternaldocument"]) {
+        let region = &bytes[span.start()..span.end()];
+        for keyword in [b"\\externaldocument".as_slice(), b"\\zexternaldocument"] {
+            let Some(mut at) = region
+                .windows(keyword.len())
+                .position(|window| window == keyword)
+                .map(|hit| hit + keyword.len())
+            else {
+                continue;
+            };
+            // Optional arguments first: the prefix, then what `xr-hyper` adds.
+            let mut prefix = String::new();
+            let mut first = true;
+            while region.get(at) == Some(&b'[') {
+                let Some(close) = region[at..].iter().position(|byte| *byte == b']') else {
+                    break;
+                };
+                if first {
+                    prefix = String::from_utf8_lossy(&region[at + 1..at + close]).into_owned();
+                    first = false;
+                }
+                at += close + 1;
+            }
+            if region.get(at) != Some(&b'{') {
+                continue;
+            }
+            if let Some(close) = region[at..].iter().position(|byte| *byte == b'}') {
+                let file = String::from_utf8_lossy(&region[at + 1..at + close]);
+                found.push((prefix, file.trim().to_owned()));
+            }
+        }
+    }
+    found
+}
+
+/// The names a LaTeX `.aux` file declares: one per `\newlabel{name}`.
+#[must_use]
+pub fn labels_in_aux(bytes: &[u8]) -> Vec<String> {
+    let keyword = b"\\newlabel{";
+    let mut names = Vec::new();
+    let mut at = 0usize;
+    while let Some(hit) = bytes[at..]
+        .windows(keyword.len())
+        .position(|window| window == keyword)
+    {
+        let start = at + hit + keyword.len();
+        let Some(close) = bytes[start..].iter().position(|byte| *byte == b'}') else {
+            break;
+        };
+        names.push(String::from_utf8_lossy(&bytes[start..start + close]).into_owned());
+        at = start + close;
+    }
+    names
 }
 
 /// Finds `\label{name}` and `\label[opt]{name}` in one region.

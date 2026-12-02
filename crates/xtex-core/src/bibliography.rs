@@ -44,6 +44,12 @@ pub enum Unavailable {
         /// The resource that was requested.
         name: String,
     },
+    /// Recognition stopped before the end of a file, and the document
+    /// writes entries of its own.
+    ///
+    /// An entry after that point cannot be seen, so the ones before it are a
+    /// subset rather than a set.
+    Quarantined,
     /// An entry's boundary could not be located.
     UnparsableEntry {
         /// The resource the entry is in.
@@ -66,6 +72,10 @@ impl Unavailable {
                 "the declared bibliography path is computed rather than literal".to_owned()
             }
             Self::Unreadable { name } => format!("`{name}` could not be read"),
+            Self::Quarantined => {
+                "the document writes its own entries and a file could not be read to its end"
+                    .to_owned()
+            }
             Self::UnparsableEntry { name, detail } => {
                 format!("`{name}` did not parse — {detail}")
             }

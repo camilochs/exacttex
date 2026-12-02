@@ -929,6 +929,7 @@ entry token are ordinary bytes.
 | Display math | `$$` or `\[`; for a display-math environment, the first byte after the header slot in §4 | corresponding `$$`, `\]` or matching `\end{name}` — `@id(` alone is recognised inside (§4) |
 | Verbatim command | a known verbatim command and its delimiter byte | next occurrence of that delimiter |
 | Verbatim environment | a configured verbatim `\begin{name}` | its line-exact `\end{name}` |
+| Address of a URL | the `{` after `\url`, `\nolinkurl`, or `\href` and its optional argument | its balancing `}`, with `%` read as an ordinary character |
 | Listing | `\begin{lstlisting}` or a configured listing name | its line-exact terminator |
 | Internal-macro region | `\makeatletter` | `\makeatother` |
 | Raw escape | complete `latex` entry through its opening `{` | matching `}` |

@@ -2,8 +2,8 @@
 
 use super::EntryToken;
 use super::boundaries::{
-    balanced_end, close_paren, delimited_end, is_escaped, optional_argument_end,
-    skip_ascii_whitespace,
+    CommentRule, balanced_end, balanced_end_with, close_paren, delimited_end, is_escaped,
+    optional_argument_end, skip_ascii_whitespace,
 };
 use super::tables::AT_TOKENS;
 use super::tables::{
@@ -229,7 +229,51 @@ fn definition_extent(bytes: &[u8], at: usize) -> Option<Extent> {
 }
 
 pub(crate) fn command_extent(bytes: &[u8], at: usize) -> Extent {
-    definition_extent(bytes, at).unwrap_or_else(|| signature_extent(bytes, at))
+    definition_extent(bytes, at)
+        .or_else(|| url_extent(bytes, at))
+        .unwrap_or_else(|| signature_extent(bytes, at))
+}
+
+/// The extent of `\url{…}`, `\nolinkurl{…}` and `\href[…]{…}{…}`, or `None`
+/// for any other command and for one of these with no braced address.
+///
+/// hyperref reads the address with `%` as an ordinary character: `%20` is
+/// how a space is written in a URL. Read as a comment it swallowed the
+/// closing brace, the argument never ended, and the rest of the file went to
+/// quarantine (final batch of the corpus campaign, arXiv 2412.18030, #261).
+/// The text of an `\href` is an ordinary group and keeps LaTeX's rule.
+fn url_extent(bytes: &[u8], at: usize) -> Option<Extent> {
+    let name_end = at
+        + 1
+        + bytes[at + 1..]
+            .iter()
+            .take_while(|byte| byte.is_ascii_alphabetic())
+            .count();
+    let name = &bytes[at + 1..name_end];
+    if !matches!(name, b"url" | b"nolinkurl" | b"href") {
+        return None;
+    }
+    let mut open = skip_ascii_whitespace(bytes, name_end);
+    if name == b"href"
+        && bytes.get(open) == Some(&b'[')
+        && let Some(end) = optional_argument_end(bytes, open)
+    {
+        open = skip_ascii_whitespace(bytes, end);
+    }
+    if bytes.get(open) != Some(&b'{') {
+        return None;
+    }
+    let Some(mut end) = balanced_end_with(bytes, open, CommentRule::Literal) else {
+        return Some(Extent::Unbounded);
+    };
+    let text = skip_ascii_whitespace(bytes, end);
+    if name == b"href" && bytes.get(text) == Some(&b'{') {
+        match balanced_end(bytes, text) {
+            Some(close) => end = close,
+            None => return Some(Extent::Unbounded),
+        }
+    }
+    Some(Extent::Through(end))
 }
 
 /// The extent of every command that is not a definition primitive.
