@@ -20,6 +20,11 @@ batch is main as it stands when the pull request that closes issue #255 is merge
 written here before any paper of the batch is downloaded. The week is decided as stated below, by the
 same pulse. No paper of the batch exists on my disk when this amendment is merged.
 
+**The compiler of the final batch** is commit `e1a71cfdc9a5643c6acb2d70832ca03bbb9ff996`, main after pull request #257, which
+closes issue #255. It was merged at 2026-12-02T16:16:29Z. No paper of the batch had been downloaded.
+The amendment to the registration that records it has SHA-256
+`0f8164f350803effeea9c131e8a4598ae5ee66aaa9d8e119a649e46402ab9d2d`.
+
 ## The week
 
 The harvester takes papers submitted in one week of each year from 2014 to 2026, in six fields. The
@@ -39,6 +44,21 @@ timestamp is **2026-12-02T16:10:00Z**. That pulse does not exist when this file 
 candidates are ordered by the SHA-256 of `<outputValue>:<MM-DD>`, smallest first. The first is the week
 of the batch. The next ones are used, in that order, only if the weeks before them do not yield two
 hundred papers. A paper any earlier batch accepted or refused is refused.
+
+## The draw
+
+The pulse of 2026-12-02T16:10:00.000Z has index 2046536 and this output value:
+
+```
+B685ACCB6C6BA636F2D867105FA77717C6DDB34F9F771BB228C149986D0D08F1752946C9260A2CB699458335AE058DE76BADAEF8194E948795B647251514F5CE
+```
+
+The script below orders the candidates as follows. The week of the batch is 12-24.
+
+```
+12-24 04-30 07-23 04-02 08-06 01-22 08-13 07-30 07-16 04-16 05-14
+12-10 10-08 05-07 01-15 04-23 12-03 01-29 01-01 12-17 01-08 04-09
+```
 
 ## The registration
 
