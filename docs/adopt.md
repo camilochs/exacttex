@@ -74,10 +74,10 @@ What each does to a document that did not opt in, measured on `Prose with X insi
 
 | Reserved | `xtex check` | `xtex build` |
 |---|---|---|
-| `@add(`, `@del(`, `@sub(`, `@note(` with no body | passes | refuses: `@add is malformed` |
-| `@import(` | XT1009 | refuses: the path is not found |
-| `@ref(`, `@cref(`, `@Cref(`, `@autoref(`, `@pageref(` | XT1003 | emits `\ref{x}`, `\cref{x}`, … |
-| `\figure(`, `\table(` | XT1008 | emits the line unchanged |
+| `@add(`, `@del(`, `@sub(`, `@note(` with no body | XT1021 | writes nothing |
+| `@import(` | XT1009 | writes nothing |
+| `@ref(`, `@cref(`, `@Cref(`, `@autoref(`, `@pageref(` | XT1003 | writes nothing |
+| `\figure(`, `\table(` | XT1008 | writes nothing |
 | `@id(` | passes | emits `\label{x}` |
 | `@cite(`, `@citep(`, `@citet(`, `@textcite(`, `@parencite(` | passes | emits `\cite{k}`, `\citep{k}`, … |
 | `latex {` | passes | emits the braced body alone |
@@ -86,7 +86,8 @@ The last three rows are the ones to know about, because both commands exit zero 
 different: `We set the latex {glue} parameter by hand.` is emitted as `We set the glue parameter by
 hand.` Those three are well-formed constructs, and the compiler is reading them as what they are.
 
-The first row is an inconsistency of our own: `build` refuses what `check` passes. Issue 189 carries it.
+In the first four rows the two commands agree, because `xtex build` runs the check before it writes: it
+prints the error `xtex check` prints, exits 1 and leaves no file.
 
 **To write a reserved sequence literally, put it in a code region.** `\texttt`, `\verb` and `verbatim`
 are exclusion regions, so the bytes inside them are transported as they stand:

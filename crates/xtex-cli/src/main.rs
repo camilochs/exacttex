@@ -200,6 +200,9 @@ fn main() -> ExitCode {
             }
         };
     }
+    if let Some(refusal) = refused_by_the_check(input) {
+        return refusal;
+    }
     match build(input, view, &loader, &mut sink) {
         Ok(()) => {
             let mut output = PathBuf::from(&input);
@@ -274,6 +277,44 @@ fn run_check_with_record(
             max_age_days,
         }),
     )
+}
+
+/// The exit code of an emission the check refuses, and `None` when the
+/// document may be emitted (#247).
+///
+/// `xtex build` and `xtex compile` used to emit whatever the document said:
+/// a `@ref` to a name declared nowhere came out as `\\ref`, and the PDF
+/// printed "??". Both now run the check first, the one `xtex check` runs
+/// with no flags, and write nothing when it reports a hard error. The exit
+/// codes are `xtex check`'s. An advisory refuses nothing, and the
+/// verification record is not read: an emission never depends on the network.
+fn refused_by_the_check(root: &str) -> Option<ExitCode> {
+    let (sources, diagnostics, ..) = match run_check_with_record(root, None, "", 0) {
+        Ok(checked) => checked,
+        Err(error) => {
+            eprintln!("fatal: {error}");
+            return Some(ExitCode::from(2));
+        }
+    };
+    let errors: Vec<&Diagnostic> = diagnostics
+        .iter()
+        .filter(|diagnostic| diagnostic.severity == Severity::Error)
+        .collect();
+    if errors.is_empty() {
+        return None;
+    }
+    for diagnostic in &errors {
+        print_human(&sources, diagnostic);
+    }
+    eprintln!(
+        "error: {root} does not pass the check ({} above); nothing was written",
+        if errors.len() == 1 {
+            "1 error".to_owned()
+        } else {
+            format!("{} errors", errors.len())
+        }
+    );
+    Some(ExitCode::from(1))
 }
 
 /// `xtex claims <file>` — the document's external claims, inventoried as
@@ -1424,6 +1465,10 @@ fn compile_command(args: &[String]) -> ExitCode {
         eprintln!("usage: xtex compile <file.xtex>");
         return ExitCode::from(2);
     };
+
+    if let Some(refusal) = refused_by_the_check(input) {
+        return refusal;
+    }
 
     let loader = FileSystem {
         root: PathBuf::from("."),

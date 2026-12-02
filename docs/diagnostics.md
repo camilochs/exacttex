@@ -1,7 +1,8 @@
 # TeX's diagnostics, said in your terms
 
 `xtex compile` emits the document, runs the TeX engine on the emitted file, and reports what the engine said
-— against the file **you** wrote.
+— against the file **you** wrote. It runs `xtex check` first and emits nothing when the check reports an
+error ([`checking.md`](checking.md) §3): the engine only ever sees a document whose names resolve.
 
 ```
 $ xtex compile paper.xtex
