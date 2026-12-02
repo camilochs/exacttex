@@ -83,13 +83,52 @@ fn is_display_math_name(name: &[u8]) -> bool {
 /// undeclared (corpus E2, 17 labels in 6 papers).
 #[must_use]
 pub fn readable_content(bytes: &[u8]) -> Vec<Span> {
-    let mut spans = Vec::new();
-    for piece in scan(bytes) {
-        match piece {
-            Piece::Text(span) => spans.push(span),
-            Piece::Excluded(span) if is_display_math_region(&bytes[span.start()..span.end()]) => {
-                spans.push(span);
+    let pieces = scan(bytes);
+    let is_display = |piece: &Piece| matches!(piece, Piece::Excluded(span) if is_display_math_region(&bytes[span.start()..span.end()]));
+    // A display body that holds an `@id` reaches here in several pieces:
+    // the bytes before the construct, the construct, the bytes after it.
+    // Only the last piece ends with the environment's `\end`, so the ones
+    // before it are found from it, walking back over each `@id` (#225: a
+    // `\label` beside an `@id` in one `align` was not read).
+    let mut body = vec![false; pieces.len()];
+    for last in 0..pieces.len() {
+        // Only an environment's body is split this way, and its last piece
+        // is the one that carries the `\\end`: a `$$…$$` or `\\[…\\]` after
+        // an `@id` is a display of its own, and what precedes that `@id` may
+        // be a comment.
+        let closes_environment = matches!(&pieces[last], Piece::Excluded(span) if {
+            let region = &bytes[span.start()..span.end()];
+            is_display_math_region(region) && !region.starts_with(b"\\[") && !region.starts_with(b"$$")
+        });
+        if !closes_environment {
+            continue;
+        }
+        let mut at = last;
+        while at >= 2 {
+            let (
+                Piece::Excluded(before),
+                Piece::Construct {
+                    kind: EntryToken::Id,
+                    span: id,
+                    ..
+                },
+                Piece::Excluded(after),
+            ) = (&pieces[at - 2], &pieces[at - 1], &pieces[at])
+            else {
+                break;
+            };
+            if before.end() != id.start() || id.end() != after.start() {
+                break;
             }
+            body[at - 2] = true;
+            at -= 2;
+        }
+    }
+    let mut spans = Vec::new();
+    for (index, piece) in pieces.iter().enumerate() {
+        match piece {
+            Piece::Text(span) => spans.push(*span),
+            Piece::Excluded(span) if body[index] || is_display(piece) => spans.push(*span),
             Piece::Arguments(span) => {
                 let region = &bytes[span.start()..span.end()];
                 let defines = region.strip_prefix(b"\\").is_some_and(|rest| {
@@ -100,7 +139,7 @@ pub fn readable_content(bytes: &[u8]) -> Vec<Span> {
                     })
                 });
                 if !defines {
-                    spans.push(span);
+                    spans.push(*span);
                 }
             }
             _ => {}
