@@ -490,7 +490,8 @@ arguments of commands, mathematics and both branches of a conditional, since TeX
 arguments, the environments the document switches off, and the arguments of reference and citation commands. If the name is there, the report is advisory
 `XT2004`. If it is nowhere, the reference is to a typo or to a label that was deleted, and it is `XT1003`. Five
 batches of two hundred arXiv papers stand behind the rule: of 426 undeclared-name reports that two readers
-called no defect, 425 had the name written elsewhere, and of the 7 they called defects, none had.
+called no defect, 425 had the name written elsewhere, and of the 7 they called defects, none had. The
+decision is recorded in [`decisions/0022`](decisions/0022-a-refusal-needs-a-defect-on-the-page.md).
 
 A label can be declared by a command other than `\label`: an alias the author defined, a package's own
 labelling command, a preamble macro. The inventory reads `\label` only, so it may be incomplete for a name
