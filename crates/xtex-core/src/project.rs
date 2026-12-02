@@ -607,8 +607,9 @@ fn soften_names_another_command_carries(
 /// as `label={x}` or `legend to name=x`, the argument of a class's own float
 /// macro. Five batches of two hundred papers: of 426 undeclared-name reports
 /// that two readers called no defect, 425 had the name written elsewhere; of
-/// the 7 they called defects, none had (#265). Left out: comments and the
-/// other regions LaTeX does not typeset, and [`crate::labels::dead_regions`].
+/// the 7 they called defects, none had (#265). A conditional's branches
+/// count, since one of them is typeset. Left out: comments and the other
+/// regions LaTeX does not typeset, and [`crate::labels::dead_regions`].
 fn where_a_name_may_be_written(sources: &Sources, bytes: &[u8]) -> Vec<crate::source::Span> {
     use crate::scanner::Piece;
     let dead = crate::labels::dead_regions(sources, bytes);
@@ -623,6 +624,7 @@ fn where_a_name_may_be_written(sources: &Sources, bytes: &[u8]) -> Vec<crate::so
     crate::scanner::readable_content(bytes)
         .into_iter()
         .chain(arguments)
+        .chain(crate::scanner::undecided_branches(bytes))
         .filter(|span| {
             !dead
                 .iter()
@@ -647,11 +649,29 @@ fn mention_in(region: &[u8], name: &[u8]) -> Option<usize> {
             .checked_sub(1)
             .is_some_and(|i| part_of_a_name(&region[i]))
             && !region.get(hit + name.len()).is_some_and(part_of_a_name);
-        if whole && !in_a_reference(region, hit) {
+        if whole && !commented(region, hit) && !in_a_reference(region, hit) {
             return Some(hit);
         }
     }
     None
+}
+
+/// Whether the byte at `at` is in a comment: an unescaped `%` stands before
+/// it on its line. An argument and a conditional's branch reach the search
+/// with their comments in them.
+fn commented(region: &[u8], at: usize) -> bool {
+    let mut i = region[..at]
+        .iter()
+        .rposition(|byte| *byte == b'\n')
+        .map_or(0, |newline| newline + 1);
+    while i < at {
+        match region[i] {
+            b'\\' => i += 2,
+            b'%' => return true,
+            _ => i += 1,
+        }
+    }
+    false
 }
 
 /// Whether the byte at `at` lies in an argument of a reference or citation
@@ -1505,12 +1525,22 @@ mod appendix_tests {
         ] {
             assert_eq!(check(body), ["XT2004 fig:x"], "{body}");
         }
+        // Declared in a branch of a conditional the check does not decide
+        // (arXiv 2212.04008 declares one table in each branch).
+        for body in [
+            "\\ifjournal\\begin{table}\\caption{A}\\label{fig:x}\\end{table}\\else\\begin{table*}\\caption{A}\\label{fig:x}\\end{table*}\\fi\n@ref(fig:x)",
+            "\\iffalse old \\else\\section{S}\\label{fig:x}\\fi\n@ref(fig:x)",
+        ] {
+            assert_eq!(check(body), ["XT2004 fig:x"], "{body}");
+        }
         // Written nowhere else: a typo, a label that was deleted or
         // commented out, a name only other references carry, a name that
         // is part of a longer one.
         for body in [
             "\\begin{table}\\caption{A}\\label{tab:tbl15}\\end{table}\nTable~@ref(tab:tab15)",
             "% \\label{sec:gone}\nSection~@ref(sec:gone)",
+            "\\iffalse\\section{S}\\label{sec:gone}\\fi\nSection~@ref(sec:gone)",
+            "\\caption{A% \\label{sec:gone}\n}\nSection~@ref(sec:gone)",
             "See \\ref{sec:gone}, \\cref{sec:a,sec:gone} and \\hyperref[sec:gone]{there}; @ref(sec:gone)",
             "\\section{I}\\label{sec:gone-too}\n@ref(sec:gone)",
         ] {

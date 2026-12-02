@@ -269,6 +269,62 @@ pub fn withdrawn_content(bytes: &[u8]) -> Vec<Span> {
     found
 }
 
+/// The parts of the conditional regions of `bytes` that LaTeX may typeset.
+///
+/// A conditional is excluded whole, because which branch runs is not known
+/// without running TeX. For a reader asking whether a name is written
+/// anywhere, both branches of `\ifjournal … \else … \fi` count: one of them
+/// is typeset, and a paper of the corpus campaign declares the same label in
+/// each (arXiv 2212.04008, #265). `\iffalse … \fi` is how authors switch
+/// text off, and only what follows its own `\else` counts.
+#[must_use]
+pub fn undecided_branches(bytes: &[u8]) -> Vec<Span> {
+    scan(bytes)
+        .into_iter()
+        .filter_map(|piece| {
+            let Piece::Excluded(span) = piece else {
+                return None;
+            };
+            let region = &bytes[span.start()..span.end()];
+            let rest = region.strip_prefix(b"\\if")?;
+            let name_len = rest.iter().take_while(|b| b.is_ascii_alphabetic()).count();
+            if &rest[..name_len] != b"false" {
+                return Some(span);
+            }
+            let from = span.start() + else_of_the_conditional(region)?;
+            Some(Span::new(
+                u32::try_from(from).unwrap_or(u32::MAX),
+                u32::try_from(span.end()).unwrap_or(u32::MAX),
+            ))
+        })
+        .collect()
+}
+
+/// Where the `\else` branch of the conditional that opens `region` begins.
+/// Nested conditionals are counted as the scanner counts them.
+fn else_of_the_conditional(region: &[u8]) -> Option<usize> {
+    let mut depth = 0usize;
+    let mut at = 0usize;
+    while at < region.len() {
+        let here = &region[at..];
+        if here.starts_with(b"\\fi") {
+            depth = depth.checked_sub(1)?;
+            at += b"\\fi".len();
+        } else if depth == 1 && here.starts_with(b"\\else") {
+            return Some(at + b"\\else".len());
+        } else if let Some(rest) = here.strip_prefix(b"\\if") {
+            let name_len = rest.iter().take_while(|b| b.is_ascii_alphabetic()).count();
+            if !super::tables::if_name_is_not_a_conditional(&rest[..name_len]) {
+                depth += 1;
+            }
+            at += b"\\if".len() + name_len;
+        } else {
+            at += 1;
+        }
+    }
+    None
+}
+
 /// Which pieces are part of a display body that an `@id` cut in several,
 /// apart from the piece that carries the delimiter.
 fn pieces_of_a_split_display(bytes: &[u8], pieces: &[Piece]) -> Vec<bool> {

@@ -485,8 +485,9 @@ advisory `XT2006`.
 ways than any list can hold: an alias of `\label`, a class's float macro that takes the name as an argument,
 `label={x}` on `\lstinputlisting`, `legend to name=x` of pgfplots. So the check asks a question it can answer:
 is the name written anywhere in the sources, apart from the references to it? The search covers text, the
-arguments of commands and mathematics; it leaves out comments, the calls of macros that discard their
-arguments, and the arguments of reference and citation commands. If the name is there, the report is advisory
+arguments of commands, mathematics and both branches of a conditional, since TeX typesets one of them (what
+`\iffalse` switches off does not count); it leaves out comments, the calls of macros that discard their
+arguments, the environments the document switches off, and the arguments of reference and citation commands. If the name is there, the report is advisory
 `XT2004`. If it is nowhere, the reference is to a typo or to a label that was deleted, and it is `XT1003`. Five
 batches of two hundred arXiv papers stand behind the rule: of 426 undeclared-name reports that two readers
 called no defect, 425 had the name written elsewhere, and of the 7 they called defects, none had.
