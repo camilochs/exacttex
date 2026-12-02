@@ -449,6 +449,30 @@ fn insert_key(raw: &[u8], found: &mut Declared) {
     }
 }
 
+/// The keys a `.bbl` file defines.
+///
+/// A `.bbl` is what BibTeX or Biber wrote for the document on its last run,
+/// and what LaTeX reads: `\\bibitem` entries from BibTeX, `\\entry{key}` from
+/// Biber. It is evidence that a key prints today, never that the `.bib`
+/// holds it, so it does not join the key set; the checker uses it only to
+/// decide how to say that a key is missing from the `.bib` (#223).
+#[must_use]
+pub fn keys_in_bbl(bytes: &[u8]) -> BTreeSet<String> {
+    let mut found = Declared::default();
+    collect_bibitems(bytes, &mut found);
+    let keyword = b"\\entry{";
+    let mut at = 0usize;
+    while let Some(hit) = find(bytes, at, keyword) {
+        let open = hit + keyword.len() - 1;
+        let Some(close) = group_end(bytes, open) else {
+            break;
+        };
+        insert_key(&bytes[open + 1..close], &mut found);
+        at = close + 1;
+    }
+    found.inline_keys
+}
+
 /// Assembles the key set from what was declared and what could be read.
 ///
 /// `read` is asked for each external resource by name. It returns the file's
@@ -1084,6 +1108,20 @@ mod tests {
         assert_eq!(
             d.inline_keys.iter().map(String::as_str).collect::<Vec<_>>(),
             ["Lev:1987", "Lev:1991"]
+        );
+    }
+
+    #[test]
+    fn a_bbl_gives_its_keys_in_both_dialects() {
+        // BibTeX with natbib (arXiv 2101.00027), revtex's nested label
+        // (arXiv 1806.03841) and Biber.
+        let bbl = b"\\bibitem[{Presser(2020)}]{bibliotik}\nPresser.\n\
+                    \\bibitem [{\\citenamefont {Georges}\\ and\\ \\citenamefont\n  {Kotliar}(1992)}]{Georges1992}%\n\
+                    \\entry{knuth1984}{book}{}\n";
+        let keys = keys_in_bbl(bbl);
+        assert_eq!(
+            keys.iter().map(String::as_str).collect::<Vec<_>>(),
+            ["Georges1992", "bibliotik", "knuth1984"]
         );
     }
 

@@ -205,6 +205,7 @@ The class of things that are advisory and not errors:
 |---|---|---|
 | `XT2001` | The document contains `@cite`, and the bibliography is `Unavailable` (see §7) — the advisory is about the file, never about a key | by default |
 | `XT2002` | An `@word(…)` in prose that no construct claims and that reads like a command — `@eqref(eq:x)`, `@citeyear(k)`. The bytes are transported, so they reach the PDF as literal text with exit 0; the advisory names the reference or citation commands that are checked. Also a construct written inside a command's data argument — `\subfloat[@id(tab:x)…]` — where grammar §8 reads none: the advisory names the command, and an `@id` there declares nothing, so every reference to it is `XT1003` | by default |
+| `XT2003` | A `@cite` key that no declared `.bib` holds and the `.bbl` beside the root defines. LaTeX reads the `.bbl`, so the citation prints; the `.bib` no longer regenerates it, and the next BibTeX run drops it. The advisory names the file. A key in neither is `XT1005` | by default |
 | `XT1015` | Under `--verified`: the record itself cannot be read, so nothing in it is replayed | by default |
 | `XT1016` | Under `--verified`: the claim was edited after it was verified, so the recorded verdict no longer speaks for it | by default |
 | `XT1017` | Under `--verified`: the verdict is older than the window, or carries a date that cannot be read | by default |
@@ -312,6 +313,13 @@ without saying the check never ran would answer a question the compiler did not 
 the file and the reason, never a key, and the exit code stays `0` — `\bibliography{refs}` is plain LaTeX, and
 §3 admits no hard error from it. A document with no `@cite` stays silent whatever state its bibliography is
 in, which is the §11 invariant.
+
+A `.bbl` is never part of the key set: it is what BibTeX wrote on its last run, and a key in it says the
+citation prints today and nothing about the `.bib`. It decides one thing only. When a key is missing from a
+`Complete` bibliography and the `.bbl` named after the root defines it — `\bibitem` from BibTeX, `\entry`
+from Biber — the report is advisory `XT2003` and the exit code stays `0`, because the document builds with
+that citation resolved. Published sources often ship this way: a `.bbl` made from a fuller `.bib` than the
+one in the bundle (corpus campaign: five such citations in four of two hundred papers).
 
 ### Where bibliographies are declared
 

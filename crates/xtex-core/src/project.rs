@@ -208,6 +208,7 @@ fn check_project_inner(
     // missing. Merged across the root, like every other declaration.
     let inventory = root_inventory(labels, labels_unavailable);
     let mut diagnostics = check_with_labels(&table, &bibliography, &inventory);
+    soften_keys_the_bbl_defines(&mut diagnostics, root, |name| loader.read_aux(root, name));
     diagnostics.extend(bibliography_advisory(&table, &bibliography));
     diagnostics.extend(check_documents(
         &sources,
@@ -244,6 +245,48 @@ fn check_project_inner(
         root_id,
         ids,
     })
+}
+
+/// Turns XT1005 into advisory XT2003 for a key the `.bbl` beside the root
+/// defines.
+///
+/// A document can ship a `.bib` and the `.bbl` BibTeX once made from a
+/// fuller one. LaTeX reads the `.bbl`, so the citation prints; the `.bib` no
+/// longer regenerates it. That is worth saying and is not a reason to refuse
+/// a document that builds with every citation resolved (corpus campaign,
+/// five records in four papers; decided by the maintainer, #223). A key in
+/// neither file stays the error it was. The `.bbl` is read only when a key
+/// is missing, and a host that does not supply it changes nothing.
+fn soften_keys_the_bbl_defines(
+    diagnostics: &mut [Diagnostic],
+    root: &str,
+    read: impl FnOnce(&str) -> Option<Vec<u8>>,
+) {
+    if !diagnostics.iter().any(|d| d.code == "XT1005") {
+        return;
+    }
+    let file = std::path::Path::new(root).with_extension("bbl");
+    let Some(name) = file.file_name().and_then(|name| name.to_str()) else {
+        return;
+    };
+    let Some(bytes) = read(name) else {
+        return;
+    };
+    let printed = crate::bibliography::keys_in_bbl(&bytes);
+    for diagnostic in diagnostics.iter_mut().filter(|d| d.code == "XT1005") {
+        let Some(key) = diagnostic
+            .name
+            .as_deref()
+            .filter(|key| printed.contains(*key))
+        else {
+            continue;
+        };
+        diagnostic.message = format!(
+            "citation key `{key}` is in no `.bib` this document declares, and `{name}` defines it: the citation prints until BibTeX runs again"
+        );
+        diagnostic.code = "XT2003";
+        diagnostic.severity = Severity::Advisory;
+    }
 }
 
 fn root_coverage(sources: &Sources, documents: &[crate::document::Document]) -> f64 {
@@ -626,6 +669,21 @@ mod appendix_tests {
             !found.iter().any(|code| code.starts_with("XT1006")),
             "the image resolves from the root: {found:?}"
         );
+    }
+
+    #[test]
+    fn a_key_only_the_shipped_bbl_defines_is_an_advisory_and_one_in_neither_stays_an_error() {
+        // arXiv 2101.00027: `bibliotik` is in the-pile.bbl and not in the
+        // .bib. LaTeX prints it; the check refused the build (#223).
+        let main = "\\documentclass{article}\n\\begin{document}\n@cite(present) @cite(onlybbl) @cite(nowhere)\n\\bibliography{refs}\n\\end{document}\n";
+        let bib = "@article{present, title={A}, author={B}, year={2020}}\n";
+        let bbl = "\\begin{thebibliography}{1}\n\\bibitem{present} B.\n\\bibitem[{Presser(2020)}]{onlybbl} P.\n\\end{thebibliography}\n";
+        let with = codes(&[("main.xtex", main), ("refs.bib", bib), ("main.bbl", bbl)]);
+        assert_eq!(with, ["XT2003 onlybbl", "XT1005 nowhere"], "{with:?}");
+
+        // Without the .bbl there is no evidence the key prints.
+        let without = codes(&[("main.xtex", main), ("refs.bib", bib)]);
+        assert_eq!(without, ["XT1005 onlybbl", "XT1005 nowhere"], "{without:?}");
     }
 
     #[test]
