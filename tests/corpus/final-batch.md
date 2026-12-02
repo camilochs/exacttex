@@ -28,8 +28,10 @@ The amendment to the registration that records it has SHA-256
 
 ## The week
 
-The harvester takes papers submitted in one week of each year from 2014 to 2026, in six fields. The
-earlier batches used the weeks starting 03-04, 06-15, 09-10 and 11-05.
+The harvester asks arXiv for the records dated in one week of each of eleven years between 2014 and
+2026, in six fields (four weeks for the three smallest fields). The date is the one arXiv's record
+carries, which a later revision of a paper moves. The earlier batches used the weeks starting 03-04,
+06-15, 09-10 and 11-05.
 
 The candidates are the 52 weeks that start on 1 January plus a multiple of seven days, minus every week
 whose start lies within 28 days of a week already used. 28 days is the harvester's widest window, so
@@ -70,7 +72,9 @@ experiment, fixed before the draw. Its SHA-256 is
 ## Corrections
 
 2026-12-02, issue #259. This file first said that the compiler had never read any of the three batches.
-The first is the set it was developed on. Nothing else in the file changed with this correction.
+The first is the set it was developed on. It also said the harvester takes papers "submitted in one week
+of each year"; the harvester reads the date of arXiv's record, in eleven of those years. The rule, the
+candidates, the commit and the draw are as they were.
 
 ## The script
 
