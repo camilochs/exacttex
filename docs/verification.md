@@ -126,7 +126,7 @@ for a verdict older than the window, `XT1016` for a claim edited since it was ve
 `partial` whose difference is high severity, which today means the author list. Everything else —
 reachability, expiry, drift, a medium difference in year or pages, a mismatch on an entry no `@cite`
 demands — is advisory, and no advisory changes the exit code. `xtex build` never reads the record:
-the failure, when there is one, belongs to `xtex check`. [`checking.md`](checking.md) §3 carries the rows. The WebAssembly surface exposes the same two calls
+the failure, when there is one, belongs to `xtex check --verified`. [`checking.md`](checking.md) §3 carries the rows. The WebAssembly surface exposes the same two calls
 (`xtex_claims`, `xtex_check_with_record`), so an editor in a browser replays the same record with the
 same answers; the parity suite holds it to that.
 

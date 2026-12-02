@@ -180,8 +180,9 @@ The same is true of a `mismatch` on an entry no `@cite` demands.
 
 This is the gradual policy applied to the world outside the document, and it is deliberate: a `.tex` file
 renamed to `.xtex` can never fail because of the network, and the hard error is reserved for the case
-verification exists to catch — an entry that names a work the source does not have. It is also `xtex check`
-that fails, never `xtex build`: the build does not read the record, so the PDF is produced either way.
+verification exists to catch — an entry that names a work the source does not have. It is also
+`xtex check --verified` that fails, never `xtex build`: the build runs the check without the record, so no
+finding of the record stops the PDF.
 
 ### Exit codes
 
@@ -190,6 +191,23 @@ that fails, never `xtex build`: the build does not read the record, so the PDF i
 | `0` | No hard errors. Advisories may have been printed. |
 | `1` | At least one hard error from the table above. |
 | `2` | Fatal: I/O failure, invalid annotation encoding, resource limit, broken internal invariant. |
+
+`xtex build` and `xtex compile` run this check before they write, without `--verified`, and exit with the
+same codes. On `1` or `2` no file is written:
+
+```
+$ xtex build paper.xtex
+error[XT1003]: identifier `sec:nowhere` is not declared
+  --> paper.xtex:3:18
+  entity: section
+  name: sec:nowhere
+  span: offset 58, length 11
+  blame: xtex-construct
+error: paper.xtex does not pass the check (1 error above); nothing was written
+```
+
+A name the author wants built as it stands goes back to LaTeX: `\ref{sec:nowhere}` is not checked, and the
+file is emitted byte for byte.
 
 Exit `2` is never reachable from unknown LaTeX. Unknown LaTeX downgrades confidence and is preserved; see
 [`grammar.md`](grammar.md) §8.
