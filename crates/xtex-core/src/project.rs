@@ -208,8 +208,8 @@ fn check_project_inner(
     // missing. Merged across the root, like every other declaration.
     let inventory = root_inventory(labels, labels_unavailable);
     let mut diagnostics = check_with_labels(&table, &bibliography, &inventory);
-    soften_keys_the_bbl_defines(&mut diagnostics, root, |name| loader.read_aux(root, name));
-    soften_names_another_command_carries(&mut diagnostics, &sources, &documents);
+    let read = (&sources, &documents[..], &declared, &bibliography);
+    soften(&mut diagnostics, loader, root, read);
     diagnostics.extend(bibliography_advisory(&table, &bibliography));
     diagnostics.extend(check_documents(
         &sources,
@@ -246,6 +246,24 @@ fn check_project_inner(
         root_id,
         ids,
     })
+}
+
+/// The reports the check softens because it cannot judge them: each rule
+/// turns an error into an advisory that says what the check could not read.
+fn soften(
+    diagnostics: &mut [Diagnostic],
+    loader: &impl SourceLoader,
+    root: &str,
+    (sources, documents, declared, bibliography): (
+        &Sources,
+        &[crate::document::Document],
+        &Declared,
+        &Bibliography,
+    ),
+) {
+    soften_keys_the_bbl_defines(diagnostics, root, |name| loader.read_aux(root, name));
+    soften_names_another_command_carries(diagnostics, sources, documents);
+    soften_keys_bibtex_matches(diagnostics, declared, bibliography);
 }
 
 /// Turns XT1005 into advisory XT2003 for a key the `.bbl` beside the root
@@ -286,6 +304,47 @@ fn soften_keys_the_bbl_defines(
             "citation key `{key}` is in no `.bib` this document declares, and `{name}` defines it: the citation prints until BibTeX runs again"
         );
         diagnostic.code = "XT2003";
+        diagnostic.severity = Severity::Advisory;
+    }
+}
+
+/// Turns XT1005 into advisory XT2005 for a key that equals a declared one
+/// except for letter case, in a document whose processor is BibTeX.
+///
+/// BibTeX matches keys without regard to case, so the citation resolves and
+/// the build is not to be refused; Biber compares exactly, so with
+/// `\\addbibresource` the report stays the error it was. Round 3 of the
+/// corpus campaign: the one compiler false positive in two hundred
+/// never-seen papers (arXiv 2410.14383, #245).
+fn soften_keys_bibtex_matches(
+    diagnostics: &mut [Diagnostic],
+    declared: &Declared,
+    bibliography: &Bibliography,
+) {
+    let Bibliography::Complete(keys) = bibliography else {
+        return;
+    };
+    if declared.biblatex {
+        return;
+    }
+    for diagnostic in diagnostics.iter_mut().filter(|d| d.code == "XT1005") {
+        let Some(cited) = diagnostic.name.as_deref() else {
+            continue;
+        };
+        // Only a key of a `.bib` database: BibTeX writes the entry under the
+        // spelling that was cited. An entry written by hand in the document
+        // (`\\bibitem{lounesto}`) is matched by LaTeX itself, exactly, and
+        // `\\cite{Lounesto}` prints "[?]" (arXiv 2201.02246, a real defect).
+        let Some(defined) = keys
+            .iter()
+            .find(|key| key.eq_ignore_ascii_case(cited) && !declared.inline_keys.contains(*key))
+        else {
+            continue;
+        };
+        diagnostic.message = format!(
+            "citation key `{cited}` is defined as `{defined}`: BibTeX matches the two, and Biber would not"
+        );
+        diagnostic.code = "XT2005";
         diagnostic.severity = Severity::Advisory;
     }
 }
@@ -671,6 +730,7 @@ fn merge_declared(target: &mut Declared, found: Declared) {
     target.inline_keys.extend(found.inline_keys);
     target.computed = target.computed.or(found.computed);
     target.embedded.extend(found.embedded);
+    target.biblatex |= found.biblatex;
 }
 
 pub(crate) fn bibliography_advisory(
@@ -907,6 +967,25 @@ mod appendix_tests {
         assert_eq!(
             codes(&[("main.xtex", own.as_str())]),
             ["XT1020 suptab1", "XT1020 tab:t"]
+        );
+    }
+
+    #[test]
+    fn a_key_that_differs_in_case_is_an_advisory_under_bibtex_and_an_error_under_biblatex() {
+        // arXiv 2410.14383 (#245). BibTeX prints the citation; Biber does not.
+        let bib = "@article{keyMultirobot2023, title={A}, author={B}, year={2023}}\n";
+        let bibtex = "\\documentclass{article}\n\\begin{document}\n@cite(keyMultiRobot2023) @cite(nowhere)\n\\bibliography{refs}\n\\end{document}\n";
+        assert_eq!(
+            codes(&[("main.xtex", bibtex), ("refs.bib", bib)]),
+            ["XT2005 keyMultiRobot2023", "XT1005 nowhere"]
+        );
+        // Entries written in the document are matched by LaTeX, exactly.
+        let by_hand = "\\documentclass{article}\n\\begin{document}\n@cite(Lounesto)\n\\begin{thebibliography}{1}\n\\bibitem{lounesto} P.\n\\end{thebibliography}\n\\end{document}\n";
+        assert_eq!(codes(&[("main.xtex", by_hand)]), ["XT1005 Lounesto"]);
+        let biblatex = "\\documentclass{article}\n\\addbibresource{refs.bib}\n\\begin{document}\n@cite(keyMultiRobot2023)\n\\end{document}\n";
+        assert_eq!(
+            codes(&[("main.xtex", biblatex), ("refs.bib", bib)]),
+            ["XT1005 keyMultiRobot2023"]
         );
     }
 

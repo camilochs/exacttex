@@ -146,6 +146,10 @@ pub struct Declared {
     pub computed: Option<Span>,
     /// Files the document writes with `filecontents`, by name.
     pub embedded: BTreeMap<String, Embedded>,
+    /// Whether an `\\addbibresource` was met: the document is a `biblatex`
+    /// one, whose default processor, Biber, compares keys exactly. Without
+    /// it the processor is BibTeX, which ignores letter case in keys.
+    pub biblatex: bool,
 }
 
 /// Where a declared resource's bytes come from.
@@ -210,6 +214,7 @@ pub fn declared_in(sources: &Sources, id: SourceId) -> Declared {
         let base = span.start();
 
         collect_resources(region, base, b"\\bibliography{", &mut found, true);
+        found.biblatex |= find(region, 0, b"\\addbibresource").is_some();
         collect_resources(region, base, b"\\addbibresource{", &mut found, false);
         collect_bibitems(region, &mut found);
         collect_harvarditems(region, &mut found);

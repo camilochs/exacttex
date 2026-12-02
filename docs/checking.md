@@ -216,6 +216,7 @@ The class of things that are advisory and not errors:
 | `XT2002` | An `@word(…)` in prose that no construct claims and that reads like a command — `@eqref(eq:x)`, `@citeyear(k)`. The bytes are transported, so they reach the PDF as literal text with exit 0; the advisory names the reference or citation commands that are checked. Also a construct written inside a command's data argument — `\subfloat[@id(tab:x)…]` — where grammar §8 reads none: the advisory names the command, and an `@id` there declares nothing, so every reference to it is `XT1003` | by default |
 | `XT2003` | A `@cite` key that no declared `.bib` holds and the `.bbl` beside the root defines. LaTeX reads the `.bbl`, so the citation prints; the `.bib` no longer regenerates it, and the next BibTeX run drops it. The advisory names the file. A key in neither is `XT1005` | by default |
 | `XT2004` | A `@ref` whose identifier no `@id` and no `\label` declares, while the document hands that identifier to another command as its braced argument: `\Label{S2}` where the author aliased `\label`, algorithm2e's `\nllabel{line}`, a preamble macro. That command may declare the label, and the check cannot tell. The advisory names the command and where it is. An identifier found nowhere else is `XT1003` | by default |
+| `XT2005` | A `@cite` key that equals a key of a `.bib` database except for letter case, in a document that declares it with `\bibliography{…}` and has no `\addbibresource`. BibTeX matches keys without regard to case, so the citation prints; Biber would not match them. The advisory names both spellings. With `\addbibresource` the report is `XT1005` | by default |
 | `XT1015` | Under `--verified`: the record itself cannot be read, so nothing in it is replayed | by default |
 | `XT1016` | Under `--verified`: the claim was edited after it was verified, so the recorded verdict no longer speaks for it | by default |
 | `XT1017` | Under `--verified`: the verdict is older than the window, or carries a date that cannot be read | by default |
@@ -323,6 +324,11 @@ without saying the check never ran would answer a question the compiler did not 
 the file and the reason, never a key, and the exit code stays `0` — `\bibliography{refs}` is plain LaTeX, and
 §3 admits no hard error from it. A document with no `@cite` stays silent whatever state its bibliography is
 in, which is the §11 invariant.
+
+Keys are compared exactly, as Biber compares them. BibTeX ignores letter case in keys, so in a document
+with no `\addbibresource` a key that differs only in case from a key of a `.bib` database resolves, and the
+report is advisory `XT2005`, not an error. An entry written by hand in the document (`\bibitem{key}`) is matched
+by LaTeX itself, exactly, and a citation that differs from it in case stays `XT1005`.
 
 A `.bbl` is never part of the key set: it is what BibTeX wrote on its last run, and a key in it says the
 citation prints today and nothing about the `.bib`. It decides one thing only. When a key is missing from a
