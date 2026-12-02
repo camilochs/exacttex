@@ -100,11 +100,15 @@ The map is replaceable because real documents add spellings the documentation do
 corpus uses six of them (`appendix`, `ssec`, `subsubsec`, `cap`, `algo`, `def`) across 55 labels, and a
 fixed map would have called every one a type error.
 
-Two ways the demand is absent, and both are silence rather than error:
+Three ways the demand is absent, and all are silence rather than error:
 
 - **An unmapped prefix demands nothing.** `def:sixtuple` is not in the map, so the reference is `?O`. Adding a
   prefix is how a class opts into checking; never adding one is a valid permanent state.
 - **No prefix demands nothing.** The 30 unprefixed labels keep working.
+- **A compound prefix of two classes demands nothing.** `app:tab:answers` is a table in the appendix: when the
+  first two segments are both mapped prefixes and name different classes, the name says where the object is and
+  what it is, and the first segment alone is not a demand. `sec:intro:first` still demands a section, because
+  `intro` is not a prefix.
 
 Full record, including the two rejected alternatives:
 [`decisions/0003`](decisions/0003-the-prefix-is-the-demand.md).
