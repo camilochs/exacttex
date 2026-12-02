@@ -209,6 +209,7 @@ fn check_project_inner(
     let inventory = root_inventory(labels, labels_unavailable);
     let mut diagnostics = check_with_labels(&table, &bibliography, &inventory);
     soften_keys_the_bbl_defines(&mut diagnostics, root, |name| loader.read_aux(root, name));
+    soften_names_another_command_carries(&mut diagnostics, &sources, &documents);
     diagnostics.extend(bibliography_advisory(&table, &bibliography));
     diagnostics.extend(check_documents(
         &sources,
@@ -287,6 +288,121 @@ fn soften_keys_the_bbl_defines(
         diagnostic.code = "XT2003";
         diagnostic.severity = Severity::Advisory;
     }
+}
+
+/// Turns XT1003 into advisory XT2004 for a name the document hands to
+/// another command as its braced argument.
+///
+/// A label can be declared by a command other than `\\label`: an author's
+/// alias (`\\def\\Label{\\label}`, then `\\Label{S2}`), algorithm2e's
+/// `\\nllabel{line}`, a preamble macro. The inventory reads `\\label` only, and
+/// an inventory that may be incomplete calls no name absent: a name that is
+/// the argument of some command that is neither a reference nor a citation
+/// is evidence that it may be incomplete for that name. Round 2 of the
+/// corpus campaign: about 270 false XT1003 in six of two hundred never-seen
+/// papers (decided by the maintainer, #235). A name found nowhere else stays
+/// the error it was.
+fn soften_names_another_command_carries(
+    diagnostics: &mut [Diagnostic],
+    sources: &Sources,
+    documents: &[crate::document::Document],
+) {
+    for diagnostic in diagnostics.iter_mut().filter(|d| d.code == "XT1003") {
+        let Some(name) = diagnostic.name.clone() else {
+            continue;
+        };
+        let carrier = documents.iter().find_map(|document| {
+            let id = document.source();
+            let bytes = sources.get(id)?.bytes();
+            crate::scanner::readable_content(bytes)
+                .into_iter()
+                .find_map(|span| carrier_in(bytes, span.start(), span.end(), name.as_bytes()))
+                .map(|(command, at)| (id, command, at))
+        });
+        let Some((source, command, at)) = carrier else {
+            continue;
+        };
+        diagnostic.message = format!(
+            "identifier `{name}` is declared by no `\\label`; `{command}{{{name}}}` may declare it, and the check cannot tell"
+        );
+        diagnostic.related = vec![crate::check::Related {
+            source,
+            span: at,
+            message: format!("`{name}` is an argument of `{command}` here"),
+        }];
+        diagnostic.code = "XT2004";
+        diagnostic.severity = Severity::Advisory;
+    }
+}
+
+/// The command that takes `{name}` as an argument in `bytes[start..end]`,
+/// with the span of that argument, unless it is a reference or citation
+/// command: `\\ref{x}` and `\\cite{x}` use a name and declare nothing.
+fn carrier_in(
+    bytes: &[u8],
+    start: usize,
+    end: usize,
+    name: &[u8],
+) -> Option<(String, crate::source::Span)> {
+    let region = &bytes[start..end];
+    let mut from = 0usize;
+    while let Some(hit) = region[from..]
+        .windows(name.len() + 2)
+        .position(|w| w[0] == b'{' && w[w.len() - 1] == b'}' && &w[1..w.len() - 1] == name)
+        .map(|at| from + at)
+    {
+        from = hit + 1;
+        let Some(command) = command_before(region, hit) else {
+            continue;
+        };
+        let lower = command.to_ascii_lowercase();
+        if lower.ends_with(b"ref") || lower.windows(4).any(|w| w == b"cite") {
+            continue;
+        }
+        return Some((
+            format!("\\{}", String::from_utf8_lossy(command)),
+            crate::source::Span::new(
+                u32::try_from(start + hit).unwrap_or(u32::MAX),
+                u32::try_from(start + hit + name.len() + 2).unwrap_or(u32::MAX),
+            ),
+        ));
+    }
+    None
+}
+
+/// The control word whose argument list holds the group opening at `open`:
+/// walks back over the earlier `{…}` and `[…]` arguments of the same call.
+fn command_before(region: &[u8], open: usize) -> Option<&[u8]> {
+    let mut at = open;
+    for _ in 0..8 {
+        while at > 0 && matches!(region[at - 1], b' ' | b'\t') {
+            at -= 1;
+        }
+        let (close, opener) = match region.get(at.checked_sub(1)?)? {
+            b'}' => (b'}', b'{'),
+            b']' => (b']', b'['),
+            _ => break,
+        };
+        let mut depth = 0usize;
+        let mut cursor = at;
+        loop {
+            cursor = cursor.checked_sub(1)?;
+            if region[cursor] == close {
+                depth += 1;
+            } else if region[cursor] == opener {
+                depth -= 1;
+                if depth == 0 {
+                    break;
+                }
+            }
+        }
+        at = cursor;
+    }
+    let word_end = at;
+    while at > 0 && region[at - 1].is_ascii_alphabetic() {
+        at -= 1;
+    }
+    (at < word_end && at > 0 && region[at - 1] == b'\\').then(|| &region[at..word_end])
 }
 
 fn root_coverage(sources: &Sources, documents: &[crate::document::Document]) -> f64 {
@@ -696,6 +812,18 @@ mod appendix_tests {
         // A different name, or the same name only as a plain label, is no collision.
         let apart = "\\documentclass{article}\n\\begin{document}\n\\section{A}@id(sec:a)\n\\section{B}\\label{sec:b}\n\\section{C}\\label{sec:c}\n\\section{D}\\label{sec:c}\nSee @ref(sec:a), @ref(sec:b) and @ref(sec:c).\n\\end{document}\n";
         assert_eq!(codes(&[("main.xtex", apart)]), [] as [String; 0]);
+    }
+
+    #[test]
+    fn a_name_another_command_carries_is_an_advisory_and_one_found_nowhere_stays_an_error() {
+        // Round 2: `\\Label` as an alias of `\\label` (arXiv 2302.06905),
+        // algorithm2e's `\\nllabel` (arXiv 1710.05368), and a macro that takes
+        // the name second (#235). `ghost` is only ever referred to and cited.
+        let main = "\\documentclass{article}\n\\def\\Label{\\label}\n\\begin{document}\n\\section{Setting}\\Label{S2}\n\\begin{enumerate}\\item x \\nllabel{l1} \\item[\\tagged{H}{h1}] y\\end{enumerate}\nSee @ref(S2), @ref(l1), @ref(h1), @ref(ghost), \\ref{ghost}, \\cite{ghost}.\n\\end{document}\n";
+        assert_eq!(
+            codes(&[("main.xtex", main)]),
+            ["XT2004 S2", "XT2004 l1", "XT2004 h1", "XT1003 ghost"]
+        );
     }
 
     #[test]
