@@ -183,7 +183,57 @@ pub(crate) fn text_argument_interior(bytes: &[u8], at: usize) -> Option<(usize, 
     (interior.0 < interior.1).then_some(interior)
 }
 
+/// The extent of a TeX definition primitive starting at `at`:
+/// `\\def<control sequence><parameter text>{<body>}`.
+///
+/// The parameter text is everything up to the body's brace and is never
+/// document text, whatever it spells. Read as prose,
+/// `\\def\\pgfoo@id(#1){…}` in PGF's own code was an `@id(` entry token: a
+/// valid file was refused and no longer transported byte for byte (arXiv
+/// 1606.05916, the first file of 836 to fail in round 2, #233). `None` when
+/// the bytes are not that shape, and the ordinary rules apply.
+fn definition_extent(bytes: &[u8], at: usize) -> Option<Extent> {
+    let mut cursor = at + 1;
+    while bytes.get(cursor).is_some_and(u8::is_ascii_alphabetic) {
+        cursor += 1;
+    }
+    if !matches!(&bytes[at + 1..cursor], b"def" | b"edef" | b"gdef" | b"xdef") {
+        return None;
+    }
+    let next = skip_ascii_whitespace(bytes, cursor);
+    if bytes.get(next) != Some(&b'\\') {
+        return None;
+    }
+    let mut end = next + 1;
+    if bytes.get(end).is_some_and(u8::is_ascii_alphabetic) {
+        while bytes.get(end).is_some_and(u8::is_ascii_alphabetic) {
+            end += 1;
+        }
+    } else {
+        end = (end + 1).min(bytes.len());
+    }
+    // A parameter text holds no brace and no paragraph break; a `}` or a
+    // blank line first means this is not that shape.
+    let open = end
+        + bytes[end..].iter().enumerate().position(|(i, byte)| {
+            matches!(byte, b'{' | b'}')
+                || (*byte == b'\n' && bytes.get(end + i + 1) == Some(&b'\n'))
+        })?;
+    if bytes[open] != b'{' {
+        return None;
+    }
+    Some(match balanced_end(bytes, open) {
+        Some(close) => Extent::Through(close),
+        None => Extent::Unbounded,
+    })
+}
+
 pub(crate) fn command_extent(bytes: &[u8], at: usize) -> Extent {
+    definition_extent(bytes, at).unwrap_or_else(|| signature_extent(bytes, at))
+}
+
+/// The extent of every command that is not a definition primitive.
+fn signature_extent(bytes: &[u8], at: usize) -> Extent {
     let name_start = at + 1;
     let mut name_end = name_start;
     while matches!(bytes.get(name_end), Some(b) if b.is_ascii_alphabetic()) {

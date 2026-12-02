@@ -933,6 +933,7 @@ entry token are ordinary bytes.
 | Internal-macro region | `\makeatletter` | `\makeatother` |
 | Raw escape | complete `latex` entry through its opening `{` | matching `}` |
 | Command argument | an argument start selected by a known signature — except a text-bearing argument, whose interior is prose (see below) | that argument's specified boundary |
+| Definition primitive | `\def`, `\edef`, `\gdef` or `\xdef` followed by a control sequence | the `}` closing the body: the parameter text between the control sequence and the body's `{` is excluded with it |
 | After the document | the end of an `\end{document}` read as a command | end of file |
 | Quarantine | a hazard listed below | end of file |
 

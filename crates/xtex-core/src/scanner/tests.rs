@@ -388,6 +388,16 @@ fn nothing_after_end_document_is_a_construct() {
 }
 
 #[test]
+fn the_parameter_text_of_a_def_is_not_prose() {
+    // PGF's own code, shipped inside arXiv 1606.05916 (#233). The body is a
+    // definition too; the construct after it is prose again.
+    let input = b"\\def\\pgfoo@id(#1){\\edef#1{@ref(b)}}\n\\gdef\\a@ref(#1)#2{x}\n@ref(c)";
+    assert_eq!(constructs(input), [EntryToken::Ref]);
+    // Not that shape: no body before the paragraph ends, so nothing is claimed.
+    assert_eq!(constructs(b"\\def\\x\n\n@ref(d)"), [EntryToken::Ref]);
+}
+
+#[test]
 fn verbatim_environments_hide_constructs() {
     for name in [
         "verbatim",
