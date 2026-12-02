@@ -396,8 +396,8 @@ one inside a comment or a listing opens nothing. Fixture `checking/10`.
 **The floats packages add are floats.** The same body rule reads `sidewaysfigure` and `sidewaystable`
 (`rotating`, starred or not) and `wrapfigure` and `wraptable` (`wrapfig`) as `Figure` and `Table`, and
 `longtable` (starred or not) as `Table`; nesting is as above, the enclosing float wins. **A caption written
-by hand declares.** `@id` attached to `\captionof{figure}{…}` declares `Figure` and to `\captionof{table}{…}`
-declares `Table` — the attachment is the sectioning rule's, read on the second argument, with the class
+by hand declares.** `@id` attached to `\captionof{figure}{…}` declares `Figure`, to `\captionof{table}{…}`
+`Table` and to `\captionof{algorithm}{…}` `Algorithm` — the attachment is the sectioning rule's, read on the second argument, with the class
 taken from the first — so a figure set in a `minipage` or `center` with no float around it is classed, and
 a `\captionof` inside a float keeps its own kind. Fixture `checking/11`.
 

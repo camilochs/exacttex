@@ -788,6 +788,9 @@ fn header_class(bytes: &[u8], at: usize, in_appendix: bool) -> Option<EntityClas
     for (kind, class) in [
         ("figure", EntityClass::Figure),
         ("table", EntityClass::Table),
+        // An algorithm set in a `minipage` inside a `figure` float and
+        // captioned by hand is numbered as an algorithm (arXiv 1806.03529).
+        ("algorithm", EntityClass::Algorithm),
     ] {
         if last_command_with_balanced_argument(before, format!("\\captionof{{{kind}}}").as_bytes())
         {
@@ -1427,6 +1430,12 @@ mod tests {
             (
                 "\\begin{figure}\n\\captionof{table}{A}@id(x)\n\\end{figure}",
                 EntityClass::Table,
+            ),
+            // An algorithm in a `minipage` inside a figure float, captioned by
+            // hand: arXiv 1806.03529, round 2 of the corpus campaign (#241).
+            (
+                "\\begin{figure}\n{\\begin{minipage}{0.4\\textwidth}\n\\captionof{algorithm}{\\textbf{A}}\n@id(x)\n\\end{minipage}}\n\\end{figure}",
+                EntityClass::Algorithm,
             ),
             // The header slot of a package float.
             (
