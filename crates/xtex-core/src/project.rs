@@ -500,18 +500,53 @@ fn soften_names_another_command_carries(
     sources: &Sources,
     documents: &[crate::document::Document],
 ) {
+    if !diagnostics.iter().any(|d| d.code == "XT1003") {
+        return;
+    }
+    // Read once, whatever the number of reports: a paper of the corpus
+    // campaign raised a hundred of them over thirty files.
+    let read: Vec<(SourceId, &[u8])> = documents
+        .iter()
+        .filter_map(|document| {
+            let id = document.source();
+            Some((id, sources.get(id)?.bytes()))
+        })
+        .collect();
+    let live: Vec<_> = read
+        .iter()
+        .map(|(_, bytes)| crate::labels::live_content(sources, bytes))
+        .collect();
+    let searchable: Vec<_> = read
+        .iter()
+        .map(|(_, bytes)| where_a_name_may_be_written(sources, bytes))
+        .collect();
     for diagnostic in diagnostics.iter_mut().filter(|d| d.code == "XT1003") {
         let Some(name) = diagnostic.name.clone() else {
             continue;
         };
-        let carrier = documents.iter().find_map(|document| {
-            let id = document.source();
-            let bytes = sources.get(id)?.bytes();
-            crate::labels::live_content(sources, bytes)
-                .into_iter()
+        let carrier = read.iter().zip(&live).find_map(|((id, bytes), spans)| {
+            spans
+                .iter()
                 .find_map(|span| carrier_in(bytes, span.start(), span.end(), name.as_bytes()))
-                .map(|(command, at)| (id, command, at))
+                .map(|(command, at)| (*id, command, at))
         });
+        let written = || {
+            read.iter()
+                .zip(&searchable)
+                .find_map(|((id, bytes), spans)| {
+                    spans.iter().find_map(|span| {
+                        let at = span.start()
+                            + mention_in(&bytes[span.start()..span.end()], name.as_bytes())?;
+                        Some((
+                            *id,
+                            crate::source::Span::new(
+                                u32::try_from(at).unwrap_or(u32::MAX),
+                                u32::try_from(at + name.len()).unwrap_or(u32::MAX),
+                            ),
+                        ))
+                    })
+                })
+        };
         // A listing can escape to LaTeX inside its body (`escapechar`,
         // `escapeinside`), and authors label lines of code that way:
         // `x = 1 @\\label{line:a}@`. Whether that `\\label` runs depends on
@@ -541,7 +576,7 @@ fn soften_names_another_command_carries(
                 ),
                 format!("`\\label{{{name}}}` in a listing body here"),
             )
-        } else if let Some((source, at)) = written_elsewhere(sources, documents, name.as_bytes()) {
+        } else if let Some((source, at)) = written() {
             (
                 source,
                 at,
@@ -564,62 +599,37 @@ fn soften_names_another_command_carries(
     }
 }
 
-/// Where `name` is written in the sources apart from the references to it.
+/// The spans of `bytes` where a name written is evidence that something
+/// declares it: text, the arguments of commands and mathematics.
 ///
-/// A name written somewhere else is declared there by something the check
-/// does not read: an alias of `\label`, an option such as `label={x}` or
-/// `legend to name=x`, the argument of a class's own float macro. Five
-/// batches of two hundred papers: of 426 undeclared-name reports that two
-/// readers called no defect, 425 had the name written elsewhere; of the 7
-/// they called defects, none had (#265). The search covers text, the
-/// arguments of commands and mathematics. It leaves out comments and other
-/// regions LaTeX does not typeset, the calls of macros that discard their
-/// arguments, and the arguments of reference and citation commands.
-fn written_elsewhere(
-    sources: &Sources,
-    documents: &[crate::document::Document],
-    name: &[u8],
-) -> Option<(SourceId, crate::source::Span)> {
+/// A name written somewhere else than its references is declared there by
+/// something the check does not read: an alias of `\label`, an option such
+/// as `label={x}` or `legend to name=x`, the argument of a class's own float
+/// macro. Five batches of two hundred papers: of 426 undeclared-name reports
+/// that two readers called no defect, 425 had the name written elsewhere; of
+/// the 7 they called defects, none had (#265). Left out: comments and the
+/// other regions LaTeX does not typeset, and [`crate::labels::dead_regions`].
+fn where_a_name_may_be_written(sources: &Sources, bytes: &[u8]) -> Vec<crate::source::Span> {
     use crate::scanner::Piece;
-    documents.iter().find_map(|document| {
-        let id = document.source();
-        let bytes = sources.get(id)?.bytes();
-        let discarding: Vec<Vec<u8>> = sources
-            .iter()
-            .flat_map(|source| crate::scanner::discarding_macros(source.bytes()))
-            .collect();
-        let discarded = crate::scanner::calls_of(bytes, &discarding);
-        crate::scanner::scan(bytes).into_iter().find_map(|piece| {
-            let span = match piece {
-                Piece::Text(span) | Piece::Arguments(span) => span,
-                Piece::Excluded(span)
-                    if matches!(bytes.get(span.start()), Some(b'$'))
-                        || crate::scanner::is_display_math_region(
-                            &bytes[span.start()..span.end()],
-                        ) =>
-                {
-                    span
-                }
-                _ => return None,
-            };
-            if discarded
-                .iter()
-                .any(|call| call.start() <= span.start() && span.end() <= call.end())
+    let dead = crate::labels::dead_regions(sources, bytes);
+    crate::scanner::scan(bytes)
+        .into_iter()
+        .filter_map(|piece| match piece {
+            Piece::Text(span) | Piece::Arguments(span) => Some(span),
+            Piece::Excluded(span)
+                if matches!(bytes.get(span.start()), Some(b'$'))
+                    || crate::scanner::is_display_math_region(&bytes[span.start()..span.end()]) =>
             {
-                return None;
+                Some(span)
             }
-            let region = &bytes[span.start()..span.end()];
-            mention_in(region, name).map(|at| {
-                (
-                    id,
-                    crate::source::Span::new(
-                        u32::try_from(span.start() + at).unwrap_or(u32::MAX),
-                        u32::try_from(span.start() + at + name.len()).unwrap_or(u32::MAX),
-                    ),
-                )
-            })
+            _ => None,
         })
-    })
+        .filter(|span| {
+            !dead
+                .iter()
+                .any(|gone| gone.start() <= span.start() && span.end() <= gone.end())
+        })
+        .collect()
 }
 
 /// The first place `name` stands in `region` as a whole name and not as the
@@ -1543,6 +1553,40 @@ mod appendix_tests {
                 "\\begin{{figure}}\\begin{{{inner}}}\\caption{{F}}@id(f)\\end{{{inner}}}\\end{{figure}}\nTable~@ref(f)"
             );
             assert_eq!(check(&nested), ["XT1020 f"], "{inner}");
+        }
+    }
+
+    #[test]
+    fn an_environment_the_document_switches_off_declares_and_demands_nothing() {
+        // arXiv 2104.13795 (#269): the long version's citation and label sit
+        // in an environment `\excludeversion` switches off.
+        let doc = |preamble: &str, body: &str| {
+            [
+                "\\documentclass{article}\n",
+                preamble,
+                "\n\\begin{document}\n",
+                body,
+                "\n\\bibliography{refs}\n\\end{document}\n",
+            ]
+            .concat()
+        };
+        let check = |preamble: &str, body: &str| {
+            codes(&[
+                ("main.xtex", &doc(preamble, body)),
+                ("refs.bib", "@article{kept, title={T}}\n"),
+            ])
+        };
+        let none: [String; 0] = [];
+        let long = "\\begin{LONG}\nSee @cite(gone) and \\section{Proofs}@id(sec:proofs)\n\\end{LONG}\n@cite(kept)";
+        for switch in ["\\excludeversion{LONG}", "\\excludecomment{LONG}"] {
+            assert_eq!(check(switch, long), none, "{switch}");
+            // What the switched-off body declares is declared nowhere.
+            let found = check(switch, &[long, " Section~@ref(sec:proofs)"].concat());
+            assert_eq!(found, ["XT1003 sec:proofs"], "{switch}");
+        }
+        // Not switched off, or switched on as well: read as content.
+        for switch in ["", "\\excludeversion{LONG}\\includeversion{LONG}"] {
+            assert_eq!(check(switch, long), ["XT1005 gone"], "{switch}");
         }
     }
 

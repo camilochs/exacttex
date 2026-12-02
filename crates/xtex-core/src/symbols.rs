@@ -791,12 +791,15 @@ const FLOAT_ENVIRONMENTS: &[(&str, EntityClass)] = &[
     ("longtable*", EntityClass::Table),
 ];
 
-/// What the final view of `document` does not carry.
+/// What the final view of `document` does not carry: the withdrawn half of a
+/// revision, and the body of an environment the sources switch off (#269).
 fn withdrawn_in(sources: &Sources, document: &Document) -> Vec<Span> {
     sources
         .get(document.source())
         .map_or_else(Vec::new, |source| {
-            crate::scanner::withdrawn_content(source.bytes())
+            let mut gone = crate::scanner::withdrawn_content(source.bytes());
+            gone.extend(crate::labels::switched_off(sources, source.bytes()));
+            gone
         })
 }
 

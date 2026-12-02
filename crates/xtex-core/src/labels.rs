@@ -71,9 +71,64 @@ impl Inventory {
     }
 }
 
-/// The content of `bytes` a reader of labels may search: what
-/// [`crate::scanner::readable_content`] gives, less the calls of macros the
-/// document defines to throw their arguments away.
+/// The environment names `bytes` hands to one of `commands`:
+/// `\excludeversion{SHORT}` gives `SHORT`. Only a declaration the scanner
+/// reads as a command counts, so one in a comment or a macro body names
+/// nothing.
+fn environments_named_by(bytes: &[u8], commands: &[&str]) -> Vec<Vec<u8>> {
+    crate::scanner::scan(bytes)
+        .into_iter()
+        .filter_map(|piece| {
+            let crate::scanner::Piece::Arguments(span) = piece else {
+                return None;
+            };
+            let region = bytes[span.start()..span.end()].strip_prefix(b"\\")?;
+            let rest = commands
+                .iter()
+                .find_map(|command| region.strip_prefix(command.as_bytes()))?
+                .strip_prefix(b"{")?;
+            let close = rest.iter().position(|byte| *byte == b'}')?;
+            Some(rest[..close].trim_ascii().to_vec())
+        })
+        .collect()
+}
+
+/// The bodies in `bytes` of the environments the sources switch off.
+///
+/// `\excludeversion{SHORT}` of the `version` package and
+/// `\excludecomment{SHORT}` of `comment` make LaTeX skip everything between
+/// `\begin{SHORT}` and `\end{SHORT}`. Read as content, a citation there was
+/// demanded of a bibliography that rightly lacks its key (confirmation batch
+/// of the corpus campaign: arXiv 2104.13795, #269). A name the sources also
+/// switch on, with `\includeversion` or `\includecomment`, is left alone:
+/// which of the two wins depends on the order TeX meets them in, and the
+/// check does not follow it.
+#[must_use]
+pub fn switched_off(sources: &Sources, bytes: &[u8]) -> Vec<Span> {
+    let named = |commands: &[&str]| -> Vec<Vec<u8>> {
+        sources
+            .iter()
+            .flat_map(|source| environments_named_by(source.bytes(), commands))
+            .collect()
+    };
+    let off = named(&["excludeversion", "excludecomment"]);
+    if off.is_empty() {
+        return Vec::new();
+    }
+    let on = named(&["includeversion", "includecomment"]);
+    crate::scanner::closed_environments(bytes)
+        .into_iter()
+        .filter(|(name, _)| {
+            let name = &bytes[name.start()..name.end()];
+            off.iter().any(|known| known == name) && !on.iter().any(|known| known == name)
+        })
+        .map(|(_, body)| body)
+        .collect()
+}
+
+/// What LaTeX never typesets in `bytes` although the scanner reads it as
+/// content: the calls of macros the document defines to throw their
+/// arguments away, and the bodies of the environments it switches off.
 ///
 /// `\newcommand{\hide}[1]{}` switches a passage off, and LaTeX never sees a
 /// `\label` in `\hide{…}`. Read as content it made a second declaration of a
@@ -81,18 +136,27 @@ impl Inventory {
 /// corpus campaign, #263). The definitions are taken from every source read
 /// so far, the root's preamble first, as TeX meets them.
 #[must_use]
-pub fn live_content(sources: &Sources, bytes: &[u8]) -> Vec<Span> {
+pub fn dead_regions(sources: &Sources, bytes: &[u8]) -> Vec<Span> {
     let discarding: Vec<Vec<u8>> = sources
         .iter()
         .flat_map(|source| crate::scanner::discarding_macros(source.bytes()))
         .collect();
-    let discarded = crate::scanner::calls_of(bytes, &discarding);
+    let mut dead = crate::scanner::calls_of(bytes, &discarding);
+    dead.extend(switched_off(sources, bytes));
+    dead
+}
+
+/// The content of `bytes` a reader of labels may search: what
+/// [`crate::scanner::readable_content`] gives, less [`dead_regions`].
+#[must_use]
+pub fn live_content(sources: &Sources, bytes: &[u8]) -> Vec<Span> {
+    let dead = dead_regions(sources, bytes);
     crate::scanner::readable_content(bytes)
         .into_iter()
         .filter(|span| {
-            !discarded
+            !dead
                 .iter()
-                .any(|call| call.start() <= span.start() && span.end() <= call.end())
+                .any(|gone| gone.start() <= span.start() && span.end() <= gone.end())
         })
         .collect()
 }

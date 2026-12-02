@@ -28,6 +28,12 @@ A construct inside a proposed change is checked as the final view carries it: on
 in the old half of a `@sub` or in a `@note` is in no built document, and declares and demands nothing
 ([`revisions.md`](revisions.md) §2).
 
+The same holds for a construct inside an environment the document switches off. `\excludeversion{LONG}`
+of the `version` package and `\excludecomment{LONG}` of `comment` make LaTeX skip everything between
+`\begin{LONG}` and `\end{LONG}`, so a construct there declares and demands nothing. A name the sources also
+switch on, with `\includeversion` or `\includecomment`, is read as content: which of the two wins depends
+on the order TeX meets them in, and the check does not follow it.
+
 This is what makes renaming a `.tex` to `.xtex` and changing nothing check clean. It follows by
 construction, not from care taken case by case.
 

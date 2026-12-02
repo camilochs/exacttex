@@ -975,6 +975,10 @@ between `\begin{comment}` and `\end{comment}` is discarded (fixture `exclusions/
 `Soutput` and `Scode`, which `Sweave.sty` defines as `fancyvrb` verbatim environments. Extended by
 `xtex.toml`.
 
+An environment the document switches off with `\excludeversion{name}` or `\excludecomment{name}` is not
+in this set: its body is transported and lowered like any other text, and the checker leaves its constructs
+out ([`checking.md`](checking.md) §1).
+
 The verbatim **command** set is `\verb` and `\verb*` from the LaTeX kernel, `\lstinline` from `listings`, and
 `\mint` and `\mintinline` from `minted`. The last three are transcribed from unified-latex, which marks them
 `argumentParser` rather than giving them a signature — the database itself records that their arguments
