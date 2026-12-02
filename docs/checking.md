@@ -90,7 +90,7 @@ A typed block is the float it lowers to: an `@id` in its `caption` field gives t
 [`grammar.md`](grammar.md) §4 has the switch, the two body rules and the caption written by hand.
 
 The reference supplies the other, and **it does so through the prefix before the first `:`**.
-`@ref(fig:main)` demands a `Figure`; pointing it at a `\table(fig:main)` is `XT1004`.
+`@ref(fig:main)` demands a `Figure`; pointing it at a `\table(fig:main)` is advisory `XT2007`.
 
 ```toml
 # the default map, replaced entirely by xtex.toml, never merged into
@@ -151,11 +151,11 @@ error.
 | `XT1001` | Two `@id` constructs declare the same identifier in one document root, or an `@id` declares an identifier that a source `\label` the inventory read also declares | any |
 | `XT1002` | An identifier is empty or contains bytes an identifier may not | any |
 | `XT1003` | `@ref(x)` where no `@id` in the root declares `x` | any |
-| `XT1004` | `@ref(x)` demanding class A on a target of known class B, A ≠ B | both known |
+| `XT1022` | A construct written inside a command's argument, where constructs are not read: `\subfigure[A @id(fig:a)]{…}`. The bytes would reach the PDF as text, so the document is refused and the message names the command | always |
 | `XT1005` | `@cite(k)` where `k` is absent from a bibliography read completely | `Citation` |
 | `XT1006` | A `\figure` block whose image file does not resolve | `Figure` |
 | `XT1007` | A length with an unsupported unit, a `trim` that is not four lengths, or a percentage outside 0–100 | `Length` |
-| `XT1008` | A block field that is required and absent, or present and malformed | `Figure`, `Table` |
+| `XT1008` | A block field that is required and absent, or present and malformed, or bytes that cannot begin a field where one is expected (the fields after them used to be dropped without a word) | `Figure`, `Table` |
 | `XT1009` | An `@import` path that does not resolve | any |
 | `XT1010` | Two sidecar records share one revision identifier | any |
 | `XT1011` | A sidecar record's `kind` disagrees with its construct | any |
@@ -171,7 +171,7 @@ Two properties hold across the whole table and are tested as properties, not as 
 1. **Every row requires an explicit construct, or ExactTeX's own sidecar.** There is no row that ordinary
    LaTeX can reach. `XT1010`–`XT1013` are about a `.xtexrev` file, which ExactTeX writes and owns; a renamed
    `.tex` has none, so they cannot fire on one. See [`revisions.md`](revisions.md) §5.
-2. **Every row requires both sides known.** `XT1004` and `XT1020` cannot fire when either side is `?O`,
+2. **Every row requires both sides known.** `XT1020`, and the advisory `XT2007`, cannot fire when either side is `?O`,
    and `XT1005` cannot fire when the bibliography is `Unavailable`. Uncertainty on either side means
    silence.
 
@@ -242,11 +242,12 @@ The class of things that are advisory and not errors:
 | Code | Condition | Printed |
 |---|---|---|
 | `XT2001` | The document contains `@cite`, and the bibliography is `Unavailable` (see §7) — the advisory is about the file, never about a key | by default |
-| `XT2002` | An `@word(…)` in prose that no construct claims and that reads like a command — `@eqref(eq:x)`, `@citeyear(k)`. The bytes are transported, so they reach the PDF as literal text with exit 0; the advisory names the reference or citation commands that are checked. Also a construct written inside a command's data argument — `\subfloat[@id(tab:x)…]` — where grammar §8 reads none: the advisory names the command, and an `@id` there declares nothing, so every reference to it is `XT1003` | by default |
+| `XT2002` | An `@word(…)` in prose that no construct claims and that reads like a command — `@eqref(eq:x)`, `@citeyear(k)`. The bytes are transported, so they reach the PDF as literal text with exit 0; the advisory names the reference or citation commands that are checked. A construct inside a command's argument is not this advisory: it is error `XT1022` | by default |
 | `XT2003` | A `@cite` key that no declared `.bib` holds and the `.bbl` beside the root defines. LaTeX reads the `.bbl`, so the citation prints; the `.bib` no longer regenerates it, and the next BibTeX run drops it. The advisory names the file. A key in neither is `XT1005` | by default |
 | `XT2004` | A `@ref` to a name that no `@id` and no `\label` the check reads declares, when the name is written somewhere else in the sources: as the argument of another command (`\Label{x}`, `\floatconts{x}`), as an option (`label={x}`, `legend to name=x`), in a macro body, or as a `\label` in the body of a listing that can escape to LaTeX. Something the check does not read may declare it there, and an inventory that may be incomplete calls no name absent. The advisory names the place. A name written nowhere else, apart from other references to it, stays `XT1003` | by default |
 | `XT2005` | A `@cite` key that equals a key of a `.bib` database except for letter case, in a document that declares it with `\bibliography{…}` and has no `\addbibresource`. BibTeX matches keys without regard to case, so the citation prints; Biber would not match them. The advisory names both spellings. With `\addbibresource` the report is `XT1005` | by default |
 | `XT2006` | A `@ref` to a name no `\label` declares, in a document that imports the labels of another with `\externaldocument{file}` (`xr`, `xr-hyper`) or `\zexternaldocument{file}` (`zref-xr`), when `file.aux` is not among the files. The name may be declared there, and the check cannot tell. With the `.aux` present its `\newlabel` names are declared and nothing is reported | by default |
+| `XT2007` | `@ref(x)` whose prefix demands class A on a target of known class B, A ≠ B: `@ref(fig:main)` on a table. The page LaTeX prints is the same with either prefix, so the report is advisory; the word before the reference prints, and a wrong one is `XT1020`. Until #267 this was hard error `XT1004` | both known |
 | `XT1015` | Under `--verified`: the record itself cannot be read, so nothing in it is replayed | by default |
 | `XT1016` | Under `--verified`: the claim was edited after it was verified, so the recorded verdict no longer speaks for it | by default |
 | `XT1017` | Under `--verified`: the verdict is older than the window, or carries a date that cannot be read | by default |

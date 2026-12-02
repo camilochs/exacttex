@@ -176,7 +176,7 @@ it checks `@ref`, and knows nothing about the package that defines the command.
 The kernel provides `\ref` and `\pageref`; `hyperref` provides `\autoref`; `cleveref` provides `\cref`
 and `\Cref`. Every one of them resolves against the same declarations — `@id`, a typed block, or the author's
 own `\label` — and every one carries the prefix demand of [`decisions/0003`](decisions/0003-the-prefix-is-the-demand.md):
-`@cref(fig:x)` pointing at a `\table(fig:x)` is `XT1004`, and `@autoref(fig:ghost)` is `XT1003`. Rename
+`@cref(fig:x)` pointing at a `\table(fig:x)` is advisory `XT2007`, and `@autoref(fig:ghost)` is `XT1003`. Rename
 rewrites all five.
 
 `\cref` and `\Cref` accept a list, so their constructs do:
@@ -966,7 +966,7 @@ classification bears data, which is the conservative default. Decided in issue #
 gap 3, where a construct in a caption was emitted literally into the PDF with exit 0.
 
 A construct written inside a data argument is transported like the rest of the argument, and the checker says
-so with advisory `XT2002`, naming the command ([`checking.md`](checking.md) §4). A definition's body and
+so with error `XT1022`, naming the command ([`checking.md`](checking.md) §3). A definition's body and
 `\texttt` are exempt: nothing in the first has been typeset, and the second is how prose shows the token.
 
 The default verbatim environment set is `verbatim`, `verbatim*`, `verbatimtab`, `Verbatim`, `listing`,

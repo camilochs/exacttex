@@ -1596,7 +1596,7 @@ mod appendix_tests {
             ("front/b.xtex", "\\section{B}@id(fig:b)\n"),
             ("back/a.xtex", "\\section{A}@id(fig:a)\n"),
         ]);
-        assert_eq!(classes, ["XT1004 fig:b", "XT1004 fig:a"]);
+        assert_eq!(classes, ["XT2007 fig:b", "XT2007 fig:a"]);
     }
 }
 
