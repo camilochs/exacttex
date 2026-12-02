@@ -412,7 +412,10 @@ that the document passes to such a command, and a set that may be incomplete cal
 identifier of an unresolved `@ref` is the braced argument of a command that is neither a reference nor a
 citation command (a name ending in `ref`, or containing `cite`), anywhere in the root's readable content, the
 report is advisory `XT2004` and the exit code stays `0`. Improvement round 2 of the corpus campaign met this
-in six of two hundred papers. The price is stated: an identifier that is truly undeclared and also happens to
+in six of two hundred papers. The same advisory covers a `\label` written inside the body of a `lstlisting`,
+`minted` or `Verbatim` environment: such a body can escape to LaTeX (`escapechar`, `escapeinside`), and whether
+that `\label` runs depends on settings the compiler does not evaluate. A `\label` in a `verbatim` or `comment`
+body declares nothing. The price is stated: an identifier that is truly undeclared and also happens to
 be the argument of an unrelated command is an advisory where it could have been an error.
 
 Two `@id` constructs declaring the same identifier in one root is `XT1001`, blamed on the later one. The

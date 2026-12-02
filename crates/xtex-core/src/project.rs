@@ -319,20 +319,74 @@ fn soften_names_another_command_carries(
                 .find_map(|span| carrier_in(bytes, span.start(), span.end(), name.as_bytes()))
                 .map(|(command, at)| (id, command, at))
         });
-        let Some((source, command, at)) = carrier else {
+        // A listing can escape to LaTeX inside its body (`escapechar`,
+        // `escapeinside`), and authors label lines of code that way:
+        // `x = 1 @\\label{line:a}@`. Whether that `\\label` runs depends on
+        // settings the compiler does not evaluate (#237).
+        let escaped = || {
+            documents.iter().find_map(|document| {
+                let id = document.source();
+                let bytes = sources.get(id)?.bytes();
+                label_in_a_listing_body(bytes, name.as_bytes()).map(|at| (id, at))
+            })
+        };
+        let (source, at, message, note) = if let Some((source, command, at)) = carrier {
+            (
+                source,
+                at,
+                format!(
+                    "identifier `{name}` is declared by no `\\label`; `{command}{{{name}}}` may declare it, and the check cannot tell"
+                ),
+                format!("`{name}` is an argument of `{command}` here"),
+            )
+        } else if let Some((source, at)) = escaped() {
+            (
+                source,
+                at,
+                format!(
+                    "identifier `{name}` is declared by no `\\label` the check reads; a `\\label{{{name}}}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX"
+                ),
+                format!("`\\label{{{name}}}` in a listing body here"),
+            )
+        } else {
             continue;
         };
-        diagnostic.message = format!(
-            "identifier `{name}` is declared by no `\\label`; `{command}{{{name}}}` may declare it, and the check cannot tell"
-        );
+        diagnostic.message = message;
         diagnostic.related = vec![crate::check::Related {
             source,
             span: at,
-            message: format!("`{name}` is an argument of `{command}` here"),
+            message: note,
         }];
         diagnostic.code = "XT2004";
         diagnostic.severity = Severity::Advisory;
     }
+}
+
+/// Where `\\label{name}` sits inside the body of a listing environment that
+/// can escape to LaTeX. `verbatim` and `comment` bodies cannot, and a
+/// `\\label` there declares nothing.
+fn label_in_a_listing_body(bytes: &[u8], name: &[u8]) -> Option<crate::source::Span> {
+    const ESCAPING: &[&[u8]] = &[b"lstlisting", b"minted", b"Verbatim"];
+    let needle = [b"\\label{".as_slice(), name, b"}"].concat();
+    crate::scanner::scan(bytes).into_iter().find_map(|piece| {
+        let crate::scanner::Piece::Excluded(span) = piece else {
+            return None;
+        };
+        let region = &bytes[span.start()..span.end()];
+        let environment = region.strip_prefix(b"\\begin{")?;
+        if !ESCAPING.iter().any(|known| {
+            environment.starts_with(known) && environment.get(known.len()) == Some(&b'}')
+        }) {
+            return None;
+        }
+        let at = region
+            .windows(needle.len())
+            .position(|window| window == needle)?;
+        Some(crate::source::Span::new(
+            u32::try_from(span.start() + at).unwrap_or(u32::MAX),
+            u32::try_from(span.start() + at + needle.len()).unwrap_or(u32::MAX),
+        ))
+    })
 }
 
 /// The command that takes `{name}` as an argument in `bytes[start..end]`,
@@ -823,6 +877,17 @@ mod appendix_tests {
         assert_eq!(
             codes(&[("main.xtex", main)]),
             ["XT2004 S2", "XT2004 l1", "XT2004 h1", "XT1003 ghost"]
+        );
+    }
+
+    #[test]
+    fn a_label_escaped_in_a_listing_body_is_an_advisory_and_one_in_a_comment_body_is_not() {
+        // arXiv 1909.02852 labels lines of code under `escapechar=@` (#237).
+        // A `comment` or `verbatim` body cannot escape: `ghost` stays an error.
+        let main = "\\documentclass{article}\n\\begin{document}\nLine @ref(line:a) and @ref(ghost).\n\\begin{lstlisting}\nx = 1 @\\label{line:a}@\n\\end{lstlisting}\n\\begin{comment}\n\\label{ghost}\n\\end{comment}\n\\begin{verbatim}\n\\label{ghost}\n\\end{verbatim}\n\\end{document}\n";
+        assert_eq!(
+            codes(&[("main.xtex", main)]),
+            ["XT2004 line:a", "XT1003 ghost"]
         );
     }
 
