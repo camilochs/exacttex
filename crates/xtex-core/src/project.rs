@@ -1043,6 +1043,34 @@ mod appendix_tests {
     }
 
     #[test]
+    fn a_field_of_a_typed_block_is_read_as_the_float_it_lowers_to() {
+        let check = |text: &str| codes(&[("main.xtex", text), ("a.png", "PNG")]);
+        let none: [String; 0] = [];
+        // A `\\label` in the caption declares its name, as in `\\caption{…}`.
+        assert_eq!(
+            check(
+                "\\figure(fig:f) { src = \"a.png\" caption = {A plot \\label{fig:y}} }\nFigure~@ref(fig:y)\n"
+            ),
+            none
+        );
+        // An `@id` there is in a figure, written as a block or as the float.
+        assert_eq!(
+            check("\\figure(fig:f) { src = \"a.png\" caption = {A plot @id(y)} }\nTable~@ref(y)\n"),
+            ["XT1020 y"]
+        );
+        assert_eq!(
+            check("\\begin{figure}\\caption{A plot @id(y)}\\end{figure}\nTable~@ref(y)\n"),
+            ["XT1020 y"]
+        );
+        assert_eq!(
+            check(
+                "\\figure(fig:f) { src = \"a.png\" caption = {A plot @id(y)} }\nFigure~@ref(y)\n"
+            ),
+            none
+        );
+    }
+
+    #[test]
     fn a_figure_whose_image_is_nowhere_still_reports_it() {
         // The fix accepts more, never everything: a name that resolves from
         // neither place is still the missing file it always was.
