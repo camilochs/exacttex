@@ -687,6 +687,18 @@ mod appendix_tests {
     }
 
     #[test]
+    fn an_id_that_collides_with_a_source_label_is_an_error_at_the_id() {
+        // Grammar §4. LaTeX warns that the label is multiply defined and
+        // picks one; the `@id` asked for the name to be unique (#227).
+        let collide = "\\documentclass{article}\n\\begin{document}\n\\section{A}@id(sec:a)\n\\section{B}\\label{sec:a}\nSee @ref(sec:a).\n\\end{document}\n";
+        assert_eq!(codes(&[("main.xtex", collide)]), ["XT1001 sec:a"]);
+
+        // A different name, or the same name only as a plain label, is no collision.
+        let apart = "\\documentclass{article}\n\\begin{document}\n\\section{A}@id(sec:a)\n\\section{B}\\label{sec:b}\n\\section{C}\\label{sec:c}\n\\section{D}\\label{sec:c}\nSee @ref(sec:a), @ref(sec:b) and @ref(sec:c).\n\\end{document}\n";
+        assert_eq!(codes(&[("main.xtex", apart)]), [] as [String; 0]);
+    }
+
+    #[test]
     fn a_figure_whose_image_is_nowhere_still_reports_it() {
         // The fix accepts more, never everything: a name that resolves from
         // neither place is still the missing file it always was.

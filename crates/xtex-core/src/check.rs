@@ -145,6 +145,7 @@ pub fn check_with_labels(
             }),
         }
     }
+    label_collision_diagnostics(table, labels, &mut diagnostics);
     unresolved_reference_diagnostics(table, labels, &mut diagnostics);
     for (name, reference, demand, declaration) in table.inconsistent_references() {
         diagnostics.push(Diagnostic {
@@ -330,6 +331,38 @@ pub fn check_documents(
         });
     }
     diagnostics
+}
+
+/// XT1001 for an `@id` whose identifier a source `\\label` also declares.
+///
+/// Grammar §4: such a collision is a hard error blamed on the `@id`; the
+/// `\\label` is never itself the error. Only a complete inventory is
+/// evidence, as for every other use of it (#227).
+fn label_collision_diagnostics(
+    table: &SymbolTable,
+    labels: &crate::labels::Inventory,
+    diagnostics: &mut Vec<Diagnostic>,
+) {
+    if !matches!(labels, crate::labels::Inventory::Complete(_)) {
+        return;
+    }
+    for (name, declaration) in table.declarations() {
+        if labels.contains(name) {
+            diagnostics.push(Diagnostic {
+                code: "XT1001",
+                entity: declaration.class,
+                name: Some(name.to_owned()),
+                source: declaration.payload.source,
+                span: declaration.payload.span,
+                message: format!(
+                    "identifier `{name}` is already declared by a `\\label{{{name}}}` in the source"
+                ),
+                related: Vec::new(),
+                severity: Severity::Error,
+                blame: Blame::XtexConstruct,
+            });
+        }
+    }
 }
 
 /// XT1003 with its fix site: the reference is where the failure shows; a

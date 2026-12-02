@@ -128,7 +128,7 @@ error.
 
 | Code | Condition | Class involved |
 |---|---|---|
-| `XT1001` | Two `@id` constructs declare the same identifier in one document root | any |
+| `XT1001` | Two `@id` constructs declare the same identifier in one document root, or an `@id` declares an identifier that a source `\label` the inventory read also declares | any |
 | `XT1002` | An identifier is empty or contains bytes an identifier may not | any |
 | `XT1003` | `@ref(x)` where no `@id` in the root declares `x` | any |
 | `XT1004` | `@ref(x)` demanding class A on a target of known class B, A ≠ B | both known |
@@ -402,7 +402,10 @@ the assembly the author already wrote without changing emission. If any such fil
 parsed through the end, the whole inventory is unavailable and `XT1003` is silent.
 
 Two `@id` constructs declaring the same identifier in one root is `XT1001`, blamed on the later one. The
-first declaration is not at fault for existing.
+first declaration is not at fault for existing. An `@id` whose identifier a source `\label` also declares is `XT1001`
+too, blamed on the `@id`: the annotation asked for the name to be unique, and LaTeX would resolve references
+to one of the two with a warning. The `\label` is never itself the error, two plain `\label`s of one name are
+not reported, and under an unavailable inventory nothing is.
 
 `@cite` is excluded from this check even though it is also a reference: its keys come from a bibliography,
 so it is answered by §7 instead. Answering it here would call an unread bibliography an absent key.
