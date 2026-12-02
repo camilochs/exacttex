@@ -246,6 +246,14 @@ mod tests {
     }
 
     #[test]
+    fn a_label_after_end_document_declares_nothing() {
+        // pdflatex reports a reference to it as undefined (#221).
+        let found = built("\\label{sec:a}\n\\end{document}\n\\label{sec:late}\n");
+        assert!(found.contains("sec:a"));
+        assert!(!found.contains("sec:late"), "{found:?}");
+    }
+
+    #[test]
     fn an_ordinary_label_is_found() {
         assert!(built("\\label{fig:x}").contains("fig:x"));
     }

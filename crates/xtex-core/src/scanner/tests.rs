@@ -375,6 +375,19 @@ fn closed_environments_are_the_ones_the_scanner_read_both_ends_of() {
 }
 
 #[test]
+fn nothing_after_end_document_is_a_construct() {
+    // LaTeX stops reading at `\\end{document}`; an old draft below it is not
+    // the document (#221). The one inside a comment ends nothing.
+    let input = b"% \\end{document}\n@ref(a)\n\\end{document}\n@ref(b) $unclosed";
+    assert_eq!(constructs(input), [EntryToken::Ref]);
+    let pieces = scan(input);
+    assert!(
+        matches!(pieces.last(), Some(Piece::Excluded(tail)) if tail.end() == input.len()),
+        "{pieces:?}"
+    );
+}
+
+#[test]
 fn verbatim_environments_hide_constructs() {
     for name in [
         "verbatim",

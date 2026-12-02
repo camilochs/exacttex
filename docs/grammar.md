@@ -932,6 +932,7 @@ entry token are ordinary bytes.
 | Internal-macro region | `\makeatletter` | `\makeatother` |
 | Raw escape | complete `latex` entry through its opening `{` | matching `}` |
 | Command argument | an argument start selected by a known signature — except a text-bearing argument, whose interior is prose (see below) | that argument's specified boundary |
+| After the document | the end of an `\end{document}` read as a command | end of file |
 | Quarantine | a hazard listed below | end of file |
 
 **An unclosed `[` is prose.** An optional argument closes before a blank line, or it is not an argument: a
