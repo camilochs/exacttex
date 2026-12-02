@@ -241,6 +241,7 @@ The class of things that are advisory and not errors:
 | `XT2003` | A `@cite` key that no declared `.bib` holds and the `.bbl` beside the root defines. LaTeX reads the `.bbl`, so the citation prints; the `.bib` no longer regenerates it, and the next BibTeX run drops it. The advisory names the file. A key in neither is `XT1005` | by default |
 | `XT2004` | A `@ref` whose identifier no `@id` and no `\label` declares, while the document hands that identifier to another command as its braced argument: `\Label{S2}` where the author aliased `\label`, algorithm2e's `\nllabel{line}`, a preamble macro. That command may declare the label, and the check cannot tell. The advisory names the command and where it is. An identifier found nowhere else is `XT1003` | by default |
 | `XT2005` | A `@cite` key that equals a key of a `.bib` database except for letter case, in a document that declares it with `\bibliography{…}` and has no `\addbibresource`. BibTeX matches keys without regard to case, so the citation prints; Biber would not match them. The advisory names both spellings. With `\addbibresource` the report is `XT1005` | by default |
+| `XT2006` | A `@ref` to a name no `\label` declares, in a document that imports the labels of another with `\externaldocument{file}` (`xr`, `xr-hyper`) or `\zexternaldocument{file}` (`zref-xr`), when `file.aux` is not among the files. The name may be declared there, and the check cannot tell. With the `.aux` present its `\newlabel` names are declared and nothing is reported | by default |
 | `XT1015` | Under `--verified`: the record itself cannot be read, so nothing in it is replayed | by default |
 | `XT1016` | Under `--verified`: the claim was edited after it was verified, so the recorded verdict no longer speaks for it | by default |
 | `XT1017` | Under `--verified`: the verdict is older than the window, or carries a date that cannot be read | by default |
@@ -456,6 +457,12 @@ time. The symbol scope is the document root — its root file plus everything re
 The label inventory additionally follows literal `\include` and `\input` paths in readable content, matching
 the assembly the author already wrote without changing emission. If any such file cannot be resolved, read or
 parsed through the end, the whole inventory is unavailable and `XT1003` is silent.
+
+A document may import the labels of another: `\externaldocument[prefix]{file}` of `xr` and `xr-hyper`, and
+`\zexternaldocument` of `zref-xr`, read `file.aux`. The check reads it too. A name that file declares with
+`\newlabel`, the prefix in front, is declared with the unknown type, and it takes no part in the check for a
+second declaration. When the `.aux` is not among the files, no name can be called absent and `XT1003` becomes
+advisory `XT2006`.
 
 A label can be declared by a command other than `\label`: an alias the author defined, a package's own
 labelling command, a preamble macro. The inventory reads `\label` only, so it may be incomplete for a name

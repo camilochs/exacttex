@@ -325,7 +325,7 @@ fn bibliography_of(
 /// The reports the check softens because it cannot judge them: each rule
 /// turns an error into an advisory that says what the check could not read.
 fn soften(
-    diagnostics: &mut [Diagnostic],
+    diagnostics: &mut Vec<Diagnostic>,
     loader: &impl SourceLoader,
     root: &str,
     (sources, documents, declared, bibliography): (
@@ -338,6 +338,66 @@ fn soften(
     soften_keys_the_bbl_defines(diagnostics, root, |name| loader.read_aux(root, name));
     soften_names_another_command_carries(diagnostics, sources, documents);
     soften_keys_bibtex_matches(diagnostics, declared, bibliography);
+    resolve_names_an_external_document_declares(diagnostics, loader, root, sources, documents);
+}
+
+/// Resolves a name another document declares, and softens what cannot be
+/// told when that document's `.aux` is not among the files.
+///
+/// `xr`, `xr-hyper` and `zref-xr` import the labels of another document from
+/// its `.aux`: see [`crate::labels::external_documents`]. A name that file
+/// declares is declared, with the unknown type, and its XT1003 is dropped.
+/// It takes no part in the check for a second declaration. When a named
+/// `.aux` cannot be read, the inventory may be incomplete for any name, and
+/// an inventory that may be incomplete calls no name absent: XT1003 becomes
+/// advisory XT2006 (final batch of the corpus campaign, 13 records in one
+/// paper, #262).
+fn resolve_names_an_external_document_declares(
+    diagnostics: &mut Vec<Diagnostic>,
+    loader: &impl SourceLoader,
+    root: &str,
+    sources: &Sources,
+    documents: &[crate::document::Document],
+) {
+    if !diagnostics.iter().any(|d| d.code == "XT1003") {
+        return;
+    }
+    let mut declared = BTreeSet::new();
+    let mut unread = None;
+    for document in documents {
+        let Some(source) = sources.get(document.source()) else {
+            continue;
+        };
+        for (prefix, file) in crate::labels::external_documents(source.bytes()) {
+            let stem = file.strip_suffix(".tex").unwrap_or(&file);
+            match loader.read_aux(root, &format!("{stem}.aux")) {
+                Some(aux) => declared.extend(
+                    crate::labels::labels_in_aux(&aux)
+                        .into_iter()
+                        .map(|name| format!("{prefix}{name}")),
+                ),
+                None => unread = Some(file),
+            }
+        }
+    }
+    diagnostics.retain(|d| {
+        d.code != "XT1003"
+            || !d
+                .name
+                .as_deref()
+                .is_some_and(|name| declared.contains(name))
+    });
+    let Some(file) = unread else {
+        return;
+    };
+    for diagnostic in diagnostics.iter_mut().filter(|d| d.code == "XT1003") {
+        let name = diagnostic.name.clone().unwrap_or_default();
+        diagnostic.message = format!(
+            "identifier `{name}` is declared by no `\\label`; the document imports labels from `{file}`, whose `.aux` is not among the files, and the check cannot tell"
+        );
+        diagnostic.code = "XT2006";
+        diagnostic.severity = Severity::Advisory;
+    }
 }
 
 /// Turns XT1005 into advisory XT2003 for a key the `.bbl` beside the root
@@ -1220,6 +1280,44 @@ mod appendix_tests {
         assert!(
             found.iter().any(|code| code.starts_with("XT2001")),
             "{found:?}"
+        );
+    }
+
+    #[test]
+    fn a_name_an_external_document_declares_is_declared() {
+        // arXiv 2305.00349 (#262): a paper and its web appendix, joined by xr.
+        let aux = "\\relax \n\\newlabel{sec:proofs}{{A}{1}}\n\\newlabel{eq:bound}{{3}{2}}\n";
+        let main = concat!(
+            "\\documentclass{article}\n\\usepackage{xr}\n\\externaldocument{appendix}\n",
+            "\\begin{document}\n\\section{S}@id(sec:s)\n",
+            "Section~@ref(sec:proofs), @ref(eq:bound), Section~@ref(sec:s), @ref(sec:nowhere).\n",
+            "\\end{document}\n",
+        );
+        assert_eq!(
+            codes(&[("main.xtex", main), ("appendix.aux", aux)]),
+            ["XT1003 sec:nowhere"]
+        );
+        // The prefix of the declaration is part of the name.
+        let prefixed = main
+            .replace(
+                "\\externaldocument{appendix}",
+                "\\externaldocument[A-]{appendix}",
+            )
+            .replace("@ref(sec:proofs)", "@ref(A-sec:proofs)");
+        assert_eq!(
+            codes(&[("main.xtex", &prefixed), ("appendix.aux", aux)]),
+            ["XT1003 eq:bound", "XT1003 sec:nowhere"]
+        );
+        // Without the `.aux` nothing can be called absent.
+        assert_eq!(
+            codes(&[("main.xtex", main)]),
+            ["XT2006 sec:proofs", "XT2006 eq:bound", "XT2006 sec:nowhere"]
+        );
+        // A local name that the other document also holds is declared once.
+        let twice = "\\newlabel{sec:s}{{1}{1}}\n\\newlabel{sec:proofs}{{A}{1}}\n\\newlabel{eq:bound}{{3}{2}}\n";
+        assert_eq!(
+            codes(&[("main.xtex", main), ("appendix.aux", twice)]),
+            ["XT1003 sec:nowhere"]
         );
     }
 

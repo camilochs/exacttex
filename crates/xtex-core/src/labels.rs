@@ -108,6 +108,73 @@ pub fn inventory(sources: &Sources, document: &Document, id: SourceId) -> Invent
     Inventory::Complete(labels)
 }
 
+/// The external documents a file imports labels from: the prefix each
+/// declaration gives and the file it names.
+///
+/// `\externaldocument[prefix]{file}` of `xr` and `xr-hyper`, and
+/// `\zexternaldocument` of `zref-xr`, read `file.aux` and define each label
+/// it holds with the prefix in front. A paper and its supplement written as
+/// two documents refer to each other this way (final batch of the corpus
+/// campaign: arXiv 2305.00349, #262). Only a declaration the scanner reads
+/// as a command counts, so one in a comment or a macro body imports nothing.
+#[must_use]
+pub fn external_documents(bytes: &[u8]) -> Vec<(String, String)> {
+    let mut found = Vec::new();
+    for span in crate::scanner::readable_for(bytes, &["externaldocument", "zexternaldocument"]) {
+        let region = &bytes[span.start()..span.end()];
+        for keyword in [b"\\externaldocument".as_slice(), b"\\zexternaldocument"] {
+            let Some(mut at) = region
+                .windows(keyword.len())
+                .position(|window| window == keyword)
+                .map(|hit| hit + keyword.len())
+            else {
+                continue;
+            };
+            // Optional arguments first: the prefix, then what `xr-hyper` adds.
+            let mut prefix = String::new();
+            let mut first = true;
+            while region.get(at) == Some(&b'[') {
+                let Some(close) = region[at..].iter().position(|byte| *byte == b']') else {
+                    break;
+                };
+                if first {
+                    prefix = String::from_utf8_lossy(&region[at + 1..at + close]).into_owned();
+                    first = false;
+                }
+                at += close + 1;
+            }
+            if region.get(at) != Some(&b'{') {
+                continue;
+            }
+            if let Some(close) = region[at..].iter().position(|byte| *byte == b'}') {
+                let file = String::from_utf8_lossy(&region[at + 1..at + close]);
+                found.push((prefix, file.trim().to_owned()));
+            }
+        }
+    }
+    found
+}
+
+/// The names a LaTeX `.aux` file declares: one per `\newlabel{name}`.
+#[must_use]
+pub fn labels_in_aux(bytes: &[u8]) -> Vec<String> {
+    let keyword = b"\\newlabel{";
+    let mut names = Vec::new();
+    let mut at = 0usize;
+    while let Some(hit) = bytes[at..]
+        .windows(keyword.len())
+        .position(|window| window == keyword)
+    {
+        let start = at + hit + keyword.len();
+        let Some(close) = bytes[start..].iter().position(|byte| *byte == b'}') else {
+            break;
+        };
+        names.push(String::from_utf8_lossy(&bytes[start..start + close]).into_owned());
+        at = start + close;
+    }
+    names
+}
+
 /// Finds `\label{name}` and `\label[opt]{name}` in one region.
 fn collect(region: &[u8], base: usize, labels: &mut BTreeMap<String, Span>) {
     let keyword = b"\\label";
