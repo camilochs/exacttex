@@ -269,20 +269,9 @@ pub fn withdrawn_content(bytes: &[u8]) -> Vec<Span> {
     found
 }
 
-/// Regions holding content a reader may search.
-///
-/// Prose, plus every excluded region except a definition's, plus display-math
-/// bodies. A command's arguments are an exclusion region so that *constructs*
-/// are not recognised there; a reader looking for the author's own `\label`
-/// is asking a different question, and the answer differs only for
-/// definitions. A display body is excluded for the same reason and read for
-/// the same one: `\label{eq:x}` before `\end{align}` is where equations are
-/// labelled, and an inventory that skipped it called correct references
-/// undeclared (corpus E2, 17 labels in 6 papers).
-#[must_use]
-pub fn readable_content(bytes: &[u8]) -> Vec<Span> {
-    let pieces = scan(bytes);
-    let is_display = |piece: &Piece| matches!(piece, Piece::Excluded(span) if is_display_math_region(&bytes[span.start()..span.end()]));
+/// Which pieces are part of a display body that an `@id` cut in several,
+/// apart from the piece that carries the delimiter.
+fn pieces_of_a_split_display(bytes: &[u8], pieces: &[Piece]) -> Vec<bool> {
     // A display body that holds an `@id` reaches here in several pieces:
     // the bytes before the construct, the construct, the bytes after it.
     // Only the last piece ends with the environment's `\end`, so the ones
@@ -322,6 +311,68 @@ pub fn readable_content(bytes: &[u8]) -> Vec<Span> {
             at -= 2;
         }
     }
+    // A `\\[…\\]` or `$$…$$` body is split the same way, and there it is the
+    // first piece that tells: it carries the opening delimiter and not the
+    // closing one. The rest are found from it, walking forward over each
+    // `@id` to the piece that closes the display (#270: a `\label` after an
+    // `@id` in one `\\[…\\]` was not read).
+    for first in 0..pieces.len() {
+        let Piece::Excluded(span) = &pieces[first] else {
+            continue;
+        };
+        let region = &bytes[span.start()..span.end()];
+        let closer: &[u8] = if region.starts_with(b"\\[") {
+            b"\\]"
+        } else if region.starts_with(b"$$") {
+            b"$$"
+        } else {
+            continue;
+        };
+        if region.len() >= 4 && region.ends_with(closer) {
+            continue;
+        }
+        let mut at = first;
+        while at + 2 < pieces.len() {
+            let (
+                Piece::Excluded(before),
+                Piece::Construct {
+                    kind: EntryToken::Id,
+                    span: id,
+                    ..
+                },
+                Piece::Excluded(after),
+            ) = (&pieces[at], &pieces[at + 1], &pieces[at + 2])
+            else {
+                break;
+            };
+            if before.end() != id.start() || id.end() != after.start() {
+                break;
+            }
+            body[at + 2] = true;
+            if bytes[after.start()..after.end()].ends_with(closer) {
+                break;
+            }
+            at += 2;
+        }
+    }
+    body
+}
+
+/// Regions holding content a reader may search.
+///
+/// Prose, plus every excluded region except a definition's, plus display-math
+/// bodies. A command's arguments are an exclusion region so that *constructs*
+/// are not recognised there; a reader looking for the author's own `\label`
+/// is asking a different question, and the answer differs only for
+/// definitions. A display body is excluded for the same reason and read for
+/// the same one: `\label{eq:x}` before `\end{align}` is where equations are
+/// labelled, and an inventory that skipped it called correct references
+/// undeclared (corpus E2, 17 labels in 6 papers).
+#[must_use]
+pub fn readable_content(bytes: &[u8]) -> Vec<Span> {
+    let pieces = scan(bytes);
+    let is_display = |piece: &Piece| matches!(piece, Piece::Excluded(span) if is_display_math_region(&bytes[span.start()..span.end()]));
+    let body = pieces_of_a_split_display(bytes, &pieces);
     let mut spans = Vec::new();
     for (index, piece) in pieces.iter().enumerate() {
         match piece {

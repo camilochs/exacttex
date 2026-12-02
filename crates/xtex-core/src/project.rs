@@ -612,18 +612,17 @@ fn soften_names_another_command_carries(
 fn where_a_name_may_be_written(sources: &Sources, bytes: &[u8]) -> Vec<crate::source::Span> {
     use crate::scanner::Piece;
     let dead = crate::labels::dead_regions(sources, bytes);
-    crate::scanner::scan(bytes)
+    // What a reader of labels searches, and the arguments it leaves out: a
+    // definition's body, where `\\newcommand{\\mark}{\\label{x}}` writes the name.
+    let arguments = crate::scanner::scan(bytes)
         .into_iter()
         .filter_map(|piece| match piece {
-            Piece::Text(span) | Piece::Arguments(span) => Some(span),
-            Piece::Excluded(span)
-                if matches!(bytes.get(span.start()), Some(b'$'))
-                    || crate::scanner::is_display_math_region(&bytes[span.start()..span.end()]) =>
-            {
-                Some(span)
-            }
+            Piece::Arguments(span) => Some(span),
             _ => None,
-        })
+        });
+    crate::scanner::readable_content(bytes)
+        .into_iter()
+        .chain(arguments)
         .filter(|span| {
             !dead
                 .iter()
@@ -1588,6 +1587,37 @@ mod appendix_tests {
         for switch in ["", "\\excludeversion{LONG}\\includeversion{LONG}"] {
             assert_eq!(check(switch, long), ["XT1005 gone"], "{switch}");
         }
+    }
+
+    #[test]
+    fn a_label_after_an_id_in_one_display_is_read() {
+        // #270: the piece after the `@id` carries no opening delimiter, and
+        // the `\label` in it was not read. Annotating one name of two made
+        // the check refuse a document it accepted before.
+        let check = |display: &str| {
+            codes(&[(
+                "main.xtex",
+                &[
+                    "\\documentclass{article}\n\\begin{document}\n",
+                    display,
+                    "\nSee @ref(eq:c) and @ref(eq:d).\n\\end{document}\n",
+                ]
+                .concat(),
+            )])
+        };
+        let none: [String; 0] = [];
+        for display in [
+            "\\[ c @id(eq:c) + d \\label{eq:d} \\]",
+            "$$ c @id(eq:c) + d \\label{eq:d} $$",
+            "\\[ c \\label{eq:c} + d @id(eq:d) \\]",
+            "\\[ a @id(eq:m) + c \\label{eq:c} @id(eq:n) + d \\label{eq:d} \\]",
+        ] {
+            assert_eq!(check(display), none, "{display}");
+        }
+        // The walk ends where the display does: a comment after it is not
+        // part of the body.
+        let found = check("$$ c @id(eq:c) $$ text\n% \\label{eq:d}");
+        assert_eq!(found, ["XT1003 eq:d"]);
     }
 
     #[test]
