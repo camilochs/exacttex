@@ -239,7 +239,7 @@ The class of things that are advisory and not errors:
 | `XT2001` | The document contains `@cite`, and the bibliography is `Unavailable` (see §7) — the advisory is about the file, never about a key | by default |
 | `XT2002` | An `@word(…)` in prose that no construct claims and that reads like a command — `@eqref(eq:x)`, `@citeyear(k)`. The bytes are transported, so they reach the PDF as literal text with exit 0; the advisory names the reference or citation commands that are checked. Also a construct written inside a command's data argument — `\subfloat[@id(tab:x)…]` — where grammar §8 reads none: the advisory names the command, and an `@id` there declares nothing, so every reference to it is `XT1003` | by default |
 | `XT2003` | A `@cite` key that no declared `.bib` holds and the `.bbl` beside the root defines. LaTeX reads the `.bbl`, so the citation prints; the `.bib` no longer regenerates it, and the next BibTeX run drops it. The advisory names the file. A key in neither is `XT1005` | by default |
-| `XT2004` | A `@ref` whose identifier no `@id` and no `\label` declares, while the document hands that identifier to another command as its braced argument: `\Label{S2}` where the author aliased `\label`, algorithm2e's `\nllabel{line}`, a preamble macro. That command may declare the label, and the check cannot tell. The advisory names the command and where it is. An identifier found nowhere else is `XT1003` | by default |
+| `XT2004` | A `@ref` to a name that no `@id` and no `\label` the check reads declares, when the name is written somewhere else in the sources: as the argument of another command (`\Label{x}`, `\floatconts{x}`), as an option (`label={x}`, `legend to name=x`), in a macro body, or as a `\label` in the body of a listing that can escape to LaTeX. Something the check does not read may declare it there, and an inventory that may be incomplete calls no name absent. The advisory names the place. A name written nowhere else, apart from other references to it, stays `XT1003` | by default |
 | `XT2005` | A `@cite` key that equals a key of a `.bib` database except for letter case, in a document that declares it with `\bibliography{…}` and has no `\addbibresource`. BibTeX matches keys without regard to case, so the citation prints; Biber would not match them. The advisory names both spellings. With `\addbibresource` the report is `XT1005` | by default |
 | `XT2006` | A `@ref` to a name no `\label` declares, in a document that imports the labels of another with `\externaldocument{file}` (`xr`, `xr-hyper`) or `\zexternaldocument{file}` (`zref-xr`), when `file.aux` is not among the files. The name may be declared there, and the check cannot tell. With the `.aux` present its `\newlabel` names are declared and nothing is reported | by default |
 | `XT1015` | Under `--verified`: the record itself cannot be read, so nothing in it is replayed | by default |
@@ -468,6 +468,16 @@ A document may import the labels of another: `\externaldocument[prefix]{file}` o
 `\newlabel`, the prefix in front, is declared with the unknown type, and it takes no part in the check for a
 second declaration. When the `.aux` is not among the files, no name can be called absent and `XT1003` becomes
 advisory `XT2006`.
+
+**`XT1003` is an error only when the name is written nowhere else.** Published LaTeX declares labels in more
+ways than any list can hold: an alias of `\label`, a class's float macro that takes the name as an argument,
+`label={x}` on `\lstinputlisting`, `legend to name=x` of pgfplots. So the check asks a question it can answer:
+is the name written anywhere in the sources, apart from the references to it? The search covers text, the
+arguments of commands and mathematics; it leaves out comments, the calls of macros that discard their
+arguments, and the arguments of reference and citation commands. If the name is there, the report is advisory
+`XT2004`. If it is nowhere, the reference is to a typo or to a label that was deleted, and it is `XT1003`. Five
+batches of two hundred arXiv papers stand behind the rule: of 426 undeclared-name reports that two readers
+called no defect, 425 had the name written elsewhere, and of the 7 they called defects, none had.
 
 A label can be declared by a command other than `\label`: an alias the author defined, a package's own
 labelling command, a preamble macro. The inventory reads `\label` only, so it may be incomplete for a name

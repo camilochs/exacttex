@@ -541,6 +541,15 @@ fn soften_names_another_command_carries(
                 ),
                 format!("`\\label{{{name}}}` in a listing body here"),
             )
+        } else if let Some((source, at)) = written_elsewhere(sources, documents, name.as_bytes()) {
+            (
+                source,
+                at,
+                format!(
+                    "identifier `{name}` is declared by no `\\label` the check reads; the name is written elsewhere in the source, where something the check does not read may declare it"
+                ),
+                format!("`{name}` is written here"),
+            )
         } else {
             continue;
         };
@@ -553,6 +562,114 @@ fn soften_names_another_command_carries(
         diagnostic.code = "XT2004";
         diagnostic.severity = Severity::Advisory;
     }
+}
+
+/// Where `name` is written in the sources apart from the references to it.
+///
+/// A name written somewhere else is declared there by something the check
+/// does not read: an alias of `\label`, an option such as `label={x}` or
+/// `legend to name=x`, the argument of a class's own float macro. Five
+/// batches of two hundred papers: of 426 undeclared-name reports that two
+/// readers called no defect, 425 had the name written elsewhere; of the 7
+/// they called defects, none had (#265). The search covers text, the
+/// arguments of commands and mathematics. It leaves out comments and other
+/// regions LaTeX does not typeset, the calls of macros that discard their
+/// arguments, and the arguments of reference and citation commands.
+fn written_elsewhere(
+    sources: &Sources,
+    documents: &[crate::document::Document],
+    name: &[u8],
+) -> Option<(SourceId, crate::source::Span)> {
+    use crate::scanner::Piece;
+    documents.iter().find_map(|document| {
+        let id = document.source();
+        let bytes = sources.get(id)?.bytes();
+        let discarding: Vec<Vec<u8>> = sources
+            .iter()
+            .flat_map(|source| crate::scanner::discarding_macros(source.bytes()))
+            .collect();
+        let discarded = crate::scanner::calls_of(bytes, &discarding);
+        crate::scanner::scan(bytes).into_iter().find_map(|piece| {
+            let span = match piece {
+                Piece::Text(span) | Piece::Arguments(span) => span,
+                Piece::Excluded(span)
+                    if matches!(bytes.get(span.start()), Some(b'$'))
+                        || crate::scanner::is_display_math_region(
+                            &bytes[span.start()..span.end()],
+                        ) =>
+                {
+                    span
+                }
+                _ => return None,
+            };
+            if discarded
+                .iter()
+                .any(|call| call.start() <= span.start() && span.end() <= call.end())
+            {
+                return None;
+            }
+            let region = &bytes[span.start()..span.end()];
+            mention_in(region, name).map(|at| {
+                (
+                    id,
+                    crate::source::Span::new(
+                        u32::try_from(span.start() + at).unwrap_or(u32::MAX),
+                        u32::try_from(span.start() + at + name.len()).unwrap_or(u32::MAX),
+                    ),
+                )
+            })
+        })
+    })
+}
+
+/// The first place `name` stands in `region` as a whole name and not as the
+/// argument of a reference or citation command.
+fn mention_in(region: &[u8], name: &[u8]) -> Option<usize> {
+    let part_of_a_name =
+        |byte: &u8| byte.is_ascii_alphanumeric() || matches!(byte, b':' | b'_' | b'.' | b'-');
+    let mut from = 0usize;
+    while let Some(hit) = region[from..]
+        .windows(name.len())
+        .position(|window| window == name)
+        .map(|at| from + at)
+    {
+        from = hit + 1;
+        let whole = !hit
+            .checked_sub(1)
+            .is_some_and(|i| part_of_a_name(&region[i]))
+            && !region.get(hit + name.len()).is_some_and(part_of_a_name);
+        if whole && !in_a_reference(region, hit) {
+            return Some(hit);
+        }
+    }
+    None
+}
+
+/// Whether the byte at `at` lies in an argument of a reference or citation
+/// command: the innermost `{…}` or `[…]` around it belongs to a control word
+/// that ends in `ref` or holds `cite`.
+fn in_a_reference(region: &[u8], at: usize) -> bool {
+    let (mut braces, mut brackets) = (0usize, 0usize);
+    let mut open = None;
+    for i in (0..at).rev() {
+        match region[i] {
+            b'}' => braces += 1,
+            b']' => brackets += 1,
+            b'{' if braces > 0 => braces -= 1,
+            b'[' if brackets > 0 => brackets -= 1,
+            b'{' | b'[' => {
+                open = Some(i);
+                break;
+            }
+            b'\n' if region.get(i + 1) == Some(&b'\n') => break,
+            _ => {}
+        }
+    }
+    let Some(command) = open.and_then(|open| command_before(region, open)) else {
+        return false;
+    };
+    let lower = command.to_ascii_lowercase();
+    lower.ends_with(b"ref") || lower.windows(4).any(|w| w == b"cite")
 }
 
 /// Where `\\label{name}` sits inside the body of a listing environment that
@@ -1355,6 +1472,42 @@ mod appendix_tests {
                 ["XT1001 sec:live"],
                 "{definition}"
             );
+        }
+    }
+
+    #[test]
+    fn an_undeclared_name_is_an_error_only_when_it_is_written_nowhere_else() {
+        let doc = |body: &str| {
+            [
+                "\\documentclass{article}\n\\begin{document}\n",
+                body,
+                "\n\\end{document}\n",
+            ]
+            .concat()
+        };
+        let check = |body: &str| codes(&[("main.xtex", &doc(body))]);
+        // Declared by something the check does not read: each is a
+        // construct one paper of the confirmation batch used (#265).
+        for body in [
+            "\\floatconts\n  {fig:x}\n  {\\caption{A}}\n  {\\includegraphics{a}}\nFigure~@ref(fig:x)",
+            "\\lstinputlisting[caption=Solver, label={fig:x}]{solver.py}\nListing~@ref(fig:x)",
+            "\\begin{axis}[legend to name=fig:x, xlabel=t]\\end{axis}\n@ref(fig:x)",
+            "\\newcommand{\\mark}{\\label{fig:x}}\n\\section{S}\\mark\n@ref(fig:x)",
+        ] {
+            assert_eq!(check(body), ["XT2004 fig:x"], "{body}");
+        }
+        // Written nowhere else: a typo, a label that was deleted or
+        // commented out, a name only other references carry, a name that
+        // is part of a longer one.
+        for body in [
+            "\\begin{table}\\caption{A}\\label{tab:tbl15}\\end{table}\nTable~@ref(tab:tab15)",
+            "% \\label{sec:gone}\nSection~@ref(sec:gone)",
+            "See \\ref{sec:gone}, \\cref{sec:a,sec:gone} and \\hyperref[sec:gone]{there}; @ref(sec:gone)",
+            "\\section{I}\\label{sec:gone-too}\n@ref(sec:gone)",
+        ] {
+            let found = check(body);
+            assert_eq!(found.len(), 1, "{body}: {found:?}");
+            assert!(found[0].starts_with("XT1003 "), "{body}: {found:?}");
         }
     }
 
