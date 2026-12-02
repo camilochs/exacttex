@@ -404,7 +404,7 @@ a `\captionof` inside a float keeps its own kind. Fixture `checking/11`.
 Before checking each root builds a **label inventory**. `\label` is a built-in known command with signature
 `m`, so its mandatory argument is selectable under §8 even though its bytes are otherwise opaque. A label
 enters the inventory only when it is tokenized as `\label` under default category codes, occurs outside every
-§8 exclusion region except a display-math body, has one balanced braced argument, and that argument is an
+§8 exclusion region except a display-math body or an inline-math body, has one balanced braced argument, and that argument is an
 `ident` after trimming ASCII whitespace.
 
 The inventory also reads `label` from the header options of a `lstlisting` environment, because `listings`

@@ -224,11 +224,22 @@ mod tests {
     }
 
     #[test]
-    fn labels_inside_comments_verbatim_and_inline_math_declare_nothing() {
-        let text = "% \\label{c}\n\\begin{verbatim}\n\\label{v}\n\\end{verbatim}\n$\\label{m}$\n\\newcommand{\\x}{\\label{d}}\n";
+    fn labels_inside_comments_verbatim_and_definitions_declare_nothing() {
+        let text = "% \\label{c}\n\\begin{verbatim}\n\\label{v}\n\\end{verbatim}\n\\newcommand{\\x}{\\label{d}}\n";
         let found = built(text);
-        for name in ["c", "v", "m", "d"] {
+        for name in ["c", "v", "d"] {
             assert!(!found.contains(name), "{name} declared by {found:?}");
+        }
+    }
+
+    #[test]
+    fn a_label_inside_inline_math_is_a_declaration() {
+        // LaTeX defines a label wherever it is expanded: pdflatex resolves
+        // `\\ref{m}` to the item of `\\item $x \\gets y\\label{m}$`. arXiv
+        // 2304.09850 labels a line of an algorithm this way (#238).
+        let found = built("\\item $x \\gets y\\label{m}$ and $\\alpha$ \\label{p}\n");
+        for name in ["m", "p"] {
+            assert!(found.contains(name), "{name} missing from {found:?}");
         }
     }
 
