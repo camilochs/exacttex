@@ -409,8 +409,9 @@ enters the inventory only when it is tokenized as `\label` under default categor
 
 The inventory also reads `label` from the header options of a `lstlisting` environment, because `listings`
 runs `\label` internally for it — `\begin{lstlisting}[…, label={lst:x}]` declares `lst:x` with no `\label`
-anywhere. Only literal values; a computed one, or an option list that never closes, makes the inventory
-`Unavailable`. Only `lstlisting`: `fancyvrb`'s `label` option titles a frame and declares nothing, and
+anywhere. A `\label{…}` written inside an option value declares as well: `[caption=Example\label{lst:x}]` is
+how many authors label a listing, and `listings` typesets the caption, where that `\label` runs. Only literal
+values and names; a computed one, or an option list that never closes, makes the inventory `Unavailable`. Only `lstlisting`: `fancyvrb`'s `label` option titles a frame and declares nothing, and
 `verbatim` takes no options, so reading a `[` from its body would misread a correct document.
 
 The inventory also follows literal `\include{…}` and `\input{…}` paths in readable content, transitively.
@@ -962,9 +963,14 @@ font, and `\texttt{@ref(x)}` is how prose shows the literal token. A known comma
 classification bears data, which is the conservative default. Decided in issue #83; found as Phase 0a's
 gap 3, where a construct in a caption was emitted literally into the PDF with exit 0.
 
+A construct written inside a data argument is transported like the rest of the argument, and the checker says
+so with advisory `XT2002`, naming the command ([`checking.md`](checking.md) §4). A definition's body and
+`\texttt` are exempt: nothing in the first has been typeset, and the second is how prose shows the token.
+
 The default verbatim environment set is `verbatim`, `verbatim*`, `verbatimtab`, `Verbatim`, `listing`,
-`lstlisting`, `minted`, and the `comment` package's `comment`, whose documentation says that everything
-between `\begin{comment}` and `\end{comment}` is discarded (fixture `exclusions/20`). Extended by
+`lstlisting`, `minted`, the `comment` package's `comment`, whose documentation says that everything
+between `\begin{comment}` and `\end{comment}` is discarded (fixture `exclusions/20`), and Sweave's `Sinput`,
+`Soutput` and `Scode`, which `Sweave.sty` defines as `fancyvrb` verbatim environments. Extended by
 `xtex.toml`.
 
 The verbatim **command** set is `\verb` and `\verb*` from the LaTeX kernel, `\lstinline` from `listings`, and

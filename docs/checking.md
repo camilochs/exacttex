@@ -204,7 +204,7 @@ The class of things that are advisory and not errors:
 | Code | Condition | Printed |
 |---|---|---|
 | `XT2001` | The document contains `@cite`, and the bibliography is `Unavailable` (see §7) — the advisory is about the file, never about a key | by default |
-| `XT2002` | An `@word(…)` in prose that no construct claims and that reads like a command — `@eqref(eq:x)`, `@citeyear(k)`. The bytes are transported, so they reach the PDF as literal text with exit 0; the advisory names the reference or citation commands that are checked | by default |
+| `XT2002` | An `@word(…)` in prose that no construct claims and that reads like a command — `@eqref(eq:x)`, `@citeyear(k)`. The bytes are transported, so they reach the PDF as literal text with exit 0; the advisory names the reference or citation commands that are checked. Also a construct written inside a command's data argument — `\subfloat[@id(tab:x)…]` — where grammar §8 reads none: the advisory names the command, and an `@id` there declares nothing, so every reference to it is `XT1003` | by default |
 | `XT1015` | Under `--verified`: the record itself cannot be read, so nothing in it is replayed | by default |
 | `XT1016` | Under `--verified`: the claim was edited after it was verified, so the recorded verdict no longer speaks for it | by default |
 | `XT1017` | Under `--verified`: the verdict is older than the window, or carries a date that cannot be read | by default |
@@ -323,6 +323,8 @@ Three forms, all found:
 \begin{thebibliography}{9}
   \bibitem{knuth1984} ...        % entries inside the document itself
   \bibitem[Knu84]{knuth1984b} ...
+  \bibitem {knuth1986} ...       % a space before the key, which TeX skips
+  \harvarditem[Knuth]{Knuth}{1997}{knuth1997} ...   % the harvard form natbib reads; the key is last
 \end{thebibliography}
 ```
 

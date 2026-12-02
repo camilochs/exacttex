@@ -395,6 +395,9 @@ fn verbatim_environments_hide_constructs() {
         "verbatimtab",
         "listing",
         "lstlisting",
+        "Sinput",
+        "Soutput",
+        "Scode",
     ] {
         let input = format!("\\begin{{{name}}}\n@ref(a)\n\\end{{{name}}}\n@ref(b)");
         assert_eq!(

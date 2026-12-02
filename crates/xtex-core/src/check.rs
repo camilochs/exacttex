@@ -536,6 +536,30 @@ fn construct_shaped_text_diagnostics(
             blame: Blame::Unresolved,
         });
     }
+    // The same condition one level down: a construct written where §8 reads
+    // none. The message names the command, because that is what to change.
+    for (span, command) in crate::scanner::constructs_in_arguments(bytes) {
+        let shape = &bytes[span.start()..span.end()];
+        let shown = match shape.iter().position(|byte| *byte == b')') {
+            Some(close) => &shape[..=close],
+            None => shape,
+        };
+        diagnostics.push(Diagnostic {
+            code: "XT2002",
+            entity: EntityClass::UnknownOpen,
+            name: Some(String::from_utf8_lossy(crate::scanner::at_command(shape)).into_owned()),
+            source,
+            span,
+            message: format!(
+                "`{}` is inside an argument of `{}`, where constructs are not read, and is typeset as literal text",
+                String::from_utf8_lossy(shown),
+                String::from_utf8_lossy(&bytes[command.start()..command.end()]),
+            ),
+            related: Vec::new(),
+            severity: Severity::Advisory,
+            blame: Blame::Unresolved,
+        });
+    }
 }
 
 fn block_kind(kind: EntryToken) -> Option<BlockKind> {
@@ -1024,6 +1048,44 @@ mod tests {
         );
         let names: Vec<_> = found.iter().filter_map(|d| d.name.as_deref()).collect();
         assert_eq!(names, ["nameref", "vref"], "{found:?}");
+    }
+
+    #[test]
+    fn a_construct_inside_a_data_argument_is_an_advisory_naming_the_command() {
+        // The corpus campaign's largest cause of error records (#219): the
+        // label of a subfloat written as `@id`, and nothing said about it.
+        let found = document_diagnostics(
+            "\\subfloat[@id(tab:x)Statistics @cite(k)]{body}\n\\centerline{\\scalebox{0.5}{@ref(fig:y)}}",
+        );
+        let said: Vec<_> = found.iter().map(|d| d.message.as_str()).collect();
+        assert_eq!(found.len(), 3, "{said:?}");
+        for diagnostic in &found {
+            assert_eq!(diagnostic.code, "XT2002");
+            assert_eq!(diagnostic.severity, Severity::Advisory);
+        }
+        assert!(
+            said[0].starts_with("`@id(tab:x)` is inside an argument of `\\subfloat`"),
+            "{said:?}"
+        );
+        assert!(
+            said[1].starts_with("`@cite(k)` is inside an argument of `\\subfloat`"),
+            "{said:?}"
+        );
+        assert!(
+            said[2].starts_with("`@ref(fig:y)` is inside an argument of `\\scalebox`"),
+            "{said:?}"
+        );
+        assert_eq!(found[0].span.start(), "\\subfloat[".len());
+    }
+
+    #[test]
+    fn a_construct_in_a_definition_a_code_font_or_a_caption_raises_no_advisory() {
+        // A definition's body is not typeset, `\texttt` is how prose shows
+        // the token, a comment inside an argument still hides its bytes, and
+        // a caption is prose: the construct there is read, not reported.
+        let quiet = "\\newcommand{\\see}{@ref(a)}\n\\texttt{@ref(b)}\n\\centerline{x % @ref(c)\n}\n\\caption{see @ref(d)}";
+        let found = document_diagnostics(quiet);
+        assert!(found.is_empty(), "{found:?}");
     }
 
     #[test]

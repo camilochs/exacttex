@@ -208,6 +208,37 @@ mod tests {
     }
 
     #[test]
+    fn a_label_inside_a_listing_caption_is_a_declaration() {
+        // The shape the corpus carries (arXiv 2212.14779), unbraced and
+        // braced. pdflatex resolves both references: `listings` typesets the
+        // caption, where the `\label` runs (#213).
+        let text = "\\begin{lstlisting}[caption=\\texttt{Math.abs} Implementation\\label{lst:math-abs}]\nx\n\\end{lstlisting}\n\
+                    \\begin{lstlisting}[language=Java, caption={Braced \\label{lst:braced}}]\ny\n\\end{lstlisting}";
+        let found = built(text);
+        for name in ["lst:math-abs", "lst:braced"] {
+            assert!(found.contains(name), "{name} missing from {found:?}");
+        }
+    }
+
+    #[test]
+    fn a_label_in_a_commented_header_option_declares_nothing() {
+        let found = built(
+            "\\begin{lstlisting}[label={lst:kept}, caption=Kept % \\label{lst:commented}\n]\nx\n\\end{lstlisting}",
+        );
+        assert!(found.contains("lst:kept"));
+        assert!(!found.contains("lst:commented"));
+    }
+
+    #[test]
+    fn a_computed_label_in_a_listing_caption_makes_the_inventory_unavailable() {
+        let found = built("\\begin{lstlisting}[caption=X\\label{\\jobname}]\nx\n\\end{lstlisting}");
+        assert_eq!(
+            found,
+            Inventory::Unavailable(Unavailable::UnreadableLabelOption)
+        );
+    }
+
+    #[test]
     fn a_computed_label_option_makes_the_inventory_unavailable() {
         // What cannot be read might declare a label, so nothing may be called
         // absent. The same all-or-nothing rule as the bibliography.
@@ -251,6 +282,18 @@ mod tests {
         let found = built("\\label{sec:a}\n\\end{document}\n\\label{sec:late}\n");
         assert!(found.contains("sec:a"));
         assert!(!found.contains("sec:late"), "{found:?}");
+    }
+
+    #[test]
+    fn a_label_between_two_sweave_blocks_is_a_declaration() {
+        // arXiv 1803.08424: each block carries one `$` of R code. Read as
+        // prose the two paired up as inline math around the figure (#217).
+        let found = built(
+            "\\begin{Sinput}\nmodel <- fit$par\n\\end{Sinput}\n\
+             \\begin{figure}\\caption{C}\\label{fig:x}\\end{figure}\n\
+             \\begin{Sinput}\nplot(d$price)\n\\end{Sinput}\n",
+        );
+        assert!(found.contains("fig:x"), "{found:?}");
     }
 
     #[test]

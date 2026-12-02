@@ -28,6 +28,12 @@ pub(crate) const MAX_UNKNOWN_COMMAND_GROUPS: usize = 16;
 /// Nothing in it is typeset, so nothing in it is a construct; read as prose
 /// it declared labels and cited keys from a commented-out draft (corpus
 /// E2, arXiv 2601.02404, 33 constructs in one 690-line comment).
+///
+/// `Sinput`, `Soutput` and `Scode` are where Sweave puts R code and its
+/// output. `Sweave.sty` (R sources, `share/texmf/tex/latex/Sweave.sty`, read
+/// 2026-12-02) defines the three with `\DefineVerbatimEnvironment{…}{Verbatim}`.
+/// Read as prose, a `$` of R code opened inline math and hid the `\label`
+/// between two blocks (arXiv 1803.08424, #217).
 pub const DEFAULT_VERBATIM_ENVIRONMENTS: &[&str] = &[
     "verbatim",
     "verbatim*",
@@ -37,6 +43,9 @@ pub const DEFAULT_VERBATIM_ENVIRONMENTS: &[&str] = &[
     "lstlisting",
     "minted",
     "comment",
+    "Sinput",
+    "Soutput",
+    "Scode",
 ];
 
 /// Environments whose bodies are display math.

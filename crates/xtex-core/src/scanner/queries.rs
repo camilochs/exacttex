@@ -230,6 +230,69 @@ pub fn construct_shaped_text(bytes: &[u8]) -> Vec<Span> {
     found
 }
 
+/// Every construct written inside a command's data argument, with the
+/// span of that command's name.
+///
+/// §8 makes a data argument an exclusion region, so `\\subfloat[@id(x)…]`
+/// declares nothing: the bytes are transported and typeset as they stand.
+/// The advisory built on this is what tells the author (#219). Found by
+/// scanning the argument as the prose it would be, so a comment, math or a
+/// verbatim command inside it still hides its bytes. A definition's body
+/// is not searched, because nothing in it has been typeset, and neither is
+/// `\\texttt`, which grammar §8 names as how prose shows a literal token.
+#[must_use]
+pub fn constructs_in_arguments(bytes: &[u8]) -> Vec<(Span, Span)> {
+    let mut found = Vec::new();
+    for piece in scan(bytes) {
+        if let Piece::Arguments(span) = piece {
+            constructs_in_argument(bytes, span.start(), span.end(), &mut found);
+        }
+    }
+    found
+}
+
+fn constructs_in_argument(bytes: &[u8], start: usize, end: usize, found: &mut Vec<(Span, Span)>) {
+    let name_start = start + 1;
+    let mut name_end = name_start;
+    while name_end < end && bytes[name_end].is_ascii_alphabetic() {
+        name_end += 1;
+    }
+    let name = &bytes[name_start..name_end];
+    if name == b"texttt"
+        || DEFINITION_COMMANDS
+            .iter()
+            .any(|command| command.as_bytes() == name)
+    {
+        return;
+    }
+    let command = Span::new(
+        u32::try_from(start).unwrap_or(u32::MAX),
+        u32::try_from(name_end).unwrap_or(u32::MAX),
+    );
+    // Past the command's own name the bytes scan as prose would, which is
+    // the question: what would have been a construct here.
+    for piece in scan(&bytes[name_end..end]) {
+        match piece {
+            Piece::Construct { span, .. } | Piece::Malformed { span, .. } => found.push((
+                Span::new(
+                    u32::try_from(name_end + span.start()).unwrap_or(u32::MAX),
+                    u32::try_from(name_end + span.end()).unwrap_or(u32::MAX),
+                ),
+                command,
+            )),
+            Piece::Arguments(span) => {
+                constructs_in_argument(
+                    bytes,
+                    name_end + span.start(),
+                    name_end + span.end(),
+                    found,
+                );
+            }
+            _ => {}
+        }
+    }
+}
+
 fn shapes_in(bytes: &[u8], start: usize, end: usize, found: &mut Vec<Span>) {
     for piece in scan(&bytes[start..end]) {
         match piece {
@@ -389,11 +452,16 @@ pub fn substitution_separator(bytes: &[u8], start: usize, end: usize) -> Option<
 /// `\begin{lstlisting}` inside a comment or another verbatim body never
 /// reaches this.
 ///
+/// A `\label{…}` written inside an option value declares too:
+/// `[caption=Example\label{lst:x}]` is how many authors label a listing,
+/// and `listings` typesets the caption, where that `\label` runs (corpus
+/// campaign: ten references in one paper reported as undeclared, #213).
+///
 /// # Errors
 ///
-/// A `label` value that is not literal — a control sequence, inner braces,
-/// non-ASCII — or an option list whose `]` cannot be found returns the span
-/// it stopped at. The caller makes the whole inventory unavailable: a
+/// A `label` value or a `\label` name that is not literal — a control
+/// sequence, inner braces, non-ASCII — or an option list whose `]` cannot be
+/// found returns the span it stopped at. The caller makes the whole inventory unavailable: a
 /// half-read inventory turns correct references into false errors.
 pub fn listing_header_labels(bytes: &[u8]) -> Result<Vec<(String, Span)>, Span> {
     const LABEL_OPTION_ENVIRONMENTS: &[&str] = &["lstlisting"];
@@ -441,6 +509,27 @@ pub fn listing_header_labels(bytes: &[u8]) -> Result<Vec<(String, Span)>, Span> 
                     }
                     continue;
                 }
+                b'\\' if command_at(slice, at, b"\\label") => {
+                    match read_label_command(slice, at + b"\\label".len()) {
+                        Ok((name, open, end)) => {
+                            found.push((
+                                name,
+                                Span::new(
+                                    u32::try_from(start + open).unwrap_or(u32::MAX),
+                                    u32::try_from(start + end).unwrap_or(u32::MAX),
+                                ),
+                            ));
+                            at = end + 1;
+                            continue;
+                        }
+                        Err(stop) => {
+                            return Err(Span::new(
+                                u32::try_from(start + at).unwrap_or(u32::MAX),
+                                u32::try_from(start + stop).unwrap_or(u32::MAX),
+                            ));
+                        }
+                    }
+                }
                 b'{' => depth += 1,
                 b'}' => depth = depth.saturating_sub(1),
                 b',' | b']' if depth == 0 => {
@@ -469,6 +558,56 @@ pub fn listing_header_labels(bytes: &[u8]) -> Result<Vec<(String, Span)>, Span> 
         }
     }
     Ok(found)
+}
+
+/// Whether the control word `name` (with its backslash) starts at `at`:
+/// not escaped, and not the head of a longer control word.
+fn command_at(slice: &[u8], at: usize, name: &[u8]) -> bool {
+    slice[at..].starts_with(name)
+        && !is_escaped(slice, at)
+        && !slice
+            .get(at + name.len())
+            .is_some_and(u8::is_ascii_alphabetic)
+}
+
+/// Reads the arguments of a `\label` whose name ends at `cursor`: an
+/// optional `[…]`, then `{name}`. Returns the trimmed name and the byte
+/// range of the braced text, or the offset where a literal name stopped
+/// being readable (a control sequence, an inner brace, a missing `}`).
+fn read_label_command(slice: &[u8], mut cursor: usize) -> Result<(String, usize, usize), usize> {
+    while matches!(slice.get(cursor), Some(b' ' | b'\t')) {
+        cursor += 1;
+    }
+    if slice.get(cursor) == Some(&b'[') {
+        let close = slice[cursor..]
+            .iter()
+            .position(|byte| *byte == b']')
+            .ok_or(cursor)?;
+        cursor += close + 1;
+    }
+    if slice.get(cursor) != Some(&b'{') {
+        return Err(cursor);
+    }
+    let open = cursor + 1;
+    let close = open
+        + slice[open..]
+            .iter()
+            .position(|byte| matches!(byte, b'}' | b'{' | b'\\'))
+            .ok_or(open)?;
+    if slice[close] != b'}' {
+        return Err(close);
+    }
+    let name = std::str::from_utf8(&slice[open..close])
+        .ok()
+        .map(str::trim)
+        .filter(|name| {
+            !name.is_empty()
+                && name
+                    .bytes()
+                    .all(|byte| byte.is_ascii() && !byte.is_ascii_control())
+        })
+        .ok_or(open)?;
+    Ok((name.to_owned(), open, close))
 }
 
 /// Reads one `key = value` option segment, keeping only a literal `label`.
