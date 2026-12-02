@@ -1512,6 +1512,41 @@ mod appendix_tests {
     }
 
     #[test]
+    fn an_environment_that_takes_the_counter_hides_the_float_around_it() {
+        let check = |body: &str| {
+            codes(&[(
+                "main.xtex",
+                &[
+                    "\\documentclass{article}\n\\begin{document}\n",
+                    body,
+                    "\n\\end{document}\n",
+                ]
+                .concat(),
+            )])
+        };
+        let none: [String; 0] = [];
+        // arXiv 2011.14965 (#266): an algorithm set inside a figure.
+        let algorithm = "\\begin{figure}\\begin{algorithm2e}\\caption{A}@id(a:t)\\end{algorithm2e}\\end{figure}\n";
+        assert_eq!(check(&[algorithm, "Algorithm~@ref(a:t)"].concat()), none);
+        assert_eq!(
+            check(&[algorithm, "Figure~@ref(a:t)"].concat()),
+            ["XT1020 a:t"]
+        );
+        // arXiv 2011.10616: `floatrow` sets a table beside a figure in one
+        // `figure`. An environment the list does not know gives no class.
+        let row =
+            "\\begin{figure}\\begin{floatrow}\\caption{T}@id(t)\\end{floatrow}\\end{figure}\n";
+        assert_eq!(check(&[row, "Table~@ref(t)"].concat()), none);
+        // The environments that leave the float's counter in charge.
+        for inner in ["subfigure", "center", "minipage"] {
+            let nested = format!(
+                "\\begin{{figure}}\\begin{{{inner}}}\\caption{{F}}@id(f)\\end{{{inner}}}\\end{{figure}}\nTable~@ref(f)"
+            );
+            assert_eq!(check(&nested), ["XT1020 f"], "{inner}");
+        }
+    }
+
+    #[test]
     fn a_figure_whose_image_is_nowhere_still_reports_it() {
         // The fix accepts more, never everything: a name that resolves from
         // neither place is still the missing file it always was.

@@ -80,6 +80,11 @@ environment (starred or not, nested `subfigure`, `minipage` and `tabular` includ
 class, and so do the floats packages add — `sidewaysfigure`, `sidewaystable`, `wrapfigure`, `wraptable`
 and `longtable`; an `@id` after `\captionof{figure}{…}` or `\captionof{table}{…}` gives the kind named in
 the first argument; an `@id` inside a display-math body gives `Equation`; anything unmodelled gives `?O`.
+Between an `@id` and the float that gives it a class, only an environment known to leave the float's
+counter in charge may stand: `subfigure`, `subtable`, `center`, `minipage`, `tabular` and its relatives,
+`threeparttable`, `adjustbox`, the size environments. Under any other environment the name is `?O`:
+`floatrow` sets a table beside a figure inside one `figure`, and a package's own float inside a `figure`
+carries its own number. `algorithm2e` and `algorithm2e*` are floats of class `Algorithm`.
 A typed block is the float it lowers to: an `@id` in its `caption` field gives the block's class, and a
 `\label` written there declares its name as it would inside `\caption{…}`.
 [`grammar.md`](grammar.md) §4 has the switch, the two body rules and the caption written by hand.
