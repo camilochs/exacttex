@@ -65,6 +65,18 @@ pub fn is_display_math_region(region: &[u8]) -> bool {
         && is_display_math_name(&region[open + b"\\end{".len()..region.len() - 1])
 }
 
+/// Whether a region is an inline-math body, `$…$`.
+///
+/// LaTeX defines a `\\label` wherever it is expanded, and authors label a
+/// line of an `algorithmic` block from inside the `$…$` of its statement
+/// (arXiv 2304.09850, #238). Constructs are still not recognised here.
+fn is_inline_math(region: &[u8]) -> bool {
+    region.len() >= 2
+        && region.starts_with(b"$")
+        && !region.starts_with(b"$$")
+        && region.ends_with(b"$")
+}
+
 fn is_display_math_name(name: &[u8]) -> bool {
     DISPLAY_MATH_ENVIRONMENTS
         .iter()
@@ -128,7 +140,13 @@ pub fn readable_content(bytes: &[u8]) -> Vec<Span> {
     for (index, piece) in pieces.iter().enumerate() {
         match piece {
             Piece::Text(span) => spans.push(*span),
-            Piece::Excluded(span) if body[index] || is_display(piece) => spans.push(*span),
+            Piece::Excluded(span)
+                if body[index]
+                    || is_display(piece)
+                    || is_inline_math(&bytes[span.start()..span.end()]) =>
+            {
+                spans.push(*span);
+            }
             Piece::Arguments(span) => {
                 let region = &bytes[span.start()..span.end()];
                 let defines = region.strip_prefix(b"\\").is_some_and(|rest| {
