@@ -892,6 +892,25 @@ mod appendix_tests {
     }
 
     #[test]
+    fn a_renamed_float_name_silences_the_prose_word_for_that_class_only() {
+        // arXiv 1505.06440 (#242): figures renamed "Supplemental Table".
+        let body = "\\begin{document}\n\\begin{figure}\\caption{S}@id(suptab1)\\end{figure}\n\\begin{table}\\caption{T}@id(tab:t)\\end{table}\nSupplemental Table~@ref(suptab1) and Figure~@ref(tab:t).\n\\end{document}\n";
+        let renamed = format!(
+            "\\documentclass{{article}}\n\\renewcommand{{\\figurename}}{{Supplemental Table}}\n{body}"
+        );
+        assert_eq!(codes(&[("main.xtex", renamed.as_str())]), ["XT1020 tab:t"]);
+
+        // The vocabulary's own word, or a redefinition in a comment, renames nothing.
+        let own = format!(
+            "\\documentclass{{article}}\n\\renewcommand{{\\figurename}}{{Fig.}}\n% \\renewcommand{{\\figurename}}{{Scheme}}\n{body}"
+        );
+        assert_eq!(
+            codes(&[("main.xtex", own.as_str())]),
+            ["XT1020 suptab1", "XT1020 tab:t"]
+        );
+    }
+
+    #[test]
     fn a_figure_whose_image_is_nowhere_still_reports_it() {
         // The fix accepts more, never everything: a name that resolves from
         // neither place is still the missing file it always was.
