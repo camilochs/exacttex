@@ -331,7 +331,14 @@ fn soften_keys_bibtex_matches(
         let Some(cited) = diagnostic.name.as_deref() else {
             continue;
         };
-        let Some(defined) = keys.iter().find(|key| key.eq_ignore_ascii_case(cited)) else {
+        // Only a key of a `.bib` database: BibTeX writes the entry under the
+        // spelling that was cited. An entry written by hand in the document
+        // (`\\bibitem{lounesto}`) is matched by LaTeX itself, exactly, and
+        // `\\cite{Lounesto}` prints "[?]" (arXiv 2201.02246, a real defect).
+        let Some(defined) = keys
+            .iter()
+            .find(|key| key.eq_ignore_ascii_case(cited) && !declared.inline_keys.contains(*key))
+        else {
             continue;
         };
         diagnostic.message = format!(
@@ -972,6 +979,9 @@ mod appendix_tests {
             codes(&[("main.xtex", bibtex), ("refs.bib", bib)]),
             ["XT2005 keyMultiRobot2023", "XT1005 nowhere"]
         );
+        // Entries written in the document are matched by LaTeX, exactly.
+        let by_hand = "\\documentclass{article}\n\\begin{document}\n@cite(Lounesto)\n\\begin{thebibliography}{1}\n\\bibitem{lounesto} P.\n\\end{thebibliography}\n\\end{document}\n";
+        assert_eq!(codes(&[("main.xtex", by_hand)]), ["XT1005 Lounesto"]);
         let biblatex = "\\documentclass{article}\n\\addbibresource{refs.bib}\n\\begin{document}\n@cite(keyMultiRobot2023)\n\\end{document}\n";
         assert_eq!(
             codes(&[("main.xtex", biblatex), ("refs.bib", bib)]),
