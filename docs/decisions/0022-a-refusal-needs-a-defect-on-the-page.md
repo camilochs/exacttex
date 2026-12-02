@@ -26,12 +26,16 @@ dropped the fields that followed bytes it could not read, also with exit 0.
 1. **`XT1003` only when the name is written nowhere else.** If the name occurs anywhere in the
    sources apart from the references to it, something may declare it there, and the report is advisory
    `XT2004` with the place. The search covers text, the arguments of commands, mathematics and both
-   branches of a conditional. It leaves out comments, what `\iffalse` switches off, the calls of macros
-   that discard their arguments and the environments the document switches off.
+   branches of a conditional. It leaves out comments, verbatim regions, internal code between
+   `\makeatletter` and `\makeatother`, the text after `\end{document}`, what `\iffalse` switches off,
+   the calls of macros that discard their arguments and the environments the document switches off.
 2. **A prefix against the class is advisory `XT2007`.** The word before a reference prints, and a wrong
    one stays error `XT1020`.
-3. **An annotation the compiler does not read is an error.** `XT1022` for a construct inside a
-   command's argument, `XT1008` for bytes that cannot begin a field of a typed block.
+3. **Two annotations the compiler does not read are errors.** `XT1022` for a construct inside a data
+   argument of a command in running text (`\subfloat[A @id(fig:a)]{…}`), `XT1008` for bytes that cannot
+   begin a field of a typed block. Elsewhere such a construct is still copied as text with no
+   diagnostic: in mathematics, in a conditional, and in internal code between `\makeatletter` and
+   `\makeatother`. A construct inside a text-bearing argument such as `\caption{…}` is read as usual.
 
 ## What this costs
 

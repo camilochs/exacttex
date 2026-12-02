@@ -88,7 +88,7 @@ and `longtable`; an `@id` after `\captionof{figure}{…}` or `\captionof{table}{
 the first argument; an `@id` inside a display-math body gives `Equation`; anything unmodelled gives `?O`.
 Between an `@id` and the float that gives it a class, only an environment known to leave the float's
 counter in charge may stand: `subfigure`, `subtable`, `center`, `minipage`, `tabular` and its relatives,
-`threeparttable`, `adjustbox`, the size environments. Under any other environment the name is `?O`:
+`threeparttable`, `adjustbox`, and the size environments `small`, `footnotesize`, `scriptsize` and `tiny`. Under any other environment the name is `?O`:
 `floatrow` sets a table beside a figure inside one `figure`, and a package's own float inside a `figure`
 carries its own number. `algorithm2e` and `algorithm2e*` are floats of class `Algorithm`.
 A typed block is the float it lowers to: an `@id` in its `caption` field gives the block's class, and a
@@ -156,12 +156,12 @@ error.
 |---|---|---|
 | `XT1001` | Two `@id` constructs declare the same identifier in one document root, or an `@id` declares an identifier that a source `\label` the inventory read also declares | any |
 | `XT1002` | An identifier is empty or contains bytes an identifier may not | any |
-| `XT1003` | `@ref(x)` where no `@id` in the root declares `x` | any |
+| `XT1003` | `@ref(x)` where no `@id` and no `\label` the check reads declares `x`, and `x` is written nowhere else in the sources (§8); where it is written elsewhere the report is advisory `XT2004` | any |
 | `XT1022` | A construct written inside a command's argument, where constructs are not read: `\subfigure[A @id(fig:a)]{…}`. The bytes would reach the PDF as text, so the document is refused and the message names the command | always |
 | `XT1005` | `@cite(k)` where `k` is absent from a bibliography read completely | `Citation` |
 | `XT1006` | A `\figure` block whose image file does not resolve | `Figure` |
 | `XT1007` | A length with an unsupported unit, a `trim` that is not four lengths, or a percentage outside 0–100 | `Length` |
-| `XT1008` | A block field that is required and absent, or present and malformed, or bytes that cannot begin a field where one is expected (the fields after them used to be dropped without a word) | `Figure`, `Table` |
+| `XT1008` | A block field that is malformed, or bytes that cannot begin a field where one is expected. No field is required | `Figure`, `Table` |
 | `XT1009` | An `@import` path that does not resolve | any |
 | `XT1010` | Two sidecar records share one revision identifier | any |
 | `XT1011` | A sidecar record's `kind` disagrees with its construct | any |
@@ -486,7 +486,8 @@ ways than any list can hold: an alias of `\label`, a class's float macro that ta
 `label={x}` on `\lstinputlisting`, `legend to name=x` of pgfplots. So the check asks a question it can answer:
 is the name written anywhere in the sources, apart from the references to it? The search covers text, the
 arguments of commands, mathematics and both branches of a conditional, since TeX typesets one of them (what
-`\iffalse` switches off does not count); it leaves out comments, the calls of macros that discard their
+`\iffalse` switches off does not count); it leaves out comments, verbatim regions, internal code between
+`\makeatletter` and `\makeatother`, the text after `\end{document}`, the calls of macros that discard their
 arguments, the environments the document switches off, and the arguments of reference and citation commands. If the name is there, the report is advisory
 `XT2004`. If it is nowhere, the reference is to a typo or to a label that was deleted, and it is `XT1003`. Five
 batches of two hundred arXiv papers stand behind the rule: of 426 undeclared-name reports that two readers
