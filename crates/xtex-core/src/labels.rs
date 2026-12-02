@@ -246,6 +246,18 @@ mod tests {
     }
 
     #[test]
+    fn a_label_between_two_sweave_blocks_is_a_declaration() {
+        // arXiv 1803.08424: each block carries one `$` of R code. Read as
+        // prose the two paired up as inline math around the figure (#217).
+        let found = built(
+            "\\begin{Sinput}\nmodel <- fit$par\n\\end{Sinput}\n\
+             \\begin{figure}\\caption{C}\\label{fig:x}\\end{figure}\n\
+             \\begin{Sinput}\nplot(d$price)\n\\end{Sinput}\n",
+        );
+        assert!(found.contains("fig:x"), "{found:?}");
+    }
+
+    #[test]
     fn an_ordinary_label_is_found() {
         assert!(built("\\label{fig:x}").contains("fig:x"));
     }

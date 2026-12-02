@@ -962,8 +962,9 @@ classification bears data, which is the conservative default. Decided in issue #
 gap 3, where a construct in a caption was emitted literally into the PDF with exit 0.
 
 The default verbatim environment set is `verbatim`, `verbatim*`, `verbatimtab`, `Verbatim`, `listing`,
-`lstlisting`, `minted`, and the `comment` package's `comment`, whose documentation says that everything
-between `\begin{comment}` and `\end{comment}` is discarded (fixture `exclusions/20`). Extended by
+`lstlisting`, `minted`, the `comment` package's `comment`, whose documentation says that everything
+between `\begin{comment}` and `\end{comment}` is discarded (fixture `exclusions/20`), and Sweave's `Sinput`,
+`Soutput` and `Scode`, which `Sweave.sty` defines as `fancyvrb` verbatim environments. Extended by
 `xtex.toml`.
 
 The verbatim **command** set is `\verb` and `\verb*` from the LaTeX kernel, `\lstinline` from `listings`, and
