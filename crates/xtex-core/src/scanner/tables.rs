@@ -247,3 +247,15 @@ pub(crate) const TEXT_OPTIONAL_COMMANDS: &[&[u8]] = &[b"item"];
 pub(crate) fn if_name_is_not_a_conditional(name: &[u8]) -> bool {
     matches!(name, b"thenelse" | b"f")
 }
+
+/// Whether `bytes` begins with the `\fi` that closes a conditional: the
+/// whole control word, the next byte not a letter.
+///
+/// A prefix test closed the region at `\fill`, `\figurename` or `\fixme`,
+/// and the rest of the branch was read as prose (#271; 37 of the thousand
+/// papers of the corpus campaign hold such a word inside a conditional).
+pub(crate) fn closes_a_conditional(bytes: &[u8]) -> bool {
+    bytes
+        .strip_prefix(b"\\fi")
+        .is_some_and(|rest| !rest.first().is_some_and(u8::is_ascii_alphabetic))
+}

@@ -1250,7 +1250,7 @@ mod tests {
         let (_, diagnostics, _, _) =
             run_check(&dir.join("main.xtex").to_string_lossy()).expect("check project");
         assert_eq!(diagnostics.len(), 1);
-        assert_eq!(diagnostics[0].code, "XT1004");
+        assert_eq!(diagnostics[0].code, "XT2007");
         assert_eq!(diagnostics[0].name.as_deref(), Some("image:new"));
     }
 }

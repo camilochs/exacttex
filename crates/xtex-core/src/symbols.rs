@@ -779,6 +779,8 @@ const FLOAT_ENVIRONMENTS: &[(&str, EntityClass)] = &[
     ("table*", EntityClass::Table),
     ("algorithm", EntityClass::Algorithm),
     ("algorithm*", EntityClass::Algorithm),
+    ("algorithm2e", EntityClass::Algorithm),
+    ("algorithm2e*", EntityClass::Algorithm),
     ("sidewaysfigure", EntityClass::Figure),
     ("sidewaysfigure*", EntityClass::Figure),
     ("sidewaystable", EntityClass::Table),
@@ -789,12 +791,15 @@ const FLOAT_ENVIRONMENTS: &[(&str, EntityClass)] = &[
     ("longtable*", EntityClass::Table),
 ];
 
-/// What the final view of `document` does not carry.
+/// What the final view of `document` does not carry: the withdrawn half of a
+/// revision, and the body of an environment the sources switch off (#269).
 fn withdrawn_in(sources: &Sources, document: &Document) -> Vec<Span> {
     sources
         .get(document.source())
         .map_or_else(Vec::new, |source| {
-            crate::scanner::withdrawn_content(source.bytes())
+            let mut gone = crate::scanner::withdrawn_content(source.bytes());
+            gone.extend(crate::labels::switched_off(sources, source.bytes()));
+            gone
         })
 }
 
@@ -803,16 +808,60 @@ const fn holds(outer: Span, inner: Span) -> bool {
     outer.start() <= inner.start() && inner.end() <= outer.end()
 }
 
-/// Every closed float in `bytes`, with the class it gives and its span.
+/// Environments that may stand between a name and the float around it and
+/// leave the float's counter in charge of the name.
+///
+/// Counted on the thousand papers of the corpus campaign, 11,067 labels
+/// inside a known float: `subfigure` 796 times, `center` 447, `minipage`
+/// 221, `threeparttable` 23, `tabular` 20, `subtable` 12.
+const TRANSPARENT_ENVIRONMENTS: &[&str] = &[
+    "subfigure",
+    "subfigure*",
+    "subtable",
+    "subtable*",
+    "center",
+    "centering",
+    "minipage",
+    "tabular",
+    "tabular*",
+    "tabularx",
+    "tabulary",
+    "threeparttable",
+    "adjustbox",
+    "adjustwidth",
+    "flushleft",
+    "flushright",
+    "small",
+    "footnotesize",
+    "scriptsize",
+    "tiny",
+];
+
+/// Every closed environment in `bytes` that decides the class of a name
+/// inside it, with its span: a float gives its class, and any environment
+/// that is neither a float nor in [`TRANSPARENT_ENVIRONMENTS`] gives the
+/// unknown type.
+///
+/// The second half is the rule of #266. A float's class used to be read
+/// through whatever stood between: `floatrow` sets a table beside a figure
+/// inside one `figure` environment (arXiv 2011.10616), and an unlisted
+/// algorithm environment inside a `figure` carries the algorithm's number
+/// (arXiv 2011.14965). Both were refused for a word that was right.
 fn float_bodies(bytes: &[u8]) -> Vec<(EntityClass, Span)> {
     crate::scanner::closed_environments(bytes)
         .into_iter()
         .filter_map(|(name, body)| {
             let name = &bytes[name.start()..name.end()];
-            FLOAT_ENVIRONMENTS
+            if let Some((_, class)) = FLOAT_ENVIRONMENTS
                 .iter()
                 .find(|(known, _)| known.as_bytes() == name)
-                .map(|(_, class)| (*class, body))
+            {
+                return Some((*class, body));
+            }
+            (!TRANSPARENT_ENVIRONMENTS
+                .iter()
+                .any(|known| known.as_bytes() == name))
+            .then_some((EntityClass::UnknownOpen, body))
         })
         .collect()
 }
@@ -843,7 +892,7 @@ fn floats_in(sources: &Sources, document: &Document) -> Vec<(EntityClass, Span)>
     floats
 }
 
-/// The class of the innermost float whose body holds `at`.
+/// The class the innermost environment of [`float_bodies`] around `at` gives.
 fn enclosing_float(floats: &[(EntityClass, Span)], at: usize) -> Option<EntityClass> {
     floats
         .iter()

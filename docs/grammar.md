@@ -176,7 +176,7 @@ it checks `@ref`, and knows nothing about the package that defines the command.
 The kernel provides `\ref` and `\pageref`; `hyperref` provides `\autoref`; `cleveref` provides `\cref`
 and `\Cref`. Every one of them resolves against the same declarations — `@id`, a typed block, or the author's
 own `\label` — and every one carries the prefix demand of [`decisions/0003`](decisions/0003-the-prefix-is-the-demand.md):
-`@cref(fig:x)` pointing at a `\table(fig:x)` is `XT1004`, and `@autoref(fig:ghost)` is `XT1003`. Rename
+`@cref(fig:x)` pointing at a `\table(fig:x)` is advisory `XT2007`, and `@autoref(fig:ghost)` is `XT1003`. Rename
 rewrites all five.
 
 `\cref` and `\Cref` accept a list, so their constructs do:
@@ -953,7 +953,8 @@ Fixture `checking/09`.
 `\newif\iffoo` defines a conditional and opens no region: the `\if…` control word after `\newif` is the
 command's argument. Read as an opener it has no `\fi`, and the rest of the file went to quarantine with no
 diagnostic — the TACL template does this in its preamble (corpus E2, arXiv 2301.00303). A later `\iffoo …
-\fi` is a conditional region like any other.
+\fi` is a conditional region like any other. The region ends at `\fi` as a whole control
+word: `\fill`, `\figurename` and `\fixme` begin with the same letters and close nothing.
 
 **Text-bearing arguments are prose.** A caption is a sentence, so the final mandatory argument of
 `\caption`, `\footnote`, `\footnotetext`, `\emph`, `\textbf`, `\textit`, `\underline`, `\mbox`, `\abstract`,
@@ -966,7 +967,7 @@ classification bears data, which is the conservative default. Decided in issue #
 gap 3, where a construct in a caption was emitted literally into the PDF with exit 0.
 
 A construct written inside a data argument is transported like the rest of the argument, and the checker says
-so with advisory `XT2002`, naming the command ([`checking.md`](checking.md) §4). A definition's body and
+so with error `XT1022`, naming the command ([`checking.md`](checking.md) §3). A definition's body and
 `\texttt` are exempt: nothing in the first has been typeset, and the second is how prose shows the token.
 
 The default verbatim environment set is `verbatim`, `verbatim*`, `verbatimtab`, `Verbatim`, `listing`,
@@ -974,6 +975,10 @@ The default verbatim environment set is `verbatim`, `verbatim*`, `verbatimtab`, 
 between `\begin{comment}` and `\end{comment}` is discarded (fixture `exclusions/20`), and Sweave's `Sinput`,
 `Soutput` and `Scode`, which `Sweave.sty` defines as `fancyvrb` verbatim environments. Extended by
 `xtex.toml`.
+
+An environment the document switches off with `\excludeversion{name}` or `\excludecomment{name}` is not
+in this set: its body is transported and lowered like any other text, and the checker leaves its constructs
+out ([`checking.md`](checking.md) §1).
 
 The verbatim **command** set is `\verb` and `\verb*` from the LaTeX kernel, `\lstinline` from `listings`, and
 `\mint` and `\mintinline` from `minted`. The last three are transcribed from unified-latex, which marks them

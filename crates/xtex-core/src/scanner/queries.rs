@@ -269,20 +269,65 @@ pub fn withdrawn_content(bytes: &[u8]) -> Vec<Span> {
     found
 }
 
-/// Regions holding content a reader may search.
+/// The parts of the conditional regions of `bytes` that LaTeX may typeset.
 ///
-/// Prose, plus every excluded region except a definition's, plus display-math
-/// bodies. A command's arguments are an exclusion region so that *constructs*
-/// are not recognised there; a reader looking for the author's own `\label`
-/// is asking a different question, and the answer differs only for
-/// definitions. A display body is excluded for the same reason and read for
-/// the same one: `\label{eq:x}` before `\end{align}` is where equations are
-/// labelled, and an inventory that skipped it called correct references
-/// undeclared (corpus E2, 17 labels in 6 papers).
+/// A conditional is excluded whole, because which branch runs is not known
+/// without running TeX. For a reader asking whether a name is written
+/// anywhere, both branches of `\ifjournal … \else … \fi` count: one of them
+/// is typeset, and a paper of the corpus campaign declares the same label in
+/// each (arXiv 2212.04008, #265). `\iffalse … \fi` is how authors switch
+/// text off, and only what follows its own `\else` counts.
 #[must_use]
-pub fn readable_content(bytes: &[u8]) -> Vec<Span> {
-    let pieces = scan(bytes);
-    let is_display = |piece: &Piece| matches!(piece, Piece::Excluded(span) if is_display_math_region(&bytes[span.start()..span.end()]));
+pub fn undecided_branches(bytes: &[u8]) -> Vec<Span> {
+    scan(bytes)
+        .into_iter()
+        .filter_map(|piece| {
+            let Piece::Excluded(span) = piece else {
+                return None;
+            };
+            let region = &bytes[span.start()..span.end()];
+            let rest = region.strip_prefix(b"\\if")?;
+            let name_len = rest.iter().take_while(|b| b.is_ascii_alphabetic()).count();
+            if &rest[..name_len] != b"false" {
+                return Some(span);
+            }
+            let from = span.start() + else_of_the_conditional(region)?;
+            Some(Span::new(
+                u32::try_from(from).unwrap_or(u32::MAX),
+                u32::try_from(span.end()).unwrap_or(u32::MAX),
+            ))
+        })
+        .collect()
+}
+
+/// Where the `\else` branch of the conditional that opens `region` begins.
+/// Nested conditionals are counted as the scanner counts them.
+fn else_of_the_conditional(region: &[u8]) -> Option<usize> {
+    let mut depth = 0usize;
+    let mut at = 0usize;
+    while at < region.len() {
+        let here = &region[at..];
+        if super::tables::closes_a_conditional(here) {
+            depth = depth.checked_sub(1)?;
+            at += b"\\fi".len();
+        } else if depth == 1 && here.starts_with(b"\\else") {
+            return Some(at + b"\\else".len());
+        } else if let Some(rest) = here.strip_prefix(b"\\if") {
+            let name_len = rest.iter().take_while(|b| b.is_ascii_alphabetic()).count();
+            if !super::tables::if_name_is_not_a_conditional(&rest[..name_len]) {
+                depth += 1;
+            }
+            at += b"\\if".len() + name_len;
+        } else {
+            at += 1;
+        }
+    }
+    None
+}
+
+/// Which pieces are part of a display body that an `@id` cut in several,
+/// apart from the piece that carries the delimiter.
+fn pieces_of_a_split_display(bytes: &[u8], pieces: &[Piece]) -> Vec<bool> {
     // A display body that holds an `@id` reaches here in several pieces:
     // the bytes before the construct, the construct, the bytes after it.
     // Only the last piece ends with the environment's `\end`, so the ones
@@ -322,6 +367,68 @@ pub fn readable_content(bytes: &[u8]) -> Vec<Span> {
             at -= 2;
         }
     }
+    // A `\\[…\\]` or `$$…$$` body is split the same way, and there it is the
+    // first piece that tells: it carries the opening delimiter and not the
+    // closing one. The rest are found from it, walking forward over each
+    // `@id` to the piece that closes the display (#270: a `\label` after an
+    // `@id` in one `\\[…\\]` was not read).
+    for first in 0..pieces.len() {
+        let Piece::Excluded(span) = &pieces[first] else {
+            continue;
+        };
+        let region = &bytes[span.start()..span.end()];
+        let closer: &[u8] = if region.starts_with(b"\\[") {
+            b"\\]"
+        } else if region.starts_with(b"$$") {
+            b"$$"
+        } else {
+            continue;
+        };
+        if region.len() >= 4 && region.ends_with(closer) {
+            continue;
+        }
+        let mut at = first;
+        while at + 2 < pieces.len() {
+            let (
+                Piece::Excluded(before),
+                Piece::Construct {
+                    kind: EntryToken::Id,
+                    span: id,
+                    ..
+                },
+                Piece::Excluded(after),
+            ) = (&pieces[at], &pieces[at + 1], &pieces[at + 2])
+            else {
+                break;
+            };
+            if before.end() != id.start() || id.end() != after.start() {
+                break;
+            }
+            body[at + 2] = true;
+            if bytes[after.start()..after.end()].ends_with(closer) {
+                break;
+            }
+            at += 2;
+        }
+    }
+    body
+}
+
+/// Regions holding content a reader may search.
+///
+/// Prose, plus every excluded region except a definition's, plus display-math
+/// bodies. A command's arguments are an exclusion region so that *constructs*
+/// are not recognised there; a reader looking for the author's own `\label`
+/// is asking a different question, and the answer differs only for
+/// definitions. A display body is excluded for the same reason and read for
+/// the same one: `\label{eq:x}` before `\end{align}` is where equations are
+/// labelled, and an inventory that skipped it called correct references
+/// undeclared (corpus E2, 17 labels in 6 papers).
+#[must_use]
+pub fn readable_content(bytes: &[u8]) -> Vec<Span> {
+    let pieces = scan(bytes);
+    let is_display = |piece: &Piece| matches!(piece, Piece::Excluded(span) if is_display_math_region(&bytes[span.start()..span.end()]));
+    let body = pieces_of_a_split_display(bytes, &pieces);
     let mut spans = Vec::new();
     for (index, piece) in pieces.iter().enumerate() {
         match piece {

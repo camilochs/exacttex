@@ -58,7 +58,7 @@ declared as: figure
 
 Every line is a fact the compiler already holds. `requires:` is the class the prefix demands
 ([`decisions/0003`](decisions/0003-the-prefix-is-the-demand.md)); `declared as:` is what the target actually
-is. When they disagree you are looking at `XT1004` before the compiler has run.
+is. When they disagree you are looking at advisory `XT2007` before the compiler has run.
 
 An unresolved reference says `not declared in this document root` rather than showing an empty popup, which
 is what an author sees for most of the time they are typing a name.

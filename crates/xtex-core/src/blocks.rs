@@ -166,6 +166,8 @@ pub enum BlockError {
     },
     /// A field has no `=`.
     MissingEquals(Span),
+    /// Bytes that cannot begin a field stand where a field is expected.
+    NotAField(Span),
     /// A placement letter LaTeX's float mechanism does not accept.
     BadPlacementByte {
         /// The offending byte's span, one byte long.
@@ -251,7 +253,9 @@ pub fn parse_block(
             at += 1;
         }
         if at == key_start {
-            break;
+            // The parser used to stop here and drop every field after this
+            // byte without a word (#268).
+            return Err(BlockError::NotAField(span(at, at + 1)));
         }
         let key = span(key_start, at);
 

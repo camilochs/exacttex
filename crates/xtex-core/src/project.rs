@@ -500,18 +500,53 @@ fn soften_names_another_command_carries(
     sources: &Sources,
     documents: &[crate::document::Document],
 ) {
+    if !diagnostics.iter().any(|d| d.code == "XT1003") {
+        return;
+    }
+    // Read once, whatever the number of reports: a paper of the corpus
+    // campaign raised a hundred of them over thirty files.
+    let read: Vec<(SourceId, &[u8])> = documents
+        .iter()
+        .filter_map(|document| {
+            let id = document.source();
+            Some((id, sources.get(id)?.bytes()))
+        })
+        .collect();
+    let live: Vec<_> = read
+        .iter()
+        .map(|(_, bytes)| crate::labels::live_content(sources, bytes))
+        .collect();
+    let searchable: Vec<_> = read
+        .iter()
+        .map(|(_, bytes)| where_a_name_may_be_written(sources, bytes))
+        .collect();
     for diagnostic in diagnostics.iter_mut().filter(|d| d.code == "XT1003") {
         let Some(name) = diagnostic.name.clone() else {
             continue;
         };
-        let carrier = documents.iter().find_map(|document| {
-            let id = document.source();
-            let bytes = sources.get(id)?.bytes();
-            crate::labels::live_content(sources, bytes)
-                .into_iter()
+        let carrier = read.iter().zip(&live).find_map(|((id, bytes), spans)| {
+            spans
+                .iter()
                 .find_map(|span| carrier_in(bytes, span.start(), span.end(), name.as_bytes()))
-                .map(|(command, at)| (id, command, at))
+                .map(|(command, at)| (*id, command, at))
         });
+        let written = || {
+            read.iter()
+                .zip(&searchable)
+                .find_map(|((id, bytes), spans)| {
+                    spans.iter().find_map(|span| {
+                        let at = span.start()
+                            + mention_in(&bytes[span.start()..span.end()], name.as_bytes())?;
+                        Some((
+                            *id,
+                            crate::source::Span::new(
+                                u32::try_from(at).unwrap_or(u32::MAX),
+                                u32::try_from(at + name.len()).unwrap_or(u32::MAX),
+                            ),
+                        ))
+                    })
+                })
+        };
         // A listing can escape to LaTeX inside its body (`escapechar`,
         // `escapeinside`), and authors label lines of code that way:
         // `x = 1 @\\label{line:a}@`. Whether that `\\label` runs depends on
@@ -541,6 +576,15 @@ fn soften_names_another_command_carries(
                 ),
                 format!("`\\label{{{name}}}` in a listing body here"),
             )
+        } else if let Some((source, at)) = written() {
+            (
+                source,
+                at,
+                format!(
+                    "identifier `{name}` is declared by no `\\label` the check reads; the name is written elsewhere in the source, where something the check does not read may declare it"
+                ),
+                format!("`{name}` is written here"),
+            )
         } else {
             continue;
         };
@@ -553,6 +597,108 @@ fn soften_names_another_command_carries(
         diagnostic.code = "XT2004";
         diagnostic.severity = Severity::Advisory;
     }
+}
+
+/// The spans of `bytes` where a name written is evidence that something
+/// declares it: text, the arguments of commands and mathematics.
+///
+/// A name written somewhere else than its references is declared there by
+/// something the check does not read: an alias of `\label`, an option such
+/// as `label={x}` or `legend to name=x`, the argument of a class's own float
+/// macro. Five batches of two hundred papers: of 426 undeclared-name reports
+/// that two readers called no defect, 425 had the name written elsewhere; of
+/// the 7 they called defects, none had (#265). A conditional's branches
+/// count, since one of them is typeset. Left out: comments and the other
+/// regions LaTeX does not typeset, and [`crate::labels::dead_regions`].
+fn where_a_name_may_be_written(sources: &Sources, bytes: &[u8]) -> Vec<crate::source::Span> {
+    use crate::scanner::Piece;
+    let dead = crate::labels::dead_regions(sources, bytes);
+    // What a reader of labels searches, and the arguments it leaves out: a
+    // definition's body, where `\\newcommand{\\mark}{\\label{x}}` writes the name.
+    let arguments = crate::scanner::scan(bytes)
+        .into_iter()
+        .filter_map(|piece| match piece {
+            Piece::Arguments(span) => Some(span),
+            _ => None,
+        });
+    crate::scanner::readable_content(bytes)
+        .into_iter()
+        .chain(arguments)
+        .chain(crate::scanner::undecided_branches(bytes))
+        .filter(|span| {
+            !dead
+                .iter()
+                .any(|gone| gone.start() <= span.start() && span.end() <= gone.end())
+        })
+        .collect()
+}
+
+/// The first place `name` stands in `region` as a whole name and not as the
+/// argument of a reference or citation command.
+fn mention_in(region: &[u8], name: &[u8]) -> Option<usize> {
+    let part_of_a_name =
+        |byte: &u8| byte.is_ascii_alphanumeric() || matches!(byte, b':' | b'_' | b'.' | b'-');
+    let mut from = 0usize;
+    while let Some(hit) = region[from..]
+        .windows(name.len())
+        .position(|window| window == name)
+        .map(|at| from + at)
+    {
+        from = hit + 1;
+        let whole = !hit
+            .checked_sub(1)
+            .is_some_and(|i| part_of_a_name(&region[i]))
+            && !region.get(hit + name.len()).is_some_and(part_of_a_name);
+        if whole && !commented(region, hit) && !in_a_reference(region, hit) {
+            return Some(hit);
+        }
+    }
+    None
+}
+
+/// Whether the byte at `at` is in a comment: an unescaped `%` stands before
+/// it on its line. An argument and a conditional's branch reach the search
+/// with their comments in them.
+fn commented(region: &[u8], at: usize) -> bool {
+    let mut i = region[..at]
+        .iter()
+        .rposition(|byte| *byte == b'\n')
+        .map_or(0, |newline| newline + 1);
+    while i < at {
+        match region[i] {
+            b'\\' => i += 2,
+            b'%' => return true,
+            _ => i += 1,
+        }
+    }
+    false
+}
+
+/// Whether the byte at `at` lies in an argument of a reference or citation
+/// command: the innermost `{…}` or `[…]` around it belongs to a control word
+/// that ends in `ref` or holds `cite`.
+fn in_a_reference(region: &[u8], at: usize) -> bool {
+    let (mut braces, mut brackets) = (0usize, 0usize);
+    let mut open = None;
+    for i in (0..at).rev() {
+        match region[i] {
+            b'}' => braces += 1,
+            b']' => brackets += 1,
+            b'{' if braces > 0 => braces -= 1,
+            b'[' if brackets > 0 => brackets -= 1,
+            b'{' | b'[' => {
+                open = Some(i);
+                break;
+            }
+            b'\n' if region.get(i + 1) == Some(&b'\n') => break,
+            _ => {}
+        }
+    }
+    let Some(command) = open.and_then(|open| command_before(region, open)) else {
+        return false;
+    };
+    let lower = command.to_ascii_lowercase();
+    lower.ends_with(b"ref") || lower.windows(4).any(|w| w == b"cite")
 }
 
 /// Where `\\label{name}` sits inside the body of a listing environment that
@@ -1359,6 +1505,152 @@ mod appendix_tests {
     }
 
     #[test]
+    fn an_undeclared_name_is_an_error_only_when_it_is_written_nowhere_else() {
+        let doc = |body: &str| {
+            [
+                "\\documentclass{article}\n\\begin{document}\n",
+                body,
+                "\n\\end{document}\n",
+            ]
+            .concat()
+        };
+        let check = |body: &str| codes(&[("main.xtex", &doc(body))]);
+        // Declared by something the check does not read: each is a
+        // construct one paper of the confirmation batch used (#265).
+        for body in [
+            "\\floatconts\n  {fig:x}\n  {\\caption{A}}\n  {\\includegraphics{a}}\nFigure~@ref(fig:x)",
+            "\\lstinputlisting[caption=Solver, label={fig:x}]{solver.py}\nListing~@ref(fig:x)",
+            "\\begin{axis}[legend to name=fig:x, xlabel=t]\\end{axis}\n@ref(fig:x)",
+            "\\newcommand{\\mark}{\\label{fig:x}}\n\\section{S}\\mark\n@ref(fig:x)",
+        ] {
+            assert_eq!(check(body), ["XT2004 fig:x"], "{body}");
+        }
+        // Declared in a branch of a conditional the check does not decide
+        // (arXiv 2212.04008 declares one table in each branch).
+        for body in [
+            "\\ifjournal\\begin{table}\\caption{A}\\label{fig:x}\\end{table}\\else\\begin{table*}\\caption{A}\\label{fig:x}\\end{table*}\\fi\n@ref(fig:x)",
+            "\\iffalse old \\else\\section{S}\\label{fig:x}\\fi\n@ref(fig:x)",
+        ] {
+            assert_eq!(check(body), ["XT2004 fig:x"], "{body}");
+        }
+        // Written nowhere else: a typo, a label that was deleted or
+        // commented out, a name only other references carry, a name that
+        // is part of a longer one.
+        for body in [
+            "\\begin{table}\\caption{A}\\label{tab:tbl15}\\end{table}\nTable~@ref(tab:tab15)",
+            "% \\label{sec:gone}\nSection~@ref(sec:gone)",
+            "\\iffalse\\section{S}\\label{sec:gone}\\fi\nSection~@ref(sec:gone)",
+            "\\ifjournal Long % \\label{sec:gone}\n\\else Short\\fi\nSection~@ref(sec:gone)",
+            "See \\ref{sec:gone}, \\cref{sec:a,sec:gone} and \\hyperref[sec:gone]{there}; @ref(sec:gone)",
+            "\\section{I}\\label{sec:gone-too}\n@ref(sec:gone)",
+        ] {
+            let found = check(body);
+            assert_eq!(found.len(), 1, "{body}: {found:?}");
+            assert!(found[0].starts_with("XT1003 "), "{body}: {found:?}");
+        }
+    }
+
+    #[test]
+    fn an_environment_that_takes_the_counter_hides_the_float_around_it() {
+        let check = |body: &str| {
+            codes(&[(
+                "main.xtex",
+                &[
+                    "\\documentclass{article}\n\\begin{document}\n",
+                    body,
+                    "\n\\end{document}\n",
+                ]
+                .concat(),
+            )])
+        };
+        let none: [String; 0] = [];
+        // arXiv 2011.14965 (#266): an algorithm set inside a figure.
+        let algorithm = "\\begin{figure}\\begin{algorithm2e}\\caption{A}@id(a:t)\\end{algorithm2e}\\end{figure}\n";
+        assert_eq!(check(&[algorithm, "Algorithm~@ref(a:t)"].concat()), none);
+        assert_eq!(
+            check(&[algorithm, "Figure~@ref(a:t)"].concat()),
+            ["XT1020 a:t"]
+        );
+        // arXiv 2011.10616: `floatrow` sets a table beside a figure in one
+        // `figure`. An environment the list does not know gives no class.
+        let row =
+            "\\begin{figure}\\begin{floatrow}\\caption{T}@id(t)\\end{floatrow}\\end{figure}\n";
+        assert_eq!(check(&[row, "Table~@ref(t)"].concat()), none);
+        // The environments that leave the float's counter in charge.
+        for inner in ["subfigure", "center", "minipage"] {
+            let nested = format!(
+                "\\begin{{figure}}\\begin{{{inner}}}\\caption{{F}}@id(f)\\end{{{inner}}}\\end{{figure}}\nTable~@ref(f)"
+            );
+            assert_eq!(check(&nested), ["XT1020 f"], "{inner}");
+        }
+    }
+
+    #[test]
+    fn an_environment_the_document_switches_off_declares_and_demands_nothing() {
+        // arXiv 2104.13795 (#269): the long version's citation and label sit
+        // in an environment `\excludeversion` switches off.
+        let doc = |preamble: &str, body: &str| {
+            [
+                "\\documentclass{article}\n",
+                preamble,
+                "\n\\begin{document}\n",
+                body,
+                "\n\\bibliography{refs}\n\\end{document}\n",
+            ]
+            .concat()
+        };
+        let check = |preamble: &str, body: &str| {
+            codes(&[
+                ("main.xtex", &doc(preamble, body)),
+                ("refs.bib", "@article{kept, title={T}}\n"),
+            ])
+        };
+        let none: [String; 0] = [];
+        let long = "\\begin{LONG}\nSee @cite(gone) and \\section{Proofs}@id(sec:proofs)\n\\end{LONG}\n@cite(kept)";
+        for switch in ["\\excludeversion{LONG}", "\\excludecomment{LONG}"] {
+            assert_eq!(check(switch, long), none, "{switch}");
+            // What the switched-off body declares is declared nowhere.
+            let found = check(switch, &[long, " Section~@ref(sec:proofs)"].concat());
+            assert_eq!(found, ["XT1003 sec:proofs"], "{switch}");
+        }
+        // Not switched off, or switched on as well: read as content.
+        for switch in ["", "\\excludeversion{LONG}\\includeversion{LONG}"] {
+            assert_eq!(check(switch, long), ["XT1005 gone"], "{switch}");
+        }
+    }
+
+    #[test]
+    fn a_label_after_an_id_in_one_display_is_read() {
+        // #270: the piece after the `@id` carries no opening delimiter, and
+        // the `\label` in it was not read. Annotating one name of two made
+        // the check refuse a document it accepted before.
+        let check = |display: &str| {
+            codes(&[(
+                "main.xtex",
+                &[
+                    "\\documentclass{article}\n\\begin{document}\n",
+                    display,
+                    "\nSee @ref(eq:c) and @ref(eq:d).\n\\end{document}\n",
+                ]
+                .concat(),
+            )])
+        };
+        let none: [String; 0] = [];
+        for display in [
+            "\\[ c @id(eq:c) + d \\label{eq:d} \\]",
+            "$$ c @id(eq:c) + d \\label{eq:d} $$",
+            "\\[ c \\label{eq:c} + d @id(eq:d) \\]",
+            "\\[ a @id(eq:m) + c \\label{eq:c} @id(eq:n) + d \\label{eq:d} \\]",
+        ] {
+            assert_eq!(check(display), none, "{display}");
+        }
+        // The walk ends where the display does: a comment after it is not
+        // part of the body.
+        let found = check("$$ c @id(eq:c) $$ text\n% \\label{eq:d}");
+        assert_eq!(found, ["XT1003 eq:d"]);
+    }
+
+    #[test]
     fn a_figure_whose_image_is_nowhere_still_reports_it() {
         // The fix accepts more, never everything: a name that resolves from
         // neither place is still the missing file it always was.
@@ -1408,7 +1700,7 @@ mod appendix_tests {
             ("front/b.xtex", "\\section{B}@id(fig:b)\n"),
             ("back/a.xtex", "\\section{A}@id(fig:a)\n"),
         ]);
-        assert_eq!(classes, ["XT1004 fig:b", "XT1004 fig:a"]);
+        assert_eq!(classes, ["XT2007 fig:b", "XT2007 fig:a"]);
     }
 }
 

@@ -147,9 +147,12 @@ pub fn check_with_labels(
     }
     label_collision_diagnostics(table, labels, &mut diagnostics);
     unresolved_reference_diagnostics(table, labels, &mut diagnostics);
+    // A prefix that disagrees with the class changes nothing on the page:
+    // advisory since #267. The word before the reference prints, and stays
+    // the error below.
     for (name, reference, demand, declaration) in table.inconsistent_references() {
         diagnostics.push(Diagnostic {
-            code: "XT1004",
+            code: "XT2007",
             entity: demand,
             name: Some(name.to_owned()),
             source: reference.payload.source,
@@ -164,7 +167,7 @@ pub fn check_with_labels(
                 span: declaration.payload.span,
                 message: format!("{} declared here", declaration.class.name()),
             }],
-            severity: Severity::Error,
+            severity: Severity::Advisory,
             blame: Blame::XtexConstruct,
         });
     }
@@ -577,20 +580,22 @@ fn construct_shaped_text_diagnostics(
             Some(close) => &shape[..=close],
             None => shape,
         };
+        // The author wrote an annotation and it would reach the page as
+        // text: an error since #268, where it was an advisory.
         diagnostics.push(Diagnostic {
-            code: "XT2002",
+            code: "XT1022",
             entity: EntityClass::UnknownOpen,
             name: Some(String::from_utf8_lossy(crate::scanner::at_command(shape)).into_owned()),
             source,
             span,
             message: format!(
-                "`{}` is inside an argument of `{}`, where constructs are not read, and is typeset as literal text",
+                "`{}` is inside an argument of `{}`, where constructs are not read: it would be typeset as literal text",
                 String::from_utf8_lossy(shown),
                 String::from_utf8_lossy(&bytes[command.start()..command.end()]),
             ),
             related: Vec::new(),
-            severity: Severity::Advisory,
-            blame: Blame::Unresolved,
+            severity: Severity::Error,
+            blame: Blame::XtexConstruct,
         });
     }
 }
@@ -685,6 +690,13 @@ fn block_error(source: SourceId, kind: BlockKind, error: BlockError, bytes: &[u8
         BlockError::MissingEquals(span) => (
             span,
             "field requires `=` and a value".to_owned(),
+            false,
+            false,
+        ),
+        BlockError::NotAField(span) => (
+            span,
+            "a field is expected here: a name of lower-case letters and `_`, then `=` and a value"
+                .to_owned(),
             false,
             false,
         ),
@@ -1051,6 +1063,25 @@ mod tests {
     }
 
     #[test]
+    fn bytes_that_cannot_begin_a_field_are_an_error_and_drop_nothing() {
+        // The parser stopped at `12` and dropped `caption` in silence: the
+        // block lowered to a figure with no caption, exit 0 (#268).
+        let found = document_diagnostics(
+            "\\figure(f) {\n  src = \"a.png\"\n  12 stray\n  caption = {C}\n}\n",
+        );
+        assert_eq!(found.len(), 1, "{found:?}");
+        assert_eq!(found[0].code, "XT1008");
+        assert_eq!(found[0].severity, Severity::Error);
+        assert!(
+            found[0].message.starts_with("a field is expected here"),
+            "{found:?}"
+        );
+        // A block whose fields all read is untouched.
+        let clean = document_diagnostics("\\figure(f) {\n  src = \"a.png\"\n  caption = {C}\n}\n");
+        assert!(clean.is_empty(), "{clean:?}");
+    }
+
+    #[test]
     fn an_unterminated_reference_command_is_named_as_written() {
         let found = document_diagnostics("see @Cref(sec:a\nmore");
         assert_eq!(found.len(), 1, "{found:?}");
@@ -1084,7 +1115,7 @@ mod tests {
     }
 
     #[test]
-    fn a_construct_inside_a_data_argument_is_an_advisory_naming_the_command() {
+    fn a_construct_inside_a_data_argument_is_an_error_naming_the_command() {
         // The corpus campaign's largest cause of error records (#219): the
         // label of a subfloat written as `@id`, and nothing said about it.
         let found = document_diagnostics(
@@ -1093,8 +1124,8 @@ mod tests {
         let said: Vec<_> = found.iter().map(|d| d.message.as_str()).collect();
         assert_eq!(found.len(), 3, "{said:?}");
         for diagnostic in &found {
-            assert_eq!(diagnostic.code, "XT2002");
-            assert_eq!(diagnostic.severity, Severity::Advisory);
+            assert_eq!(diagnostic.code, "XT1022");
+            assert_eq!(diagnostic.severity, Severity::Error);
         }
         assert!(
             said[0].starts_with("`@id(tab:x)` is inside an argument of `\\subfloat`"),
@@ -1153,14 +1184,18 @@ mod tests {
     #[test]
     fn prefix_and_prose_are_two_facts_and_may_both_fire() {
         // `Figure~@ref(fig:main)` on a table: the prefix demands a figure
-        // (XT1004) and so does the word (XT1020). Two contradictions, two
+        // (XT2007) and so does the word (XT1020). Two contradictions, two
         // diagnostics, neither hiding the other.
         let found = diagnostics(
             "\\table(fig:main) { caption = {T} } Figure~@ref(fig:main)",
             &Bibliography::Complete(BTreeSet::default()),
         );
         let codes: Vec<_> = found.iter().map(|d| d.code).collect();
-        assert_eq!(codes, ["XT1004", "XT1020"], "{found:?}");
+        assert_eq!(codes, ["XT2007", "XT1020"], "{found:?}");
+        // The prefix changes nothing on the page and stops no build (#267);
+        // the word prints, and does.
+        let severities: Vec<_> = found.iter().map(|d| d.severity).collect();
+        assert_eq!(severities, [Severity::Advisory, Severity::Error]);
     }
 
     #[test]
