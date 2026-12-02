@@ -98,6 +98,54 @@ Its registration is fixed before any of its papers is downloaded; its SHA-256 is
 `705894a094aeca70c852749969134d95e0261f9b50efa4dc7b899ede592a6340`. This section is pushed before the
 download starts.
 
+### Its result
+
+The batch was read once on 2026-12-02, from the week 04-30. Two readers labelled each of the 92
+distinct errors and agreed on all of them.
+
+| | |
+|---|---|
+| Files renamed and not annotated: no diagnostic, emitted byte for byte | 619 of 619 |
+| Error records after the mechanical annotation | 146, in 38 of 200 papers |
+| A defect of the published paper | 48 records in 18 papers |
+| An annotation the conversion wrote where none is read | 76 records in 15 papers |
+| A fault of the harness | 4 records in 1 paper |
+| A false positive of the compiler | 18 records in 6 papers |
+
+I had predicted that between 0 and 3 papers would hold a false positive. Six do, each for a construct
+none of the 800 earlier papers had: the JMLR class's `\floatconts`, a `label=` option on
+`\lstinputlisting`, `legend to name=` of pgfplots, a table set inside a figure by `floatrow`, an
+`algorithm2e` inside a figure, and a citation in an environment that `\excludeversion` switches off.
+
+## Two batches after a change of rules
+
+I wrote above that no batch would follow the confirmation batch. I withdraw that sentence, and this is
+why. Three never-read batches in a row showed new causes of false refusals after I had fixed the causes
+of the batch before. Fixing six more would have been the same move a fourth time. I changed three rules
+of the check (#265, #267, #268; `docs/decisions/0022`) and I now annotate a paper with the compiler's own
+`xtex adopt`, with no script of mine in between. A check with different rules has no measurement on
+papers it was not written against, and the batches above cannot give it one.
+
+So two more batches of two hundred papers are read, once each, by commit
+`f34d31db1c4af94b0c380aafd4c1aea7f9f02622`, main after pull request #272. They come from the same draw:
+the sixth batch takes the week 07-23 and the ones after it if it is short, and the seventh starts at the
+week after the last one the sixth opened. Nothing changes in the compiler between the two.
+
+Each paper is converted with `xtex adopt --in-place` and checked once. The two readers label every
+error, and every advisory that names an identifier or a key, without being told which is which: an
+error on a correct document is a false refusal, and a defect among the advisories is one the build was
+not stopped for. Both are reported, per batch and together.
+
+On the 1,000 papers of the five earlier batches this commit raises 137 distinct errors; the readers of
+those batches had called 136 of them defects and had not seen the other one. That figure is on papers
+the rules were written after, and it is not the one I report.
+
+The final batch and the confirmation batch stay as registered and are reported as they are.
+
+The registration of the two batches is fixed before any of their papers is downloaded; its SHA-256 is
+`62e2d3efc5c7a0a614d9760d509f4cbc7a1ccbaf212d1ae4402fd56f25e65748`. This section is pushed before the
+download starts.
+
 ## The registration
 
 What is run, with which files, what is reported and what I predict are written in a file kept with the
