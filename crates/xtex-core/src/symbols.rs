@@ -344,11 +344,17 @@ impl SymbolTable {
             .map_or_else(Vec::new, |source| {
                 crate::scanner::readable_content(source.bytes())
             });
+        let withdrawn = withdrawn_in(sources, document);
         document.walk(|node| {
             let (kind, construct) = match node {
                 Node::Construct { kind, span, .. } => (*kind, *span),
                 _ => return,
             };
+            // The sources are checked in the final view: what that view does
+            // not carry declares nothing and demands nothing (#249).
+            if withdrawn.iter().any(|gone| holds(*gone, construct)) {
+                return;
+            }
             let Some(payload) = payload_of(sources, node.source(), construct, kind) else {
                 return;
             };
@@ -784,6 +790,20 @@ const FLOAT_ENVIRONMENTS: &[(&str, EntityClass)] = &[
     ("longtable", EntityClass::Table),
     ("longtable*", EntityClass::Table),
 ];
+
+/// What the final view of `document` does not carry.
+fn withdrawn_in(sources: &Sources, document: &Document) -> Vec<Span> {
+    sources
+        .get(document.source())
+        .map_or_else(Vec::new, |source| {
+            crate::scanner::withdrawn_content(source.bytes())
+        })
+}
+
+/// Whether `inner` lies within `outer`.
+const fn holds(outer: Span, inner: Span) -> bool {
+    outer.start() <= inner.start() && inner.end() <= outer.end()
+}
 
 /// Every closed float in `bytes`, with the class it gives and its span.
 fn float_bodies(bytes: &[u8]) -> Vec<(EntityClass, Span)> {

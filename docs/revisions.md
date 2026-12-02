@@ -48,6 +48,21 @@ Recognition is enabled inside revision content, so a proposed sentence may carry
 checked like any other prose. That follows the 33 measured revisions in the corpus containing `\ref`,
 `\cite` or `\label`; treating the content as opaque would have made those dependencies invisible.
 
+The check reads a revision as the final view carries it, every proposal taken as accepted. The body of an
+`@add` and the new half of a `@sub` are read as the text around them is, their `\label` included. The body
+of a `@del`, the old half of a `@sub` and a `@note` declare nothing and demand nothing:
+
+| Document | `xtex check` |
+|---|---|
+| `@del(c1) {\section{Old}@id(sec:gone) text}` then `Section~@ref(sec:gone)` | XT1003: the final view has no `\label{sec:gone}` |
+| `@sub(c1) {\section{Old}@id(sec:a) -> \section{New}@id(sec:a)}` then `Section~@ref(sec:a)` | passes: `sec:a` is declared once |
+| `@del(c1) {\section{M}@id(sec:m)}` … `@add(c2) {\section{M}@id(sec:m)}` | passes: a section moved is declared once |
+| `@del(c1) {see Section~@ref(sec:nowhere)}` | passes: the sentence is not in the final view |
+| `@add(c1) {see Section~@ref(sec:nowhere)}` | XT1003 |
+
+So a proposal that would break a reference says so while it is still pending, and one that moves or rewrites
+a named passage does not raise a duplicate.
+
 ---
 
 ## 3 · The three views
@@ -240,8 +255,8 @@ writes an `@add` there, with `refs.xtexrev` beside it, as it would for `paper.xt
 who reads the file: not the scanner building a document, but the check collecting citation keys, the
 claims inventory and BibTeX. Each of them reads the **final view** of the bytes, every construct
 resolved as if accepted (`review::view_bytes`), because that is the view the sources are checked in: a
-proposed citation and the proposed entry it cites are consistent together, and a deletion still
-pending does not yet remove its key. Met raw, a construct made the bibliography unparsable, and an
+proposed citation and the proposed entry it cites are consistent together, and an entry proposed for
+deletion has no key. Met raw, a construct made the bibliography unparsable, and an
 unparsable bibliography silences every missing-key diagnostic — the failure that motivated this
 (2026-09-06).
 

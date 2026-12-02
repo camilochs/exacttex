@@ -83,6 +83,66 @@ fn is_display_math_name(name: &[u8]) -> bool {
         .any(|(known, _)| known.as_bytes() == name)
 }
 
+/// The bytes of a revision the final view drops, and the bytes it keeps.
+///
+/// `@add` keeps its body. `@del` and `@note` keep nothing. `@sub` drops its
+/// old half and keeps the new one. `None` for a construct that is not a
+/// revision, or a substitution with no separator.
+fn revision_halves(
+    bytes: &[u8],
+    kind: EntryToken,
+    construct: Span,
+) -> Option<(std::ops::Range<usize>, std::ops::Range<usize>)> {
+    let own = bytes.get(construct.start()..construct.end())?;
+    let open = construct.start() + own.iter().position(|byte| *byte == b'{')?;
+    let end = construct.end().checked_sub(1).filter(|end| *end > open)?;
+    match kind {
+        EntryToken::Add => Some((end..end, open + 1..end)),
+        EntryToken::Del | EntryToken::Note => Some((open + 1..end, end..end)),
+        EntryToken::Sub => {
+            let separator = substitution_separator(bytes, open + 1, end)?;
+            Some((open + 1..separator, (separator + 2).min(end)..end))
+        }
+        _ => None,
+    }
+}
+
+/// What the final view of the document does not carry: the body of every
+/// `@del` and `@note`, and the old half of every `@sub`.
+///
+/// The sources are checked in the final view (`docs/revisions.md` §8). A
+/// construct in one of these spans declares nothing and demands nothing: an
+/// `@id` in a deleted section left its name declared with no `\\label` to
+/// carry it, and a section moved by a `@del` and an `@add` was reported as
+/// declared twice (#249).
+#[must_use]
+pub fn withdrawn_content(bytes: &[u8]) -> Vec<Span> {
+    fn visit(bytes: &[u8], pieces: &[Piece], found: &mut Vec<Span>) {
+        for piece in pieces {
+            let Piece::Construct {
+                kind,
+                span,
+                children,
+            } = piece
+            else {
+                continue;
+            };
+            if let Some((dropped, _)) = revision_halves(bytes, *kind, *span)
+                && !dropped.is_empty()
+            {
+                found.push(Span::new(
+                    u32::try_from(dropped.start).unwrap_or(u32::MAX),
+                    u32::try_from(dropped.end).unwrap_or(u32::MAX),
+                ));
+            }
+            visit(bytes, children, found);
+        }
+    }
+    let mut found = Vec::new();
+    visit(bytes, &scan(bytes), &mut found);
+    found
+}
+
 /// Regions holding content a reader may search.
 ///
 /// Prose, plus every excluded region except a definition's, plus display-math
@@ -158,6 +218,20 @@ pub fn readable_content(bytes: &[u8]) -> Vec<Span> {
                 });
                 if !defines {
                     spans.push(*span);
+                }
+            }
+            // What a revision keeps in the final view is content like the
+            // text around it: a `\\label` in a proposed section is a
+            // declaration (#249).
+            Piece::Construct { kind, span, .. } => {
+                if let Some((_, kept)) = revision_halves(bytes, *kind, *span) {
+                    let at = kept.start;
+                    spans.extend(readable_content(&bytes[kept]).into_iter().map(|inner| {
+                        Span::new(
+                            u32::try_from(at + inner.start()).unwrap_or(u32::MAX),
+                            u32::try_from(at + inner.end()).unwrap_or(u32::MAX),
+                        )
+                    }));
                 }
             }
             _ => {}

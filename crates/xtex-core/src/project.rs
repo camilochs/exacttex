@@ -990,6 +990,59 @@ mod appendix_tests {
     }
 
     #[test]
+    fn a_revision_is_checked_as_the_final_view_carries_it() {
+        let check = |text: &str| codes(&[("main.xtex", text)]);
+        let none: [String; 0] = [];
+        // What the final view drops declares nothing: LaTeX would print "??".
+        assert_eq!(
+            check("@del(c1) {\\section{Old}@id(sec:gone) text}\nSection~@ref(sec:gone)\n"),
+            ["XT1003 sec:gone"]
+        );
+        assert_eq!(
+            check("@sub(c1) {\\section{A}@id(sec:a) -> \\section{B}}\nSection~@ref(sec:a)\n"),
+            ["XT1003 sec:a"]
+        );
+        assert_eq!(
+            check("@del(c1) {\\section{Old}\\label{sec:gone}}\nSection~@ref(sec:gone)\n"),
+            ["XT1003 sec:gone"]
+        );
+        // A name on both halves, and a section moved, are declared once.
+        assert_eq!(
+            check(
+                "@sub(c1) {\\section{Old}@id(sec:a) -> \\section{New}@id(sec:a)}\nSection~@ref(sec:a)\n"
+            ),
+            none
+        );
+        assert_eq!(
+            check(
+                "@del(c1) {\\section{M}@id(sec:m)}\nText.\n@add(c2) {\\section{M}@id(sec:m)}\nSection~@ref(sec:m)\n"
+            ),
+            none
+        );
+        // What the final view drops demands nothing.
+        assert_eq!(check("@del(c1) {see Section~@ref(sec:nowhere)}\n"), none);
+        assert_eq!(
+            check("Text @add(c1) {more}.\n@note(n1, on = c1) {compare @ref(sec:nowhere)}\n"),
+            none
+        );
+        // What it keeps is read as the text around it, a `\\label` included.
+        assert_eq!(
+            check("@add(c1) {\\section{New}\\label{sec:new} text}\nSection~@ref(sec:new)\n"),
+            none
+        );
+        assert_eq!(
+            check(
+                "@sub(c1) {\\section{A}\\label{sec:a} -> \\section{A2}\\label{sec:a}}\nSection~@ref(sec:a)\n"
+            ),
+            none
+        );
+        assert_eq!(
+            check("@add(c1) {see Section~@ref(sec:nowhere)}\n"),
+            ["XT1003 sec:nowhere"]
+        );
+    }
+
+    #[test]
     fn a_figure_whose_image_is_nowhere_still_reports_it() {
         // The fix accepts more, never everything: a name that resolves from
         // neither place is still the missing file it always was.

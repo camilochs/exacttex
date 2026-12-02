@@ -24,6 +24,10 @@ conditional, or a package that redefines it. The compiler has no way to tell, so
 
 Concretely: `@cite(invented2026)` is checked. `\cite{invented2026}` on the line below it is not.
 
+A construct inside a proposed change is checked as the final view carries it: one in the body of a `@del`,
+in the old half of a `@sub` or in a `@note` is in no built document, and declares and demands nothing
+([`revisions.md`](revisions.md) §2).
+
 This is what makes renaming a `.tex` to `.xtex` and changing nothing check clean. It follows by
 construction, not from care taken case by case.
 
