@@ -37,6 +37,7 @@ Written after both batches had been read; additional, not registered.
 |---|---|---|
 | `adopt-protocol/revisions.py` | `corpus-6|7/E5-revisions/out/`, `corpus-6|7/revisions.log` | proposed changes on every published paper the check accepts: six kinds of change, five properties checked against the change applied by hand |
 | `adopt-protocol/naive_b67.py` | `adopt-protocol/naive_b67.out` | the naive checker of `corpus-200/X4-naive-baseline` on the same papers, judged by LaTeX's own log and `.aux` alone |
+| `adopt-protocol/latex_side_b67.py` | `adopt-protocol/latex_side_b67.out` | the class of every converted declaration against LaTeX's .aux; what the check does with each problem LaTeX's log reports; LaTeX's log on the planted papers where `latexmk -Werror` already fails |
 | `adopt-protocol/extra_b67.py` | `adopt-protocol/extra_b67.out` | names declared twice and never referred to; how references are written; unreadable bibliographies; the fields of the planted-defect sample |
 
 ## What each subfolder answers

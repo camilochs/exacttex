@@ -140,8 +140,9 @@ def process(row):
         r["P3"] = emitted(root_dir, root, "--final") == (want_emit if ok else None)
         acc = run(["revise", root, "--accept-all"], root_dir)
         # Accepting rewrites the source to the change applied by hand, or refuses and leaves the file as it was;
-        # never a third file. (revise refuses a result that declares a name twice; it writes one with a dangling
-        # reference, which the check of the pending proposal had already reported.)
+        # never a third file. (In a trial run, revise refused one proposal placed inside mathematics, which this
+        # run no longer makes; on the published papers every accepted proposal was rewritten, a dangling reference
+        # included, which the check of the pending proposal had already reported.)
         now = rp.read_bytes(); r["accept"] = "rewritten" if now == applied.encode("latin-1") else "refused" if now == proposal.encode("latin-1") else "other"
         r["P4"] = (r["accept"] == "rewritten" and acc.returncode == 0) or (r["accept"] == "refused" and acc.returncode != 0)
         put(proposal, True)
