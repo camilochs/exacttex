@@ -1,0 +1,7 @@
+\begin{figure}
+  \centering
+  \includegraphics{a.png}
+  \caption{A plot \label{tab:y}}
+  \label{fig:f}
+\end{figure}
+@ref(tab:y)

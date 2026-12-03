@@ -1,0 +1,5 @@
+\documentclass{article}
+\begin{document}
+\figure(fig:f) { src = "a.png" caption = {A plot \label{fig:y}} }
+Figure~@ref(fig:y)
+\end{document}

@@ -1,0 +1,37 @@
+\documentclass{article}
+\begin{document}
+\section{Intro}@id(sec:intro)
+Text @cite(knuth1984). See Figure~@ref(fig:plot), Table~@ref(tab:nums), Section~@ref(sec:intro),
+Eq.~@ref(eq:one), @cref(fig:plot, tab:nums), Appendix~@ref(app:proofs), @ref(lonely),
+Figure~@ref(old:label), Figure~@ref(fig:block), Table~@ref(tab:block), Algorithm~@ref(alg:a),
+@ref(eq:two), @pageref(sec:method) and Table~@ref(lonely).
+\subsection{Method}
+@id(sec:method)
+\begin{figure}
+\includegraphics{a.png}
+\caption{A plot with @ref(sec:intro) inside. @id(fig:plot)}
+\end{figure}
+\begin{table}
+\caption{Numbers}
+@id(tab:nums)
+\begin{tabular}{l} x \end{tabular}
+\end{table}
+\begin{equation}
+  @id(eq:one)
+  a = b
+\end{equation}
+\[ c = d @id(eq:two) \]
+\begin{algorithm}
+\caption{Alg}@id(alg:a)
+\end{algorithm}
+\figure(fig:block) { src = "a.png" caption = {Block figure, see @ref(tab:block)} }
+\table(tab:block) { caption = {Block table} body = {\begin{tabular}{l} y \end{tabular}} }
+Loose.
+
+@id(lonely)
+
+\label{old:label}
+\appendix
+\section{Proofs}@id(app:proofs)
+\bibliography{refs}
+\end{document}

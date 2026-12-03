@@ -1,0 +1,6 @@
+\documentclass{article}
+\begin{document}
+\table(tab:t) { caption = {Runs} body = {\begin{algorithm}[H]
+  \caption{Search} @id(a:one) \end{algorithm}} }
+Table~@ref(a:one)
+\end{document}

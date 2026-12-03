@@ -16,7 +16,7 @@ from pathlib import Path
 
 X = Path(__file__).resolve().parents[1]
 nocomment = lambda s: re.sub(r"(?<!\\)%.*", "", s)
-n = collections.Counter(); papers = collections.defaultdict(set)
+n = collections.Counter(); papers = collections.defaultdict(set); per_paper = collections.defaultdict(set)
 for corpus in ("corpus-6", "corpus-7"):
     C = X / corpus / "classification"
     verdict = {r["item"]: r["verdict"] for r in csv.DictReader(open(C / "reader-a.csv"))}
@@ -35,8 +35,9 @@ for corpus in ("corpus-6", "corpus-7"):
                         if re.search(r"(?<![\w:.-])" + re.escape(name) + r"(?![\w:.-])", s): other += 1
             group = "at risk" if other else "not on the page"
         else: group = "on the page"
-        n[group] += 1; n[(group, code)] += 1; papers[group].add(pid); papers["any"].add(pid)
+        n[group] += 1; n[(group, code)] += 1; papers[group].add(pid); papers["any"].add(pid); per_paper[pid].add(group)
 print(f"defects among the errors: {sum(v for k, v in n.items() if isinstance(k, str))}, in {len(papers['any'])} papers")
 for g in ("on the page", "at risk", "not on the page"):
     print(f"{g}: {n[g]} in {len(papers[g])} papers  " + ", ".join(f"{k[1]} {v}" for k, v in sorted(n.items(), key=str) if isinstance(k, tuple) and k[0] == g))
 print(f"papers with a defect on the page or at risk: {len(papers['on the page'] | papers['at risk'])}")
+print(f"papers whose only defects are duplicates never referred to: {sum(1 for g in per_paper.values() if g == {'not on the page'})}")
