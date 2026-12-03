@@ -1440,7 +1440,8 @@ mod appendix_tests {
         // plain LaTeX nobody asked for; with one, the inventory that check
         // reads stops at the same byte (#287).
         let plain = "\\catcode`\\~=13\nText \\label{x}.\n";
-        assert!(codes(&[("main.xtex", plain)]).is_empty());
+        let quiet = codes(&[("main.xtex", plain)]);
+        assert!(quiet.is_empty(), "{quiet:?}");
         let annotated = "\\section{S}@id(sec:s)\n\\catcode`\\~=13\nText.\n";
         assert_eq!(codes(&[("main.xtex", annotated)]), ["XT2008 -"]);
     }
