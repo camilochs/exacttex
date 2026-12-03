@@ -92,14 +92,42 @@ def state(L):
     return built, refs, set(L["undefined_citations"]), set(L["labels_defined_twice"])
 
 
+# The script after the build of aux_script_b67.py, on one name of a patched copy: an entity word of the check's vocabulary
+# right before a \ref to the name, against the counter the copy's .aux records for it.
+S_WORDS = {"figure": "figure", "figures": "figure", "fig.": "figure", "figs.": "figure", "table": "table", "tables": "table", "tab.": "table",
+           "section": "section", "sections": "section", "sec.": "section", "equation": "equation", "equations": "equation", "eq.": "equation",
+           "algorithm": "algorithm", "algorithms": "algorithm", "alg.": "algorithm", "appendix": "section", "appendices": "section"}
+S_FAMILY = {"figure": "figure", "subfigure": "figure", "table": "table", "subtable": "table", "section": "section", "subsection": "section",
+            "subsubsection": "section", "paragraph": "section", "chapter": "section", "part": "section", "appendix": "section",
+            "equation": "equation", "algorithm": "algorithm", "algocf": "algorithm", "ALC@unique": "algorithm", "ALG@line": "algorithm"}
+S_RX = re.compile(r"(?<![A-Za-z])(" + "|".join(re.escape(w.capitalize()) for w in sorted(S_WORDS, key=len, reverse=True)) + r")(?: ?|~+)\\ref\{([^{}]+)\}")
+
+
+def script_finds(copy_root, name, L):
+    """True, False, or None where the copy does not build without error or the .aux holds no counter of a known class."""
+    if not (L["pdf"] and not L["latex_errors"] and L.get("exit") != "timeout"): return None
+    anchor = L["aux_labels"].get(name, ""); fam = S_FAMILY.get(anchor.split(".")[0].rstrip("*")) if anchor else None
+    if not fam or not copy_root.exists(): return None
+    text = re.sub(r"(?<!\\)%.*", "", copy_root.read_text(encoding="latin-1"))
+    return any(S_WORDS[m.group(1).lower()] != fam for m in S_RX.finditer(text) if m.group(2) == name)
+
+
 def score():
-    n = collections.Counter(); by = collections.defaultdict(collections.Counter); secs = []; clean_secs = []; missing = 0
+    n = collections.Counter(); by = collections.defaultdict(collections.Counter); secs = []; clean_secs = []; missing = 0; words = collections.defaultdict(collections.Counter)
     for corpus in ("corpus-6", "corpus-7"):
         C = X / corpus; out = CI / corpus
+        mains = {r["id"]: r["main_file"] for r in csv.DictReader(open(out / "manifest.csv"))}
         for t in json.load(open(out / "trials.json")):
             lp = out / "L1-latex-log" / "out" / f"{t['id']}.json"; cp = C / "L1-latex-log" / "out" / f"{t['paper']}.json"
             if not lp.exists() or not cp.exists(): missing += 1; continue
             P = json.load(open(lp)); K = json.load(open(cp)); k = by[t["kind"]]
+            for code, name in t["errors"]:
+                if code == "XT1020":       # a wrong word the proposal makes: what a build of the copy followed by the script would say
+                    f = script_finds(out / "papers" / t["id"] / mains[t["id"]], name, P)
+                    w = words[t["kind"]]; w["wrong words the check reports"] += 1
+                    w["  the script after a build of the copy finds it"] += f is True
+                    w["  the script does not find it"] += f is False
+                    w["  the copy does not build without error, or its .aux holds no counter for the name"] += f is None
             cb, cr, cc, cd = state(K); pb, pr, pc, pd = state(P)
             can_act = cb and not (cr or cc or cd)                       # the clean paper passes `latexmk -Werror`
             passes = pb and not (pr or pc or pd)
@@ -114,6 +142,11 @@ def score():
                     c["  the log reports it, where the gate cannot act"] += bool(want & new) and not can_act
                     c["  neither the gate nor the log"] += not (can_act and not passes) and not (want & new)
                     c["  the patched copy does not build without error"] += not pb
+                    if not (want & new):   # why the log does not confirm the check's report
+                        words_only = {e[0] for e in want} == {"XT1020"}
+                        c["  not in the log: a wrong word alone"] += words_only
+                        c["  not in the log: the patched copy does not build without error"] += (not words_only) and not pb
+                        c["  not in the log: other"] += (not words_only) and pb
                 else:
                     # ref and move propose nothing wrong, so a signal there is a false alarm; del, rename, dangle and dup
                     # propose a defect, so a new warning where the check raises no error is a defect the check lets pass
@@ -131,12 +164,19 @@ def score():
         print(f"== {title}")
         for key in ("trials", "the gate can act", "the check reports an error", "  the gate can act", "  the gate signals", "  the log reports it",
                     "  the log reports it, where the gate cannot act", "  neither the gate nor the log", "  the patched copy does not build without error",
+                    "  not in the log: a wrong word alone", "  not in the log: the patched copy does not build without error", "  not in the log: other",
                     "the check reports no error", "  a harmless proposal", "  a harmless proposal: the gate signals (a false alarm)",
                     "  a harmless proposal: the log holds a new warning (a false alarm)", "  a proposed defect the check lets pass",
                     "  a proposed defect the check lets pass: the log reports a new warning", "  a proposed defect the check lets pass: the gate signals"):
             print(f"   {key}: {c[key]}")
     show("all kinds", n)
     for kind in ("del", "rename", "dangle", "dup", "ref", "move"): show(kind, by[kind])
+    # A wrong word comes with a proposal that moves a declaration into another kind of object (the word is the only defect, and
+    # the log of the copy holds no warning for it) or with one that declares a name twice (the log reports the duplicate).
+    for kind in ("move", "dup"):
+        print(f"== wrong words, {kind}")
+        for key in ("wrong words the check reports", "  the script after a build of the copy finds it", "  the script does not find it",
+                    "  the copy does not build without error, or its .aux holds no counter for the name"): print(f"   {key}: {words[kind][key]}")
     print(f"trials with no build result: {missing}")
     print(f"seconds of one patched build (latexmk, copies with a PDF): median {statistics.median(secs):.1f}, mean {statistics.mean(secs):.1f}, n {len(secs)}")
 
