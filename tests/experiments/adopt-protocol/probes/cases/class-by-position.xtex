@@ -1,0 +1,26 @@
+$$ a @id(k01:dollars-inside) $$
+\[ a \] @id(k02:after-bracket)
+$$ a $$ @id(k03:after-dollars)
+\begin{equation} a \end{equation} @id(k04:after-end-equation)
+\begin{alignat}{2} a @id(k05:alignat-body) \end{alignat}
+\chapter{C}@id(k06:chapter)
+\paragraph{P}@id(k07:paragraph)
+\captionof{figure}{C}@id(k08:captionof-figure)
+\begin{wrapfigure}{r}{2cm} x @id(k09:wrapfigure) \end{wrapfigure}
+\begin{figure}\begin{subfigure}{2cm} x \caption{s}@id(k10:subfigure-in-figure) \end{subfigure}\end{figure}
+\begin{theorem}[B]
+@id(k11:theorem)
+\end{theorem}
+\begin{table}\begin{equation} a @id(k12:equation-in-table) \end{equation}\end{table}
+\begin{figure}\end{figure} @id(k13:after-end-figure)
+\begin{equation}
+@id(k14:header-slot)
+a \end{equation}
+\begin{algorithm}[t] x @id(k15:algorithm) \end{algorithm}
+\begin{lstlisting}
+@id(k16:listing)
+\end{lstlisting}
+\item @id(k17:item)
+\appendix
+\section{A}@id(k18:after-appendix)
+\begin{figure}\caption{C}@id(k19:figure-after-appendix)\end{figure}

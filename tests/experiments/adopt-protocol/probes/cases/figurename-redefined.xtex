@@ -1,0 +1,6 @@
+\documentclass{article}
+\renewcommand{\figurename}{Supplemental Table}
+\begin{document}
+\begin{figure}\caption{A}@id(st:one)\end{figure}
+Table~@ref(st:one)
+\end{document}

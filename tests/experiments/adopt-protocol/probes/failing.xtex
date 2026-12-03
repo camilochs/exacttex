@@ -1,0 +1,7 @@
+\documentclass{article}
+\begin{document}
+\begin{align} a &= 1 @id(eq:a) \\ b &= 2 @id(eq:b) \end{align}
+\[ c @id(eq:c) + d @id(eq:d) \]
+\figure(fig:f) { src = "a.png" caption = {A plot @id(tab:y)} }
+See @ref(eq:a), @ref(eq:b), @ref(eq:c), @ref(eq:d), @ref(fig:f) and Table~@ref(tab:y).
+\end{document}

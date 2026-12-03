@@ -1,0 +1,7 @@
+\documentclass{article}
+\begin{document}
+\begin{align} a &= 1 @id(eq:a) \\ b &= 2 @id(eq:b) \end{align}
+\begin{equation} c = 3 @id(eq:c) \end{equation}
+\figure(fig:f) { src = "a.png" caption = {A plot @id(fig:y)} }
+See @ref(eq:a), @ref(eq:b), @ref(eq:c), @ref(fig:f) and Figure~@ref(fig:y).
+\end{document}

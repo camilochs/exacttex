@@ -1,0 +1,6 @@
+\documentclass{article}
+\renewcommand{\figurename}{Algorithm}
+\begin{document}
+\begin{figure}\caption{A}@id(st:one)\end{figure}
+Algorithm~@ref(st:one)
+\end{document}

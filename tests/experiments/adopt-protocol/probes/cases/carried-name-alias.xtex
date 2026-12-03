@@ -1,0 +1,6 @@
+\documentclass{article}
+\newcommand{\Label}[1]{\label{#1}}
+\begin{document}
+\section{S}\Label{S2}
+Section~@ref(S2)
+\end{document}

@@ -1,0 +1,14 @@
+\documentclass{article}
+\excludecomment{LONG}
+\begin{document}
+\section{Intro}@id(sec:intro)
+\begin{figure}\begin{center}\includegraphics{a.png}\caption{Centred}@id(fig:c)\end{center}\end{figure}
+\begin{figure}\begin{theorem}x @id(thm:in-figure)\end{theorem}\caption{T}\end{figure}
+\table(tab:b) { caption = {Block} body = {\begin{theorem} y @id(thm:in-block) \end{theorem}} }
+\begin{LONG} \section{Off}@id(sec:off) \end{LONG}
+\[ a @id(eq:a) + b @id(eq:b) \]
+$$ c @id(eq:c) $$
+The name s:written is written here.
+Figure~@ref(fig:c), Table~@ref(tab:b), Section~@ref(sec:intro), Table~@ref(thm:in-figure),
+Table~@ref(thm:in-block), Eq.~@ref(eq:a), Eq.~@ref(eq:b), @ref(eq:c) and @ref(s:written).
+\end{document}

@@ -1,0 +1,179 @@
+binary sha256: e520b4f1cfaec338c2ec07c4650967d749520f974f899d81822e8c30fe684f6e
+== block-0-both-named.xtex: exit 0
+   advisory[XT2007]: reference `tab:y` requires table, but its target is figure
+== block-1-inner-erased.xtex: exit 0
+== block-2-block-erased.xtex: exit 0
+   advisory[XT2007]: reference `tab:y` requires table, but its target is figure
+== block-3-both-erased.xtex: exit 0
+== block-field-through-theorem-erased.xtex: exit 0
+== block-field-through-theorem.xtex: exit 1
+   error[XT1020]: prose says `Figure` but `th:a` is a table
+== bracket-second-erased-is-read.xtex: exit 1
+   error[XT1001]: identifier `eq:d` is already declared by a `\label{eq:d}` in the source
+== bracket-second-erased.xtex: exit 0
+== captionof-algorithm.xtex: exit 1
+   error[XT1020]: prose says `Figure` but `a:one` is an algorithm
+== carried-name-alias.xtex: exit 0
+   advisory[XT2004]: identifier `S2` is declared by no `\label`; `\Label{S2}` may declare it, and the check cannot tell
+== carried-name-nowhere.xtex: exit 1
+   error[XT1003]: identifier `S2` is not declared
+== class-by-position.xtex: exit 0
+== compound-prefix.xtex: exit 0
+== construct-after-recognition-stops.xtex: exit 0
+== construct-in-argument-in-block-field.xtex: exit 0
+== construct-in-argument-in-change.xtex: exit 0
+== construct-in-argument.xtex: exit 1
+   error[XT1022]: `@id(fig:a)` is inside an argument of `\subfigure`, where constructs are not read: it would be typeset as literal text
+== construct-in-conditional.xtex: exit 0
+== construct-in-definition.xtex: exit 0
+== construct-in-internal-code.xtex: exit 0
+== construct-in-math.xtex: exit 0
+== construct-in-text-bearing-argument.xtex: exit 1
+   error[XT1003]: identifier `fig:nowhere` is not declared
+   error[XT1003]: identifier `fig:nowhere` is not declared
+== construct-in-texttt.xtex: exit 0
+== converse-0-label.xtex: exit 0
+== converse-1-annotated.xtex: exit 0
+   advisory[XT2007]: reference `fig:runs` requires figure, but its target is table
+== converse-2-label-word.xtex: exit 0
+== converse-3-annotated-word.xtex: exit 1
+   advisory[XT2007]: reference `fig:runs` requires figure, but its target is table
+   error[XT1020]: prose says `Figure` but `fig:runs` is a table
+== dollars-opening.xtex: exit 1
+   error[XT1020]: prose says `Section` but `eq:o` is an equation
+== dollars-second-erased.xtex: exit 0
+== eq-0-both-named.xtex: exit 0
+== eq-1-first-erased.xtex: exit 0
+== eq-2-both-erased.xtex: exit 0
+== external-aux-missing.xtex: exit 0
+   advisory[XT2006]: identifier `S-s:ext` is declared by no `\label`; the document imports labels from `other`, whose `.aux` is not among the files, and the check cannot tell
+== external-aux-present.xtex: exit 0
+== figurename-kept.xtex: exit 1
+   error[XT1020]: prose says `Table` but `st:one` is a figure
+== figurename-redefined.xtex: exit 0
+== figurename-to-algorithm.xtex: exit 0
+== figurename-to-own-word.xtex: exit 1
+   error[XT1020]: prose says `Table` but `st:one` is a figure
+== float-through-center.xtex: exit 1
+   error[XT1020]: prose says `Table` but `a:two` is a figure
+== float-through-theorem.xtex: exit 0
+== input-scope.xtex: exit 1
+   error[XT1020]: prose says `Table` but `sec:s` is a section
+== inventory-unavailable-silences-undeclared.xtex: exit 0
+== label-and-id-same-name.xtex: exit 1
+   error[XT1001]: identifier `sec:a` is already declared by a `\label{sec:a}` in the source
+== label-in-block-field.xtex: exit 0
+== label-in-inline-math.xtex: exit 0
+== revision-0-named.xtex: exit 0
+== revision-1-erased.xtex: exit 0
+== section-appendix-family.xtex: exit 0
+== undeclared-in-conditional-branch.xtex: exit 0
+   advisory[XT2004]: identifier `s:two` is declared by no `\label` the check reads; the name is written elsewhere in the source, where something the check does not read may declare it
+== undeclared-in-discarded-argument.xtex: exit 1
+   error[XT1003]: identifier `s:two` is not declared
+== undeclared-in-iffalse.xtex: exit 1
+   error[XT1003]: identifier `s:two` is not declared
+== undeclared-in-switched-off-environment.xtex: exit 1
+   error[XT1003]: identifier `s:two` is not declared
+== undeclared-not-a-whole-name.xtex: exit 1
+   error[XT1003]: identifier `s:two` is not declared
+== undeclared-only-in-comment.xtex: exit 1
+   error[XT1003]: identifier `s:two` is not declared
+== undeclared-only-in-href.xtex: exit 1
+   error[XT1003]: identifier `s:two` is not declared
+== undeclared-only-in-reference.xtex: exit 1
+   error[XT1003]: identifier `s:two` is not declared
+== undeclared-written-in-caption.xtex: exit 0
+   advisory[XT2004]: identifier `s:two` is declared by no `\label` the check reads; the name is written elsewhere in the source, where something the check does not read may declare it
+== undeclared-written-in-definition.xtex: exit 0
+   advisory[XT2004]: identifier `s:two` is declared by no `\label` the check reads; the name is written elsewhere in the source, where something the check does not read may declare it
+== undeclared-written-in-text.xtex: exit 0
+   advisory[XT2004]: identifier `s:two` is declared by no `\label` the check reads; the name is written elsewhere in the source, where something the check does not read may declare it
+== unique-id-and-block.xtex: exit 1
+   error[XT1001]: identifier `fig:f` is already declared
+== use-demands-disagree-on-unknown.xtex: exit 0
+== use-two-diagnostics.xtex: exit 1
+   advisory[XT2007]: reference `fig:main` requires figure, but its target is table
+   error[XT1020]: prose says `Figure` but `fig:main` is a table
+== use-undeclared-only.xtex: exit 1
+   error[XT1003]: identifier `fig:nowhere` is not declared
+== use-word-with-unmapped-prefix.xtex: exit 1
+   error[XT1020]: prose says `Figure` but `def:x` is a table
+== classes assigned by position (xtex inventory cases/class-by-position.xtex)
+   k01:dollars-inside         unknown-open  0 references  class-by-position.xtex:1:10
+   k02:after-bracket          equation      0 references  class-by-position.xtex:2:13
+   k03:after-dollars          equation      0 references  class-by-position.xtex:3:13
+   k04:after-end-equation     unknown-open  0 references  class-by-position.xtex:4:39
+   k05:alignat-body           equation      0 references  class-by-position.xtex:5:26
+   k06:chapter                section       0 references  class-by-position.xtex:6:16
+   k07:paragraph              unknown-open  0 references  class-by-position.xtex:7:18
+   k08:captionof-figure       figure        0 references  class-by-position.xtex:8:26
+   k09:wrapfigure             figure        0 references  class-by-position.xtex:9:34
+   k10:subfigure-in-figure    figure        0 references  class-by-position.xtex:10:55
+   k11:theorem                unknown-open  0 references  class-by-position.xtex:12:5
+   k12:equation-in-table      equation      0 references  class-by-position.xtex:14:37
+   k13:after-end-figure       unknown-open  0 references  class-by-position.xtex:15:32
+   k14:header-slot            equation      0 references  class-by-position.xtex:17:5
+   k15:algorithm              algorithm     0 references  class-by-position.xtex:19:28
+   k17:item                   unknown-open  0 references  class-by-position.xtex:23:11
+   k18:after-appendix         appendix      0 references  class-by-position.xtex:25:16
+   k19:figure-after-appendix  figure        0 references  class-by-position.xtex:26:30
+== every partial erasure of probe.xtex (a declaration in every position the class function names)
+probe.xtex: 9 @id, 2 blocks, 17 uses
+unerased: exit 0
+eraser equals the compiler's emission: True
+declaration subsets, all uses kept: 2048 tried, 0 refused
+random subsets of all annotations: 2000 tried, 0 refused
+erasures with an advisory on an erased name: 0
+erasures in which a kept declaration changed class: 0 (all to the unknown type: 0)
+== every partial erasure of nested.xtex (two names in one align, a name in a field of a typed block)
+nested.xtex: 4 @id, 1 blocks, 5 uses
+unerased: exit 0
+eraser equals the compiler's emission: True
+declaration subsets, all uses kept: 32 tried, 0 refused
+random subsets of all annotations: 2000 tried, 0 refused
+erasures with an advisory on an erased name: 0
+erasures in which a kept declaration changed class: 0 (all to the unknown type: 0)
+== every partial erasure of rules.xtex (environments between a name and its float, a switched-off environment, a name written elsewhere)
+rules.xtex: 8 @id, 1 blocks, 9 uses
+unerased: exit 0
+  advisory[XT2004] s:written
+eraser equals the compiler's emission: True
+declaration subsets, all uses kept: 512 tried, 0 refused
+random subsets of all annotations: 2000 tried, 0 refused
+erasures with an advisory on an erased name: 0
+erasures in which a kept declaration changed class: 624 (all to the unknown type: 624)
+  class changed: ('thm:in-block', 'table', 'unknown-open')
+== every partial erasure of bracket.xtex (two names in one \[...\])
+bracket.xtex: 2 @id, 0 blocks, 2 uses
+unerased: exit 0
+eraser equals the compiler's emission: True
+declaration subsets, all uses kept: 4 tried, 0 refused
+random subsets of all annotations: 0 tried, 0 refused
+erasures with an advisory on an erased name: 0
+erasures in which a kept declaration changed class: 0 (all to the unknown type: 0)
+== every partial erasure of dollars.xtex (two names between $$ delimiters)
+dollars.xtex: 2 @id, 0 blocks, 2 uses
+unerased: exit 0
+eraser equals the compiler's emission: True
+declaration subsets, all uses kept: 4 tried, 0 refused
+random subsets of all annotations: 0 tried, 0 refused
+erasures with an advisory on an erased name: 0
+erasures in which a kept declaration changed class: 0 (all to the unknown type: 0)
+== every partial erasure of blockfloat.xtex (a float inside a field of a typed block)
+blockfloat.xtex: 1 @id, 1 blocks, 1 uses
+unerased: exit 0
+eraser equals the compiler's emission: True
+declaration subsets, all uses kept: 4 tried, 1 refused
+random subsets of all annotations: 0 tried, 0 refused
+erasures with an advisory on an erased name: 0
+erasures in which a kept declaration changed class: 1 (all to the unknown type: 0)
+  class changed: ('a:one', 'table', 'algorithm')
+  erased: [] blocks [0]
+     error[XT1020] a:one
+== every erasure of the declarations of failing.xtex (a rejected document)
+failing.xtex: 5 @id, 1 blocks, 6 uses
+unerased: exit 1
+  advisory[XT2007] tab:y
+  error[XT1020] tab:y
+declaration subsets: 64 tried, 0 with an error the unerased document lacks

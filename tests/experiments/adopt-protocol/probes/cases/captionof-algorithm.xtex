@@ -1,0 +1,5 @@
+\documentclass{article}
+\begin{document}
+\begin{minipage}{1cm}x\captionof{algorithm}{A}@id(a:one)\end{minipage}
+Figure~@ref(a:one)
+\end{document}
