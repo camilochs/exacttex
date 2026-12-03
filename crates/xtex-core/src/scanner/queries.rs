@@ -211,7 +211,7 @@ pub fn calls_of(bytes: &[u8], macros: &[Vec<u8>]) -> Vec<Span> {
 /// `caption = {…}` lowers to `\\caption{…}`, and what an author writes in
 /// one is what they would write in the other. Nothing for a construct that
 /// is not a typed block, or a block that does not parse.
-pub(super) fn block_fields(
+pub(crate) fn block_fields(
     bytes: &[u8],
     kind: EntryToken,
     construct: Span,

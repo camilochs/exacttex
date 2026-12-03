@@ -1,0 +1,10 @@
+transport: lowered, since the file holds constructs
+scanner: table id table id table id ref ref ref ref ref ref
+constructs: an `@id` in a field of a typed block takes its class from the
+  environments around it as it would inside the float the block lowers to.
+  `alg:inner` sits in an `algorithm` inside a table's body, so it is an
+  algorithm: the word Table before it is XT1020 and Algorithm is silent.
+  `tab:through` follows a `tabular`, an environment that leaves the float's
+  counter in charge, so it takes the block's class, Table: Figure before it
+  is XT1020. `row:left` sits in a `floatrow`, an environment the rule does not
+  know, so it is unknown-open and both words are silent. Issue #279.

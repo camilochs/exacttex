@@ -1738,6 +1738,44 @@ mod appendix_tests {
     }
 
     #[test]
+    fn an_environment_in_a_block_field_is_read_as_in_the_float_it_lowers_to() {
+        let check = |body: &str| {
+            codes(&[(
+                "main.xtex",
+                &[
+                    "\\documentclass{article}\n\\begin{document}\n",
+                    body,
+                    "\n\\end{document}\n",
+                ]
+                .concat(),
+            )])
+        };
+        let none: [String; 0] = [];
+        // #279: the block, and the `table` float it lowers to with the
+        // `@id` kept, give `a:one` one class.
+        let block = "\\table(tab:t) { caption = {T} body = {\\begin{algorithm}[H]\\caption{A}@id(a:one)\\end{algorithm}} }\n";
+        let written = "\\begin{table}\\centering\\caption{T}\\begin{algorithm}[H]\\caption{A}@id(a:one)\\end{algorithm}\\label{tab:t}\\end{table}\n";
+        for float in [block, written] {
+            assert_eq!(
+                check(&[float, "Algorithm~@ref(a:one)"].concat()),
+                none,
+                "{float}"
+            );
+            assert_eq!(
+                check(&[float, "Table~@ref(a:one)"].concat()),
+                ["XT1020 a:one"],
+                "{float}"
+            );
+        }
+        // A transparent environment leaves the block's class; one the rule
+        // does not know gives the unknown type.
+        let through = "\\table(tab:t) { caption = {T} body = {\\begin{center}x @id(t:in)\\end{center}} }\nFigure~@ref(t:in)";
+        assert_eq!(check(through), ["XT1020 t:in"]);
+        let unknown = "\\table(tab:t) { caption = {T} body = {\\begin{floatrow}\\caption{L}@id(t:in)\\end{floatrow}} }\nFigure~@ref(t:in)";
+        assert_eq!(check(unknown), none);
+    }
+
+    #[test]
     fn an_environment_the_document_switches_off_declares_and_demands_nothing() {
         // arXiv 2104.13795 (#269): the long version's citation and label sit
         // in an environment `\excludeversion` switches off.

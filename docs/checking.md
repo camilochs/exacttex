@@ -93,8 +93,11 @@ counter in charge may stand: `subfigure`, `subtable`, `center`, `minipage`, `tab
 `threeparttable`, `adjustbox`, and the size environments `small`, `footnotesize`, `scriptsize` and `tiny`. Under any other environment the name is `?O`:
 `floatrow` sets a table beside a figure inside one `figure`, and a package's own float inside a `figure`
 carries its own number. `algorithm2e` and `algorithm2e*` are floats of class `Algorithm`.
-A typed block is the float it lowers to: an `@id` in its `caption` field gives the block's class, and a
-`\label` written there declares its name as it would inside `\caption{…}`.
+A typed block is the float it lowers to: an `@id` in one of its fields gives the block's class, and a
+`\label` written there declares its name as it would inside `\caption{…}`. The environments inside a field
+are read as they are inside that float: a float environment in a table's `body` gives its own class (an
+`algorithm` there makes the name an `Algorithm`, which is how the LaTeX the block lowers to numbers it),
+the environments listed above pass the block's class through, and any other environment gives `?O`.
 [`grammar.md`](grammar.md) §4 has the switch, the two body rules and the caption written by hand.
 
 The reference supplies the other, and **it does so through the prefix before the first `:`**.

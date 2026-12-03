@@ -391,7 +391,10 @@ the `\caption`, after the graphics lines, at the end of the body, or inside a ne
 slot, a sectioning command and a display-math body keep their precedence; an `@id` in prose between two
 floats, or inside a float whose `\end` the scanner never read, is unknown-open; a verbatim or listing body
 inside a float is not live text. The environment is delimited by the scanner's own `\begin` and `\end`, so
-one inside a comment or a listing opens nothing. Fixture `checking/10`.
+one inside a comment or a listing opens nothing. Fixture `checking/10`. A field of a typed block is read as
+the body of the float the block lowers to: the block's class is the float's, and an environment inside the
+field decides as it would there — a float gives its own class, a transparent one (`checking.md` §2) passes
+the block's class through, any other gives unknown-open. Fixture `checking/14`.
 
 **The floats packages add are floats.** The same body rule reads `sidewaysfigure` and `sidewaystable`
 (`rotating`, starred or not) and `wrapfigure` and `wraptable` (`wrapfig`) as `Figure` and `Table`, and
@@ -483,6 +486,9 @@ Fixtures must include:
     under a `\section` with a comment line between two blank lines (past the bound), and under a
     commented-out `\section` and `\captionof` with a comment line between, each with a reference that
     reports its class or its absence (`checking/12`).
+15. `@id` inside an `algorithm` in a table block's `body`, after a `tabular` in a table block's `body`, and
+    inside a `floatrow` in a table block's `body`, each with a reference that reports its class or its
+    absence (`checking/14`).
 
 ### Bibliography discovery and citation checking
 
