@@ -190,6 +190,44 @@ fn the_history_keeps_the_proposal_beside_the_decision() {
     }
 }
 
+const NOTE_ON_A_CHANGE: &str = "A@add(c1) { b}@note(n1, on = c1) {why}.";
+
+const NOTE_RECORDS: &str = "version = 1\ndocument = \"paper.xtex\"\n\n[[revision]]\nid = \"c1\"\nkind = \"add\"\nauthor = \"assistant\"\nat = \"2026-12-03T12:00:00Z\"\n\n[[revision]]\nid = \"n1\"\nkind = \"note\"\non = \"c1\"\nauthor = \"camilochs\"\nat = \"2026-12-03T12:30:00Z\"\nmessage = \"Asked why.\"\n";
+
+/// Deciding a change takes the notes on it out of the source, and their
+/// records go to the history with it: the build after the decision passes as
+/// the check does, instead of stopping on a record with no construct (#313).
+#[test]
+fn a_note_leaves_with_its_change_and_the_build_still_writes() {
+    for (decision, resolution) in [
+        (&["--accept", "c1"][..], "accepted"),
+        (&["--reject", "c1"], "rejected"),
+        (&["--accept-all"], "accepted"),
+    ] {
+        let project = Project::new(NOTE_ON_A_CHANGE, &[]);
+        fs::write(project.0.join("paper.xtexrev"), NOTE_RECORDS).unwrap();
+        let decided = project.run(&[&["revise", "paper.xtex"][..], decision].concat());
+        assert!(decided.status.success(), "{decision:?}: {}", said(&decided));
+        assert!(project.passes(), "{decision:?}");
+        let built = project.run(&["build", "paper.xtex"]);
+        assert!(built.status.success(), "{decision:?}: {}", said(&built));
+        let sidecar = String::from_utf8(project.state().1).unwrap();
+        assert!(!sidecar.contains("[[revision]]"), "{decision:?}: {sidecar}");
+        assert!(
+            sidecar.contains(&format!(
+                "[[history]]\nid = \"c1\"\nkind = \"add\"\nauthor = \"assistant\"\nat = \"2026-12-03T12:00:00Z\"\nresolution = \"{resolution}\"\n"
+            )),
+            "{decision:?}: {sidecar}"
+        );
+        assert!(
+            sidecar.ends_with(&format!(
+                "[[history]]\nid = \"n1\"\nkind = \"note\"\non = \"c1\"\nauthor = \"camilochs\"\nat = \"2026-12-03T12:30:00Z\"\nmessage = \"Asked why.\"\nresolution = \"{resolution}\"\ndecided_by = \"camilochs\"\ndecided_at = \"2026-12-03T00:00:00Z\"\nremoved = \"\"\n"
+            )),
+            "{decision:?}: {sidecar}"
+        );
+    }
+}
+
 /// The check reads a revision through its construct; accepting rewrites the
 /// bytes. They differ where the bytes joined across a construct's edge form a
 /// construct the check never read: here `@` proposed before `ref(…)` makes a
