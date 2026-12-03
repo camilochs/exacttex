@@ -1,0 +1,42 @@
+{
+ "paper": "1810.06455",
+ "main": "root.tex",
+ "trials": [
+  {
+   "kind": "ref",
+   "P1": true,
+   "errors": [],
+   "errors_applied": [],
+   "changes_verdict": false,
+   "accepted_by_check": true,
+   "P2": true,
+   "P3": true,
+   "accept": "rewritten",
+   "P4": true,
+   "P5": true
+  },
+  {
+   "kind": "dangle",
+   "P1": true,
+   "errors": [
+    [
+     "XT1003",
+     "nowhere__planted"
+    ]
+   ],
+   "errors_applied": [
+    [
+     "XT1003",
+     "nowhere__planted"
+    ]
+   ],
+   "changes_verdict": true,
+   "accepted_by_check": false,
+   "P2": true,
+   "P3": true,
+   "accept": "rewritten",
+   "P4": true,
+   "P5": true
+  }
+ ]
+}

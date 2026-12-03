@@ -1,0 +1,42 @@
+{
+ "paper": "2603.21291",
+ "main": "main.tex",
+ "trials": [
+  {
+   "kind": "dup",
+   "P1": true,
+   "errors": [
+    [
+     "XT1001",
+     "sec:proposed-approach"
+    ]
+   ],
+   "errors_applied": [
+    [
+     "XT1001",
+     "sec:proposed-approach"
+    ]
+   ],
+   "changes_verdict": true,
+   "accepted_by_check": false,
+   "P2": true,
+   "P3": true,
+   "accept": "rewritten",
+   "P4": true,
+   "P5": true
+  },
+  {
+   "kind": "move",
+   "P1": true,
+   "errors": [],
+   "errors_applied": [],
+   "changes_verdict": false,
+   "accepted_by_check": true,
+   "P2": true,
+   "P3": true,
+   "accept": "rewritten",
+   "P4": true,
+   "P5": true
+  }
+ ]
+}

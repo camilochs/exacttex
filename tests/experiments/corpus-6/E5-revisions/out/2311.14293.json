@@ -1,0 +1,60 @@
+{
+ "paper": "2311.14293",
+ "main": "main.tex",
+ "trials": [
+  {
+   "kind": "dup",
+   "P1": true,
+   "errors": [
+    [
+     "XT1001",
+     "decays"
+    ],
+    [
+     "XT1020",
+     "decays"
+    ]
+   ],
+   "errors_applied": [
+    [
+     "XT1001",
+     "decays"
+    ],
+    [
+     "XT1020",
+     "decays"
+    ]
+   ],
+   "changes_verdict": true,
+   "accepted_by_check": false,
+   "P2": true,
+   "P3": true,
+   "accept": "rewritten",
+   "P4": true,
+   "P5": true
+  },
+  {
+   "kind": "move",
+   "P1": true,
+   "errors": [
+    [
+     "XT1020",
+     "decays"
+    ]
+   ],
+   "errors_applied": [
+    [
+     "XT1020",
+     "decays"
+    ]
+   ],
+   "changes_verdict": true,
+   "accepted_by_check": false,
+   "P2": true,
+   "P3": true,
+   "accept": "rewritten",
+   "P4": true,
+   "P5": true
+  }
+ ]
+}
