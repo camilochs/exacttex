@@ -1,0 +1,9 @@
+XT1023|unknown-open|ref|143|16|`@ref(sec:method)` is inside the conditional `\ifdraft`, where constructs are not read: if TeX typesets this branch, it prints as literal text
+XT1023|unknown-open|ref|177|16|`@ref(sec:method)` is inside mathematics, where constructs are not read: it would be typeset as literal text
+XT1023|unknown-open|cite|222|8|`@cite(k)` is inside mathematics, where constructs are not read: it would be typeset as literal text
+XT1023|unknown-open|ref|255|16|`@ref(sec:method)` is inside mathematics, where constructs are not read: it would be typeset as literal text
+XT1023|unknown-open|ref|315|16|`@ref(sec:method)` is between `\makeatletter` and `\makeatother`, where constructs are not read: it would be typeset as literal text
+XT1023|unknown-open|ref|367|16|`@ref(sec:method)` is inside the conditional `\ifdraft`, where constructs are not read: if TeX typesets this branch, it prints as literal text
+XT1023|unknown-open|ref|622|16|`@ref(sec:method)` is after `\catcode`, where recognition stopped because it changes what the bytes after it mean: it would be typeset as literal text
+XT1023|unknown-open|figure|643|32|`\figure(fig:x)` is after `\catcode`, where recognition stopped because it changes what the bytes after it mean: it would be typeset as literal text
+XT2008|unknown-open|-|591|8|recognition stops at `\catcode` for the rest of the file, because it changes what the bytes after it mean: no construct after it is read, and no `\label` after it is in the inventory

@@ -1,0 +1,14 @@
+transport: lowered, since the file holds constructs
+scanner: id ref id
+constructs: `@id(sec:method)` and `@ref(sec:method)` in prose, and `@id(eq:one)` in
+  the equation's body, are read. Every other reserved sequence stands where the
+  scanner reads none, and each one that would reach the page is error XT1023,
+  naming what hides it: the conditional `\ifdraft` (twice: the one in mathematics
+  inside the second conditional is named by the outer region), inline mathematics,
+  the `@cite` inside `\text` inside `\[…\]`, the equation's body before its `@id`,
+  the `@ref` between `\makeatletter` and `\makeatother`, and after `\catcode` the
+  `@ref` and the typed block. `\pgf@ref(a)` under `\makeatletter` is one control
+  word, not a construct. Nothing is reported for `\verb`, `\texttt`, the comment,
+  the verbatim body, the body of `\newcommand` or the text after `\end{document}`:
+  they print nothing, or print the bytes on purpose. Recognition stopping at
+  `\catcode` is advisory XT2008, since the file holds constructs.

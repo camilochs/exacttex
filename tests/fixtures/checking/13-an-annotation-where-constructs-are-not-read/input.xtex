@@ -1,0 +1,20 @@
+\documentclass{article}
+\newif\ifdraft
+\begin{document}
+\section{Method} @id(sec:method)
+Read here: @ref(sec:method).
+\ifdraft A draft note on @ref(sec:method). \fi
+Inline $c = @ref(sec:method)$ and display \[ y \text{ by @cite(k)} \].
+\begin{equation} x @ref(sec:method) @id(eq:one) y \end{equation}
+\makeatletter @ref(sec:method) \pgf@ref(a) \makeatother
+\ifdraft $@ref(sec:method)$ \fi
+Shown on purpose: \verb|@ref(sec:method)|, \texttt{@id(shown)},
+% and @ref(sec:method) in a comment prints nothing.
+\begin{verbatim}
+@id(listed)
+\end{verbatim}
+\newcommand{\later}{see @ref(sec:method)}
+\catcode`\~=13
+After the stop: @ref(sec:method) and \figure(fig:x) { caption = {C} }.
+\end{document}
+After the document, @ref(gone) is never read.

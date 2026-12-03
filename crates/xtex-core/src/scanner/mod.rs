@@ -24,6 +24,7 @@ mod tables;
 #[cfg(test)]
 #[path = "tests.rs"]
 mod tests;
+mod unread;
 
 pub use boundaries::{CommentRule, balanced_end, balanced_end_with};
 pub(crate) use boundaries::{is_escaped, optional_argument_end};
@@ -45,6 +46,7 @@ use regions::{
     environment_end, region_opening_at, text_argument_interior,
 };
 use tables::{closes_a_conditional, if_name_is_not_a_conditional};
+pub(crate) use unread::{Hiding, Opener, recognition_stop, unread_constructs};
 
 /// A stretch of the source, classified.
 #[derive(Debug, Clone, PartialEq, Eq)]
@@ -194,8 +196,65 @@ pub fn names_a_list(construct: &[u8]) -> bool {
 /// pieces reproduces the input. That is asserted by the tests rather than
 /// assumed, because it is the property emission depends on.
 #[must_use]
-#[allow(clippy::too_many_lines)]
 pub fn scan(bytes: &[u8]) -> Vec<Piece> {
+    scan_recording(bytes, &mut Vec::new())
+}
+
+/// What kind of region an [`Piece::Excluded`] or [`Piece::Quarantined`]
+/// piece belongs to.
+///
+/// The pieces do not say, and a reader asking whether an annotation there
+/// would print needs to know: a comment prints nothing, mathematics prints
+/// the bytes as a formula. Guessing it back from the bytes fails where a
+/// region does not begin at its opener — a display body begins after its
+/// header, and the text after `\end{document}` begins anywhere.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub(crate) enum RegionKind {
+    Comment,
+    Math,
+    Verbatim,
+    InternalMacros,
+    ControlName,
+    Conditional,
+    AfterDocument,
+    /// A `\catcode` assignment, or a command whose group never closes.
+    Hazard,
+}
+
+/// Where the scanner entered an excluded region, where the region's own
+/// content begins past its opener, and what kind of region it is.
+#[derive(Debug, Clone, Copy)]
+pub(crate) struct Opening {
+    pub(crate) at: usize,
+    pub(crate) interior: usize,
+    pub(crate) kind: RegionKind,
+}
+
+impl RegionKind {
+    const fn of(region: &Region) -> Option<Self> {
+        Some(match region {
+            Region::Prose | Region::Raw { .. } => return None,
+            Region::Comment => Self::Comment,
+            Region::InlineMath
+            | Region::DisplayMath { .. }
+            | Region::Environment { math: true, .. } => Self::Math,
+            Region::Verb { .. } | Region::Environment { math: false, .. } => Self::Verbatim,
+            Region::InternalMacros => Self::InternalMacros,
+            Region::ControlName => Self::ControlName,
+            Region::Conditional { .. } => Self::Conditional,
+            Region::Quarantine => Self::Hazard,
+        })
+    }
+}
+
+/// [`scan`], recording in `openings`, in source order, every excluded or
+/// quarantined region the scanner entered.
+///
+/// A piece belongs to the last opening at or before its start: the scanner
+/// is in one region at a time, so nothing opens between a region's opener
+/// and the pieces it is cut into.
+#[allow(clippy::too_many_lines)]
+pub(crate) fn scan_recording(bytes: &[u8], openings: &mut Vec<Opening>) -> Vec<Piece> {
     let mut pieces = Vec::new();
     let mut region = Region::Prose;
     let mut text_start = 0usize;
@@ -234,6 +293,20 @@ pub fn scan(bytes: &[u8]) -> Vec<Piece> {
         };
     }
 
+    /// Records the region just entered at `$start`, its content beginning
+    /// at `$interior`.
+    macro_rules! opened {
+        ($start:expr, $interior:expr) => {
+            if let Some(kind) = RegionKind::of(&region) {
+                openings.push(Opening {
+                    at: $start,
+                    interior: $interior,
+                    kind,
+                });
+            }
+        };
+    }
+
     while at < bytes.len() {
         match &region {
             Region::Prose => {
@@ -258,6 +331,7 @@ pub fn scan(bytes: &[u8]) -> Vec<Piece> {
                         name: name.clone(),
                         math: true,
                     };
+                    opened!(at, at);
                     display_opening = None;
                     continue;
                 }
@@ -351,6 +425,7 @@ pub fn scan(bytes: &[u8]) -> Vec<Piece> {
                 if let Some((new_region, resume)) = region_opening_at(bytes, at) {
                     enter!(at);
                     region = new_region;
+                    opened!(at, resume);
                     at = resume;
                     continue;
                 }
@@ -363,6 +438,7 @@ pub fn scan(bytes: &[u8]) -> Vec<Piece> {
                 if bytes[at..].starts_with(b"\\catcode") {
                     enter!(at);
                     region = Region::Quarantine;
+                    opened!(at, at + b"\\catcode".len());
                     continue;
                 }
                 // A command's arguments are an exclusion region. The shape comes
@@ -417,6 +493,9 @@ pub fn scan(bytes: &[u8]) -> Vec<Piece> {
                             // Quarantine is an excluded region like any other.
                             enter!(at);
                             region = Region::Quarantine;
+                            let name =
+                                regions::control_word_at(bytes, at).map_or(at + 1, |(_, end)| end);
+                            opened!(at, name);
                             continue;
                         }
                         Extent::NotACommand => {}
@@ -608,7 +687,7 @@ pub fn scan(bytes: &[u8]) -> Vec<Piece> {
         }
     }
 
-    exclude_after_document(bytes, &mut pieces);
+    exclude_after_document(bytes, &mut pieces, openings);
     pieces
 }
 
@@ -621,7 +700,7 @@ pub fn scan(bytes: &[u8]) -> Vec<Piece> {
 /// `\end{document}` the scanner read as a command counts, so one inside a
 /// comment or a verbatim body ends nothing. The boundary is the end of the
 /// file, which is known: the tail is excluded, never quarantined.
-fn exclude_after_document(bytes: &[u8], pieces: &mut Vec<Piece>) {
+fn exclude_after_document(bytes: &[u8], pieces: &mut Vec<Piece>, openings: &mut Vec<Opening>) {
     const END: &[u8] = b"\\end{document}";
     let Some(index) = pieces.iter().position(|piece| {
         matches!(piece, Piece::Arguments(span) if bytes[span.start()..span.end()].starts_with(END))
@@ -634,8 +713,14 @@ fn exclude_after_document(bytes: &[u8], pieces: &mut Vec<Piece>) {
     let after = end.start() + END.len();
     pieces.truncate(index);
     pieces.push(Piece::Arguments(span(end.start(), after)));
+    openings.retain(|opening| opening.at < after);
     if after < bytes.len() {
         pieces.push(Piece::Excluded(span(after, bytes.len())));
+        openings.push(Opening {
+            at: after,
+            interior: after,
+            kind: RegionKind::AfterDocument,
+        });
     }
 }
 

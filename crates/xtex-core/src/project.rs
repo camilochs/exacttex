@@ -10,7 +10,7 @@ use std::collections::{BTreeMap, BTreeSet};
 
 use crate::bibliography::{Bibliography, Declared, assemble, declared_in};
 use crate::check::{Blame, Diagnostic, Severity, check_documents, check_with_labels};
-use crate::document::Node;
+use crate::document::{Document, Node};
 use crate::io::{IoError, SourceLoader};
 use crate::parse;
 use crate::scanner::EntryToken;
@@ -139,6 +139,7 @@ fn check_project_inner(
     // an `@id` there does.
     let mut labels: BTreeMap<String, crate::source::Span> = BTreeMap::new();
     let mut labels_unavailable = None;
+    let mut by_input = BTreeSet::new();
 
     while let Some(id) = pending.pop() {
         let name = sources
@@ -162,7 +163,7 @@ fn check_project_inner(
             loader,
             id,
             &mut sources,
-            &mut pending,
+            (&mut pending, &mut by_input),
             &mut labels_unavailable,
         )?;
         let mut imports = Vec::new();
@@ -232,19 +233,16 @@ fn check_project_inner(
         },
     ));
     diagnostics.extend(import_diagnostics);
+    unlowered_files(&sources, &documents, &by_input, &mut diagnostics);
     let coverage = root_coverage(&sources, &documents);
-    let ids: Vec<_> = documents
-        .iter()
-        .map(super::document::Document::source)
-        .collect();
     Ok(Checked {
+        ids: documents.iter().map(Document::source).collect(),
         sources,
         diagnostics,
         coverage,
         bibliography,
         table,
         root_id,
-        ids,
     })
 }
 
@@ -813,11 +811,34 @@ fn root_coverage(sources: &Sources, documents: &[crate::document::Document]) -> 
     if total == 0.0 { 1.0 } else { checked / total }
 }
 
+/// XT1023 for the constructs of every `.tex` file reached only through
+/// `\input` or `\include`. `xtex build` lowers the root and what an
+/// `@import` names, and copies such a file as it stands, constructs and all.
+fn unlowered_files(
+    sources: &Sources,
+    documents: &[crate::document::Document],
+    by_input: &BTreeSet<SourceId>,
+    diagnostics: &mut Vec<Diagnostic>,
+) {
+    for document in documents {
+        let tex = sources.get(document.source()).is_some_and(|file| {
+            std::path::Path::new(file.name())
+                .extension()
+                .is_some_and(|extension| extension.eq_ignore_ascii_case("tex"))
+        });
+        if tex && by_input.contains(&document.source()) {
+            crate::check::unlowered_file_diagnostics(sources, document, diagnostics);
+        }
+    }
+}
+
+/// Loads the files `id` reaches through `\input` and `\include`, pushing
+/// each onto `pending` and recording it in `by_input`.
 fn follow_latex_edges(
     loader: &impl SourceLoader,
     id: SourceId,
     sources: &mut Sources,
-    pending: &mut Vec<SourceId>,
+    (pending, by_input): (&mut Vec<SourceId>, &mut BTreeSet<SourceId>),
     unavailable: &mut Option<crate::labels::Unavailable>,
 ) -> Result<(), IoError> {
     let (edges, computed) = sources
@@ -829,7 +850,10 @@ fn follow_latex_edges(
     }
     for path in edges {
         match load_latex_edge(loader, &path, id, sources) {
-            Ok(included) => pending.push(included),
+            Ok(included) => {
+                by_input.insert(included);
+                pending.push(included);
+            }
             Err(error @ IoError::TooLarge { .. }) => return Err(error),
             Err(_) => *unavailable = Some(crate::labels::Unavailable::UnreadableEdge),
         }
@@ -1394,6 +1418,32 @@ mod appendix_tests {
             codes(&[("main.xtex", main), ("refs.bib", bib), ("main.bbl", bbl)]),
             ["XT1005 ghost", "XT1005 Lamport1994"]
         );
+    }
+
+    #[test]
+    fn a_construct_in_a_tex_file_reached_by_input_is_an_error() {
+        // #287: `xtex build` lowers the root and what `@import` names, and
+        // copies a file reached through `\\input` as it stands. The check read
+        // its constructs, resolved them, and the page printed them as text.
+        let main = "\\section{S}@id(sec:s)\n\\input{part}\n@import(\"other.xtex\")\n";
+        let files = [
+            ("main.xtex", main),
+            ("part.tex", "See @ref(sec:s), and $@ref(sec:t)$.\n"),
+            ("other.xtex", "See @ref(sec:s).\n"),
+        ];
+        assert_eq!(codes(&files), ["XT1023 ref", "XT1023 ref"]);
+    }
+
+    #[test]
+    fn recognition_stopping_is_reported_where_a_construct_asked_for_a_check() {
+        // PHILOSOPHY.md §6: with no construct, it is an observation about
+        // plain LaTeX nobody asked for; with one, the inventory that check
+        // reads stops at the same byte (#287).
+        let plain = "\\catcode`\\~=13\nText \\label{x}.\n";
+        let quiet = codes(&[("main.xtex", plain)]);
+        assert!(quiet.is_empty(), "{quiet:?}");
+        let annotated = "\\section{S}@id(sec:s)\n\\catcode`\\~=13\nText.\n";
+        assert_eq!(codes(&[("main.xtex", annotated)]), ["XT2008 -"]);
     }
 
     #[test]

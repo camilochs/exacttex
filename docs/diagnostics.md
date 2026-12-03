@@ -26,6 +26,30 @@ error[TEX]: Undefined control sequence
 
 ---
 
+## An annotation TeX would print is stopped first
+
+An annotation the compiler does not read is not lowered, so TeX would typeset it as it stands: `@ref(x)` inside
+`$…$` would come out on the page as the letters `@ref(x)`. The check refuses the document before the engine
+runs, and says what hides the annotation:
+
+```
+$ xtex compile paper.xtex
+error[XT1023]: `@ref(sec:method)` is inside mathematics, where constructs are not read: it would be typeset as literal text
+  --> paper.xtex:4:18
+  entity: unknown-open
+  name: ref
+  span: offset 93, length 16
+  blame: xtex-construct
+error: paper.xtex does not pass the check (1 error above); nothing was written
+```
+
+The same holds inside a conditional, between `\makeatletter` and `\makeatother`, after a `\catcode` or any
+other place where recognition stops for the rest of the file, and in a `.tex` file reached through `\input`.
+The list, and what is not reported, is in [`checking.md`](checking.md) §3 under `XT1023`. Where recognition
+stops, advisory `XT2008` names the place and the cause.
+
+---
+
 ## The message is never rewritten
 
 `Undefined control sequence` is TeX's sentence and it arrives unchanged, including its own "at line 5" when
