@@ -1,0 +1,34 @@
+{
+ "paper": "1711.00804__1-rename",
+ "main": "main.tex",
+ "exit": 0,
+ "secs": 2.5,
+ "pdf": true,
+ "log": true,
+ "shipped_bbl": true,
+ "latex_errors": 0,
+ "undefined_references": [
+  "Annotated_Datasets"
+ ],
+ "undefined_citations": [],
+ "labels_defined_twice": [],
+ "aux_labels": {
+  "sec:intro": "section.1",
+  "sec:frmwk": "section.2",
+  "fig:Diagram-Self-learning": "figure.1",
+  "crawl_fmwk": "subsection.2.1",
+  "expt": "section.3",
+  "crawl_data_evaluation": "subsection.3.1",
+  "Experiment_Training": "subsection.3.2",
+  "Annotated_Datasets__renamed": "subsubsection.3.2.1",
+  "Classifier_feature_extraction": "subsubsection.3.2.2",
+  "Classifier_training": "subsubsection.3.2.3",
+  "web_data_evaluation": "subsection.3.3",
+  "query": "subsubsection.3.3.1",
+  "human": "subsubsection.3.3.2",
+  "fig:Top_K_precision": "figure.2",
+  "sec:annotated_results": "subsection.4.2",
+  "fig:Dataset-topk": "figure.3",
+  "fig:Detector_accuracy": "figure.4"
+ }
+}

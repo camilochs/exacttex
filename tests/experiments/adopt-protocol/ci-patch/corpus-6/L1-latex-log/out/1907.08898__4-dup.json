@@ -1,0 +1,30 @@
+{
+ "paper": "1907.08898__4-dup",
+ "main": "MainDoc.tex",
+ "exit": 0,
+ "secs": 2.0,
+ "pdf": true,
+ "log": true,
+ "shipped_bbl": true,
+ "latex_errors": 0,
+ "undefined_references": [],
+ "undefined_citations": [],
+ "labels_defined_twice": [
+  "sec:Conclusion"
+ ],
+ "aux_labels": {
+  "fig:systemmodel": "figure.1",
+  "sec:SystemModel": "section.2",
+  "sec:Conclusion": "section.6",
+  "sec:ProposedProtocol": "section.3",
+  "fig:Phase2": "figure.2",
+  "sec:PhaseIII": "subsection.3.3",
+  "sec:SecurityAnalysis": "section.4",
+  "fig:Phase4": "figure.3",
+  "tb:ComparisionAuthentication": "table.1",
+  "sec:PerformanceEvaluation": "section.5",
+  "tbl:ComputatonalProcessingTime": "table.2",
+  "tbl:ComputationOverhead": "table.3",
+  "tbl:CommunicationOverhead": "table.4"
+ }
+}

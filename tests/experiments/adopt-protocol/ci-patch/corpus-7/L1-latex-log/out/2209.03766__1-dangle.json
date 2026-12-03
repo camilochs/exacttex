@@ -1,0 +1,35 @@
+{
+ "paper": "2209.03766__1-dangle",
+ "main": "root.tex",
+ "exit": 0,
+ "secs": 2.2,
+ "pdf": true,
+ "log": true,
+ "shipped_bbl": true,
+ "latex_errors": 0,
+ "undefined_references": [
+  "nowhere__planted"
+ ],
+ "undefined_citations": [],
+ "labels_defined_twice": [],
+ "aux_labels": {
+  "tab:nomencl": "",
+  "eq:vr": "equation.2",
+  "eq:if": "equation.3",
+  "eq:df": "equation.4",
+  "eq:rdd": "equation.5",
+  "eq:power": "equation.6",
+  "eq:sub_power": "equation.7",
+  "eq:power_history": "equation.8",
+  "eq:hr": "equation.9",
+  "tab:fitparams": "table.1",
+  "eq:reward": "equation.11",
+  "fig:8x8map": "figure.1",
+  "fig:4x4map": "figure.2",
+  "fig:brute-routes": "figure.3",
+  "tab:brute-route-eval": "table.2",
+  "tab:4x4-policy-eval": "table.3",
+  "fig:8x8-policy-eval": "figure.4",
+  "tab:goal-schedule-eval": "table.4"
+ }
+}

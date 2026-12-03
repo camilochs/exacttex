@@ -1,0 +1,42 @@
+{
+ "paper": "2202.03583__0-del",
+ "main": "main.tex",
+ "exit": 0,
+ "secs": 5.0,
+ "pdf": true,
+ "log": true,
+ "shipped_bbl": true,
+ "latex_errors": 0,
+ "undefined_references": [
+  "sec:criteria"
+ ],
+ "undefined_citations": [],
+ "labels_defined_twice": [],
+ "aux_labels": {
+  "sec:intro": "section.1",
+  "fig:figure1": "figure.1",
+  "fig:figure2": "figure.2",
+  "fig:figure3": "figure.3",
+  "sec:background": "section.2",
+  "fig:interpret": "figure.4",
+  "sec:method": "section.3",
+  "sec:dataleakage": "subsubsection.3.1.1",
+  "fig:class-imb-problem": "figure.5",
+  "eq:cross": "equation.1",
+  "eq:balcross": "equation.2",
+  "eqn:los": "equation.8",
+  "sec:network": "subsection.3.2",
+  "tab:data": "table.1",
+  "sec:results": "section.4",
+  "fig:ROC1000": "figure.7",
+  "fig:ROCPlots": "figure.8",
+  "Tab:1000": "table.2",
+  "Tab:regualrize": "table.3",
+  "tab:my-table-single": "table.4",
+  "tab:my-table-mult": "table.5",
+  "fig:heatmap": "figure.9",
+  "tab:CI": "table.6",
+  "sec:limitations": "section.5",
+  "sec:conclusion": "section.6"
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "paper": "1807.02257__4-dup",
+ "main": "eccv2018submission.tex",
+ "exit": 0,
+ "secs": 3.9,
+ "pdf": true,
+ "log": true,
+ "shipped_bbl": true,
+ "latex_errors": 0,
+ "undefined_references": [],
+ "undefined_citations": [],
+ "labels_defined_twice": [
+  "tab:results"
+ ],
+ "aux_labels": {
+  "fig:query": "figure.caption.2",
+  "fig:architecture": "figure.caption.3",
+  "subsect:related_work": "section.2",
+  "subsect:original": "section.2",
+  "fig:VM": "figure.caption.4",
+  "sec:visual_module": "subsection.3.2",
+  "fig:LM": "figure.caption.5",
+  "eq:vm": "equation.1",
+  "sec:linguistic_module": "subsection.3.3",
+  "eq:filters": "equation.7",
+  "fig:RSM": "figure.caption.6",
+  "sec:multimodal_module": "subsection.3.4",
+  "fig:unet": "figure.caption.7",
+  "sec:upsampling_module": "subsection.3.5",
+  "tab:results": "table.caption.9",
+  "tab:ablation-results": "table.caption.8",
+  "Fig:SRU_vs_LSTM": "figure.caption.10",
+  "fig:positive_examples": "figure.caption.11",
+  "fig:negative_examples": "figure.caption.12"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "paper": "1807.07964__3-dangle",
+ "main": "Sentence_gate.tex",
+ "exit": 0,
+ "secs": 3.2,
+ "pdf": true,
+ "log": true,
+ "shipped_bbl": true,
+ "latex_errors": 0,
+ "undefined_references": [
+  "nowhere__planted"
+ ],
+ "undefined_citations": [],
+ "labels_defined_twice": [],
+ "aux_labels": {
+  "fig:sample_squad": "figure.1",
+  "fig:SentGate": "figure.2",
+  "fig:SentEncode": "figure.3",
+  "qa_sentence_gate": "section.3",
+  "sec:sent_match": "subsection.3.2",
+  "eq:h_tilde_i": "equation.1",
+  "sec: sentgate": "subsection.3.3",
+  "eq:u_ij": "equation.2",
+  "table:data_statistics": "table.1",
+  "sec: baselines": "section.4",
+  "sec:GA_Reader": "subsection.4.2",
+  "sent_length_analysis": "table.5",
+  "fig:sentence_length": "figure.4",
+  "table:squad_performance": "table.2",
+  "sec: experiment": "section.5",
+  "table:cloze_performance": "table.3",
+  "fig:fi_squad_cloze": "figure.5",
+  "table:sent_encoding_methods": "table.4",
+  "table:ablations": "table.5",
+  "box_plot": "figure.5",
+  "fig:fi_box": "figure.6",
+  "table:high_and_low_words": "table.6"
+ }
+}

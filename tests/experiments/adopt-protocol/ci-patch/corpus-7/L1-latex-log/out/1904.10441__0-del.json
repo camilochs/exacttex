@@ -1,0 +1,37 @@
+{
+ "paper": "1904.10441__0-del",
+ "main": "main.tex",
+ "exit": 0,
+ "secs": 6.4,
+ "pdf": true,
+ "log": true,
+ "shipped_bbl": true,
+ "latex_errors": 0,
+ "undefined_references": [
+  "fig:v1-gam"
+ ],
+ "undefined_citations": [],
+ "labels_defined_twice": [],
+ "aux_labels": {
+  "eqn:linear-lv": "equation.1",
+  "fig:srlvm": "figure.caption.1",
+  "eqn:dec": "equation.2",
+  "eqn:enc": "equation.3",
+  "fig:v1-srlvm": "figure.caption.2",
+  "eqn:mult": "equation.4",
+  "eqn:affine": "equation.5",
+  "fig:gam": "figure.caption.3",
+  "eqn:lvs-gam-mult": "equation.6",
+  "eqn:lvs-gam-add": "equation.6",
+  "eqn:gam": "equation.8",
+  "eqn:srlvm-loss": "equation.12",
+  "stimmodel": "equation.13",
+  "multmodel": "equation.14",
+  "gainnn": "equation.15",
+  "eqn:gam-long": "equation.16",
+  "eq:gam:fadd": "equation.17",
+  "negloglike": "equation.18",
+  "fig:v1-affine": "figure.caption.4",
+  "fig:pfc-gam": "figure.caption.5"
+ }
+}

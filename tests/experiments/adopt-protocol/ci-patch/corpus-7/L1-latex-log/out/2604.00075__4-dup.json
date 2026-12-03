@@ -1,0 +1,34 @@
+{
+ "paper": "2604.00075__4-dup",
+ "main": "oup-authoring-template.tex",
+ "exit": 0,
+ "secs": 11.3,
+ "pdf": true,
+ "log": true,
+ "shipped_bbl": true,
+ "latex_errors": 0,
+ "undefined_references": [],
+ "undefined_citations": [],
+ "labels_defined_twice": [
+  "tables"
+ ],
+ "aux_labels": {
+  "fig:acmgentic-overview": "figure.caption.1",
+  "fig:abstract": "figure.caption.2",
+  "fig:variant-matching": "figure.caption.3",
+  "fig:ps3-bs3-metrics": "figure.caption.4",
+  "fig:strength-metrics": "figure.caption.5",
+  "fig:joint-metrics": "figure.caption.6",
+  "fig:llm-judge-scores": "figure.caption.7",
+  "fig:llm-judge-confidences": "figure.caption.8",
+  "fig:report-screens": "figure.caption.9",
+  "tab:abstract-highrecall": "table.caption.11",
+  "tab:variant-matching": "table.caption.12",
+  "tab:fulltext-direction": "table.caption.13",
+  "tab:fulltext-strength": "table.caption.14",
+  "tab:fulltext-joint": "table.caption.15",
+  "tables": "appendix.1.B",
+  "app:prompts": "appendix.1.B",
+  "app:usage": "appendix.1.C"
+ }
+}
