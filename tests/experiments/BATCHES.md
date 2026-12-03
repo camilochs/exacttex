@@ -29,6 +29,16 @@ is annotated by `xtex adopt --in-place` and checked once, with nothing withdrawn
 were read this way only, once, by the frozen build `f34d31d`. `adopt-protocol/RESULTS-6-7.md` gives
 their result, and `adopt-protocol/ERASURE-RESULTS.md` the erasure test.
 
+## Additional analyses of batches six and seven
+
+Written after both batches had been read; additional, not registered.
+
+| Script | Output | What it answers |
+|---|---|---|
+| `adopt-protocol/revisions.py` | `corpus-6|7/E5-revisions/out/`, `corpus-6|7/revisions.log` | proposed changes on every published paper the check accepts: six kinds of change, five properties checked against the change applied by hand |
+| `adopt-protocol/naive_b67.py` | `adopt-protocol/naive_b67.out` | the naive checker of `corpus-200/X4-naive-baseline` on the same papers, judged by LaTeX's own log and `.aux` alone |
+| `adopt-protocol/extra_b67.py` | `adopt-protocol/extra_b67.out` | names declared twice and never referred to; how references are written; unreadable bibliographies; the fields of the planted-defect sample |
+
 ## What each subfolder answers
 
 | Path | What it holds |

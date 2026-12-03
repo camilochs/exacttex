@@ -1,0 +1,124 @@
+{
+ "paper": "1711.00804",
+ "main": "main.tex",
+ "trials": [
+  {
+   "kind": "del",
+   "P1": true,
+   "errors": [
+    [
+     "XT1003",
+     "Annotated_Datasets"
+    ]
+   ],
+   "errors_applied": [
+    [
+     "XT1003",
+     "Annotated_Datasets"
+    ]
+   ],
+   "changes_verdict": true,
+   "accepted_by_check": false,
+   "P2": true,
+   "P3": true,
+   "accept": "rewritten",
+   "P4": true,
+   "P5": true
+  },
+  {
+   "kind": "rename",
+   "P1": true,
+   "errors": [
+    [
+     "XT1003",
+     "Annotated_Datasets"
+    ]
+   ],
+   "errors_applied": [
+    [
+     "XT1003",
+     "Annotated_Datasets"
+    ]
+   ],
+   "changes_verdict": true,
+   "accepted_by_check": false,
+   "P2": true,
+   "P3": true,
+   "accept": "rewritten",
+   "P4": true,
+   "P5": true
+  },
+  {
+   "kind": "ref",
+   "P1": true,
+   "errors": [],
+   "errors_applied": [],
+   "changes_verdict": false,
+   "accepted_by_check": true,
+   "P2": true,
+   "P3": true,
+   "accept": "rewritten",
+   "P4": true,
+   "P5": true
+  },
+  {
+   "kind": "dangle",
+   "P1": true,
+   "errors": [
+    [
+     "XT1003",
+     "nowhere__planted"
+    ]
+   ],
+   "errors_applied": [
+    [
+     "XT1003",
+     "nowhere__planted"
+    ]
+   ],
+   "changes_verdict": true,
+   "accepted_by_check": false,
+   "P2": true,
+   "P3": true,
+   "accept": "rewritten",
+   "P4": true,
+   "P5": true
+  },
+  {
+   "kind": "dup",
+   "P1": true,
+   "errors": [
+    [
+     "XT1001",
+     "human"
+    ]
+   ],
+   "errors_applied": [
+    [
+     "XT1001",
+     "human"
+    ]
+   ],
+   "changes_verdict": true,
+   "accepted_by_check": false,
+   "P2": true,
+   "P3": true,
+   "accept": "rewritten",
+   "P4": true,
+   "P5": true
+  },
+  {
+   "kind": "move",
+   "P1": true,
+   "errors": [],
+   "errors_applied": [],
+   "changes_verdict": false,
+   "accepted_by_check": true,
+   "P2": true,
+   "P3": true,
+   "accept": "rewritten",
+   "P4": true,
+   "P5": true
+  }
+ ]
+}

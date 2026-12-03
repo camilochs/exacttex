@@ -1,0 +1,32 @@
+{
+ "paper": "1604.01426",
+ "main": "uv1.tex",
+ "trials": [
+  {
+   "kind": "ref",
+   "P1": true,
+   "errors": [],
+   "errors_applied": [],
+   "changes_verdict": false,
+   "accepted_by_check": true,
+   "P2": true,
+   "P3": true,
+   "accept": "rewritten",
+   "P4": true,
+   "P5": true
+  },
+  {
+   "kind": "dangle",
+   "P1": true,
+   "errors": [],
+   "errors_applied": [],
+   "changes_verdict": false,
+   "accepted_by_check": true,
+   "P2": true,
+   "P3": true,
+   "accept": "rewritten",
+   "P4": true,
+   "P5": true
+  }
+ ]
+}

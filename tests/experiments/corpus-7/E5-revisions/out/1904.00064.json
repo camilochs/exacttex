@@ -1,0 +1,42 @@
+{
+ "paper": "1904.00064",
+ "main": "ms_PrCo2Ga8_revised3.tex",
+ "trials": [
+  {
+   "kind": "dup",
+   "P1": true,
+   "errors": [
+    [
+     "XT1001",
+     "fig3_tto"
+    ]
+   ],
+   "errors_applied": [
+    [
+     "XT1001",
+     "fig3_tto"
+    ]
+   ],
+   "changes_verdict": true,
+   "accepted_by_check": false,
+   "P2": true,
+   "P3": true,
+   "accept": "rewritten",
+   "P4": true,
+   "P5": true
+  },
+  {
+   "kind": "move",
+   "P1": true,
+   "errors": [],
+   "errors_applied": [],
+   "changes_verdict": false,
+   "accepted_by_check": true,
+   "P2": true,
+   "P3": true,
+   "accept": "rewritten",
+   "P4": true,
+   "P5": true
+  }
+ ]
+}

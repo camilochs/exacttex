@@ -1,0 +1,11 @@
+papers compared (LaTeX builds a PDF without errors): 338
+papers where the naive checker raises an error: 128
+naive errors: 910
+  defect: 85
+  not a defect: 780
+  not judged: 45
+declared twice: defect 45, not a defect 40, not judged 0
+declared nowhere: defect 9, not a defect 124, not judged 34
+key in no bibliography: defect 10, not a defect 202, not judged 0
+prefix against class: defect 13, not a defect 209, not judged 4
+prose word against class: defect 8, not a defect 205, not judged 7
