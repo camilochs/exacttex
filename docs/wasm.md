@@ -83,7 +83,7 @@ file_count × ( u32 name_len   name (UTF-8)   u32 data_len   data )
 | `xtex_hover(ptr, len)` | `target`, `u32 offset`, then a bundle | hover text |
 | `xtex_completions(ptr, len)` | `target`, `u32 offset`, then a bundle | completion items |
 | `xtex_inventory(ptr, len)` | a bundle | every declaration — name, class, declaration site, reference count — sorted by name; the JSON `xtex inventory --json` prints |
-| `xtex_definition(ptr, len)` | `target`, `u32 offset`, then a bundle | the declaration, file included — for a citation, the key's own line in the declared `.bib` |
+| `xtex_definition(ptr, len)` | `target`, `u32 offset`, then a bundle | the declaration, file included — for a citation, the key's own line in the declared `.bib`, or its `\bibitem` in the document's `thebibliography` |
 | `xtex_view(ptr, len)` | `view` (`original`/`final`/`marked`), then a bundle | the root under that view |
 | `xtex_revise(ptr, len)` | `action`, `id`, `by`, `at`, `sidecar`, then a bundle | the rewritten root, then the updated sidecar, both length-prefixed — or a **refusal**: an empty first item and the reason in the second, as `CODE: message` |
 | `xtex_adopt(ptr, len)` | a bundle whose root is a `.tex` | the JSON report `xtex adopt --json` prints, then `u32 count` and `count` × (name, bytes) — one `.xtex` per file that passed, every field length-prefixed |
@@ -107,7 +107,10 @@ file. The language server answers from the same core functions over the same pro
 buffer overlays the file on disk; imports read from beside it), so the browser and a desktop editor cannot
 disagree about one project.
 
-A citation's definition is the key's own line in the declared `.bib`. The definition query tries the
+A citation's definition is the key's own line in the declared `.bib`; when no declared `.bib` holds the
+key, it is the key inside its `\bibitem` in the document's `thebibliography`, read in the same forms the
+checker reads (an optional label, a `%` ending the label's line, `harvard`'s
+`\harvarditem`). The definition query tries the
 construct's declaration first; failing that, a citation at the offset — `@cite`, or the author's plain
 `\cite` and its natbib/biblatex family (starred, with optional arguments), answered with the one key under
 the cursor out of a comma-separated list. Recognition is bounded by the scanner's readable regions, so a
