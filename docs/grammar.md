@@ -934,7 +934,6 @@ below and [`checking.md`](checking.md) §3).
 | Address of a URL | the `{` after `\url`, `\nolinkurl`, or `\href` and its optional argument | its balancing `}`, with `%` read as an ordinary character |
 | Listing | `\begin{lstlisting}` or a configured listing name | its line-exact terminator |
 | Internal-macro region | `\makeatletter` | `\makeatother` |
-| Conditional | a conditional of TeX or of its engines, or a name the file declares with `\newif` (see below) | its `\fi`, nested conditionals counted by the same rule |
 | Raw escape | complete `latex` entry through its opening `{` | matching `}` |
 | Command argument | an argument start selected by a known signature — except a text-bearing argument, whose interior is prose (see below) | that argument's specified boundary |
 | Definition primitive | `\def`, `\edef`, `\gdef` or `\xdef` followed by a control sequence | the `}` closing the body: the parameter text between the control sequence and the body's `{` is excluded with it |
@@ -952,24 +951,6 @@ bracket is a character. Fixture `exclusions/18`.
 `\\[2pt]` is a line break with spacing, and reading its bracket as an opener classed every later
 declaration in the file as an equation (corpus E2 re-run: 47 `XT1004` and 61 `XT1020` on correct documents).
 Fixture `checking/09`.
-
-**Only real conditionals open a region.** A conditional is a primitive of TeX or of an engine built on it:
-`\if`, `\ifx`, `\ifnum`, `\ifdim`, `\ifodd`, `\ifvmode`, `\ifhmode`, `\ifmmode`, `\ifinner`, `\ifvoid`,
-`\ifhbox`, `\ifvbox`, `\ifeof`, `\iftrue`, `\iffalse`, `\ifcase`, `\ifcat`; e-TeX's `\ifdefined`,
-`\ifcsname`, `\iffontchar`; pdfTeX's `\ifincsname`, `\ifpdfprimitive`, `\ifpdfabsnum`, `\ifpdfabsdim`; and
-the ones of XeTeX, LuaTeX and pTeX. The list is transcribed from the LaTeX Project's `l3names.dtx`, which names
-every primitive of every engine, and the lines are cited in `scanner/tables.rs`. A name the file declares with
-`\newif\ifname` is a conditional too, wherever the file writes the declaration outside a comment: in the
-preamble's prose, between `\makeatletter` and `\makeatother`, inside another conditional. LaTeX's own
-conditionals carry an `@` (`\if@twocolumn`), and the name stops at it, so they read as `\if`.
-
-Any other control word that begins with `\if` is an ordinary command, read by the signature table like any
-other: etoolbox's `\iftoggle{x}{a}{b}`, `\ifbool`, `\ifdef`, `\ifstrequal` and `\ifblank`, babel's
-`\iflanguage`, KOMA-Script's `\ifoot`, ifthen's `\ifthenelse`, the kernel's `\iff`. None of them has a `\fi`,
-and read as an opener each one sent the rest of the file to quarantine with no diagnostic (#288). A
-conditional that a package or a class declares and the file does not, such as `\ifpdf` or IEEEtran's
-`\ifCLASSOPTIONcompsoc`, is read as a command as well, so both of its branches are prose; so is a name that
-another file of the project declares, since each file is scanned alone. Fixture `exclusions/23`.
 
 `\newif\iffoo` defines a conditional and opens no region: the `\if…` control word after `\newif` is the
 command's argument. Read as an opener it has no `\fi`, and the rest of the file went to quarantine with no

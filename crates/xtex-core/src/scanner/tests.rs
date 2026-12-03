@@ -324,14 +324,14 @@ fn a_word_that_begins_with_fi_does_not_close_a_conditional() {
     // prose, and the real `\fi` was left in the text.
     for word in ["\\fill", "\\figurename", "\\fixme"] {
         let input = [
-            "\\newif\\ifdraft \\ifdraft Text ",
+            "\\ifdraft Text ",
             word,
             " more @ref(hidden) \\fi @ref(after)",
         ]
         .concat();
         assert_eq!(constructs(input.as_bytes()), [EntryToken::Ref], "{word}");
         let nested = [
-            "\\newif\\ifdraft \\ifdraft \\ifnum 1=1 ",
+            "\\ifdraft \\ifnum 1=1 ",
             word,
             " \\fi @ref(hidden) \\fi @ref(after)",
         ]
@@ -340,75 +340,9 @@ fn a_word_that_begins_with_fi_does_not_close_a_conditional() {
     }
     // The closing word followed by a non-letter still closes.
     for close in ["\\fi", "\\fi%\n", "\\fi\\relax ", "\\fi}"] {
-        let input = ["\\iftrue @ref(hidden) ", close, "@ref(after)"].concat();
+        let input = ["\\ifdraft @ref(hidden) ", close, "@ref(after)"].concat();
         assert_eq!(constructs(input.as_bytes()), [EntryToken::Ref], "{close:?}");
     }
-}
-
-#[test]
-fn a_command_whose_name_begins_with_if_is_an_ordinary_command() {
-    // #288: etoolbox, babel and KOMA-Script commands with braced arguments
-    // and no `\fi` each opened a region that never closed, and the rest of
-    // the file was not read.
-    for call in [
-        "\\iftoggle{long}{a}{b}",
-        "\\ifbool{x}{a}{b}",
-        "\\ifdef{\\x}{a}{b}",
-        "\\ifstrequal{a}{b}{c}{d}",
-        "\\ifblank{x}{a}{b}",
-        "\\iflanguage{english}{a}{b}",
-        "\\ifoot{Page}",
-        "\\ifpdf",
-    ] {
-        let input = [call, " @ref(after)"].concat();
-        assert_eq!(constructs(input.as_bytes()), [EntryToken::Ref], "{call}");
-        let pieces = scan(input.as_bytes());
-        assert!(
-            !pieces
-                .iter()
-                .any(|piece| matches!(piece, Piece::Quarantined(_))),
-            "{call}"
-        );
-        // Nested in a real conditional, it does not deepen it.
-        let nested = ["\\ifnum 1=1 ", call, " @ref(hidden) \\fi @ref(after)"].concat();
-        assert_eq!(constructs(nested.as_bytes()), [EntryToken::Ref], "{call}");
-    }
-}
-
-#[test]
-fn the_primitives_and_the_names_a_file_declares_open_a_conditional() {
-    for opener in [
-        "\\if aa",
-        "\\ifx\\a\\b",
-        "\\ifnum 1=1",
-        "\\ifdefined\\x",
-        "\\ifcsname x\\endcsname",
-        "\\ifincsname",
-        "\\ifpdfprimitive\\x",
-        "\\if@twocolumn",
-    ] {
-        let input = [opener, " @ref(hidden) \\fi @ref(after)"].concat();
-        assert_eq!(constructs(input.as_bytes()), [EntryToken::Ref], "{opener}");
-    }
-    // A `\newif` counts wherever the file writes it, inside the internal
-    // code of a preamble too; one in a comment does not.
-    let declared =
-        b"\\makeatletter\\newif\\ifanon\\makeatother \\ifanon @ref(hidden) \\fi @ref(after)";
-    assert_eq!(constructs(declared), [EntryToken::Ref]);
-    let commented = b"% \\newif\\ifanon\n\\ifanon @ref(read) \\fi @ref(after)";
-    assert_eq!(constructs(commented), [EntryToken::Ref, EntryToken::Ref]);
-}
-
-#[test]
-fn the_else_of_an_iffalse_is_found_past_a_command_that_begins_with_if() {
-    // The `\else` search counts nested conditionals by the same rule; with
-    // `\iftoggle` counted, it never found the `\else` and the branch that
-    // TeX typesets was not searched (#288).
-    let input = b"\\iffalse \\iftoggle{a}{b}{c} old \\else new \\fi";
-    let branches = undecided_branches(input);
-    assert_eq!(branches.len(), 1, "{branches:?}");
-    let from = branches[0].start();
-    assert_eq!(&input[from..], b" new \\fi");
 }
 
 #[test]

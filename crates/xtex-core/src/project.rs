@@ -1578,7 +1578,7 @@ mod appendix_tests {
         // Declared in a branch of a conditional the check does not decide
         // (arXiv 2212.04008 declares one table in each branch).
         for body in [
-            "\\newif\\ifjournal\n\\ifjournal\\begin{table}\\caption{A}\\label{fig:x}\\end{table}\\else\\begin{table*}\\caption{A}\\label{fig:x}\\end{table*}\\fi\n@ref(fig:x)",
+            "\\ifjournal\\begin{table}\\caption{A}\\label{fig:x}\\end{table}\\else\\begin{table*}\\caption{A}\\label{fig:x}\\end{table*}\\fi\n@ref(fig:x)",
             "\\iffalse old \\else\\section{S}\\label{fig:x}\\fi\n@ref(fig:x)",
         ] {
             assert_eq!(check(body), ["XT2004 fig:x"], "{body}");
