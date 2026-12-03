@@ -493,7 +493,8 @@ ways than any list can hold: an alias of `\label`, a class's float macro that ta
 `label={x}` on `\lstinputlisting`, `legend to name=x` of pgfplots. So the check asks a question it can answer:
 is the name written anywhere in the sources, apart from the references to it? The search covers text, the
 arguments of commands, mathematics and both branches of a conditional, since TeX typesets one of them (what
-`\iffalse` switches off does not count); it leaves out comments, verbatim regions, internal code between
+`\iffalse` switches off does not count; a conditional is one of TeX's own or a name the file declares with
+`\newif`, [`grammar.md`](grammar.md) §8, and any other `\if…` is a command whose text is read like the rest); it leaves out comments, verbatim regions, internal code between
 `\makeatletter` and `\makeatother`, the text after `\end{document}`, the calls of macros that discard their
 arguments, the environments the document switches off, and the arguments of reference and citation commands. If the name is there, the report is advisory
 `XT2004`. If it is nowhere, the reference is to a typo or to a label that was deleted, and it is `XT1003`. Five

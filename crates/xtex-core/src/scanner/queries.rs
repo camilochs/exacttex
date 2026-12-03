@@ -283,6 +283,7 @@ pub fn withdrawn_content(bytes: &[u8]) -> Vec<Span> {
 /// text off, and only what follows its own `\else` counts.
 #[must_use]
 pub fn undecided_branches(bytes: &[u8]) -> Vec<Span> {
+    let declared = super::regions::declared_conditionals(bytes);
     scan(bytes)
         .into_iter()
         .filter_map(|piece| {
@@ -295,7 +296,7 @@ pub fn undecided_branches(bytes: &[u8]) -> Vec<Span> {
             if &rest[..name_len] != b"false" {
                 return Some(span);
             }
-            let from = span.start() + else_of_the_conditional(region)?;
+            let from = span.start() + else_of_the_conditional(region, &declared)?;
             Some(Span::new(
                 u32::try_from(from).unwrap_or(u32::MAX),
                 u32::try_from(span.end()).unwrap_or(u32::MAX),
@@ -306,7 +307,7 @@ pub fn undecided_branches(bytes: &[u8]) -> Vec<Span> {
 
 /// Where the `\else` branch of the conditional that opens `region` begins.
 /// Nested conditionals are counted as the scanner counts them.
-fn else_of_the_conditional(region: &[u8]) -> Option<usize> {
+fn else_of_the_conditional(region: &[u8], declared: &[Vec<u8>]) -> Option<usize> {
     let mut depth = 0usize;
     let mut at = 0usize;
     while at < region.len() {
@@ -318,7 +319,7 @@ fn else_of_the_conditional(region: &[u8]) -> Option<usize> {
             return Some(at + b"\\else".len());
         } else if let Some(rest) = here.strip_prefix(b"\\if") {
             let name_len = rest.iter().take_while(|b| b.is_ascii_alphabetic()).count();
-            if !super::tables::if_name_is_not_a_conditional(&rest[..name_len]) {
+            if super::tables::opens_a_conditional(&rest[..name_len], declared) {
                 depth += 1;
             }
             at += b"\\if".len() + name_len;
