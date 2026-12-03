@@ -165,6 +165,51 @@ removed    = "statistically significant"
 Word keeps the accepted text and loses the rejected text. Here both survive, one in the document and one in
 the record.
 
+### A decision that adds an error is refused
+
+Each proposal is checked in the state it was proposed in, so a sequence of decisions can still go wrong.
+Accepting `c2` below withdraws the name that `c1` refers to; rejecting `c1` afterwards keeps the reference
+with nothing to declare it:
+
+```latex
+\section{Method}@del(c2) {@id(sec:method)}
+Text.
+@del(c1) {As Section~@ref(sec:method) shows, it works.}
+```
+
+So `xtex revise` checks what a decision would leave before it writes. It computes the source and the sidecar
+after the decision, checks that source as `xtex check` does, and compares its errors with the errors of the
+source as it is now, by code and name. When the state after holds an error the state before does not, it
+writes nothing, neither the source nor the sidecar, and exits `1`:
+
+```
+$ xtex revise paper.xtex --accept c2
+$ xtex revise paper.xtex --reject c1
+error[XT1003]: identifier `sec:method` is not declared
+  --> paper.xtex:5:17
+  entity: section
+  name: sec:method
+  span: offset 80, length 10
+  blame: xtex-construct
+error: rejecting c1 would leave paper.xtex with 1 error it does not have now (above); nothing was written
+```
+
+Otherwise the decision is written as before. Three consequences:
+
+- From a document the check accepts, every decision `xtex revise` writes leaves a document the check accepts.
+- A document that already has errors can still be repaired: a decision that adds no error is written, even
+  when errors remain.
+- `--accept-all` is one decision, compared once. The state it leaves is the one `xtex check` reads, so on a
+  document the check accepts it is written. The one exception is bytes that form a construct only once a
+  revision is resolved: `Section~@add(c1) {@}ref(sec:x)` holds no reference while `c1` is pending, and one
+  after it is accepted. That acceptance is refused like any other decision that adds an error.
+
+There is no flag that writes a refused decision. The check runs with the revised file as its root, so a
+decision in a file that another one imports is compared on that file alone. The command line is the
+surface that refuses. The language server offers no decision, and `xtex_revise` in the WebAssembly module
+answers with the state a decision leaves without checking it: a host composes it with `xtex_check_json`, as
+it does for a build ([`checking.md`](checking.md) §3).
+
 ---
 
 ## 5 · The sidecar
