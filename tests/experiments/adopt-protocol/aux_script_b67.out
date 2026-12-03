@@ -1,0 +1,29 @@
+papers: 400; LaTeX builds without errors within the time limit: 336
+median seconds of the LaTeX build (latexmk, papers with a PDF): 2.8
+in the built papers: \ref commands 13891; \eqref commands 3696 (not annotated, no word)
+entity word before \ref, strict: 6617; comparable with a counter: 6061
+entity word before \ref, loose: 428; comparable with a counter: 348
+'Chapter' before \ref: 7
+wrong words the script reports, strict: 25 names in 8 papers
+   in papers whose .aux anchors floats alone (artefacts of the anchor): 17 in 1 papers
+   the others: 8 in 7 papers; ExactTeX stops 6
+      1807.10380 tab:continued: "Table" before a label LaTeX anchors at subsection.8.2; ExactTeX accepts it
+      2008.07298 fig:reversedtriggers: "Table" before a label LaTeX anchors at figure.4; ExactTeX stops it
+      2301.12318 tab:trigger_accuracy_1: "Fig." before a label LaTeX anchors at table.caption.50; ExactTeX stops it
+      2308.09833 10: "Fig." before a label LaTeX anchors at equation.11; ExactTeX accepts it
+      2402.03565 alg:generalise-sbad: "Section" before a label LaTeX anchors at algorithm.1; ExactTeX stops it
+      1904.00117 table:target_lam_correlation: "Table" before a label LaTeX anchors at figure.caption.13; ExactTeX stops it
+      1904.00117 table:specialization: "Table" before a label LaTeX anchors at figure.caption.16; ExactTeX stops it
+      2110.12033 fig:cat_dist: "Figure" before a label LaTeX anchors at table.caption.8; ExactTeX stops it
+wrong words the script reports, loose: 2 names in 2 papers
+   in papers whose .aux anchors floats alone (artefacts of the anchor): 1 in 1 papers
+   the others: 1 in 1 papers; ExactTeX stops 0
+      2308.09833 11: "figures" before a label LaTeX anchors at equation.12; ExactTeX accepts it
+errors of the check in papers LaTeX does not build cleanly (a post-build script has nothing to read there):
+   XT1001 defect: 3
+   XT1003 not a defect: 1
+   XT1005 defect: 1
+   XT1020 defect: 2
+   XT1020 not a defect: 1
+   all defect: 6
+   all not a defect: 2

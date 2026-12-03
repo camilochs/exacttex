@@ -1,0 +1,49 @@
+declarations whose class differs from LaTeX's counter: 109, in 25 papers
+  54  the label sits in a numbered display, and the anchor in the .aux is of another object
+        papers: 2205.13355 (35), 2104.00399 (7), 2506.00909 (3), 2402.03565 (3), 1607.08116 (1), 1606.07268 (1) ...
+  18  other ((top level))
+        papers: 2205.13355 (18)
+  16  the label sits in a float, away from the caption that numbers it
+        papers: 2004.00204 (4), 1901.05116 (2), 2007.10486 (2), 1804.01640 (2), 2404.03275 (2), 1807.08142 (1) ...
+  14  the label sits in an unnumbered display; LaTeX gives it the counter numbered last
+        papers: 2004.00204 (5), 2312.06289 (4), 1803.07968 (2), 1807.07964 (1), 2205.13355 (1), 2507.03511 (1)
+   3  other (NS)
+        papers: 2207.10772 (3)
+   1  other (flushleft)
+        papers: 2012.02177 (1)
+   1  other (corollary)
+        papers: 2207.10772 (1)
+   1  other (theorem)
+        papers: 2207.10772 (1)
+   1  the label sits in a list item
+        papers: 2012.10140 (1)
+how the papers refer to these names:
+  89  never referred to after an entity word
+  19  a word names the class the check gave (accepted)
+   1  a word names the class of LaTeX's counter (the check refuses: XT1020)
+in papers whose .aux gives no anchor to any section or equation: 55, in 2 papers
+accepted words on such papers: 17
+accepted words on the other papers: 2
+the accepted ones, by where the label sits:
+  17  other ((top level))
+   2  the label sits in a float
+    ('refused', '1607.08116', 'PCM', 'equation', 'table.5', 'the label sits in a numbered display')
+    ('accepted', '1807.08142', 'Architecture', 'figure', 'Item.14', 'the label sits in a float')
+    ('accepted', '1807.10380', 'tab:continued', 'table', 'subsection.8.2', 'the label sits in a float')
+    ('accepted', '2205.13355', 'append:backtracking_ANhat', 'appendix', 'figure.caption.10', 'other ((top level))')
+    ('accepted', '2205.13355', 'append:cholesky_factor_bound', 'appendix', 'figure.caption.10', 'other ((top level))')
+    ('accepted', '2205.13355', 'append:cholesky_factor_condition_number', 'appendix', 'figure.caption.10', 'other ((top level))')
+    ('accepted', '2205.13355', 'append:simplifying_bound', 'appendix', 'figure.caption.10', 'other ((top level))')
+    ('accepted', '2205.13355', 'append_condition_number_finite_precision', 'appendix', 'figure.caption.10', 'other ((top level))')
+    ('accepted', '2205.13355', 'sec:Nystrom_approx', 'section', 'table.caption.1', 'other ((top level))')
+    ('accepted', '2205.13355', 'sec:app_fp', 'appendix', 'figure.caption.10', 'other ((top level))')
+    ('accepted', '2205.13355', 'sec:choosing_shift_sketching', 'section', 'algorithm.2.1', 'other ((top level))')
+    ('accepted', '2205.13355', 'sec:conclusions', 'section', 'figure.caption.10', 'other ((top level))')
+    ('accepted', '2205.13355', 'sec:numerics', 'section', 'figure.caption.2', 'other ((top level))')
+    ('accepted', '2205.13355', 'sec:preconditioning', 'section', 'figure.caption.2', 'other ((top level))')
+    ('accepted', '2205.13355', 'sec:prel_lemma', 'section', 'algorithm.2.1', 'other ((top level))')
+    ('accepted', '2205.13355', 'sec:satisfying_assumptions', 'section', 'algorithm.2.1', 'other ((top level))')
+    ('accepted', '2205.13355', 'sec:successful_cholesky', 'section', 'algorithm.2.1', 'other ((top level))')
+    ('accepted', '2205.13355', 'section:krr', 'section', 'figure.caption.9', 'other ((top level))')
+    ('accepted', '2205.13355', 'section:lowrank_approx', 'section', 'figure.caption.2', 'other ((top level))')
+    ('accepted', '2205.13355', 'section:precond_numerics', 'section', 'figure.caption.7', 'other ((top level))')

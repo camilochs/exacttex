@@ -4,7 +4,7 @@ entity word and point at a name whose class the check knows. Additional, not reg
 
 For each of the 400 papers: a fresh `xtex adopt --in-place` with the frozen build, `xtex inventory --json` for the
 class of every declared name, and a count, over every converted file, of `@ref(x)` written right after an entity
-word the check reads (the vocabulary of corpus-200/X4-naive-baseline/naive.py, capitalised, with a space or a tie)
+word the check reads (the vocabulary of corpus-200/X4-naive-baseline/naive.py, capitalised, directly before the reference or parted from it by a space or ties)
 where x has one of the six classes. These uses are the exposure of the check XT1020: each is a place where a wrong
 word would be an error.
 
@@ -16,7 +16,7 @@ from pathlib import Path
 X = Path(__file__).resolve().parents[1]; XTEX = str(Path(sys.argv[1]).resolve()); WORK = X / "adopt-protocol" / "work-word-exposure"
 WORDS = ["Figure", "Figures", "Fig.", "Figs.", "Table", "Tables", "Tab.", "Section", "Sections", "Sec.", "Equation", "Equations", "Eq.",
          "Algorithm", "Algorithms", "Alg.", "Appendix", "Appendices"]
-RX = re.compile(r"(?<![A-Za-z])(" + "|".join(re.escape(w) for w in sorted(WORDS, key=len, reverse=True)) + r")(?: |~+)@ref\(([^()\s,]+)\)")
+RX = re.compile(r"(?<![A-Za-z])(" + "|".join(re.escape(w) for w in sorted(WORDS, key=len, reverse=True)) + r")(?: ?|~+)@ref\(([^()\s,]+)\)")
 CLASSES = {"figure", "table", "section", "appendix", "equation", "algorithm"}
 
 

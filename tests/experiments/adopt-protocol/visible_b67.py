@@ -1,0 +1,42 @@
+#!/usr/bin/env python3
+"""The defects of batches six and seven by what the reader of the paper sees. Additional, not registered (2026-12-03).
+
+Every error judged a defect (classification/key.csv with the verdicts of classification/reader-a.csv and settled.csv,
+as score_batch.py reads them) is put in one of three groups by its check:
+  on the page       a key in no bibliography (LaTeX prints [?]), a name declared nowhere (LaTeX prints ??), a word
+                    that names another kind of object than the number printed after it;
+  at risk           a name declared twice that the paper refers to: the reference prints the number of the last
+                    declaration, which may or may not be the one meant;
+  not on the page   a name declared twice that the paper never refers to outside a \\label.
+
+Usage: python3 visible_b67.py > visible_b67.out
+"""
+import collections, csv, os, re
+from pathlib import Path
+
+X = Path(__file__).resolve().parents[1]
+nocomment = lambda s: re.sub(r"(?<!\\)%.*", "", s)
+n = collections.Counter(); papers = collections.defaultdict(set)
+for corpus in ("corpus-6", "corpus-7"):
+    C = X / corpus / "classification"
+    verdict = {r["item"]: r["verdict"] for r in csv.DictReader(open(C / "reader-a.csv"))}
+    if (C / "settled.csv").exists():
+        for r in csv.DictReader(open(C / "settled.csv")): verdict[r["item"]] = r.get("verdict") or r.get("settled") or verdict[r["item"]]
+    for r in csv.DictReader(open(C / "key.csv")):
+        if r.get("severity", "error") != "error" or verdict.get(r["item"]) != "defect": continue
+        code, name, pid = r["code"], r["name"], r["paper"]
+        if code == "XT1001":
+            other = 0
+            for root, _, files in os.walk(X / corpus / "papers" / pid):
+                for f in files:
+                    if not f.endswith((".tex", ".sty", ".cls", ".ltx")): continue
+                    for line in open(os.path.join(root, f), errors="ignore"):
+                        s = re.sub(r"\\label\s*(\[[^\]]*\])?\s*\{[^}]*\}", "", nocomment(line))
+                        if re.search(r"(?<![\w:.-])" + re.escape(name) + r"(?![\w:.-])", s): other += 1
+            group = "at risk" if other else "not on the page"
+        else: group = "on the page"
+        n[group] += 1; n[(group, code)] += 1; papers[group].add(pid); papers["any"].add(pid)
+print(f"defects among the errors: {sum(v for k, v in n.items() if isinstance(k, str))}, in {len(papers['any'])} papers")
+for g in ("on the page", "at risk", "not on the page"):
+    print(f"{g}: {n[g]} in {len(papers[g])} papers  " + ", ".join(f"{k[1]} {v}" for k, v in sorted(n.items(), key=str) if isinstance(k, tuple) and k[0] == g))
+print(f"papers with a defect on the page or at risk: {len(papers['on the page'] | papers['at risk'])}")
