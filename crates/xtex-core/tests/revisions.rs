@@ -28,6 +28,8 @@ fn handwritten_revision_views_are_derived_exactly() {
         "04-construct-inside-a-command-argument-in-a-revision",
         "05-substitution-with-arrows-at-depth",
         "08-properly-nested-revisions",
+        "09-a-declaration-only-a-pending-addition-supplies",
+        "10-a-declaration-a-pending-deletion-withdraws",
     ] {
         let input = fixture(name, "input.xtex");
         let mut sources = Sources::new();

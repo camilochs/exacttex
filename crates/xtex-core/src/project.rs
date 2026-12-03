@@ -121,6 +121,108 @@ pub fn check_project_with_record(
     ))
 }
 
+/// [`check_project_with_record`], run on the original view: every file the
+/// check reads is read with every proposal rejected — an `@add` and a `@note`
+/// contribute nothing, a `@del` its text, a `@sub` its left side (#294).
+///
+/// The check of the source reads the final view, so a declaration that only
+/// a pending `@add` supplies satisfied it while the original view, built by
+/// `xtex build --original`, had no such declaration. Here the view is the
+/// document checked, and each diagnostic is reported at the bytes of the
+/// source it came from: the returned [`Sources`] hold the files as written.
+///
+/// # Errors
+///
+/// Exactly [`check_project`]'s.
+pub fn check_original_view(
+    loader: &impl SourceLoader,
+    root: &str,
+    prefixes: crate::symbols::PrefixMap,
+    record: Option<RecordInput<'_>>,
+) -> Result<(Sources, Vec<Diagnostic>, f64, Bibliography), IoError> {
+    let viewed = OriginalView {
+        inner: loader,
+        written: std::cell::RefCell::new(Sources::new()),
+        offsets: std::cell::RefCell::new(Vec::new()),
+    };
+    let (_, mut diagnostics, coverage, bibliography) =
+        check_project_with_record(&viewed, root, prefixes, record)?;
+    let offsets = viewed.offsets.into_inner();
+    // A span of the view covers the source from where its first byte stood to
+    // just after where its last byte stood.
+    let at = |source: SourceId, span: crate::source::Span| {
+        let map = &offsets[source.index()];
+        let start = map[span.start()];
+        let end = if span.is_empty() {
+            start
+        } else {
+            map[span.end() - 1] + 1
+        };
+        crate::source::Span::new(
+            u32::try_from(start).unwrap_or(u32::MAX),
+            u32::try_from(end).unwrap_or(u32::MAX),
+        )
+    };
+    for diagnostic in &mut diagnostics {
+        diagnostic.span = at(diagnostic.source, diagnostic.span);
+        for related in &mut diagnostic.related {
+            related.span = at(related.source, related.span);
+        }
+    }
+    Ok((
+        viewed.written.into_inner(),
+        diagnostics,
+        coverage,
+        bibliography,
+    ))
+}
+
+/// A loader that hands the check the original view of every file.
+///
+/// `written` loads the same names in the same order as the check's arena, so
+/// a [`SourceId`] names the same file in both: the check reads the view, the
+/// report reads the file as written, and `offsets[id]` maps one to the other.
+struct OriginalView<'a, L> {
+    inner: &'a L,
+    written: std::cell::RefCell<Sources>,
+    offsets: std::cell::RefCell<Vec<Vec<usize>>>,
+}
+
+impl<L: SourceLoader> SourceLoader for OriginalView<'_, L> {
+    fn load(
+        &self,
+        name: &str,
+        relative_to: Option<SourceId>,
+        sources: &mut Sources,
+    ) -> Result<SourceId, IoError> {
+        let mut written = self.written.borrow_mut();
+        let id = self.inner.load(name, relative_to, &mut written)?;
+        let source = written
+            .get(id)
+            .expect("the loader returned an absent source");
+        let (view, offsets) =
+            crate::review::view_with_offsets(source.bytes(), crate::RevisionView::Original);
+        self.offsets.borrow_mut().push(offsets);
+        let viewed = sources.add(source.name().to_owned(), view);
+        debug_assert_eq!(viewed, id, "the two arenas load in step");
+        Ok(viewed)
+    }
+
+    fn canonical(&self, name: &str) -> String {
+        self.inner.canonical(name)
+    }
+
+    fn read_aux(&self, beside: &str, name: &str) -> Option<Vec<u8>> {
+        self.inner
+            .read_aux(beside, name)
+            .map(|bytes| crate::review::view_bytes(&bytes, crate::RevisionView::Original))
+    }
+
+    fn file_exists(&self, relative_to: &str, name: &str) -> bool {
+        self.inner.file_exists(relative_to, name)
+    }
+}
+
 fn check_project_inner(
     loader: &impl SourceLoader,
     root: &str,

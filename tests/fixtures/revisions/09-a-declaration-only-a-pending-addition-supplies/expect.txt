@@ -1,0 +1,7 @@
+transport: identical
+scanner: add id ref
+constructs: add(c1) containing id(sec:method), then ref(sec:method) outside it
+views: original.tex and final.tex, derived from revisions.md §2
+check: the final view passes; the original view has no declaration of
+  sec:method, so `xtex check --original` reports XT1003 and
+  `xtex build --original` writes nothing (revisions.md §3, #294)

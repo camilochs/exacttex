@@ -200,7 +200,7 @@ fn main() -> ExitCode {
             }
         };
     }
-    if let Some(refusal) = refused_by_the_check(input) {
+    if let Some(refusal) = refused_by_the_check(input, view) {
         return refusal;
     }
     match build(input, view, &loader, &mut sink) {
@@ -225,7 +225,9 @@ fn main() -> ExitCode {
 fn print_usage() {
     eprintln!("usage: xtex <file.xtex> [--original|--final|--marked]");
     eprintln!("       xtex build <file.xtex> [--original|--final|--marked]");
-    eprintln!("       xtex check [--json] [--strict-tex] [--verified[=record]] <file.xtex>");
+    eprintln!(
+        "       xtex check [--json] [--strict-tex] [--original] [--verified[=record]] <file.xtex>"
+    );
     eprintln!("       xtex adopt [--in-place] [--json] <file.tex>");
     eprintln!("       xtex claims <file.xtex>");
     eprintln!("       xtex inventory [--json] <file.xtex>");
@@ -254,12 +256,15 @@ fn sole_document() -> Result<String, String> {
 /// A plain check, for tests that only need the recordless answer.
 #[cfg(test)]
 fn run_check(root: &str) -> Result<(Sources, Vec<Diagnostic>, f64, Bibliography), IoError> {
-    run_check_with_record(root, None, "", 0)
+    run_check_of_view(root, RevisionView::Final, None, "", 0)
 }
 
-/// The check, with the verification record's findings when one rides.
-fn run_check_with_record(
+/// The check of one view, with the verification record's findings when one
+/// rides. The original view is checked as itself (#294); the final and the
+/// marked view are checked as the source is, every proposal accepted.
+fn run_check_of_view(
     root: &str,
+    view: RevisionView,
     record: Option<&[u8]>,
     now: &str,
     max_age_days: i64,
@@ -267,16 +272,17 @@ fn run_check_with_record(
     let loader = FileSystem {
         root: PathBuf::from("."),
     };
-    xtex_core::project::check_project_with_record(
-        &loader,
-        root,
-        read_prefixes(Path::new(root)),
-        record.map(|bytes| xtex_core::project::RecordInput {
-            record: bytes,
-            now,
-            max_age_days,
-        }),
-    )
+    let record = record.map(|bytes| xtex_core::project::RecordInput {
+        record: bytes,
+        now,
+        max_age_days,
+    });
+    let prefixes = read_prefixes(Path::new(root));
+    if view == RevisionView::Original {
+        xtex_core::project::check_original_view(&loader, root, prefixes, record)
+    } else {
+        xtex_core::project::check_project_with_record(&loader, root, prefixes, record)
+    }
 }
 
 /// The exit code of an emission the check refuses, and `None` when the
@@ -288,8 +294,11 @@ fn run_check_with_record(
 /// with no flags, and write nothing when it reports a hard error. The exit
 /// codes are `xtex check`'s. An advisory refuses nothing, and the
 /// verification record is not read: an emission never depends on the network.
-fn refused_by_the_check(root: &str) -> Option<ExitCode> {
-    let (sources, diagnostics, ..) = match run_check_with_record(root, None, "", 0) {
+///
+/// `xtex build --original` runs the check of the original view, the view it
+/// writes (#294); every other emission runs the check of the source.
+fn refused_by_the_check(root: &str, view: RevisionView) -> Option<ExitCode> {
+    let (sources, diagnostics, ..) = match run_check_of_view(root, view, None, "", 0) {
         Ok(checked) => checked,
         Err(error) => {
             eprintln!("fatal: {error}");
@@ -307,7 +316,12 @@ fn refused_by_the_check(root: &str) -> Option<ExitCode> {
         print_human(&sources, diagnostic);
     }
     eprintln!(
-        "error: {root} does not pass the check ({} above); nothing was written",
+        "error: {root}{} does not pass the check ({} above); nothing was written",
+        if view == RevisionView::Original {
+            " (original view)"
+        } else {
+            ""
+        },
         if errors.len() == 1 {
             "1 error".to_owned()
         } else {
@@ -512,7 +526,7 @@ fn check_command(args: &[String]) -> ExitCode {
         .collect();
     if inputs.len() != 1 {
         eprintln!(
-            "usage: xtex check [--json] [--strict-tex] [--verified[=record]] [--verify-max-age=30d] <file.xtex>"
+            "usage: xtex check [--json] [--strict-tex] [--original] [--verified[=record]] [--verify-max-age=30d] <file.xtex>"
         );
         return ExitCode::from(2);
     }
@@ -536,7 +550,12 @@ fn check_command(args: &[String]) -> ExitCode {
         None
     };
 
-    match run_check_with_record(inputs[0], record_bytes.as_deref(), &now, max_age_days) {
+    let view = if args.iter().any(|arg| arg == "--original") {
+        RevisionView::Original
+    } else {
+        RevisionView::Final
+    };
+    match run_check_of_view(inputs[0], view, record_bytes.as_deref(), &now, max_age_days) {
         Ok((sources, diagnostics, coverage, bibliography)) => {
             if json {
                 {
@@ -1466,7 +1485,7 @@ fn compile_command(args: &[String]) -> ExitCode {
         return ExitCode::from(2);
     };
 
-    if let Some(refusal) = refused_by_the_check(input) {
+    if let Some(refusal) = refused_by_the_check(input, RevisionView::Final) {
         return refusal;
     }
 

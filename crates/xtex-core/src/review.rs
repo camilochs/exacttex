@@ -3,6 +3,7 @@
 use std::collections::{BTreeMap, BTreeSet};
 use std::error::Error;
 use std::fmt;
+use std::ops::Range;
 
 use crate::scanner::{EntryToken, Piece, scan, substitution_separator};
 use crate::source::Span;
@@ -257,11 +258,26 @@ pub fn resolve(
     id: &str,
     resolution: Resolution,
 ) -> Result<(Vec<u8>, Vec<u8>), ReviewError> {
+    let (kept, removed) = resolve_ranges(bytes, id, resolution)?;
+    Ok((gather(bytes, &kept), removed))
+}
+
+/// What [`resolve`] does, said as the ranges of `bytes` it keeps, in order.
+///
+/// A resolution only ever deletes, so the ranges are the whole rewrite, and
+/// they say where each kept byte stood in the source: [`view_with_offsets`]
+/// needs that to report a view's diagnostic at the line the author wrote.
+fn resolve_ranges(
+    bytes: &[u8],
+    id: &str,
+    resolution: Resolution,
+) -> Result<(Vec<Range<usize>>, Vec<u8>), ReviewError> {
     let construct = revision_constructs(bytes)
         .into_iter()
         .find(|construct| construct.id == id)
         .ok_or_else(|| error("XT1002", format!("revision '{id}' was not found")))?;
-    let source = &bytes[construct.span.start()..construct.span.end()];
+    let start = construct.span.start();
+    let source = &bytes[start..construct.span.end()];
     let open = source
         .iter()
         .position(|byte| *byte == b'{')
@@ -270,36 +286,37 @@ pub fn resolve(
     let (old, new) = if construct.kind == EntryToken::Sub {
         let arrow = substitution_separator(source, open + 1, end).unwrap_or(end);
         (
-            trim_end(&source[open + 1..arrow]),
-            trim_start(&source[(arrow + 2).min(end)..end]),
+            trim_end(source, open + 1..arrow),
+            trim_start(source, (arrow + 2).min(end)..end),
         )
     } else {
-        (&source[open + 1..end], &[][..])
+        (open + 1..end, end..end)
     };
     let (kept, removed) = match (construct.kind, resolution) {
         (EntryToken::Add, Resolution::Accept) | (EntryToken::Del, Resolution::Reject) => {
-            (old, &[][..])
+            (old, end..end)
         }
-        (EntryToken::Add, Resolution::Reject) | (EntryToken::Del, Resolution::Accept) => {
-            (&[][..], old)
-        }
+        (EntryToken::Add, Resolution::Reject)
+        | (EntryToken::Del, Resolution::Accept)
+        | (EntryToken::Note, _) => (end..end, old),
         (EntryToken::Sub, Resolution::Accept) => (new, old),
         (EntryToken::Sub, Resolution::Reject) => (old, new),
-        (EntryToken::Note, _) => (&[][..], old),
-        _ => (&[][..], &[][..]),
+        _ => (end..end, end..end),
     };
-    let mut rewritten = Vec::with_capacity(bytes.len() - source.len() + kept.len());
-    rewritten.extend_from_slice(&bytes[..construct.span.start()]);
-    rewritten.extend_from_slice(kept);
-    rewritten.extend_from_slice(&bytes[construct.span.end()..]);
+    let mut ranges = vec![
+        0..start,
+        start + kept.start..start + kept.end,
+        construct.span.end()..bytes.len(),
+    ];
+    let mut removed = source[removed].to_vec();
     // A reply is about a change. Once the change is gone the reply points at
     // nothing, and leaving it behind makes the author clean up by hand after
     // every decision (reported 2026-08-31). Replies leave with it — and
     // their text rides out in `removed`, so nothing said is lost.
-    let mut removed = removed.to_vec();
     if construct.kind != EntryToken::Note {
+        let rewritten = gather(bytes, &ranges);
         for reply in replies_to(&rewritten, id) {
-            let text = rewritten[reply.span.start()..reply.span.end()].to_vec();
+            removed.extend_from_slice(&rewritten[reply.span.start()..reply.span.end()]);
             // A reply takes the blank that separated it. Leaving that byte
             // behind put a stray space where the conversation had been —
             // visible in the source and, inside a title, in the PDF.
@@ -307,14 +324,36 @@ pub fn resolve(
             if from > 0 && rewritten[from - 1] == b' ' {
                 from -= 1;
             }
-            let mut without = Vec::with_capacity(rewritten.len());
-            without.extend_from_slice(&rewritten[..from]);
-            without.extend_from_slice(&rewritten[reply.span.end()..]);
-            rewritten = without;
-            removed.extend_from_slice(&text);
+            ranges = cut(&ranges, from..reply.span.end());
         }
     }
-    Ok((rewritten, removed))
+    Ok((ranges, removed))
+}
+
+/// The bytes `ranges` select from `bytes`, in order.
+fn gather(bytes: &[u8], ranges: &[Range<usize>]) -> Vec<u8> {
+    let mut out = Vec::with_capacity(ranges.iter().map(ExactSizeIterator::len).sum());
+    for range in ranges {
+        out.extend_from_slice(&bytes[range.clone()]);
+    }
+    out
+}
+
+/// `ranges` without the bytes at positions `gone` of what they gather.
+fn cut(ranges: &[Range<usize>], gone: Range<usize>) -> Vec<Range<usize>> {
+    let mut out = Vec::with_capacity(ranges.len() + 1);
+    let mut at = 0usize;
+    for range in ranges {
+        let (from, to) = (at, at + range.len());
+        at = to;
+        if from < gone.start {
+            out.push(range.start..range.start + (gone.start.min(to) - from));
+        }
+        if to > gone.end {
+            out.push(range.start + (gone.end.max(from) - from)..range.end);
+        }
+    }
+    out
 }
 
 /// One view of a file's bytes with every revision construct resolved: the
@@ -329,23 +368,44 @@ pub fn resolve(
 /// missing-key diagnostic instead of raising one (2026-09-06).
 #[must_use]
 pub fn view_bytes(bytes: &[u8], view: crate::RevisionView) -> Vec<u8> {
-    let accept = !matches!(view, crate::RevisionView::Original);
+    view_with_offsets(bytes, view).0
+}
+
+/// [`view_bytes`], with the offset in `bytes` of every byte of the view, and
+/// one more entry, `bytes.len()`, for the position after the last.
+///
+/// The original view is checked as the view it is (#294), and its
+/// diagnostics are reported against the source the author edits: this is the
+/// map between the two.
+#[must_use]
+pub fn view_with_offsets(bytes: &[u8], view: crate::RevisionView) -> (Vec<u8>, Vec<usize>) {
+    let resolution = if matches!(view, crate::RevisionView::Original) {
+        Resolution::Reject
+    } else {
+        Resolution::Accept
+    };
     let mut current = bytes.to_vec();
+    let mut offsets: Vec<usize> = (0..=bytes.len()).collect();
     // One construct at a time, re-scanned after each: `resolve` owns the
     // splice, the nesting and the replies, so a view cannot disagree with a
     // decision made in the margin.
     while let Some(id) = revision_ids(&current).into_iter().next() {
-        let resolution = if accept {
-            Resolution::Accept
-        } else {
-            Resolution::Reject
+        let Ok((kept, _)) = resolve_ranges(&current, &id, resolution) else {
+            break;
         };
-        match resolve(&current, &id, resolution) {
-            Ok((rewritten, _)) if rewritten != current => current = rewritten,
-            _ => break,
+        let rewritten = gather(&current, &kept);
+        if rewritten == current {
+            break;
         }
+        let mut moved: Vec<usize> = kept
+            .iter()
+            .flat_map(|range| offsets[range.clone()].iter().copied())
+            .collect();
+        moved.push(bytes.len());
+        offsets = moved;
+        current = rewritten;
     }
-    current
+    (current, offsets)
 }
 
 /// Replies whose `on` names `id`, latest first so removing one does not move
@@ -644,17 +704,17 @@ fn error(code: &'static str, message: impl Into<String>) -> ReviewError {
     }
 }
 
-fn trim_start(mut bytes: &[u8]) -> &[u8] {
-    while bytes.first().is_some_and(u8::is_ascii_whitespace) {
-        bytes = &bytes[1..];
+fn trim_start(bytes: &[u8], mut range: Range<usize>) -> Range<usize> {
+    while range.start < range.end && bytes[range.start].is_ascii_whitespace() {
+        range.start += 1;
     }
-    bytes
+    range
 }
-fn trim_end(mut bytes: &[u8]) -> &[u8] {
-    while bytes.last().is_some_and(u8::is_ascii_whitespace) {
-        bytes = &bytes[..bytes.len() - 1];
+fn trim_end(bytes: &[u8], mut range: Range<usize>) -> Range<usize> {
+    while range.start < range.end && bytes[range.end - 1].is_ascii_whitespace() {
+        range.end -= 1;
     }
-    bytes
+    range
 }
 
 fn block_has_id(block: &str, id: &str) -> bool {
@@ -713,5 +773,27 @@ mod view_tests {
     fn bytes_without_a_construct_come_back_as_they_were() {
         let bytes = b"@article{key, title = {T}}\n";
         assert_eq!(view_bytes(bytes, RevisionView::Final), bytes.to_vec());
+    }
+
+    #[test]
+    fn every_byte_of_a_view_says_where_it_stood_in_the_source() {
+        let sources: [&[u8]; 4] = [
+            b"a @add(c1) {b} c @del(c2) {d} e @sub(c3) {f  ->  g} h",
+            b"@del(c1) {x @add(c2) {y} z}\nthen @sub(c3) {\nold\n -> new}",
+            b"kept @add(c1) {gone} @note(n1, on = c1) {why} end",
+            b"no construct at all",
+        ];
+        for bytes in sources {
+            for view in [RevisionView::Original, RevisionView::Final] {
+                let (seen, offsets) = view_with_offsets(bytes, view);
+                assert_eq!(seen, view_bytes(bytes, view));
+                assert_eq!(offsets.len(), seen.len() + 1);
+                assert_eq!(offsets.last(), Some(&bytes.len()));
+                for (at, byte) in seen.iter().enumerate() {
+                    assert_eq!(bytes[offsets[at]], *byte, "{view:?} byte {at}");
+                }
+                assert!(offsets.windows(2).all(|pair| pair[0] < pair[1]));
+            }
+        }
     }
 }
