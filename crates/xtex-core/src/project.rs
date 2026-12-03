@@ -1620,6 +1620,35 @@ mod appendix_tests {
     }
 
     #[test]
+    fn an_annotated_reference_an_unavailable_inventory_leaves_unchecked_is_reported() {
+        // #323: an `\\input` the check cannot open makes the label inventory
+        // unavailable, and a `@ref` to a name no `@id` declares used to pass
+        // with nothing said. It is reported as unchecked, and the exit code
+        // stays 0.
+        let main = concat!(
+            "\\begin{document}\n\\section{S}@id(sec:s)\n",
+            "\\input{missing}\n",
+            "Section~@ref(sec:s) and Section~@ref(sec:elsewhere).\n",
+            "\\end{document}\n",
+        );
+        assert_eq!(codes(&[("main.xtex", main)]), ["XT2009 sec:elsewhere"]);
+        // With the file present the inventory is complete, and a name declared
+        // nowhere is the error it always was.
+        assert_eq!(
+            codes(&[("main.xtex", main), ("missing.tex", "Text.\n")]),
+            ["XT1003 sec:elsewhere"]
+        );
+        // A name the included file declares with `\\label` is declared.
+        assert!(
+            codes(&[
+                ("main.xtex", main),
+                ("missing.tex", "\\section{E}\\label{sec:elsewhere}\n")
+            ])
+            .is_empty()
+        );
+    }
+
+    #[test]
     fn a_label_in_the_argument_of_a_macro_that_discards_it_declares_nothing() {
         // arXiv 2212.14779 and 2006.01958 (#263): a passage switched off with
         // a macro whose body is empty still holds the label of the live one.
