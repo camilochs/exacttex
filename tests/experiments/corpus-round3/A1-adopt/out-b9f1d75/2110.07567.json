@@ -1,0 +1,36 @@
+{
+ "paper": "2110.07567",
+ "main": "bare_jrnl.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "bare_jrnl.tex",
+   "converted": true,
+   "citations": 63,
+   "citation_keys": 79,
+   "ids": 43,
+   "refs": 48,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 1,
+ "coverage": 0.033891,
+ "bibliography": {
+  "state": "complete",
+  "entries": 69
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "eq-14",
+   "file": "bare_jrnl.xtex",
+   "line": 480,
+   "message": "identifier `eq-14` is already declared"
+  }
+ ],
+ "advisories": {}
+}

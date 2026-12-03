@@ -1,0 +1,46 @@
+{
+ "paper": "1806.08741",
+ "main": "itkSSLIC.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "itkSSLIC.tex",
+   "converted": true,
+   "citations": 22,
+   "citation_keys": 22,
+   "ids": 18,
+   "refs": 15,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 1
+ },
+ "check_exit": 1,
+ "coverage": 0.01537,
+ "bibliography": {
+  "state": "complete",
+  "entries": 20
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "fig:a",
+   "file": "itkSSLIC.xtex",
+   "line": 443,
+   "message": "identifier `fig:a` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:b",
+   "file": "itkSSLIC.xtex",
+   "line": 448,
+   "message": "identifier `fig:b` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

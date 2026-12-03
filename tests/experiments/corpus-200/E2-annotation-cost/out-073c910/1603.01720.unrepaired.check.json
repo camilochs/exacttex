@@ -1,0 +1,105 @@
+{
+ "coverage": 0.019131,
+ "bibliography": {
+  "state": "complete",
+  "entries": 30
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 21142,
+    "length": 11,
+    "line": 382,
+    "column": 36
+   },
+   "message": "`@cite(Nua1)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 35619,
+    "length": 13,
+    "line": 709,
+    "column": 33
+   },
+   "message": "`@cite(Russo2)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 38576,
+    "length": 13,
+    "line": 777,
+    "column": 36
+   },
+   "message": "`@ref(prop4.1)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 57783,
+    "length": 11,
+    "line": 1136,
+    "column": 32
+   },
+   "message": "`@ref(th6.2)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 85840,
+    "length": 15,
+    "line": 1602,
+    "column": 23
+   },
+   "message": "`@cite(Nualart1)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 86218,
+    "length": 11,
+    "line": 1611,
+    "column": 32
+   },
+   "message": "`@ref(th7.1)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

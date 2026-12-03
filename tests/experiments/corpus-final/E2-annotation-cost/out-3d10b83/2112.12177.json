@@ -1,0 +1,776 @@
+{
+ "paper": "2112.12177",
+ "main": "paper.tex",
+ "files": [
+  {
+   "file": "paper.tex",
+   "chars_before": 103865,
+   "chars_after": 103763,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 103865,
+ "chars_after": 103763,
+ "delta_pct": -0.0982043999422327,
+ "unrepaired": {
+  "chars_after": 103631,
+  "chars_before": 103865,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.062182,
+  "bibliography": {
+   "state": "complete",
+   "entries": 70
+  },
+  "errors": 53,
+  "advisories": 44,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.22529244692629857
+ },
+ "stats": {
+  "cite_cmds_live": 134,
+  "cite_keys_live": 134,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 78,
+  "labels_outside_grammar": 0,
+  "refs_live": 167,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 17,
+  "cite_cmds_annotated": 134,
+  "cite_keys_annotated": 134,
+  "ids_annotated": 34,
+  "refs_annotated": 123,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 44,
+  "leaks_reverted": 44,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "paper.tex",
+   "line": 161,
+   "token": "@id(alonso_cost_surface)",
+   "wrapper": "?",
+   "context": "\\label{alonso_cost_surface}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 165,
+   "token": "@id(alonso_cost_heatmap)",
+   "wrapper": "?",
+   "context": "\\label{alonso_cost_heatmap}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 305,
+   "token": "@id(cost_map_1)",
+   "wrapper": "?",
+   "context": "\\label{cost_map_1}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 309,
+   "token": "@id(cost_map_2)",
+   "wrapper": "?",
+   "context": "\\label{cost_map_2}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 771,
+   "token": "@id(ours_cost_surface)",
+   "wrapper": "?",
+   "context": "\\label{ours_cost_surface}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 775,
+   "token": "@id(ours_cost_heatmap)",
+   "wrapper": "?",
+   "context": "\\label{ours_cost_heatmap}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 792,
+   "token": "@id(sample_traj_1)",
+   "wrapper": "?",
+   "context": "\\label{sample_traj_1}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 796,
+   "token": "@id(conv_traj_1)",
+   "wrapper": "?",
+   "context": "\\label{conv_traj_1}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 800,
+   "token": "@id(sample_traj_2)",
+   "wrapper": "?",
+   "context": "\\label{sample_traj_2}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 804,
+   "token": "@id(conv_traj_2)",
+   "wrapper": "?",
+   "context": "\\label{conv_traj_2}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 808,
+   "token": "@id(sample_traj_3)",
+   "wrapper": "?",
+   "context": "\\label{sample_traj_3}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 812,
+   "token": "@id(conv_traj_3)",
+   "wrapper": "?",
+   "context": "\\label{conv_traj_3}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 843,
+   "token": "@id(sample_traj_ccp)",
+   "wrapper": "?",
+   "context": "\\label{sample_traj_ccp}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 847,
+   "token": "@id(conv_ccp)",
+   "wrapper": "?",
+   "context": "\\label{conv_ccp}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 851,
+   "token": "@id(comp_ccp)",
+   "wrapper": "?",
+   "context": "\\label{comp_ccp}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 855,
+   "token": "@id(acc_ccp)",
+   "wrapper": "?",
+   "context": "\\label{acc_ccp}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 876,
+   "token": "@id(sample_traj_tracking)",
+   "wrapper": "?",
+   "context": "\\label{sample_traj_tracking}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 880,
+   "token": "@id(convergence_tracking)",
+   "wrapper": "?",
+   "context": "\\label{convergence_tracking}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 922,
+   "token": "@id(auto_comapre_1_traj)",
+   "wrapper": "?",
+   "context": "\\label{auto_comapre_1_traj}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 926,
+   "token": "@id(auto_compare_2_traj)",
+   "wrapper": "?",
+   "context": "\\label{auto_compare_2_traj}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 937,
+   "token": "@id(ours_visi_static)",
+   "wrapper": "?",
+   "context": "\\label{ours_visi_static}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 941,
+   "token": "@id(autochaser_vis_static)",
+   "wrapper": "?",
+   "context": "\\label{autochaser_vis_static}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 945,
+   "token": "@id(our_auto_acc_compare)",
+   "wrapper": "?",
+   "context": "\\label{our_auto_acc_compare}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 949,
+   "token": "@id(our_auto_comptime_compare)",
+   "wrapper": "?",
+   "context": "\\label{our_auto_comptime_compare}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 990,
+   "token": "@id(alonso_compare_1_traj)",
+   "wrapper": "?",
+   "context": "\\label{alonso_compare_1_traj}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 994,
+   "token": "@id(alonso_compare_2_traj)",
+   "wrapper": "?",
+   "context": "\\label{alonso_compare_2_traj}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1012,
+   "token": "@id(ours_vis_dynamic)",
+   "wrapper": "?",
+   "context": "\\label{ours_vis_dynamic}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1016,
+   "token": "@id(alonso_vis_dynamic)",
+   "wrapper": "?",
+   "context": "\\label{alonso_vis_dynamic}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1020,
+   "token": "@id(our_alonso_smooth)",
+   "wrapper": "?",
+   "context": "\\label{our_alonso_smooth}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1024,
+   "token": "@id(our_alonso_comptime)",
+   "wrapper": "?",
+   "context": "\\label{our_alonso_comptime}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1055,
+   "token": "@id(range_viol_1)",
+   "wrapper": "?",
+   "context": "\\label{range_viol_1}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1059,
+   "token": "@id(range_viol_2)",
+   "wrapper": "?",
+   "context": "\\label{range_viol_2}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1063,
+   "token": "@id(range_viol_3)",
+   "wrapper": "?",
+   "context": "\\label{range_viol_3}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1067,
+   "token": "@id(range_viol_4)",
+   "wrapper": "?",
+   "context": "\\label{range_viol_4}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1071,
+   "token": "@id(range_viol_5)",
+   "wrapper": "?",
+   "context": "\\label{range_viol_5}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1075,
+   "token": "@id(range_viol_6)",
+   "wrapper": "?",
+   "context": "\\label{range_viol_6}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1079,
+   "token": "@id(range_viol_7)",
+   "wrapper": "?",
+   "context": "\\label{range_viol_7}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1083,
+   "token": "@id(range_viol_8)",
+   "wrapper": "?",
+   "context": "\\label{range_viol_8}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1115,
+   "token": "@id(hardware_snap_1a)",
+   "wrapper": "?",
+   "context": "\\label{hardware_snap_1a}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1119,
+   "token": "@id(hardware_snap_1b)",
+   "wrapper": "?",
+   "context": "\\label{hardware_snap_1b}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1123,
+   "token": "@id(hardware_snap_2a)",
+   "wrapper": "?",
+   "context": "\\label{hardware_snap_2a}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1127,
+   "token": "@id(hardware_snap_2b)",
+   "wrapper": "?",
+   "context": "\\label{hardware_snap_2b}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1131,
+   "token": "@id(hardware_snap_3a)",
+   "wrapper": "?",
+   "context": "\\label{hardware_snap_3a}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1135,
+   "token": "@id(hardware_snap_3b)",
+   "wrapper": "?",
+   "context": "\\label{hardware_snap_3b}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "alonso_cost_surface",
+   "file": "paper.xtex",
+   "line": 191,
+   "message": "identifier `alonso_cost_surface` is not declared",
+   "classification": "compiler-unreachable: \\label{alonso_cost_surface} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "alonso_cost_heatmap",
+   "file": "paper.xtex",
+   "line": 191,
+   "message": "identifier `alonso_cost_heatmap` is not declared",
+   "classification": "compiler-unreachable: \\label{alonso_cost_heatmap} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "cost_map_1",
+   "file": "paper.xtex",
+   "line": 321,
+   "message": "identifier `cost_map_1` is not declared",
+   "classification": "compiler-unreachable: \\label{cost_map_1} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "cost_map_2",
+   "file": "paper.xtex",
+   "line": 321,
+   "message": "identifier `cost_map_2` is not declared",
+   "classification": "compiler-unreachable: \\label{cost_map_2} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "ours_cost_surface",
+   "file": "paper.xtex",
+   "line": 761,
+   "message": "identifier `ours_cost_surface` is not declared",
+   "classification": "compiler-unreachable: \\label{ours_cost_surface} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "ours_cost_heatmap",
+   "file": "paper.xtex",
+   "line": 761,
+   "message": "identifier `ours_cost_heatmap` is not declared",
+   "classification": "compiler-unreachable: \\label{ours_cost_heatmap} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "alonso_cost_surface",
+   "file": "paper.xtex",
+   "line": 763,
+   "message": "identifier `alonso_cost_surface` is not declared",
+   "classification": "compiler-unreachable: \\label{alonso_cost_surface} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "alonso_cost_surface",
+   "file": "paper.xtex",
+   "line": 777,
+   "message": "identifier `alonso_cost_surface` is not declared",
+   "classification": "compiler-unreachable: \\label{alonso_cost_surface} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "alonso_cost_heatmap",
+   "file": "paper.xtex",
+   "line": 777,
+   "message": "identifier `alonso_cost_heatmap` is not declared",
+   "classification": "compiler-unreachable: \\label{alonso_cost_heatmap} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "sample_traj_1",
+   "file": "paper.xtex",
+   "line": 827,
+   "message": "identifier `sample_traj_1` is not declared",
+   "classification": "compiler-unreachable: \\label{sample_traj_1} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "conv_traj_3",
+   "file": "paper.xtex",
+   "line": 827,
+   "message": "identifier `conv_traj_3` is not declared",
+   "classification": "compiler-unreachable: \\label{conv_traj_3} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "sample_traj_2",
+   "file": "paper.xtex",
+   "line": 827,
+   "message": "identifier `sample_traj_2` is not declared",
+   "classification": "compiler-unreachable: \\label{sample_traj_2} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "sample_traj_3",
+   "file": "paper.xtex",
+   "line": 827,
+   "message": "identifier `sample_traj_3` is not declared",
+   "classification": "compiler-unreachable: \\label{sample_traj_3} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "sample_traj_1",
+   "file": "paper.xtex",
+   "line": 857,
+   "message": "identifier `sample_traj_1` is not declared",
+   "classification": "compiler-unreachable: \\label{sample_traj_1} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "sample_traj_ccp",
+   "file": "paper.xtex",
+   "line": 860,
+   "message": "identifier `sample_traj_ccp` is not declared",
+   "classification": "compiler-unreachable: \\label{sample_traj_ccp} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "conv_ccp",
+   "file": "paper.xtex",
+   "line": 860,
+   "message": "identifier `conv_ccp` is not declared",
+   "classification": "compiler-unreachable: \\label{conv_ccp} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "comp_ccp",
+   "file": "paper.xtex",
+   "line": 860,
+   "message": "identifier `comp_ccp` is not declared",
+   "classification": "compiler-unreachable: \\label{comp_ccp} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "acc_ccp",
+   "file": "paper.xtex",
+   "line": 866,
+   "message": "identifier `acc_ccp` is not declared",
+   "classification": "compiler-unreachable: \\label{acc_ccp} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "sample_traj_tracking",
+   "file": "paper.xtex",
+   "line": 869,
+   "message": "identifier `sample_traj_tracking` is not declared",
+   "classification": "compiler-unreachable: \\label{sample_traj_tracking} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "convergence_tracking",
+   "file": "paper.xtex",
+   "line": 869,
+   "message": "identifier `convergence_tracking` is not declared",
+   "classification": "compiler-unreachable: \\label{convergence_tracking} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "auto_comapre_1_traj",
+   "file": "paper.xtex",
+   "line": 976,
+   "message": "identifier `auto_comapre_1_traj` is not declared",
+   "classification": "compiler-unreachable: \\label{auto_comapre_1_traj} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "auto_compare_2_traj",
+   "file": "paper.xtex",
+   "line": 976,
+   "message": "identifier `auto_compare_2_traj` is not declared",
+   "classification": "compiler-unreachable: \\label{auto_compare_2_traj} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "ours_visi_static",
+   "file": "paper.xtex",
+   "line": 976,
+   "message": "identifier `ours_visi_static` is not declared",
+   "classification": "compiler-unreachable: \\label{ours_visi_static} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "autochaser_vis_static",
+   "file": "paper.xtex",
+   "line": 976,
+   "message": "identifier `autochaser_vis_static` is not declared",
+   "classification": "compiler-unreachable: \\label{autochaser_vis_static} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "our_auto_acc_compare",
+   "file": "paper.xtex",
+   "line": 978,
+   "message": "identifier `our_auto_acc_compare` is not declared",
+   "classification": "compiler-unreachable: \\label{our_auto_acc_compare} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "our_auto_comptime_compare",
+   "file": "paper.xtex",
+   "line": 983,
+   "message": "identifier `our_auto_comptime_compare` is not declared",
+   "classification": "compiler-unreachable: \\label{our_auto_comptime_compare} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "alonso_compare_1_traj",
+   "file": "paper.xtex",
+   "line": 1005,
+   "message": "identifier `alonso_compare_1_traj` is not declared",
+   "classification": "compiler-unreachable: \\label{alonso_compare_1_traj} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "alonso_compare_2_traj",
+   "file": "paper.xtex",
+   "line": 1005,
+   "message": "identifier `alonso_compare_2_traj` is not declared",
+   "classification": "compiler-unreachable: \\label{alonso_compare_2_traj} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "ours_vis_dynamic",
+   "file": "paper.xtex",
+   "line": 1005,
+   "message": "identifier `ours_vis_dynamic` is not declared",
+   "classification": "compiler-unreachable: \\label{ours_vis_dynamic} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "alonso_vis_dynamic",
+   "file": "paper.xtex",
+   "line": 1005,
+   "message": "identifier `alonso_vis_dynamic` is not declared",
+   "classification": "compiler-unreachable: \\label{alonso_vis_dynamic} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "our_alonso_smooth",
+   "file": "paper.xtex",
+   "line": 1032,
+   "message": "identifier `our_alonso_smooth` is not declared",
+   "classification": "compiler-unreachable: \\label{our_alonso_smooth} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "our_alonso_comptime",
+   "file": "paper.xtex",
+   "line": 1034,
+   "message": "identifier `our_alonso_comptime` is not declared",
+   "classification": "compiler-unreachable: \\label{our_alonso_comptime} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "alonso_cost_surface",
+   "file": "paper.xtex",
+   "line": 1150,
+   "message": "identifier `alonso_cost_surface` is not declared",
+   "classification": "compiler-unreachable: \\label{alonso_cost_surface} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "alonso_cost_heatmap",
+   "file": "paper.xtex",
+   "line": 1150,
+   "message": "identifier `alonso_cost_heatmap` is not declared",
+   "classification": "compiler-unreachable: \\label{alonso_cost_heatmap} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "ours_cost_surface",
+   "file": "paper.xtex",
+   "line": 1150,
+   "message": "identifier `ours_cost_surface` is not declared",
+   "classification": "compiler-unreachable: \\label{ours_cost_surface} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "ours_cost_heatmap",
+   "file": "paper.xtex",
+   "line": 1150,
+   "message": "identifier `ours_cost_heatmap` is not declared",
+   "classification": "compiler-unreachable: \\label{ours_cost_heatmap} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "range_viol_1",
+   "file": "paper.xtex",
+   "line": 1160,
+   "message": "identifier `range_viol_1` is not declared",
+   "classification": "compiler-unreachable: \\label{range_viol_1} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "range_viol_8",
+   "file": "paper.xtex",
+   "line": 1160,
+   "message": "identifier `range_viol_8` is not declared",
+   "classification": "compiler-unreachable: \\label{range_viol_8} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "hardware_snap_1a",
+   "file": "paper.xtex",
+   "line": 1168,
+   "message": "identifier `hardware_snap_1a` is not declared",
+   "classification": "compiler-unreachable: \\label{hardware_snap_1a} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "hardware_snap_3b",
+   "file": "paper.xtex",
+   "line": 1168,
+   "message": "identifier `hardware_snap_3b` is not declared",
+   "classification": "compiler-unreachable: \\label{hardware_snap_3b} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "sample_traj_1",
+   "file": "paper.xtex",
+   "line": 1190,
+   "message": "identifier `sample_traj_1` is not declared",
+   "classification": "compiler-unreachable: \\label{sample_traj_1} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "sample_traj_3",
+   "file": "paper.xtex",
+   "line": 1190,
+   "message": "identifier `sample_traj_3` is not declared",
+   "classification": "compiler-unreachable: \\label{sample_traj_3} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "alonso_compare_1_traj",
+   "file": "paper.xtex",
+   "line": 1190,
+   "message": "identifier `alonso_compare_1_traj` is not declared",
+   "classification": "compiler-unreachable: \\label{alonso_compare_1_traj} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "alonso_compare_2_traj",
+   "file": "paper.xtex",
+   "line": 1190,
+   "message": "identifier `alonso_compare_2_traj` is not declared",
+   "classification": "compiler-unreachable: \\label{alonso_compare_2_traj} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.050606,
+ "bibliography": {
+  "state": "complete",
+  "entries": 70
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

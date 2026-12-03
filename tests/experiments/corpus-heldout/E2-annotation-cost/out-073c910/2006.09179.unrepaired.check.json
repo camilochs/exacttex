@@ -1,0 +1,41 @@
+{
+ "coverage": 0.057402,
+ "bibliography": {
+  "state": "complete",
+  "entries": 97
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 38121,
+    "length": 15,
+    "line": 224,
+    "column": 82
+   },
+   "message": "`@ref(fig:maxes)` is inside an argument of `\\PC`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 70401,
+    "length": 12,
+    "line": 381,
+    "column": 117
+   },
+   "message": "`@ref(fig:TG)` is inside an argument of `\\PC`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

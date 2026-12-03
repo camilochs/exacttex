@@ -1,0 +1,393 @@
+{
+ "coverage": 0.079175,
+ "bibliography": {
+  "state": "complete",
+  "entries": 89
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "draft_final_version.xtex",
+    "offset": 58108,
+    "length": 47,
+    "line": 808,
+    "column": 1
+   },
+   "message": "`@id(fig:permeabilityMap_spe10_bottom_layer.pdf)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "draft_final_version.xtex",
+    "offset": 58303,
+    "length": 44,
+    "line": 813,
+    "column": 1
+   },
+   "message": "`@id(fig:spe10_bottom_layer_wettingPhase_t50)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "draft_final_version.xtex",
+    "offset": 58496,
+    "length": 45,
+    "line": 818,
+    "column": 1
+   },
+   "message": "`@id(fig:spe10_bottom_layer_wettingPhase_t250)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "draft_final_version.xtex",
+    "offset": 58689,
+    "length": 45,
+    "line": 823,
+    "column": 1
+   },
+   "message": "`@id(fig:spe10_bottom_layer_wettingPhase_t500)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "draft_final_version.xtex",
+    "offset": 65083,
+    "length": 50,
+    "line": 922,
+    "column": 3
+   },
+   "message": "`@id(fig:cv_curve_secondTimestep_spe10_BottomLayer)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "draft_final_version.xtex",
+    "offset": 66790,
+    "length": 52,
+    "line": 959,
+    "column": 5
+   },
+   "message": "`@id(fig:fig:cv_curve_lastTimestep_spe10_BottomLayer)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "draft_final_version.xtex",
+    "offset": 74030,
+    "length": 66,
+    "line": 1089,
+    "column": 3
+   },
+   "message": "`@id(fig:spe10_bottom_layer_cumulative_iter_vs_cfl_fixed_tolerance)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "draft_final_version.xtex",
+    "offset": 75671,
+    "length": 69,
+    "line": 1124,
+    "column": 3
+   },
+   "message": "`@id(fig:spe10_bottom_layer_cumulative_iter_vs_cfl_adaptive_tolerance)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "draft_final_version.xtex",
+    "offset": 88372,
+    "length": 60,
+    "line": 1354,
+    "column": 3
+   },
+   "message": "`@id(fig:nonlinearIterCurve_spe10_top_layerHighInjection.pdf)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "draft_final_version.xtex",
+    "offset": 90004,
+    "length": 59,
+    "line": 1388,
+    "column": 5
+   },
+   "message": "`@id(fig:nonlinearIterCurve_spe10_top_layerLowInjection.pdf)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "draft_final_version.xtex",
+    "offset": 91934,
+    "length": 75,
+    "line": 1429,
+    "column": 3
+   },
+   "message": "`@id(fig:nonlinearIterCurve_spe10_top_layerHighInjection_adaptive_tolerance)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "draft_final_version.xtex",
+    "offset": 93584,
+    "length": 74,
+    "line": 1463,
+    "column": 5
+   },
+   "message": "`@id(fig:nonlinearIterCurve_spe10_top_layerLowInjection_adaptive_tolerance)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "draft_final_version.xtex",
+    "offset": 96715,
+    "length": 50,
+    "line": 1507,
+    "column": 1
+   },
+   "message": "`@id(fig:lockExchangeHomoRelPerm_wetting_phase_t75)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "draft_final_version.xtex",
+    "offset": 96916,
+    "length": 51,
+    "line": 1512,
+    "column": 1
+   },
+   "message": "`@id(fig:lockExchangeHomoRelPerm_wetting_phase_t150)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "draft_final_version.xtex",
+    "offset": 97118,
+    "length": 51,
+    "line": 1517,
+    "column": 1
+   },
+   "message": "`@id(fig:lockExchangeHomoRelPerm_wetting_phase_t300)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "draft_final_version.xtex",
+    "offset": 97320,
+    "length": 51,
+    "line": 1522,
+    "column": 1
+   },
+   "message": "`@id(fig:lockExchangeHomoRelPerm_wetting_phase_t450)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "draft_final_version.xtex",
+    "offset": 100239,
+    "length": 55,
+    "line": 1595,
+    "column": 3
+   },
+   "message": "`@id(fig:nonlinearIterCurve_lockExchange_fixedTolerance)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "draft_final_version.xtex",
+    "offset": 101751,
+    "length": 58,
+    "line": 1628,
+    "column": 5
+   },
+   "message": "`@id(fig:nonlinearIterCurve_lockExchange_adaptiveTolerance)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "draft_final_version.xtex",
+    "offset": 110785,
+    "length": 22,
+    "line": 1800,
+    "column": 5
+   },
+   "message": "`@id(fig:frac_perm_map)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "draft_final_version.xtex",
+    "offset": 110937,
+    "length": 26,
+    "line": 1805,
+    "column": 5
+   },
+   "message": "`@id(fig:frac_sat_map_T300)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "draft_final_version.xtex",
+    "offset": 111093,
+    "length": 26,
+    "line": 1810,
+    "column": 5
+   },
+   "message": "`@id(fig:frac_sat_map_T600)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "draft_final_version.xtex",
+    "offset": 111249,
+    "length": 26,
+    "line": 1815,
+    "column": 5
+   },
+   "message": "`@id(fig:frac_sat_map_T900)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "draft_final_version.xtex",
+    "offset": 111408,
+    "length": 27,
+    "line": 1820,
+    "column": 5
+   },
+   "message": "`@id(fig:frac_sat_map_T1500)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "draft_final_version.xtex",
+    "offset": 111568,
+    "length": 27,
+    "line": 1825,
+    "column": 5
+   },
+   "message": "`@id(fig:frac_sat_map_T1200)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

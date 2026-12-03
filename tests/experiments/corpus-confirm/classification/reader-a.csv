@@ -1,0 +1,93 @@
+item,verdict,reason
+1,defect,"markovFisherStrutturato.tex:1702-1707: label sits in a figure environment (an image of a table), but lines 348 and 1690 write 'table~'/'Table~' before the ref, so the PDF prints Table with a figure number."
+2,not a defect,main.tex:827 defines \label{tab:perakis} after \caption inside the \resizebox argument of a compiled table; the label is typeset.
+3,not a defect,main.tex:312 defines \label{tab:perakis_tetra} after \caption inside the \resizebox argument of a compiled table; the label is typeset.
+4,defect,"main.tex:105 and main.tex:160 both define \label{sec1:express} on two compiled subsections, before \end{document} at line 257."
+5,not a defect,swift_notes.tex:154 defines \label{tbl:vieta_accuracy} inside the \caption argument of a compiled table.
+6,not a defect,exp.tex:74 defines \label{fig:cnn_los} inside a \subfigure (defined by jmlrutils.sty) and exp.tex is \input at main.tex:72.
+7,not a defect,"draft-active-learning.tex:436 passes fig:phmrc1 as first argument of \floatconts, which jmlrutils.sty:155-158 turns into \label{#1}."
+8,not a defect,polynomial.tex:178 defines \label{alg-line-7} inside the compiled algorithm2e \proc body; polynomial.tex is \input at main.tex:300.
+9,not a defect,"main.tex:236 defines \label{fig:sDR} inside the \Scaption argument, which main.tex:66-77 typesets after \refstepcounter."
+10,not a defect,"Generalization.tex:63-65: the label is in \capbtabbox, declared at line 52 as a floatrow table box, so the ref names a table and 'Table' is correct."
+11,not a defect,"interspeech-2018.tex:104 inputs interspeech-2018/implementation.tex, which exists; no file with the .xtex name is requested."
+12,not a defect,"draft-active-learning.tex:335 passes fig:nonstop to \floatconts, which jmlrutils.sty:155-158 expands to \label{#1}."
+13,not a defect,"interspeech-2018.tex:95 inputs interspeech-2018/related_work.tex, which exists; no file with the .xtex name is requested."
+14,not a defect,"draft-active-learning.tex:377 passes tab:stopping2 to \floatconts, which jmlr.cls:63-71 (\tableconts) expands to \label{#1}."
+15,not a defect,lmcs24.tex:633 defines \label{fig:hypergraph-sub-arr} in the optional argument of \subfloat (subfig loaded at line 43).
+16,not a defect,para.tex:980 defines \label{table3} inside the \scalebox argument of a compiled table after its \caption.
+17,not a defect,mod946-yan.tex:993 'legend to name=named' in a compiled pgfplots axis defines the name that \ref{named} at line 960 retrieves.
+18,defect,"main.tex:355, 433 and 672 each define \label{fig:sub1} in compiled subfigures (the copies at 479 and 550 are commented); end of document is line 940."
+19,not a defect,mod946-yan.tex:1088 (and 1171) 'legend to name=named2' in compiled pgfplots axes define the name that \ref{named2} at line 1056 retrieves.
+20,defect,ranft-lindner-PRE-2022-final.tex:387 (subequations align) and line 404 (align) both define \label{eq:EI-1pop-Lambda-ODE} in compiled text.
+21,not a defect,exp.tex:119 defines \label{fig:learning} inside a compiled \subfigure; exp.tex is \input at main.tex:72.
+22,not a defect,arb_free_interpolation.tex:375 defines \label{fig:jaeckel_inc_vol} in the optional argument of a \subfigure (subfigure loaded at line 8).
+23,not a defect,ML_BR_optimal.tex:446 defines \label{fig:compaalgonaivepractical} in a \subfigure after the comment block ends at line 443.
+24,not a defect,iosart2x.tex:615 defines \label{fig:results3} inside a compiled \subfigure (subfigure loaded at line 13).
+25,defect,lmcs24.tex:2139 (defi) and lmcs24.tex:2608 (rem) both define \label{def:binding-free-ctxt} in compiled text.
+26,not a defect,main.tex:1116 defines \label{repPlotResNoSort} inside a \subfloat argument; subfig is loaded at main.tex:217/219.
+27,not a defect,arb_free_interpolation.tex:474 defines \label{fig:variance_kahale_lvg1} in the optional argument of a compiled \subfigure.
+28,not a defect,mod946-yan.tex:602 defines \label{line:enum} inside the compiled algorithm2e \ForEach condition.
+29,not a defect,exp.tex:76 defines \label{fig:rnn_los} inside a compiled \subfigure; exp.tex is \input at main.tex:72.
+30,not a defect,main.tex:1120 defines \label{repPlotInfoNoSort} inside a compiled \subfloat argument.
+31,defect,"manuscript.tex:623 attaches tab2 to a table, but manuscript.tex:193 writes 'Fig. \ref{tab2}', so the PDF prints Fig. with a table number."
+32,not a defect,images/images_resampling_igda.tex:56 defines \label{fig:iqdasamplingresults} in a \subfigure; the file is \input at ML_BR_optimal.tex:1051.
+33,not a defect,lmcs24.tex:875 defines \label{fig:rewrite-micro-beta} in the optional argument of a compiled \subfloat.
+34,not a defect,"draft-active-learning.tex:447 passes fig:phmrc2 to \floatconts, which expands to \label{#1} (jmlrutils.sty:155-158)."
+35,not a defect,omnisolver.tex:356 sets label={lst:init} as a listings option on a compiled \lstinputlisting with a caption.
+36,defect,"results.tex:110 (input at egbib.tex:99) and egbib.tex:356 (appendix, before \end{document} at 425) both define \label{fig:angela}."
+37,defect,main.tex:244 and main.tex:287 both define \label{fig:Fig4} in compiled figures before \end{document} at line 318.
+38,not a defect,3_results.tex:48 defines \label{fig:forces:normal1} in a compiled \subfloat; 3_results.tex is \input at ACC_paper_main.tex:247.
+39,not a defect,arb_free_interpolation.tex:406 defines \label{fig:density_spx_mar18_2020_1_lvg} in the optional argument of a compiled \subfigure.
+40,defect,main.tex:360 (thm) and main.tex:1870 (theorem) both define \label{main-symm} before \end{document} at line 2180.
+41,defect,ND_luzhenzhen-submitted_version.tex:175 and :248 both define \label{sec:2} on compiled subsections.
+42,defect,cascaded-spam-detection.tex:733 references tab:tab15 but the only table labels are tab:tab10 to tab:tab14 (lines 522-618); nothing defines tab:tab15.
+43,defect,cascaded-spam-detection.tex:628 has a stray \label{eq:eq8} in running text and line 630 defines it again in the equation.
+44,not a defect,"interspeech-2018.tex:99 inputs interspeech-2018/approach.tex, which exists; no file with the .xtex name is requested."
+45,defect,"Manuscript.tex:473, 485, 490, 521 and 526 all define \label{fig:constant} in compiled subfigures before \end{document} at line 1057."
+46,not a defect,exp.tex:120 defines \label{fig:adversarial} inside a compiled \subfigure.
+47,defect,"IGpaper5AG.tex:1258 attaches table:addsch to a table, but line 602 writes 'Appendix \ref{table:addsch}', printing a table number as an appendix."
+48,defect,ND_luzhenzhen-submitted_version.tex:145 and :204 both define \label{sec:1} on compiled subsections.
+49,not a defect,2_methodology.tex:33 defines \label{fig:sticks:b} in the optional argument of a \subfloat; subfig loaded at ACC_paper_main.tex:55.
+50,defect,"qe.tex:85 (restatable lemma) and appendix.tex:37 (plain lemma, appendix input at main.tex:51) both define \label{lem:qe-clocks-int-rat}."
+51,not a defect,dv2018arxiv.tex:701 defines \label{t2} inside \tablecaption of a compiled deluxetable.
+52,not a defect,exp.tex:73 defines \label{fig:cnn_mort} inside a compiled \subfigure.
+53,not a defect,dv2018arxiv.tex:240 defines \label{t1} inside \tablecaption of a compiled deluxetable.
+54,not a defect,"draft-active-learning.tex:348 passes tab:stopping1 to \floatconts, which expands to \label{#1} (jmlr.cls:63-71)."
+55,not a defect,main.tex:1128 defines \label{repPlotInfoSort} inside a compiled \subfloat argument.
+56,not a defect,ML_BR_optimal.tex:387 defines \label{fig:compaalgonaive} in a compiled \subfigure before the comment block that starts at line 400.
+57,not a defect,omnisolver.tex:321 sets label={lst:solver} as a listings option on a compiled \lstinputlisting.
+58,not a defect,lmcs24.tex:1999 defines \label{fig:interaction-contr-R} in the optional argument of a compiled \subfloat.
+59,defect,main.tex:875 and main.tex:1897 both define \label{n-adm} on compiled definition environments.
+60,not a defect,arb_free_interpolation.tex:343 defines \label{fig:jaeckel_decf_dens} in the optional argument of a compiled \subfigure.
+61,not a defect,lmcs24.tex:837 defines \label{fig:interaction-opr-none} in the optional argument of a compiled \subfloat.
+62,not a defect,exp.tex:75 defines \label{fig:rnn_mort} inside a compiled \subfigure.
+63,not a defect,features.tex:117 defines \label{fig:absolute-relative-comparison1} inside a \subfigure (subfigure loaded by KITreprt.cls:34); features.tex is \input at thesis.tex:128.
+64,defect,phisher.tex:166-168: \label{fig:model} has the fig: prefix but is attached to a table* (and line 292 calls it Table).
+65,not a defect,lmcs24.tex:2003 defines \label{fig:interaction-I} in the optional argument of a compiled \subfloat.
+66,defect,"manuscript.tex:102 cites team2018r, but the inline thebibliography (lines 287-594) has no such key; R Core Team is keyed '2018'."
+67,defect,"results.tex:23 and egbib.tex:282 (appendix, before \end{document}) both define \label{fig:results20}."
+68,not a defect,2_methodology.tex:29 defines \label{fig:sticks:a} in the optional argument of a compiled \subfloat.
+69,not a defect,"approach.tex:65-67: the label follows the \caption of an algorithm2e environment, so it carries the algorithm number and 'Algorithm' is right."
+70,not a defect,arb_free_interpolation.tex:476 defines \label{fig:variance_kahale_lvgm} in the optional argument of a compiled \subfigure.
+71,not a defect,"draft-active-learning.tex:677 passes fig:phmrc-sup-5 to \floatconts, which expands to \label{#1}."
+72,not a defect,main.tex:250 defines \label{fig:sDR3} inside the compiled \Scaption argument.
+73,not a defect,features.tex:119 defines \label{fig:absolute-relative-comparison3} inside a compiled \subfigure.
+74,defect,"main.tex:343 cites WilburnEddy_remote20, but biblio.bib and main.bbl hold that paper only under the key eddy2020."
+75,not a defect,para.tex:944 defines \label{table2} inside the \scalebox argument of a compiled table after its \caption.
+76,not a defect,main.tex:254 defines \label{fig:eDR} inside the compiled \Scaption argument.
+77,defect,"main.tex:361, 439 and 678 each define \label{fig:sub2} in compiled subfigures (the copies at 485 and 556 are commented)."
+78,not a defect,arb_free_interpolation.tex:664 defines \label{tbl:jackel_clamping_1} inside the braced group of a compiled appendix table.
+79,defect,cascaded-spam-detection.tex:351 has a stray \label{fig:fig5} in prose ('Figure \label{fig:fig5}') and line 356 defines it again in the figure.
+80,not a defect,omnisolver.tex:361 sets label={lst:setup} as a listings option on a compiled \lstinputlisting.
+81,not a defect,main.tex:1124 defines \label{repPlotResSort} inside a compiled \subfloat argument.
+82,not a defect,lmcs24.tex:828 defines \label{fig:interaction-opr-next} in the optional argument of a compiled \subfloat.
+83,not a defect,"draft-active-learning.tex:643 passes fig:phmrc-sup-1 to \floatconts, which expands to \label{#1}."
+84,not a defect,"draft-active-learning.tex:421 passes fig:jump to \floatconts, which expands to \label{#1}."
+85,not a defect,omnisolver.tex:333 sets label={lst:yaml} as a listings option on a compiled \lstinputlisting.
+86,defect,"introduction.tex:6 and egbib.tex:306 (appendix, before \end{document}) both define \label{fig:results70}."
+87,not a defect,"07-...bisimulation.tex:80 puts the cite inside a SHORT environment, which main.tex:33 removes with \excludeversion{SHORT}; line 16 is commented."
+88,not a defect,"interspeech-2018.tex:108 inputs interspeech-2018/results.tex, which exists; no file with the .xtex name is requested."
+89,not a defect,mod946-yan.tex:789 defines \label{line:checkdistance} inside the compiled algorithm2e \If condition.
+90,defect,arxiv_version.tex:121 and arxiv_version.tex:212 both define \label{fig:workflow} before \end{document} at line 396.
+91,not a defect,main.tex:243 defines \label{fig:sDR2} inside the compiled \Scaption argument.
+92,defect,ReHabGame.tex:347 and ReHabGame.tex:352 both define \label{Fig.histogram} in two compiled subfigures.

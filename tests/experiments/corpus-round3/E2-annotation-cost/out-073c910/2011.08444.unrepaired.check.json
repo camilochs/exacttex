@@ -1,0 +1,25 @@
+{
+ "coverage": 0.00645,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "the document declares no bibliography"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "base/clsguide.xtex",
+    "offset": 4127,
+    "length": 9,
+    "line": 112,
+    "column": 25
+   },
+   "message": "citation checking unavailable: the document declares no bibliography",
+   "related": []
+  }
+ ]
+}

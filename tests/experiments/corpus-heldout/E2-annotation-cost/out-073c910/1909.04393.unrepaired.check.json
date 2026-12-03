@@ -1,0 +1,105 @@
+{
+ "coverage": 0.011419,
+ "bibliography": {
+  "state": "complete",
+  "entries": 4
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "FROM_formalism.xtex",
+    "offset": 13884,
+    "length": 19,
+    "line": 203,
+    "column": 48
+   },
+   "message": "`@ref(taxonomymodel)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "FROM_formalism.xtex",
+    "offset": 14167,
+    "length": 19,
+    "line": 207,
+    "column": 52
+   },
+   "message": "`@ref(taxonomymodel)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "FROM_formalism.xtex",
+    "offset": 17407,
+    "length": 19,
+    "line": 240,
+    "column": 52
+   },
+   "message": "`@ref(ontologymodel)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "FROM_formalism.xtex",
+    "offset": 17510,
+    "length": 16,
+    "line": 240,
+    "column": 155
+   },
+   "message": "`@ref(servicedef)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "FROM_formalism.xtex",
+    "offset": 18395,
+    "length": 19,
+    "line": 244,
+    "column": 49
+   },
+   "message": "`@ref(ontologymodel)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "FROM_formalism.xtex",
+    "offset": 19985,
+    "length": 19,
+    "line": 253,
+    "column": 52
+   },
+   "message": "`@ref(ontologymodel)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

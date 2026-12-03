@@ -1,0 +1,95 @@
+{
+ "paper": "2109.14382",
+ "main": "cvpr.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "cvpr.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 5,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "section/introduction.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 5,
+   "ids": 0,
+   "refs": 2,
+   "imports": 0,
+   "left": 6,
+   "reason": ""
+  },
+  {
+   "file": "section/related_works.tex",
+   "converted": true,
+   "citations": 15,
+   "citation_keys": 15,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 4,
+   "reason": ""
+  },
+  {
+   "file": "section/methods.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 1,
+   "imports": 0,
+   "left": 5,
+   "reason": ""
+  },
+  {
+   "file": "section/experiments.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 4,
+   "reason": ""
+  },
+  {
+   "file": "section/conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 9,
+  "\\input is converted in the root file only": 10
+ },
+ "check_exit": 0,
+ "coverage": 0.059406,
+ "bibliography": {
+  "state": "complete",
+  "entries": 49
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "cvpr.tex": "identical but for the extension an import writes",
+  "section/introduction.tex": "identical",
+  "section/related_works.tex": "identical",
+  "section/methods.tex": "identical",
+  "section/experiments.tex": "identical",
+  "section/conclusion.tex": "identical"
+ }
+}

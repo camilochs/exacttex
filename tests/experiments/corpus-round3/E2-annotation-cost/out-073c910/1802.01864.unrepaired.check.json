@@ -1,0 +1,425 @@
+{
+ "coverage": 0.033171,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "the document declares no bibliography"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "loxodromes.xtex",
+    "offset": 15462,
+    "length": 8,
+    "line": 403,
+    "column": 21
+   },
+   "message": "citation checking unavailable: the document declares no bibliography",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "loxodromes.xtex",
+    "offset": 13826,
+    "length": 16,
+    "line": 369,
+    "column": 27
+   },
+   "message": "`@cite(Beardon95)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "loxodromes.xtex",
+    "offset": 13852,
+    "length": 15,
+    "line": 369,
+    "column": 53
+   },
+   "message": "`@cite(Simon11a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "loxodromes.xtex",
+    "offset": 13879,
+    "length": 20,
+    "line": 370,
+    "column": 3
+   },
+   "message": "`@cite(Vasilevski08a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "loxodromes.xtex",
+    "offset": 24908,
+    "length": 15,
+    "line": 661,
+    "column": 35
+   },
+   "message": "`@cite(Pedoe95a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "loxodromes.xtex",
+    "offset": 24928,
+    "length": 23,
+    "line": 662,
+    "column": 5
+   },
+   "message": "`@cite(Schwerdtfeger79a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "loxodromes.xtex",
+    "offset": 25088,
+    "length": 14,
+    "line": 664,
+    "column": 31
+   },
+   "message": "`@cite(Benz07a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "loxodromes.xtex",
+    "offset": 25115,
+    "length": 17,
+    "line": 665,
+    "column": 5
+   },
+   "message": "`@cite(Kirillov06)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "loxodromes.xtex",
+    "offset": 25240,
+    "length": 15,
+    "line": 667,
+    "column": 18
+   },
+   "message": "`@cite(Simon11a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "loxodromes.xtex",
+    "offset": 25269,
+    "length": 23,
+    "line": 668,
+    "column": 5
+   },
+   "message": "`@cite(Schwerdtfeger79a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "loxodromes.xtex",
+    "offset": 25301,
+    "length": 17,
+    "line": 668,
+    "column": 37
+   },
+   "message": "`@cite(Kirillov06)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "loxodromes.xtex",
+    "offset": 25781,
+    "length": 15,
+    "line": 677,
+    "column": 31
+   },
+   "message": "`@cite(Cnops02a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "loxodromes.xtex",
+    "offset": 25809,
+    "length": 26,
+    "line": 678,
+    "column": 5
+   },
+   "message": "`@cite(FillmoreSpringer90a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "loxodromes.xtex",
+    "offset": 26451,
+    "length": 15,
+    "line": 689,
+    "column": 19
+   },
+   "message": "`@cite(Kisil06a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "loxodromes.xtex",
+    "offset": 26467,
+    "length": 15,
+    "line": 689,
+    "column": 35
+   },
+   "message": "`@cite(Kisil05a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "loxodromes.xtex",
+    "offset": 26483,
+    "length": 15,
+    "line": 689,
+    "column": 51
+   },
+   "message": "`@cite(Kisil12a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "loxodromes.xtex",
+    "offset": 27288,
+    "length": 26,
+    "line": 704,
+    "column": 20
+   },
+   "message": "`@cite(HerranzSantander02b)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "loxodromes.xtex",
+    "offset": 27315,
+    "length": 15,
+    "line": 704,
+    "column": 47
+   },
+   "message": "`@cite(Kisil06b)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "loxodromes.xtex",
+    "offset": 27335,
+    "length": 15,
+    "line": 705,
+    "column": 5
+   },
+   "message": "`@cite(Kisil12a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "loxodromes.xtex",
+    "offset": 27478,
+    "length": 15,
+    "line": 707,
+    "column": 22
+   },
+   "message": "`@cite(Kisil05b)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "loxodromes.xtex",
+    "offset": 27494,
+    "length": 15,
+    "line": 707,
+    "column": 38
+   },
+   "message": "`@cite(Kisil14b)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "loxodromes.xtex",
+    "offset": 33851,
+    "length": 16,
+    "line": 851,
+    "column": 19
+   },
+   "message": "`@cite(Beardon95)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "loxodromes.xtex",
+    "offset": 33877,
+    "length": 15,
+    "line": 851,
+    "column": 45
+   },
+   "message": "`@cite(Simon11a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "loxodromes.xtex",
+    "offset": 33906,
+    "length": 20,
+    "line": 852,
+    "column": 5
+   },
+   "message": "`@cite(Vasilevski08a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "loxodromes.xtex",
+    "offset": 55637,
+    "length": 15,
+    "line": 1315,
+    "column": 32
+   },
+   "message": "`@cite(Cnops02a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "loxodromes.xtex",
+    "offset": 55665,
+    "length": 26,
+    "line": 1316,
+    "column": 5
+   },
+   "message": "`@cite(FillmoreSpringer90a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

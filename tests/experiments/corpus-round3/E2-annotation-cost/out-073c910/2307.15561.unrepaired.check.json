@@ -1,0 +1,281 @@
+{
+ "coverage": 0.02904,
+ "bibliography": {
+  "state": "complete",
+  "entries": 80
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 22255,
+    "length": 30,
+    "line": 494,
+    "column": 24
+   },
+   "message": "`@cite(aptos_white,aptos_stake)` is inside an argument of `\\makecell`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 22588,
+    "length": 36,
+    "line": 500,
+    "column": 27
+   },
+   "message": "`@cite(filecoin_white,filecoin_stake)` is inside an argument of `\\makecell`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 22782,
+    "length": 36,
+    "line": 503,
+    "column": 27
+   },
+   "message": "`@cite(algorand_white,algorand_stake)` is inside an argument of `\\makecell`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "table-applications.xtex",
+    "offset": 1029,
+    "length": 66,
+    "line": 30,
+    "column": 23
+   },
+   "message": "`@cite(honey-badger,beat-bft,all-you-need-is-dag,narwhal,bullshark)` is inside an argument of `\\citbox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "table-applications.xtex",
+    "offset": 1473,
+    "length": 14,
+    "line": 39,
+    "column": 23
+   },
+   "message": "`@cite(narwhal)` is inside an argument of `\\citbox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "table-applications.xtex",
+    "offset": 1914,
+    "length": 31,
+    "line": 48,
+    "column": 23
+   },
+   "message": "`@cite(vaba-cachin,vaba-abraham)` is inside an argument of `\\citbox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "table-applications.xtex",
+    "offset": 2471,
+    "length": 14,
+    "line": 56,
+    "column": 15
+   },
+   "message": "`@cite(pikachu)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "table-applications.xtex",
+    "offset": 2710,
+    "length": 22,
+    "line": 65,
+    "column": 15
+   },
+   "message": "`@cite(yin2019hotstuff)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "table-applications.xtex",
+    "offset": 2994,
+    "length": 22,
+    "line": 73,
+    "column": 15
+   },
+   "message": "`@cite(boneh2020single)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "table-applications.xtex",
+    "offset": 3509,
+    "length": 132,
+    "line": 81,
+    "column": 52
+   },
+   "message": "`@cite(ida-rabin-89,ida-cachin-tessaro-05,ida-hendricks-07,ida-nazirkhanova-21,ida-yang-22,rbc-erasures-high-threshold-trusted-setup)` is inside an argument of `\\citbox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "table-applications.xtex",
+    "offset": 3970,
+    "length": 12,
+    "line": 88,
+    "column": 32
+   },
+   "message": "`@cite(dxr21)` is inside an argument of `\\multirowcell`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "table-applications.xtex",
+    "offset": 4332,
+    "length": 12,
+    "line": 102,
+    "column": 37
+   },
+   "message": "`@cite(Sha79)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "table-applications.xtex",
+    "offset": 4532,
+    "length": 45,
+    "line": 110,
+    "column": 23
+   },
+   "message": "`@cite(pre-shared-common-coins,random-oracles)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "table-applications.xtex",
+    "offset": 4833,
+    "length": 61,
+    "line": 117,
+    "column": 38
+   },
+   "message": "`@cite(ThresholdBLS,ThresholdSchnorr,rsa-threshold-signatures)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "table-applications.xtex",
+    "offset": 4935,
+    "length": 30,
+    "line": 118,
+    "column": 38
+   },
+   "message": "`@cite(threshold-cryptosystems)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "table-applications.xtex",
+    "offset": 4999,
+    "length": 29,
+    "line": 119,
+    "column": 31
+   },
+   "message": "`@cite(ThFHE-jain,ThFHE-boneh)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "table-applications.xtex",
+    "offset": 5116,
+    "length": 33,
+    "line": 122,
+    "column": 41
+   },
+   "message": "`@ref(subsec:tight-secret-sharing)` is inside an argument of `\\multirowcell`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

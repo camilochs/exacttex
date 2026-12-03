@@ -1,0 +1,397 @@
+{
+ "paper": "2306.10956",
+ "main": "elsarticle-template-num.tex",
+ "files": [
+  {
+   "file": "elsarticle-template-num.tex",
+   "chars_before": 7872,
+   "chars_after": 7888,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 2
+  },
+  {
+   "file": "body.tex",
+   "chars_before": 81251,
+   "chars_after": 81161,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "appendices.tex",
+   "chars_before": 9536,
+   "chars_after": 9518,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 3,
+ "chars_before": 98659,
+ "chars_after": 98567,
+ "delta_pct": -0.09325048905827142,
+ "unrepaired": {
+  "chars_after": 98528,
+  "chars_before": 98659,
+  "converted_files": 3,
+  "check_exit": 1,
+  "coverage": 0.030763,
+  "bibliography": {
+   "state": "complete",
+   "entries": 59
+  },
+  "errors": 8,
+  "advisories": 34,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.13278058768079953
+ },
+ "stats": {
+  "cite_cmds_live": 72,
+  "cite_keys_live": 73,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 49,
+  "labels_outside_grammar": 0,
+  "refs_live": 79,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 12,
+  "float_envs": 11,
+  "cite_cmds_annotated": 66,
+  "cite_keys_annotated": 67,
+  "ids_annotated": 36,
+  "refs_annotated": 56,
+  "inputs_root": 2,
+  "inputs_imported": 2,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 3,
+  "defects_reverted": 8,
+  "leaks_reverted": 34,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "body.tex",
+   "line": 8,
+   "token": "@cite(gouissem2022accelerated)",
+   "wrapper": "revisionthree",
+   "context": "To our knowledge, \\revisionthree{most adversarial jamming approaches focus on resource allocation such as channel selection or power control~\\cite{gouissem2022a"
+  },
+  {
+   "file": "body.tex",
+   "line": 22,
+   "token": "@cite(sutton2018reinforcement)",
+   "wrapper": "?",
+   "context": "\\item \\textbf{Introduction of three different dynamic games.} They result from the strategic movements of the involved nodes in more elaborate contexts and, to "
+  },
+  {
+   "file": "body.tex",
+   "line": 54,
+   "token": "@cite(qin2025multi)",
+   "wrapper": "revisionthree",
+   "context": "\\revisionthree{In \\cite{qin2025multi}, the authors discuss how multi-agent reinforcement learning can be adopted to find the equilibria in a dynamic game with t"
+  },
+  {
+   "file": "body.tex",
+   "line": 133,
+   "token": "@ref(theo:NE)",
+   "wrapper": "revision",
+   "context": "According to the usual dimensioning of these networks in practical on-field evaluations (see, for example,~\\cite{mangel2011real} \\revisionthree{or} \\cite{qin201"
+  },
+  {
+   "file": "body.tex",
+   "line": 160,
+   "token": "@ref(theo:1)",
+   "wrapper": "?",
+   "context": "\\item for the results in Theorems~\\ref{theo:1}--\\ref{theo:NEgen}, we assume the final utility is indifferently the channel capacity, the spectral efficiency, or"
+  },
+  {
+   "file": "body.tex",
+   "line": 160,
+   "token": "@ref(theo:NEgen)",
+   "wrapper": "?",
+   "context": "\\item for the results in Theorems~\\ref{theo:1}--\\ref{theo:NEgen}, we assume the final utility is indifferently the channel capacity, the spectral efficiency, or"
+  },
+  {
+   "file": "body.tex",
+   "line": 161,
+   "token": "@ref(theo:NE)",
+   "wrapper": "?",
+   "context": "\\item for the result of Theorem~\\ref{theo:NE}, where a closed-form NE is retrieved, we assume the final utility is the value of the game as per~\\eqref{eq:valfin"
+  },
+  {
+   "file": "body.tex",
+   "line": 175,
+   "token": "@id(theo:thresh)",
+   "wrapper": "?",
+   "context": "\\label{theo:thresh}"
+  },
+  {
+   "file": "body.tex",
+   "line": 179,
+   "token": "@ref(app:1b)",
+   "wrapper": "?",
+   "context": "See \\ref{app:1b}"
+  },
+  {
+   "file": "body.tex",
+   "line": 201,
+   "token": "@id(rem:noise)",
+   "wrapper": "?",
+   "context": "\\label{rem:noise}"
+  },
+  {
+   "file": "body.tex",
+   "line": 203,
+   "token": "@ref(theo:NE)",
+   "wrapper": "?",
+   "context": "This implies that Theorem \\ref{theo:NE} still holds, but $M$ is replaced by a smaller $W \\leq \\tilde{M}$ due to the effect of noise. To compute $W$ precisely, o"
+  },
+  {
+   "file": "body.tex",
+   "line": 212,
+   "token": "@ref(theo:NEgen)",
+   "wrapper": "?",
+   "context": "The practical characterization of this remark is that the presence of noise makes positions further from the AP less attractive to R. Reacting to this, J will c"
+  },
+  {
+   "file": "body.tex",
+   "line": 212,
+   "token": "@ref(fig:realistic_payoff)",
+   "wrapper": "?",
+   "context": "The practical characterization of this remark is that the presence of noise makes positions further from the AP less attractive to R. Reacting to this, J will c"
+  },
+  {
+   "file": "body.tex",
+   "line": 222,
+   "token": "@id(eq:j-optimal-position)",
+   "wrapper": "?",
+   "context": "\\label{eq:j-optimal-position}"
+  },
+  {
+   "file": "body.tex",
+   "line": 227,
+   "token": "@id(eq:r-optimal-position)",
+   "wrapper": "?",
+   "context": "\\label{eq:r-optimal-position}"
+  },
+  {
+   "file": "body.tex",
+   "line": 238,
+   "token": "@id(eq:game-g0-value)",
+   "wrapper": "?",
+   "context": "\\label{eq:game-g0-value}"
+  },
+  {
+   "file": "body.tex",
+   "line": 249,
+   "token": "@ref(theo:NE)",
+   "wrapper": "?",
+   "context": "We note that the result of Theorem~\\ref{theo:NE} is valid under the assumption $g_J P_J \\gg \\nu_0$ (so that $\\nu_0$ can be neglected in the computations) for an"
+  },
+  {
+   "file": "body.tex",
+   "line": 307,
+   "token": "@cite(tadelis)",
+   "wrapper": "?",
+   "context": "\\item[\\emph{Game }$\\mathcal{G}_1$:] Players move sequentially, i.e., taking turns with alternating moves. They start from a uniformly random position, and the f"
+  },
+  {
+   "file": "body.tex",
+   "line": 309,
+   "token": "@cite(tadelis)",
+   "wrapper": "?",
+   "context": "\\item[\\emph{Game }$\\mathcal{G}_3$:] The players have no information on the position of the opponent at any past, present, or future time, namely, $\\mathcal{S}_3"
+  },
+  {
+   "file": "body.tex",
+   "line": 309,
+   "token": "@ref(sec:mod)",
+   "wrapper": "?",
+   "context": "\\item[\\emph{Game }$\\mathcal{G}_3$:] The players have no information on the position of the opponent at any past, present, or future time, namely, $\\mathcal{S}_3"
+  },
+  {
+   "file": "body.tex",
+   "line": 309,
+   "token": "@cite(hussain2020mobility)",
+   "wrapper": "?",
+   "context": "\\item[\\emph{Game }$\\mathcal{G}_3$:] The players have no information on the position of the opponent at any past, present, or future time, namely, $\\mathcal{S}_3"
+  },
+  {
+   "file": "body.tex",
+   "line": 369,
+   "token": "@ref(tab:parameters)",
+   "wrapper": "revision",
+   "context": "Moreover, there are $5$ available actions for $\\rho \\in \\{ L+2\\Delta, \\dots, M-2\\Delta \\}$, i.e., stay still, and move left or right of one or two positions (if"
+  },
+  {
+   "file": "body.tex",
+   "line": 371,
+   "token": "@id(eq:cosh-decay)",
+   "wrapper": "?",
+   "context": "\\label{eq:cosh-decay}"
+  },
+  {
+   "file": "body.tex",
+   "line": 445,
+   "token": "@id(fig:lj_1)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:lj_1}Learning jammer, $S=1$]{\\includegraphics[width=0.33\\textwidth]{sim_k_2_dqn.eps}}"
+  },
+  {
+   "file": "body.tex",
+   "line": 446,
+   "token": "@id(fig:gj_1)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:gj_1}Greedy jammer, $S=1$]{\\includegraphics[width=0.33\\textwidth]{sim_k_2_dqn_greedy.eps}}"
+  },
+  {
+   "file": "body.tex",
+   "line": 447,
+   "token": "@id(fig:mj_1)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:mj_1}Mixed strategy jammer, $S=1$]{\\includegraphics[width=0.33\\textwidth]{sim_k_2_dqn_greedy_random.eps}}\\\\"
+  },
+  {
+   "file": "body.tex",
+   "line": 448,
+   "token": "@id(fig:lj_2)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:lj_2}Learning jammer, $S=2$]{\\includegraphics[width=0.33\\textwidth]{sim_k_2_dqn_S2.eps}}"
+  },
+  {
+   "file": "body.tex",
+   "line": 449,
+   "token": "@id(fig:gj_2)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:gj_2}Greedy jammer, $S=2$]{\\includegraphics[width=0.33\\textwidth]{sim_k_2_dqn_greedy_S2.eps}}"
+  },
+  {
+   "file": "body.tex",
+   "line": 450,
+   "token": "@id(fig:mj_2)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:mj_2}Mixed strategy jammer, $S=2$]{\\includegraphics[width=0.33\\textwidth]{sim_k_2_dqn_greedy_random_S2.eps}}"
+  },
+  {
+   "file": "body.tex",
+   "line": 488,
+   "token": "@ref(fig:strategic)",
+   "wrapper": "revision",
+   "context": "respectively (the numeric coefficient is specific for vehicular communications; see the log-distance path loss model in~\\cite{etsi44103}). \\revision{In Fig.~\\re"
+  },
+  {
+   "file": "appendices.tex",
+   "line": 9,
+   "token": "@ref(theo:thresh)",
+   "wrapper": "section",
+   "context": "\\section{Proof of Theorem \\ref{theo:thresh}}"
+  },
+  {
+   "file": "appendices.tex",
+   "line": 10,
+   "token": "@id(app:1b)",
+   "wrapper": "?",
+   "context": "\\label{app:1b}"
+  },
+  {
+   "file": "appendices.tex",
+   "line": 26,
+   "token": "@ref(theo:thresh)",
+   "wrapper": "revision",
+   "context": "\\revision{The existence of the point $W \\le \\tilde M$ is ensured by Theorem~\\ref{theo:thresh}: since $\\tilde M$ is the point beyond which R's strategies are str"
+  },
+  {
+   "file": "appendices.tex",
+   "line": 58,
+   "token": "@ref(eq:valfin)",
+   "wrapper": "?",
+   "context": "where the absolute values yield only one possible case as we know that $L<y^\\star<M$. It is immediate that plugging back $y = \\revision{y^\\star}$ in Eq. (\\ref{e"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "rem:noise",
+   "file": "body.xtex",
+   "line": 121,
+   "message": "identifier `rem:noise` is not declared",
+   "classification": "compiler-unreachable: \\label{rem:noise} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:lj_1",
+   "file": "body.xtex",
+   "line": 456,
+   "message": "identifier `fig:lj_1` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:lj_1} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:lj_2",
+   "file": "body.xtex",
+   "line": 456,
+   "message": "identifier `fig:lj_2` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:lj_2} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:gj_1",
+   "file": "body.xtex",
+   "line": 456,
+   "message": "identifier `fig:gj_1` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:gj_1} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:gj_2",
+   "file": "body.xtex",
+   "line": 457,
+   "message": "identifier `fig:gj_2` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:gj_2} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:mj_1",
+   "file": "body.xtex",
+   "line": 460,
+   "message": "identifier `fig:mj_1` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:mj_1} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:mj_2",
+   "file": "body.xtex",
+   "line": 460,
+   "message": "identifier `fig:mj_2` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:mj_2} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:gj_2",
+   "file": "body.xtex",
+   "line": 460,
+   "message": "identifier `fig:gj_2` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:gj_2} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.029604,
+ "bibliography": {
+  "state": "complete",
+  "entries": 59
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,89 @@
+{
+ "coverage": 0.023968,
+ "bibliography": {
+  "state": "complete",
+  "entries": 89
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "t1",
+   "span": {
+    "file": "dv2018arxiv.xtex",
+    "offset": 51326,
+    "length": 2,
+    "line": 224,
+    "column": 256
+   },
+   "message": "identifier `t1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "t2",
+   "span": {
+    "file": "dv2018arxiv.xtex",
+    "offset": 139402,
+    "length": 2,
+    "line": 682,
+    "column": 131
+   },
+   "message": "identifier `t2` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "t1",
+   "span": {
+    "file": "dv2018arxiv.xtex",
+    "offset": 159995,
+    "length": 2,
+    "line": 809,
+    "column": 318
+   },
+   "message": "identifier `t1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "dv2018arxiv.xtex",
+    "offset": 52255,
+    "length": 7,
+    "line": 240,
+    "column": 52
+   },
+   "message": "`@id(t1)` is inside an argument of `\\tablecaption`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "dv2018arxiv.xtex",
+    "offset": 140750,
+    "length": 7,
+    "line": 701,
+    "column": 84
+   },
+   "message": "`@id(t2)` is inside an argument of `\\tablecaption`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

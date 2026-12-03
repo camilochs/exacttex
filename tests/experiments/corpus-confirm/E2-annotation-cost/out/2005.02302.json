@@ -1,0 +1,89 @@
+{
+ "paper": "2005.02302",
+ "main": "manuscript.tex",
+ "files": [
+  {
+   "file": "manuscript.tex",
+   "chars_before": 64594,
+   "chars_after": 64504,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 64594,
+ "chars_after": 64504,
+ "delta_pct": -0.13933182648543208,
+ "unrepaired": {
+  "chars_after": 64504,
+  "chars_before": 64594,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.020415,
+  "bibliography": {
+   "state": "complete",
+   "entries": 34
+  },
+  "errors": 2,
+  "advisories": 0,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.13933182648543208
+ },
+ "stats": {
+  "cite_cmds_live": 24,
+  "cite_keys_live": 45,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 4,
+  "other_cite_cmds": 0,
+  "labels_live": 30,
+  "labels_outside_grammar": 0,
+  "refs_live": 47,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 13,
+  "cite_cmds_annotated": 19,
+  "cite_keys_annotated": 24,
+  "ids_annotated": 30,
+  "refs_annotated": 47,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 2,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [
+  {
+   "code": "XT1020",
+   "name": "tab2",
+   "file": "manuscript.xtex",
+   "line": 193,
+   "message": "prose says `Fig.` but `tab2` is a table",
+   "classification": "prose-word mismatch on a real document [target classed as table]: `tab2:` prefix; the paper uses \\appendix",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "team2018r",
+   "file": "manuscript.xtex",
+   "line": 102,
+   "message": "citation key `team2018r` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.019996,
+ "bibliography": {
+  "state": "complete",
+  "entries": 34
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

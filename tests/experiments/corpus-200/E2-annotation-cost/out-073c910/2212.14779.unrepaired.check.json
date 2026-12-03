@@ -1,0 +1,57 @@
+{
+ "coverage": 0.024456,
+ "bibliography": {
+  "state": "complete",
+  "entries": 14
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 56576,
+    "length": 20,
+    "line": 1341,
+    "column": 1
+   },
+   "message": "`@id(sec:testc-minim)` is inside an argument of `\\hide`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 57170,
+    "length": 32,
+    "line": 1353,
+    "column": 15
+   },
+   "message": "`@ref(alg:test-case-minimization)` is inside an argument of `\\hide`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 57664,
+    "length": 31,
+    "line": 1362,
+    "column": 3
+   },
+   "message": "`@id(alg:test-case-minimization)` is inside an argument of `\\hide`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

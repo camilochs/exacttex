@@ -1,0 +1,102 @@
+{
+ "paper": "1912.10648",
+ "main": "ms.tex",
+ "files": [
+  {
+   "file": "ms.tex",
+   "chars_before": 39111,
+   "chars_after": 39079,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "macros.tex",
+   "chars_before": 4581,
+   "chars_after": 4581,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 2,
+ "chars_before": 43692,
+ "chars_after": 43660,
+ "delta_pct": -0.07323995239403094,
+ "unrepaired": {
+  "chars_after": 45599,
+  "chars_before": 45627,
+  "converted_files": 3,
+  "check_exit": 0,
+  "coverage": 0.018368,
+  "bibliography": {
+   "state": "complete",
+   "entries": 34
+  },
+  "errors": 0,
+  "advisories": 2,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.06136717294584347
+ },
+ "stats": {
+  "cite_cmds_live": 42,
+  "cite_keys_live": 43,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 1,
+  "labels_live": 12,
+  "labels_outside_grammar": 0,
+  "refs_live": 1,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 11,
+  "float_envs": 3,
+  "cite_cmds_annotated": 42,
+  "cite_keys_annotated": 43,
+  "ids_annotated": 12,
+  "refs_annotated": 1,
+  "inputs_root": 2,
+  "inputs_imported": 1,
+  "inputs_left": 1,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 1,
+  "revert_rounds": 1,
+  "import_leaks": 1
+ },
+ "leaks": [
+  {
+   "file": "ms.tex",
+   "line": 187,
+   "token": "@import(\"Plots/ga_tree.xtex\")",
+   "wrapper": "?",
+   "context": "\\scalebox{0.7}{\\input{Plots/ga_tree.tex}}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.018369,
+ "bibliography": {
+  "state": "complete",
+  "entries": 34
+ },
+ "diagnostics": [
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Acrobot",
+   "span": {
+    "file": "ms.xtex",
+    "offset": 25626,
+    "length": 7,
+    "line": 347,
+    "column": 55
+   },
+   "message": "citation key `Acrobot` is in no `.bib` this document declares, and `ms.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

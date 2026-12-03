@@ -1,0 +1,204 @@
+{
+ "paper": "2210.10094",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 14,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "macros.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "preamble.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/0_Abstract.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/1_Introduction.tex",
+   "converted": true,
+   "citations": 4,
+   "citation_keys": 7,
+   "ids": 4,
+   "refs": 0,
+   "imports": 0,
+   "left": 7,
+   "reason": ""
+  },
+  {
+   "file": "sections/2_Background.tex",
+   "converted": true,
+   "citations": 8,
+   "citation_keys": 22,
+   "ids": 6,
+   "refs": 3,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "sections/3_KeyIdea.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 5,
+   "refs": 1,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "sections/3x_ppo.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 2,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/4_Mechanism.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 5,
+   "ids": 15,
+   "refs": 4,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "sections/5_Implementation.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/6_Evaluation.tex",
+   "converted": true,
+   "citations": 6,
+   "citation_keys": 8,
+   "ids": 10,
+   "refs": 1,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "sections/8_Discussion.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 3,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/7_RelatedWork.tex",
+   "converted": true,
+   "citations": 19,
+   "citation_keys": 33,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "sections/9_Conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/10_artifact.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 12,
+  "\\input is converted in the root file only": 4
+ },
+ "check_exit": 0,
+ "coverage": 0.037755,
+ "bibliography": {
+  "state": "complete",
+  "entries": 242
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "macros.tex": "identical",
+  "preamble.tex": "identical",
+  "sections/0_Abstract.tex": "identical",
+  "sections/1_Introduction.tex": "identical",
+  "sections/2_Background.tex": "identical",
+  "sections/3_KeyIdea.tex": "identical",
+  "sections/3x_ppo.tex": "identical",
+  "sections/4_Mechanism.tex": "identical",
+  "sections/5_Implementation.tex": "identical",
+  "sections/6_Evaluation.tex": "identical",
+  "sections/8_Discussion.tex": "identical",
+  "sections/7_RelatedWork.tex": "identical",
+  "sections/9_Conclusion.tex": "identical",
+  "sections/10_artifact.tex": "identical"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "paper": "1702.04069",
+ "main": "170520.tex",
+ "exit": 0,
+ "secs": 2.1,
+ "pdf": true,
+ "log": true,
+ "shipped_bbl": true,
+ "latex_errors": 0,
+ "undefined_references": [],
+ "undefined_citations": [],
+ "labels_defined_twice": [
+  "fig:real1",
+  "fig:real2",
+  "sub@fig:real1",
+  "sub@fig:real2"
+ ],
+ "aux_labels": {
+  "sec:intro": "section.1",
+  "fig:real1": "subfigure.3.1",
+  "fig:real2": "subfigure.3.2",
+  "fig:real3": "subfigure.1.3",
+  "fig:real_scenario": "figure.caption.1",
+  "fig:overallflow": "figure.caption.2",
+  "sec:related": "section.2",
+  "sec:method": "section.3",
+  "sec:virtual": "subsection.3.1",
+  "fig:concept_space": "figure.caption.3",
+  "ssec:DomAdaptModel": "subsection.3.2",
+  "eq:loss": "equation.1",
+  "ssec:Network": "subsection.4.1",
+  "sec:exprOurDB": "subsection.4.2",
+  "table:dataset_detail": "table.caption.4",
+  "fig:db1": "subfigure.4.1",
+  "fig:db2": "subfigure.4.2",
+  "fig:dataset": "figure.caption.5",
+  "table:result_mw": "table.caption.6",
+  "sec:exprBenchmark": "subsection.4.3",
+  "table:lfwResult": "table.caption.7",
+  "sec:con": "section.5"
+ }
+}

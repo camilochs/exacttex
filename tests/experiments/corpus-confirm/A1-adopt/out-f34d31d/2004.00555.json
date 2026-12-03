@@ -1,0 +1,48 @@
+{
+ "paper": "2004.00555",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 40,
+   "citation_keys": 40,
+   "ids": 45,
+   "refs": 62,
+   "imports": 0,
+   "left": 48,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "\\include is never converted": 1,
+  "a star or an optional argument keeps the citation as written": 41,
+  "the identifier is outside the grammar's ident": 6
+ },
+ "check_exit": 1,
+ "coverage": 0.013004,
+ "bibliography": {
+  "state": "complete",
+  "entries": 38
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "main-symm",
+   "file": "main.xtex",
+   "line": 1870,
+   "message": "identifier `main-symm` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "n-adm",
+   "file": "main.xtex",
+   "line": 1897,
+   "message": "identifier `n-adm` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

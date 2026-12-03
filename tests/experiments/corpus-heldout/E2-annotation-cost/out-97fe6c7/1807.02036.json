@@ -1,0 +1,92 @@
+{
+ "paper": "1807.02036",
+ "main": "unity1_accepted_KY.tex",
+ "files": [
+  {
+   "file": "unity1_accepted_KY.tex",
+   "chars_before": 83078,
+   "chars_after": 83006,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 83078,
+ "chars_after": 83006,
+ "delta_pct": -0.08666554322443969,
+ "unrepaired": {
+  "chars_after": 83006,
+  "chars_before": 83078,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.040284,
+  "bibliography": {
+   "state": "complete",
+   "entries": 47
+  },
+  "errors": 0,
+  "advisories": 3,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.08666554322443969
+ },
+ "stats": {
+  "cite_cmds_live": 42,
+  "cite_keys_live": 83,
+  "cite_with_optarg_or_star": 2,
+  "cite_keys_outside_grammar": 1,
+  "other_cite_cmds": 0,
+  "labels_live": 24,
+  "labels_outside_grammar": 0,
+  "refs_live": 74,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 14,
+  "float_envs": 2,
+  "cite_cmds_annotated": 37,
+  "cite_keys_annotated": 74,
+  "ids_annotated": 24,
+  "refs_annotated": 73,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 3,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "unity1_accepted_KY.tex",
+   "line": 430,
+   "token": "@cite(ref:ZanardiDFS-PRL2014,ref:ZanardiDFS-PRA2015)",
+   "wrapper": "?",
+   "context": "\\begin{corol}[QZD by strong damping~\\cite{ref:ZanardiDFS-PRL2014,ref:ZanardiDFS-PRA2015}]\\label{prop:StrongDamp2}"
+  },
+  {
+   "file": "unity1_accepted_KY.tex",
+   "line": 455,
+   "token": "@cite(ref:QZS,ref:ControlDecoZeno,ref:PaoloSaverio-QZEreview-JPA)",
+   "wrapper": "?",
+   "context": "\\begin{corol}[QZD by fast oscillations I: projecting a Hamiltonian~\\cite{ref:QZS,ref:ControlDecoZeno,ref:PaoloSaverio-QZEreview-JPA}]\\label{thm:QZEFacchi}"
+  },
+  {
+   "file": "unity1_accepted_KY.tex",
+   "line": 1145,
+   "token": "@ref(thm:Adiabatic)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorem~\\ref{thm:Adiabatic}]"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.040284,
+ "bibliography": {
+  "state": "complete",
+  "entries": 47
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,162 @@
+{
+ "paper": "2203.04608",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 2857,
+   "chars_after": 2961,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 13
+  },
+  {
+   "file": "tex/packages.tex",
+   "chars_before": 509,
+   "chars_after": 509,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "tex/macros.tex",
+   "chars_before": 2987,
+   "chars_after": 2987,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "tex/lstsets.tex",
+   "chars_before": 2323,
+   "chars_after": 2323,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sec/abstract.tex",
+   "chars_before": 700,
+   "chars_after": 700,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sec/introduction.tex",
+   "chars_before": 22777,
+   "chars_after": 22768,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sec/background.tex",
+   "chars_before": 33835,
+   "chars_after": 33814,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sec/case-study.tex",
+   "chars_before": 27452,
+   "chars_after": 27440,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sec/embedding.tex",
+   "chars_before": 13348,
+   "chars_after": 13333,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sec/core-handlers.tex",
+   "chars_before": 16764,
+   "chars_after": 16746,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sec/inference.tex",
+   "chars_before": 17892,
+   "chars_after": 17880,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sec/evaluation.tex",
+   "chars_before": 8853,
+   "chars_after": 8844,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sec/related-work.tex",
+   "chars_before": 16146,
+   "chars_after": 16137,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sec/appendix.tex",
+   "chars_before": 6038,
+   "chars_after": 6029,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 14,
+ "chars_before": 172481,
+ "chars_after": 172471,
+ "delta_pct": -0.005797740040932045,
+ "unrepaired": {
+  "chars_after": 172471,
+  "chars_before": 172481,
+  "converted_files": 14,
+  "check_exit": 0,
+  "coverage": 0.019188,
+  "bibliography": {
+   "state": "complete",
+   "entries": 91
+  },
+  "errors": 0,
+  "advisories": 0,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.005797740040932045
+ },
+ "stats": {
+  "cite_cmds_live": 102,
+  "cite_keys_live": 114,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 8,
+  "other_cite_cmds": 1,
+  "labels_live": 38,
+  "labels_outside_grammar": 0,
+  "refs_live": 0,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 3,
+  "float_envs": 51,
+  "cite_cmds_annotated": 94,
+  "cite_keys_annotated": 95,
+  "ids_annotated": 38,
+  "refs_annotated": 0,
+  "inputs_root": 14,
+  "inputs_imported": 13,
+  "inputs_left": 1,
+  "inputs_nested_or_include_left": 4,
+  "defects_reverted": 0,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.019188,
+ "bibliography": {
+  "state": "complete",
+  "entries": 91
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

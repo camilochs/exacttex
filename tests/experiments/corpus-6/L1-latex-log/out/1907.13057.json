@@ -1,0 +1,35 @@
+{
+ "paper": "1907.13057",
+ "main": "midl-samplepaper.tex",
+ "exit": 12,
+ "secs": 1.9,
+ "pdf": false,
+ "log": true,
+ "shipped_bbl": true,
+ "latex_errors": 103,
+ "undefined_references": [
+  "fig:alignment",
+  "fig:models"
+ ],
+ "undefined_citations": [
+  "Hayward2016",
+  "NYU_dataset",
+  "RN38",
+  "RN40",
+  "RN41",
+  "RN43",
+  "Rocco17",
+  "Roelofs2007",
+  "breast_cancer_rcnn",
+  "breast_density",
+  "high_resolution",
+  "multi_scale",
+  "resnet",
+  "vggnet",
+  "wu2019breastcancer"
+ ],
+ "labels_defined_twice": [],
+ "aux_labels": {
+  "jmlrstart": "Doc-Start"
+ }
+}

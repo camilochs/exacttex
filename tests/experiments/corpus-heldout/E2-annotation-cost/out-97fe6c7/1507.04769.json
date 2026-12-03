@@ -1,0 +1,255 @@
+{
+ "paper": "1507.04769",
+ "main": "main_expand.tex",
+ "files": [
+  {
+   "file": "main_expand.tex",
+   "chars_before": 327858,
+   "chars_after": 327693,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 327858,
+ "chars_after": 327693,
+ "delta_pct": -0.0503266658126384,
+ "unrepaired": {
+  "chars_after": 327684,
+  "chars_before": 327858,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.006677,
+  "bibliography": {
+   "state": "complete",
+   "entries": 32
+  },
+  "errors": 18,
+  "advisories": 3,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.05307175667514595
+ },
+ "stats": {
+  "cite_cmds_live": 36,
+  "cite_keys_live": 53,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 58,
+  "labels_outside_grammar": 0,
+  "refs_live": 37,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 48,
+  "float_envs": 12,
+  "cite_cmds_annotated": 36,
+  "cite_keys_annotated": 53,
+  "ids_annotated": 55,
+  "refs_annotated": 19,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 18,
+  "leaks_reverted": 3,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main_expand.tex",
+   "line": 4005,
+   "token": "@id(plot_solid)",
+   "wrapper": "?",
+   "context": "};\\label{plot_solid}"
+  },
+  {
+   "file": "main_expand.tex",
+   "line": 4018,
+   "token": "@id(plot_dashed)",
+   "wrapper": "?",
+   "context": "};\\label{plot_dashed}"
+  },
+  {
+   "file": "main_expand.tex",
+   "line": 4031,
+   "token": "@id(plot_dotted)",
+   "wrapper": "?",
+   "context": "};\\label{plot_dotted}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "plot_solid",
+   "file": "main_expand.xtex",
+   "line": 4140,
+   "message": "identifier `plot_solid` is not declared",
+   "classification": "compiler-unreachable: \\label{plot_solid} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "plot_dashed",
+   "file": "main_expand.xtex",
+   "line": 4141,
+   "message": "identifier `plot_dashed` is not declared",
+   "classification": "compiler-unreachable: \\label{plot_dashed} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "plot_dotted",
+   "file": "main_expand.xtex",
+   "line": 4142,
+   "message": "identifier `plot_dotted` is not declared",
+   "classification": "compiler-unreachable: \\label{plot_dotted} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "plot_solid",
+   "file": "main_expand.xtex",
+   "line": 4437,
+   "message": "identifier `plot_solid` is not declared",
+   "classification": "compiler-unreachable: \\label{plot_solid} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "plot_dashed",
+   "file": "main_expand.xtex",
+   "line": 4438,
+   "message": "identifier `plot_dashed` is not declared",
+   "classification": "compiler-unreachable: \\label{plot_dashed} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "plot_dotted",
+   "file": "main_expand.xtex",
+   "line": 4439,
+   "message": "identifier `plot_dotted` is not declared",
+   "classification": "compiler-unreachable: \\label{plot_dotted} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "plot_solid",
+   "file": "main_expand.xtex",
+   "line": 5167,
+   "message": "identifier `plot_solid` is not declared",
+   "classification": "compiler-unreachable: \\label{plot_solid} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "plot_dashed",
+   "file": "main_expand.xtex",
+   "line": 5168,
+   "message": "identifier `plot_dashed` is not declared",
+   "classification": "compiler-unreachable: \\label{plot_dashed} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "plot_dotted",
+   "file": "main_expand.xtex",
+   "line": 5169,
+   "message": "identifier `plot_dotted` is not declared",
+   "classification": "compiler-unreachable: \\label{plot_dotted} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "plot_solid",
+   "file": "main_expand.xtex",
+   "line": 5897,
+   "message": "identifier `plot_solid` is not declared",
+   "classification": "compiler-unreachable: \\label{plot_solid} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "plot_dashed",
+   "file": "main_expand.xtex",
+   "line": 5898,
+   "message": "identifier `plot_dashed` is not declared",
+   "classification": "compiler-unreachable: \\label{plot_dashed} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "plot_dotted",
+   "file": "main_expand.xtex",
+   "line": 5899,
+   "message": "identifier `plot_dotted` is not declared",
+   "classification": "compiler-unreachable: \\label{plot_dotted} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "plot_solid",
+   "file": "main_expand.xtex",
+   "line": 6633,
+   "message": "identifier `plot_solid` is not declared",
+   "classification": "compiler-unreachable: \\label{plot_solid} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "plot_dashed",
+   "file": "main_expand.xtex",
+   "line": 6634,
+   "message": "identifier `plot_dashed` is not declared",
+   "classification": "compiler-unreachable: \\label{plot_dashed} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "plot_dotted",
+   "file": "main_expand.xtex",
+   "line": 6635,
+   "message": "identifier `plot_dotted` is not declared",
+   "classification": "compiler-unreachable: \\label{plot_dotted} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "plot_solid",
+   "file": "main_expand.xtex",
+   "line": 9922,
+   "message": "identifier `plot_solid` is not declared",
+   "classification": "compiler-unreachable: \\label{plot_solid} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "plot_dashed",
+   "file": "main_expand.xtex",
+   "line": 9923,
+   "message": "identifier `plot_dashed` is not declared",
+   "classification": "compiler-unreachable: \\label{plot_dashed} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "plot_dotted",
+   "file": "main_expand.xtex",
+   "line": 9924,
+   "message": "identifier `plot_dotted` is not declared",
+   "classification": "compiler-unreachable: \\label{plot_dotted} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.005761,
+ "bibliography": {
+  "state": "complete",
+  "entries": 32
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

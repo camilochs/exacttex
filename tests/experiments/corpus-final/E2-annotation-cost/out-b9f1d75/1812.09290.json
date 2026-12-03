@@ -1,0 +1,127 @@
+{
+ "paper": "1812.09290",
+ "main": "RoundChromatic-arXiv.tex",
+ "files": [
+  {
+   "file": "RoundChromatic-arXiv.tex",
+   "chars_before": 101614,
+   "chars_after": 101479,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 101614,
+ "chars_after": 101479,
+ "delta_pct": -0.1328557088590155,
+ "unrepaired": {
+  "chars_after": 101479,
+  "chars_before": 101614,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.028774,
+  "bibliography": {
+   "state": "complete",
+   "entries": 48
+  },
+  "errors": 0,
+  "advisories": 8,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.1328557088590155
+ },
+ "stats": {
+  "cite_cmds_live": 64,
+  "cite_keys_live": 79,
+  "cite_with_optarg_or_star": 15,
+  "cite_keys_outside_grammar": 5,
+  "other_cite_cmds": 0,
+  "labels_live": 49,
+  "labels_outside_grammar": 4,
+  "refs_live": 77,
+  "refs_outside_grammar": 4,
+  "other_ref_cmds": 5,
+  "float_envs": 1,
+  "cite_cmds_annotated": 44,
+  "cite_keys_annotated": 49,
+  "ids_annotated": 45,
+  "refs_annotated": 65,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 8,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "RoundChromatic-arXiv.tex",
+   "line": 625,
+   "token": "@ref(lem:Hdn-theta)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Lemma~\\ref{lem:Hdn-theta}]"
+  },
+  {
+   "file": "RoundChromatic-arXiv.tex",
+   "line": 730,
+   "token": "@ref(lem:small-eig)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Lemma~\\ref{lem:small-eig}]"
+  },
+  {
+   "file": "RoundChromatic-arXiv.tex",
+   "line": 763,
+   "token": "@ref(thm:xi-smaller12)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorem~\\ref{thm:xi-smaller12}]"
+  },
+  {
+   "file": "RoundChromatic-arXiv.tex",
+   "line": 893,
+   "token": "@ref(thm:list)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorem~\\ref{thm:list}]"
+  },
+  {
+   "file": "RoundChromatic-arXiv.tex",
+   "line": 988,
+   "token": "@ref(thm:simple2rnd)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorem~\\ref{thm:simple2rnd}]"
+  },
+  {
+   "file": "RoundChromatic-arXiv.tex",
+   "line": 1203,
+   "token": "@ref(thm:orthrank)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorem~\\ref{thm:orthrank}]"
+  },
+  {
+   "file": "RoundChromatic-arXiv.tex",
+   "line": 1286,
+   "token": "@ref(thm:kremer)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorem~\\ref{thm:kremer}]"
+  },
+  {
+   "file": "RoundChromatic-arXiv.tex",
+   "line": 1494,
+   "token": "@ref(lem:entropy)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Lemma~\\ref{lem:entropy}]"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.028774,
+ "bibliography": {
+  "state": "complete",
+  "entries": 48
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

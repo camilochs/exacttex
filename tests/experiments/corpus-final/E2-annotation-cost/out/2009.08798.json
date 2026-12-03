@@ -1,0 +1,310 @@
+{
+ "paper": "2009.08798",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 10299,
+   "chars_after": 10347,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 6
+  },
+  {
+   "file": "1_intro.tex",
+   "chars_before": 5863,
+   "chars_after": 5860,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "2_background.tex",
+   "chars_before": 10980,
+   "chars_after": 10974,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "3_methodology.tex",
+   "chars_before": 37118,
+   "chars_after": 37082,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "4_experiments.tex",
+   "chars_before": 53930,
+   "chars_after": 53888,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "5_conclusions.tex",
+   "chars_before": 5529,
+   "chars_after": 5526,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "6_appendix.tex",
+   "chars_before": 24860,
+   "chars_after": 24824,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 7,
+ "chars_before": 148579,
+ "chars_after": 148501,
+ "delta_pct": -0.052497324655570436,
+ "unrepaired": {
+  "chars_after": 148483,
+  "chars_before": 148579,
+  "converted_files": 7,
+  "check_exit": 0,
+  "coverage": 0.028973,
+  "bibliography": {
+   "state": "complete",
+   "entries": 181
+  },
+  "errors": 0,
+  "advisories": 28,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.064612091883779
+ },
+ "stats": {
+  "cite_cmds_live": 102,
+  "cite_keys_live": 102,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 48,
+  "labels_outside_grammar": 0,
+  "refs_live": 71,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 5,
+  "float_envs": 23,
+  "cite_cmds_annotated": 102,
+  "cite_keys_annotated": 102,
+  "ids_annotated": 42,
+  "refs_annotated": 49,
+  "inputs_root": 6,
+  "inputs_imported": 6,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 28,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "3_methodology.tex",
+   "line": 143,
+   "token": "@id(eq:sad_dwpt)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{eq:sad_dwpt}"
+  },
+  {
+   "file": "3_methodology.tex",
+   "line": 153,
+   "token": "@id(eq:sad_dwt)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{eq:sad_dwt}"
+  },
+  {
+   "file": "3_methodology.tex",
+   "line": 159,
+   "token": "@ref(section:waveletfeatures)",
+   "wrapper": "?",
+   "context": "More technical details of $\\mathbf{DWT}$, $\\mathbf{DWPT}$, as well as the scale selection can be found in Appendix \\ref{section:waveletfeatures}.}"
+  },
+  {
+   "file": "3_methodology.tex",
+   "line": 163,
+   "token": "@ref(eq:sad_dwpt)",
+   "wrapper": "?",
+   "context": "can be transformed into \\xic{compact $\\mathbf{SAD}$ representation (i.e., 10-dimensional feature vector, with entries listed in Eq.(\\ref{eq:sad_dwpt}) and Eq.(\\"
+  },
+  {
+   "file": "3_methodology.tex",
+   "line": 163,
+   "token": "@ref(eq:sad_dwt)",
+   "wrapper": "?",
+   "context": "can be transformed into \\xic{compact $\\mathbf{SAD}$ representation (i.e., 10-dimensional feature vector, with entries listed in Eq.(\\ref{eq:sad_dwpt}) and Eq.(\\"
+  },
+  {
+   "file": "3_methodology.tex",
+   "line": 226,
+   "token": "@id(eq:pnp_1)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{eq:pnp_1}"
+  },
+  {
+   "file": "3_methodology.tex",
+   "line": 230,
+   "token": "@id(eq:pnp_2)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{eq:pnp_2}"
+  },
+  {
+   "file": "3_methodology.tex",
+   "line": 233,
+   "token": "@ref(eq:sad_dwpt)",
+   "wrapper": "?",
+   "context": "where $k$ represents the scales defined in $\\mathbf{SAD}$ features (as shown in Eq.(\\ref{eq:sad_dwpt}) and Eq.(\\ref{eq:sad_dwt}));}"
+  },
+  {
+   "file": "3_methodology.tex",
+   "line": 233,
+   "token": "@ref(eq:sad_dwt)",
+   "wrapper": "?",
+   "context": "where $k$ represents the scales defined in $\\mathbf{SAD}$ features (as shown in Eq.(\\ref{eq:sad_dwpt}) and Eq.(\\ref{eq:sad_dwt}));}"
+  },
+  {
+   "file": "3_methodology.tex",
+   "line": 251,
+   "token": "@ref(eq:sad_dwpt)",
+   "wrapper": "?",
+   "context": "\\item given the \\textbf{DWPT} and \\textbf{DWT} features, calculating the 10-dimensional \\textbf{SAD} features via Eq.(\\ref{eq:sad_dwpt}) and Eq.(\\ref{eq:sad_dwt"
+  },
+  {
+   "file": "3_methodology.tex",
+   "line": 251,
+   "token": "@ref(eq:sad_dwt)",
+   "wrapper": "?",
+   "context": "\\item given the \\textbf{DWPT} and \\textbf{DWT} features, calculating the 10-dimensional \\textbf{SAD} features via Eq.(\\ref{eq:sad_dwpt}) and Eq.(\\ref{eq:sad_dwt"
+  },
+  {
+   "file": "3_methodology.tex",
+   "line": 252,
+   "token": "@ref(eq:pnp_1)",
+   "wrapper": "?",
+   "context": "\\item given \\textbf{SAD} features, calculating the two proposed $\\mathbf{PNP^1}$ and $\\mathbf{PNP^2}$ features, via Eq.(\\ref{eq:pnp_1}) and Eq.(\\ref{eq:pnp_2})."
+  },
+  {
+   "file": "3_methodology.tex",
+   "line": 252,
+   "token": "@ref(eq:pnp_2)",
+   "wrapper": "?",
+   "context": "\\item given \\textbf{SAD} features, calculating the two proposed $\\mathbf{PNP^1}$ and $\\mathbf{PNP^2}$ features, via Eq.(\\ref{eq:pnp_1}) and Eq.(\\ref{eq:pnp_2})."
+  },
+  {
+   "file": "3_methodology.tex",
+   "line": 312,
+   "token": "@ref(table:SADratios)",
+   "wrapper": "xic",
+   "context": "Given the $41$-dimensional input variables (40 wavelet features \\xic{listed in Table \\ref{table:SADratios} and one} CAHAI score from the initial week), first we"
+  },
+  {
+   "file": "4_experiments.tex",
+   "line": 117,
+   "token": "@id(fig:a)",
+   "wrapper": "?",
+   "context": "\\subfigure { \\label{fig:a}"
+  },
+  {
+   "file": "4_experiments.tex",
+   "line": 119,
+   "token": "@id(fig:b)",
+   "wrapper": "?",
+   "context": "\\subfigure { \\label{fig:b}"
+  },
+  {
+   "file": "4_experiments.tex",
+   "line": 490,
+   "token": "@ref(table:variableselection)",
+   "wrapper": "?",
+   "context": "& \\tabincell{c}{full 6 features in Table \\ref{table:variableselection}}  & \\tabincell{c}{full 6 features \\\\in Table \\ref{table:variableselection}} & 5.75 \\\\"
+  },
+  {
+   "file": "4_experiments.tex",
+   "line": 490,
+   "token": "@ref(table:variableselection)",
+   "wrapper": "?",
+   "context": "& \\tabincell{c}{full 6 features in Table \\ref{table:variableselection}}  & \\tabincell{c}{full 6 features \\\\in Table \\ref{table:variableselection}} & 5.75 \\\\"
+  },
+  {
+   "file": "4_experiments.tex",
+   "line": 492,
+   "token": "@ref(table:variableRanking)",
+   "wrapper": "?",
+   "context": "& \\tabincell{c}{top 3 features (Corr criterion in Table \\ref{table:variableRanking}):\\\\ $PNP^2_3$, $ini$, $SAD_{1.2}^{p}$}  & \\tabincell{c}{full 6 features \\\\in"
+  },
+  {
+   "file": "4_experiments.tex",
+   "line": 492,
+   "token": "@ref(table:variableselection)",
+   "wrapper": "?",
+   "context": "& \\tabincell{c}{top 3 features (Corr criterion in Table \\ref{table:variableRanking}):\\\\ $PNP^2_3$, $ini$, $SAD_{1.2}^{p}$}  & \\tabincell{c}{full 6 features \\\\in"
+  },
+  {
+   "file": "4_experiments.tex",
+   "line": 495,
+   "token": "@ref(table:variableRanking)",
+   "wrapper": "?",
+   "context": "& \\tabincell{l}{top 3 features (LASSO criterion in Table \\ref{table:variableRanking}):\\\\$PNP^2_3$, $PNP^1_{6}$, $SAD_2^{np}$}  & \\tabincell{c}{full 6 features \\"
+  },
+  {
+   "file": "4_experiments.tex",
+   "line": 495,
+   "token": "@ref(table:variableselection)",
+   "wrapper": "?",
+   "context": "& \\tabincell{l}{top 3 features (LASSO criterion in Table \\ref{table:variableRanking}):\\\\$PNP^2_3$, $PNP^1_{6}$, $SAD_2^{np}$}  & \\tabincell{c}{full 6 features \\"
+  },
+  {
+   "file": "4_experiments.tex",
+   "line": 501,
+   "token": "@ref(table:variableselection)",
+   "wrapper": "?",
+   "context": "& \\tabincell{c}{full 10 features in Table \\ref{table:variableselection}}  & \\tabincell{c}{full 10 features \\\\in Table \\ref{table:variableselection}} & 3.12 \\\\"
+  },
+  {
+   "file": "4_experiments.tex",
+   "line": 501,
+   "token": "@ref(table:variableselection)",
+   "wrapper": "?",
+   "context": "& \\tabincell{c}{full 10 features in Table \\ref{table:variableselection}}  & \\tabincell{c}{full 10 features \\\\in Table \\ref{table:variableselection}} & 3.12 \\\\"
+  },
+  {
+   "file": "4_experiments.tex",
+   "line": 503,
+   "token": "@ref(table:variableRanking)",
+   "wrapper": "?",
+   "context": "& \\tabincell{c}{top 5 features (Corr criterion in Table \\ref{table:variableRanking}):\\\\$ini$, $PNP^1_{1.4}$, $PNP^2_{1.3}$ $PNP^2_{1.1}$, $SAD_{1.4}^{np}$}  & \\"
+  },
+  {
+   "file": "4_experiments.tex",
+   "line": 503,
+   "token": "@ref(table:variableselection)",
+   "wrapper": "?",
+   "context": "& \\tabincell{c}{top 5 features (Corr criterion in Table \\ref{table:variableRanking}):\\\\$ini$, $PNP^1_{1.4}$, $PNP^2_{1.3}$ $PNP^2_{1.1}$, $SAD_{1.4}^{np}$}  & \\"
+  },
+  {
+   "file": "4_experiments.tex",
+   "line": 505,
+   "token": "@ref(table:variableRanking)",
+   "wrapper": "?",
+   "context": "& \\tabincell{c}{top 5 features (LASSO criterion in Table \\ref{table:variableRanking}):\\\\$PNP^1_{1.4}$, $SAD_4^{p}$, $SAD_2^{np}$ $PNP^2_{1.3}$, $PNP^1_4$}  & \\t"
+  },
+  {
+   "file": "4_experiments.tex",
+   "line": 505,
+   "token": "@ref(table:variableselection)",
+   "wrapper": "?",
+   "context": "& \\tabincell{c}{top 5 features (LASSO criterion in Table \\ref{table:variableRanking}):\\\\$PNP^1_{1.4}$, $SAD_4^{p}$, $SAD_2^{np}$ $PNP^2_{1.3}$, $PNP^1_4$}  & \\t"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.02897,
+ "bibliography": {
+  "state": "complete",
+  "entries": 181
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,36 @@
+{
+ "paper": "1710.09379",
+ "main": "streaming.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "streaming.tex",
+   "converted": true,
+   "citations": 75,
+   "citation_keys": 99,
+   "ids": 44,
+   "refs": 114,
+   "imports": 0,
+   "left": 29,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 8,
+  "a star or an optional argument keeps the citation as written": 21
+ },
+ "check_exit": 0,
+ "coverage": 0.033692,
+ "bibliography": {
+  "state": "complete",
+  "entries": 113
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "streaming.tex": "identical"
+ }
+}

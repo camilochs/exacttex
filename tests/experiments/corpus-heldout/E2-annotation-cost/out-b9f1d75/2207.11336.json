@@ -1,0 +1,135 @@
+{
+ "paper": "2207.11336",
+ "main": "AI4RI.tex",
+ "files": [
+  {
+   "file": "AI4RI.tex",
+   "chars_before": 69740,
+   "chars_after": 69650,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 69740,
+ "chars_after": 69650,
+ "delta_pct": -0.12905075996558646,
+ "unrepaired": {
+  "chars_after": 69644,
+  "chars_before": 69740,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.027941,
+  "bibliography": {
+   "state": "complete",
+   "entries": 57
+  },
+  "errors": 2,
+  "advisories": 5,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.13765414396329223
+ },
+ "stats": {
+  "cite_cmds_live": 51,
+  "cite_keys_live": 82,
+  "cite_with_optarg_or_star": 4,
+  "cite_keys_outside_grammar": 8,
+  "other_cite_cmds": 0,
+  "labels_live": 32,
+  "labels_outside_grammar": 0,
+  "refs_live": 41,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 3,
+  "cite_cmds_annotated": 39,
+  "cite_keys_annotated": 50,
+  "ids_annotated": 30,
+  "refs_annotated": 37,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 2,
+  "leaks_reverted": 4,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "AI4RI.tex",
+   "line": 370,
+   "token": "@id(tab:agn)",
+   "wrapper": "tablecaption",
+   "context": "\\tablecaption{Flux measurements of the AGN in ESO~137--006 at both bands and its spectral index values, recovered by uSARA, AIRI, and CLEAN. \\label{tab:agn}}"
+  },
+  {
+   "file": "AI4RI.tex",
+   "line": 402,
+   "token": "@id(tab:compute-cost)",
+   "wrapper": "tablecaption",
+   "context": "\\tablecaption{Computational cost of uSARA, AIRI, and CLEAN in CPU hours (h). Specifically to AIRI, GPU h used by the DNN denoiser are also reported.\\label{tab:c"
+  },
+  {
+   "file": "AI4RI.tex",
+   "line": 575,
+   "token": "@ref(fig:sara)",
+   "wrapper": "?",
+   "context": "\\caption{\\footnotesize {ESO~137--006: CLEAN reconstructions (flip pages to visualise differences at a glance with uSARA in Figure \\ref{fig:sara} and AIRI in Fig"
+  },
+  {
+   "file": "AI4RI.tex",
+   "line": 575,
+   "token": "@ref(fig:airi)",
+   "wrapper": "?",
+   "context": "\\caption{\\footnotesize {ESO~137--006: CLEAN reconstructions (flip pages to visualise differences at a glance with uSARA in Figure \\ref{fig:sara} and AIRI in Fig"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "tab:agn",
+   "file": "AI4RI.xtex",
+   "line": 367,
+   "message": "identifier `tab:agn` is not declared",
+   "classification": "compiler-unreachable: \\label{tab:agn} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "tab:compute-cost",
+   "file": "AI4RI.xtex",
+   "line": 397,
+   "message": "identifier `tab:compute-cost` is not declared",
+   "classification": "compiler-unreachable: \\label{tab:compute-cost} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.027436,
+ "bibliography": {
+  "state": "complete",
+  "entries": 57
+ },
+ "diagnostics": [
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "MeerKAThi",
+   "span": {
+    "file": "AI4RI.xtex",
+    "offset": 25776,
+    "length": 24,
+    "line": 343,
+    "column": 199
+   },
+   "message": "citation key `MeerKAThi` is in no `.bib` this document declares, and `AI4RI.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

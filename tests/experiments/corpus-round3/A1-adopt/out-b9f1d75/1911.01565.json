@@ -1,0 +1,46 @@
+{
+ "paper": "1911.01565",
+ "main": "sigir.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "sigir.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 1,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "body.tex",
+   "converted": true,
+   "citations": 21,
+   "citation_keys": 22,
+   "ids": 16,
+   "refs": 13,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 3
+ },
+ "check_exit": 0,
+ "coverage": 0.026167,
+ "bibliography": {
+  "state": "complete",
+  "entries": 26
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "sigir.tex": "identical but for the extension an import writes",
+  "body.tex": "identical"
+ }
+}

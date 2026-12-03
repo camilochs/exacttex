@@ -1,0 +1,155 @@
+{
+ "paper": "1902.00629",
+ "main": "colt_CamReadyNew.tex",
+ "files": [
+  {
+   "file": "colt_CamReadyNew.tex",
+   "chars_before": 5778,
+   "chars_after": 5806,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "intro.tex",
+   "chars_before": 10254,
+   "chars_after": 10245,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sa.tex",
+   "chars_before": 13158,
+   "chars_after": 13107,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "analysis.tex",
+   "chars_before": 6100,
+   "chars_after": 6082,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "exampleNew.tex",
+   "chars_before": 43842,
+   "chars_after": 43713,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "conclusion.tex",
+   "chars_before": 718,
+   "chars_after": 718,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "appendixNew.tex",
+   "chars_before": 52498,
+   "chars_after": 52444,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "poisson.tex",
+   "chars_before": 4029,
+   "chars_after": 4002,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 8,
+ "chars_before": 136377,
+ "chars_after": 136117,
+ "delta_pct": -0.19064798316431655,
+ "unrepaired": {
+  "chars_after": 136111,
+  "chars_before": 136377,
+  "converted_files": 8,
+  "check_exit": 1,
+  "coverage": 0.044331,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "`references.bib` could not be read"
+  },
+  "errors": 1,
+  "advisories": 1,
+  "build_exit": 1,
+  "build_emitted": true,
+  "delta_pct": -0.19504755200657004
+ },
+ "stats": {
+  "cite_cmds_live": 66,
+  "cite_keys_live": 82,
+  "cite_with_optarg_or_star": 14,
+  "cite_keys_outside_grammar": 5,
+  "other_cite_cmds": 0,
+  "labels_live": 98,
+  "labels_outside_grammar": 0,
+  "refs_live": 190,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 105,
+  "float_envs": 0,
+  "cite_cmds_annotated": 47,
+  "cite_keys_annotated": 54,
+  "ids_annotated": 96,
+  "refs_annotated": 190,
+  "inputs_root": 7,
+  "inputs_imported": 7,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 2,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [
+  {
+   "code": "XT1001",
+   "name": "eq:also_imply",
+   "file": "appendixNew.xtex",
+   "line": 33,
+   "message": "identifier `eq:also_imply` is already declared",
+   "classification": "real: \\label{eq:also_imply} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:also_imply",
+   "file": "appendixNew.xtex",
+   "line": 25,
+   "message": "identifier `eq:also_imply` is already declared by a `\\label{eq:also_imply}` in the source",
+   "classification": "real: \\label{eq:also_imply} appears 2x in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.044065,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`references.bib` could not be read"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "appendixNew.xtex",
+    "offset": 9116,
+    "length": 15,
+    "line": 148,
+    "column": 234
+   },
+   "message": "citation checking unavailable: `references.bib` could not be read",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

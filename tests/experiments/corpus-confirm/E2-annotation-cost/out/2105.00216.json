@@ -1,0 +1,267 @@
+{
+ "paper": "2105.00216",
+ "main": "COMSOC_notes_21.tex",
+ "files": [
+  {
+   "file": "COMSOC_notes_21.tex",
+   "chars_before": 2489,
+   "chars_after": 2503,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "one_two.tex",
+   "chars_before": 33269,
+   "chars_after": 33218,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "one_many.tex",
+   "chars_before": 59946,
+   "chars_after": 59835,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "truthful.tex",
+   "chars_before": 40388,
+   "chars_after": 40340,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "many_many.tex",
+   "chars_before": 21200,
+   "chars_after": 21173,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "topics.tex",
+   "chars_before": 6700,
+   "chars_after": 6700,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 6,
+ "chars_before": 163992,
+ "chars_after": 163769,
+ "delta_pct": -0.13598224303624568,
+ "unrepaired": {
+  "chars_after": 163769,
+  "chars_before": 163992,
+  "converted_files": 6,
+  "check_exit": 0,
+  "coverage": 0.032668,
+  "bibliography": {
+   "state": "complete",
+   "entries": 101
+  },
+  "errors": 0,
+  "advisories": 23,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.13598224303624568
+ },
+ "stats": {
+  "cite_cmds_live": 105,
+  "cite_keys_live": 135,
+  "cite_with_optarg_or_star": 10,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 81,
+  "labels_outside_grammar": 0,
+  "refs_live": 149,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 25,
+  "float_envs": 2,
+  "cite_cmds_annotated": 74,
+  "cite_keys_annotated": 101,
+  "ids_annotated": 81,
+  "refs_annotated": 147,
+  "inputs_root": 6,
+  "inputs_imported": 5,
+  "inputs_left": 1,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 23,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "one_two.tex",
+   "line": 260,
+   "token": "@cite(may52set)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[May's theorem \\cite{may52set}] \\label{th:may}"
+  },
+  {
+   "file": "one_two.tex",
+   "line": 279,
+   "token": "@cite(may52set)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[May's theorem with ties \\cite{may52set}] \\label{th:may2}"
+  },
+  {
+   "file": "one_many.tex",
+   "line": 24,
+   "token": "@cite(dasgupta04fairest)",
+   "wrapper": "?",
+   "context": "\\begin{example}[2002 US Presidential elections, stylized \\cite{dasgupta04fairest}] \\label{ex:gore}"
+  },
+  {
+   "file": "one_many.tex",
+   "line": 91,
+   "token": "@cite(Condorcet1785)",
+   "wrapper": "?",
+   "context": "\\begin{example}[Condorcet paradox \\cite{Condorcet1785}] \\label{ex:condorcet}"
+  },
+  {
+   "file": "one_many.tex",
+   "line": 137,
+   "token": "@cite(llull75artifitium,copeland75reasonable)",
+   "wrapper": "?",
+   "context": "\\begin{VR}[Copeland \\cite{llull75artifitium,copeland75reasonable}] \\label{vr:copeland}"
+  },
+  {
+   "file": "one_many.tex",
+   "line": 395,
+   "token": "@cite(arrow50difficulty,arrow63social)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[Arrow's theorem \\cite{arrow50difficulty,arrow63social}] \\label{th:arrow}"
+  },
+  {
+   "file": "one_many.tex",
+   "line": 530,
+   "token": "@ref(th:arrow)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorem \\ref{th:arrow}]"
+  },
+  {
+   "file": "one_many.tex",
+   "line": 636,
+   "token": "@cite(young95optimal)",
+   "wrapper": "?",
+   "context": "\\begin{example}[\\cite{young95optimal}]"
+  },
+  {
+   "file": "one_many.tex",
+   "line": 672,
+   "token": "@cite(conitzer05common)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[Borda as MLE \\cite{conitzer05common}] \\label{th:borda_MLE}"
+  },
+  {
+   "file": "truthful.tex",
+   "line": 34,
+   "token": "@cite(zwicker16rintroduction)",
+   "wrapper": "?",
+   "context": "\\begin{example}[\\cite{zwicker16rintroduction}]"
+  },
+  {
+   "file": "truthful.tex",
+   "line": 57,
+   "token": "@cite(conitzer16barriers)",
+   "wrapper": "?",
+   "context": "\\begin{example}[\\cite{conitzer16barriers}] \\label{ex:SP_resolute}"
+  },
+  {
+   "file": "truthful.tex",
+   "line": 174,
+   "token": "@cite(gibbard73manipulation,satterthwaite75strategy)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[Gibbard-Satterthwaite theorem \\cite{gibbard73manipulation,satterthwaite75strategy}] \\label{th:gib_satt}"
+  },
+  {
+   "file": "truthful.tex",
+   "line": 249,
+   "token": "@ref(th:gib_satt)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorem \\ref{th:gib_satt}]"
+  },
+  {
+   "file": "truthful.tex",
+   "line": 264,
+   "token": "@cite(zwicker16rintroduction)",
+   "wrapper": "?",
+   "context": "\\begin{example}[after \\cite{zwicker16rintroduction}] \\label{ex:hikers}"
+  },
+  {
+   "file": "truthful.tex",
+   "line": 307,
+   "token": "@cite(black48rationale)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[Single-peakedness \\cite{black48rationale}]"
+  },
+  {
+   "file": "truthful.tex",
+   "line": 337,
+   "token": "@cite(black48rationale)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[Black's theorem \\cite{black48rationale}]"
+  },
+  {
+   "file": "truthful.tex",
+   "line": 419,
+   "token": "@cite(conitzer11dominating)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[Dominating manipulations \\cite{conitzer11dominating}] \\label{def:domman}"
+  },
+  {
+   "file": "many_many.tex",
+   "line": 86,
+   "token": "@cite(chamberlin83representative)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[Chamberlin-Courant \\cite{chamberlin83representative}]"
+  },
+  {
+   "file": "many_many.tex",
+   "line": 165,
+   "token": "@cite(faliszewski17multiwinner)",
+   "wrapper": "?",
+   "context": "\\begin{example}[\\cite{faliszewski17multiwinner}]"
+  },
+  {
+   "file": "many_many.tex",
+   "line": 205,
+   "token": "@cite(gehrlein85condorcet)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[Condorcet committees \\cite{gehrlein85condorcet}]"
+  },
+  {
+   "file": "many_many.tex",
+   "line": 210,
+   "token": "@cite(barbera08how)",
+   "wrapper": "?",
+   "context": "\\begin{example}[\\cite{barbera08how}] \\label{ex:imp}"
+  },
+  {
+   "file": "many_many.tex",
+   "line": 251,
+   "token": "@cite(barbera08how)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[\\cite{barbera08how}]"
+  },
+  {
+   "file": "many_many.tex",
+   "line": 260,
+   "token": "@cite(elkind17properties)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[\\cite{elkind17properties}]"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.032668,
+ "bibliography": {
+  "state": "complete",
+  "entries": 101
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

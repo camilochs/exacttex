@@ -1,0 +1,36 @@
+{
+ "paper": "1811.07138",
+ "main": "sigma19-032.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "sigma19-032.tex",
+   "converted": true,
+   "citations": 27,
+   "citation_keys": 31,
+   "ids": 14,
+   "refs": 38,
+   "imports": 0,
+   "left": 27,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 3,
+  "a star or an optional argument keeps the citation as written": 15,
+  "the identifier is outside the grammar's ident": 9
+ },
+ "check_exit": 0,
+ "coverage": 0.018179,
+ "bibliography": {
+  "state": "complete",
+  "entries": 13
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "sigma19-032.tex": "identical"
+ }
+}

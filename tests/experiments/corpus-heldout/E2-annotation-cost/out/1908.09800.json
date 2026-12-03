@@ -1,0 +1,223 @@
+{
+ "paper": "1908.09800",
+ "main": "aaai20.tex",
+ "files": [
+  {
+   "file": "aaai20.tex",
+   "chars_before": 57213,
+   "chars_after": 57165,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 57213,
+ "chars_after": 57165,
+ "delta_pct": -0.08389701641235384,
+ "unrepaired": {
+  "chars_after": 57159,
+  "chars_before": 57213,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.0338,
+  "bibliography": {
+   "state": "complete",
+   "entries": 100
+  },
+  "errors": 0,
+  "advisories": 19,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.09438414346389806
+ },
+ "stats": {
+  "cite_cmds_live": 39,
+  "cite_keys_live": 51,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 18,
+  "labels_outside_grammar": 0,
+  "refs_live": 43,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 9,
+  "cite_cmds_annotated": 31,
+  "cite_keys_annotated": 41,
+  "ids_annotated": 16,
+  "refs_annotated": 36,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 17,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "aaai20.tex",
+   "line": 144,
+   "token": "@cite(DBLP:conf/ijcai/FenceZK18,DBLP:conf/acl/BranavanKLB12)",
+   "wrapper": "ignore",
+   "context": "\\ignore{For example, the text ``before you go into the bus station, you should buy a ticket. Meanwhile please remember to bring the luggage with you'' addresses"
+  },
+  {
+   "file": "aaai20.tex",
+   "line": 147,
+   "token": "@cite(DBLP:conf/aaai/AghighiB17)",
+   "wrapper": "?",
+   "context": "Moreover, more than one action may be executed at the same time, i.e., parallel actions are pervasive \\cite{DBLP:conf/aaai/AghighiB17}. }"
+  },
+  {
+   "file": "aaai20.tex",
+   "line": 157,
+   "token": "@cite(DBLP:conf/acl/BranavanKLB12)",
+   "wrapper": "?",
+   "context": "Note that we consider learning action models from structured plan traces (which are composed of action sequences with states in between) instead of unstructured"
+  },
+  {
+   "file": "aaai20.tex",
+   "line": 196,
+   "token": "@cite(DBLP:conf/aaai/AsaiF18)",
+   "wrapper": "?",
+   "context": "Latplan \\cite{DBLP:conf/aaai/AsaiF18} connected a subsymbolic neural network (NN) system and a symbolic Classical Planning system to solve various visually pres"
+  },
+  {
+   "file": "aaai20.tex",
+   "line": 196,
+   "token": "@cite(DBLP:conf/aips/Helmert04)",
+   "wrapper": "?",
+   "context": "Latplan \\cite{DBLP:conf/aaai/AsaiF18} connected a subsymbolic neural network (NN) system and a symbolic Classical Planning system to solve various visually pres"
+  },
+  {
+   "file": "aaai20.tex",
+   "line": 197,
+   "token": "@cite(NIPS2018_8090)",
+   "wrapper": "?",
+   "context": "Another  recent  approach replacing SAE/AMA2with InfoGAN \\cite{NIPS2018_8090} has no explicit mechanism for improving  the  stability  of  the  binary represent"
+  },
+  {
+   "file": "aaai20.tex",
+   "line": 199,
+   "token": "@cite(DBLP:journals/jair/KonidarisKL18)",
+   "wrapper": "?",
+   "context": "\\cite{DBLP:journals/jair/KonidarisKL18} generates a symbolic state space from the low-level sensor inputs but requires the high-level action symbols. Our approa"
+  },
+  {
+   "file": "aaai20.tex",
+   "line": 199,
+   "token": "@cite(DBLP:conf/icra/BarbuNS10,DBLP:conf/aaai/Kaiser12)",
+   "wrapper": "?",
+   "context": "\\cite{DBLP:journals/jair/KonidarisKL18} generates a symbolic state space from the low-level sensor inputs but requires the high-level action symbols. Our approa"
+  },
+  {
+   "file": "aaai20.tex",
+   "line": 290,
+   "token": "@id(tab:ipop)",
+   "wrapper": "?",
+   "context": "\\label{tab:ipop}"
+  },
+  {
+   "file": "aaai20.tex",
+   "line": 297,
+   "token": "@ref(example:input)",
+   "wrapper": "?",
+   "context": "An example input of our planning problem in \\emph{blocks}\\footnote{http://www.cs.toronto.edu/aips2000/} is shown in Figure \\ref{example:input}, which is compose"
+  },
+  {
+   "file": "aaai20.tex",
+   "line": 297,
+   "token": "@ref(example:input)",
+   "wrapper": "?",
+   "context": "An example input of our planning problem in \\emph{blocks}\\footnote{http://www.cs.toronto.edu/aips2000/} is shown in Figure \\ref{example:input}, which is compose"
+  },
+  {
+   "file": "aaai20.tex",
+   "line": 297,
+   "token": "@ref(example:input)",
+   "wrapper": "?",
+   "context": "An example input of our planning problem in \\emph{blocks}\\footnote{http://www.cs.toronto.edu/aips2000/} is shown in Figure \\ref{example:input}, which is compose"
+  },
+  {
+   "file": "aaai20.tex",
+   "line": 297,
+   "token": "@ref(example:input)",
+   "wrapper": "?",
+   "context": "An example input of our planning problem in \\emph{blocks}\\footnote{http://www.cs.toronto.edu/aips2000/} is shown in Figure \\ref{example:input}, which is compose"
+  },
+  {
+   "file": "aaai20.tex",
+   "line": 297,
+   "token": "@ref(example:input)",
+   "wrapper": "?",
+   "context": "An example input of our planning problem in \\emph{blocks}\\footnote{http://www.cs.toronto.edu/aips2000/} is shown in Figure \\ref{example:input}, which is compose"
+  },
+  {
+   "file": "aaai20.tex",
+   "line": 297,
+   "token": "@ref(example:input)",
+   "wrapper": "?",
+   "context": "An example input of our planning problem in \\emph{blocks}\\footnote{http://www.cs.toronto.edu/aips2000/} is shown in Figure \\ref{example:input}, which is compose"
+  },
+  {
+   "file": "aaai20.tex",
+   "line": 297,
+   "token": "@ref(example:input)",
+   "wrapper": "?",
+   "context": "An example input of our planning problem in \\emph{blocks}\\footnote{http://www.cs.toronto.edu/aips2000/} is shown in Figure \\ref{example:input}, which is compose"
+  },
+  {
+   "file": "aaai20.tex",
+   "line": 303,
+   "token": "@id(example:input)",
+   "wrapper": "?",
+   "context": "\\label{example:input}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.033797,
+ "bibliography": {
+  "state": "complete",
+  "entries": 100
+ },
+ "diagnostics": [
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "journal/jair/li07",
+   "span": {
+    "file": "aaai20.xtex",
+    "offset": 37766,
+    "length": 17,
+    "line": 580,
+    "column": 14
+   },
+   "message": "citation key `journal/jair/li07` is in no `.bib` this document declares, and `aaai20.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "journal/jair/li07",
+   "span": {
+    "file": "aaai20.xtex",
+    "offset": 37900,
+    "length": 17,
+    "line": 582,
+    "column": 7
+   },
+   "message": "citation key `journal/jair/li07` is in no `.bib` this document declares, and `aaai20.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

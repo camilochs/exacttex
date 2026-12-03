@@ -1,0 +1,37 @@
+{
+ "paper": "1505.06236",
+ "main": "Pancreas_Segmentation_arXiv2016.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "Pancreas_Segmentation_arXiv2016.tex",
+   "converted": true,
+   "citations": 123,
+   "citation_keys": 226,
+   "ids": 22,
+   "refs": 54,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 1,
+ "coverage": 0.045556,
+ "bibliography": {
+  "state": "complete",
+  "entries": 56
+ },
+ "errors": [
+  {
+   "code": "XT1020",
+   "name": "F1Eval",
+   "file": "Pancreas_Segmentation_arXiv2016.xtex",
+   "line": 394,
+   "message": "prose says `Fig.` but `F1Eval` is a table"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

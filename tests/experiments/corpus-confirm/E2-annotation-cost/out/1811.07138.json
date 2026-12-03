@@ -1,0 +1,85 @@
+{
+ "paper": "1811.07138",
+ "main": "sigma19-032.tex",
+ "files": [
+  {
+   "file": "sigma19-032.tex",
+   "chars_before": 49219,
+   "chars_after": 49177,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 49219,
+ "chars_after": 49177,
+ "delta_pct": -0.08533289989638147,
+ "unrepaired": {
+  "chars_after": 49177,
+  "chars_before": 49219,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.018179,
+  "bibliography": {
+   "state": "complete",
+   "entries": 13
+  },
+  "errors": 0,
+  "advisories": 2,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.08533289989638147
+ },
+ "stats": {
+  "cite_cmds_live": 57,
+  "cite_keys_live": 65,
+  "cite_with_optarg_or_star": 25,
+  "cite_keys_outside_grammar": 3,
+  "other_cite_cmds": 0,
+  "labels_live": 18,
+  "labels_outside_grammar": 4,
+  "refs_live": 43,
+  "refs_outside_grammar": 5,
+  "other_ref_cmds": 3,
+  "float_envs": 0,
+  "cite_cmds_annotated": 27,
+  "cite_keys_annotated": 31,
+  "ids_annotated": 14,
+  "refs_annotated": 38,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 2,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "sigma19-032.tex",
+   "line": 127,
+   "token": "@cite(BEL-18)",
+   "wrapper": "?",
+   "context": "\\begin{Theorem}[{\\cite[Theorem~6.3]{BEL-99-R}, \\cite[Theorem~7.7]{B2}, \\cite{BEL-18}, \\cite[Theorem 3]{N-10}}] \\label{rationallim} The sigma func\\-tion~$\\sigma("
+  },
+  {
+   "file": "sigma19-032.tex",
+   "line": 134,
+   "token": "@cite(BEL-18)",
+   "wrapper": "?",
+   "context": "\\begin{Example}[{\\cite[Example 4.5]{BEL-99-R}, \\cite{BEL-18}, \\cite[p.~192]{N-10}}]"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.018179,
+ "bibliography": {
+  "state": "complete",
+  "entries": 13
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,169 @@
+{
+ "coverage": 0.019971,
+ "bibliography": {
+  "state": "complete",
+  "entries": 29
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "discussion.xtex",
+    "offset": 1918,
+    "length": 24,
+    "line": 15,
+    "column": 174
+   },
+   "message": "`@id(fig:un_optimization)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "discussion.xtex",
+    "offset": 2126,
+    "length": 21,
+    "line": 18,
+    "column": 166
+   },
+   "message": "`@id(fig:optimization)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "discussion.xtex",
+    "offset": 2495,
+    "length": 23,
+    "line": 21,
+    "column": 330
+   },
+   "message": "`@id(fig:discretization)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "discussion.xtex",
+    "offset": 9767,
+    "length": 43,
+    "line": 84,
+    "column": 242
+   },
+   "message": "`@id(fig:mit_DI2_single_with_nobordervalues)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "discussion.xtex",
+    "offset": 10138,
+    "length": 46,
+    "line": 88,
+    "column": 291
+   },
+   "message": "`@id(fig:mit_DI2_single_without_nobordervalues)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "discussion.xtex",
+    "offset": 10682,
+    "length": 41,
+    "line": 91,
+    "column": 472
+   },
+   "message": "`@id(fig:mit_DI2_single_with_bordervalues)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "discussion.xtex",
+    "offset": 11076,
+    "length": 42,
+    "line": 100,
+    "column": 121
+   },
+   "message": "`@id(fig:mit_DI2_whole_with_nobordervalues)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "discussion.xtex",
+    "offset": 11261,
+    "length": 45,
+    "line": 103,
+    "column": 121
+   },
+   "message": "`@id(fig:mit_DI2_whole_without_nobordervalues)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "discussion.xtex",
+    "offset": 17365,
+    "length": 15,
+    "line": 160,
+    "column": 157
+   },
+   "message": "`@id(fig:flebic)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "discussion.xtex",
+    "offset": 17566,
+    "length": 19,
+    "line": 163,
+    "column": 160
+   },
+   "message": "`@id(fig:flebic_NUC)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "paper": "2111.05296",
+ "main": "bc_arxiv2.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "bc_arxiv2.tex",
+   "converted": true,
+   "citations": 22,
+   "citation_keys": 29,
+   "ids": 20,
+   "refs": 22,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 1,
+  "no .tex file exists at that path beside the root": 1
+ },
+ "check_exit": 0,
+ "coverage": 0.022157,
+ "bibliography": {
+  "state": "complete",
+  "entries": 29
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "bc_arxiv2.tex": "identical"
+ }
+}

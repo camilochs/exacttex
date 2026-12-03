@@ -1,0 +1,231 @@
+{
+ "paper": "2307.02180",
+ "main": "rec_speedup_2024.tex",
+ "files": [
+  {
+   "file": "rec_speedup_2024.tex",
+   "chars_before": 138104,
+   "chars_after": 137993,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 138104,
+ "chars_after": 137993,
+ "delta_pct": -0.08037421073973237,
+ "unrepaired": {
+  "chars_after": 137969,
+  "chars_before": 138104,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.017583,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "`recunfold.bib` could not be read"
+  },
+  "errors": 8,
+  "advisories": 11,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.09775241846724207
+ },
+ "stats": {
+  "cite_cmds_live": 47,
+  "cite_keys_live": 56,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 45,
+  "labels_outside_grammar": 0,
+  "refs_live": 53,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 8,
+  "cite_cmds_annotated": 45,
+  "cite_keys_annotated": 54,
+  "ids_annotated": 37,
+  "refs_annotated": 45,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 8,
+  "leaks_reverted": 10,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "rec_speedup_2024.tex",
+   "line": 345,
+   "token": "@cite(raiser_betz_fru_equivalence_revisited_chr09)",
+   "wrapper": "?",
+   "context": "\\cite{raiser_betz_fru_equivalence_revisited_chr09}]\\label{def:stateeq}"
+  },
+  {
+   "file": "rec_speedup_2024.tex",
+   "line": 461,
+   "token": "@cite(gabbrielli2015unfolding)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[Unfolding (based on Def. 8 \\cite{gabbrielli2015unfolding})]\\label{def:unf}"
+  },
+  {
+   "file": "rec_speedup_2024.tex",
+   "line": 1451,
+   "token": "@id(comporig)",
+   "wrapper": "?",
+   "context": "\\label{comporig}"
+  },
+  {
+   "file": "rec_speedup_2024.tex",
+   "line": 1468,
+   "token": "@id(comprrru)",
+   "wrapper": "?",
+   "context": "\\label{comprrru}"
+  },
+  {
+   "file": "rec_speedup_2024.tex",
+   "line": 1537,
+   "token": "@id(speedup)",
+   "wrapper": "?",
+   "context": "\\label{speedup}"
+  },
+  {
+   "file": "rec_speedup_2024.tex",
+   "line": 1597,
+   "token": "@id(speedupnew)",
+   "wrapper": "?",
+   "context": "\\label{speedupnew}"
+  },
+  {
+   "file": "rec_speedup_2024.tex",
+   "line": 1782,
+   "token": "@id(benchsum)",
+   "wrapper": "?",
+   "context": "\\label{benchsum}"
+  },
+  {
+   "file": "rec_speedup_2024.tex",
+   "line": 2062,
+   "token": "@id(benchrev)",
+   "wrapper": "?",
+   "context": "\\label{benchrev}"
+  },
+  {
+   "file": "rec_speedup_2024.tex",
+   "line": 2334,
+   "token": "@id(benchsort)",
+   "wrapper": "?",
+   "context": "\\label{benchsort}"
+  },
+  {
+   "file": "rec_speedup_2024.tex",
+   "line": 2514,
+   "token": "@id(speedupexamples)",
+   "wrapper": "?",
+   "context": "\\label{speedupexamples}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "comporig",
+   "file": "rec_speedup_2024.xtex",
+   "line": 1472,
+   "message": "identifier `comporig` is not declared \u2014 did you mean `comorig`?",
+   "classification": "compiler-unreachable: \\label{comporig} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "comprrru",
+   "file": "rec_speedup_2024.xtex",
+   "line": 1472,
+   "message": "identifier `comprrru` is not declared \u2014 did you mean `comrrru`?",
+   "classification": "compiler-unreachable: \\label{comprrru} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "speedup",
+   "file": "rec_speedup_2024.xtex",
+   "line": 1516,
+   "message": "identifier `speedup` is not declared",
+   "classification": "compiler-unreachable: \\label{speedup} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "speedupnew",
+   "file": "rec_speedup_2024.xtex",
+   "line": 1601,
+   "message": "identifier `speedupnew` is not declared",
+   "classification": "compiler-unreachable: \\label{speedupnew} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "benchsum",
+   "file": "rec_speedup_2024.xtex",
+   "line": 1728,
+   "message": "identifier `benchsum` is not declared",
+   "classification": "compiler-unreachable: \\label{benchsum} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "benchrev",
+   "file": "rec_speedup_2024.xtex",
+   "line": 2007,
+   "message": "identifier `benchrev` is not declared",
+   "classification": "compiler-unreachable: \\label{benchrev} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "benchsort",
+   "file": "rec_speedup_2024.xtex",
+   "line": 2257,
+   "message": "identifier `benchsort` is not declared",
+   "classification": "compiler-unreachable: \\label{benchsort} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "speedupexamples",
+   "file": "rec_speedup_2024.xtex",
+   "line": 2495,
+   "message": "identifier `speedupexamples` is not declared",
+   "classification": "compiler-unreachable: \\label{speedupexamples} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.016703,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`recunfold.bib` could not be read"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "rec_speedup_2024.xtex",
+    "offset": 7108,
+    "length": 9,
+    "line": 214,
+    "column": 43
+   },
+   "message": "citation checking unavailable: `recunfold.bib` could not be read",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

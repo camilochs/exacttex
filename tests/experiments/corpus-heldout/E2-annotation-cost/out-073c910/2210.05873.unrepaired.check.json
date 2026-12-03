@@ -1,0 +1,25 @@
+{
+ "coverage": 0.028162,
+ "bibliography": {
+  "state": "complete",
+  "entries": 47
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "remark:z",
+   "span": {
+    "file": "arxiv.xtex",
+    "offset": 19972,
+    "length": 8,
+    "line": 366,
+    "column": 129
+   },
+   "message": "identifier `remark:z` is not declared",
+   "related": []
+  }
+ ]
+}

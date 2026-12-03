@@ -1,0 +1,119 @@
+{
+ "paper": "2404.14332",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 56,
+   "citation_keys": 61,
+   "ids": 51,
+   "refs": 36,
+   "imports": 6,
+   "left": 11,
+   "reason": ""
+  },
+  {
+   "file": "tables/jet_lepton_kinematics.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tables/top_observables.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tables/error_breakdown_main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tables/error_breakdown_top_obs.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tables/error_breakdown_top.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tables/error_breakdown_jetlep.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 11
+ },
+ "check_exit": 1,
+ "coverage": 0.027008,
+ "bibliography": {
+  "state": "complete",
+  "entries": 118
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "fig:corner_pred_had",
+   "file": "main.xtex",
+   "line": 1284,
+   "message": "identifier `fig:corner_pred_had` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:corner_pred_had",
+   "file": "main.xtex",
+   "line": 1293,
+   "message": "identifier `fig:corner_pred_had` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:corner_pred_had",
+   "file": "main.xtex",
+   "line": 1300,
+   "message": "identifier `fig:corner_pred_had` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

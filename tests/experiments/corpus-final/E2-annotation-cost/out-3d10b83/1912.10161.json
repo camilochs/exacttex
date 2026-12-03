@@ -1,0 +1,112 @@
+{
+ "paper": "1912.10161",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 3289,
+   "chars_after": 3313,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "1intro.tex",
+   "chars_before": 2820,
+   "chars_after": 2820,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "2relatedwork.tex",
+   "chars_before": 6412,
+   "chars_after": 6412,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "3implicitknowledge.tex",
+   "chars_before": 9574,
+   "chars_after": 9568,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "4clausetypes+cn.tex",
+   "chars_before": 11909,
+   "chars_after": 11897,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "5correlations.tex",
+   "chars_before": 22366,
+   "chars_after": 22336,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "6conclusion+outlook.tex",
+   "chars_before": 5214,
+   "chars_after": 5214,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 7,
+ "chars_before": 61584,
+ "chars_after": 61560,
+ "delta_pct": -0.03897116134060795,
+ "unrepaired": {
+  "chars_after": 61560,
+  "chars_before": 61584,
+  "converted_files": 7,
+  "check_exit": 0,
+  "coverage": 0.02514,
+  "bibliography": {
+   "state": "complete",
+   "entries": 28
+  },
+  "errors": 0,
+  "advisories": 0,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.03897116134060795
+ },
+ "stats": {
+  "cite_cmds_live": 21,
+  "cite_keys_live": 26,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 1,
+  "other_cite_cmds": 0,
+  "labels_live": 16,
+  "labels_outside_grammar": 0,
+  "refs_live": 26,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 15,
+  "cite_cmds_annotated": 20,
+  "cite_keys_annotated": 23,
+  "ids_annotated": 16,
+  "refs_annotated": 26,
+  "inputs_root": 6,
+  "inputs_imported": 6,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.02514,
+ "bibliography": {
+  "state": "complete",
+  "entries": 28
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

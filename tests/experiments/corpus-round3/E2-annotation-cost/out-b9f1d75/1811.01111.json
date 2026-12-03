@@ -1,0 +1,134 @@
+{
+ "paper": "1811.01111",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 78472,
+   "chars_after": 78280,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 78472,
+ "chars_after": 78280,
+ "delta_pct": -0.2446732592517076,
+ "unrepaired": {
+  "chars_after": 78280,
+  "chars_before": 78472,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.029552,
+  "bibliography": {
+   "state": "complete",
+   "entries": 38
+  },
+  "errors": 0,
+  "advisories": 9,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.2446732592517076
+ },
+ "stats": {
+  "cite_cmds_live": 58,
+  "cite_keys_live": 66,
+  "cite_with_optarg_or_star": 3,
+  "cite_keys_outside_grammar": 3,
+  "other_cite_cmds": 0,
+  "labels_live": 64,
+  "labels_outside_grammar": 0,
+  "refs_live": 87,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 27,
+  "float_envs": 0,
+  "cite_cmds_annotated": 43,
+  "cite_keys_annotated": 44,
+  "ids_annotated": 64,
+  "refs_annotated": 87,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 9,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 80,
+   "token": "@cite(KZ)",
+   "wrapper": "?",
+   "context": "\\begin{thm}[\\cite{KZ}]\\label{thmkz} Let $n>2k>0$ and $\\ff\\subset {[n]\\choose k}$ be an intersecting family. Then, if $\\gamma(\\ff)\\ge {n-u-1\\choose n-k-1}$ for s"
+  },
+  {
+   "file": "main.tex",
+   "line": 85,
+   "token": "@cite(Day3)",
+   "wrapper": "?",
+   "context": "\\begin{thm}[\\cite{Day3}]\\label{thmekrcross} Let $a,b$ be positive integers and $n\\ge a+b$. Suppose that $\\aaa\\subset {[n]\\choose a}$ and $\\bb\\subset {[n]\\choose"
+  },
+  {
+   "file": "main.tex",
+   "line": 138,
+   "token": "@cite(KLo)",
+   "wrapper": "?",
+   "context": "\\begin{thm}[\\cite{KLo}]\\label{thmklo} If $\\delta_0\\in(0,1)$ and $\\aaa\\subset {[n]\\choose k}$ with $|\\aaa| = {x\\choose k}$ and $\\partial A\\le (1+\\frac cx){x\\choo"
+  },
+  {
+   "file": "main.tex",
+   "line": 174,
+   "token": "@cite(EKR,Fra3)",
+   "wrapper": "?",
+   "context": "\\begin{prop}[\\cite{EKR,Fra3}]\\begin{itemize}\\item[(i)] If $\\ff$ is $r$-wise $t$-intersecting then so is $S_{ij}(\\ff)$;"
+  },
+  {
+   "file": "main.tex",
+   "line": 208,
+   "token": "@cite(Fra3)",
+   "wrapper": "?",
+   "context": "\\begin{lem}[\\cite{Fra3}]\\label{lem25} Suppose that $\\ff\\subset 2^{[n]}$ is $r$-wise $t$-intersecting and shifted. Then $\\ff(\\bar 1)$ is $r$-wise $(t+r-1)$-inter"
+  },
+  {
+   "file": "main.tex",
+   "line": 286,
+   "token": "@cite(Kr,Ka)",
+   "wrapper": "?",
+   "context": "\\begin{thm}[\\cite{Kr,Ka}]\\label{thmkk2}"
+  },
+  {
+   "file": "main.tex",
+   "line": 385,
+   "token": "@cite(FLST)",
+   "wrapper": "?",
+   "context": "\\begin{thm}[\\cite{FLST}]\\label{thmflst} For every $k\\ge t\\ge 14$ and $n\\ge (t+1)k$ we have the following. If  $\\aaa,\\bb\\subset {[n]\\choose k}$ are cross $t$-int"
+  },
+  {
+   "file": "main.tex",
+   "line": 624,
+   "token": "@cite(Day2)",
+   "wrapper": "?",
+   "context": "\\begin{gypo}[\\cite{Day2}]\\label{conjday}"
+  },
+  {
+   "file": "main.tex",
+   "line": 641,
+   "token": "@cite(Kat)",
+   "wrapper": "?",
+   "context": "\\begin{thm}[\\cite{Kat}]\\label{thmkat} If $\\ff\\subset 2^{[n]}$ is $t$-intersecting then"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.029552,
+ "bibliography": {
+  "state": "complete",
+  "entries": 38
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

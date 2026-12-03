@@ -1,0 +1,604 @@
+{
+ "paper": "2208.02905",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 2488,
+   "chars_after": 2592,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 13
+  },
+  {
+   "file": "preamble.tex",
+   "chars_before": 4365,
+   "chars_after": 4365,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "src/algorithms.tex",
+   "chars_before": 13368,
+   "chars_after": 13368,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "abstract.tex",
+   "chars_before": 1569,
+   "chars_after": 1569,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "src/introduction.tex",
+   "chars_before": 15991,
+   "chars_after": 15985,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "src/legal.tex",
+   "chars_before": 16527,
+   "chars_after": 16524,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "src/definition.tex",
+   "chars_before": 13043,
+   "chars_after": 13019,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "src/entailment.tex",
+   "chars_before": 9728,
+   "chars_after": 9716,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "src/crypto-primitives.tex",
+   "chars_before": 18277,
+   "chars_after": 18250,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "src/app-compare.tex",
+   "chars_before": 4764,
+   "chars_after": 4758,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "src/discussion.tex",
+   "chars_before": 4258,
+   "chars_after": 4258,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "src/acks.tex",
+   "chars_before": 594,
+   "chars_after": 594,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "chars_before": 13765,
+   "chars_after": 13762,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "src/proofs-appendix.tex",
+   "chars_before": 4440,
+   "chars_after": 4440,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 14,
+ "chars_before": 123177,
+ "chars_after": 123200,
+ "delta_pct": 0.018672317072180682,
+ "unrepaired": {
+  "chars_after": 123125,
+  "chars_before": 123177,
+  "converted_files": 14,
+  "check_exit": 0,
+  "coverage": 0.034174,
+  "bibliography": {
+   "state": "complete",
+   "entries": 52
+  },
+  "errors": 0,
+  "advisories": 7,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.042215673380582415
+ },
+ "stats": {
+  "cite_cmds_live": 80,
+  "cite_keys_live": 124,
+  "cite_with_optarg_or_star": 4,
+  "cite_keys_outside_grammar": 3,
+  "other_cite_cmds": 0,
+  "labels_live": 52,
+  "labels_outside_grammar": 0,
+  "refs_live": 89,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 8,
+  "cite_cmds_annotated": 70,
+  "cite_keys_annotated": 109,
+  "ids_annotated": 27,
+  "refs_annotated": 54,
+  "inputs_root": 13,
+  "inputs_imported": 13,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 63,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "src/algorithms.tex",
+   "line": 181,
+   "token": "@ref(algs:enter-a-password)",
+   "wrapper": "tcp",
+   "context": "\\tcp{Has the following variables and methods in addition to those provided by $D_\\enterPwd$ in Fig.~\\ref{algs:enter-a-password}}"
+  },
+  {
+   "file": "src/entailment.tex",
+   "line": 85,
+   "token": "@id(algs:hybrid)",
+   "wrapper": "?",
+   "context": "\\triplealgorithm{\\hybridD \\hybridT}{\\hybridE}{\\hybridDprime}{\\label{algs:hybrid}Algorithms for the example in Section~\\ref{sec:entailment:partial-spec} to show "
+  },
+  {
+   "file": "src/entailment.tex",
+   "line": 85,
+   "token": "@ref(sec:entailment:partial-spec)",
+   "wrapper": "?",
+   "context": "\\triplealgorithm{\\hybridD \\hybridT}{\\hybridE}{\\hybridDprime}{\\label{algs:hybrid}Algorithms for the example in Section~\\ref{sec:entailment:partial-spec} to show "
+  },
+  {
+   "file": "src/entailment.tex",
+   "line": 90,
+   "token": "@ref(ex:commitment)",
+   "wrapper": "?",
+   "context": "In Appendix \\ref{ex:commitment} we will investigate actions that result in a distribution, such as compelled encryption or commitments."
+  },
+  {
+   "file": "src/entailment.tex",
+   "line": 95,
+   "token": "@id(thm:random)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}\\label{thm:random}"
+  },
+  {
+   "file": "src/entailment.tex",
+   "line": 102,
+   "token": "@ref(thm:random)",
+   "wrapper": "?",
+   "context": "We defer the proof of Theorem \\ref{thm:random} to Appendix~\\ref{app:proof:random}."
+  },
+  {
+   "file": "src/entailment.tex",
+   "line": 102,
+   "token": "@ref(app:proof:random)",
+   "wrapper": "?",
+   "context": "We defer the proof of Theorem \\ref{thm:random} to Appendix~\\ref{app:proof:random}."
+  },
+  {
+   "file": "src/crypto-primitives.tex",
+   "line": 49,
+   "token": "@id(algs:enter-a-password)",
+   "wrapper": "?",
+   "context": "\\triplealgorithm{\\eptdE  \\eptdV }{\\eptdD}{\\eptdX {\\eptdT  \\eptdP}}{\\label{algs:enter-a-password}Example algorithms for compelled decryption by entering a passwo"
+  },
+  {
+   "file": "src/crypto-primitives.tex",
+   "line": 49,
+   "token": "@ref(sec:enter-password)",
+   "wrapper": "?",
+   "context": "\\triplealgorithm{\\eptdE  \\eptdV }{\\eptdD}{\\eptdX {\\eptdT  \\eptdP}}{\\label{algs:enter-a-password}Example algorithms for compelled decryption by entering a passwo"
+  },
+  {
+   "file": "src/crypto-primitives.tex",
+   "line": 49,
+   "token": "@ref(sec:enter-password:deny)",
+   "wrapper": "?",
+   "context": "\\triplealgorithm{\\eptdE  \\eptdV }{\\eptdD}{\\eptdX {\\eptdT  \\eptdP}}{\\label{algs:enter-a-password}Example algorithms for compelled decryption by entering a passwo"
+  },
+  {
+   "file": "src/crypto-primitives.tex",
+   "line": 161,
+   "token": "@id(fig:decommitment)",
+   "wrapper": "?",
+   "context": "\\triplealgorithm{\\decomevidence}{\\decomverifier \\decompost}{\\decomtarget \\decomexemplar}{ \\label{fig:decommitment}Evidence, Verifier, Target Action, and Exempla"
+  },
+  {
+   "file": "src/crypto-primitives.tex",
+   "line": 161,
+   "token": "@ref(ex:decommitment)",
+   "wrapper": "?",
+   "context": "\\triplealgorithm{\\decomevidence}{\\decomverifier \\decompost}{\\decomtarget \\decomexemplar}{ \\label{fig:decommitment}Evidence, Verifier, Target Action, and Exempla"
+  },
+  {
+   "file": "src/crypto-primitives.tex",
+   "line": 196,
+   "token": "@ref(ex:random)",
+   "wrapper": "?",
+   "context": "In Appendix~\\ref{ex:random}, we show that there is no way to entail a \\emph{commitment} of an unknown secret."
+  },
+  {
+   "file": "src/crypto-primitives.tex",
+   "line": 198,
+   "token": "@cite(fullversion)",
+   "wrapper": "?",
+   "context": "In the full version, we show that there is now way to entail a \\emph{commitment} of an unknown secret~\\cite{fullversion}."
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 8,
+   "token": "@id(ssec:mfa)",
+   "wrapper": "?",
+   "context": "\\label{ssec:mfa}"
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 11,
+   "token": "@ref(sec:entailment:decryption)",
+   "wrapper": "?",
+   "context": "In this section, we extend the example in Section~\\ref{sec:entailment:decryption} of decrypting a device by entering a password to require a code sent to a seco"
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 13,
+   "token": "@id(claim:mfa:demonstrable)",
+   "wrapper": "?",
+   "context": "\\begin{claim} \\label{claim:mfa:demonstrable}"
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 30,
+   "token": "@id(claim:mfa:entailment)",
+   "wrapper": "?",
+   "context": "\\begin{claim}\\label{claim:mfa:entailment}"
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 36,
+   "token": "@ref(sec:entailment:decryption)",
+   "wrapper": "?",
+   "context": "Much like the proof given in Section \\ref{sec:entailment:decryption}, we will show that both running $\\P_{\\mfa}$ on the transcript of $\\exec{\\V_{\\mfa}^{\\N}}{\\A^"
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 48,
+   "token": "@id(ssec:hash)",
+   "wrapper": "?",
+   "context": "\\label{ssec:hash}"
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 51,
+   "token": "@ref(algs:hash)",
+   "wrapper": "?",
+   "context": "This example is captured in Figure~\\ref{algs:hash}, where we envision $h$ to be a fixed hash function like SHA-256."
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 56,
+   "token": "@id(algs:hash)",
+   "wrapper": "?",
+   "context": "\\triplealgorithm{\\hashE}{\\hashV \\hashP}{\\hashX \\hashT}{\\label{algs:hash} Verify a produced file using a hash (see Section \\ref{ssec:hash})}"
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 56,
+   "token": "@ref(ssec:hash)",
+   "wrapper": "?",
+   "context": "\\triplealgorithm{\\hashE}{\\hashV \\hashP}{\\hashX \\hashT}{\\label{algs:hash} Verify a produced file using a hash (see Section \\ref{ssec:hash})}"
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 59,
+   "token": "@id(claim:hash)",
+   "wrapper": "?",
+   "context": "\\begin{claim}\\label{claim:hash}"
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 84,
+   "token": "@id(algs:mfa)",
+   "wrapper": "?",
+   "context": "\\triplealgorithm{\\mfaD \\mfaS}{\\mfaE \\mfaV}{\\mfaX \\mfaT \\mfaP}{\\label{algs:mfa} Multi-factor authentication (see Section \\ref{ssec:mfa})}"
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 84,
+   "token": "@ref(ssec:mfa)",
+   "wrapper": "?",
+   "context": "\\triplealgorithm{\\mfaD \\mfaS}{\\mfaE \\mfaV}{\\mfaX \\mfaT \\mfaP}{\\label{algs:mfa} Multi-factor authentication (see Section \\ref{ssec:mfa})}"
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 89,
+   "token": "@id(ex:random)",
+   "wrapper": "?",
+   "context": "\\label{ex:random}"
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 90,
+   "token": "@id(ex:commitment)",
+   "wrapper": "?",
+   "context": "\\label{ex:commitment}"
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 101,
+   "token": "@ref(tab:otp)",
+   "wrapper": "?",
+   "context": "Table \\ref{tab:otp} shows whether there is any way of entailing the target action $\\T = \\OTP(k', \\R.x)$ depending on which key $k'$ is used and on the evidence."
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 108,
+   "token": "@ref(thm:languagesofmind)",
+   "wrapper": "?",
+   "context": "$\\E_{\\secret}$ & NE (Thm. \\ref{thm:languagesofmind}) & NE (Thm. \\ref{thm:languagesofmind}) &  NE (Thm. \\ref{thm:random}) \\\\"
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 108,
+   "token": "@ref(thm:languagesofmind)",
+   "wrapper": "?",
+   "context": "$\\E_{\\secret}$ & NE (Thm. \\ref{thm:languagesofmind}) & NE (Thm. \\ref{thm:languagesofmind}) &  NE (Thm. \\ref{thm:random}) \\\\"
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 108,
+   "token": "@ref(thm:random)",
+   "wrapper": "?",
+   "context": "$\\E_{\\secret}$ & NE (Thm. \\ref{thm:languagesofmind}) & NE (Thm. \\ref{thm:languagesofmind}) &  NE (Thm. \\ref{thm:random}) \\\\"
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 109,
+   "token": "@ref(thm:languagesofmind)",
+   "wrapper": "?",
+   "context": "$\\E_{\\known}$ &  NE (Thm. \\ref{thm:languagesofmind})  & E (Rem. \\ref{rem:knownstring})  & NE (Thm. \\ref{thm:random})  \\\\"
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 109,
+   "token": "@ref(rem:knownstring)",
+   "wrapper": "?",
+   "context": "$\\E_{\\known}$ &  NE (Thm. \\ref{thm:languagesofmind})  & E (Rem. \\ref{rem:knownstring})  & NE (Thm. \\ref{thm:random})  \\\\"
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 109,
+   "token": "@ref(thm:random)",
+   "wrapper": "?",
+   "context": "$\\E_{\\known}$ &  NE (Thm. \\ref{thm:languagesofmind})  & E (Rem. \\ref{rem:knownstring})  & NE (Thm. \\ref{thm:random})  \\\\"
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 113,
+   "token": "@id(tab:otp)",
+   "wrapper": "?",
+   "context": "\\label{tab:otp}"
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 116,
+   "token": "@id(rem:knownstring)",
+   "wrapper": "?",
+   "context": "\\begin{remark}\\label{rem:knownstring}"
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 120,
+   "token": "@id(rem:randomkey)",
+   "wrapper": "?",
+   "context": "\\begin{remark}\\label{rem:randomkey}"
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 121,
+   "token": "@ref(thm:random)",
+   "wrapper": "?",
+   "context": "Note that if the one-time-pad was replaced with a randomized encryption scheme, by Theorem \\ref{thm:random} compelling the action of honestly encrypting $m$ und"
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 121,
+   "token": "@ref(thm:random)",
+   "wrapper": "?",
+   "context": "Note that if the one-time-pad was replaced with a randomized encryption scheme, by Theorem \\ref{thm:random} compelling the action of honestly encrypting $m$ und"
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 121,
+   "token": "@cite(USENIX:SchVar21)",
+   "wrapper": "?",
+   "context": "Note that if the one-time-pad was replaced with a randomized encryption scheme, by Theorem \\ref{thm:random} compelling the action of honestly encrypting $m$ und"
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 121,
+   "token": "@ref(ssec:usenix)",
+   "wrapper": "?",
+   "context": "Note that if the one-time-pad was replaced with a randomized encryption scheme, by Theorem \\ref{thm:random} compelling the action of honestly encrypting $m$ und"
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 128,
+   "token": "@ref(defn:commitment)",
+   "wrapper": "?",
+   "context": "string commitment scheme as defined in Defn.~\\ref{defn:commitment}."
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 132,
+   "token": "@id(claim:comm:perfhiding:fresh)",
+   "wrapper": "?",
+   "context": "\\label{claim:comm:perfhiding:fresh}"
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 137,
+   "token": "@ref(thm:random)",
+   "wrapper": "?",
+   "context": "Corollary of Theorem~\\ref{thm:random}."
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 143,
+   "token": "@id(claim:comm:perfhiding:fixed)",
+   "wrapper": "?",
+   "context": "\\label{claim:comm:perfhiding:fixed}"
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 148,
+   "token": "@ref(thm:languagesofmind)",
+   "wrapper": "?",
+   "context": "\\begin{proof}Corollary of Theorem~\\ref{thm:languagesofmind}."
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 155,
+   "token": "@cite(fullversion)",
+   "wrapper": "?",
+   "context": "Due to space constraints, we defer details to the full version \\cite{fullversion}."
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 160,
+   "token": "@ref(sec:entailment:decryption)",
+   "wrapper": "?",
+   "context": "We extend the example in Section~\\ref{sec:entailment:decryption} and Figure~\\ref{algs:enter-a-password} of decrypting a device by entering a password to require"
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 160,
+   "token": "@ref(algs:enter-a-password)",
+   "wrapper": "?",
+   "context": "We extend the example in Section~\\ref{sec:entailment:decryption} and Figure~\\ref{algs:enter-a-password} of decrypting a device by entering a password to require"
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 174,
+   "token": "@id(thm:random)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}\\label{thm:random}"
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 185,
+   "token": "@ref(defn:commitment)",
+   "wrapper": "?",
+   "context": "string commitment scheme as defined in Defn.~\\ref{defn:commitment}."
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 189,
+   "token": "@id(claim:comm:perfhiding:fresh)",
+   "wrapper": "?",
+   "context": "\\label{claim:comm:perfhiding:fresh}"
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 194,
+   "token": "@ref(thm:random)",
+   "wrapper": "?",
+   "context": "Corollary of Theorem~\\ref{thm:random}."
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 200,
+   "token": "@id(claim:comm:perfhiding:fixed)",
+   "wrapper": "?",
+   "context": "\\label{claim:comm:perfhiding:fixed}"
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "line": 205,
+   "token": "@ref(thm:languagesofmind)",
+   "wrapper": "?",
+   "context": "\\begin{proof}Corollary of Theorem~\\ref{thm:languagesofmind}."
+  },
+  {
+   "file": "src/proofs-appendix.tex",
+   "line": 4,
+   "token": "@id(app:proofs)",
+   "wrapper": "?",
+   "context": "\\label{app:proofs}"
+  },
+  {
+   "file": "src/proofs-appendix.tex",
+   "line": 6,
+   "token": "@ref(thm:languagesofmind)",
+   "wrapper": "subsection",
+   "context": "\\subsection{Proof of Theorem \\ref{thm:languagesofmind}}"
+  },
+  {
+   "file": "src/proofs-appendix.tex",
+   "line": 7,
+   "token": "@id(app:proof:languagesofmind)",
+   "wrapper": "?",
+   "context": "\\label{app:proof:languagesofmind}"
+  },
+  {
+   "file": "src/proofs-appendix.tex",
+   "line": 11,
+   "token": "@ref(thm:languagesofmind)",
+   "wrapper": "section",
+   "context": "\\section{Proof of Theorem \\ref{thm:languagesofmind}}"
+  },
+  {
+   "file": "src/proofs-appendix.tex",
+   "line": 12,
+   "token": "@id(app:proof:languagesofmind)",
+   "wrapper": "?",
+   "context": "\\label{app:proof:languagesofmind}"
+  },
+  {
+   "file": "src/proofs-appendix.tex",
+   "line": 41,
+   "token": "@ref(thm:random)",
+   "wrapper": "subsection",
+   "context": "\\subsection{Proof of Theorem \\ref{thm:random}}"
+  },
+  {
+   "file": "src/proofs-appendix.tex",
+   "line": 42,
+   "token": "@id(app:proof:random)",
+   "wrapper": "?",
+   "context": "\\label{app:proof:random}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.034154,
+ "bibliography": {
+  "state": "complete",
+  "entries": 52
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

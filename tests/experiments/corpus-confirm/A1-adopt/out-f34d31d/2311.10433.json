@@ -1,0 +1,36 @@
+{
+ "paper": "2311.10433",
+ "main": "apssamp.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "apssamp.tex",
+   "converted": true,
+   "citations": 32,
+   "citation_keys": 50,
+   "ids": 6,
+   "refs": 7,
+   "imports": 0,
+   "left": 74,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 3,
+  "the identifier is outside the grammar's ident": 71
+ },
+ "check_exit": 0,
+ "coverage": 0.014176,
+ "bibliography": {
+  "state": "complete",
+  "entries": 41
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "apssamp.tex": "identical"
+ }
+}

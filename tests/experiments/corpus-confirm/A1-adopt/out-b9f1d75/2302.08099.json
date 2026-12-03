@@ -1,0 +1,103 @@
+{
+ "paper": "2302.08099",
+ "main": "draft-active-learning.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "draft-active-learning.tex",
+   "converted": true,
+   "citations": 41,
+   "citation_keys": 44,
+   "ids": 4,
+   "refs": 13,
+   "imports": 0,
+   "left": 16,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a star or an optional argument keeps the citation as written": 7,
+  "a key is outside the grammar's bibkey, or the list carries spaces": 5,
+  "the identifier is outside the grammar's ident": 4
+ },
+ "check_exit": 1,
+ "coverage": 0.020736,
+ "bibliography": {
+  "state": "complete",
+  "entries": 70
+ },
+ "errors": [
+  {
+   "code": "XT1003",
+   "name": "fig:nonstop",
+   "file": "draft-active-learning.xtex",
+   "line": 340,
+   "message": "identifier `fig:nonstop` is not declared"
+  },
+  {
+   "code": "XT1003",
+   "name": "tab:stopping1",
+   "file": "draft-active-learning.xtex",
+   "line": 403,
+   "message": "identifier `tab:stopping1` is not declared"
+  },
+  {
+   "code": "XT1003",
+   "name": "tab:stopping2",
+   "file": "draft-active-learning.xtex",
+   "line": 403,
+   "message": "identifier `tab:stopping2` is not declared"
+  },
+  {
+   "code": "XT1003",
+   "name": "tab:stopping2",
+   "file": "draft-active-learning.xtex",
+   "line": 404,
+   "message": "identifier `tab:stopping2` is not declared"
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:jump",
+   "file": "draft-active-learning.xtex",
+   "line": 417,
+   "message": "identifier `fig:jump` is not declared"
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:phmrc1",
+   "file": "draft-active-learning.xtex",
+   "line": 441,
+   "message": "identifier `fig:phmrc1` is not declared"
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:phmrc2",
+   "file": "draft-active-learning.xtex",
+   "line": 455,
+   "message": "identifier `fig:phmrc2` is not declared"
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:phmrc2",
+   "file": "draft-active-learning.xtex",
+   "line": 455,
+   "message": "identifier `fig:phmrc2` is not declared"
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:phmrc-sup-1",
+   "file": "draft-active-learning.xtex",
+   "line": 637,
+   "message": "identifier `fig:phmrc-sup-1` is not declared"
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:phmrc-sup-5",
+   "file": "draft-active-learning.xtex",
+   "line": 637,
+   "message": "identifier `fig:phmrc-sup-5` is not declared"
+  }
+ ],
+ "advisories": {}
+}

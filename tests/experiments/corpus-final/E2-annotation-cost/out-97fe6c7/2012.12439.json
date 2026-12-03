@@ -1,0 +1,70 @@
+{
+ "paper": "2012.12439",
+ "main": "manuscript.tex",
+ "files": [
+  {
+   "file": "manuscript.tex",
+   "chars_before": 68588,
+   "chars_after": 68585,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 68588,
+ "chars_after": 68585,
+ "delta_pct": -0.004373942963783752,
+ "unrepaired": {
+  "chars_after": 68585,
+  "chars_before": 68588,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.013739,
+  "bibliography": {
+   "state": "complete",
+   "entries": 43
+  },
+  "errors": 0,
+  "advisories": 0,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.004373942963783752
+ },
+ "stats": {
+  "cite_cmds_live": 42,
+  "cite_keys_live": 49,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 10,
+  "labels_outside_grammar": 9,
+  "refs_live": 19,
+  "refs_outside_grammar": 18,
+  "other_ref_cmds": 0,
+  "float_envs": 10,
+  "cite_cmds_annotated": 42,
+  "cite_keys_annotated": 49,
+  "ids_annotated": 1,
+  "refs_annotated": 1,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.013739,
+ "bibliography": {
+  "state": "complete",
+  "entries": 43
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

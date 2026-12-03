@@ -1,0 +1,59 @@
+{
+ "paper": "2107.04637",
+ "main": "LiWei21.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "LiWei21.tex",
+   "converted": true,
+   "citations": 38,
+   "citation_keys": 63,
+   "ids": 61,
+   "refs": 76,
+   "imports": 0,
+   "left": 7,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a star or an optional argument keeps the citation as written": 7
+ },
+ "check_exit": 1,
+ "coverage": 0.030523,
+ "bibliography": {
+  "state": "complete",
+  "entries": 24
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "eq:P2mn",
+   "file": "LiWei21.xtex",
+   "line": 174,
+   "message": "identifier `eq:P2mn` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:D",
+   "file": "LiWei21.xtex",
+   "line": 667,
+   "message": "identifier `eq:D` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:kerI",
+   "file": "LiWei21.xtex",
+   "line": 746,
+   "message": "identifier `eq:kerI` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:w",
+   "file": "LiWei21.xtex",
+   "line": 296,
+   "message": "identifier `eq:w` is already declared by a `\\label{eq:w}` in the source"
+  }
+ ],
+ "advisories": {}
+}

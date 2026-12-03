@@ -1,0 +1,149 @@
+{
+ "paper": "2111.09395",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 9048,
+   "chars_after": 9096,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 6
+  },
+  {
+   "file": "sections/Section1-Introduction.tex",
+   "chars_before": 11784,
+   "chars_after": 11781,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/Section2-ExistingWorks.tex",
+   "chars_before": 10187,
+   "chars_after": 10184,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/Section3-Architecture.tex",
+   "chars_before": 5797,
+   "chars_after": 5797,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/Section3-ElegantRLAgent.tex",
+   "chars_before": 11948,
+   "chars_after": 11936,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/Section3-Environment.tex",
+   "chars_before": 8085,
+   "chars_after": 8082,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/Section6-DemoApplication.tex",
+   "chars_before": 36606,
+   "chars_after": 36588,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 7,
+ "chars_before": 93455,
+ "chars_after": 93464,
+ "delta_pct": 0.00963030335455567,
+ "unrepaired": {
+  "chars_after": 93458,
+  "chars_before": 93455,
+  "converted_files": 7,
+  "check_exit": 1,
+  "coverage": 0.031071,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "`sections/ref.bib` could not be read"
+  },
+  "errors": 1,
+  "advisories": 1,
+  "build_exit": 1,
+  "build_emitted": true,
+  "delta_pct": 0.003210101118185223
+ },
+ "stats": {
+  "cite_cmds_live": 92,
+  "cite_keys_live": 107,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 5,
+  "other_cite_cmds": 0,
+  "labels_live": 16,
+  "labels_outside_grammar": 1,
+  "refs_live": 24,
+  "refs_outside_grammar": 2,
+  "other_ref_cmds": 0,
+  "float_envs": 10,
+  "cite_cmds_annotated": 87,
+  "cite_keys_annotated": 92,
+  "ids_annotated": 13,
+  "refs_annotated": 22,
+  "inputs_root": 6,
+  "inputs_imported": 6,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 2,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [
+  {
+   "code": "XT1001",
+   "name": "sec:portfolio_allocation",
+   "file": "sections/Section6-DemoApplication.xtex",
+   "line": 430,
+   "message": "identifier `sec:portfolio_allocation` is already declared",
+   "classification": "real: \\label{sec:portfolio_allocation} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "sec:portfolio_allocation",
+   "file": "sections/Section6-DemoApplication.xtex",
+   "line": 407,
+   "message": "identifier `sec:portfolio_allocation` is already declared by a `\\label{sec:portfolio_allocation}` in the source",
+   "classification": "real: \\label{sec:portfolio_allocation} appears 2x in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.030471,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`sections/ref.bib` could not be read"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "sections/Section6-DemoApplication.xtex",
+    "offset": 422,
+    "length": 8,
+    "line": 11,
+    "column": 45
+   },
+   "message": "citation checking unavailable: `sections/ref.bib` could not be read",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

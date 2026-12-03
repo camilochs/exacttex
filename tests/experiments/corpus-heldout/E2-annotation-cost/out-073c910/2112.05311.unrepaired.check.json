@@ -1,0 +1,649 @@
+{
+ "coverage": 0.003875,
+ "bibliography": {
+  "state": "complete",
+  "entries": 35
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 13175,
+    "length": 12,
+    "line": 271,
+    "column": 22
+   },
+   "message": "`@cite(cr71a)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 16223,
+    "length": 11,
+    "line": 340,
+    "column": 17
+   },
+   "message": "`@cite(lu91)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 21568,
+    "length": 11,
+    "line": 450,
+    "column": 17
+   },
+   "message": "`@cite(ms18)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 40376,
+    "length": 16,
+    "line": 792,
+    "column": 26
+   },
+   "message": "`@ref(algo:asor2)` is inside an argument of `\\STATE`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 40569,
+    "length": 16,
+    "line": 793,
+    "column": 26
+   },
+   "message": "`@ref(algo:asor2)` is inside an argument of `\\STATE`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 53765,
+    "length": 11,
+    "line": 997,
+    "column": 20
+   },
+   "message": "`@cite(ma77)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "image1.xtex",
+    "offset": 324,
+    "length": 16,
+    "line": 10,
+    "column": 83
+   },
+   "message": "`@ref(algo:asor2)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "image1.xtex",
+    "offset": 12579,
+    "length": 16,
+    "line": 788,
+    "column": 83
+   },
+   "message": "`@ref(algo:asor2)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "image1.xtex",
+    "offset": 26393,
+    "length": 16,
+    "line": 1567,
+    "column": 31
+   },
+   "message": "`@ref(algo:asor2)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "toy_singular2.xtex",
+    "offset": 316,
+    "length": 16,
+    "line": 10,
+    "column": 85
+   },
+   "message": "`@ref(algo:asor2)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "toy_singular2.xtex",
+    "offset": 55090,
+    "length": 16,
+    "line": 2903,
+    "column": 31
+   },
+   "message": "`@ref(algo:asor2)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "toy_singular2.xtex",
+    "offset": 67275,
+    "length": 16,
+    "line": 3651,
+    "column": 31
+   },
+   "message": "`@ref(algo:asor2)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "toy_singular2.xtex",
+    "offset": 67326,
+    "length": 16,
+    "line": 3651,
+    "column": 82
+   },
+   "message": "`@ref(algo:asor2)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "toy_singular2.xtex",
+    "offset": 67390,
+    "length": 16,
+    "line": 3652,
+    "column": 24
+   },
+   "message": "`@ref(algo:asor4)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "toy_singular1.xtex",
+    "offset": 316,
+    "length": 16,
+    "line": 10,
+    "column": 85
+   },
+   "message": "`@ref(algo:asor2)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "toy_singular1.xtex",
+    "offset": 78054,
+    "length": 16,
+    "line": 4334,
+    "column": 31
+   },
+   "message": "`@ref(algo:asor2)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "toy_cond4.xtex",
+    "offset": 315,
+    "length": 16,
+    "line": 10,
+    "column": 85
+   },
+   "message": "`@ref(algo:asor2)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "toy_cond4.xtex",
+    "offset": 342,
+    "length": 16,
+    "line": 10,
+    "column": 112
+   },
+   "message": "`@ref(algo:asor3)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "toy_cond4.xtex",
+    "offset": 96850,
+    "length": 16,
+    "line": 5097,
+    "column": 85
+   },
+   "message": "`@ref(algo:asor2)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "toy_cond4.xtex",
+    "offset": 96877,
+    "length": 16,
+    "line": 5097,
+    "column": 112
+   },
+   "message": "`@ref(algo:asor3)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "toy_cond4.xtex",
+    "offset": 193402,
+    "length": 16,
+    "line": 10191,
+    "column": 31
+   },
+   "message": "`@ref(algo:asor2)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "toy_cond4.xtex",
+    "offset": 193429,
+    "length": 16,
+    "line": 10191,
+    "column": 58
+   },
+   "message": "`@ref(algo:asor3)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "toy_cond3.xtex",
+    "offset": 315,
+    "length": 16,
+    "line": 10,
+    "column": 85
+   },
+   "message": "`@ref(algo:asor2)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "toy_cond3.xtex",
+    "offset": 342,
+    "length": 16,
+    "line": 10,
+    "column": 112
+   },
+   "message": "`@ref(algo:asor3)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "toy_cond3.xtex",
+    "offset": 77678,
+    "length": 16,
+    "line": 4088,
+    "column": 85
+   },
+   "message": "`@ref(algo:asor2)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "toy_cond3.xtex",
+    "offset": 77705,
+    "length": 16,
+    "line": 4088,
+    "column": 112
+   },
+   "message": "`@ref(algo:asor3)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "toy_cond3.xtex",
+    "offset": 155058,
+    "length": 16,
+    "line": 8173,
+    "column": 31
+   },
+   "message": "`@ref(algo:asor2)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "toy_cond3.xtex",
+    "offset": 155085,
+    "length": 16,
+    "line": 8173,
+    "column": 58
+   },
+   "message": "`@ref(algo:asor3)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "toy_cond2.xtex",
+    "offset": 313,
+    "length": 16,
+    "line": 10,
+    "column": 83
+   },
+   "message": "`@ref(algo:asor2)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "toy_cond2.xtex",
+    "offset": 340,
+    "length": 16,
+    "line": 10,
+    "column": 110
+   },
+   "message": "`@ref(algo:asor3)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "toy_cond2.xtex",
+    "offset": 50428,
+    "length": 16,
+    "line": 2653,
+    "column": 83
+   },
+   "message": "`@ref(algo:asor2)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "toy_cond2.xtex",
+    "offset": 50455,
+    "length": 16,
+    "line": 2653,
+    "column": 110
+   },
+   "message": "`@ref(algo:asor3)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "toy_cond2.xtex",
+    "offset": 100562,
+    "length": 16,
+    "line": 5303,
+    "column": 31
+   },
+   "message": "`@ref(algo:asor2)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "toy_cond2.xtex",
+    "offset": 100589,
+    "length": 16,
+    "line": 5303,
+    "column": 58
+   },
+   "message": "`@ref(algo:asor3)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "toy_cond1.xtex",
+    "offset": 313,
+    "length": 16,
+    "line": 10,
+    "column": 83
+   },
+   "message": "`@ref(algo:asor2)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "toy_cond1.xtex",
+    "offset": 340,
+    "length": 16,
+    "line": 10,
+    "column": 110
+   },
+   "message": "`@ref(algo:asor3)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "toy_cond1.xtex",
+    "offset": 11516,
+    "length": 16,
+    "line": 595,
+    "column": 83
+   },
+   "message": "`@ref(algo:asor2)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "toy_cond1.xtex",
+    "offset": 11543,
+    "length": 16,
+    "line": 595,
+    "column": 110
+   },
+   "message": "`@ref(algo:asor3)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "toy_cond1.xtex",
+    "offset": 22738,
+    "length": 16,
+    "line": 1187,
+    "column": 31
+   },
+   "message": "`@ref(algo:asor2)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "toy_cond1.xtex",
+    "offset": 22765,
+    "length": 16,
+    "line": 1187,
+    "column": 58
+   },
+   "message": "`@ref(algo:asor3)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

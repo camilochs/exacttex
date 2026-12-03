@@ -1,0 +1,155 @@
+{
+ "paper": "2112.11378",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 4299,
+   "chars_after": 4299,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 4299,
+ "chars_after": 4299,
+ "delta_pct": 0.0,
+ "unrepaired": {
+  "chars_after": 136367,
+  "chars_before": 136343,
+  "converted_files": 13,
+  "check_exit": 0,
+  "coverage": 0.0,
+  "bibliography": {
+   "state": "complete",
+   "entries": 31
+  },
+  "errors": 0,
+  "advisories": 12,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": 0.017602663869798963
+ },
+ "stats": {
+  "cite_cmds_live": 0,
+  "cite_keys_live": 0,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 0,
+  "labels_outside_grammar": 0,
+  "refs_live": 0,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 0,
+  "cite_cmds_annotated": 0,
+  "cite_keys_annotated": 0,
+  "ids_annotated": 0,
+  "refs_annotated": 0,
+  "inputs_root": 25,
+  "inputs_imported": 11,
+  "inputs_left": 14,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 12,
+  "revert_rounds": 1,
+  "import_leaks": 12
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 62,
+   "token": "@import(\"intro.xtex\")",
+   "wrapper": "?",
+   "context": "\\input{intro.tex}"
+  },
+  {
+   "file": "main.tex",
+   "line": 63,
+   "token": "@import(\"preliminary.xtex\")",
+   "wrapper": "?",
+   "context": "\\input{preliminary.tex}"
+  },
+  {
+   "file": "main.tex",
+   "line": 64,
+   "token": "@import(\"generalisation.xtex\")",
+   "wrapper": "?",
+   "context": "\\input{generalisation.tex}"
+  },
+  {
+   "file": "main.tex",
+   "line": 65,
+   "token": "@import(\"fwcvter.xtex\")",
+   "wrapper": "?",
+   "context": "\\input{fwcvter.tex}"
+  },
+  {
+   "file": "main.tex",
+   "line": 67,
+   "token": "@import(\"generaldp.xtex\")",
+   "wrapper": "?",
+   "context": "\\input{generaldp.tex}"
+  },
+  {
+   "file": "main.tex",
+   "line": 68,
+   "token": "@import(\"WFRexample.xtex\")",
+   "wrapper": "?",
+   "context": "\\input{WFRexample.tex}"
+  },
+  {
+   "file": "main.tex",
+   "line": 69,
+   "token": "@import(\"results.xtex\")",
+   "wrapper": "?",
+   "context": "\\input{results.tex}"
+  },
+  {
+   "file": "main.tex",
+   "line": 70,
+   "token": "@import(\"conclusion.xtex\")",
+   "wrapper": "?",
+   "context": "\\input{conclusion.tex}"
+  },
+  {
+   "file": "main.tex",
+   "line": 84,
+   "token": "@import(\"flat_metric.xtex\")",
+   "wrapper": "?",
+   "context": "\\input{flat_metric.tex}"
+  },
+  {
+   "file": "main.tex",
+   "line": 85,
+   "token": "@import(\"Theta_thm.xtex\")",
+   "wrapper": "?",
+   "context": "\\input{Theta_thm.tex}"
+  },
+  {
+   "file": "main.tex",
+   "line": 86,
+   "token": "@import(\"lemmas.xtex\")",
+   "wrapper": "?",
+   "context": "\\input{lemmas.tex}"
+  },
+  {
+   "file": "main.tex",
+   "line": 87,
+   "token": "@import(\"energy_results.xtex\")",
+   "wrapper": "?",
+   "context": "\\input{energy_results.tex}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.0,
+ "bibliography": {
+  "state": "complete",
+  "entries": 31
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

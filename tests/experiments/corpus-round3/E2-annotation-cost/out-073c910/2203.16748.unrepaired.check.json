@@ -1,0 +1,25 @@
+{
+ "coverage": 0.028573,
+ "bibliography": {
+  "state": "complete",
+  "entries": 47
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "singleton-loss.xtex",
+    "offset": 26058,
+    "length": 16,
+    "line": 538,
+    "column": 67
+   },
+   "message": "`@cite(vineyards)` is inside an argument of `\\State`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

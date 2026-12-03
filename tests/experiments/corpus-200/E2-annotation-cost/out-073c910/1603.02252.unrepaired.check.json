@@ -1,0 +1,580 @@
+{
+ "coverage": 0.040749,
+ "bibliography": {
+  "state": "complete",
+  "entries": 28
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "APO:tab:avgRMS_1",
+   "span": {
+    "file": "apo.xtex",
+    "offset": 42040,
+    "length": 16,
+    "line": 456,
+    "column": 324
+   },
+   "message": "identifier `APO:tab:avgRMS_1` is not declared \u2014 did you mean `APO:tab:avgRMS`?",
+   "related": [
+    {
+     "message": "`APO:tab:avgRMS` is declared here",
+     "span": {
+      "file": "apo.xtex",
+      "offset": 39356,
+      "length": 14,
+      "line": 451,
+      "column": 9
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "apo.xtex",
+    "offset": 5955,
+    "length": 23,
+    "line": 100,
+    "column": 54
+   },
+   "message": "`@ref(APO:sec:computeOF)` is inside an argument of `\\centerline`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "apo.xtex",
+    "offset": 6284,
+    "length": 22,
+    "line": 105,
+    "column": 91
+   },
+   "message": "`@ref(APO:sec:detectAF)` is inside an argument of `\\centerline`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "apo.xtex",
+    "offset": 6656,
+    "length": 21,
+    "line": 112,
+    "column": 66
+   },
+   "message": "`@ref(APO:sec:labelOP)` is inside an argument of `\\centerline`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "apo.xtex",
+    "offset": 6959,
+    "length": 26,
+    "line": 117,
+    "column": 88
+   },
+   "message": "`@ref(APO:sec:meshTracking)` is inside an argument of `\\centerline`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "apo.xtex",
+    "offset": 7077,
+    "length": 26,
+    "line": 119,
+    "column": 74
+   },
+   "message": "`@ref(APO:sec:trackingRtoA)` is inside an argument of `\\centerline`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "apo.xtex",
+    "offset": 7490,
+    "length": 26,
+    "line": 127,
+    "column": 78
+   },
+   "message": "`@ref(APO:sec:trackingAtoN)` is inside an argument of `\\centerline`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "apo.xtex",
+    "offset": 36459,
+    "length": 9,
+    "line": 408,
+    "column": 21
+   },
+   "message": "`@cite(BA)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "apo.xtex",
+    "offset": 36705,
+    "length": 14,
+    "line": 410,
+    "column": 25
+   },
+   "message": "`@cite(CLG-TV1)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "apo.xtex",
+    "offset": 36891,
+    "length": 9,
+    "line": 412,
+    "column": 21
+   },
+   "message": "`@cite(HS)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "apo.xtex",
+    "offset": 37089,
+    "length": 17,
+    "line": 414,
+    "column": 23
+   },
+   "message": "`@cite(Brox_Large)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "apo.xtex",
+    "offset": 37345,
+    "length": 12,
+    "line": 416,
+    "column": 29
+   },
+   "message": "`@cite(Sun10)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "apo.xtex",
+    "offset": 37556,
+    "length": 13,
+    "line": 418,
+    "column": 25
+   },
+   "message": "`@cite(ITV_L1)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "apo.xtex",
+    "offset": 37802,
+    "length": 21,
+    "line": 422,
+    "column": 5
+   },
+   "message": "`@id(APO:tab:avgRMS_1)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "apo.xtex",
+    "offset": 38045,
+    "length": 21,
+    "line": 427,
+    "column": 195
+   },
+   "message": "`@id(APO:tab:avgRMS_2)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "apo.xtex",
+    "offset": 38546,
+    "length": 11,
+    "line": 440,
+    "column": 33
+   },
+   "message": "`@cite(Garg)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "apo.xtex",
+    "offset": 38638,
+    "length": 11,
+    "line": 441,
+    "column": 33
+   },
+   "message": "`@cite(Garg)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "apo.xtex",
+    "offset": 38767,
+    "length": 11,
+    "line": 442,
+    "column": 33
+   },
+   "message": "`@cite(Garg)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "apo.xtex",
+    "offset": 38874,
+    "length": 11,
+    "line": 443,
+    "column": 33
+   },
+   "message": "`@cite(Garg)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "apo.xtex",
+    "offset": 39001,
+    "length": 14,
+    "line": 444,
+    "column": 31
+   },
+   "message": "`@cite(Pizarro)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "apo.xtex",
+    "offset": 39094,
+    "length": 14,
+    "line": 445,
+    "column": 31
+   },
+   "message": "`@cite(Pizarro)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "apo.xtex",
+    "offset": 42976,
+    "length": 9,
+    "line": 472,
+    "column": 21
+   },
+   "message": "`@cite(BA)` is inside an argument of `\\centerline`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "apo.xtex",
+    "offset": 43167,
+    "length": 14,
+    "line": 474,
+    "column": 25
+   },
+   "message": "`@cite(CLG-TV1)` is inside an argument of `\\centerline`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "apo.xtex",
+    "offset": 43321,
+    "length": 9,
+    "line": 476,
+    "column": 21
+   },
+   "message": "`@cite(HS)` is inside an argument of `\\centerline`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "apo.xtex",
+    "offset": 43492,
+    "length": 17,
+    "line": 478,
+    "column": 23
+   },
+   "message": "`@cite(Brox_Large)` is inside an argument of `\\centerline`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "apo.xtex",
+    "offset": 43709,
+    "length": 12,
+    "line": 480,
+    "column": 29
+   },
+   "message": "`@cite(Sun10)` is inside an argument of `\\centerline`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "apo.xtex",
+    "offset": 43909,
+    "length": 13,
+    "line": 482,
+    "column": 25
+   },
+   "message": "`@cite(ITV_L1)` is inside an argument of `\\centerline`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "apo.xtex",
+    "offset": 44842,
+    "length": 9,
+    "line": 506,
+    "column": 21
+   },
+   "message": "`@cite(BA)` is inside an argument of `\\centerline`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "apo.xtex",
+    "offset": 45306,
+    "length": 14,
+    "line": 511,
+    "column": 25
+   },
+   "message": "`@cite(CLG-TV1)` is inside an argument of `\\centerline`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "apo.xtex",
+    "offset": 45714,
+    "length": 9,
+    "line": 516,
+    "column": 21
+   },
+   "message": "`@cite(HS)` is inside an argument of `\\centerline`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "apo.xtex",
+    "offset": 46150,
+    "length": 17,
+    "line": 521,
+    "column": 23
+   },
+   "message": "`@cite(Brox_Large)` is inside an argument of `\\centerline`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "apo.xtex",
+    "offset": 46629,
+    "length": 12,
+    "line": 526,
+    "column": 29
+   },
+   "message": "`@cite(Sun10)` is inside an argument of `\\centerline`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "apo.xtex",
+    "offset": 47047,
+    "length": 13,
+    "line": 531,
+    "column": 25
+   },
+   "message": "`@cite(ITV_L1)` is inside an argument of `\\centerline`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "apo.xtex",
+    "offset": 50291,
+    "length": 25,
+    "line": 550,
+    "column": 5
+   },
+   "message": "`@id(APO:fig:visFigsFrank)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "apo.xtex",
+    "offset": 50511,
+    "length": 25,
+    "line": 554,
+    "column": 5
+   },
+   "message": "`@id(APO:fig:visFigsVicon)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

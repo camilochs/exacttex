@@ -1,0 +1,120 @@
+{
+ "paper": "1808.10125",
+ "main": "sigma19-085.tex",
+ "files": [
+  {
+   "file": "sigma19-085.tex",
+   "chars_before": 101125,
+   "chars_after": 100936,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 101125,
+ "chars_after": 100936,
+ "delta_pct": -0.1868974042027194,
+ "unrepaired": {
+  "chars_after": 100936,
+  "chars_before": 101125,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.023718,
+  "bibliography": {
+   "state": "complete",
+   "entries": 26
+  },
+  "errors": 0,
+  "advisories": 7,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.1868974042027194
+ },
+ "stats": {
+  "cite_cmds_live": 57,
+  "cite_keys_live": 67,
+  "cite_with_optarg_or_star": 31,
+  "cite_keys_outside_grammar": 8,
+  "other_cite_cmds": 0,
+  "labels_live": 64,
+  "labels_outside_grammar": 1,
+  "refs_live": 85,
+  "refs_outside_grammar": 4,
+  "other_ref_cmds": 23,
+  "float_envs": 15,
+  "cite_cmds_annotated": 17,
+  "cite_keys_annotated": 17,
+  "ids_annotated": 63,
+  "refs_annotated": 75,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 7,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "sigma19-085.tex",
+   "line": 795,
+   "token": "@cite(nit)",
+   "wrapper": "?",
+   "context": "\\begin{thm}[\\cite{nit}] There exist quasi-projective coarse moduli schemes"
+  },
+  {
+   "file": "sigma19-085.tex",
+   "line": 1058,
+   "token": "@ref(thm:OnePoleUntwisted)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorems~\\ref{thm:OnePoleUntwisted} and \\ref{thm:OnePoleTwisted}]"
+  },
+  {
+   "file": "sigma19-085.tex",
+   "line": 1058,
+   "token": "@ref(thm:OnePoleTwisted)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorems~\\ref{thm:OnePoleUntwisted} and \\ref{thm:OnePoleTwisted}]"
+  },
+  {
+   "file": "sigma19-085.tex",
+   "line": 1078,
+   "token": "@ref(thm:TwoPolesUT)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorems~\\ref{thm:TwoPolesUT} and~\\ref{thm:TwoPolesTT}]"
+  },
+  {
+   "file": "sigma19-085.tex",
+   "line": 1078,
+   "token": "@ref(thm:TwoPolesTT)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorems~\\ref{thm:TwoPolesUT} and~\\ref{thm:TwoPolesTT}]"
+  },
+  {
+   "file": "sigma19-085.tex",
+   "line": 1092,
+   "token": "@ref(thm:ThreePoles)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorem~\\ref{thm:ThreePoles}]"
+  },
+  {
+   "file": "sigma19-085.tex",
+   "line": 1099,
+   "token": "@ref(thm:FourPoles)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorem~\\ref{thm:FourPoles}]"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.023718,
+ "bibliography": {
+  "state": "complete",
+  "entries": 26
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

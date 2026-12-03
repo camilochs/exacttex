@@ -1,0 +1,473 @@
+{
+ "coverage": 0.023415,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`bibtex.bib` could not be read"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "diff.xtex",
+    "offset": 8798,
+    "length": 9,
+    "line": 150,
+    "column": 296
+   },
+   "message": "citation checking unavailable: `bibtex.bib` could not be read",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "diff.xtex",
+    "offset": 18481,
+    "length": 13,
+    "line": 182,
+    "column": 1
+   },
+   "message": "`@cite(guar21)` is inside an argument of `\\DIFadd`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "diff.xtex",
+    "offset": 18619,
+    "length": 18,
+    "line": 184,
+    "column": 1
+   },
+   "message": "`@cite(rajamaran21)` is inside an argument of `\\DIFadd`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "diff.xtex",
+    "offset": 19718,
+    "length": 14,
+    "line": 189,
+    "column": 1
+   },
+   "message": "`@cite(heidari)` is inside an argument of `\\DIFdel`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "diff.xtex",
+    "offset": 19791,
+    "length": 13,
+    "line": 191,
+    "column": 1
+   },
+   "message": "`@cite(varela)` is inside an argument of `\\DIFdel`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "diff.xtex",
+    "offset": 19950,
+    "length": 14,
+    "line": 193,
+    "column": 1
+   },
+   "message": "`@cite(kumar21)` is inside an argument of `\\DIFadd`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "diff.xtex",
+    "offset": 20130,
+    "length": 14,
+    "line": 195,
+    "column": 1
+   },
+   "message": "`@cite(abbas21)` is inside an argument of `\\DIFadd`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "diff.xtex",
+    "offset": 20266,
+    "length": 14,
+    "line": 197,
+    "column": 1
+   },
+   "message": "`@cite(zhang20)` is inside an argument of `\\DIFadd`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "diff.xtex",
+    "offset": 20534,
+    "length": 13,
+    "line": 203,
+    "column": 1
+   },
+   "message": "`@cite(varela)` is inside an argument of `\\DIFadd`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "diff.xtex",
+    "offset": 20670,
+    "length": 13,
+    "line": 205,
+    "column": 1
+   },
+   "message": "`@cite(soda21)` is inside an argument of `\\DIFadd`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "diff.xtex",
+    "offset": 20928,
+    "length": 14,
+    "line": 210,
+    "column": 1
+   },
+   "message": "`@cite(heidari)` is inside an argument of `\\DIFadd`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "diff.xtex",
+    "offset": 20990,
+    "length": 14,
+    "line": 212,
+    "column": 1
+   },
+   "message": "`@cite(Moris21)` is inside an argument of `\\DIFadd`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "diff.xtex",
+    "offset": 22619,
+    "length": 15,
+    "line": 218,
+    "column": 1
+   },
+   "message": "`@cite(catala21)` is inside an argument of `\\DIFadd`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "diff.xtex",
+    "offset": 24345,
+    "length": 20,
+    "line": 225,
+    "column": 1
+   },
+   "message": "`@cite(abbas21_trans)` is inside an argument of `\\DIFadd`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "diff.xtex",
+    "offset": 24528,
+    "length": 15,
+    "line": 227,
+    "column": 1
+   },
+   "message": "`@cite(rivero21)` is inside an argument of `\\DIFadd`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "diff.xtex",
+    "offset": 25111,
+    "length": 15,
+    "line": 232,
+    "column": 1
+   },
+   "message": "`@cite(nabavi21)` is inside an argument of `\\DIFadd`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "diff.xtex",
+    "offset": 25157,
+    "length": 14,
+    "line": 234,
+    "column": 1
+   },
+   "message": "`@cite(ulhaq20)` is inside an argument of `\\DIFadd`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "diff.xtex",
+    "offset": 25202,
+    "length": 14,
+    "line": 236,
+    "column": 1
+   },
+   "message": "`@cite(bouch21)` is inside an argument of `\\DIFadd`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "diff.xtex",
+    "offset": 25247,
+    "length": 12,
+    "line": 238,
+    "column": 1
+   },
+   "message": "`@cite(shi21)` is inside an argument of `\\DIFadd`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "diff.xtex",
+    "offset": 25290,
+    "length": 14,
+    "line": 240,
+    "column": 1
+   },
+   "message": "`@cite(chowd20)` is inside an argument of `\\DIFadd`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "diff.xtex",
+    "offset": 25335,
+    "length": 13,
+    "line": 242,
+    "column": 1
+   },
+   "message": "`@cite(dong21)` is inside an argument of `\\DIFadd`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "diff.xtex",
+    "offset": 34702,
+    "length": 21,
+    "line": 301,
+    "column": 1
+   },
+   "message": "`@cite(chen2020simple)` is inside an argument of `\\DIFadd`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "diff.xtex",
+    "offset": 34820,
+    "length": 21,
+    "line": 303,
+    "column": 1
+   },
+   "message": "`@cite(chen2020simple)` is inside an argument of `\\DIFdel`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "diff.xtex",
+    "offset": 40016,
+    "length": 25,
+    "line": 346,
+    "column": 1
+   },
+   "message": "`@cite(wu2018unsupervised)` is inside an argument of `\\DIFadd`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "diff.xtex",
+    "offset": 40082,
+    "length": 21,
+    "line": 348,
+    "column": 1
+   },
+   "message": "`@cite(chen2020simple)` is inside an argument of `\\DIFadd`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "diff.xtex",
+    "offset": 59161,
+    "length": 29,
+    "line": 512,
+    "column": 136
+   },
+   "message": "`@cite(kermany2018identifying)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "diff.xtex",
+    "offset": 59473,
+    "length": 12,
+    "line": 514,
+    "column": 140
+   },
+   "message": "`@cite(tabik)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "diff.xtex",
+    "offset": 59630,
+    "length": 21,
+    "line": 515,
+    "column": 143
+   },
+   "message": "`@cite(wang2017chestx)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "diff.xtex",
+    "offset": 60990,
+    "length": 24,
+    "line": 546,
+    "column": 1
+   },
+   "message": "`@cite(selvaraju2017grad)` is inside an argument of `\\DIFadd`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

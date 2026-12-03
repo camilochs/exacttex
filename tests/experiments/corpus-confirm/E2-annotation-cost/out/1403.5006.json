@@ -1,0 +1,122 @@
+{
+ "paper": "1403.5006",
+ "main": "mod946-yan.tex",
+ "files": [
+  {
+   "file": "mod946-yan.tex",
+   "chars_before": 140088,
+   "chars_after": 139863,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 140088,
+ "chars_after": 139863,
+ "delta_pct": -0.16061332876477644,
+ "unrepaired": {
+  "chars_after": 139857,
+  "chars_before": 140088,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.045239,
+  "bibliography": {
+   "state": "complete",
+   "entries": 22
+  },
+  "errors": 4,
+  "advisories": 2,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.16489635086517046
+ },
+ "stats": {
+  "cite_cmds_live": 50,
+  "cite_keys_live": 64,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 2,
+  "other_cite_cmds": 0,
+  "labels_live": 77,
+  "labels_outside_grammar": 0,
+  "refs_live": 155,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 35,
+  "cite_cmds_annotated": 48,
+  "cite_keys_annotated": 59,
+  "ids_annotated": 75,
+  "refs_annotated": 151,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 4,
+  "leaks_reverted": 2,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "mod946-yan.tex",
+   "line": 602,
+   "token": "@id(line:enum)",
+   "wrapper": "?",
+   "context": "\\ForEach{ $k$-\\text{subset of} $V_s$ (\\text{denoted} $V$)\\label{line:enum}}"
+  },
+  {
+   "file": "mod946-yan.tex",
+   "line": 789,
+   "token": "@id(line:checkdistance)",
+   "wrapper": "?",
+   "context": "\\If{$dist(\\tau_{A[i-1]},\\tau_{B[i-1]}) \\leq d$ \\label{line:checkdistance}}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "line:enum",
+   "file": "mod946-yan.xtex",
+   "line": 635,
+   "message": "identifier `line:enum` is not declared",
+   "classification": "compiler-unreachable: \\label{line:enum} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "line:checkdistance",
+   "file": "mod946-yan.xtex",
+   "line": 827,
+   "message": "identifier `line:checkdistance` is not declared",
+   "classification": "compiler-unreachable: \\label{line:checkdistance} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "named",
+   "file": "mod946-yan.xtex",
+   "line": 960,
+   "message": "identifier `named` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "named2",
+   "file": "mod946-yan.xtex",
+   "line": 1056,
+   "message": "identifier `named2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.044794,
+ "bibliography": {
+  "state": "complete",
+  "entries": 22
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

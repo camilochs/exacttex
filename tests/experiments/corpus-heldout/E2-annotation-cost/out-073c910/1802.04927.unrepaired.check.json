@@ -1,0 +1,745 @@
+{
+ "coverage": 0.040907,
+ "bibliography": {
+  "state": "complete",
+  "entries": 39
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:populationembedding",
+   "span": {
+    "file": "BioMani.xtex",
+    "offset": 1319,
+    "length": 23,
+    "line": 3,
+    "column": 489
+   },
+   "message": "identifier `fig:populationembedding` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:populationbar",
+   "span": {
+    "file": "BioMani.xtex",
+    "offset": 1637,
+    "length": 17,
+    "line": 3,
+    "column": 807
+   },
+   "message": "identifier `fig:populationbar` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:bioregression",
+   "span": {
+    "file": "BioMani.xtex",
+    "offset": 1778,
+    "length": 17,
+    "line": 6,
+    "column": 14
+   },
+   "message": "identifier `fig:bioregression` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:biomi",
+   "span": {
+    "file": "BioMani.xtex",
+    "offset": 2599,
+    "length": 9,
+    "line": 6,
+    "column": 835
+   },
+   "message": "identifier `fig:biomi` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:populationembedding",
+   "span": {
+    "file": "BioMani.xtex",
+    "offset": 4223,
+    "length": 23,
+    "line": 16,
+    "column": 100
+   },
+   "message": "identifier `fig:populationembedding` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:populationbar",
+   "span": {
+    "file": "BioMani.xtex",
+    "offset": 4614,
+    "length": 17,
+    "line": 17,
+    "column": 115
+   },
+   "message": "identifier `fig:populationbar` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:bioregression",
+   "span": {
+    "file": "BioMani.xtex",
+    "offset": 4692,
+    "length": 17,
+    "line": 17,
+    "column": 193
+   },
+   "message": "identifier `fig:bioregression` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:biomi",
+   "span": {
+    "file": "BioMani.xtex",
+    "offset": 4919,
+    "length": 9,
+    "line": 17,
+    "column": 420
+   },
+   "message": "identifier `fig:biomi` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:sugar_manifold",
+   "span": {
+    "file": "clustering.xtex",
+    "offset": 167,
+    "length": 18,
+    "line": 1,
+    "column": 168
+   },
+   "message": "identifier `fig:sugar_manifold` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:sugar_manifold",
+   "span": {
+    "file": "clustering.xtex",
+    "offset": 302,
+    "length": 18,
+    "line": 1,
+    "column": 303
+   },
+   "message": "identifier `fig:sugar_manifold` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:sugar_manifold",
+   "span": {
+    "file": "clustering.xtex",
+    "offset": 544,
+    "length": 18,
+    "line": 1,
+    "column": 545
+   },
+   "message": "identifier `fig:sugar_manifold` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:sugar_eigenvalues",
+   "span": {
+    "file": "clustering.xtex",
+    "offset": 1138,
+    "length": 21,
+    "line": 3,
+    "column": 511
+   },
+   "message": "identifier `fig:sugar_eigenvalues` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:sugar_ri",
+   "span": {
+    "file": "clustering.xtex",
+    "offset": 2966,
+    "length": 12,
+    "line": 13,
+    "column": 324
+   },
+   "message": "identifier `fig:sugar_ri` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:sugar_ri",
+   "span": {
+    "file": "clustering.xtex",
+    "offset": 3178,
+    "length": 12,
+    "line": 13,
+    "column": 536
+   },
+   "message": "identifier `fig:sugar_ri` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:bunny_kde",
+   "span": {
+    "file": "Bunny.xtex",
+    "offset": 390,
+    "length": 13,
+    "line": 1,
+    "column": 391
+   },
+   "message": "identifier `fig:bunny_kde` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:bunny_t0",
+   "span": {
+    "file": "Bunny.xtex",
+    "offset": 597,
+    "length": 12,
+    "line": 1,
+    "column": 598
+   },
+   "message": "identifier `fig:bunny_t0` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:bunny_t1",
+   "span": {
+    "file": "Bunny.xtex",
+    "offset": 769,
+    "length": 12,
+    "line": 1,
+    "column": 770
+   },
+   "message": "identifier `fig:bunny_t1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:bunny_kde_z",
+   "span": {
+    "file": "Bunny.xtex",
+    "offset": 871,
+    "length": 15,
+    "line": 1,
+    "column": 872
+   },
+   "message": "identifier `fig:bunny_kde_z` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:SwissNonUniform",
+   "span": {
+    "file": "ArtificialMani.xtex",
+    "offset": 771,
+    "length": 19,
+    "line": 22,
+    "column": 14
+   },
+   "message": "identifier `fig:SwissNonUniform` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:SwissNonUniform",
+   "span": {
+    "file": "ArtificialMani.xtex",
+    "offset": 4464,
+    "length": 19,
+    "line": 44,
+    "column": 284
+   },
+   "message": "identifier `fig:SwissNonUniform` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:Magict1",
+   "span": {
+    "file": "ArtificialMani.xtex",
+    "offset": 4499,
+    "length": 11,
+    "line": 44,
+    "column": 319
+   },
+   "message": "identifier `fig:Magict1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:Magict10",
+   "span": {
+    "file": "ArtificialMani.xtex",
+    "offset": 4856,
+    "length": 12,
+    "line": 44,
+    "column": 676
+   },
+   "message": "identifier `fig:Magict10` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:MagicCDF",
+   "span": {
+    "file": "ArtificialMani.xtex",
+    "offset": 4961,
+    "length": 12,
+    "line": 45,
+    "column": 14
+   },
+   "message": "identifier `fig:MagicCDF` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:circ1",
+   "span": {
+    "file": "DensityExpNew.xtex",
+    "offset": 536,
+    "length": 9,
+    "line": 3,
+    "column": 165
+   },
+   "message": "identifier `fig:circ1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:circZt0",
+   "span": {
+    "file": "DensityExpNew.xtex",
+    "offset": 687,
+    "length": 11,
+    "line": 3,
+    "column": 316
+   },
+   "message": "identifier `fig:circZt0` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:circZt1",
+   "span": {
+    "file": "DensityExpNew.xtex",
+    "offset": 724,
+    "length": 11,
+    "line": 3,
+    "column": 353
+   },
+   "message": "identifier `fig:circZt1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:p_val",
+   "span": {
+    "file": "DensityExpNew.xtex",
+    "offset": 1056,
+    "length": 9,
+    "line": 3,
+    "column": 685
+   },
+   "message": "identifier `fig:p_val` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "BioMani.xtex",
+    "offset": 3742,
+    "length": 28,
+    "line": 10,
+    "column": 15
+   },
+   "message": "`@id(fig:populationembedding)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "BioMani.xtex",
+    "offset": 3852,
+    "length": 22,
+    "line": 11,
+    "column": 15
+   },
+   "message": "`@id(fig:populationbar)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "BioMani.xtex",
+    "offset": 3959,
+    "length": 22,
+    "line": 13,
+    "column": 15
+   },
+   "message": "`@id(fig:bioregression)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "BioMani.xtex",
+    "offset": 4056,
+    "length": 14,
+    "line": 14,
+    "column": 15
+   },
+   "message": "`@id(fig:biomi)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "clustering.xtex",
+    "offset": 1782,
+    "length": 23,
+    "line": 6,
+    "column": 15
+   },
+   "message": "`@id(fig:sugar_manifold)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "clustering.xtex",
+    "offset": 1892,
+    "length": 26,
+    "line": 7,
+    "column": 15
+   },
+   "message": "`@id(fig:sugar_eigenvalues)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "clustering.xtex",
+    "offset": 1997,
+    "length": 17,
+    "line": 8,
+    "column": 15
+   },
+   "message": "`@id(fig:sugar_ri)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Bunny.xtex",
+    "offset": 943,
+    "length": 18,
+    "line": 7,
+    "column": 19
+   },
+   "message": "`@id(fig:bunny_kde)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Bunny.xtex",
+    "offset": 1033,
+    "length": 17,
+    "line": 8,
+    "column": 16
+   },
+   "message": "`@id(fig:bunny_t0)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Bunny.xtex",
+    "offset": 1121,
+    "length": 17,
+    "line": 9,
+    "column": 15
+   },
+   "message": "`@id(fig:bunny_t1)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Bunny.xtex",
+    "offset": 1208,
+    "length": 20,
+    "line": 10,
+    "column": 15
+   },
+   "message": "`@id(fig:bunny_kde_z)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "ArtificialMani.xtex",
+    "offset": 3023,
+    "length": 24,
+    "line": 37,
+    "column": 15
+   },
+   "message": "`@id(fig:SwissNonUniform)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "ArtificialMani.xtex",
+    "offset": 3118,
+    "length": 16,
+    "line": 38,
+    "column": 15
+   },
+   "message": "`@id(fig:Magict1)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "ArtificialMani.xtex",
+    "offset": 3203,
+    "length": 17,
+    "line": 39,
+    "column": 15
+   },
+   "message": "`@id(fig:Magict10)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "ArtificialMani.xtex",
+    "offset": 3289,
+    "length": 17,
+    "line": 40,
+    "column": 15
+   },
+   "message": "`@id(fig:MagicCDF)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "DensityExpNew.xtex",
+    "offset": 1174,
+    "length": 14,
+    "line": 7,
+    "column": 14
+   },
+   "message": "`@id(fig:circ1)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "DensityExpNew.xtex",
+    "offset": 1255,
+    "length": 16,
+    "line": 8,
+    "column": 15
+   },
+   "message": "`@id(fig:circZt0)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "DensityExpNew.xtex",
+    "offset": 1340,
+    "length": 16,
+    "line": 9,
+    "column": 15
+   },
+   "message": "`@id(fig:circZt1)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "DensityExpNew.xtex",
+    "offset": 1426,
+    "length": 14,
+    "line": 10,
+    "column": 15
+   },
+   "message": "`@id(fig:p_val)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

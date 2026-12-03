@@ -1,0 +1,155 @@
+{
+ "paper": "2212.14129",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 10,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "abs.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "intro.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 5,
+   "ids": 4,
+   "refs": 3,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "bg.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "design.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 7,
+   "refs": 0,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "host.tex",
+   "converted": true,
+   "citations": 19,
+   "citation_keys": 22,
+   "ids": 12,
+   "refs": 6,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "embed.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 8,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "impl.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "eval.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "rel.tex",
+   "converted": true,
+   "citations": 9,
+   "citation_keys": 9,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "concl.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a star or an optional argument keeps the citation as written": 1
+ },
+ "check_exit": 0,
+ "coverage": 0.018215,
+ "bibliography": {
+  "state": "complete",
+  "entries": 35
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "abs.tex": "identical",
+  "intro.tex": "identical",
+  "bg.tex": "identical",
+  "design.tex": "identical",
+  "host.tex": "identical",
+  "embed.tex": "identical",
+  "impl.tex": "identical",
+  "eval.tex": "identical",
+  "rel.tex": "identical",
+  "concl.tex": "identical"
+ }
+}

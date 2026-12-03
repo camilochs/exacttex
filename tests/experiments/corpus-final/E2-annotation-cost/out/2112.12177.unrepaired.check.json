@@ -1,0 +1,1561 @@
+{
+ "coverage": 0.062182,
+ "bibliography": {
+  "state": "complete",
+  "entries": 70
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "alonso_cost_surface",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 18253,
+    "length": 19,
+    "line": 191,
+    "column": 567
+   },
+   "message": "identifier `alonso_cost_surface` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "alonso_cost_surface",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 18462,
+    "length": 19,
+    "line": 191,
+    "column": 776
+   },
+   "message": "identifier `alonso_cost_surface` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "alonso_cost_heatmap",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 18799,
+    "length": 19,
+    "line": 191,
+    "column": 1113
+   },
+   "message": "identifier `alonso_cost_heatmap` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "cost_map_1",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 29594,
+    "length": 10,
+    "line": 321,
+    "column": 569
+   },
+   "message": "identifier `cost_map_1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "cost_map_2",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 29611,
+    "length": 10,
+    "line": 321,
+    "column": 586
+   },
+   "message": "identifier `cost_map_2` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "ours_cost_surface",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 57555,
+    "length": 17,
+    "line": 761,
+    "column": 319
+   },
+   "message": "identifier `ours_cost_surface` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "ours_cost_heatmap",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 57628,
+    "length": 17,
+    "line": 761,
+    "column": 392
+   },
+   "message": "identifier `ours_cost_heatmap` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "alonso_cost_surface",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 58402,
+    "length": 19,
+    "line": 763,
+    "column": 461
+   },
+   "message": "identifier `alonso_cost_surface` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "alonso_cost_surface",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 59132,
+    "length": 19,
+    "line": 777,
+    "column": 459
+   },
+   "message": "identifier `alonso_cost_surface` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "alonso_cost_heatmap",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 59158,
+    "length": 19,
+    "line": 777,
+    "column": 485
+   },
+   "message": "identifier `alonso_cost_heatmap` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "sample_traj_1",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 63087,
+    "length": 13,
+    "line": 827,
+    "column": 22
+   },
+   "message": "identifier `sample_traj_1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "conv_traj_3",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 63107,
+    "length": 11,
+    "line": 827,
+    "column": 42
+   },
+   "message": "identifier `conv_traj_3` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "sample_traj_1",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 63187,
+    "length": 13,
+    "line": 827,
+    "column": 122
+   },
+   "message": "identifier `sample_traj_1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "sample_traj_2",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 63208,
+    "length": 13,
+    "line": 827,
+    "column": 143
+   },
+   "message": "identifier `sample_traj_2` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "sample_traj_3",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 63327,
+    "length": 13,
+    "line": 827,
+    "column": 262
+   },
+   "message": "identifier `sample_traj_3` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "sample_traj_1",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 64999,
+    "length": 13,
+    "line": 857,
+    "column": 161
+   },
+   "message": "identifier `sample_traj_1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "sample_traj_ccp",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 65442,
+    "length": 15,
+    "line": 860,
+    "column": 135
+   },
+   "message": "identifier `sample_traj_ccp` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "conv_ccp",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 65464,
+    "length": 8,
+    "line": 860,
+    "column": 157
+   },
+   "message": "identifier `conv_ccp` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "comp_ccp",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 66024,
+    "length": 8,
+    "line": 860,
+    "column": 717
+   },
+   "message": "identifier `comp_ccp` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "comp_ccp",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 66157,
+    "length": 8,
+    "line": 860,
+    "column": 850
+   },
+   "message": "identifier `comp_ccp` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "acc_ccp",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 68368,
+    "length": 7,
+    "line": 866,
+    "column": 92
+   },
+   "message": "identifier `acc_ccp` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "sample_traj_tracking",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 68861,
+    "length": 20,
+    "line": 869,
+    "column": 260
+   },
+   "message": "identifier `sample_traj_tracking` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "convergence_tracking",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 69094,
+    "length": 20,
+    "line": 869,
+    "column": 493
+   },
+   "message": "identifier `convergence_tracking` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "auto_comapre_1_traj",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 79266,
+    "length": 19,
+    "line": 976,
+    "column": 41
+   },
+   "message": "identifier `auto_comapre_1_traj` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "auto_comapre_1_traj",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 79833,
+    "length": 19,
+    "line": 976,
+    "column": 608
+   },
+   "message": "identifier `auto_comapre_1_traj` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "auto_compare_2_traj",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 79859,
+    "length": 19,
+    "line": 976,
+    "column": 634
+   },
+   "message": "identifier `auto_compare_2_traj` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "auto_comapre_1_traj",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 79957,
+    "length": 19,
+    "line": 976,
+    "column": 732
+   },
+   "message": "identifier `auto_comapre_1_traj` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "ours_visi_static",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 80383,
+    "length": 16,
+    "line": 976,
+    "column": 1158
+   },
+   "message": "identifier `ours_visi_static` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "autochaser_vis_static",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 80406,
+    "length": 21,
+    "line": 976,
+    "column": 1181
+   },
+   "message": "identifier `autochaser_vis_static` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "ours_visi_static",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 80594,
+    "length": 16,
+    "line": 976,
+    "column": 1369
+   },
+   "message": "identifier `ours_visi_static` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "autochaser_vis_static",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 80617,
+    "length": 21,
+    "line": 976,
+    "column": 1392
+   },
+   "message": "identifier `autochaser_vis_static` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "our_auto_acc_compare",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 80956,
+    "length": 20,
+    "line": 978,
+    "column": 11
+   },
+   "message": "identifier `our_auto_acc_compare` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "our_auto_comptime_compare",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 82692,
+    "length": 25,
+    "line": 983,
+    "column": 11
+   },
+   "message": "identifier `our_auto_comptime_compare` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "alonso_compare_1_traj",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 85047,
+    "length": 21,
+    "line": 1005,
+    "column": 41
+   },
+   "message": "identifier `alonso_compare_1_traj` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "alonso_compare_2_traj",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 85075,
+    "length": 21,
+    "line": 1005,
+    "column": 69
+   },
+   "message": "identifier `alonso_compare_2_traj` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "alonso_compare_1_traj",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 86091,
+    "length": 21,
+    "line": 1005,
+    "column": 1085
+   },
+   "message": "identifier `alonso_compare_1_traj` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "alonso_compare_2_traj",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 86119,
+    "length": 21,
+    "line": 1005,
+    "column": 1113
+   },
+   "message": "identifier `alonso_compare_2_traj` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "ours_vis_dynamic",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 86510,
+    "length": 16,
+    "line": 1005,
+    "column": 1504
+   },
+   "message": "identifier `ours_vis_dynamic` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "alonso_vis_dynamic",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 86533,
+    "length": 18,
+    "line": 1005,
+    "column": 1527
+   },
+   "message": "identifier `alonso_vis_dynamic` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "our_alonso_smooth",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 88162,
+    "length": 17,
+    "line": 1032,
+    "column": 11
+   },
+   "message": "identifier `our_alonso_smooth` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "our_alonso_comptime",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 89295,
+    "length": 19,
+    "line": 1034,
+    "column": 11
+   },
+   "message": "identifier `our_alonso_comptime` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "alonso_cost_surface",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 94725,
+    "length": 19,
+    "line": 1150,
+    "column": 181
+   },
+   "message": "identifier `alonso_cost_surface` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "alonso_cost_heatmap",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 94751,
+    "length": 19,
+    "line": 1150,
+    "column": 207
+   },
+   "message": "identifier `alonso_cost_heatmap` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "ours_cost_surface",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 95141,
+    "length": 17,
+    "line": 1150,
+    "column": 597
+   },
+   "message": "identifier `ours_cost_surface` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "ours_cost_heatmap",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 95165,
+    "length": 17,
+    "line": 1150,
+    "column": 621
+   },
+   "message": "identifier `ours_cost_heatmap` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "range_viol_1",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 96490,
+    "length": 12,
+    "line": 1160,
+    "column": 408
+   },
+   "message": "identifier `range_viol_1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "range_viol_8",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 96509,
+    "length": 12,
+    "line": 1160,
+    "column": 427
+   },
+   "message": "identifier `range_viol_8` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "hardware_snap_1a",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 98126,
+    "length": 16,
+    "line": 1168,
+    "column": 55
+   },
+   "message": "identifier `hardware_snap_1a` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "hardware_snap_3b",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 98149,
+    "length": 16,
+    "line": 1168,
+    "column": 78
+   },
+   "message": "identifier `hardware_snap_3b` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "sample_traj_1",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 102636,
+    "length": 13,
+    "line": 1190,
+    "column": 196
+   },
+   "message": "identifier `sample_traj_1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "sample_traj_3",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 102656,
+    "length": 13,
+    "line": 1190,
+    "column": 216
+   },
+   "message": "identifier `sample_traj_3` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "alonso_compare_1_traj",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 103051,
+    "length": 21,
+    "line": 1190,
+    "column": 611
+   },
+   "message": "identifier `alonso_compare_1_traj` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "alonso_compare_2_traj",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 103079,
+    "length": 21,
+    "line": 1190,
+    "column": 639
+   },
+   "message": "identifier `alonso_compare_2_traj` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 16041,
+    "length": 24,
+    "line": 161,
+    "column": 5
+   },
+   "message": "`@id(alonso_cost_surface)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 16145,
+    "length": 24,
+    "line": 165,
+    "column": 5
+   },
+   "message": "`@id(alonso_cost_heatmap)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 27820,
+    "length": 15,
+    "line": 305,
+    "column": 5
+   },
+   "message": "`@id(cost_map_1)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 27937,
+    "length": 15,
+    "line": 309,
+    "column": 5
+   },
+   "message": "`@id(cost_map_2)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 58546,
+    "length": 22,
+    "line": 771,
+    "column": 5
+   },
+   "message": "`@id(ours_cost_surface)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 58647,
+    "length": 22,
+    "line": 775,
+    "column": 5
+   },
+   "message": "`@id(ours_cost_heatmap)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 60647,
+    "length": 18,
+    "line": 792,
+    "column": 5
+   },
+   "message": "`@id(sample_traj_1)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 60788,
+    "length": 16,
+    "line": 796,
+    "column": 5
+   },
+   "message": "`@id(conv_traj_1)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 60890,
+    "length": 18,
+    "line": 800,
+    "column": 5
+   },
+   "message": "`@id(sample_traj_2)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 61031,
+    "length": 16,
+    "line": 804,
+    "column": 5
+   },
+   "message": "`@id(conv_traj_2)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 61149,
+    "length": 18,
+    "line": 808,
+    "column": 5
+   },
+   "message": "`@id(sample_traj_3)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 61293,
+    "length": 16,
+    "line": 812,
+    "column": 5
+   },
+   "message": "`@id(conv_traj_3)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 64459,
+    "length": 20,
+    "line": 843,
+    "column": 5
+   },
+   "message": "`@id(sample_traj_ccp)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 64582,
+    "length": 13,
+    "line": 847,
+    "column": 5
+   },
+   "message": "`@id(conv_ccp)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 64703,
+    "length": 13,
+    "line": 851,
+    "column": 5
+   },
+   "message": "`@id(comp_ccp)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 64822,
+    "length": 12,
+    "line": 855,
+    "column": 5
+   },
+   "message": "`@id(acc_ccp)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 69780,
+    "length": 25,
+    "line": 876,
+    "column": 5
+   },
+   "message": "`@id(sample_traj_tracking)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 69911,
+    "length": 25,
+    "line": 880,
+    "column": 5
+   },
+   "message": "`@id(convergence_tracking)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 74489,
+    "length": 24,
+    "line": 922,
+    "column": 5
+   },
+   "message": "`@id(auto_comapre_1_traj)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 74624,
+    "length": 24,
+    "line": 926,
+    "column": 5
+   },
+   "message": "`@id(auto_compare_2_traj)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 75443,
+    "length": 21,
+    "line": 937,
+    "column": 5
+   },
+   "message": "`@id(ours_visi_static)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 75568,
+    "length": 26,
+    "line": 941,
+    "column": 5
+   },
+   "message": "`@id(autochaser_vis_static)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 75698,
+    "length": 25,
+    "line": 945,
+    "column": 5
+   },
+   "message": "`@id(our_auto_acc_compare)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 75839,
+    "length": 30,
+    "line": 949,
+    "column": 5
+   },
+   "message": "`@id(our_auto_comptime_compare)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 83298,
+    "length": 26,
+    "line": 990,
+    "column": 5
+   },
+   "message": "`@id(alonso_compare_1_traj)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 83432,
+    "length": 26,
+    "line": 994,
+    "column": 5
+   },
+   "message": "`@id(alonso_compare_2_traj)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 86949,
+    "length": 21,
+    "line": 1012,
+    "column": 5
+   },
+   "message": "`@id(ours_vis_dynamic)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 87076,
+    "length": 23,
+    "line": 1016,
+    "column": 5
+   },
+   "message": "`@id(alonso_vis_dynamic)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 87213,
+    "length": 22,
+    "line": 1020,
+    "column": 5
+   },
+   "message": "`@id(our_alonso_smooth)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 87348,
+    "length": 24,
+    "line": 1024,
+    "column": 5
+   },
+   "message": "`@id(our_alonso_comptime)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 90922,
+    "length": 17,
+    "line": 1055,
+    "column": 5
+   },
+   "message": "`@id(range_viol_1)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 91035,
+    "length": 17,
+    "line": 1059,
+    "column": 5
+   },
+   "message": "`@id(range_viol_2)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 91150,
+    "length": 17,
+    "line": 1063,
+    "column": 5
+   },
+   "message": "`@id(range_viol_3)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 91263,
+    "length": 17,
+    "line": 1067,
+    "column": 5
+   },
+   "message": "`@id(range_viol_4)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 91379,
+    "length": 17,
+    "line": 1071,
+    "column": 5
+   },
+   "message": "`@id(range_viol_5)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 91492,
+    "length": 17,
+    "line": 1075,
+    "column": 5
+   },
+   "message": "`@id(range_viol_6)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 91608,
+    "length": 17,
+    "line": 1079,
+    "column": 5
+   },
+   "message": "`@id(range_viol_7)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 91721,
+    "length": 17,
+    "line": 1083,
+    "column": 5
+   },
+   "message": "`@id(range_viol_8)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 93268,
+    "length": 21,
+    "line": 1115,
+    "column": 5
+   },
+   "message": "`@id(hardware_snap_1a)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 93371,
+    "length": 21,
+    "line": 1119,
+    "column": 5
+   },
+   "message": "`@id(hardware_snap_1b)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 93479,
+    "length": 21,
+    "line": 1123,
+    "column": 5
+   },
+   "message": "`@id(hardware_snap_2a)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 93586,
+    "length": 21,
+    "line": 1127,
+    "column": 5
+   },
+   "message": "`@id(hardware_snap_2b)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 93690,
+    "length": 21,
+    "line": 1131,
+    "column": 5
+   },
+   "message": "`@id(hardware_snap_3a)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 93795,
+    "length": 21,
+    "line": 1135,
+    "column": 5
+   },
+   "message": "`@id(hardware_snap_3b)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

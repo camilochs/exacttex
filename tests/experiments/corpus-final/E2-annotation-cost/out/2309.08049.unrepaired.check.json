@@ -1,0 +1,153 @@
+{
+ "coverage": 0.032194,
+ "bibliography": {
+  "state": "complete",
+  "entries": 43
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:compare-vpc-proposed-privacy",
+   "span": {
+    "file": "main.xtex",
+    "offset": 32604,
+    "length": 32,
+    "line": 332,
+    "column": 114
+   },
+   "message": "identifier `fig:compare-vpc-proposed-privacy` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:compare-vpc-proposed-utility",
+   "span": {
+    "file": "main.xtex",
+    "offset": 34164,
+    "length": 32,
+    "line": 345,
+    "column": 72
+   },
+   "message": "identifier `fig:compare-vpc-proposed-utility` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:compare-vpc-proposed-privacy",
+   "span": {
+    "file": "main.xtex",
+    "offset": 37775,
+    "length": 32,
+    "line": 385,
+    "column": 167
+   },
+   "message": "identifier `fig:compare-vpc-proposed-privacy` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 17787,
+    "length": 37,
+    "line": 178,
+    "column": 73
+   },
+   "message": "`@id(fig:compare-vpc-proposed-privacy)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 17913,
+    "length": 37,
+    "line": 180,
+    "column": 73
+   },
+   "message": "`@id(fig:compare-vpc-proposed-utility)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 27138,
+    "length": 33,
+    "line": 250,
+    "column": 20
+   },
+   "message": "`@cite(tomashenko2022voiceprivacy)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 27268,
+    "length": 33,
+    "line": 251,
+    "column": 22
+   },
+   "message": "`@cite(tomashenko2022voiceprivacy)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 27397,
+    "length": 23,
+    "line": 252,
+    "column": 19
+   },
+   "message": "`@cite(meyer2023prosody)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 27538,
+    "length": 23,
+    "line": 253,
+    "column": 18
+   },
+   "message": "`@cite(miao2023language)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

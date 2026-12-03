@@ -1,0 +1,190 @@
+{
+ "paper": "1706.10274",
+ "main": "SKM_Main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "SKM_Main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 13,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "source_tex/abstract.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "source_tex/intro.tex",
+   "converted": true,
+   "citations": 10,
+   "citation_keys": 11,
+   "ids": 0,
+   "refs": 4,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "source_tex/related.tex",
+   "converted": true,
+   "citations": 7,
+   "citation_keys": 16,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "source_tex/ARRA_model.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "source_tex/ARRAmodelsection.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 2,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "source_tex/RRAtranslations.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "source_tex/mapRRA97_sec.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "source_tex/algo_MapRRA97.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "source_tex/algo_MapRRA-U.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "source_tex/mapRRA-U_sec.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 1,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "source_tex/ARRA_example.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "source_tex/conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "source_tex/ack.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 3
+ },
+ "check_exit": 0,
+ "coverage": 0.028382,
+ "bibliography": {
+  "state": "complete",
+  "entries": 20
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "SKM_Main.tex": "identical but for the extension an import writes",
+  "source_tex/abstract.tex": "identical",
+  "source_tex/intro.tex": "identical",
+  "source_tex/related.tex": "identical",
+  "source_tex/ARRA_model.tex": "identical",
+  "source_tex/ARRAmodelsection.tex": "identical",
+  "source_tex/RRAtranslations.tex": "identical",
+  "source_tex/mapRRA97_sec.tex": "identical",
+  "source_tex/algo_MapRRA97.tex": "identical",
+  "source_tex/algo_MapRRA-U.tex": "identical",
+  "source_tex/mapRRA-U_sec.tex": "identical",
+  "source_tex/ARRA_example.tex": "identical",
+  "source_tex/conclusion.tex": "identical",
+  "source_tex/ack.tex": "identical"
+ }
+}

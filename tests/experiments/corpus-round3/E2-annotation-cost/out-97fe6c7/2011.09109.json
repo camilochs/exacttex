@@ -1,0 +1,184 @@
+{
+ "paper": "2011.09109",
+ "main": "ms.tex",
+ "files": [
+  {
+   "file": "ms.tex",
+   "chars_before": 10096,
+   "chars_after": 10157,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 11
+  },
+  {
+   "file": "abstract1.tex",
+   "chars_before": 1446,
+   "chars_after": 1446,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "intro.tex",
+   "chars_before": 5865,
+   "chars_after": 5865,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "assumptions.tex",
+   "chars_before": 2712,
+   "chars_after": 2712,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "IndependentController1.tex",
+   "chars_before": 2239,
+   "chars_after": 2239,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "CoupledController_State.tex",
+   "chars_before": 4121,
+   "chars_after": 4121,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "statespace.tex",
+   "chars_before": 2015,
+   "chars_after": 2015,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "egformula1.tex",
+   "chars_before": 7727,
+   "chars_after": 7727,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "expectedvalue1.tex",
+   "chars_before": 1442,
+   "chars_after": 1439,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "proofoftheorem1.tex",
+   "chars_before": 6521,
+   "chars_after": 6521,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "variance2.tex",
+   "chars_before": 3153,
+   "chars_after": 3153,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "simulations_lean.tex",
+   "chars_before": 9531,
+   "chars_after": 9525,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 12,
+ "chars_before": 56868,
+ "chars_after": 56920,
+ "delta_pct": 0.09143982556094817,
+ "unrepaired": {
+  "chars_after": 60479,
+  "chars_before": 60422,
+  "converted_files": 13,
+  "check_exit": 0,
+  "coverage": 0.010821,
+  "bibliography": {
+   "state": "complete",
+   "entries": 25
+  },
+  "errors": 0,
+  "advisories": 0,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": 0.0943364999503492
+ },
+ "stats": {
+  "cite_cmds_live": 2,
+  "cite_keys_live": 4,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 13,
+  "labels_outside_grammar": 0,
+  "refs_live": 5,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 3,
+  "cite_cmds_annotated": 2,
+  "cite_keys_annotated": 4,
+  "ids_annotated": 12,
+  "refs_annotated": 2,
+  "inputs_root": 12,
+  "inputs_imported": 11,
+  "inputs_left": 1,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 5,
+  "revert_rounds": 1,
+  "import_leaks": 1
+ },
+ "leaks": [
+  {
+   "file": "ms.tex",
+   "line": 59,
+   "token": "@import(\"gainlossdynamics.xtex\")",
+   "wrapper": "?",
+   "context": "\\input{gainlossdynamics}"
+  },
+  {
+   "file": "ms.tex",
+   "line": 64,
+   "token": "@id(sec:thmproof)",
+   "wrapper": "?",
+   "context": "\\section{Proof of the Theorem}\\label{sec:thmproof}"
+  },
+  {
+   "file": "proofoftheorem1.tex",
+   "line": 4,
+   "token": "@ref(sec:ccsls_setup)",
+   "wrapper": "?",
+   "context": "For fixed \\m{I_{_{01}}, I_{_{02}}, K_1, K_2}, all positive, and \\m{0<|\\coupling|<1}, we prove that the expected value of the gain-loss function, \\m{\\Exp{g(N)}},"
+  },
+  {
+   "file": "proofoftheorem1.tex",
+   "line": 29,
+   "token": "@ref(cond2)",
+   "wrapper": "?",
+   "context": "\\ref{cond2} & \\checkmark                                                       & \\checkmark                                                         & \\checkmark"
+  },
+  {
+   "file": "proofoftheorem1.tex",
+   "line": 30,
+   "token": "@ref(cond3)",
+   "wrapper": "?",
+   "context": "\\ref{cond3} & \\checkmark                                                       & \\checkmark                                                         & \\checkmark"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.010822,
+ "bibliography": {
+  "state": "complete",
+  "entries": 25
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

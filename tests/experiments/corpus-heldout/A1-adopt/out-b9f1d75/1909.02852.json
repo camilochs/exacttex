@@ -1,0 +1,181 @@
+{
+ "paper": "1909.02852",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 12,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "abstract.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "intoduction.tex",
+   "converted": true,
+   "citations": 11,
+   "citation_keys": 11,
+   "ids": 1,
+   "refs": 9,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "overview.tex",
+   "converted": true,
+   "citations": 7,
+   "citation_keys": 7,
+   "ids": 8,
+   "refs": 3,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "LinkFree.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 6,
+   "refs": 30,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "SOFT.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 7,
+   "refs": 23,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "mm.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "results.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 5,
+   "ids": 2,
+   "refs": 11,
+   "imports": 0,
+   "left": 5,
+   "reason": ""
+  },
+  {
+   "file": "related_work.tex",
+   "converted": true,
+   "citations": 11,
+   "citation_keys": 11,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "appendix_terminology.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 5,
+   "refs": 6,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "link_free_correctness_gali.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 2,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "soft_correctness_gali.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 3,
+   "imports": 0,
+   "left": 4,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 10,
+  "\\input is converted in the root file only": 10
+ },
+ "check_exit": 0,
+ "coverage": 0.0209,
+ "bibliography": {
+  "state": "complete",
+  "entries": 48
+ },
+ "errors": [],
+ "advisories": {
+  "XT2004": 32
+ },
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "abstract.tex": "identical",
+  "intoduction.tex": "identical",
+  "overview.tex": "identical",
+  "LinkFree.tex": "identical",
+  "SOFT.tex": "identical",
+  "mm.tex": "identical",
+  "results.tex": "identical",
+  "related_work.tex": "identical",
+  "conclusion.tex": "identical",
+  "appendix_terminology.tex": "identical",
+  "link_free_correctness_gali.tex": "identical",
+  "soft_correctness_gali.tex": "identical"
+ }
+}

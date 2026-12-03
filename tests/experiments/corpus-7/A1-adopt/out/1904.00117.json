@@ -1,0 +1,46 @@
+{
+ "paper": "1904.00117",
+ "main": "gestalt_arxiv_clean.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "gestalt_arxiv_clean.tex",
+   "converted": true,
+   "citations": 49,
+   "citation_keys": 50,
+   "ids": 50,
+   "refs": 63,
+   "imports": 0,
+   "left": 9,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 9
+ },
+ "check_exit": 1,
+ "coverage": 0.030019,
+ "bibliography": {
+  "state": "complete",
+  "entries": 39
+ },
+ "errors": [
+  {
+   "code": "XT1020",
+   "name": "table:target_lam_correlation",
+   "file": "gestalt_arxiv_clean.xtex",
+   "line": 444,
+   "message": "prose says `Table` but `table:target_lam_correlation` is a figure"
+  },
+  {
+   "code": "XT1020",
+   "name": "table:specialization",
+   "file": "gestalt_arxiv_clean.xtex",
+   "line": 460,
+   "message": "prose says `Table` but `table:specialization` is a figure"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

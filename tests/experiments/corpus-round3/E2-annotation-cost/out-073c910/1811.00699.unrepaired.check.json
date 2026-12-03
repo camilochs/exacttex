@@ -1,0 +1,25 @@
+{
+ "coverage": 0.003575,
+ "bibliography": {
+  "state": "complete",
+  "entries": 34
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "section2.xtex",
+    "offset": 8329,
+    "length": 15,
+    "line": 117,
+    "column": 59
+   },
+   "message": "`@ref(def:qgdbs)` is inside an argument of `\\hide`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

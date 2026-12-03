@@ -1,0 +1,35 @@
+{
+ "paper": "1905.11934",
+ "main": "MINOR_manuscript.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "MINOR_manuscript.tex",
+   "converted": true,
+   "citations": 69,
+   "citation_keys": 83,
+   "ids": 77,
+   "refs": 82,
+   "imports": 0,
+   "left": 13,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 3,
+  "a star or an optional argument keeps the citation as written": 10
+ },
+ "check_exit": 0,
+ "coverage": 0.036321,
+ "bibliography": {
+  "state": "complete",
+  "entries": 55
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "MINOR_manuscript.tex": "identical"
+ }
+}

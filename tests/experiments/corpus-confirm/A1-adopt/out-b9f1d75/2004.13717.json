@@ -1,0 +1,41 @@
+{
+ "paper": "2004.13717",
+ "main": "IGpaper5AG.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "IGpaper5AG.tex",
+   "converted": true,
+   "citations": 85,
+   "citation_keys": 129,
+   "ids": 68,
+   "refs": 102,
+   "imports": 0,
+   "left": 261,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a star or an optional argument keeps the citation as written": 1,
+  "a key is outside the grammar's bibkey, or the list carries spaces": 5,
+  "the identifier is outside the grammar's ident": 3,
+  "no .tex file exists at that path beside the root": 252
+ },
+ "check_exit": 1,
+ "coverage": 0.002669,
+ "bibliography": {
+  "state": "complete",
+  "entries": 81
+ },
+ "errors": [
+  {
+   "code": "XT1020",
+   "name": "table:addsch",
+   "file": "IGpaper5AG.xtex",
+   "line": 602,
+   "message": "prose says `Appendix` but `table:addsch` is a table"
+  }
+ ],
+ "advisories": {}
+}

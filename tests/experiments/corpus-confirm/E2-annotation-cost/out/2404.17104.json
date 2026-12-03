@@ -1,0 +1,106 @@
+{
+ "paper": "2404.17104",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 7768,
+   "chars_after": 7805,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 5
+  },
+  {
+   "file": "files/1_intro.tex",
+   "chars_before": 5495,
+   "chars_after": 5492,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "files/2_relatedworks.tex",
+   "chars_before": 5432,
+   "chars_after": 5429,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "files/3_study.tex",
+   "chars_before": 9892,
+   "chars_after": 9889,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "files/4_discussion.tex",
+   "chars_before": 9896,
+   "chars_after": 9893,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "files/5_conclusion.tex",
+   "chars_before": 531,
+   "chars_after": 531,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 6,
+ "chars_before": 39014,
+ "chars_after": 39039,
+ "delta_pct": 0.06407956118316502,
+ "unrepaired": {
+  "chars_after": 39039,
+  "chars_before": 39014,
+  "converted_files": 6,
+  "check_exit": 0,
+  "coverage": 0.014907,
+  "bibliography": {
+   "state": "complete",
+   "entries": 52
+  },
+  "errors": 0,
+  "advisories": 0,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": 0.06407956118316502
+ },
+ "stats": {
+  "cite_cmds_live": 22,
+  "cite_keys_live": 34,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 7,
+  "other_cite_cmds": 0,
+  "labels_live": 8,
+  "labels_outside_grammar": 3,
+  "refs_live": 9,
+  "refs_outside_grammar": 8,
+  "other_ref_cmds": 0,
+  "float_envs": 3,
+  "cite_cmds_annotated": 15,
+  "cite_keys_annotated": 15,
+  "ids_annotated": 5,
+  "refs_annotated": 1,
+  "inputs_root": 5,
+  "inputs_imported": 5,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.014907,
+ "bibliography": {
+  "state": "complete",
+  "entries": 52
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

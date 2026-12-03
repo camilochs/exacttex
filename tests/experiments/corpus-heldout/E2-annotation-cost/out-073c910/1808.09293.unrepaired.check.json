@@ -1,0 +1,41 @@
+{
+ "coverage": 0.028036,
+ "bibliography": {
+  "state": "complete",
+  "entries": 19
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:InternetEcosystem",
+   "span": {
+    "file": "SummaryA2RDv1.xtex",
+    "offset": 3380,
+    "length": 21,
+    "line": 92,
+    "column": 347
+   },
+   "message": "identifier `fig:InternetEcosystem` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "SummaryA2RDv1.xtex",
+    "offset": 3654,
+    "length": 26,
+    "line": 99,
+    "column": 1
+   },
+   "message": "`@id(fig:InternetEcosystem)` is inside an argument of `\\afterpage`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

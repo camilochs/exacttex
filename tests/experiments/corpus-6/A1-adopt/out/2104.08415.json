@@ -1,0 +1,144 @@
+{
+ "paper": "2104.08415",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 9,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "macros.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 5,
+   "reason": ""
+  },
+  {
+   "file": "defns.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "abstract.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "intro.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 13,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "simulator.tex",
+   "converted": true,
+   "citations": 9,
+   "citation_keys": 10,
+   "ids": 6,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "risk_model.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 7,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "learning.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "related.tex",
+   "converted": true,
+   "citations": 4,
+   "citation_keys": 6,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "discussion.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "the identifier is outside the grammar's ident": 5,
+  "\\input is converted in the root file only": 3
+ },
+ "check_exit": 0,
+ "coverage": 0.010243,
+ "bibliography": {
+  "state": "complete",
+  "entries": 95
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "macros.tex": "identical",
+  "defns.tex": "identical",
+  "abstract.tex": "identical",
+  "intro.tex": "identical",
+  "simulator.tex": "identical",
+  "risk_model.tex": "identical",
+  "learning.tex": "identical",
+  "related.tex": "identical",
+  "discussion.tex": "identical"
+ }
+}

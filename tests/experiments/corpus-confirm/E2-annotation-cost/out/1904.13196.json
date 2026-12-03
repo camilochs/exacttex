@@ -1,0 +1,137 @@
+{
+ "paper": "1904.13196",
+ "main": "iosart2x.tex",
+ "files": [
+  {
+   "file": "iosart2x.tex",
+   "chars_before": 80192,
+   "chars_after": 80075,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 80192,
+ "chars_after": 80075,
+ "delta_pct": -0.1458998403830806,
+ "unrepaired": {
+  "chars_after": 80051,
+  "chars_before": 80192,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.038351,
+  "bibliography": {
+   "state": "complete",
+   "entries": 39
+  },
+  "errors": 1,
+  "advisories": 8,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.17582801276935356
+ },
+ "stats": {
+  "cite_cmds_live": 36,
+  "cite_keys_live": 42,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 1,
+  "other_cite_cmds": 0,
+  "labels_live": 47,
+  "labels_outside_grammar": 0,
+  "refs_live": 49,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 16,
+  "cite_cmds_annotated": 35,
+  "cite_keys_annotated": 40,
+  "ids_annotated": 39,
+  "refs_annotated": 48,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 1,
+  "leaks_reverted": 8,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "iosart2x.tex",
+   "line": 186,
+   "token": "@id(fig:test_data_boden)",
+   "wrapper": "?",
+   "context": "\\subfigure[Test data Boden]{\\includegraphics[width=0.20\\textwidth]{Image/test_data_boden.png} \\label{fig:test_data_boden}}"
+  },
+  {
+   "file": "iosart2x.tex",
+   "line": 187,
+   "token": "@id(fig:train_data_boden)",
+   "wrapper": "?",
+   "context": "\\subfigure[Train data Boden]{\\includegraphics[width=0.20\\textwidth]{Image/train_data_boden.png} \\label{fig:train_data_boden}} \\\\"
+  },
+  {
+   "file": "iosart2x.tex",
+   "line": 188,
+   "token": "@id(fig:test_data_stockholm)",
+   "wrapper": "?",
+   "context": "\\subfigure[Test data Stockholm]{\\includegraphics[width=0.20\\textwidth]{Image/test_data_stockholm.png} \\label{fig:test_data_stockholm}}"
+  },
+  {
+   "file": "iosart2x.tex",
+   "line": 189,
+   "token": "@id(fig:train_data_stockholm)",
+   "wrapper": "?",
+   "context": "\\subfigure[Train data Stockholm]{\\includegraphics[width=0.20\\textwidth]{Image/train_data_stockholm.png} \\label{fig:train_data_stockholm}}"
+  },
+  {
+   "file": "iosart2x.tex",
+   "line": 613,
+   "token": "@id(fig:results1)",
+   "wrapper": "?",
+   "context": "\\subfigure[Trained on Stockholm, used on Stockholm test data.]{\\includegraphics[width=0.20\\textwidth]{Image/results1.png} \\label{fig:results1}}"
+  },
+  {
+   "file": "iosart2x.tex",
+   "line": 614,
+   "token": "@id(fig:results2)",
+   "wrapper": "?",
+   "context": "\\subfigure[Trained on Stockholm, used on Boden test data]{\\includegraphics[width=0.20\\textwidth]{Image/results2.png} \\label{fig:results2}} \\\\"
+  },
+  {
+   "file": "iosart2x.tex",
+   "line": 615,
+   "token": "@id(fig:results3)",
+   "wrapper": "?",
+   "context": "\\subfigure[Trained on Boden, used on Boden test data]{\\includegraphics[width=0.20\\textwidth]{Image/results3.png} \\label{fig:results3}}"
+  },
+  {
+   "file": "iosart2x.tex",
+   "line": 616,
+   "token": "@id(fig:results4)",
+   "wrapper": "?",
+   "context": "\\subfigure[Trained on Boden, used on Stockholm test data]{\\includegraphics[width=0.20\\textwidth]{Image/results4.png} \\label{fig:results4}}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "fig:results3",
+   "file": "iosart2x.xtex",
+   "line": 609,
+   "message": "identifier `fig:results3` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:results3} exists (2x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.038114,
+ "bibliography": {
+  "state": "complete",
+  "entries": 39
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

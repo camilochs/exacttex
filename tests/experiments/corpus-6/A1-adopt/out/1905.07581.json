@@ -1,0 +1,100 @@
+{
+ "paper": "1905.07581",
+ "main": "paper.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "paper.tex",
+   "converted": true,
+   "citations": 16,
+   "citation_keys": 16,
+   "ids": 21,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 1,
+ "coverage": 0.01911,
+ "bibliography": {
+  "state": "complete",
+  "entries": 16
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "eq:3",
+   "file": "paper.xtex",
+   "line": 125,
+   "message": "identifier `eq:3` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:3",
+   "file": "paper.xtex",
+   "line": 156,
+   "message": "identifier `eq:3` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:3",
+   "file": "paper.xtex",
+   "line": 201,
+   "message": "identifier `eq:3` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:3",
+   "file": "paper.xtex",
+   "line": 204,
+   "message": "identifier `eq:3` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:3",
+   "file": "paper.xtex",
+   "line": 210,
+   "message": "identifier `eq:3` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:3",
+   "file": "paper.xtex",
+   "line": 213,
+   "message": "identifier `eq:3` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:3",
+   "file": "paper.xtex",
+   "line": 216,
+   "message": "identifier `eq:3` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:3",
+   "file": "paper.xtex",
+   "line": 233,
+   "message": "identifier `eq:3` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:3",
+   "file": "paper.xtex",
+   "line": 243,
+   "message": "identifier `eq:3` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:3",
+   "file": "paper.xtex",
+   "line": 265,
+   "message": "identifier `eq:3` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

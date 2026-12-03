@@ -1,0 +1,25 @@
+{
+ "coverage": 0.044583,
+ "bibliography": {
+  "state": "complete",
+  "entries": 64
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "qPA4_A2NA1A1.xtex",
+    "offset": 7639,
+    "length": 28,
+    "line": 196,
+    "column": 17
+   },
+   "message": "`@cite(nakazono2023higerA4A6)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

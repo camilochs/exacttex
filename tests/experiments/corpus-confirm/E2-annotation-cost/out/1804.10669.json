@@ -1,0 +1,216 @@
+{
+ "paper": "1804.10669",
+ "main": "interspeech-2018/interspeech-2018.archive.tex",
+ "files": [
+  {
+   "file": "interspeech-2018/interspeech-2018.archive.tex",
+   "chars_before": 13678,
+   "chars_after": 13679,
+   "emitted": false,
+   "identity": "missing"
+  },
+  {
+   "file": "interspeech-2018/related_work.tex",
+   "chars_before": 5120,
+   "chars_after": 5120,
+   "emitted": false,
+   "identity": "missing"
+  },
+  {
+   "file": "interspeech-2018/approach.tex",
+   "chars_before": 10320,
+   "chars_after": 10314,
+   "emitted": false,
+   "identity": "missing"
+  },
+  {
+   "file": "interspeech-2018/implementation.tex",
+   "chars_before": 5868,
+   "chars_after": 5868,
+   "emitted": false,
+   "identity": "missing"
+  },
+  {
+   "file": "interspeech-2018/results.tex",
+   "chars_before": 3419,
+   "chars_after": 3413,
+   "emitted": false,
+   "identity": "missing"
+  }
+ ],
+ "converted_files": 5,
+ "chars_before": 38405,
+ "chars_after": 38394,
+ "delta_pct": -0.0286421038927223,
+ "unrepaired": {
+  "chars_after": 38394,
+  "chars_before": 38405,
+  "converted_files": 5,
+  "check_exit": 1,
+  "coverage": 0.034725,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "`main.bib` could not be read"
+  },
+  "errors": 4,
+  "advisories": 1,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.0286421038927223
+ },
+ "stats": {
+  "cite_cmds_live": 31,
+  "cite_keys_live": 40,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 5,
+  "other_cite_cmds": 0,
+  "labels_live": 9,
+  "labels_outside_grammar": 0,
+  "refs_live": 11,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 4,
+  "cite_cmds_annotated": 26,
+  "cite_keys_annotated": 27,
+  "ids_annotated": 9,
+  "refs_annotated": 11,
+  "inputs_root": 4,
+  "inputs_imported": 4,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [
+  {
+   "code": "XT1009",
+   "name": "interspeech-2018/related_work.xtex",
+   "file": "interspeech-2018/interspeech-2018.archive.xtex",
+   "line": 109,
+   "message": "import path `interspeech-2018/related_work.xtex` does not resolve",
+   "classification": "unexpected code, not reverted",
+   "reverted": false
+  },
+  {
+   "code": "XT1009",
+   "name": "interspeech-2018/approach.xtex",
+   "file": "interspeech-2018/interspeech-2018.archive.xtex",
+   "line": 113,
+   "message": "import path `interspeech-2018/approach.xtex` does not resolve",
+   "classification": "unexpected code, not reverted",
+   "reverted": false
+  },
+  {
+   "code": "XT1009",
+   "name": "interspeech-2018/implementation.xtex",
+   "file": "interspeech-2018/interspeech-2018.archive.xtex",
+   "line": 118,
+   "message": "import path `interspeech-2018/implementation.xtex` does not resolve",
+   "classification": "unexpected code, not reverted",
+   "reverted": false
+  },
+  {
+   "code": "XT1009",
+   "name": "interspeech-2018/results.xtex",
+   "file": "interspeech-2018/interspeech-2018.archive.xtex",
+   "line": 122,
+   "message": "import path `interspeech-2018/results.xtex` does not resolve",
+   "classification": "unexpected code, not reverted",
+   "reverted": false
+  }
+ ],
+ "check_exit": 1,
+ "build_exit": 1,
+ "coverage": 0.034725,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`main.bib` could not be read"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "interspeech-2018/interspeech-2018.archive.xtex",
+    "offset": 4032,
+    "length": 15,
+    "line": 63,
+    "column": 198
+   },
+   "message": "citation checking unavailable: `main.bib` could not be read",
+   "related": []
+  },
+  {
+   "code": "XT1009",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "interspeech-2018/related_work.xtex",
+   "span": {
+    "file": "interspeech-2018/interspeech-2018.archive.xtex",
+    "offset": 11187,
+    "length": 45,
+    "line": 109,
+    "column": 1
+   },
+   "message": "import path `interspeech-2018/related_work.xtex` does not resolve",
+   "related": []
+  },
+  {
+   "code": "XT1009",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "interspeech-2018/approach.xtex",
+   "span": {
+    "file": "interspeech-2018/interspeech-2018.archive.xtex",
+    "offset": 11268,
+    "length": 41,
+    "line": 113,
+    "column": 1
+   },
+   "message": "import path `interspeech-2018/approach.xtex` does not resolve",
+   "related": []
+  },
+  {
+   "code": "XT1009",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "interspeech-2018/implementation.xtex",
+   "span": {
+    "file": "interspeech-2018/interspeech-2018.archive.xtex",
+    "offset": 11380,
+    "length": 47,
+    "line": 118,
+    "column": 1
+   },
+   "message": "import path `interspeech-2018/implementation.xtex` does not resolve",
+   "related": []
+  },
+  {
+   "code": "XT1009",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "interspeech-2018/results.xtex",
+   "span": {
+    "file": "interspeech-2018/interspeech-2018.archive.xtex",
+    "offset": 11461,
+    "length": 40,
+    "line": 122,
+    "column": 1
+   },
+   "message": "import path `interspeech-2018/results.xtex` does not resolve",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": "error: interspeech-2018/interspeech-2018.archive.xtex does not pass the check (4 errors above); nothing was written\n"
+}

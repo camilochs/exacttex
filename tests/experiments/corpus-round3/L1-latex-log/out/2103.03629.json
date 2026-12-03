@@ -1,0 +1,28 @@
+{
+ "paper": "2103.03629",
+ "main": "samplepaper.tex",
+ "exit": 0,
+ "secs": 1.5,
+ "pdf": true,
+ "log": true,
+ "shipped_bbl": true,
+ "latex_errors": 0,
+ "undefined_references": [],
+ "undefined_citations": [
+  "paszke2019pytorch"
+ ],
+ "labels_defined_twice": [],
+ "aux_labels": {
+  "sec:introduction": "section.1",
+  "fig:framework": "figure.caption.2",
+  "eq:loss_pre_train": "equation.1",
+  "sec:fine_tune": "subsection.3.2",
+  "eq:loss_fine_tune": "equation.2",
+  "tab:main": "table.caption.3",
+  "tab:semi-results": "table.caption.4",
+  "tab:supervise-result": "table.caption.5",
+  "tab:chexpert": "table.caption.6",
+  "tab:isic": "table.caption.6",
+  "tab:ablation": "table.caption.7"
+ }
+}

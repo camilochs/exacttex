@@ -1,0 +1,156 @@
+{
+ "paper": "2207.03384",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 10,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "commands.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "00_abstract.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "01_introduction.tex",
+   "converted": true,
+   "citations": 8,
+   "citation_keys": 10,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "02_related_work.tex",
+   "converted": true,
+   "citations": 10,
+   "citation_keys": 10,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "03_background.tex",
+   "converted": true,
+   "citations": 16,
+   "citation_keys": 16,
+   "ids": 4,
+   "refs": 1,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "04_framework.tex",
+   "converted": true,
+   "citations": 4,
+   "citation_keys": 4,
+   "ids": 6,
+   "refs": 16,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "05_experimental.tex",
+   "converted": true,
+   "citations": 7,
+   "citation_keys": 8,
+   "ids": 3,
+   "refs": 3,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "06_evaluation.tex",
+   "converted": true,
+   "citations": 8,
+   "citation_keys": 8,
+   "ids": 10,
+   "refs": 18,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "08_conclusion.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "09_appendix.tex",
+   "converted": true,
+   "citations": 4,
+   "citation_keys": 4,
+   "ids": 6,
+   "refs": 9,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 1,
+  "\\input is converted in the root file only": 3
+ },
+ "check_exit": 0,
+ "coverage": 0.025555,
+ "bibliography": {
+  "state": "complete",
+  "entries": 68
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "commands.tex": "identical",
+  "00_abstract.tex": "identical",
+  "01_introduction.tex": "identical",
+  "02_related_work.tex": "identical",
+  "03_background.tex": "identical",
+  "04_framework.tex": "identical",
+  "05_experimental.tex": "identical",
+  "06_evaluation.tex": "identical",
+  "08_conclusion.tex": "identical",
+  "09_appendix.tex": "identical"
+ }
+}

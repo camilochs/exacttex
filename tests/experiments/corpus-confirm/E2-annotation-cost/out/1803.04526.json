@@ -1,0 +1,113 @@
+{
+ "paper": "1803.04526",
+ "main": "dv2018arxiv.tex",
+ "files": [
+  {
+   "file": "dv2018arxiv.tex",
+   "chars_before": 188430,
+   "chars_after": 188259,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 188430,
+ "chars_after": 188259,
+ "delta_pct": -0.09074988059226238,
+ "unrepaired": {
+  "chars_after": 188253,
+  "chars_before": 188430,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.023968,
+  "bibliography": {
+   "state": "complete",
+   "entries": 89
+  },
+  "errors": 3,
+  "advisories": 2,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.09393408692883298
+ },
+ "stats": {
+  "cite_cmds_live": 109,
+  "cite_keys_live": 175,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 37,
+  "other_cite_cmds": 0,
+  "labels_live": 59,
+  "labels_outside_grammar": 0,
+  "refs_live": 82,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 26,
+  "cite_cmds_annotated": 72,
+  "cite_keys_annotated": 72,
+  "ids_annotated": 57,
+  "refs_annotated": 79,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 3,
+  "leaks_reverted": 2,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "dv2018arxiv.tex",
+   "line": 240,
+   "token": "@id(t1)",
+   "wrapper": "tablecaption",
+   "context": "\\tablecaption{Rolling Band Artifact Severity Levels\\label{t1}}"
+  },
+  {
+   "file": "dv2018arxiv.tex",
+   "line": 701,
+   "token": "@id(t2)",
+   "wrapper": "tablecaption",
+   "context": "\\tablecaption{Q1--Q17 DR25 Optical Ghost Diagnostic Results for Representative KOIs\\label{t2}}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "t1",
+   "file": "dv2018arxiv.xtex",
+   "line": 224,
+   "message": "identifier `t1` is not declared",
+   "classification": "compiler-unreachable: \\label{t1} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "t2",
+   "file": "dv2018arxiv.xtex",
+   "line": 682,
+   "message": "identifier `t2` is not declared",
+   "classification": "compiler-unreachable: \\label{t2} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "t1",
+   "file": "dv2018arxiv.xtex",
+   "line": 809,
+   "message": "identifier `t1` is not declared",
+   "classification": "compiler-unreachable: \\label{t1} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.023839,
+ "bibliography": {
+  "state": "complete",
+  "entries": 89
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

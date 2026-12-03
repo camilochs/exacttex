@@ -1,0 +1,59 @@
+{
+ "paper": "2412.13993",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 29,
+   "citation_keys": 29,
+   "ids": 27,
+   "refs": 29,
+   "imports": 0,
+   "left": 6,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 6
+ },
+ "check_exit": 1,
+ "coverage": 0.034484,
+ "bibliography": {
+  "state": "complete",
+  "entries": 166
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "fig:vel_mse",
+   "file": "main.xtex",
+   "line": 580,
+   "message": "identifier `fig:vel_mse` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:vel_std",
+   "file": "main.xtex",
+   "line": 585,
+   "message": "identifier `fig:vel_std` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:second",
+   "file": "main.xtex",
+   "line": 614,
+   "message": "identifier `fig:second` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:third",
+   "file": "main.xtex",
+   "line": 619,
+   "message": "identifier `fig:third` is already declared"
+  }
+ ],
+ "advisories": {}
+}

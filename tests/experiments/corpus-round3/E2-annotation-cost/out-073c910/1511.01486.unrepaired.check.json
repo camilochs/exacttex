@@ -1,0 +1,117 @@
+{
+ "coverage": 0.033872,
+ "bibliography": {
+  "state": "complete",
+  "entries": 42
+ },
+ "diagnostics": [
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "equation",
+   "name": "cur_dnsy",
+   "span": {
+    "file": "Joseph_helimagnet_PRB.xtex",
+    "offset": 48383,
+    "length": 13,
+    "line": 500,
+    "column": 17
+   },
+   "message": "identifier `cur_dnsy` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "Joseph_helimagnet_PRB.xtex",
+      "offset": 24577,
+      "length": 13,
+      "line": 225,
+      "column": 17
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "equation",
+   "name": "cur_dnsy",
+   "span": {
+    "file": "Joseph_helimagnet_PRB.xtex",
+    "offset": 48548,
+    "length": 13,
+    "line": 504,
+    "column": 17
+   },
+   "message": "identifier `cur_dnsy` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "Joseph_helimagnet_PRB.xtex",
+      "offset": 24577,
+      "length": 13,
+      "line": 225,
+      "column": 17
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "equation",
+   "name": "cur_dnsy",
+   "span": {
+    "file": "Joseph_helimagnet_PRB.xtex",
+    "offset": 49535,
+    "length": 13,
+    "line": 510,
+    "column": 17
+   },
+   "message": "identifier `cur_dnsy` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "Joseph_helimagnet_PRB.xtex",
+      "offset": 24577,
+      "length": 13,
+      "line": 225,
+      "column": 17
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "equation",
+   "name": "cur_dnsy",
+   "span": {
+    "file": "Joseph_helimagnet_PRB.xtex",
+    "offset": 49703,
+    "length": 13,
+    "line": 514,
+    "column": 17
+   },
+   "message": "identifier `cur_dnsy` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "Joseph_helimagnet_PRB.xtex",
+      "offset": 24577,
+      "length": 13,
+      "line": 225,
+      "column": 17
+     }
+    }
+   ]
+  }
+ ]
+}

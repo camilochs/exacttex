@@ -1,0 +1,312 @@
+{
+ "paper": "1606.05253",
+ "main": "nature2_LT.tex",
+ "files": [
+  {
+   "file": "nature2_LT.tex",
+   "chars_before": 65536,
+   "chars_after": 65524,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 65536,
+ "chars_after": 65524,
+ "delta_pct": -0.018310546875,
+ "unrepaired": {
+  "chars_after": 65500,
+  "chars_before": 65536,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.016947,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "the document declares no bibliography"
+  },
+  "errors": 0,
+  "advisories": 1,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.054931640625
+ },
+ "stats": {
+  "cite_cmds_live": 36,
+  "cite_keys_live": 59,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 12,
+  "labels_outside_grammar": 0,
+  "refs_live": 35,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 9,
+  "cite_cmds_annotated": 21,
+  "cite_keys_annotated": 38,
+  "ids_annotated": 4,
+  "refs_annotated": 26,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 32,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "nature2_LT.tex",
+   "line": 480,
+   "token": "@id(sec:methods)",
+   "wrapper": "?",
+   "context": "\\section{Methods}\\label{sec:methods}"
+  },
+  {
+   "file": "nature2_LT.tex",
+   "line": 488,
+   "token": "@id(fig:potentials)",
+   "wrapper": "caption",
+   "context": "\\caption{\\label{fig:potentials}Interaction potentials. a) Isotropic square-well like interaction as a function of the distance of the centres of the spherical m"
+  },
+  {
+   "file": "nature2_LT.tex",
+   "line": 488,
+   "token": "@cite(Coluzza2014,Miyazawa1996,Betancourt1999)",
+   "wrapper": "?",
+   "context": "\\caption{\\label{fig:potentials}Interaction potentials. a) Isotropic square-well like interaction as a function of the distance of the centres of the spherical m"
+  },
+  {
+   "file": "nature2_LT.tex",
+   "line": 491,
+   "token": "@cite(Gutin1993a,Shakhnovich1993a,Pande2000)",
+   "wrapper": "?",
+   "context": "A guiding theory for heteropolymer designability is given by the Random Energy Model (REM)~\\cite{Gutin1993a,Shakhnovich1993a,Pande2000}."
+  },
+  {
+   "file": "nature2_LT.tex",
+   "line": 492,
+   "token": "@cite(Pande2000)",
+   "wrapper": "?",
+   "context": "A clear review can be found in the seminal works of Pande \\textit{et al.}~\\cite{Pande2000}, where it is shown how the designability of a heteropolymer increases"
+  },
+  {
+   "file": "nature2_LT.tex",
+   "line": 497,
+   "token": "@cite(Coluzza2013,Coluzza2012c)",
+   "wrapper": "?",
+   "context": "Here we will use the patchy polymer model~\\cite{Coluzza2013,Coluzza2012c} that has already been proven to be effective to refold artificial sequences into uniqu"
+  },
+  {
+   "file": "nature2_LT.tex",
+   "line": 497,
+   "token": "@ref(fig:potentials)",
+   "wrapper": "?",
+   "context": "Here we will use the patchy polymer model~\\cite{Coluzza2013,Coluzza2012c} that has already been proven to be effective to refold artificial sequences into uniqu"
+  },
+  {
+   "file": "nature2_LT.tex",
+   "line": 505,
+   "token": "@cite(Coluzza2014,Coluzza2011)",
+   "wrapper": "?",
+   "context": "where $r$ is the distance of the centres of the beads and $R_{bead}$ is the hard core radius, which is the same for each bead. $\\epsilon_{AB}$ is a different pr"
+  },
+  {
+   "file": "nature2_LT.tex",
+   "line": 507,
+   "token": "@cite(Irback2000)",
+   "wrapper": "?",
+   "context": "As directional interaction between the patches we employ the potential derived by Irb\\\"{a}ck et al.~\\cite{Irback2000}, commonly used to model hydrogen bonds. It"
+  },
+  {
+   "file": "nature2_LT.tex",
+   "line": 507,
+   "token": "@ref(fig:potentials)",
+   "wrapper": "?",
+   "context": "As directional interaction between the patches we employ the potential derived by Irb\\\"{a}ck et al.~\\cite{Irback2000}, commonly used to model hydrogen bonds. It"
+  },
+  {
+   "file": "nature2_LT.tex",
+   "line": 515,
+   "token": "@ref(fig:potentials)",
+   "wrapper": "?",
+   "context": "Here $R$ is the distance of the patches as in Fig.~\\ref{fig:potentials} (right inset), $\\epsilon_{p}=3.1~k_BT$ and $\\nu=2$~\\cite{Irback2000} while we set $\\sigm"
+  },
+  {
+   "file": "nature2_LT.tex",
+   "line": 515,
+   "token": "@cite(Irback2000)",
+   "wrapper": "?",
+   "context": "Here $R$ is the distance of the patches as in Fig.~\\ref{fig:potentials} (right inset), $\\epsilon_{p}=3.1~k_BT$ and $\\nu=2$~\\cite{Irback2000} while we set $\\sigm"
+  },
+  {
+   "file": "nature2_LT.tex",
+   "line": 516,
+   "token": "@cite(Coluzza2012c)",
+   "wrapper": "?",
+   "context": "The scaling factor $s$ is chosen to not over favour the patch contribution over the isotropic one. If its value is too large all sequences form regular structur"
+  },
+  {
+   "file": "nature2_LT.tex",
+   "line": 517,
+   "token": "@cite(Coluzza2012c)",
+   "wrapper": "?",
+   "context": "In order to find if the system is designable or not, we identify for each configuration of the patches and an alphabet size at least one pattern (sequence) that"
+  },
+  {
+   "file": "nature2_LT.tex",
+   "line": 517,
+   "token": "@cite(Coluzza2012c)",
+   "wrapper": "?",
+   "context": "In order to find if the system is designable or not, we identify for each configuration of the patches and an alphabet size at least one pattern (sequence) that"
+  },
+  {
+   "file": "nature2_LT.tex",
+   "line": 517,
+   "token": "@cite(Coluzza2005)",
+   "wrapper": "?",
+   "context": "In order to find if the system is designable or not, we identify for each configuration of the patches and an alphabet size at least one pattern (sequence) that"
+  },
+  {
+   "file": "nature2_LT.tex",
+   "line": 518,
+   "token": "@cite(Coluzza2012c)",
+   "wrapper": "?",
+   "context": "To increase the chances to find such a pattern, we first perform a SEEK MC simulation~\\cite{Coluzza2012c}, in order to find potentially designable target struct"
+  },
+  {
+   "file": "nature2_LT.tex",
+   "line": 518,
+   "token": "@ref(seek)",
+   "wrapper": "?",
+   "context": "To increase the chances to find such a pattern, we first perform a SEEK MC simulation~\\cite{Coluzza2012c}, in order to find potentially designable target struct"
+  },
+  {
+   "file": "nature2_LT.tex",
+   "line": 518,
+   "token": "@ref(fig:diagram)",
+   "wrapper": "?",
+   "context": "To increase the chances to find such a pattern, we first perform a SEEK MC simulation~\\cite{Coluzza2012c}, in order to find potentially designable target struct"
+  },
+  {
+   "file": "nature2_LT.tex",
+   "line": 518,
+   "token": "@cite(Coluzza2012c)",
+   "wrapper": "?",
+   "context": "To increase the chances to find such a pattern, we first perform a SEEK MC simulation~\\cite{Coluzza2012c}, in order to find potentially designable target struct"
+  },
+  {
+   "file": "nature2_LT.tex",
+   "line": 524,
+   "token": "@cite(Coluzza2014)",
+   "wrapper": "?",
+   "context": "The $DRMSD$ has already been shown to be a proper order parameter to study the folding process~\\cite{Coluzza2014}. $DRMSD=0$ corresponds uniquely to the target "
+  },
+  {
+   "file": "nature2_LT.tex",
+   "line": 524,
+   "token": "@ref(fig:highT)",
+   "wrapper": "?",
+   "context": "The $DRMSD$ has already been shown to be a proper order parameter to study the folding process~\\cite{Coluzza2014}. $DRMSD=0$ corresponds uniquely to the target "
+  },
+  {
+   "file": "nature2_LT.tex",
+   "line": 524,
+   "token": "@ref(fig:results)",
+   "wrapper": "?",
+   "context": "The $DRMSD$ has already been shown to be a proper order parameter to study the folding process~\\cite{Coluzza2014}. $DRMSD=0$ corresponds uniquely to the target "
+  },
+  {
+   "file": "nature2_LT.tex",
+   "line": 525,
+   "token": "@ref(fig:gr)",
+   "wrapper": "?",
+   "context": "The radial distribution functions of the patchy polymers in Fig.~\\ref{fig:gr}a $g(r)$ has been averaged on the 20 most designable structures for every case. For"
+  },
+  {
+   "file": "nature2_LT.tex",
+   "line": 525,
+   "token": "@ref(fig:gr)",
+   "wrapper": "?",
+   "context": "The radial distribution functions of the patchy polymers in Fig.~\\ref{fig:gr}a $g(r)$ has been averaged on the 20 most designable structures for every case. For"
+  },
+  {
+   "file": "nature2_LT.tex",
+   "line": 553,
+   "token": "@id(seek)",
+   "wrapper": "?",
+   "context": "\\label{seek}"
+  },
+  {
+   "file": "nature2_LT.tex",
+   "line": 558,
+   "token": "@cite(finkelstein2002protein)",
+   "wrapper": "?",
+   "context": "\\caption{ Radial distribution functions ($g(r)$) of proteins. The $g(r)$ are pair distribution functions between the C$_{\\alpha}$ in two characteristics example"
+  },
+  {
+   "file": "nature2_LT.tex",
+   "line": 559,
+   "token": "@id(fig:protein_scheme)",
+   "wrapper": "?",
+   "context": "\\label{fig:protein_scheme}"
+  },
+  {
+   "file": "nature2_LT.tex",
+   "line": 565,
+   "token": "@id(fig:highT)",
+   "wrapper": "?",
+   "context": "\\label{fig:highT}"
+  },
+  {
+   "file": "nature2_LT.tex",
+   "line": 571,
+   "token": "@id(fig:total_results_free)",
+   "wrapper": "?",
+   "context": "\\label{fig:total_results_free}}"
+  },
+  {
+   "file": "nature2_LT.tex",
+   "line": 574,
+   "token": "@id(fig:total_results_const)",
+   "wrapper": "?",
+   "context": "\\label{fig:total_results_const}}"
+  },
+  {
+   "file": "nature2_LT.tex",
+   "line": 576,
+   "token": "@id(fig:folding_total_results)",
+   "wrapper": "?",
+   "context": "\\label{fig:folding_total_results}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.01694,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "the document declares no bibliography"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "nature2_LT.xtex",
+    "offset": 2852,
+    "length": 9,
+    "line": 51,
+    "column": 138
+   },
+   "message": "citation checking unavailable: the document declares no bibliography",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

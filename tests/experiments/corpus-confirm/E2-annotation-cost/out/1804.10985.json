@@ -1,0 +1,173 @@
+{
+ "paper": "1804.10985",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 28892,
+   "chars_after": 28948,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 7
+  },
+  {
+   "file": "intro_vass.tex",
+   "chars_before": 13507,
+   "chars_after": 13498,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "definitions.tex",
+   "chars_before": 8979,
+   "chars_after": 8964,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "linear.tex",
+   "chars_before": 14539,
+   "chars_after": 14518,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "polynomial.tex",
+   "chars_before": 29068,
+   "chars_after": 29011,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "conclu.tex",
+   "chars_before": 459,
+   "chars_after": 456,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "app_linear.tex",
+   "chars_before": 4251,
+   "chars_after": 4251,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "appendix_poly.tex",
+   "chars_before": 19860,
+   "chars_after": 19857,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 8,
+ "chars_before": 119555,
+ "chars_after": 119503,
+ "delta_pct": -0.04349462590439546,
+ "unrepaired": {
+  "chars_after": 119488,
+  "chars_before": 119555,
+  "converted_files": 8,
+  "check_exit": 1,
+  "coverage": 0.029258,
+  "bibliography": {
+   "state": "complete",
+   "entries": 36
+  },
+  "errors": 1,
+  "advisories": 6,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.056041152607586464
+ },
+ "stats": {
+  "cite_cmds_live": 37,
+  "cite_keys_live": 61,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 41,
+  "labels_outside_grammar": 0,
+  "refs_live": 66,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 3,
+  "cite_cmds_annotated": 36,
+  "cite_keys_annotated": 60,
+  "ids_annotated": 36,
+  "refs_annotated": 65,
+  "inputs_root": 7,
+  "inputs_imported": 7,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 1,
+  "leaks_reverted": 6,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "polynomial.tex",
+   "line": 178,
+   "token": "@id(alg-line-7)",
+   "wrapper": "?",
+   "context": "transitions}\\label{alg-line-7}\\\\"
+  },
+  {
+   "file": "polynomial.tex",
+   "line": 179,
+   "token": "@id(alg-line-8)",
+   "wrapper": "?",
+   "context": "$T_f\\leftarrow \\{\\text{$f$-neutral transitions of $\\A$ } \\}$\\label{alg-line-8}\t\\\\"
+  },
+  {
+   "file": "polynomial.tex",
+   "line": 182,
+   "token": "@id(alg-line-10)",
+   "wrapper": "?",
+   "context": "\\lIf{$T_f = \\emptyset$}{\\Return{$1$}}\\label{alg-line-10}"
+  },
+  {
+   "file": "polynomial.tex",
+   "line": 183,
+   "token": "@id(alg-line-11)",
+   "wrapper": "?",
+   "context": "$\\A_1,\\dots,\\A_\\ell \\leftarrow \\text{ all SCCs of $\\A_{T_f} $ }$\\label{alg-line-11}\\\\"
+  },
+  {
+   "file": "polynomial.tex",
+   "line": 184,
+   "token": "@id(alg-line-12)",
+   "wrapper": "?",
+   "context": "\\Return{$1+\\max($\\dec{$\\A_1$}$,\\dots,$\\dec{$\\A_\\ell$}$ ) $ }\\label{alg-line-12}"
+  },
+  {
+   "file": "polynomial.tex",
+   "line": 355,
+   "token": "@cite(KS88)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}[Cited from~\\cite{KS88}]"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "alg-line-7",
+   "file": "polynomial.xtex",
+   "line": 411,
+   "message": "identifier `alg-line-7` is not declared \u2014 did you mean `alg-line-1`?",
+   "classification": "compiler-unreachable: \\label{alg-line-7} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.029121,
+ "bibliography": {
+  "state": "complete",
+  "entries": 36
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

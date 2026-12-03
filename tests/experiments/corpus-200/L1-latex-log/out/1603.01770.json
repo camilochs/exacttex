@@ -1,0 +1,38 @@
+{
+ "paper": "1603.01770",
+ "main": "iccc2016.tex",
+ "exit": 0,
+ "secs": 2.3,
+ "pdf": true,
+ "log": true,
+ "shipped_bbl": true,
+ "latex_errors": 0,
+ "undefined_references": [],
+ "undefined_citations": [
+  "CapDun07",
+  "OnPl10"
+ ],
+ "labels_defined_twice": [
+  "eq:inputassoc"
+ ],
+ "aux_labels": {
+  "sec:introduction": "",
+  "fig:systemOverview": "figure.1",
+  "sec:system": "figure.1",
+  "sec:approach": "figure.1",
+  "fig:blendingGeneral": "figure.2",
+  "fig:cadsExample": "figure.3",
+  "subsec:transBlending": "figure.3",
+  "subsec:toMatrices": "enumi.17",
+  "fig:extendedMat": "figure.4",
+  "subsec:argumentation": "enumi.4",
+  "tbl:abstraction": "table.1",
+  "def:argument": "definition.2",
+  "eq:inputassoc": "definition.2",
+  "eq:asymmetry": "definition.2",
+  "eq:rating": "definition.2",
+  "sec:evaluation": "definition.3",
+  "fig:face-model": "figure.5",
+  "sec:conclusion": "figure.5"
+ }
+}

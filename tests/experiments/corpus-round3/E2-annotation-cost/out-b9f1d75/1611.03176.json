@@ -1,0 +1,78 @@
+{
+ "paper": "1611.03176",
+ "main": "Manuscript_20160509_wcmc.tex",
+ "files": [
+  {
+   "file": "Manuscript_20160509_wcmc.tex",
+   "chars_before": 61285,
+   "chars_after": 61258,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 61285,
+ "chars_after": 61258,
+ "delta_pct": -0.0440564575344701,
+ "unrepaired": {
+  "chars_after": 61258,
+  "chars_before": 61285,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.011214,
+  "bibliography": {
+   "state": "complete",
+   "entries": 29
+  },
+  "errors": 0,
+  "advisories": 1,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.0440564575344701
+ },
+ "stats": {
+  "cite_cmds_live": 28,
+  "cite_keys_live": 43,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 1,
+  "other_cite_cmds": 0,
+  "labels_live": 9,
+  "labels_outside_grammar": 0,
+  "refs_live": 9,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 13,
+  "cite_cmds_annotated": 26,
+  "cite_keys_annotated": 40,
+  "ids_annotated": 9,
+  "refs_annotated": 9,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 1,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "Manuscript_20160509_wcmc.tex",
+   "line": 22,
+   "token": "@cite(Wang15)",
+   "wrapper": "?",
+   "context": "Part of this work appeared in the IEEE IWCMC 2015 \\cite{Wang15}, which was granted the best paper award. }"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.011214,
+ "bibliography": {
+  "state": "complete",
+  "entries": 29
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

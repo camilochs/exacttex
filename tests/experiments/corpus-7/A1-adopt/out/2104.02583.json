@@ -1,0 +1,62 @@
+{
+ "paper": "2104.02583",
+ "main": "IDM.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "IDM.tex",
+   "converted": true,
+   "citations": 27,
+   "citation_keys": 32,
+   "ids": 58,
+   "refs": 0,
+   "imports": 2,
+   "left": 5,
+   "reason": ""
+  },
+  {
+   "file": "definitions.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "define_cars.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 1,
+  "a star or an optional argument keeps the citation as written": 4
+ },
+ "check_exit": 0,
+ "coverage": 0.014999,
+ "bibliography": {
+  "state": "complete",
+  "entries": 41
+ },
+ "errors": [],
+ "advisories": {
+  "XT2003": 2
+ },
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "IDM.tex": "identical",
+  "definitions.tex": "identical",
+  "define_cars.tex": "identical"
+ }
+}

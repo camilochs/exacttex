@@ -1,0 +1,45 @@
+{
+ "paper": "1812.09167",
+ "main": "revtex_template.tex",
+ "exit": 12,
+ "secs": 12.5,
+ "pdf": false,
+ "log": true,
+ "shipped_bbl": false,
+ "latex_errors": 101,
+ "undefined_references": [
+  "tab:descriptions",
+  "tab:feature_overview"
+ ],
+ "undefined_citations": [
+  "abadi2016tensorflow",
+  "butscher2003libquantum",
+  "choi2008minor",
+  "choi2011minor",
+  "dwave_postprocessing",
+  "feynman1982simulating",
+  "fitzgerald2006transformation",
+  "green2013introduction",
+  "hars2002working",
+  "ioannidis2008repeatability",
+  "koch2004profiling",
+  "koch2005evolution",
+  "liquid",
+  "onlineChoosealicence",
+  "osi",
+  "paszke2017pytorch",
+  "piwowar2007sharing",
+  "qaoa",
+  "raymond1999cathedral",
+  "ronnow2014defining",
+  "stodden2016enhancing",
+  "venturelli2015quantum"
+ ],
+ "labels_defined_twice": [],
+ "aux_labels": {
+  "FirstPage": "section*.1",
+  "img:universal_quantum_workflow": "figure.1",
+  "img:quantum_annealing_workflow": "figure.2",
+  "img:selection_workflow": "figure.3"
+ }
+}

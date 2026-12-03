@@ -1,0 +1,47 @@
+{
+ "paper": "1812.10048",
+ "main": "main_for_rxiv.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main_for_rxiv.tex",
+   "converted": true,
+   "citations": 35,
+   "citation_keys": 38,
+   "ids": 47,
+   "refs": 31,
+   "imports": 0,
+   "left": 6,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 5,
+  "the identifier is outside the grammar's ident": 1
+ },
+ "check_exit": 1,
+ "coverage": 0.029754,
+ "bibliography": {
+  "state": "complete",
+  "entries": 38
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "eq:18",
+   "file": "main_for_rxiv.xtex",
+   "line": 537,
+   "message": "identifier `eq:18` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:18",
+   "file": "main_for_rxiv.xtex",
+   "line": 645,
+   "message": "identifier `eq:18` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

@@ -1,0 +1,78 @@
+{
+ "paper": "1804.10265",
+ "main": "neopop_model.tex",
+ "files": [
+  {
+   "file": "neopop_model.tex",
+   "chars_before": 147101,
+   "chars_after": 146945,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 147101,
+ "chars_after": 146945,
+ "delta_pct": -0.10604958497902801,
+ "unrepaired": {
+  "chars_after": 146945,
+  "chars_before": 147101,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.046504,
+  "bibliography": {
+   "state": "complete",
+   "entries": 77
+  },
+  "errors": 0,
+  "advisories": 1,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.10604958497902801
+ },
+ "stats": {
+  "cite_cmds_live": 189,
+  "cite_keys_live": 213,
+  "cite_with_optarg_or_star": 21,
+  "cite_keys_outside_grammar": 2,
+  "other_cite_cmds": 0,
+  "labels_live": 52,
+  "labels_outside_grammar": 0,
+  "refs_live": 105,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 34,
+  "cite_cmds_annotated": 166,
+  "cite_keys_annotated": 179,
+  "ids_annotated": 52,
+  "refs_annotated": 104,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 1,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "neopop_model.tex",
+   "line": 2503,
+   "token": "@ref(fig:planetimp)",
+   "wrapper": "?",
+   "context": "\\citep[Fig.~\\ref{fig:planetimp};][]{2013Natur.503..238B,bro2002a}.  A"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.046504,
+ "bibliography": {
+  "state": "complete",
+  "entries": 77
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

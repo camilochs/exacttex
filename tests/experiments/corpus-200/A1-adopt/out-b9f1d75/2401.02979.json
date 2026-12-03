@@ -1,0 +1,58 @@
+{
+ "paper": "2401.02979",
+ "main": "sample-authordraft.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "sample-authordraft.tex",
+   "converted": true,
+   "citations": 24,
+   "citation_keys": 32,
+   "ids": 14,
+   "refs": 27,
+   "imports": 2,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "tables/table_hubness.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tables/table_overlap_only.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 3
+ },
+ "check_exit": 0,
+ "coverage": 0.035318,
+ "bibliography": {
+  "state": "complete",
+  "entries": 537
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "sample-authordraft.tex": "identical but for the extension an import writes",
+  "tables/table_hubness.tex": "identical",
+  "tables/table_overlap_only.tex": "identical"
+ }
+}

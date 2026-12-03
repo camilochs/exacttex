@@ -1,0 +1,73 @@
+{
+ "coverage": 0.021434,
+ "bibliography": {
+  "state": "complete",
+  "entries": 17
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "FinalVersionArxiv.xtex",
+    "offset": 44592,
+    "length": 15,
+    "line": 535,
+    "column": 21
+   },
+   "message": "`@cite(snapnets)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "FinalVersionArxiv.xtex",
+    "offset": 44627,
+    "length": 18,
+    "line": 535,
+    "column": 56
+   },
+   "message": "`@cite(konect:2016)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "FinalVersionArxiv.xtex",
+    "offset": 44655,
+    "length": 20,
+    "line": 535,
+    "column": 84
+   },
+   "message": "`@cite(BRSLLP,BoVWFI)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "FinalVersionArxiv.xtex",
+    "offset": 44686,
+    "length": 24,
+    "line": 535,
+    "column": 115
+   },
+   "message": "`@cite(sinha2015overview)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

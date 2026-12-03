@@ -1,0 +1,3802 @@
+{
+ "paper": "1608.05327",
+ "main": "submission-arxiv.tex",
+ "files": [
+  {
+   "file": "submission-arxiv.tex",
+   "chars_before": 272020,
+   "chars_after": 272020,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 272020,
+ "chars_after": 272020,
+ "delta_pct": 0.0,
+ "unrepaired": {
+  "chars_after": 271684,
+  "chars_before": 272020,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.0,
+  "bibliography": {
+   "state": "complete",
+   "entries": 68
+  },
+  "errors": 0,
+  "advisories": 0,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.12352032938754504
+ },
+ "stats": {
+  "cite_cmds_live": 130,
+  "cite_keys_live": 170,
+  "cite_with_optarg_or_star": 7,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 113,
+  "labels_outside_grammar": 1,
+  "refs_live": 304,
+  "refs_outside_grammar": 6,
+  "other_ref_cmds": 3,
+  "float_envs": 13,
+  "cite_cmds_annotated": 0,
+  "cite_keys_annotated": 0,
+  "ids_annotated": 0,
+  "refs_annotated": 0,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 533,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "submission-arxiv.tex",
+   "line": 479,
+   "token": "@cite(CohenL98,Doeppner77,Lamport89pretendingatomicity,Elmas09,Flanagan:2005,KVW16:IandC)",
+   "wrapper": "?",
+   "context": "\\newcommand{\\movers}{\\cite{CohenL98,Doeppner77,Lamport89pretendingatomicity,Elmas09,Flanagan:2005,KVW16:IandC}}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 697,
+   "token": "@id(sec:intro)",
+   "wrapper": "?",
+   "context": "\\makeatletter{}\\section{Introduction}\\label{sec:intro}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 699,
+   "token": "@cite(GleissenthallBR16,KillianABJV07,BielyD0S13,DragoiHZ16,LesaniBC16,Pel16,KVW15:CAV)",
+   "wrapper": "?",
+   "context": "\\newcommand{\\awesomepapers}{\\cite{GleissenthallBR16,KillianABJV07,BielyD0S13,DragoiHZ16,LesaniBC16,Pel16,KVW15:CAV}}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 720,
+   "token": "@cite(Netflix5)",
+   "wrapper": "?",
+   "context": "number of computers involved, faults are the norm~\\cite{Netflix5}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 733,
+   "token": "@cite(Ongaro2014)",
+   "wrapper": "?",
+   "context": "distributed algorithms like Raft~\\cite{Ongaro2014} or"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 734,
+   "token": "@cite(Pel16)",
+   "wrapper": "?",
+   "context": "M$^2$PAXOS~\\cite{Pel16}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 736,
+   "token": "@cite(TLA)",
+   "wrapper": "?",
+   "context": "algorithms in TLA+~\\cite{TLA}, and use the TLC model checker to"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 744,
+   "token": "@cite(ChaudhuriDLM10)",
+   "wrapper": "?",
+   "context": "the TLAPS proof system~\\cite{ChaudhuriDLM10}, PVS~\\cite{LR93},"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 744,
+   "token": "@cite(LR93)",
+   "wrapper": "?",
+   "context": "the TLAPS proof system~\\cite{ChaudhuriDLM10}, PVS~\\cite{LR93},"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 745,
+   "token": "@cite(Charron-BostM09)",
+   "wrapper": "?",
+   "context": "Isabelle~\\cite{Charron-BostM09}, Coq~\\cite{LesaniBC16},"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 745,
+   "token": "@cite(LesaniBC16)",
+   "wrapper": "?",
+   "context": "Isabelle~\\cite{Charron-BostM09}, Coq~\\cite{LesaniBC16},"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 746,
+   "token": "@cite(RahliGBC15)",
+   "wrapper": "?",
+   "context": "Nuprl~\\cite{RahliGBC15}, or similar"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 751,
+   "token": "@cite(Ongaro2014,Pel16)",
+   "wrapper": "?",
+   "context": "As the implementations are done by hand~\\cite{Ongaro2014,Pel16}, the"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 756,
+   "token": "@cite(DragoiHZ16)",
+   "wrapper": "?",
+   "context": "verification,  Dr\\u{a}goi et al.~\\cite{DragoiHZ16} introduced a"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 760,
+   "token": "@cite(DHVWZ14)",
+   "wrapper": "?",
+   "context": "Their verification approach~\\cite{DHVWZ14}, requires a developer to"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 765,
+   "token": "@cite(KillianABJV07)",
+   "wrapper": "?",
+   "context": "The Mace~\\cite{KillianABJV07} framework is based on a similar idea,"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 773,
+   "token": "@id(fig:st)",
+   "wrapper": "?",
+   "context": "\\begin{figure}\\label{fig:st}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 775,
+   "token": "@cite(BielyD0S13)",
+   "wrapper": "caption",
+   "context": "\\caption{Code example of a distributed algorithm in DISTAL~\\cite{BielyD0S13}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 785,
+   "token": "@ref(fig:st)",
+   "wrapper": "?",
+   "context": "Figure~\\ref{fig:st} is an example of"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 787,
+   "token": "@cite(BielyD0S13)",
+   "wrapper": "?",
+   "context": "DISTAL~\\cite{BielyD0S13}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 789,
+   "token": "@cite(ST87:abc)",
+   "wrapper": "?",
+   "context": "from~\\cite{ST87:abc}, which is used as building block of many"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 791,
+   "token": "@ref(line:tp1)",
+   "wrapper": "?",
+   "context": "Line~\\ref{line:tp1} and Line~\\ref{line:nmt}  use so-called ``threshold"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 791,
+   "token": "@ref(line:nmt)",
+   "wrapper": "?",
+   "context": "Line~\\ref{line:tp1} and Line~\\ref{line:nmt}  use so-called ``threshold"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 796,
+   "token": "@cite(DragoiHZ16)",
+   "wrapper": "?",
+   "context": "constructs for them (see~\\cite{DragoiHZ16} for an"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 799,
+   "token": "@ref(fig:st)",
+   "wrapper": "?",
+   "context": "For instance, the code in Figure~\\ref{fig:st} works for systems with"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 801,
+   "token": "@cite(LSP80)",
+   "wrapper": "?",
+   "context": "required for Byzantine fault tolerance~\\cite{LSP80}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 807,
+   "token": "@cite(KVW15:CAV)",
+   "wrapper": "?",
+   "context": "Konnov et al.~\\cite{KVW15:CAV} introduced an automatic method to"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 813,
+   "token": "@cite(Lipton75)",
+   "wrapper": "?",
+   "context": "parallel programs by Lipton~\\cite{Lipton75}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 819,
+   "token": "@cite(KVW15:CAV)",
+   "wrapper": "?",
+   "context": "Konnov et al.~\\cite{KVW15:CAV} do a similar analysis for"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 821,
+   "token": "@ref(fig:st)",
+   "wrapper": "?",
+   "context": "between statements from Figure~\\ref{fig:st} like ``\\texttt{send"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 825,
+   "token": "@cite(BardinFLP08,KVW16:IandC)",
+   "wrapper": "?",
+   "context": "together with acceleration~\\cite{BardinFLP08,KVW16:IandC} reduced"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 833,
+   "token": "@cite(FLP85)",
+   "wrapper": "?",
+   "context": "and Paterson~\\cite{FLP85} that states that a fault-tolerant"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 845,
+   "token": "@cite(FarzanKP16)",
+   "wrapper": "?",
+   "context": "As exemplified by~\\cite{FarzanKP16}, liveness verification of"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 849,
+   "token": "@cite(GS1992)",
+   "wrapper": "?",
+   "context": "Sistla~\\cite{GS1992} has several restrictions on the"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 854,
+   "token": "@cite(CTV2008,EN95,EmersonK03LICS,PXZ02)",
+   "wrapper": "?",
+   "context": "(e.g.,~\\cite{CTV2008,EN95,EmersonK03LICS,PXZ02}) surveyed"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 855,
+   "token": "@cite(2015Bloem)",
+   "wrapper": "?",
+   "context": "in~\\cite{2015Bloem} apply to the algorithms we consider."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 859,
+   "token": "@cite(Esparza99)",
+   "wrapper": "?",
+   "context": "not~\\cite{Esparza99}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 863,
+   "token": "@cite(CT96,ST87:abc,BrachaT85,MostefaouiMPR03,Raynal97,Gue02,DobreS06,BrasileiroGMR01,SongR08)",
+   "wrapper": "?",
+   "context": "\\newcommand{\\casest}{\\cite{CT96,ST87:abc,BrachaT85,MostefaouiMPR03,Raynal97,Gue02,DobreS06,BrasileiroGMR01,SongR08}}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 866,
+   "token": "@cite(KVW16:IandC,KVW15:CAV)",
+   "wrapper": "?",
+   "context": "et al.~\\cite{KVW16:IandC,KVW15:CAV} to liveness by"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 868,
+   "token": "@cite(GKSVW14:SFM)",
+   "wrapper": "?",
+   "context": "description of a distributed algorithm (in our variant~\\cite{GKSVW14:SFM} of Promela~\\cite{H2003}) and specifications"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 868,
+   "token": "@cite(H2003)",
+   "wrapper": "?",
+   "context": "description of a distributed algorithm (in our variant~\\cite{GKSVW14:SFM} of Promela~\\cite{H2003}) and specifications"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 876,
+   "token": "@cite(VW86)",
+   "wrapper": "?",
+   "context": "\\item As in the classic result by Vardi and Wolper~\\cite{VW86}, we"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 890,
+   "token": "@cite(Lipton75)",
+   "wrapper": "?",
+   "context": "We extend Lipton's reduction method~\\cite{Lipton75}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 897,
+   "token": "@cite(BardinFLP08,KVW16:IandC)",
+   "wrapper": "?",
+   "context": "\\item By combining acceleration~\\cite{BardinFLP08,KVW16:IandC} with"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 908,
+   "token": "@cite(KVW15:CAV)",
+   "wrapper": "?",
+   "context": "compared to reachability checking in~\\cite{KVW15:CAV}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 909,
+   "token": "@cite(KroeningOSWW11)",
+   "wrapper": "?",
+   "context": "This implies a so-called completeness threshold~\\cite{KroeningOSWW11}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 923,
+   "token": "@cite(JohnKSVW13:fmcad)",
+   "wrapper": "?",
+   "context": "While prior results~\\cite{JohnKSVW13:fmcad} scale just to two out of ten"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 924,
+   "token": "@cite(KVW15:CAV)",
+   "wrapper": "?",
+   "context": "benchmarks from~\\cite{KVW15:CAV}, we verified safety and liveness"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 932,
+   "token": "@cite(KLVW16:arxiv)",
+   "wrapper": "?",
+   "context": "extensive proofs (the proofs can be found in~\\cite{KLVW16:arxiv})"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 943,
+   "token": "@id(sec:Ab)",
+   "wrapper": "?",
+   "context": "\\section{Representation of Distributed Algorithms}\\label{sec:Ab}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 947,
+   "token": "@id(sec:TA)",
+   "wrapper": "?",
+   "context": "\\label{sec:TA}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1004,
+   "token": "@ref(fig:st)",
+   "wrapper": "caption",
+   "context": "\\caption{The threshold automaton corresponding to Figure~\\ref{fig:st}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1014,
+   "token": "@id(fig:stunningexample)",
+   "wrapper": "?",
+   "context": "\\label{fig:stunningexample}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1019,
+   "token": "@cite(KVW16:IandC)",
+   "wrapper": "?",
+   "context": "in~\\cite{KVW16:IandC}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1020,
+   "token": "@ref(fig:st)",
+   "wrapper": "?",
+   "context": "The TA that corresponds to the DISTAL code from  Figure~\\ref{fig:st}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1021,
+   "token": "@ref(fig:stunningexample)",
+   "wrapper": "?",
+   "context": "is given in Figure~\\ref{fig:stunningexample}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1029,
+   "token": "@id(ex:machina)",
+   "wrapper": "?",
+   "context": "\\begin{example}\\label{ex:machina} The TA from"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1030,
+   "token": "@ref(fig:stunningexample)",
+   "wrapper": "?",
+   "context": "Figure~\\ref{fig:stunningexample} is quite similar to the code in"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1031,
+   "token": "@ref(fig:st)",
+   "wrapper": "?",
+   "context": "Figure~\\ref{fig:st}: if \\texttt{START} is called with $v=1$ this"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1035,
+   "token": "@ref(fig:stunningexample)",
+   "wrapper": "?",
+   "context": "The local state $\\ell_2$ in Figure~\\ref{fig:stunningexample}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1041,
+   "token": "@ref(fig:st)",
+   "wrapper": "?",
+   "context": "The syntax of Figure~\\ref{fig:st}, although checking how"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1049,
+   "token": "@ref(line:init)",
+   "wrapper": "?",
+   "context": "Then, execution of Line~\\ref{line:init} corresponds to the transition"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1051,
+   "token": "@ref(line:tp1)",
+   "wrapper": "?",
+   "context": "Executing Line~\\ref{line:tp1} is captured by $r_2$: the check whether"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1062,
+   "token": "@ref(line:tp1)",
+   "wrapper": "?",
+   "context": "$t+1$, which corresponds to the guard of Line~\\ref{line:tp1}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1063,
+   "token": "@ref(line:nmt)",
+   "wrapper": "?",
+   "context": "Transition~$r_4$ corresponds to Line~\\ref{line:nmt},  $r_3$"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1064,
+   "token": "@ref(line:init)",
+   "wrapper": "?",
+   "context": "captures that Line~\\ref{line:init} and Line~\\ref{line:nmt} are"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1064,
+   "token": "@ref(line:nmt)",
+   "wrapper": "?",
+   "context": "captures that Line~\\ref{line:init} and Line~\\ref{line:nmt} are"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1066,
+   "token": "@ref(line:tp1)",
+   "wrapper": "?",
+   "context": "Line~\\ref{line:tp1} and Line~\\ref{line:nmt}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1066,
+   "token": "@ref(line:nmt)",
+   "wrapper": "?",
+   "context": "Line~\\ref{line:tp1} and Line~\\ref{line:nmt}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1082,
+   "token": "@cite(KVW16:psi)",
+   "wrapper": "?",
+   "context": "code similar to DISTAL can be found in~\\cite{KVW16:psi}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1085,
+   "token": "@cite(KVW16:IandC)",
+   "wrapper": "?",
+   "context": "We recall the necessary definitions introduced in~\\cite{KVW16:IandC}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1103,
+   "token": "@id(ex:rc)",
+   "wrapper": "?",
+   "context": "\\begin{example}\\label{ex:rc}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1109,
+   "token": "@cite(LSP80)",
+   "wrapper": "?",
+   "context": "Lamport~\\cite{LSP80} states that agreement can be solved iff the"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1112,
+   "token": "@ref(sec:countsys)",
+   "wrapper": "?",
+   "context": "Section~\\ref{sec:countsys} we will see that this results in an"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1132,
+   "token": "@cite(KVW15:CAV)",
+   "wrapper": "footnote",
+   "context": "guards.\\footnote{Compared to~\\cite{KVW15:CAV}, we use the more"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1135,
+   "token": "@ref(prop:mono)",
+   "wrapper": "?",
+   "context": "change from true to false (falling); cf.\\ Proposition~\\ref{prop:mono}.}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1142,
+   "token": "@ref(fig:stunningexample)",
+   "wrapper": "?",
+   "context": "Figure~\\ref{fig:stunningexample}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1147,
+   "token": "@ref(fig:st)",
+   "wrapper": "?",
+   "context": "Figure~\\ref{fig:st} (or combined statements as discussed in"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1148,
+   "token": "@ref(ex:machina)",
+   "wrapper": "?",
+   "context": "Example~\\ref{ex:machina})."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1153,
+   "token": "@cite(KVW16:IandC)",
+   "wrapper": "?",
+   "context": "As has been observed in~\\cite{KVW16:IandC}, if one does not restrict"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1157,
+   "token": "@cite(KVW15:CAV)",
+   "wrapper": "?",
+   "context": "Hence, Konnov et al.~\\cite{KVW15:CAV} analyzed the TAs of the"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1160,
+   "token": "@cite(Raynal97)",
+   "wrapper": "?",
+   "context": "detector based algorithms~\\cite{Raynal97} there are loops that"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1168,
+   "token": "@cite(KVW16:IandC)",
+   "wrapper": "?",
+   "context": "As in~\\cite{KVW16:IandC}, we  assume that if a rule~$r$ is in a loop,"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1175,
+   "token": "@cite(KVW15:CAV)",
+   "wrapper": "?",
+   "context": "in~\\cite{KVW15:CAV}, but this  is orthogonal to our~work."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1179,
+   "token": "@ref(fig:stunningexample)",
+   "wrapper": "?",
+   "context": "Figure~\\ref{fig:stunningexample} we use the shared variable~$x$"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1207,
+   "token": "@id(sec:countsys)",
+   "wrapper": "?",
+   "context": "\\label{sec:countsys}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1225,
+   "token": "@cite(Lub84,PXZ02,AlbertiGP16,KVW16:IandC)",
+   "wrapper": "?",
+   "context": "as a counter  system~\\cite{Lub84,PXZ02,AlbertiGP16,KVW16:IandC}:"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1247,
+   "token": "@id(def:config)",
+   "wrapper": "?",
+   "context": "\\begin{definition}\\label{def:config}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1263,
+   "token": "@id(ex:config)",
+   "wrapper": "?",
+   "context": "\\begin{example}\\label{ex:config}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1264,
+   "token": "@ref(ex:rc)",
+   "wrapper": "?",
+   "context": "The safety property from Example~\\ref{ex:rc},"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1288,
+   "token": "@id(ex:accel)",
+   "wrapper": "?",
+   "context": "\\begin{example}\\label{ex:accel}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1295,
+   "token": "@ref(fig:stunningexample)",
+   "wrapper": "?",
+   "context": "Consider Figure~\\ref{fig:stunningexample}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1319,
+   "token": "@id(def:TofSigma)",
+   "wrapper": "?",
+   "context": "\\begin{definition}\\label{def:TofSigma}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1342,
+   "token": "@id(ex:guards)",
+   "wrapper": "?",
+   "context": "\\begin{example} \\label{ex:guards}  Let us again consider"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1343,
+   "token": "@ref(fig:stunningexample)",
+   "wrapper": "?",
+   "context": "Figure~\\ref{fig:stunningexample} with $n=4$, $t=1$, and $f=1$."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1383,
+   "token": "@ref(sec:repr)",
+   "wrapper": "?",
+   "context": "We will reason about schedules in Section~\\ref{sec:repr} for our mover"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1411,
+   "token": "@ref(ex:guards)",
+   "wrapper": "?",
+   "context": "Example~\\ref{ex:guards}, along a path, the evaluations of guards"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1418,
+   "token": "@cite(KVW15:CAV)",
+   "wrapper": "?",
+   "context": "We will recall the definitions of context etc.\\ from~\\cite{KVW15:CAV}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1419,
+   "token": "@ref(sec:structguards)",
+   "wrapper": "?",
+   "context": "in Section~\\ref{sec:structguards}. We"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1430,
+   "token": "@id(prop:finite)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}\\label{prop:finite}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1434,
+   "token": "@ref(def:TofSigma)",
+   "wrapper": "?",
+   "context": "By Definition~\\ref{def:TofSigma}(3), if a transition $t$ is applied to a"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1440,
+   "token": "@ref(def:TofSigma)",
+   "wrapper": "?",
+   "context": "path. By Definition~\\ref{def:TofSigma}(2) the parameter values also"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1443,
+   "token": "@ref(def:TofSigma)",
+   "wrapper": "?",
+   "context": "By Definition~\\ref{def:TofSigma}(1), it remains to show that in each"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1470,
+   "token": "@id(sec:reach-and-live)",
+   "wrapper": "?",
+   "context": "\\label{sec:reach-and-live}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1478,
+   "token": "@id(ex:reach)",
+   "wrapper": "?",
+   "context": "\\begin{example} \\label{ex:reach}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1480,
+   "token": "@cite(ST87:abc)",
+   "wrapper": "?",
+   "context": "of~\\cite{ST87:abc} expressed in terms of"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1481,
+   "token": "@ref(fig:stunningexample)",
+   "wrapper": "?",
+   "context": "Figure~\\ref{fig:stunningexample} means that no process should"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1513,
+   "token": "@cite(KVW15:CAV)",
+   "wrapper": "?",
+   "context": "This is the verification question studied in~\\cite{KVW15:CAV},"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1528,
+   "token": "@cite(KVW15:CAV)",
+   "wrapper": "?",
+   "context": "As shown in~\\cite{KVW15:CAV}, if such a schedule exists, then"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1537,
+   "token": "@id(ex:fair)",
+   "wrapper": "?",
+   "context": "\\begin{example}\\label{ex:fair}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1540,
+   "token": "@cite(ST87:abc)",
+   "wrapper": "?",
+   "context": "called correctness~\\cite{ST87:abc}:"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1541,
+   "token": "@id(eq:correctness)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{eq:correctness}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1546,
+   "token": "@cite(FLP85)",
+   "wrapper": "?",
+   "context": "assumption of distributed algorithms~\\cite{FLP85}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1560,
+   "token": "@ref(eq:correctness)",
+   "wrapper": "?",
+   "context": "specification~(\\ref{eq:correctness}), that is, $"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1567,
+   "token": "@cite(EtessamiVW02,KroeningOSWW11)",
+   "wrapper": "?",
+   "context": "in~\\cite{EtessamiVW02,KroeningOSWW11}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1570,
+   "token": "@ref(table:eltlft-syntax)",
+   "wrapper": "?",
+   "context": "syntax is shown in Table~\\ref{table:eltlft-syntax}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1577,
+   "token": "@cite(CGP1999,BK08)",
+   "wrapper": "?",
+   "context": "semantics~\\cite{CGP1999,BK08}, that is, for a configuration~$\\gst$ and an"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1606,
+   "token": "@id(table:eltlft-syntax)",
+   "wrapper": "?",
+   "context": "\\PrecondU \\cup \\PrecondL$.} \\label{table:eltlft-syntax}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1634,
+   "token": "@id(def:pmcp)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[Parameterized unsafety \\& non-liveness]\\label{def:pmcp}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1658,
+   "token": "@ref(sec:lasso)",
+   "wrapper": "?",
+   "context": "\\models \\psi$ (Section~\\ref{sec:lasso})."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1666,
+   "token": "@ref(sec:shapelasso)",
+   "wrapper": "?",
+   "context": "(Sections~\\ref{sec:shapelasso}, \\ref{sec:enumerating-lassos}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1666,
+   "token": "@ref(sec:enumerating-lassos)",
+   "wrapper": "?",
+   "context": "(Sections~\\ref{sec:shapelasso}, \\ref{sec:enumerating-lassos}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1667,
+   "token": "@ref(sec:structguards)",
+   "wrapper": "?",
+   "context": "and~\\ref{sec:structguards})."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1679,
+   "token": "@ref(sec:repr)",
+   "wrapper": "?",
+   "context": "sequences are known (Section~\\ref{sec:repr})."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1682,
+   "token": "@ref(sec:smtencodings)",
+   "wrapper": "?",
+   "context": "the SMT solver (Section~\\ref{sec:smtencodings}). We ask whether there is an applicable schedule in"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1684,
+   "token": "@ref(sec:subexp)",
+   "wrapper": "?",
+   "context": "satisfies the sequence of rules and~$\\psi$ (Section~\\ref{sec:subexp}). If the SMT solver"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1692,
+   "token": "@ref(fig:pseudo)",
+   "wrapper": "?",
+   "context": "high-level verification algorithm from Figure~\\ref{fig:pseudo} (in the comments we give the"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1705,
+   "token": "@ref(sec:one-order)",
+   "wrapper": "?",
+   "context": "of \\texttt{check\\_one\\_order}, see Section~\\ref{sec:one-order} and Figure~\\ref{fig:pseudosmt}.}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1705,
+   "token": "@ref(fig:pseudosmt)",
+   "wrapper": "?",
+   "context": "of \\texttt{check\\_one\\_order}, see Section~\\ref{sec:one-order} and Figure~\\ref{fig:pseudosmt}.}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1706,
+   "token": "@id(fig:pseudo)",
+   "wrapper": "?",
+   "context": "\\label{fig:pseudo}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1711,
+   "token": "@id(sec:counterexamples)",
+   "wrapper": "?",
+   "context": "\\makeatletter{}\\section{Shapes of Schedules that Satisfy~$\\ELTLTB$}\\label{sec:counterexamples}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1729,
+   "token": "@cite(EtessamiVW02)",
+   "wrapper": "?",
+   "context": "temporal operators~\\cite{EtessamiVW02}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1887,
+   "token": "@id(fig:lasso-shapes)",
+   "wrapper": "?",
+   "context": "\\label{fig:lasso-shapes}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1890,
+   "token": "@id(ex:many-shapes-of-lassos)",
+   "wrapper": "?",
+   "context": "\\begin{example}\\label{ex:many-shapes-of-lassos}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1904,
+   "token": "@ref(fig:lasso-shapes)",
+   "wrapper": "?",
+   "context": "This is the case~(a) shown in Figure~\\ref{fig:lasso-shapes}, where the"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1924,
+   "token": "@id(sec:lasso)",
+   "wrapper": "?",
+   "context": "\\label{sec:lasso}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1926,
+   "token": "@cite(VW86)",
+   "wrapper": "?",
+   "context": "In the seminal paper~\\cite{VW86}, Vardi and Wolper showed that if a"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1939,
+   "token": "@cite(VW86)",
+   "wrapper": "?",
+   "context": "Consequently, one cannot apply the results of~\\cite{VW86} directly."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1940,
+   "token": "@ref(prop:finite)",
+   "wrapper": "?",
+   "context": "However,  using Proposition~\\ref{prop:finite}, we show that a similar"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1956,
+   "token": "@id(prop:lasso-sched)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}\\label{prop:lasso-sched}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1961,
+   "token": "@cite(KLVW16:arxiv)",
+   "wrapper": "?",
+   "context": "Although in \\cite{KLVW16:arxiv} we use B\\\"uchi automata to prove"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1962,
+   "token": "@ref(prop:lasso-sched)",
+   "wrapper": "?",
+   "context": "Proposition~\\ref{prop:lasso-sched}, we do not use B\\\"uchi"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1967,
+   "token": "@cite(EtessamiVW02)",
+   "wrapper": "?",
+   "context": "of~\\cite{EtessamiVW02}) and then apply path reductions, rather"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1971,
+   "token": "@ref(prop:lasso-sched)",
+   "wrapper": "?",
+   "context": "Although Proposition~\\ref{prop:lasso-sched} guarantees"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1975,
+   "token": "@ref(prop:lasso-sched)",
+   "wrapper": "?",
+   "context": "Proposition~\\ref{prop:lasso-sched} does not provide us with"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1981,
+   "token": "@ref(sec:repr)",
+   "wrapper": "?",
+   "context": "In Section~\\ref{sec:repr} we then construct shorter (bounded length)"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 1986,
+   "token": "@id(sec:shapelasso)",
+   "wrapper": "?",
+   "context": "\\label{sec:shapelasso}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2052,
+   "token": "@ref(ex:many-shapes-of-lassos)",
+   "wrapper": "?",
+   "context": "considered in Example~\\ref{ex:many-shapes-of-lassos}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2056,
+   "token": "@id(Fig:syntax-tree)",
+   "wrapper": "?",
+   "context": "\\label{Fig:syntax-tree}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2066,
+   "token": "@ref(thm:witness-soundness)",
+   "wrapper": "?",
+   "context": "Theorems~\\ref{thm:witness-soundness}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2067,
+   "token": "@ref(thm:witness-completeness)",
+   "wrapper": "?",
+   "context": "and~\\ref{thm:witness-completeness}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2096,
+   "token": "@ref(ex:many-shapes-of-lassos)",
+   "wrapper": "?",
+   "context": "Continuing Example~\\ref{ex:many-shapes-of-lassos}, the canonical version of the"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2122,
+   "token": "@id(thm:canonical-form)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}\\label{thm:canonical-form}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2140,
+   "token": "@ref(ex:many-shapes-of-lassos)",
+   "wrapper": "?",
+   "context": "Example~\\ref{ex:many-shapes-of-lassos} is shown in"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2141,
+   "token": "@ref(Fig:syntax-tree)",
+   "wrapper": "?",
+   "context": "Figure~\\ref{Fig:syntax-tree}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2225,
+   "token": "@ref(Fig:syntax-tree)",
+   "wrapper": "?",
+   "context": "in Figure~\\ref{Fig:syntax-tree}}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2226,
+   "token": "@id(Fig:prec-graph)",
+   "wrapper": "?",
+   "context": "\\label{Fig:prec-graph}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2241,
+   "token": "@id(ex:cut)",
+   "wrapper": "?",
+   "context": "\\begin{example}\\label{ex:cut}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2242,
+   "token": "@ref(Fig:prec-graph)",
+   "wrapper": "?",
+   "context": "Figure~\\ref{Fig:prec-graph} shows the cut graph of the canonical"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2243,
+   "token": "@ref(Fig:syntax-tree)",
+   "wrapper": "?",
+   "context": "syntax tree  in Figure~\\ref{Fig:syntax-tree}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2264,
+   "token": "@id(def:cutgraph)",
+   "wrapper": "?",
+   "context": "\\begin{definition}\\label{def:cutgraph}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2311,
+   "token": "@id(def:cutfun)",
+   "wrapper": "?",
+   "context": "\\begin{definition}\\label{def:cutfun}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2338,
+   "token": "@ref(def:cutgraph)",
+   "wrapper": "?",
+   "context": "It might seem that Definitions~\\ref{def:cutgraph} and~\\ref{def:cutfun}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2338,
+   "token": "@ref(def:cutfun)",
+   "wrapper": "?",
+   "context": "It might seem that Definitions~\\ref{def:cutgraph} and~\\ref{def:cutfun}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2346,
+   "token": "@ref(def:cutfun)",
+   "wrapper": "?",
+   "context": "At the same time, Definition~\\ref{def:cutfun} forces~$\\imap(w) \\le"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2363,
+   "token": "@id(prop:unwinding)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}\\label{prop:unwinding}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2368,
+   "token": "@cite(KLVW16:arxiv)",
+   "wrapper": "?",
+   "context": "The detailed proof is given in~\\cite{KLVW16:arxiv}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2410,
+   "token": "@id(def:prop-witness)",
+   "wrapper": "?",
+   "context": "\\begin{definition}\\label{def:prop-witness}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2418,
+   "token": "@id(assume:root)",
+   "wrapper": "?",
+   "context": "\\item\\label{assume:root}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2425,
+   "token": "@id(assume:Gfin-prefix)",
+   "wrapper": "?",
+   "context": "\\item\\label{assume:Gfin-prefix}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2437,
+   "token": "@id(assume:Gfin-loop)",
+   "wrapper": "?",
+   "context": "\\item\\label{assume:Gfin-loop}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2461,
+   "token": "@ref(sec:repr)",
+   "wrapper": "?",
+   "context": "Section~\\ref{sec:repr})."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2462,
+   "token": "@ref(thm:witness-soundness)",
+   "wrapper": "?",
+   "context": "Theorems~\\ref{thm:witness-soundness}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2463,
+   "token": "@ref(thm:witness-completeness)",
+   "wrapper": "?",
+   "context": "and~\\ref{thm:witness-completeness} show that the existence of a"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2474,
+   "token": "@id(thm:witness-soundness)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[Soundness]\\label{thm:witness-soundness}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2485,
+   "token": "@id(thm:witness-completeness)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[Completeness]\\label{thm:witness-completeness}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2490,
+   "token": "@ref(thm:witness-soundness)",
+   "wrapper": "?",
+   "context": "Theorem~\\ref{thm:witness-soundness} is proven for subformulas of"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2493,
+   "token": "@ref(thm:witness-completeness)",
+   "wrapper": "?",
+   "context": "In the proof of Theorem~\\ref{thm:witness-completeness} we use"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2494,
+   "token": "@ref(prop:unwinding)",
+   "wrapper": "?",
+   "context": "Proposition~\\ref{prop:unwinding} to prove the points of"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2495,
+   "token": "@ref(def:prop-witness)",
+   "wrapper": "?",
+   "context": "Definition~\\ref{def:prop-witness}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2496,
+   "token": "@cite(KLVW16:arxiv)",
+   "wrapper": "?",
+   "context": "(The detailed proofs are given in~\\cite{KLVW16:arxiv}.)"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2499,
+   "token": "@id(sec:enumerating-lassos)",
+   "wrapper": "?",
+   "context": "\\label{sec:enumerating-lassos}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2501,
+   "token": "@ref(prop:lasso-sched)",
+   "wrapper": "?",
+   "context": "Proposition~\\ref{prop:lasso-sched} and Theorem~\\ref{thm:witness-completeness}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2501,
+   "token": "@ref(thm:witness-completeness)",
+   "wrapper": "?",
+   "context": "Proposition~\\ref{prop:lasso-sched} and Theorem~\\ref{thm:witness-completeness}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2507,
+   "token": "@ref(def:cutfun)",
+   "wrapper": "?",
+   "context": "(Definition~\\ref{def:cutfun}) are \\emph{topological orderings} of the cut"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2517,
+   "token": "@cite(Canfield1995)",
+   "wrapper": "?",
+   "context": "e.g.,~\\cite{Canfield1995}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2520,
+   "token": "@ref(Fig:prec-graph)",
+   "wrapper": "?",
+   "context": "Consider the cut graph in Figure~\\ref{Fig:prec-graph}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2522,
+   "token": "@ref(fig:lasso-shapes)",
+   "wrapper": "?",
+   "context": "to the lasso shape~(a) shown in Figure~\\ref{fig:lasso-shapes}, while the"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2536,
+   "token": "@id(eq:lasso-sequence)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{eq:lasso-sequence}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2542,
+   "token": "@ref(def:prop-witness)",
+   "wrapper": "?",
+   "context": "Moreover, by Definition~\\ref{def:prop-witness}, the sequence of"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2543,
+   "token": "@ref(assume:root)",
+   "wrapper": "?",
+   "context": "configurations and schedules should satisfy~\\ref{assume:root}--\\ref{assume:Gfin-loop}, e.g.,"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2543,
+   "token": "@ref(assume:Gfin-loop)",
+   "wrapper": "?",
+   "context": "configurations and schedules should satisfy~\\ref{assume:root}--\\ref{assume:Gfin-loop}, e.g.,"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2546,
+   "token": "@ref(assume:Gfin-prefix)",
+   "wrapper": "?",
+   "context": "matches Condition~\\ref{assume:Gfin-prefix}, then the following"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2561,
+   "token": "@ref(eq:lasso-sequence)",
+   "wrapper": "?",
+   "context": "(\\ref{eq:lasso-sequence}) satisfying"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2562,
+   "token": "@ref(assume:root)",
+   "wrapper": "?",
+   "context": "Conditions~\\ref{assume:root}--\\ref{assume:Gfin-loop}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2562,
+   "token": "@ref(assume:Gfin-loop)",
+   "wrapper": "?",
+   "context": "Conditions~\\ref{assume:root}--\\ref{assume:Gfin-loop}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2574,
+   "token": "@cite(KVW15:CAV)",
+   "wrapper": "?",
+   "context": "in~\\cite{KVW15:CAV}  by showing that one only has to consider"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2583,
+   "token": "@ref(sec:structguards)",
+   "wrapper": "?",
+   "context": "This issue is addressed in Section~\\ref{sec:structguards}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2590,
+   "token": "@ref(sec:repr)",
+   "wrapper": "?",
+   "context": "This issue is addressed in Section~\\ref{sec:repr}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2596,
+   "token": "@id(sec:structguards)",
+   "wrapper": "?",
+   "context": "\\makeatletter{}\\section{Cutting Lassos with Threshold Guards}\\label{sec:structguards}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2600,
+   "token": "@ref(sec:repr)",
+   "wrapper": "?",
+   "context": "Section~\\ref{sec:repr}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2603,
+   "token": "@ref(sec:enumerating-lassos)",
+   "wrapper": "?",
+   "context": "approach introduced in Section~\\ref{sec:enumerating-lassos}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2610,
+   "token": "@ref(ex:guards)",
+   "wrapper": "?",
+   "context": "As discussed in Example~\\ref{ex:guards} on page~\\pageref{ex:guards},"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2614,
+   "token": "@cite(KVW15:CAV)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}[Prop.~3 of \\cite{KVW15:CAV}]\\label{prop:mono}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2614,
+   "token": "@id(prop:mono)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}[Prop.~3 of \\cite{KVW15:CAV}]\\label{prop:mono}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2620,
+   "token": "@ref(ex:guards)",
+   "wrapper": "?",
+   "context": "Continuing Example~\\ref{ex:guards}, which"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2621,
+   "token": "@ref(fig:stunningexample)",
+   "wrapper": "?",
+   "context": "considers the TA in Figure~\\ref{fig:stunningexample}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2632,
+   "token": "@id(prop:lasso-is-steady)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}\\label{prop:lasso-is-steady}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2639,
+   "token": "@cite(KVW15:CAV)",
+   "wrapper": "?",
+   "context": "In~\\cite{KVW15:CAV}, Proposition~\\ref{prop:mono} was used to cut a"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2639,
+   "token": "@ref(prop:mono)",
+   "wrapper": "?",
+   "context": "In~\\cite{KVW15:CAV}, Proposition~\\ref{prop:mono} was used to cut a"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2644,
+   "token": "@id(def:tgraph)",
+   "wrapper": "?",
+   "context": "\\begin{definition}\\label{def:tgraph}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2666,
+   "token": "@ref(def:tgraph)",
+   "wrapper": "?",
+   "context": "Note that the conditions in Definition~\\ref{def:tgraph} can be easily checked"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2670,
+   "token": "@ref(fig:stunningexample)",
+   "wrapper": "?",
+   "context": "The threshold graph of the TA in Figure~\\ref{fig:stunningexample} has"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2750,
+   "token": "@ref(ex:fair)",
+   "wrapper": "?",
+   "context": "in Example~\\ref{ex:fair}. Recall that $\\gamma_1$ and $\\gamma_2$"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2754,
+   "token": "@id(fig:ta-lasso-shapes)",
+   "wrapper": "?",
+   "context": "\\label{fig:ta-lasso-shapes}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2757,
+   "token": "@ref(sec:enumerating-lassos)",
+   "wrapper": "?",
+   "context": "Similar to Section~\\ref{sec:enumerating-lassos}, we consider a topological"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2761,
+   "token": "@ref(prop:lasso-is-steady)",
+   "wrapper": "?",
+   "context": "thus by Proposition~\\ref{prop:lasso-is-steady}, after that point the context"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2784,
+   "token": "@ref(sec:enumerating-lassos)",
+   "wrapper": "?",
+   "context": "following the approach in Section~\\ref{sec:enumerating-lassos}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2786,
+   "token": "@ref(eq:lasso-sequence)",
+   "wrapper": "?",
+   "context": "Equation~(\\ref{eq:lasso-sequence}))."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2794,
+   "token": "@ref(eq:correctness)",
+   "wrapper": "?",
+   "context": "Continuing Example~\\ref{eq:correctness} given on page~\\pageref{eq:correctness},"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2798,
+   "token": "@ref(fig:ta-lasso-shapes)",
+   "wrapper": "?",
+   "context": "Figure~\\ref{fig:ta-lasso-shapes} shows the lasso shapes that have to be"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2804,
+   "token": "@ref(eq:correctness)",
+   "wrapper": "?",
+   "context": "Example~\\ref{eq:correctness}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2810,
+   "token": "@ref(assume:root)",
+   "wrapper": "?",
+   "context": "maintaining Conditions~\\ref{assume:root}--\\ref{assume:Gfin-loop} of"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2810,
+   "token": "@ref(assume:Gfin-loop)",
+   "wrapper": "?",
+   "context": "maintaining Conditions~\\ref{assume:root}--\\ref{assume:Gfin-loop} of"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2811,
+   "token": "@ref(def:prop-witness)",
+   "wrapper": "?",
+   "context": "Definition~\\ref{def:prop-witness}, required to satisfy the~$\\ELTLTB$"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2817,
+   "token": "@id(sec:repr)",
+   "wrapper": "?",
+   "context": "\\makeatletter{}\\section{The Short Counterexample Property}\\label{sec:repr}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2820,
+   "token": "@ref(sec:reach-and-live)",
+   "wrapper": "?",
+   "context": "as discussed in Section~\\ref{sec:reach-and-live}, negations of"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2825,
+   "token": "@cite(KVW15:CAV)",
+   "wrapper": "?",
+   "context": "can be found in~\\cite{KVW15:CAV}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2832,
+   "token": "@cite(KVW15:CAV)",
+   "wrapper": "?",
+   "context": "The proof in~\\cite{KVW15:CAV} is based on the following three steps:"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2856,
+   "token": "@id(prop:srep-ex)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}\\label{prop:srep-ex}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2921,
+   "token": "@id(fig:swapping)",
+   "wrapper": "?",
+   "context": "\\label{fig:swapping}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2924,
+   "token": "@id(ex:swap)",
+   "wrapper": "?",
+   "context": "\\begin{example} \\label{ex:swap}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2925,
+   "token": "@ref(fig:swapping)",
+   "wrapper": "?",
+   "context": "Figure~\\ref{fig:swapping} shows the result of swapping transitions."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2926,
+   "token": "@cite(Lipton75)",
+   "wrapper": "?",
+   "context": "The approaches by~\\cite{Lipton75} and~\\cite{KVW15:CAV} are only"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2926,
+   "token": "@cite(KVW15:CAV)",
+   "wrapper": "?",
+   "context": "The approaches by~\\cite{Lipton75} and~\\cite{KVW15:CAV} are only"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 2930,
+   "token": "@cite(Lipton75,KVW15:CAV)",
+   "wrapper": "?",
+   "context": "The arguments used in~\\cite{Lipton75,KVW15:CAV} do not care about the"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3111,
+   "token": "@id(fig:movingthread)",
+   "wrapper": "?",
+   "context": "\\label{fig:movingthread}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3119,
+   "token": "@ref(sec:counterexamples)",
+   "wrapper": "?",
+   "context": "As discussed in Section~\\ref{sec:counterexamples}, we consider"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3126,
+   "token": "@cite(KVW15:CAV)",
+   "wrapper": "?",
+   "context": "from~\\cite{KVW15:CAV}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3131,
+   "token": "@ref(sec:counterexamples)",
+   "wrapper": "?",
+   "context": "using cut points introduced in Sections~\\ref{sec:counterexamples}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3132,
+   "token": "@ref(sec:structguards)",
+   "wrapper": "?",
+   "context": "and~\\ref{sec:structguards}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3150,
+   "token": "@cite(KLVW16:arxiv)",
+   "wrapper": "?",
+   "context": "In \\cite{KLVW16:arxiv}, we present the mathematical details for obtaining"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3156,
+   "token": "@id(thm:main)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}\\label{thm:main}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3175,
+   "token": "@ref(prop:srep-ex)",
+   "wrapper": "?",
+   "context": "three representative schedules $\\mathsf{srep}$ from Proposition~\\ref{prop:srep-ex}:\\\\"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3226,
+   "token": "@ref(prop:srep-ex)",
+   "wrapper": "?",
+   "context": "two representative schedules $\\mathsf{srep}$ from Proposition~\\ref{prop:srep-ex}:\\\\"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3230,
+   "token": "@id(thm:andor)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}\\label{thm:andor}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3234,
+   "token": "@ref(thm:main)",
+   "wrapper": "?",
+   "context": "The main technical challenge for proving Theorems~\\ref{thm:main}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3235,
+   "token": "@ref(thm:andor)",
+   "wrapper": "?",
+   "context": "and~\\ref{thm:andor} is that we want to swap transitions and"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3237,
+   "token": "@ref(ex:swap)",
+   "wrapper": "?",
+   "context": "As discussed in Example~\\ref{ex:swap}, simply applying the ideas from"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3238,
+   "token": "@cite(Lipton75,KVW15:CAV)",
+   "wrapper": "?",
+   "context": "the reachability analysis in~\\cite{Lipton75,KVW15:CAV} is not"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3243,
+   "token": "@ref(thm:main)",
+   "wrapper": "?",
+   "context": "depending on the property $\\psi$ of Theorem~\\ref{thm:main}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3259,
+   "token": "@ref(thm:main)",
+   "wrapper": "?",
+   "context": "$\\tau_2$ from Theorem~\\ref{thm:main})."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3261,
+   "token": "@ref(prop:srep-ex)",
+   "wrapper": "?",
+   "context": "schedules from Proposition~\\ref{prop:srep-ex}, and append another"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3264,
+   "token": "@ref(thm:main)",
+   "wrapper": "?",
+   "context": "Theorem~\\ref{thm:main}(d)."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3266,
+   "token": "@id(ex:slides)",
+   "wrapper": "?",
+   "context": "\\begin{example}\\label{ex:slides}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3268,
+   "token": "@ref(fig:stunningexample)",
+   "wrapper": "?",
+   "context": "consider the~$\\Sk$ in Figure~\\ref{fig:stunningexample}, and show"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3272,
+   "token": "@ref(fig:movingthread)",
+   "wrapper": "?",
+   "context": "Figure~\\ref{fig:movingthread} follows this example where $\\tau$ is the"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3311,
+   "token": "@ref(fig:movingthread)",
+   "wrapper": "?",
+   "context": "configurations; cf.\\ the lower schedule in Figure~\\ref{fig:movingthread}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3313,
+   "token": "@ref(prop:srep-ex)",
+   "wrapper": "?",
+   "context": "from Proposition~\\ref{prop:srep-ex},  and the remaining part~$(r_1,1)$,"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3337,
+   "token": "@id(sec:smtencodings)",
+   "wrapper": "?",
+   "context": "\\label{sec:smtencodings}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3342,
+   "token": "@ref(sec:countsys)",
+   "wrapper": "?",
+   "context": "The definitions of counter systems in Section~\\ref{sec:countsys}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3344,
+   "token": "@ref(def:config)",
+   "wrapper": "?",
+   "context": "Definition~\\ref{def:config} describes a configuration $\\sigma$ as"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3357,
+   "token": "@ref(def:config)",
+   "wrapper": "?",
+   "context": "Definition~\\ref{def:config} also gives us the constraint"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3359,
+   "token": "@id(eq:smt-init)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{eq:smt-init}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3367,
+   "token": "@id(ex:init)",
+   "wrapper": "?",
+   "context": "\\label{ex:init}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3368,
+   "token": "@ref(fig:stunningexample)",
+   "wrapper": "?",
+   "context": "The TA from Figure~\\ref{fig:stunningexample} has four"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3383,
+   "token": "@ref(def:TofSigma)",
+   "wrapper": "?",
+   "context": "Further, Definition~\\ref{def:TofSigma} encodes the transition"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3390,
+   "token": "@ref(sec:structguards)",
+   "wrapper": "?",
+   "context": "As according to Section~\\ref{sec:structguards} only a fixed number of"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3431,
+   "token": "@ref(sec:structguards)",
+   "wrapper": "?",
+   "context": "Section~\\ref{sec:structguards}, then there does not exists a counterexample"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3437,
+   "token": "@ref(ex:fair)",
+   "wrapper": "?",
+   "context": "In Example~\\ref{ex:fair} we have seen the fairness requirement"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3451,
+   "token": "@ref(sec:counterexamples)",
+   "wrapper": "?",
+   "context": "As discussed in Sections~\\ref{sec:counterexamples}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3452,
+   "token": "@ref(sec:structguards)",
+   "wrapper": "?",
+   "context": "and~\\ref{sec:structguards} we have to encode"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3462,
+   "token": "@id(sec:one-order)",
+   "wrapper": "?",
+   "context": "\\subsection{Generating the SMT Queries}\\label{sec:one-order}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3468,
+   "token": "@id(fig:pseudosmt)",
+   "wrapper": "?",
+   "context": "\\label{fig:pseudosmt}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3473,
+   "token": "@ref(fig:pseudo)",
+   "wrapper": "?",
+   "context": "Figure~\\ref{fig:pseudo} on page~\\pageref{fig:pseudo}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3476,
+   "token": "@ref(fig:pseudosmt)",
+   "wrapper": "?",
+   "context": "in Figure~\\ref{fig:pseudosmt}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3485,
+   "token": "@ref(sec:smtencodings)",
+   "wrapper": "?",
+   "context": "As explained in Section~\\ref{sec:smtencodings}, an ith configuration is defined"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3494,
+   "token": "@ref(fig:pseudosmt)",
+   "wrapper": "?",
+   "context": "In the pseudocode in Figure~\\ref{fig:pseudosmt}, we call"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3514,
+   "token": "@ref(sec:shapelasso)",
+   "wrapper": "?",
+   "context": "canonical formula~$\\psi$ (see Section~\\ref{sec:shapelasso})."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3532,
+   "token": "@cite(KVW15:CAV)",
+   "wrapper": "?",
+   "context": "time used both by our implementation and~\\cite{KVW15:CAV}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3541,
+   "token": "@id(fig:plotsky)",
+   "wrapper": "?",
+   "context": "\\label{fig:plotsky}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3558,
+   "token": "@ref(line:Fwitness)",
+   "wrapper": "?",
+   "context": "(line~\\ref{line:Fwitness}), and add a sequence of rules that"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3561,
+   "token": "@ref(line:FGinv)",
+   "wrapper": "?",
+   "context": "$v$'s invariant~$\\psi_{k+1}$ (line~\\ref{line:FGinv})."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3562,
+   "token": "@ref(line:guard-unlock)",
+   "wrapper": "?",
+   "context": "In case~(b), in line~\\ref{line:guard-unlock}, we add a sequence of"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3566,
+   "token": "@ref(line:guard-segment)",
+   "wrapper": "?",
+   "context": "Then, in line~\\ref{line:guard-segment}, we add a sequence of rules"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3578,
+   "token": "@ref(line:close-loop)",
+   "wrapper": "?",
+   "context": "To this end, in line~\\ref{line:close-loop}, we add the constraint that"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3591,
+   "token": "@cite(KVW15:CAV)",
+   "wrapper": "?",
+   "context": "unlocked rules, as in the case of reachability~\\cite{KVW15:CAV}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3593,
+   "token": "@ref(thm:main)",
+   "wrapper": "?",
+   "context": "Theorems~\\ref{thm:main} and~\\ref{thm:andor}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3593,
+   "token": "@ref(thm:andor)",
+   "wrapper": "?",
+   "context": "Theorems~\\ref{thm:main} and~\\ref{thm:andor}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3599,
+   "token": "@id(sec:subexp)",
+   "wrapper": "?",
+   "context": "\\label{sec:subexp}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3603,
+   "token": "@cite(KVW15:CAV)",
+   "wrapper": "?",
+   "context": "We extended the tool ByMC~\\cite{KVW15:CAV} with our  technique and conducted"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3607,
+   "token": "@cite(KVW15:CAV)",
+   "wrapper": "?",
+   "context": "available benchmarks from~\\cite{KVW15:CAV}: folklore reliable broadcast"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3608,
+   "token": "@cite(CT96)",
+   "wrapper": "?",
+   "context": "(FRB)~\\cite{CT96}, consistent broadcast (STRB)~\\cite{ST87:abc}, asynchronous"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3608,
+   "token": "@cite(ST87:abc)",
+   "wrapper": "?",
+   "context": "(FRB)~\\cite{CT96}, consistent broadcast (STRB)~\\cite{ST87:abc}, asynchronous"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3609,
+   "token": "@cite(BrachaT85)",
+   "wrapper": "?",
+   "context": "Byzantine agreement (ABA)~\\cite{BrachaT85}, condition-based consensus"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3610,
+   "token": "@cite(MostefaouiMPR03)",
+   "wrapper": "?",
+   "context": "(CBC)~\\cite{MostefaouiMPR03}, non-blocking atomic commitment (NBAC and"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3611,
+   "token": "@cite(Raynal97)",
+   "wrapper": "?",
+   "context": "NBACC~\\cite{Raynal97} and NBACG~\\cite{Gue02}), one-step consensus with zero"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3611,
+   "token": "@cite(Gue02)",
+   "wrapper": "?",
+   "context": "NBACC~\\cite{Raynal97} and NBACG~\\cite{Gue02}), one-step consensus with zero"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3612,
+   "token": "@cite(DobreS06)",
+   "wrapper": "?",
+   "context": "degradation (CF1S~\\cite{DobreS06}), consensus in one communication step"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3613,
+   "token": "@cite(BrasileiroGMR01)",
+   "wrapper": "?",
+   "context": "(C1CS~\\cite{BrasileiroGMR01}), and one-step Byzantine asynchronous consensus"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3614,
+   "token": "@cite(SongR08)",
+   "wrapper": "?",
+   "context": "(BOSCO~\\cite{SongR08})."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3622,
+   "token": "@ref(table:eltlft-syntax)",
+   "wrapper": "?",
+   "context": "The propositions $p$, $q$, and $r$ follow the syntax of~$\\mathit{pform}$ (cf. Table~\\ref{table:eltlft-syntax}), e.g., $p \\equiv \\bigwedge_{\\ell"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3628,
+   "token": "@ref(fig:plotsky)",
+   "wrapper": "?",
+   "context": "The results of our experiments are summarized in Figure~\\ref{fig:plotsky}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3634,
+   "token": "@cite(DeMouraB08)",
+   "wrapper": "?",
+   "context": "by~ByMC and the SMT solver~Z3~\\cite{DeMouraB08}, as well as the number of"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3635,
+   "token": "@ref(sec:structguards)",
+   "wrapper": "?",
+   "context": "exercised lasso shapes as discussed in Section~\\ref{sec:structguards}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3641,
+   "token": "@cite(KVW15:CAV)",
+   "wrapper": "?",
+   "context": "implementation of~\\cite{KVW15:CAV}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3643,
+   "token": "@ref(fig:plotsky)",
+   "wrapper": "?",
+   "context": "in Figure~\\ref{fig:plotsky}, which shows that there is no clear winner."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3658,
+   "token": "@cite(JohnKSVW13:fmcad)",
+   "wrapper": "?",
+   "context": "before~\\cite{JohnKSVW13:fmcad}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3663,
+   "token": "@id(sec:concl)",
+   "wrapper": "?",
+   "context": "\\label{sec:concl}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3672,
+   "token": "@cite(Atig2012,FarzanKP16,PXZ02,FPPZ06)",
+   "wrapper": "?",
+   "context": "philosophers~\\cite{Atig2012,FarzanKP16,PXZ02,FPPZ06}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3678,
+   "token": "@cite(AK86)",
+   "wrapper": "?",
+   "context": "Parameterized verification is in general undecidable~\\cite{AK86}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3679,
+   "token": "@cite(2015Bloem)",
+   "wrapper": "?",
+   "context": "As recently surveyed by Bloem et al.~\\cite{2015Bloem}, one can escape"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3689,
+   "token": "@ref(sec:TA)",
+   "wrapper": "?",
+   "context": "(Section~\\ref{sec:TA}), as well as on the temporal operators and"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3690,
+   "token": "@ref(sec:reach-and-live)",
+   "wrapper": "?",
+   "context": "propositional formulas (Section~\\ref{sec:reach-and-live})."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3695,
+   "token": "@ref(fig:plotsky)",
+   "wrapper": "?",
+   "context": "convincing experimental results from Figure~\\ref{fig:plotsky}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3701,
+   "token": "@cite(EtessamiVW02)",
+   "wrapper": "?",
+   "context": "al.~\\cite{EtessamiVW02} to reason about shapes of infinite"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3704,
+   "token": "@cite(Lipton75)",
+   "wrapper": "?",
+   "context": "Then we extend reductions introduced by Lipton~\\cite{Lipton75}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3712,
+   "token": "@cite(BardinFLP08,KVW16:IandC)",
+   "wrapper": "?",
+   "context": "acceleration~\\cite{BardinFLP08,KVW16:IandC} in order to arrive at"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3721,
+   "token": "@cite(KroeningOSWW11)",
+   "wrapper": "?",
+   "context": "Kroening et al.~\\cite{KroeningOSWW11} prove bounds on the"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3727,
+   "token": "@cite(BIERE2002160)",
+   "wrapper": "?",
+   "context": "safety checking by Biere et al.~\\cite{BIERE2002160} leads to an"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3737,
+   "token": "@cite(Pnueli2000,Bouajjani2004,Abdulla1998,SCHUPPAN200679)",
+   "wrapper": "?",
+   "context": "checking~\\cite{Pnueli2000,Bouajjani2004,Abdulla1998,SCHUPPAN200679}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3738,
+   "token": "@cite(FismanKL08)",
+   "wrapper": "?",
+   "context": "As noted by Fisman et al.~\\cite{FismanKL08}, to verify"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3757,
+   "token": "@cite(2015Bloem)",
+   "wrapper": "?",
+   "context": "to undecidability~\\cite{2015Bloem}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3780,
+   "token": "@cite(PadonMPSS16)",
+   "wrapper": "?",
+   "context": "IVY~\\cite{PadonMPSS16}, Verdi~\\cite{WilcoxWPTWEA15},"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3780,
+   "token": "@cite(WilcoxWPTWEA15)",
+   "wrapper": "?",
+   "context": "IVY~\\cite{PadonMPSS16}, Verdi~\\cite{WilcoxWPTWEA15},"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3781,
+   "token": "@cite(HawblitzelHKLPR15)",
+   "wrapper": "?",
+   "context": "IronFleet~\\cite{HawblitzelHKLPR15}, TLAPS~\\cite{ChaudhuriDLM10}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3781,
+   "token": "@cite(ChaudhuriDLM10)",
+   "wrapper": "?",
+   "context": "IronFleet~\\cite{HawblitzelHKLPR15}, TLAPS~\\cite{ChaudhuriDLM10}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3809,
+   "token": "@id(sec:specs)",
+   "wrapper": "?",
+   "context": "\\label{sec:specs}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3862,
+   "token": "@id(tab:experiments)",
+   "wrapper": "?",
+   "context": "\\label{tab:experiments}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3885,
+   "token": "@cite(JohnKSVW13:fmcad)",
+   "wrapper": "?",
+   "context": "interval data abstraction~\\cite{JohnKSVW13:fmcad}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3987,
+   "token": "@cite(SongR08)",
+   "wrapper": "paragraph",
+   "context": "\\paragraph{BOSCO~\\cite{SongR08}.}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 3998,
+   "token": "@cite(SongR08)",
+   "wrapper": "?",
+   "context": "of~\\cite{SongR08} are:"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4014,
+   "token": "@ref(sec:counterexamples)",
+   "wrapper": "section",
+   "context": "\\makeatletter{}\\section{Detailed Proofs for Section~\\ref{sec:counterexamples}}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4021,
+   "token": "@cite(VW86)",
+   "wrapper": "?",
+   "context": "in the original paper~\\cite{VW86} as well as in a number of textbooks,"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4022,
+   "token": "@cite(CGP1999)",
+   "wrapper": "?",
+   "context": "e.g.,~\\cite{CGP1999}[Ch. 9] and \\cite{BK08}[Ch.~5]."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4022,
+   "token": "@cite(BK08)",
+   "wrapper": "?",
+   "context": "e.g.,~\\cite{CGP1999}[Ch. 9] and \\cite{BK08}[Ch.~5]."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4024,
+   "token": "@cite(VW86)",
+   "wrapper": "?",
+   "context": "Using the construction from~\\cite{VW86}, we translate the formula~$\\varphi$"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4035,
+   "token": "@ref(sec:countsys)",
+   "wrapper": "?",
+   "context": "defined in Section~\\ref{sec:countsys}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4036,
+   "token": "@cite(VW86)",
+   "wrapper": "?",
+   "context": "The system $\\Sys(\\TA)$ is a transition system, so following~\\cite{VW86} we can"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4075,
+   "token": "@cite(VW86)",
+   "wrapper": "?",
+   "context": "In contrast to~\\cite{VW86}, the product automaton $\\Sys(\\TA) \\otimes"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4077,
+   "token": "@ref(prop:finite)",
+   "wrapper": "?",
+   "context": "However, by Proposition~\\ref{prop:finite}, every path of~$\\Sys(\\TA)$"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4138,
+   "token": "@id(itm:EAomega)",
+   "wrapper": "?",
+   "context": "\\item\\label{itm:EAomega} If there is an index"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4146,
+   "token": "@id(itm:EA)",
+   "wrapper": "?",
+   "context": "\\item \\label{itm:EA} Otherwise, we set $\\EA(w)$ to the maximal $k < |\\tau|$"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4149,
+   "token": "@ref(itm:EAomega)",
+   "wrapper": "?",
+   "context": "(Such~$k$ exists, as the case~\\ref{itm:EAomega} does not apply, it holds"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4177,
+   "token": "@ref(def:cutfun)",
+   "wrapper": "?",
+   "context": "It is easy to see that~$\\imap$ satisfies Definition~\\ref{def:cutfun}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4190,
+   "token": "@id(lemma:prefix-Gs)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}\\label{lemma:prefix-Gs}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4209,
+   "token": "@ref(eq:loop)",
+   "wrapper": "?",
+   "context": "From this and Equation~(\\ref{eq:loop}), we conclude that"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4211,
+   "token": "@ref(eq:prefix)",
+   "wrapper": "?",
+   "context": "By combining this with Equation~(\\ref{eq:prefix}), we arrive at the required"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4216,
+   "token": "@id(lemma:loop-Gs)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}\\label{lemma:loop-Gs}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4266,
+   "token": "@id(itm:G)",
+   "wrapper": "?",
+   "context": "\\item\\label{itm:G} for a node $\\left<\\ltlG \\psi, w\\right>$ with $\\psi \\ne"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4271,
+   "token": "@id(itm:F)",
+   "wrapper": "?",
+   "context": "\\item\\label{itm:F} for a node $\\left<\\ltlF \\psi, w\\right>$, if $\\imap(w)$ cuts"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4278,
+   "token": "@id(itm:root)",
+   "wrapper": "?",
+   "context": "\\item[(iii)]\\label{itm:root} for the root node $\\left<\\canform(\\varphi), 0\\right> \\in"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4284,
+   "token": "@ref(itm:G)",
+   "wrapper": "paragraph",
+   "context": "\\paragraph{Proving~\\ref{itm:G}.}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4303,
+   "token": "@ref(assume:root)",
+   "wrapper": "?",
+   "context": "Condition~\\ref{assume:root} of Definition~\\ref{def:prop-witness},"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4303,
+   "token": "@ref(def:prop-witness)",
+   "wrapper": "?",
+   "context": "Condition~\\ref{assume:root} of Definition~\\ref{def:prop-witness},"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4315,
+   "token": "@ref(assume:Gfin-prefix)",
+   "wrapper": "?",
+   "context": "By Condition~\\ref{assume:Gfin-prefix} of Definition~\\ref{def:prop-witness},"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4315,
+   "token": "@ref(def:prop-witness)",
+   "wrapper": "?",
+   "context": "By Condition~\\ref{assume:Gfin-prefix} of Definition~\\ref{def:prop-witness},"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4317,
+   "token": "@ref(lemma:prefix-Gs)",
+   "wrapper": "?",
+   "context": "By noticing $\\prop(\\psi) = \\psi_0$ and applying Lemma~\\ref{lemma:prefix-Gs}, we"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4325,
+   "token": "@ref(assume:Gfin-loop)",
+   "wrapper": "?",
+   "context": "By Condition~\\ref{assume:Gfin-loop} of Definition~\\ref{def:prop-witness},"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4325,
+   "token": "@ref(def:prop-witness)",
+   "wrapper": "?",
+   "context": "By Condition~\\ref{assume:Gfin-loop} of Definition~\\ref{def:prop-witness},"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4327,
+   "token": "@ref(lemma:loop-Gs)",
+   "wrapper": "?",
+   "context": "By noticing $\\prop(\\psi) = \\psi_0$ and applying Lemma~\\ref{lemma:loop-Gs}, we"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4343,
+   "token": "@ref(itm:F)",
+   "wrapper": "?",
+   "context": "By the inductive hypothesis, Point~\\ref{itm:F} holds for the"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4357,
+   "token": "@ref(itm:G)",
+   "wrapper": "?",
+   "context": "\\Rightarrow \\ltlG(A \\wedge B)$, Point~\\ref{itm:G} follows for the tree"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4364,
+   "token": "@ref(itm:F)",
+   "wrapper": "paragraph",
+   "context": "\\paragraph{Proving~\\ref{itm:F}.} Fix a tree node $\\left<\\ltlF \\psi, w\\right>$, and"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4383,
+   "token": "@ref(assume:Gfin-prefix)",
+   "wrapper": "?",
+   "context": "In these cases, either Assumption~(\\ref{assume:Gfin-prefix}) or"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4384,
+   "token": "@ref(assume:Gfin-loop)",
+   "wrapper": "?",
+   "context": "Assumption~(\\ref{assume:Gfin-loop}) implies that $\\pi'(\\gst) \\models"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4392,
+   "token": "@ref(itm:G)",
+   "wrapper": "?",
+   "context": "Thus,~$(b)$ follows directly from the inductive hypothesis~\\ref{itm:G}, which"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4398,
+   "token": "@ref(itm:F)",
+   "wrapper": "?",
+   "context": "The inductive hypothesis~\\ref{itm:F} has been shown to hold for the tree node"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4400,
+   "token": "@id(eq:psi-at-beta)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{eq:psi-at-beta}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4412,
+   "token": "@ref(eq:psi-at-beta)",
+   "wrapper": "?",
+   "context": "From this and Equation~(\\ref{eq:psi-at-beta}), it follows that"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4425,
+   "token": "@ref(eq:psi-at-beta)",
+   "wrapper": "?",
+   "context": "derive the following from Equation~(\\ref{eq:psi-at-beta}):"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4426,
+   "token": "@id(eq:one-iter-further)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{eq:one-iter-further}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4430,
+   "token": "@ref(eq:one-iter-further)",
+   "wrapper": "?",
+   "context": "Notice that in Equation~(\\ref{eq:one-iter-further}) we use $\\tau \\cdot \\rho"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4439,
+   "token": "@ref(eq:one-iter-further)",
+   "wrapper": "?",
+   "context": "From this and Equation~(\\ref{eq:one-iter-further}), we conclude that"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4450,
+   "token": "@ref(itm:F)",
+   "wrapper": "?",
+   "context": "From~(a)--(c), Point~\\ref{itm:F} follows for the tree"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4454,
+   "token": "@ref(itm:root)",
+   "wrapper": "paragraph",
+   "context": "\\paragraph{Proving~\\ref{itm:root}.}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4467,
+   "token": "@ref(assume:root)",
+   "wrapper": "?",
+   "context": "Point~(a) follows directly from Condition~\\ref{assume:root} of"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4468,
+   "token": "@ref(def:prop-witness)",
+   "wrapper": "?",
+   "context": "Definition~\\ref{def:prop-witness}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4476,
+   "token": "@ref(itm:G)",
+   "wrapper": "?",
+   "context": "Thus,~$(b)$ follows directly from the inductive hypothesis~\\ref{itm:G}, which"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4482,
+   "token": "@ref(itm:F)",
+   "wrapper": "?",
+   "context": "The inductive hypothesis~\\ref{itm:F} has been shown to hold for the tree node"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4484,
+   "token": "@id(eq:psi-at-beta-root)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{eq:psi-at-beta-root}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4490,
+   "token": "@ref(eq:psi-at-beta-root)",
+   "wrapper": "?",
+   "context": "Equation~\\ref{eq:psi-at-beta-root}, we immediately obtain the required"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4495,
+   "token": "@ref(thm:canonical-form)",
+   "wrapper": "?",
+   "context": "By Definition~\\ref{thm:canonical-form}, the formula $\\varphi$ is"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4507,
+   "token": "@ref(prop:unwinding)",
+   "wrapper": "?",
+   "context": "We apply Proposition~\\ref{prop:unwinding} to find the required"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4509,
+   "token": "@ref(assume:root)",
+   "wrapper": "?",
+   "context": "It remains to show that Conditions~\\ref{assume:root}--\\ref{assume:Gfin-loop}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4509,
+   "token": "@ref(assume:Gfin-loop)",
+   "wrapper": "?",
+   "context": "It remains to show that Conditions~\\ref{assume:root}--\\ref{assume:Gfin-loop}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4510,
+   "token": "@ref(def:prop-witness)",
+   "wrapper": "?",
+   "context": "of Definition~\\ref{def:prop-witness} are satisfied for the"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4513,
+   "token": "@ref(assume:root)",
+   "wrapper": "paragraph",
+   "context": "\\paragraph{Showing Condition~\\ref{assume:root}.} This condition does not depend"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4528,
+   "token": "@ref(assume:Gfin-prefix)",
+   "wrapper": "paragraph",
+   "context": "\\paragraph{Showing Conditions~\\ref{assume:Gfin-prefix}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4529,
+   "token": "@ref(assume:Gfin-loop)",
+   "wrapper": "?",
+   "context": "and~\\ref{assume:Gfin-loop}.} Let $\\psi = \\psi_0 \\wedge \\ltlF \\psi_1 \\wedge"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4533,
+   "token": "@ref(prop:unwinding)",
+   "wrapper": "?",
+   "context": "By Proposition~\\ref{prop:unwinding}, we have $\\infpath{\\pi'(\\gst)}{\\pi''"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4542,
+   "token": "@ref(assume:Gfin-prefix)",
+   "wrapper": "?",
+   "context": "It remains to prove the specific statements about~\\ref{assume:Gfin-prefix}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4543,
+   "token": "@ref(assume:Gfin-loop)",
+   "wrapper": "?",
+   "context": "and~\\ref{assume:Gfin-loop}:"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4547,
+   "token": "@ref(assume:Gfin-prefix)",
+   "wrapper": "?",
+   "context": "Condition~\\ref{assume:Gfin-prefix}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4551,
+   "token": "@ref(eq:always)",
+   "wrapper": "?",
+   "context": "Thus, from Equation~(\\ref{eq:always}), we obtain that for every"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4559,
+   "token": "@ref(eq:prop)",
+   "wrapper": "?",
+   "context": "Equations~(\\ref{eq:prop}) and~(\\ref{eq:setconf-prefix}) give us"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4559,
+   "token": "@ref(eq:setconf-prefix)",
+   "wrapper": "?",
+   "context": "Equations~(\\ref{eq:prop}) and~(\\ref{eq:setconf-prefix}) give us"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4560,
+   "token": "@ref(assume:Gfin-prefix)",
+   "wrapper": "?",
+   "context": "Condition~\\ref{assume:Gfin-prefix}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4563,
+   "token": "@ref(assume:Gfin-loop)",
+   "wrapper": "?",
+   "context": "Condition~\\ref{assume:Gfin-loop}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4576,
+   "token": "@ref(eq:always)",
+   "wrapper": "?",
+   "context": "From Equation~(\\ref{eq:always}), we have"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4587,
+   "token": "@ref(eq:prop)",
+   "wrapper": "?",
+   "context": "Equations~(\\ref{eq:prop}) and~(\\ref{eq:setconf-loop}) give us"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4587,
+   "token": "@ref(eq:setconf-loop)",
+   "wrapper": "?",
+   "context": "Equations~(\\ref{eq:prop}) and~(\\ref{eq:setconf-loop}) give us"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4588,
+   "token": "@ref(assume:Gfin-loop)",
+   "wrapper": "?",
+   "context": "Condition~\\ref{assume:Gfin-loop}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4601,
+   "token": "@ref(sec:repr)",
+   "wrapper": "section",
+   "context": "\\section{Detailed Proofs for Section~\\ref{sec:repr}}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4605,
+   "token": "@ref(subsec:cav15)",
+   "wrapper": "?",
+   "context": "analysis in Sections~\\ref{subsec:cav15}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4606,
+   "token": "@ref(subsec:liveness3)",
+   "wrapper": "?",
+   "context": "to~\\ref{subsec:liveness3} for this~$\\Sk$."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4614,
+   "token": "@id(subsec:cav15)",
+   "wrapper": "?",
+   "context": "\\subsection{Preliminaries}\\label{subsec:cav15}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4625,
+   "token": "@id(def:thread)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[Thread]\\label{def:thread}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4642,
+   "token": "@id(def:Naming)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[Naming, Projection, and Decomposition]\\label{def:Naming}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4667,
+   "token": "@id(ex:decomposition)",
+   "wrapper": "?",
+   "context": "\\begin{example}\\label{ex:decomposition}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4668,
+   "token": "@ref(ex:slides)",
+   "wrapper": "?",
+   "context": "Let us reconsider Example~\\ref{ex:slides} and"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4669,
+   "token": "@ref(fig:movingthread)",
+   "wrapper": "?",
+   "context": "Figure~\\ref{fig:movingthread}, with configuration~$\\gst_1$"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4707,
+   "token": "@id(prop:prefixdecomposition)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}\\label{prop:prefixdecomposition} If $\\sigma$ is a configuration,"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4723,
+   "token": "@id(prop:threadcounts)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}\\label{prop:threadcounts}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4749,
+   "token": "@id(prop:existsdecomp)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}\\label{prop:existsdecomp}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4755,
+   "token": "@ref(def:Naming)",
+   "wrapper": "?",
+   "context": "We have to prove the two properties of Definition~\\ref{def:Naming}. We"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4813,
+   "token": "@ref(prop:threadcounts)",
+   "wrapper": "?",
+   "context": "Proposition~\\ref{prop:threadcounts} follows that"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4855,
+   "token": "@ref(prop:threadcounts)",
+   "wrapper": "?",
+   "context": "\\begin{proof} From Proposition~\\ref{prop:threadcounts} follows that"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4874,
+   "token": "@ref(def:Naming)",
+   "wrapper": "?",
+   "context": "\\item Otherwise, by Definition~\\ref{def:Naming}~(2), we have that"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4888,
+   "token": "@id(prop:leftmove)",
+   "wrapper": "?",
+   "context": "\\begin{proposition} \\label{prop:leftmove}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4899,
+   "token": "@id(def:move)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[Move]\\label{def:move}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4958,
+   "token": "@id(prop:movingleft)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}\\label{prop:movingleft}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 4972,
+   "token": "@ref(prop:leftmove)",
+   "wrapper": "?",
+   "context": "follows from Proposition~\\ref{prop:leftmove}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5002,
+   "token": "@ref(def:move)",
+   "wrapper": "?",
+   "context": "\\item If $k\\ne i-1$ and $k\\ne i$, then by Definition~\\ref{def:move} we have"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5025,
+   "token": "@ref(prop:threadcounts)",
+   "wrapper": "?",
+   "context": "(3) Follows from the step~(2) and Proposition~\\ref{prop:threadcounts}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5031,
+   "token": "@id(prop:leftmovefromto)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}\\label{prop:leftmovefromto}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5048,
+   "token": "@ref(prop:movingleft)",
+   "wrapper": "?",
+   "context": "Proposition~\\ref{prop:movingleft} applied inductively $m-n$ times,"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5049,
+   "token": "@ref(def:move)",
+   "wrapper": "?",
+   "context": "as Definition~\\ref{def:move} suggests."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5055,
+   "token": "@id(prop:movethreadtomiddle)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}\\label{prop:movethreadtomiddle}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5085,
+   "token": "@ref(prop:movingleft)",
+   "wrapper": "?",
+   "context": "by repeatedly applying Proposition~\\ref{prop:movingleft}, that"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5112,
+   "token": "@ref(prop:leftmovefromto)",
+   "wrapper": "?",
+   "context": "by Proposition~\\ref{prop:leftmovefromto}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5117,
+   "token": "@ref(prop:leftmovefromto)",
+   "wrapper": "?",
+   "context": "We show that we can apply Proposition~\\ref{prop:leftmovefromto} to"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5131,
+   "token": "@ref(prop:leftmovefromto)",
+   "wrapper": "?",
+   "context": "Now we can apply Proposition~\\ref{prop:leftmovefromto}, and obtain the required."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5134,
+   "token": "@id(prop:movethreadtobeginning)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}\\label{prop:movethreadtobeginning}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5150,
+   "token": "@ref(prop:movethreadtomiddle)",
+   "wrapper": "?",
+   "context": "This Proposition is a special case of Proposition~\\ref{prop:movethreadtomiddle},"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5155,
+   "token": "@id(prop:movethreadsmix)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}\\label{prop:movethreadsmix}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5178,
+   "token": "@ref(prop:movethreadtobeginning)",
+   "wrapper": "?",
+   "context": "Firstly, we apply Proposition~\\ref{prop:movethreadtobeginning} for"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5183,
+   "token": "@ref(prop:movethreadtomiddle)",
+   "wrapper": "?",
+   "context": "Then we apply Proposition~\\ref{prop:movethreadtomiddle} for"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5195,
+   "token": "@cite(KVW15:CAV)",
+   "wrapper": "?",
+   "context": "In~\\cite{KVW15:CAV}, the goal of this movings is to transform a"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5197,
+   "token": "@ref(ex:swap)",
+   "wrapper": "?",
+   "context": "the same final configuration (cf.~Example~\\ref{ex:swap})."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5202,
+   "token": "@ref(prop:representativepath)",
+   "wrapper": "?",
+   "context": "Proposition~\\ref{prop:representativepath} that establishes that"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5237,
+   "token": "@id(cons:srep)",
+   "wrapper": "?",
+   "context": "\\paragraph{Construction of Representative Schedule.} \\label{cons:srep}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5248,
+   "token": "@ref(sec:TA)",
+   "wrapper": "?",
+   "context": "As discussed in Section~\\ref{sec:TA}, in this paper we consider the"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5309,
+   "token": "@id(prop:LarryBird)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}\\label{prop:LarryBird}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5332,
+   "token": "@id(prop:MichaelJordan)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}\\label{prop:MichaelJordan}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5337,
+   "token": "@ref(prop:srep-ex)",
+   "wrapper": "?",
+   "context": "From Proposition~\\ref{prop:srep-ex}, we know that we can replace a"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5350,
+   "token": "@id(prop:representativepath)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}\\label{prop:representativepath}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5381,
+   "token": "@ref(prop:LarryBird)",
+   "wrapper": "?",
+   "context": "We may thus apply Proposition~\\ref{prop:LarryBird} and the proposition"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5395,
+   "token": "@cite(KVW15:CAV)",
+   "wrapper": "?",
+   "context": "The authors of~\\cite{KVW15:CAV} did not make this assumption."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5400,
+   "token": "@ref(cons:srep)",
+   "wrapper": "?",
+   "context": "representative schedules (cf.\\ Section~\\ref{cons:srep})."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5402,
+   "token": "@ref(prop:MichaelJordan)",
+   "wrapper": "?",
+   "context": "Proposition~\\ref{prop:MichaelJordan}, while this proposition not"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5403,
+   "token": "@cite(KVW15:CAV)",
+   "wrapper": "?",
+   "context": "true under the assumptions in~\\cite{KVW15:CAV}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5405,
+   "token": "@ref(prop:representativepath)",
+   "wrapper": "?",
+   "context": "to our Proposition~\\ref{prop:representativepath} can be proven,"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5414,
+   "token": "@ref(subsec:liveness1)",
+   "wrapper": "?",
+   "context": "In the following Sections~\\ref{subsec:liveness1}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5415,
+   "token": "@ref(subsec:liveness3)",
+   "wrapper": "?",
+   "context": "to~\\ref{subsec:liveness3}, we will see how we can construct"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5425,
+   "token": "@id(subsec:liveness1)",
+   "wrapper": "?",
+   "context": "\\counters[i] \\ne 0$}\\label{subsec:liveness1}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5427,
+   "token": "@id(def:types)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[Types]\\label{def:types}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5460,
+   "token": "@ref(fig:movingthread)",
+   "wrapper": "?",
+   "context": "Let us consider the threshold automaton from Figure~\\ref{fig:movingthread},"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5474,
+   "token": "@id(prop:oneofatype)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}\\label{prop:oneofatype}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5526,
+   "token": "@id(prop:TypeA)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}\\label{prop:TypeA}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5545,
+   "token": "@ref(prop:TypeA)",
+   "wrapper": "?",
+   "context": "Since $\\tau$ is of $\\critical$-type $\\typeall$, by Proposition~\\ref{prop:TypeA},"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5554,
+   "token": "@ref(sec:countsys)",
+   "wrapper": "?",
+   "context": "then, by definition of a counter system from Section \\ref{sec:countsys},"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5564,
+   "token": "@id(prop:TypeA.acc)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}\\label{prop:TypeA.acc}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5587,
+   "token": "@ref(prop:prefixdecomposition)",
+   "wrapper": "?",
+   "context": "Then, by Proposition~\\ref{prop:prefixdecomposition},"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5593,
+   "token": "@ref(prop:threadcounts)",
+   "wrapper": "?",
+   "context": "Proposition~\\ref{prop:threadcounts}, when applied to $\\tau'$, yields"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5602,
+   "token": "@ref(def:Naming)",
+   "wrapper": "?",
+   "context": "By Definition~\\ref{def:Naming}, we have that"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5616,
+   "token": "@id(lem:other.threads.do.not.move.process.from.the.first.thread.nonaccelerated)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}\\label{lem:other.threads.do.not.move.process.from.the.first.thread.nonaccelerated}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5635,
+   "token": "@ref(prop:movingleft)",
+   "wrapper": "?",
+   "context": "By repeated application of Proposition~\\ref{prop:movingleft}, the first"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5637,
+   "token": "@ref(prop:leftmove)",
+   "wrapper": "?",
+   "context": "of the schedule. Applying Proposition~\\ref{prop:leftmove} to the"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5643,
+   "token": "@id(lem:waitingprocess.nonacc)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}\\label{lem:waitingprocess.nonacc}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5668,
+   "token": "@id(prop:typeoptions)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}\\label{prop:typeoptions}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5754,
+   "token": "@ref(prop:movethreadtobeginning)",
+   "wrapper": "?",
+   "context": "by Proposition~\\ref{prop:movethreadtobeginning}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5759,
+   "token": "@ref(lem:other.threads.do.not.move.process.from.the.first.thread.nonaccelerated)",
+   "wrapper": "?",
+   "context": "By Lemma~\\ref{lem:other.threads.do.not.move.process.from.the.first.thread.nonaccelerated},"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5768,
+   "token": "@id(prop:typeoptionA)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}\\label{prop:typeoptionA}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5798,
+   "token": "@ref(prop:movethreadtobeginning)",
+   "wrapper": "?",
+   "context": "by Proposition~\\ref{prop:movethreadtobeginning}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5805,
+   "token": "@ref(lem:waitingprocess.nonacc)",
+   "wrapper": "?",
+   "context": "From Lemma~\\ref{lem:waitingprocess.nonacc} we obtain"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5817,
+   "token": "@ref(lem:other.threads.do.not.move.process.from.the.first.thread.nonaccelerated)",
+   "wrapper": "?",
+   "context": "By Lemma~\\ref{lem:other.threads.do.not.move.process.from.the.first.thread.nonaccelerated}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5827,
+   "token": "@id(prop:typeoptionBC)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}\\label{prop:typeoptionBC}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5856,
+   "token": "@ref(prop:movethreadsmix)",
+   "wrapper": "?",
+   "context": "By Proposition~\\ref{prop:movethreadsmix},"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5867,
+   "token": "@ref(lem:waitingprocess.nonacc)",
+   "wrapper": "?",
+   "context": "By Lemma~\\ref{lem:waitingprocess.nonacc},"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5879,
+   "token": "@ref(lem:other.threads.do.not.move.process.from.the.first.thread.nonaccelerated)",
+   "wrapper": "?",
+   "context": "Lemma~\\ref{lem:other.threads.do.not.move.process.from.the.first.thread.nonaccelerated}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5886,
+   "token": "@ref(lem:other.threads.do.not.move.process.from.the.first.thread.nonaccelerated)",
+   "wrapper": "?",
+   "context": "and therefore from Lemma~\\ref{lem:other.threads.do.not.move.process.from.the.first.thread.nonaccelerated}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5905,
+   "token": "@ref(lem:other.threads.do.not.move.process.from.the.first.thread.nonaccelerated)",
+   "wrapper": "?",
+   "context": "We apply Lemma~\\ref{lem:other.threads.do.not.move.process.from.the.first.thread.nonaccelerated}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5921,
+   "token": "@id(prop:typeoptionED)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}\\label{prop:typeoptionED}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5941,
+   "token": "@ref(prop:representativepath)",
+   "wrapper": "?",
+   "context": "by Proposition~\\ref{prop:representativepath}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5947,
+   "token": "@id(prop:boring)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}\\label{prop:boring}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5952,
+   "token": "@id(prop:srep-ex-concatenation-basic)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}\\label{prop:srep-ex-concatenation-basic}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5972,
+   "token": "@ref(prop:srep-ex)",
+   "wrapper": "?",
+   "context": "Therefore, by Proposition~\\ref{prop:srep-ex}, for every $k$ with"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 5989,
+   "token": "@id(prop:srep-ex-concatenation-formula)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}\\label{prop:srep-ex-concatenation-formula}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6022,
+   "token": "@ref(prop:TypeA.acc)",
+   "wrapper": "?",
+   "context": "of $\\critical$-type~$A$, then Proposition~\\ref{prop:TypeA.acc} yields"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6027,
+   "token": "@ref(prop:representativepath)",
+   "wrapper": "?",
+   "context": "then by Proposition~\\ref{prop:representativepath} we know that"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6037,
+   "token": "@ref(prop:typeoptions)",
+   "wrapper": "?",
+   "context": "Proposition~\\ref{prop:typeoptions} provides us with a case distinction."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6040,
+   "token": "@ref(prop:movingleft)",
+   "wrapper": "?",
+   "context": "We do so by repeatedly using Proposition~\\ref{prop:movingleft}, to"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6044,
+   "token": "@ref(prop:srep-ex)",
+   "wrapper": "?",
+   "context": "Proposition~\\ref{prop:srep-ex} to the thread of"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6047,
+   "token": "@ref(prop:srep-ex)",
+   "wrapper": "?",
+   "context": "beginning, and again apply Proposition~\\ref{prop:srep-ex} to the"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6052,
+   "token": "@ref(prop:srep-ex)",
+   "wrapper": "?",
+   "context": "Proposition~\\ref{prop:srep-ex} is applied to the prefix, the thread"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6057,
+   "token": "@ref(prop:srep-ex)",
+   "wrapper": "?",
+   "context": "apply Proposition~\\ref{prop:srep-ex} to~$\\tau$."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6089,
+   "token": "@ref(prop:boring)",
+   "wrapper": "?",
+   "context": "by Proposition~\\ref{prop:boring} we have $\\setconf \\gst\\srgen \\models\\psi$."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6090,
+   "token": "@ref(prop:srep-ex)",
+   "wrapper": "?",
+   "context": "Using properties of $\\srgen$ described in Proposition~\\ref{prop:srep-ex},"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6094,
+   "token": "@ref(prop:typeoptions)",
+   "wrapper": "?",
+   "context": "then, since $\\setconf \\gst\\tau \\models \\psi$, by Proposition~\\ref{prop:typeoptions}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6105,
+   "token": "@ref(prop:movethreadtobeginning)",
+   "wrapper": "?",
+   "context": "By Proposition~\\ref{prop:movethreadtobeginning},"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6109,
+   "token": "@ref(prop:srep-ex-concatenation-basic)",
+   "wrapper": "?",
+   "context": "Therefore, we can apply Proposition~\\ref{prop:srep-ex-concatenation-basic}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6112,
+   "token": "@ref(prop:typeoptionA)",
+   "wrapper": "?",
+   "context": "and by Proposition~\\ref{prop:typeoptionA} there is an $\\ell^*\\in \\critical$ such that"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6114,
+   "token": "@ref(prop:srep-ex-concatenation-formula)",
+   "wrapper": "?",
+   "context": "then {\\it c)} holds by Proposition~\\ref{prop:srep-ex-concatenation-formula}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6124,
+   "token": "@ref(prop:movethreadtobeginning)",
+   "wrapper": "?",
+   "context": "Again, by Proposition~\\ref{prop:movethreadtobeginning},"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6128,
+   "token": "@ref(prop:srep-ex-concatenation-basic)",
+   "wrapper": "?",
+   "context": "Therefore, we can apply Proposition~\\ref{prop:srep-ex-concatenation-basic}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6130,
+   "token": "@ref(prop:typeoptionBC)",
+   "wrapper": "?",
+   "context": "By Proposition~\\ref{prop:typeoptionBC}, there exist $\\ell_1,\\ell_2\\in \\critical$ such that"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6134,
+   "token": "@ref(prop:srep-ex-concatenation-formula)",
+   "wrapper": "?",
+   "context": "Thus, {\\it c)} holds by Proposition~\\ref{prop:srep-ex-concatenation-formula}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6154,
+   "token": "@ref(prop:movethreadsmix)",
+   "wrapper": "?",
+   "context": "Again, statements {\\it a)} and {\\it b)} follow from Proposition~\\ref{prop:movethreadsmix}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6155,
+   "token": "@ref(prop:srep-ex-concatenation-basic)",
+   "wrapper": "?",
+   "context": "and Proposition~\\ref{prop:srep-ex-concatenation-basic}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6156,
+   "token": "@ref(prop:typeoptionED)",
+   "wrapper": "?",
+   "context": "By Proposition~\\ref{prop:typeoptionED}, there exist"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6166,
+   "token": "@ref(prop:srep-ex-concatenation-formula)",
+   "wrapper": "?",
+   "context": "Using these three facts and Proposition~\\ref{prop:srep-ex-concatenation-formula}, we obtain {\\it c)}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6177,
+   "token": "@id(subsec:liveness3)",
+   "wrapper": "?",
+   "context": "\\bigvee_{i \\in \\critical} \\counters[i] \\ne 0$}\\label{subsec:liveness3}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6182,
+   "token": "@ref(prop:dublesize)",
+   "wrapper": "?",
+   "context": "Proposition~\\ref{prop:dublesize}  that if a counterexample exists"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6232,
+   "token": "@id(prop:dublesize)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}\\label{prop:dublesize}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6250,
+   "token": "@id(prop:dublemaintains)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}\\label{prop:dublemaintains}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6257,
+   "token": "@ref(prop:dublesize)",
+   "wrapper": "?",
+   "context": "are trace equivalent by Proposition~\\ref{prop:dublesize} 1 and 2."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6268,
+   "token": "@ref(prop:srep-ex)",
+   "wrapper": "?",
+   "context": "Proposition~\\ref{prop:srep-ex} to both of them separately."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6269,
+   "token": "@ref(prop:dublesize)",
+   "wrapper": "?",
+   "context": "For the proof, we use statements (3) and (4) from Proposition~\\ref{prop:dublesize}."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6284,
+   "token": "@ref(prop:srep-ex)",
+   "wrapper": "?",
+   "context": "from Proposition~\\ref{prop:srep-ex},  we see that $\\gsrogen$"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6312,
+   "token": "@ref(prop:dublesize)",
+   "wrapper": "?",
+   "context": "From the assumption and Proposition~\\ref{prop:dublesize}~(4) we have that"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6314,
+   "token": "@ref(prop:dublesize)",
+   "wrapper": "?",
+   "context": "Then, from Proposition~\\ref{prop:dublesize}~(3) we see that"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6324,
+   "token": "@ref(prop:threadcounts)",
+   "wrapper": "?",
+   "context": "By Proposition~\\ref{prop:threadcounts} we have that"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6327,
+   "token": "@ref(prop:threadcounts)",
+   "wrapper": "?",
+   "context": "By Proposition~\\ref{prop:threadcounts}, we also obtain"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6338,
+   "token": "@ref(prop:dublesize)",
+   "wrapper": "?",
+   "context": "and Proposition~\\ref{prop:dublesize}~(3),"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6346,
+   "token": "@ref(prop:srep-ex-concatenation-formula)",
+   "wrapper": "?",
+   "context": "Now, when the statements i) and ii) are proved, we can apply Proposition~\\ref{prop:srep-ex-concatenation-formula}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6359,
+   "token": "@id(subsec:liveness3)",
+   "wrapper": "?",
+   "context": "\\label{subsec:liveness3}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6362,
+   "token": "@ref(cons:srep)",
+   "wrapper": "?",
+   "context": "Section~\\ref{cons:srep} can directly be used as representative schedule."
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6378,
+   "token": "@id(thm:blabla)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}\\label{thm:blabla}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6388,
+   "token": "@ref(prop:MichaelJordan)",
+   "wrapper": "?",
+   "context": "By Proposition~\\ref{prop:MichaelJordan},  $\\sr{\\Ctx}{\\gst}{\\tau}$ contains a"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6391,
+   "token": "@ref(prop:srep-ex)",
+   "wrapper": "?",
+   "context": "Other properties follow from Proposition~\\ref{prop:srep-ex}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6398,
+   "token": "@ref(thm:main)",
+   "wrapper": "subsection",
+   "context": "\\subsection{Proof of Theorem~\\ref{thm:main}}"
+  },
+  {
+   "file": "submission-arxiv.tex",
+   "line": 6401,
+   "token": "@ref(thm:blabla)",
+   "wrapper": "?",
+   "context": "and~\\ref{thm:blabla}."
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.0,
+ "bibliography": {
+  "state": "complete",
+  "entries": 68
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

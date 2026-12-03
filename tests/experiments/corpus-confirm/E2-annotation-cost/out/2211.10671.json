@@ -1,0 +1,80 @@
+{
+ "paper": "2211.10671",
+ "main": "ranft-lindner-PRE-2022-final.tex",
+ "files": [
+  {
+   "file": "ranft-lindner-PRE-2022-final.tex",
+   "chars_before": 56526,
+   "chars_after": 56475,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 56526,
+ "chars_after": 56475,
+ "delta_pct": -0.0902239677316633,
+ "unrepaired": {
+  "chars_after": 56472,
+  "chars_before": 56526,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.018328,
+  "bibliography": {
+   "state": "complete",
+   "entries": 36
+  },
+  "errors": 1,
+  "advisories": 0,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.09553125995117291
+ },
+ "stats": {
+  "cite_cmds_live": 34,
+  "cite_keys_live": 60,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 2,
+  "other_cite_cmds": 0,
+  "labels_live": 18,
+  "labels_outside_grammar": 0,
+  "refs_live": 3,
+  "refs_outside_grammar": 3,
+  "other_ref_cmds": 22,
+  "float_envs": 4,
+  "cite_cmds_annotated": 32,
+  "cite_keys_annotated": 58,
+  "ids_annotated": 17,
+  "refs_annotated": 0,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 1,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [
+  {
+   "code": "XT1001",
+   "name": "eq:EI-1pop-Lambda-ODE",
+   "file": "ranft-lindner-PRE-2022-final.xtex",
+   "line": 404,
+   "message": "identifier `eq:EI-1pop-Lambda-ODE` is already declared by a `\\label{eq:EI-1pop-Lambda-ODE}` in the source",
+   "classification": "real: \\label{eq:EI-1pop-Lambda-ODE} appears 2x in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.017866,
+ "bibliography": {
+  "state": "complete",
+  "entries": 36
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

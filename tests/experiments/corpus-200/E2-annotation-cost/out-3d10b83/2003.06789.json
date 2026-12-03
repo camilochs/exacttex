@@ -1,0 +1,102 @@
+{
+ "paper": "2003.06789",
+ "main": "MT_kinetochore_dynamics.tex",
+ "files": [
+  {
+   "file": "MT_kinetochore_dynamics.tex",
+   "chars_before": 151495,
+   "chars_after": 151414,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 151495,
+ "chars_after": 151414,
+ "delta_pct": -0.05346711112577973,
+ "unrepaired": {
+  "chars_after": 151414,
+  "chars_before": 151495,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.046343,
+  "bibliography": {
+   "state": "complete",
+   "entries": 81
+  },
+  "errors": 0,
+  "advisories": 3,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.05346711112577973
+ },
+ "stats": {
+  "cite_cmds_live": 178,
+  "cite_keys_live": 261,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 27,
+  "labels_outside_grammar": 0,
+  "refs_live": 146,
+  "refs_outside_grammar": 1,
+  "other_ref_cmds": 0,
+  "float_envs": 21,
+  "cite_cmds_annotated": 176,
+  "cite_keys_annotated": 259,
+  "ids_annotated": 27,
+  "refs_annotated": 145,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 2,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "MT_kinetochore_dynamics.tex",
+   "line": 666,
+   "token": "@cite(waters1996)",
+   "wrapper": "?",
+   "context": "cohesin bond rest length & $d_0$ & $\\SI{1}{\\micro\\metre}$ & \\multicolumn{2}{r}{\\cite{waters1996}}\\\\"
+  },
+  {
+   "file": "MT_kinetochore_dynamics.tex",
+   "line": 667,
+   "token": "@cite(magidson2011)",
+   "wrapper": "?",
+   "context": "centrosome position & $x_\\mathrm{c}$ & $\\SI{6.8}{\\micro m}$ & \\multicolumn{2}{r}{\\cite{magidson2011}} \\\\"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.046343,
+ "bibliography": {
+  "state": "complete",
+  "entries": 81
+ },
+ "diagnostics": [
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Deluca2018",
+   "span": {
+    "file": "MT_kinetochore_dynamics.xtex",
+    "offset": 139016,
+    "length": 44,
+    "line": 3045,
+    "column": 12
+   },
+   "message": "citation key `Deluca2018` is in no `.bib` this document declares, and `MT_kinetochore_dynamics.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

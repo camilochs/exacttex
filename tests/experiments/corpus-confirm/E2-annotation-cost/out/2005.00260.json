@@ -1,0 +1,526 @@
+{
+ "paper": "2005.00260",
+ "main": "lics20.tex",
+ "files": [
+  {
+   "file": "lics20.tex",
+   "chars_before": 146666,
+   "chars_after": 146525,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 146666,
+ "chars_after": 146525,
+ "delta_pct": -0.096136800621821,
+ "unrepaired": {
+  "chars_after": 146366,
+  "chars_before": 146666,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.012441,
+  "bibliography": {
+   "state": "complete",
+   "entries": 35
+  },
+  "errors": 0,
+  "advisories": 65,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.20454638430174682
+ },
+ "stats": {
+  "cite_cmds_live": 57,
+  "cite_keys_live": 64,
+  "cite_with_optarg_or_star": 16,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 100,
+  "labels_outside_grammar": 0,
+  "refs_live": 0,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 184,
+  "float_envs": 2,
+  "cite_cmds_annotated": 29,
+  "cite_keys_annotated": 32,
+  "ids_annotated": 47,
+  "refs_annotated": 0,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 65,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "lics20.tex",
+   "line": 412,
+   "token": "@cite(long-version)",
+   "wrapper": "?",
+   "context": "A long version of this article is available~\\cite{long-version}."
+  },
+  {
+   "file": "lics20.tex",
+   "line": 1900,
+   "token": "@id(pushouts-along-monomorphisms)",
+   "wrapper": "?",
+   "context": "\\label{pushouts-along-monomorphisms}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 1904,
+   "token": "@cite(kraus-raumer:quotient-equality)",
+   "wrapper": "?",
+   "context": "We expect that in homotopy type theory, many of these statements can also be obtained  from~\\cite{kraus-raumer:quotient-equality} (pushouts being an example of "
+  },
+  {
+   "file": "lics20.tex",
+   "line": 1906,
+   "token": "@cite(joyal-quaderns,lurie:htt)",
+   "wrapper": "?",
+   "context": "We use the language of higher categories (modelled for example by quasicategories~\\cite{joyal-quaderns,lurie:htt})."
+  },
+  {
+   "file": "lics20.tex",
+   "line": 1909,
+   "token": "@cite(egbert:hott-intro)",
+   "wrapper": "?",
+   "context": "All these statements and their proofs can also be read in homotopy type theory with these type formers, seen as an internal language for locally Cartesian close"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 1933,
+   "token": "@cite(gepner-kock:univalence)",
+   "wrapper": "?",
+   "context": "It also corresponds to the definition of univalent family given in~\\cite{gepner-kock:univalence}."
+  },
+  {
+   "file": "lics20.tex",
+   "line": 1956,
+   "token": "@cite(lurie:htt)",
+   "wrapper": "?",
+   "context": "As discussed in~\\cite{lurie:htt}, classifiers are related to \\emph{descent} for colimits in the sense of~\\cite{rezk:model-topos}."
+  },
+  {
+   "file": "lics20.tex",
+   "line": 1956,
+   "token": "@cite(rezk:model-topos)",
+   "wrapper": "?",
+   "context": "As discussed in~\\cite{lurie:htt}, classifiers are related to \\emph{descent} for colimits in the sense of~\\cite{rezk:model-topos}."
+  },
+  {
+   "file": "lics20.tex",
+   "line": 1960,
+   "token": "@id(descent)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}[Pushout descent from classifier] \\label{descent}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 1963,
+   "token": "@id(descent:0)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{descent:0}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2050,
+   "token": "@id(descent:1)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{descent:1}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2099,
+   "token": "@id(true-descent)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{true-descent}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2153,
+   "token": "@id(pushout-mono-descent)",
+   "wrapper": "?",
+   "context": "\\begin{lemma} \\label{pushout-mono-descent}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2155,
+   "token": "@id(pushout-mono-descent:square)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{pushout-mono-descent:square}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2181,
+   "token": "@id(pushout-mono-descent:0)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{pushout-mono-descent:0}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2248,
+   "token": "@id(pushout-mono)",
+   "wrapper": "?",
+   "context": "\\begin{lemma} \\label{pushout-mono}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2251,
+   "token": "@id(pushout-mono:square)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{pushout-mono:square}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2280,
+   "token": "@id(pushout-mono-preserves-pullbacks)",
+   "wrapper": "?",
+   "context": "\\begin{proposition} \\label{pushout-mono-preserves-pullbacks}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2349,
+   "token": "@id(pushout-mono-almost-lex)",
+   "wrapper": "?",
+   "context": "\\begin{remark} \\label{pushout-mono-almost-lex}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2358,
+   "token": "@id(pushout-truncated-helper-easy)",
+   "wrapper": "?",
+   "context": "\\begin{lemma} \\label{pushout-truncated-helper-easy}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2360,
+   "token": "@id(pushout-truncated-helper-easy:pushout)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{pushout-truncated-helper-easy:pushout}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2390,
+   "token": "@id(pushout-truncated-helper)",
+   "wrapper": "?",
+   "context": "\\begin{lemma} \\label{pushout-truncated-helper}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2392,
+   "token": "@id(pushout-truncated-helper:pushout)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{pushout-truncated-helper:pushout}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2414,
+   "token": "@id(pushout-truncated-helper:B)",
+   "wrapper": "?",
+   "context": "\\item \\label{pushout-truncated-helper:B}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2416,
+   "token": "@id(pushout-truncated-helper:mixed)",
+   "wrapper": "?",
+   "context": "\\item \\label{pushout-truncated-helper:mixed}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2418,
+   "token": "@id(pushout-truncated-helper:C)",
+   "wrapper": "?",
+   "context": "\\item \\label{pushout-truncated-helper:C}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2432,
+   "token": "@id(join)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{join}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2451,
+   "token": "@id(join-prop-level-descent)",
+   "wrapper": "?",
+   "context": "\\begin{lemma} \\label{join-prop-level-descent}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2474,
+   "token": "@id(join-prop-level)",
+   "wrapper": "?",
+   "context": "\\begin{lemma-qed}[Propositional Join] \\label{join-prop-level}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2485,
+   "token": "@id(pushout-mono-n-truncated-descent)",
+   "wrapper": "?",
+   "context": "\\begin{proposition} \\label{pushout-mono-n-truncated-descent}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2489,
+   "token": "@id(pushout-mono-n-truncated-descent:pushout)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{pushout-mono-n-truncated-descent:pushout}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2546,
+   "token": "@id(pushout-mono-n-truncated-descent:P)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{pushout-mono-n-truncated-descent:P}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2573,
+   "token": "@id(pushout-mono-n-truncated-descent:Q)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{pushout-mono-n-truncated-descent:Q}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2599,
+   "token": "@id(pushout-mono-n-truncated-descent:Q-is-pullback)",
+   "wrapper": "?",
+   "context": "\\item \\label{pushout-mono-n-truncated-descent:Q-is-pullback} the inner square in~\\cref{pushout-mono-n-truncated-descent:Q} is a pullback,"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2600,
+   "token": "@id(pushout-mono-n-truncated-descent:Q-truncated)",
+   "wrapper": "?",
+   "context": "\\item \\label{pushout-mono-n-truncated-descent:Q-truncated} the map $\\angles{q_1, q_2} \\co Q \\to B \\times B$ is $(n-1)$-truncated."
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2606,
+   "token": "@id(pushout-mono-n-truncated-descent:pushout-pasting)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{pushout-mono-n-truncated-descent:pushout-pasting}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2646,
+   "token": "@id(pushout-mono-n-truncated-descent:0)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{pushout-mono-n-truncated-descent:0}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2704,
+   "token": "@id(pushout-mono-n-truncated)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}[$n$-truncated Pushout Of Mono] \\label{pushout-mono-n-truncated}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2707,
+   "token": "@id(pushout-mono-n-truncated:pushout)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{pushout-mono-n-truncated:pushout}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2744,
+   "token": "@id(pushout-mono-n-truncated:real-cube)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{pushout-mono-n-truncated:real-cube}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2864,
+   "token": "@id(pushout-mono-n-truncated-descent-restricted)",
+   "wrapper": "?",
+   "context": "\\begin{remark} \\label{pushout-mono-n-truncated-descent-restricted}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2881,
+   "token": "@id(appendix-on-W-type-stuff)",
+   "wrapper": "?",
+   "context": "\\label{appendix-on-W-type-stuff}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2897,
+   "token": "@id(indexed-container)",
+   "wrapper": "?",
+   "context": "\\label{indexed-container}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2914,
+   "token": "@id(indexed-W-types)",
+   "wrapper": "?",
+   "context": "\\label{indexed-W-types}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2917,
+   "token": "@cite(sojakova-et-al:homotopy-W-types,kaposi-kovacs:hits-syntax)",
+   "wrapper": "?",
+   "context": "As in~\\cite{sojakova-et-al:homotopy-W-types,kaposi-kovacs:hits-syntax} (the former applying only to the non-indexed case), one has notions of \\emph{algebras}, \\"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2933,
+   "token": "@id(encode-decode)",
+   "wrapper": "?",
+   "context": "\\label{encode-decode}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2935,
+   "token": "@cite(licata-shulman:encode-decode)",
+   "wrapper": "?",
+   "context": "The encode-decode method~\\cite{licata-shulman:encode-decode} is a general method for characterizing equality in a (higher) inductive type (or family) $T$."
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2938,
+   "token": "@id(encode-decode:code)",
+   "wrapper": "?",
+   "context": "\\item \\label{encode-decode:code}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2941,
+   "token": "@id(encode-decode:encode)",
+   "wrapper": "?",
+   "context": "\\item \\label{encode-decode:encode}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2943,
+   "token": "@id(encode)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{encode}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2954,
+   "token": "@id(encode-decode:encode-fiber)",
+   "wrapper": "?",
+   "context": "\\item \\label{encode-decode:encode-fiber}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2965,
+   "token": "@id(indexed-w-types-equality)",
+   "wrapper": "?",
+   "context": "\\label{indexed-w-types-equality}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 2991,
+   "token": "@id(indexed-W-equality-equiv)",
+   "wrapper": "?",
+   "context": "\\begin{proposition} \\label{indexed-W-equality-equiv}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 3054,
+   "token": "@id(partially-propositional-indexed-W-types)",
+   "wrapper": "?",
+   "context": "\\label{partially-propositional-indexed-W-types}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 3070,
+   "token": "@id(partially-propositional-indexed-W-type)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[Partially propositional indexed W-type] \\label{partially-propositional-indexed-W-type}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 3079,
+   "token": "@cite(lumsdaine-shulman:hits-semantics,kaposi-kovacs:hits-syntax)",
+   "wrapper": "?",
+   "context": "Equivalently, $W_C^P$ is the higher inductive family~\\cite{lumsdaine-shulman:hits-semantics,kaposi-kovacs:hits-syntax} with point constructor $\\sup$ as for $W_C"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 3088,
+   "token": "@cite(lumsdaine-shulman:hits-semantics)",
+   "wrapper": "?",
+   "context": "Higher inductive families have been justified in the simplicial set model~\\cite{lumsdaine-shulman:hits-semantics} and various cubical sets models~\\cite{cavallo:"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 3088,
+   "token": "@cite(cavallo:hits,coquand-et-al:hits)",
+   "wrapper": "?",
+   "context": "Higher inductive families have been justified in the simplicial set model~\\cite{lumsdaine-shulman:hits-semantics} and various cubical sets models~\\cite{cavallo:"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 3092,
+   "token": "@id(partially-propositional-indexed-W-types-equality)",
+   "wrapper": "?",
+   "context": "\\label{partially-propositional-indexed-W-types-equality}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 3100,
+   "token": "@id(partial-contractiblity-lemma)",
+   "wrapper": "?",
+   "context": "\\begin{lemma} \\label{partial-contractiblity-lemma}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 3121,
+   "token": "@id(partially-propositional-Eq)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{partially-propositional-Eq}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 3129,
+   "token": "@id(partially-propositional-indexed-W-equality-equiv)",
+   "wrapper": "?",
+   "context": "\\begin{proposition} \\label{partially-propositional-indexed-W-equality-equiv}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 3166,
+   "token": "@id(partially-n-truncated-indexed-W-type)",
+   "wrapper": "?",
+   "context": "\\begin{remark} \\label{partially-n-truncated-indexed-W-type}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 3191,
+   "token": "@id(partially-n-truncated-indexed-W-type:0)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{partially-n-truncated-indexed-W-type:0}"
+  },
+  {
+   "file": "lics20.tex",
+   "line": 3197,
+   "token": "@id(partially-n-truncated-indexed-W-type:1)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{partially-n-truncated-indexed-W-type:1}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.012428,
+ "bibliography": {
+  "state": "complete",
+  "entries": 35
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

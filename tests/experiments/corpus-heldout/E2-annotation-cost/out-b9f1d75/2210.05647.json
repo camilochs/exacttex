@@ -1,0 +1,70 @@
+{
+ "paper": "2210.05647",
+ "main": "Dobler_Moellenhoff_arxiv.tex",
+ "files": [
+  {
+   "file": "Dobler_Moellenhoff_arxiv.tex",
+   "chars_before": 110220,
+   "chars_after": 110127,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 110220,
+ "chars_after": 110127,
+ "delta_pct": -0.08437670114316821,
+ "unrepaired": {
+  "chars_after": 110127,
+  "chars_before": 110220,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.018877,
+  "bibliography": {
+   "state": "complete",
+   "entries": 42
+  },
+  "errors": 0,
+  "advisories": 0,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.08437670114316821
+ },
+ "stats": {
+  "cite_cmds_live": 62,
+  "cite_keys_live": 73,
+  "cite_with_optarg_or_star": 1,
+  "cite_keys_outside_grammar": 5,
+  "other_cite_cmds": 30,
+  "labels_live": 31,
+  "labels_outside_grammar": 0,
+  "refs_live": 42,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 2,
+  "float_envs": 11,
+  "cite_cmds_annotated": 56,
+  "cite_keys_annotated": 60,
+  "ids_annotated": 31,
+  "refs_annotated": 42,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.018877,
+ "bibliography": {
+  "state": "complete",
+  "entries": 42
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

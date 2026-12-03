@@ -1,0 +1,128 @@
+{
+ "paper": "2212.13570",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 8,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "01_introduction.tex",
+   "converted": true,
+   "citations": 19,
+   "citation_keys": 21,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "02_researchmethod.tex",
+   "converted": true,
+   "citations": 6,
+   "citation_keys": 6,
+   "ids": 2,
+   "refs": 7,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "03_challenges.tex",
+   "converted": true,
+   "citations": 42,
+   "citation_keys": 55,
+   "ids": 6,
+   "refs": 8,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "04_framework.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 9,
+   "refs": 11,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "05_application.tex",
+   "converted": true,
+   "citations": 11,
+   "citation_keys": 11,
+   "ids": 6,
+   "refs": 17,
+   "imports": 0,
+   "left": 8,
+   "reason": ""
+  },
+  {
+   "file": "06_demonstration.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 9,
+   "refs": 9,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "07_discussion.tex",
+   "converted": true,
+   "citations": 11,
+   "citation_keys": 11,
+   "ids": 3,
+   "refs": 23,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "_appendix.tex",
+   "converted": true,
+   "citations": 6,
+   "citation_keys": 6,
+   "ids": 6,
+   "refs": 13,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a star or an optional argument keeps the citation as written": 5,
+  "a key is outside the grammar's bibkey, or the list carries spaces": 1,
+  "the identifier is outside the grammar's ident": 8
+ },
+ "check_exit": 1,
+ "coverage": 0.024287,
+ "bibliography": {
+  "state": "complete",
+  "entries": 74
+ },
+ "errors": [
+  {
+   "code": "XT1020",
+   "name": "tab:03_challenges",
+   "file": "04_framework.xtex",
+   "line": 32,
+   "message": "prose says `Section` but `tab:03_challenges` is a table"
+  }
+ ],
+ "advisories": {}
+}

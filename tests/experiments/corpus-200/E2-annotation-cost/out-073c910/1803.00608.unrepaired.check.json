@@ -1,0 +1,297 @@
+{
+ "coverage": 0.026491,
+ "bibliography": {
+  "state": "complete",
+  "entries": 40
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "CTR-Spectr-arXive.xtex",
+    "offset": 8819,
+    "length": 20,
+    "line": 108,
+    "column": 46
+   },
+   "message": "`@cite(roehrs-thesis)` is inside an argument of `\\small`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "CTR-Spectr-arXive.xtex",
+    "offset": 18079,
+    "length": 21,
+    "line": 193,
+    "column": 370
+   },
+   "message": "`@ref(rel-pointcharge)` is inside an argument of `\\small`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "CTR-Spectr-arXive.xtex",
+    "offset": 27714,
+    "length": 19,
+    "line": 309,
+    "column": 75
+   },
+   "message": "`@ref(farfield-cond)` is inside an argument of `\\small`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "CTR-Spectr-arXive.xtex",
+    "offset": 27954,
+    "length": 17,
+    "line": 311,
+    "column": 107
+   },
+   "message": "`@ref(GF-farfield)` is inside an argument of `\\small`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "CTR-Spectr-arXive.xtex",
+    "offset": 28033,
+    "length": 18,
+    "line": 311,
+    "column": 186
+   },
+   "message": "`@ref(GF-nearfield)` is inside an argument of `\\small`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "CTR-Spectr-arXive.xtex",
+    "offset": 28481,
+    "length": 17,
+    "line": 313,
+    "column": 257
+   },
+   "message": "`@ref(GF-farfield)` is inside an argument of `\\small`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "CTR-Spectr-arXive.xtex",
+    "offset": 28535,
+    "length": 18,
+    "line": 313,
+    "column": 311
+   },
+   "message": "`@ref(GF-nearfield)` is inside an argument of `\\small`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "CTR-Spectr-arXive.xtex",
+    "offset": 101816,
+    "length": 14,
+    "line": 1035,
+    "column": 240
+   },
+   "message": "`@cite(Behrens)` is inside an argument of `\\small`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "CTR-Spectr-arXive.xtex",
+    "offset": 101893,
+    "length": 20,
+    "line": 1036,
+    "column": 61
+   },
+   "message": "`@ref(blazed-grating)` is inside an argument of `\\small`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "CTR-Spectr-arXive.xtex",
+    "offset": 102090,
+    "length": 11,
+    "line": 1037,
+    "column": 175
+   },
+   "message": "`@cite(Toke)` is inside an argument of `\\small`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "CTR-Spectr-arXive.xtex",
+    "offset": 108229,
+    "length": 10,
+    "line": 1093,
+    "column": 97
+   },
+   "message": "`@ref(FFav)` is inside an argument of `\\small`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "CTR-Spectr-arXive.xtex",
+    "offset": 108567,
+    "length": 18,
+    "line": 1096,
+    "column": 115
+   },
+   "message": "`@ref(GF-nearfield)` is inside an argument of `\\small`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "CTR-Spectr-arXive.xtex",
+    "offset": 108638,
+    "length": 17,
+    "line": 1096,
+    "column": 186
+   },
+   "message": "`@ref(Fig-F2trans)` is inside an argument of `\\small`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "CTR-Spectr-arXive.xtex",
+    "offset": 123608,
+    "length": 15,
+    "line": 1231,
+    "column": 379
+   },
+   "message": "`@ref(TDSstreak)` is inside an argument of `\\small`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "CTR-Spectr-arXive.xtex",
+    "offset": 151776,
+    "length": 18,
+    "line": 1626,
+    "column": 85
+   },
+   "message": "`@ref(aux-function)` is inside an argument of `\\small`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "CTR-Spectr-arXive.xtex",
+    "offset": 151821,
+    "length": 16,
+    "line": 1626,
+    "column": 130
+   },
+   "message": "`@ref(Gamma-path)` is inside an argument of `\\small`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "CTR-Spectr-arXive.xtex",
+    "offset": 177856,
+    "length": 20,
+    "line": 1927,
+    "column": 152
+   },
+   "message": "`@ref(reconstr-phase)` is inside an argument of `\\small`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "CTR-Spectr-arXive.xtex",
+    "offset": 188878,
+    "length": 19,
+    "line": 2047,
+    "column": 128
+   },
+   "message": "`@ref(KKphase-trunc)` is inside an argument of `\\small`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

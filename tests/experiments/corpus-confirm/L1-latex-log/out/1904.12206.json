@@ -1,0 +1,41 @@
+{
+ "paper": "1904.12206",
+ "main": "main.tex",
+ "exit": 12,
+ "secs": 3.7,
+ "pdf": true,
+ "log": true,
+ "shipped_bbl": true,
+ "latex_errors": 86,
+ "undefined_references": [
+  "fig:adversarial",
+  "fig:augment",
+  "fig:cnn_los",
+  "fig:cnn_mort",
+  "fig:conv",
+  "fig:learning",
+  "fig:operator",
+  "fig:rnn_los",
+  "fig:rnn_mort"
+ ],
+ "undefined_citations": [],
+ "labels_defined_twice": [],
+ "aux_labels": {
+  "jmlrstart": "Doc-Start",
+  "sec:intro": "section.0.1",
+  "sec:method": "section.0.2",
+  "alg:augment": "algorithm.1",
+  "fig:operator": "figure.caption.4",
+  "alg:grid": "algorithm.2",
+  "alg:cluster": "algorithm.3",
+  "eq:mre": "equation.1",
+  "sec:exp": "section.0.3",
+  "table:mortality_table": "table.caption.13",
+  "table:los_table": "table.caption.14",
+  "fig:conv": "figure.caption.16",
+  "sec:related": "section.0.4",
+  "sec:conc": "section.0.5",
+  "sec:base": "section.0.A",
+  "jmlrend": "section*.24"
+ }
+}

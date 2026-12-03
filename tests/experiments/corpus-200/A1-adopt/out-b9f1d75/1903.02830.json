@@ -1,0 +1,39 @@
+{
+ "paper": "1903.02830",
+ "main": "VersionIPSE.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "VersionIPSE.tex",
+   "converted": true,
+   "citations": 24,
+   "citation_keys": 25,
+   "ids": 28,
+   "refs": 28,
+   "imports": 0,
+   "left": 4,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 1,
+  "the identifier is outside the grammar's ident": 3
+ },
+ "check_exit": 1,
+ "coverage": 0.038552,
+ "bibliography": {
+  "state": "complete",
+  "entries": 20
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "sec:intro",
+   "file": "VersionIPSE.xtex",
+   "line": 123,
+   "message": "identifier `sec:intro` is already declared"
+  }
+ ],
+ "advisories": {}
+}

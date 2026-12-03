@@ -1,0 +1,569 @@
+{
+ "coverage": 0.030276,
+ "bibliography": {
+  "state": "complete",
+  "entries": 142
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "section",
+   "name": "sec:appendix_discrete",
+   "span": {
+    "file": "UnmeasConfound_renamed.xtex",
+    "offset": 21164,
+    "length": 21,
+    "line": 237,
+    "column": 100
+   },
+   "message": "identifier `sec:appendix_discrete` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:front6a",
+   "span": {
+    "file": "UnmeasConfound_renamed.xtex",
+    "offset": 24729,
+    "length": 11,
+    "line": 266,
+    "column": 13
+   },
+   "message": "identifier `fig:front6a` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:front6a",
+   "span": {
+    "file": "UnmeasConfound_renamed.xtex",
+    "offset": 24851,
+    "length": 11,
+    "line": 266,
+    "column": 135
+   },
+   "message": "identifier `fig:front6a` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:front6b",
+   "span": {
+    "file": "UnmeasConfound_renamed.xtex",
+    "offset": 25321,
+    "length": 11,
+    "line": 266,
+    "column": 605
+   },
+   "message": "identifier `fig:front6b` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "eg:fulcher",
+   "span": {
+    "file": "UnmeasConfound_renamed.xtex",
+    "offset": 25778,
+    "length": 10,
+    "line": 268,
+    "column": 287
+   },
+   "message": "identifier `eg:fulcher` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:front6a",
+   "span": {
+    "file": "UnmeasConfound_renamed.xtex",
+    "offset": 25968,
+    "length": 11,
+    "line": 272,
+    "column": 44
+   },
+   "message": "identifier `fig:front6a` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "appendix",
+   "name": "app:sepeff_generalid",
+   "span": {
+    "file": "UnmeasConfound_renamed.xtex",
+    "offset": 30514,
+    "length": 20,
+    "line": 317,
+    "column": 38
+   },
+   "message": "identifier `app:sepeff_generalid` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "section",
+   "name": "sec:appendix_nongen",
+   "span": {
+    "file": "UnmeasConfound_renamed.xtex",
+    "offset": 32666,
+    "length": 19,
+    "line": 326,
+    "column": 557
+   },
+   "message": "identifier `sec:appendix_nongen` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "appendix",
+   "name": "app:sepeff_generalid",
+   "span": {
+    "file": "UnmeasConfound_renamed.xtex",
+    "offset": 32816,
+    "length": 20,
+    "line": 326,
+    "column": 707
+   },
+   "message": "identifier `app:sepeff_generalid` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:front2b",
+   "span": {
+    "file": "UnmeasConfound_renamed.xtex",
+    "offset": 43100,
+    "length": 11,
+    "line": 480,
+    "column": 307
+   },
+   "message": "identifier `fig:front2b` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:front1",
+   "span": {
+    "file": "UnmeasConfound_renamed.xtex",
+    "offset": 44127,
+    "length": 10,
+    "line": 496,
+    "column": 165
+   },
+   "message": "identifier `fig:front1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:front2b",
+   "span": {
+    "file": "UnmeasConfound_renamed.xtex",
+    "offset": 44145,
+    "length": 11,
+    "line": 496,
+    "column": 183
+   },
+   "message": "identifier `fig:front2b` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:front2b",
+   "span": {
+    "file": "UnmeasConfound_renamed.xtex",
+    "offset": 44304,
+    "length": 11,
+    "line": 496,
+    "column": 342
+   },
+   "message": "identifier `fig:front2b` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:front1",
+   "span": {
+    "file": "UnmeasConfound_renamed.xtex",
+    "offset": 44571,
+    "length": 10,
+    "line": 496,
+    "column": 609
+   },
+   "message": "identifier `fig:front1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:front2a",
+   "span": {
+    "file": "UnmeasConfound_renamed.xtex",
+    "offset": 44609,
+    "length": 11,
+    "line": 496,
+    "column": 647
+   },
+   "message": "identifier `fig:front2a` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:front2b",
+   "span": {
+    "file": "UnmeasConfound_renamed.xtex",
+    "offset": 44628,
+    "length": 11,
+    "line": 496,
+    "column": 666
+   },
+   "message": "identifier `fig:front2b` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:front1",
+   "span": {
+    "file": "UnmeasConfound_renamed.xtex",
+    "offset": 56643,
+    "length": 10,
+    "line": 636,
+    "column": 212
+   },
+   "message": "identifier `fig:front1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "section",
+   "name": "sec:EIF_deriv",
+   "span": {
+    "file": "UnmeasConfound_renamed.xtex",
+    "offset": 58562,
+    "length": 13,
+    "line": 658,
+    "column": 76
+   },
+   "message": "identifier `sec:EIF_deriv` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "section",
+   "name": "sec:appendix_robust",
+   "span": {
+    "file": "UnmeasConfound_renamed.xtex",
+    "offset": 63761,
+    "length": 19,
+    "line": 701,
+    "column": 18
+   },
+   "message": "identifier `sec:appendix_robust` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "section",
+   "name": "sec:appendix_estimators",
+   "span": {
+    "file": "UnmeasConfound_renamed.xtex",
+    "offset": 67389,
+    "length": 23,
+    "line": 717,
+    "column": 18
+   },
+   "message": "identifier `sec:appendix_estimators` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "section",
+   "name": "sec:appendix_robust",
+   "span": {
+    "file": "UnmeasConfound_renamed.xtex",
+    "offset": 68382,
+    "length": 19,
+    "line": 722,
+    "column": 18
+   },
+   "message": "identifier `sec:appendix_robust` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "section",
+   "name": "sec:asymp",
+   "span": {
+    "file": "UnmeasConfound_renamed.xtex",
+    "offset": 72436,
+    "length": 9,
+    "line": 765,
+    "column": 56
+   },
+   "message": "identifier `sec:asymp` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "section",
+   "name": "sec:asymp",
+   "span": {
+    "file": "UnmeasConfound_renamed.xtex",
+    "offset": 73606,
+    "length": 9,
+    "line": 775,
+    "column": 349
+   },
+   "message": "identifier `sec:asymp` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "section",
+   "name": "sec:appendix_estimators",
+   "span": {
+    "file": "UnmeasConfound_renamed.xtex",
+    "offset": 74351,
+    "length": 23,
+    "line": 779,
+    "column": 352
+   },
+   "message": "identifier `sec:appendix_estimators` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "section",
+   "name": "sec:extrasim",
+   "span": {
+    "file": "UnmeasConfound_renamed.xtex",
+    "offset": 76696,
+    "length": 12,
+    "line": 786,
+    "column": 18
+   },
+   "message": "identifier `sec:extrasim` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "UnmeasConfound_renamed.xtex",
+    "offset": 34558,
+    "length": 16,
+    "line": 359,
+    "column": 13
+   },
+   "message": "`@id(fig:front6a)` is inside an argument of `\\subcaption`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "UnmeasConfound_renamed.xtex",
+    "offset": 36286,
+    "length": 16,
+    "line": 392,
+    "column": 13
+   },
+   "message": "`@id(fig:front6b)` is inside an argument of `\\subcaption`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "UnmeasConfound_renamed.xtex",
+    "offset": 36385,
+    "length": 17,
+    "line": 392,
+    "column": 112
+   },
+   "message": "`@ref(fig:front6a)` is inside an argument of `\\subcaption`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "UnmeasConfound_renamed.xtex",
+    "offset": 37996,
+    "length": 16,
+    "line": 424,
+    "column": 13
+   },
+   "message": "`@id(fig:front6c)` is inside an argument of `\\subcaption`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "UnmeasConfound_renamed.xtex",
+    "offset": 38044,
+    "length": 17,
+    "line": 424,
+    "column": 61
+   },
+   "message": "`@ref(ass:dismiss)` is inside an argument of `\\subcaption`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "UnmeasConfound_renamed.xtex",
+    "offset": 46132,
+    "length": 15,
+    "line": 525,
+    "column": 13
+   },
+   "message": "`@id(fig:front1)` is inside an argument of `\\subcaption`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "UnmeasConfound_renamed.xtex",
+    "offset": 47718,
+    "length": 16,
+    "line": 557,
+    "column": 13
+   },
+   "message": "`@id(fig:front2a)` is inside an argument of `\\subcaption`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "UnmeasConfound_renamed.xtex",
+    "offset": 47795,
+    "length": 16,
+    "line": 557,
+    "column": 90
+   },
+   "message": "`@ref(fig:front1)` is inside an argument of `\\subcaption`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "UnmeasConfound_renamed.xtex",
+    "offset": 49377,
+    "length": 16,
+    "line": 589,
+    "column": 13
+   },
+   "message": "`@id(fig:front2b)` is inside an argument of `\\subcaption`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "UnmeasConfound_renamed.xtex",
+    "offset": 49454,
+    "length": 16,
+    "line": 589,
+    "column": 90
+   },
+   "message": "`@ref(fig:front1)` is inside an argument of `\\subcaption`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

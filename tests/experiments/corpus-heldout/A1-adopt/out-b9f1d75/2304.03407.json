@@ -1,0 +1,35 @@
+{
+ "paper": "2304.03407",
+ "main": "template_peerReviewed.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "template_peerReviewed.tex",
+   "converted": true,
+   "citations": 26,
+   "citation_keys": 26,
+   "ids": 8,
+   "refs": 0,
+   "imports": 0,
+   "left": 15,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "\\include is never converted": 1,
+  "a key is outside the grammar's bibkey, or the list carries spaces": 14
+ },
+ "check_exit": 0,
+ "coverage": 0.015108,
+ "bibliography": {
+  "state": "complete",
+  "entries": 69
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "template_peerReviewed.tex": "identical"
+ }
+}

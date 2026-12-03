@@ -1,0 +1,31 @@
+{
+ "paper": "1809.03306",
+ "main": "manuscript.tex",
+ "exit": 0,
+ "secs": 1.6,
+ "pdf": true,
+ "log": true,
+ "shipped_bbl": true,
+ "latex_errors": 0,
+ "undefined_references": [],
+ "undefined_citations": [],
+ "labels_defined_twice": [],
+ "aux_labels": {
+  "fig:datasetSample": "figure.1",
+  "tab:datasetDistribution": "table.1",
+  "fig:rescalePad": "figure.2",
+  "tab:newDistribution": "table.2",
+  "tab:hoglbpSettings": "table.3",
+  "tab:networkSize": "table.4",
+  "tab:featureSize": "table.5",
+  "tab:trainParams": "table.6",
+  "fig:trainValAcc": "figure.4",
+  "fig:valAcc": "figure.5",
+  "tab:evaluationHOG": "table.7",
+  "tab:evaluationLBP": "table.8",
+  "tab:evaluationDense": "table.9",
+  "tab:evaluationResidual": "table.10",
+  "tab:testAccuracy": "table.11",
+  "fig:recallPlot": "figure.6"
+ }
+}

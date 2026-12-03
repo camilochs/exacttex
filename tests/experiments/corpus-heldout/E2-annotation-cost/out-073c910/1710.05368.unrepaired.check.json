@@ -1,0 +1,294 @@
+{
+ "coverage": 0.027163,
+ "bibliography": {
+  "state": "complete",
+  "entries": 20
+ },
+ "diagnostics": [
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "x2bend",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 104712,
+    "length": 6,
+    "line": 1304,
+    "column": 73
+   },
+   "message": "identifier `x2bend` is declared by no `\\label`; `\\nllabel{x2bend}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`x2bend` is an argument of `\\nllabel` here",
+     "span": {
+      "file": "paper.xtex",
+      "offset": 109785,
+      "length": 8,
+      "line": 1364,
+      "column": 80
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "reachableforbegin",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 118100,
+    "length": 17,
+    "line": 1445,
+    "column": 40
+   },
+   "message": "identifier `reachableforbegin` is declared by no `\\label`; `\\nllabel{reachableforbegin}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`reachableforbegin` is an argument of `\\nllabel` here",
+     "span": {
+      "file": "paper.xtex",
+      "offset": 108983,
+      "length": 19,
+      "line": 1352,
+      "column": 60
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "reachableforend",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 118128,
+    "length": 15,
+    "line": 1445,
+    "column": 68
+   },
+   "message": "identifier `reachableforend` is declared by no `\\label`; `\\nllabel{reachableforend}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`reachableforend` is an argument of `\\nllabel` here",
+     "span": {
+      "file": "paper.xtex",
+      "offset": 110412,
+      "length": 17,
+      "line": 1373,
+      "column": 80
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "x2begin",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 118232,
+    "length": 7,
+    "line": 1445,
+    "column": 172
+   },
+   "message": "identifier `x2begin` is declared by no `\\label`; `\\nllabel{x2begin}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`x2begin` is an argument of `\\nllabel` here",
+     "span": {
+      "file": "paper.xtex",
+      "offset": 109192,
+      "length": 9,
+      "line": 1357,
+      "column": 68
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "x2end",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 118249,
+    "length": 5,
+    "line": 1445,
+    "column": 189
+   },
+   "message": "identifier `x2end` is declared by no `\\label`; `\\nllabel{x2end}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`x2end` is an argument of `\\nllabel` here",
+     "span": {
+      "file": "paper.xtex",
+      "offset": 109432,
+      "length": 7,
+      "line": 1359,
+      "column": 103
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "reachablesearch",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 118419,
+    "length": 15,
+    "line": 1447,
+    "column": 51
+   },
+   "message": "identifier `reachablesearch` is declared by no `\\label`; `\\nllabel{reachablesearch}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`reachablesearch` is an argument of `\\nllabel` here",
+     "span": {
+      "file": "paper.xtex",
+      "offset": 108906,
+      "length": 17,
+      "line": 1351,
+      "column": 121
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "posreturn",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 119507,
+    "length": 9,
+    "line": 1454,
+    "column": 199
+   },
+   "message": "identifier `posreturn` is declared by no `\\label`; `\\nllabel{posreturn}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`posreturn` is an argument of `\\nllabel` here",
+     "span": {
+      "file": "paper.xtex",
+      "offset": 110807,
+      "length": 11,
+      "line": 1385,
+      "column": 39
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 37844,
+    "length": 25,
+    "line": 454,
+    "column": 50
+   },
+   "message": "`@ref(sec:petrigraphproof)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 42625,
+    "length": 30,
+    "line": 496,
+    "column": 50
+   },
+   "message": "`@ref(sec:graphgraphprimeproof)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 46587,
+    "length": 28,
+    "line": 535,
+    "column": 33
+   },
+   "message": "`@ref(sec:associatedlkcproof)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 50079,
+    "length": 26,
+    "line": 582,
+    "column": 50
+   },
+   "message": "`@ref(sec:exphardnessproof)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 53273,
+    "length": 25,
+    "line": 621,
+    "column": 50
+   },
+   "message": "`@ref(sec:nphardnessproof)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 54154,
+    "length": 28,
+    "line": 634,
+    "column": 50
+   },
+   "message": "`@ref(sec:polynomialtwoproof)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

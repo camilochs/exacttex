@@ -1,0 +1,37 @@
+{
+ "paper": "2102.00360",
+ "main": "manuscript.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "manuscript.tex",
+   "converted": true,
+   "citations": 54,
+   "citation_keys": 74,
+   "ids": 45,
+   "refs": 110,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 3
+ },
+ "check_exit": 0,
+ "coverage": 0.038414,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`manuscript.bib` did not parse \u2014 two fields at line 903 have no comma between them"
+ },
+ "errors": [],
+ "advisories": {
+  "XT2001": 1
+ },
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "manuscript.tex": "identical"
+ }
+}

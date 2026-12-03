@@ -1,0 +1,272 @@
+{
+ "paper": "2212.04008",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 121306,
+   "chars_after": 121222,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 121306,
+ "chars_after": 121222,
+ "delta_pct": -0.06924636868745157,
+ "unrepaired": {
+  "chars_after": 121216,
+  "chars_before": 121306,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.024385,
+  "bibliography": {
+   "state": "complete",
+   "entries": 147
+  },
+  "errors": 2,
+  "advisories": 2,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.07419253787941239
+ },
+ "stats": {
+  "cite_cmds_live": 138,
+  "cite_keys_live": 164,
+  "cite_with_optarg_or_star": 6,
+  "cite_keys_outside_grammar": 20,
+  "other_cite_cmds": 0,
+  "labels_live": 30,
+  "labels_outside_grammar": 0,
+  "refs_live": 32,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 4,
+  "cite_cmds_annotated": 88,
+  "cite_keys_annotated": 88,
+  "ids_annotated": 28,
+  "refs_annotated": 30,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 2,
+  "leaks_reverted": 26,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 777,
+   "token": "@cite(barak-impossibility)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[VBB Obfuscation~\\cite{barak-impossibility}]"
+  },
+  {
+   "file": "main.tex",
+   "line": 789,
+   "token": "@cite(barak-impossibility)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[iO~\\cite{barak-impossibility}]"
+  },
+  {
+   "file": "main.tex",
+   "line": 1003,
+   "token": "@id(tab:obf-sum)",
+   "wrapper": "?",
+   "context": "\\label{tab:obf-sum}"
+  },
+  {
+   "file": "main.tex",
+   "line": 1013,
+   "token": "@cite(apvrille-crypto)",
+   "wrapper": "?",
+   "context": "String Encryption & Hide C\\&C URLs~\\cite{apvrille-crypto} & Entropy analysis*~\\cite{lyda2007entropy, hidden-str-obfs} & Slicing~\\cite{hidden-str-obfs} & DexGuar"
+  },
+  {
+   "file": "main.tex",
+   "line": 1013,
+   "token": "@cite(hidden-str-obfs)",
+   "wrapper": "?",
+   "context": "String Encryption & Hide C\\&C URLs~\\cite{apvrille-crypto} & Entropy analysis*~\\cite{lyda2007entropy, hidden-str-obfs} & Slicing~\\cite{hidden-str-obfs} & DexGuar"
+  },
+  {
+   "file": "main.tex",
+   "line": 1013,
+   "token": "@cite(wermke-obfs-google-play)",
+   "wrapper": "?",
+   "context": "String Encryption & Hide C\\&C URLs~\\cite{apvrille-crypto} & Entropy analysis*~\\cite{lyda2007entropy, hidden-str-obfs} & Slicing~\\cite{hidden-str-obfs} & DexGuar"
+  },
+  {
+   "file": "main.tex",
+   "line": 1014,
+   "token": "@cite(wermke-obfs-google-play)",
+   "wrapper": "?",
+   "context": "& Hide class/method names~\\cite{wermke-obfs-google-play} & Cryptographic libraries*~\\cite{hidden-str-obfs} & Sandbox/debugging~\\cite{afianian2019malware} & DexP"
+  },
+  {
+   "file": "main.tex",
+   "line": 1014,
+   "token": "@cite(hidden-str-obfs)",
+   "wrapper": "?",
+   "context": "& Hide class/method names~\\cite{wermke-obfs-google-play} & Cryptographic libraries*~\\cite{hidden-str-obfs} & Sandbox/debugging~\\cite{afianian2019malware} & DexP"
+  },
+  {
+   "file": "main.tex",
+   "line": 1014,
+   "token": "@cite(afianian2019malware)",
+   "wrapper": "?",
+   "context": "& Hide class/method names~\\cite{wermke-obfs-google-play} & Cryptographic libraries*~\\cite{hidden-str-obfs} & Sandbox/debugging~\\cite{afianian2019malware} & DexP"
+  },
+  {
+   "file": "main.tex",
+   "line": 1014,
+   "token": "@cite(wermke-obfs-google-play)",
+   "wrapper": "?",
+   "context": "& Hide class/method names~\\cite{wermke-obfs-google-play} & Cryptographic libraries*~\\cite{hidden-str-obfs} & Sandbox/debugging~\\cite{afianian2019malware} & DexP"
+  },
+  {
+   "file": "main.tex",
+   "line": 1019,
+   "token": "@cite(ebowla)",
+   "wrapper": "?",
+   "context": "Environmental Keying & Hide payload & Entropy analysis* & Brute-force & Ebowla~\\cite{ebowla}  \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 1021,
+   "token": "@cite(afianian2019malware)",
+   "wrapper": "?",
+   "context": "& & Brute-force~\\cite{afianian2019malware} & & \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 1023,
+   "token": "@cite(lyda2007entropy)",
+   "wrapper": "?",
+   "context": "Packing & Hide/compress payload & Entropy analysis*  & Sandbox/debugging & UPX~\\cite{lyda2007entropy} \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 1026,
+   "token": "@cite(provos2001detectingstego)",
+   "wrapper": "?",
+   "context": "Stegomalware & Hide malware executables & Statistical tests~\\cite{provos2001detectingstego} & Sandbox/debugging & F5~\\cite{f5, suarez2015stegomalware} \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 1034,
+   "token": "@id(tab:obf-sum)",
+   "wrapper": "?",
+   "context": "\\label{tab:obf-sum}"
+  },
+  {
+   "file": "main.tex",
+   "line": 1044,
+   "token": "@cite(apvrille-crypto)",
+   "wrapper": "?",
+   "context": "String Encryption & Hide C\\&C URLs~\\cite{apvrille-crypto} & Entropy analysis*~\\cite{lyda2007entropy, hidden-str-obfs} & Slicing~\\cite{hidden-str-obfs} & DexGuar"
+  },
+  {
+   "file": "main.tex",
+   "line": 1044,
+   "token": "@cite(hidden-str-obfs)",
+   "wrapper": "?",
+   "context": "String Encryption & Hide C\\&C URLs~\\cite{apvrille-crypto} & Entropy analysis*~\\cite{lyda2007entropy, hidden-str-obfs} & Slicing~\\cite{hidden-str-obfs} & DexGuar"
+  },
+  {
+   "file": "main.tex",
+   "line": 1044,
+   "token": "@cite(wermke-obfs-google-play)",
+   "wrapper": "?",
+   "context": "String Encryption & Hide C\\&C URLs~\\cite{apvrille-crypto} & Entropy analysis*~\\cite{lyda2007entropy, hidden-str-obfs} & Slicing~\\cite{hidden-str-obfs} & DexGuar"
+  },
+  {
+   "file": "main.tex",
+   "line": 1045,
+   "token": "@cite(wermke-obfs-google-play)",
+   "wrapper": "?",
+   "context": "& Hide class/method names~\\cite{wermke-obfs-google-play} & Cryptographic libraries*~\\cite{hidden-str-obfs} & Sandbox/debugging~\\cite{afianian2019malware} & DexP"
+  },
+  {
+   "file": "main.tex",
+   "line": 1045,
+   "token": "@cite(hidden-str-obfs)",
+   "wrapper": "?",
+   "context": "& Hide class/method names~\\cite{wermke-obfs-google-play} & Cryptographic libraries*~\\cite{hidden-str-obfs} & Sandbox/debugging~\\cite{afianian2019malware} & DexP"
+  },
+  {
+   "file": "main.tex",
+   "line": 1045,
+   "token": "@cite(afianian2019malware)",
+   "wrapper": "?",
+   "context": "& Hide class/method names~\\cite{wermke-obfs-google-play} & Cryptographic libraries*~\\cite{hidden-str-obfs} & Sandbox/debugging~\\cite{afianian2019malware} & DexP"
+  },
+  {
+   "file": "main.tex",
+   "line": 1045,
+   "token": "@cite(wermke-obfs-google-play)",
+   "wrapper": "?",
+   "context": "& Hide class/method names~\\cite{wermke-obfs-google-play} & Cryptographic libraries*~\\cite{hidden-str-obfs} & Sandbox/debugging~\\cite{afianian2019malware} & DexP"
+  },
+  {
+   "file": "main.tex",
+   "line": 1050,
+   "token": "@cite(ebowla)",
+   "wrapper": "?",
+   "context": "Environmental Keying & Hide payload & Entropy analysis* & Brute-force & Ebowla~\\cite{ebowla}  \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 1052,
+   "token": "@cite(afianian2019malware)",
+   "wrapper": "?",
+   "context": "& & Brute-force~\\cite{afianian2019malware} & & \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 1054,
+   "token": "@cite(lyda2007entropy)",
+   "wrapper": "?",
+   "context": "Packing & Hide/compress payload & Entropy analysis*  & Sandbox/debugging & UPX~\\cite{lyda2007entropy} \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 1057,
+   "token": "@cite(provos2001detectingstego)",
+   "wrapper": "?",
+   "context": "Stegomalware & Hide malware executables & Statistical tests~\\cite{provos2001detectingstego} & Sandbox/debugging & F5~\\cite{f5, suarez2015stegomalware} \\\\"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "tab:obf-sum",
+   "file": "main.xtex",
+   "line": 833,
+   "message": "identifier `tab:obf-sum` is not declared",
+   "classification": "compiler-unreachable: \\label{tab:obf-sum} exists (2x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "tab:obf-sum",
+   "file": "main.xtex",
+   "line": 1065,
+   "message": "identifier `tab:obf-sum` is not declared",
+   "classification": "compiler-unreachable: \\label{tab:obf-sum} exists (2x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.024103,
+ "bibliography": {
+  "state": "complete",
+  "entries": 147
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

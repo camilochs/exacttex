@@ -1,0 +1,85 @@
+{
+ "paper": "1703.03851",
+ "main": "sigma18-062.tex",
+ "files": [
+  {
+   "file": "sigma18-062.tex",
+   "chars_before": 149492,
+   "chars_after": 149345,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 149492,
+ "chars_after": 149345,
+ "delta_pct": -0.09833302116501218,
+ "unrepaired": {
+  "chars_after": 149345,
+  "chars_before": 149492,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.014898,
+  "bibliography": {
+   "state": "complete",
+   "entries": 21
+  },
+  "errors": 0,
+  "advisories": 2,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.09833302116501218
+ },
+ "stats": {
+  "cite_cmds_live": 49,
+  "cite_keys_live": 58,
+  "cite_with_optarg_or_star": 10,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 49,
+  "labels_outside_grammar": 0,
+  "refs_live": 69,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 82,
+  "float_envs": 1,
+  "cite_cmds_annotated": 38,
+  "cite_keys_annotated": 47,
+  "ids_annotated": 49,
+  "refs_annotated": 68,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 2,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "sigma18-062.tex",
+   "line": 234,
+   "token": "@ref(bonnetsec)",
+   "wrapper": "?",
+   "context": "\\begin{Theorem}[the abstract Bonnet theorem; proven in Section \\ref{bonnetsec}]\\label{introduceT} Assuming $\\Sigma $ is simply-connected and $\\rank A = (n+2)(n-"
+  },
+  {
+   "file": "sigma18-062.tex",
+   "line": 353,
+   "token": "@cite(Blaom_F)",
+   "wrapper": "?",
+   "context": "\\begin{Theorem}[\\cite{Blaom_F}]\\label{morphismsT}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.014898,
+ "bibliography": {
+  "state": "complete",
+  "entries": 21
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

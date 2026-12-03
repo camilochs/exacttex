@@ -1,0 +1,193 @@
+{
+ "paper": "1612.02487",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 11827,
+   "chars_after": 11898,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 10
+  },
+  {
+   "file": "macros.tex",
+   "chars_before": 10650,
+   "chars_after": 10650,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "introduction.tex",
+   "chars_before": 19313,
+   "chars_after": 19310,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "relatedwork.tex",
+   "chars_before": 8495,
+   "chars_after": 8495,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "method.tex",
+   "chars_before": 7592,
+   "chars_after": 7589,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "evaluation.tex",
+   "chars_before": 7923,
+   "chars_after": 7923,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "results_discussion.tex",
+   "chars_before": 6956,
+   "chars_after": 6950,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "conclusion.tex",
+   "chars_before": 628,
+   "chars_after": 628,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "supp_predictionmodel_arxivFinal.tex",
+   "chars_before": 4025,
+   "chars_after": 4022,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "supp_usermodel.tex",
+   "chars_before": 6249,
+   "chars_after": 6249,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "supp_evaluation.tex",
+   "chars_before": 431,
+   "chars_after": 431,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 11,
+ "chars_before": 84089,
+ "chars_after": 84145,
+ "delta_pct": 0.06659610650620176,
+ "unrepaired": {
+  "chars_after": 84139,
+  "chars_before": 84089,
+  "converted_files": 11,
+  "check_exit": 1,
+  "coverage": 0.022426,
+  "bibliography": {
+   "state": "complete",
+   "entries": 39
+  },
+  "errors": 4,
+  "advisories": 2,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": 0.059460809380537286
+ },
+ "stats": {
+  "cite_cmds_live": 34,
+  "cite_keys_live": 49,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 10,
+  "labels_outside_grammar": 0,
+  "refs_live": 20,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 5,
+  "cite_cmds_annotated": 34,
+  "cite_keys_annotated": 49,
+  "ids_annotated": 8,
+  "refs_annotated": 16,
+  "inputs_root": 10,
+  "inputs_imported": 10,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 4,
+  "leaks_reverted": 2,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "introduction.tex",
+   "line": 3,
+   "token": "@id(fig:overview_ui)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[]{\\label{fig:overview_ui} \\includegraphics[width=0.33\\textwidth]{ui.pdf}}"
+  },
+  {
+   "file": "introduction.tex",
+   "line": 5,
+   "token": "@id(fig:overview_flow)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[]{\\label{fig:overview_flow} \\includegraphics[width=0.63\\textwidth]{overview.pdf}}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "fig:overview_ui",
+   "file": "evaluation.xtex",
+   "line": 21,
+   "message": "identifier `fig:overview_ui` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:overview_ui} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:overview_flow",
+   "file": "method.xtex",
+   "line": 4,
+   "message": "identifier `fig:overview_flow` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:overview_flow} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:overview_ui",
+   "file": "method.xtex",
+   "line": 4,
+   "message": "identifier `fig:overview_ui` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:overview_ui} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:overview_ui",
+   "file": "method.xtex",
+   "line": 70,
+   "message": "identifier `fig:overview_ui` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:overview_ui} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.021402,
+ "bibliography": {
+  "state": "complete",
+  "entries": 39
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

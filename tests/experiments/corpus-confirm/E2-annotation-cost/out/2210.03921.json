@@ -1,0 +1,92 @@
+{
+ "paper": "2210.03921",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 58677,
+   "chars_after": 58605,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 58677,
+ "chars_after": 58605,
+ "delta_pct": -0.12270565979855821,
+ "unrepaired": {
+  "chars_after": 58605,
+  "chars_before": 58677,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.050422,
+  "bibliography": {
+   "state": "complete",
+   "entries": 56
+  },
+  "errors": 0,
+  "advisories": 3,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.12270565979855821
+ },
+ "stats": {
+  "cite_cmds_live": 52,
+  "cite_keys_live": 67,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 24,
+  "labels_outside_grammar": 0,
+  "refs_live": 45,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 6,
+  "cite_cmds_annotated": 52,
+  "cite_keys_annotated": 67,
+  "ids_annotated": 24,
+  "refs_annotated": 42,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 3,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 135,
+   "token": "@ref(sec:expclust)",
+   "wrapper": "?",
+   "context": "\\makecell{(1) Explainable Clustering\\\\ \\textcolor{blue}{size\\;=\\;\\# leaves in a tree}\\\\Section \\ref{sec:expclust}} & \\makecell{Iterative Mistake \\\\Minimization "
+  },
+  {
+   "file": "main.tex",
+   "line": 138,
+   "token": "@ref(sec:proto)",
+   "wrapper": "?",
+   "context": "\\makecell{(2) Prototype-based\\\\Classification\\\\\\textcolor{blue}{size\\; =\\; \\# prototypes}\\\\Section \\ref{sec:proto}} & \\makecell{ProtoNN (\\textcolor{CadetBlue}{2"
+  },
+  {
+   "file": "main.tex",
+   "line": 141,
+   "token": "@ref(sec:rf)",
+   "wrapper": "?",
+   "context": "\\makecell{(3) Classification using \\\\Random Forests\\\\\\textcolor{blue}{size\\;=\\;\\{tree depth, \\# trees\\}}\\\\Section \\ref{sec:rf}} & \\makecell{Optimal Tree Ensembl"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.050422,
+ "bibliography": {
+  "state": "complete",
+  "entries": 56
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

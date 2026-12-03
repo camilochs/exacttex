@@ -1,0 +1,119 @@
+{
+ "paper": "1908.01646",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 138146,
+   "chars_after": 138008,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 138146,
+ "chars_after": 138008,
+ "delta_pct": -0.09989431471052365,
+ "unrepaired": {
+  "chars_after": 138008,
+  "chars_before": 138146,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.03215,
+  "bibliography": {
+   "state": "complete",
+   "entries": 116
+  },
+  "errors": 0,
+  "advisories": 3,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.09989431471052365
+ },
+ "stats": {
+  "cite_cmds_live": 94,
+  "cite_keys_live": 140,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 3,
+  "other_cite_cmds": 8,
+  "labels_live": 46,
+  "labels_outside_grammar": 0,
+  "refs_live": 88,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 24,
+  "float_envs": 20,
+  "cite_cmds_annotated": 91,
+  "cite_keys_annotated": 129,
+  "ids_annotated": 46,
+  "refs_annotated": 88,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.03215,
+ "bibliography": {
+  "state": "complete",
+  "entries": 116
+ },
+ "diagnostics": [
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "luke1991",
+   "span": {
+    "file": "main.xtex",
+    "offset": 16582,
+    "length": 21,
+    "line": 108,
+    "column": 177
+   },
+   "message": "citation key `luke1991` is in no `.bib` this document declares, and `main.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "verheule2003",
+   "span": {
+    "file": "main.xtex",
+    "offset": 16582,
+    "length": 21,
+    "line": 108,
+    "column": 177
+   },
+   "message": "citation key `verheule2003` is in no `.bib` this document declares, and `main.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "luke1991",
+   "span": {
+    "file": "main.xtex",
+    "offset": 17322,
+    "length": 8,
+    "line": 108,
+    "column": 917
+   },
+   "message": "citation key `luke1991` is in no `.bib` this document declares, and `main.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

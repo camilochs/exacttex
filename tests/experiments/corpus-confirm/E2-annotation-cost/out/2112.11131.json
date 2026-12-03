@@ -1,0 +1,107 @@
+{
+ "paper": "2112.11131",
+ "main": "omnisolver.tex",
+ "files": [
+  {
+   "file": "omnisolver.tex",
+   "chars_before": 23451,
+   "chars_after": 23439,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 23451,
+ "chars_after": 23439,
+ "delta_pct": -0.05117052577715236,
+ "unrepaired": {
+  "chars_after": 23439,
+  "chars_before": 23451,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.027462,
+  "bibliography": {
+   "state": "complete",
+   "entries": 15
+  },
+  "errors": 4,
+  "advisories": 0,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.05117052577715236
+ },
+ "stats": {
+  "cite_cmds_live": 12,
+  "cite_keys_live": 15,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 12,
+  "labels_outside_grammar": 8,
+  "refs_live": 13,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 4,
+  "cite_cmds_annotated": 12,
+  "cite_keys_annotated": 15,
+  "ids_annotated": 4,
+  "refs_annotated": 9,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 4,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "lst:solver",
+   "file": "omnisolver.xtex",
+   "line": 312,
+   "message": "identifier `lst:solver` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "lst:yaml",
+   "file": "omnisolver.xtex",
+   "line": 329,
+   "message": "identifier `lst:yaml` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "lst:init",
+   "file": "omnisolver.xtex",
+   "line": 347,
+   "message": "identifier `lst:init` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "lst:setup",
+   "file": "omnisolver.xtex",
+   "line": 350,
+   "message": "identifier `lst:setup` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.024946,
+ "bibliography": {
+  "state": "complete",
+  "entries": 15
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

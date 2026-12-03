@@ -1,0 +1,176 @@
+{
+ "paper": "1908.11538",
+ "main": "bare_jrnl.tex",
+ "files": [
+  {
+   "file": "bare_jrnl.tex",
+   "chars_before": 82735,
+   "chars_after": 82651,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 82735,
+ "chars_after": 82651,
+ "delta_pct": -0.10152897806248867,
+ "unrepaired": {
+  "chars_after": 82651,
+  "chars_before": 82735,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.022214,
+  "bibliography": {
+   "state": "complete",
+   "entries": 27
+  },
+  "errors": 0,
+  "advisories": 15,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.10152897806248867
+ },
+ "stats": {
+  "cite_cmds_live": 73,
+  "cite_keys_live": 73,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 28,
+  "labels_outside_grammar": 0,
+  "refs_live": 51,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 7,
+  "cite_cmds_annotated": 66,
+  "cite_keys_annotated": 66,
+  "ids_annotated": 28,
+  "refs_annotated": 43,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 15,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "bare_jrnl.tex",
+   "line": 786,
+   "token": "@ref(l:dm)",
+   "wrapper": "shortstack",
+   "context": "\\shortstack{Denial of Service\\\\ (DoS)\\\\~\\\\~\\\\~\\\\~}  &\t\\shortstack{Attacker attacks local canopy network node with\\\\   a huge number of transactions to flood out"
+  },
+  {
+   "file": "bare_jrnl.tex",
+   "line": 786,
+   "token": "@ref(sec:time)",
+   "wrapper": "?",
+   "context": "\\shortstack{Denial of Service\\\\ (DoS)\\\\~\\\\~\\\\~\\\\~}  &\t\\shortstack{Attacker attacks local canopy network node with\\\\   a huge number of transactions to flood out"
+  },
+  {
+   "file": "bare_jrnl.tex",
+   "line": 789,
+   "token": "@ref(l:dm)",
+   "wrapper": "shortstack",
+   "context": "the DoS attack, where \\\\   multiple local or canopy  nodes  are compromised.\\\\~\\\\~}\t\t\t &\t\\shortstack{ The nodes in canopy and local network are not diretcly acc"
+  },
+  {
+   "file": "bare_jrnl.tex",
+   "line": 789,
+   "token": "@ref(leb:tran)",
+   "wrapper": "?",
+   "context": "the DoS attack, where \\\\   multiple local or canopy  nodes  are compromised.\\\\~\\\\~}\t\t\t &\t\\shortstack{ The nodes in canopy and local network are not diretcly acc"
+  },
+  {
+   "file": "bare_jrnl.tex",
+   "line": 790,
+   "token": "@ref(smrt:blk)",
+   "wrapper": "shortstack",
+   "context": "\\shortstack{Injection\\\\node}     &\t\\shortstack{Attacker injects fake nodes into network to\\\\  get access to private data}\t\t &\\shortstack{The injected node is is"
+  },
+  {
+   "file": "bare_jrnl.tex",
+   "line": 793,
+   "token": "@ref(sec:contact)",
+   "wrapper": "shortstack",
+   "context": "network gene- \\\\-rates fake transactions to create false reputation}& \\shortstack{Block Admin \\& Group head can detect malicious nodes\\\\ during the signature ve"
+  },
+  {
+   "file": "bare_jrnl.tex",
+   "line": 793,
+   "token": "@ref(ds)",
+   "wrapper": "?",
+   "context": "network gene- \\\\-rates fake transactions to create false reputation}& \\shortstack{Block Admin \\& Group head can detect malicious nodes\\\\ during the signature ve"
+  },
+  {
+   "file": "bare_jrnl.tex",
+   "line": 802,
+   "token": "@ref(l:codehp)",
+   "wrapper": "shortstack",
+   "context": "\\shortstack{Routing\\\\Attack\\\\~\\\\~ }   &\t\\shortstack{Transactions propagating through\\\\ the local or canopy network and\\\\ tampering with them before passing}\t\t &"
+  },
+  {
+   "file": "bare_jrnl.tex",
+   "line": 885,
+   "token": "@cite(bitcoin)",
+   "wrapper": "?",
+   "context": "~\t& \\cite{bitcoin} & \\cite{alidori} & \\cite{alidori}&  Local BC &  Public BC & \\cite{zhang}&\\cite{afar}&\\cite{rourab} & \\cite{rourab} \\\\\\hline"
+  },
+  {
+   "file": "bare_jrnl.tex",
+   "line": 885,
+   "token": "@cite(alidori)",
+   "wrapper": "?",
+   "context": "~\t& \\cite{bitcoin} & \\cite{alidori} & \\cite{alidori}&  Local BC &  Public BC & \\cite{zhang}&\\cite{afar}&\\cite{rourab} & \\cite{rourab} \\\\\\hline"
+  },
+  {
+   "file": "bare_jrnl.tex",
+   "line": 885,
+   "token": "@cite(alidori)",
+   "wrapper": "?",
+   "context": "~\t& \\cite{bitcoin} & \\cite{alidori} & \\cite{alidori}&  Local BC &  Public BC & \\cite{zhang}&\\cite{afar}&\\cite{rourab} & \\cite{rourab} \\\\\\hline"
+  },
+  {
+   "file": "bare_jrnl.tex",
+   "line": 885,
+   "token": "@cite(zhang)",
+   "wrapper": "?",
+   "context": "~\t& \\cite{bitcoin} & \\cite{alidori} & \\cite{alidori}&  Local BC &  Public BC & \\cite{zhang}&\\cite{afar}&\\cite{rourab} & \\cite{rourab} \\\\\\hline"
+  },
+  {
+   "file": "bare_jrnl.tex",
+   "line": 885,
+   "token": "@cite(afar)",
+   "wrapper": "?",
+   "context": "~\t& \\cite{bitcoin} & \\cite{alidori} & \\cite{alidori}&  Local BC &  Public BC & \\cite{zhang}&\\cite{afar}&\\cite{rourab} & \\cite{rourab} \\\\\\hline"
+  },
+  {
+   "file": "bare_jrnl.tex",
+   "line": 885,
+   "token": "@cite(rourab)",
+   "wrapper": "?",
+   "context": "~\t& \\cite{bitcoin} & \\cite{alidori} & \\cite{alidori}&  Local BC &  Public BC & \\cite{zhang}&\\cite{afar}&\\cite{rourab} & \\cite{rourab} \\\\\\hline"
+  },
+  {
+   "file": "bare_jrnl.tex",
+   "line": 885,
+   "token": "@cite(rourab)",
+   "wrapper": "?",
+   "context": "~\t& \\cite{bitcoin} & \\cite{alidori} & \\cite{alidori}&  Local BC &  Public BC & \\cite{zhang}&\\cite{afar}&\\cite{rourab} & \\cite{rourab} \\\\\\hline"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.022214,
+ "bibliography": {
+  "state": "complete",
+  "entries": 27
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

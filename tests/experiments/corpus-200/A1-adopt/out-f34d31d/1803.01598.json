@@ -1,0 +1,131 @@
+{
+ "paper": "1803.01598",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 8,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "custom.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/abstract.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/introduction.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 0,
+   "refs": 4,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/related_work.tex",
+   "converted": true,
+   "citations": 22,
+   "citation_keys": 25,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/approach.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 5,
+   "ids": 3,
+   "refs": 2,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "sections/evaluation.tex",
+   "converted": true,
+   "citations": 15,
+   "citation_keys": 15,
+   "ids": 11,
+   "refs": 7,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "sections/discussion_conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/acknowledgments.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "\\input is converted in the root file only": 2
+ },
+ "check_exit": 0,
+ "coverage": 0.038153,
+ "bibliography": {
+  "state": "complete",
+  "entries": 45
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "custom.tex": "identical",
+  "sections/abstract.tex": "identical",
+  "sections/introduction.tex": "identical",
+  "sections/related_work.tex": "identical",
+  "sections/approach.tex": "identical",
+  "sections/evaluation.tex": "identical",
+  "sections/discussion_conclusion.tex": "identical",
+  "sections/acknowledgments.tex": "identical"
+ }
+}

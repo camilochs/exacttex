@@ -1,0 +1,121 @@
+{
+ "coverage": 0.023072,
+ "bibliography": {
+  "state": "complete",
+  "entries": 19
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "poincare-extension.xtex",
+    "offset": 54917,
+    "length": 15,
+    "line": 1021,
+    "column": 52
+   },
+   "message": "`@cite(Kisil06a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "poincare-extension.xtex",
+    "offset": 84343,
+    "length": 17,
+    "line": 1726,
+    "column": 50
+   },
+   "message": "`@cite(Pimenov65a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "poincare-extension.xtex",
+    "offset": 84804,
+    "length": 26,
+    "line": 1734,
+    "column": 45
+   },
+   "message": "`@cite(FillmoreSpringer90a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "poincare-extension.xtex",
+    "offset": 85494,
+    "length": 26,
+    "line": 1747,
+    "column": 3
+   },
+   "message": "`@cite(FillmoreSpringer90a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "poincare-extension.xtex",
+    "offset": 86213,
+    "length": 26,
+    "line": 1759,
+    "column": 3
+   },
+   "message": "`@cite(FillmoreSpringer90a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "poincare-extension.xtex",
+    "offset": 86240,
+    "length": 15,
+    "line": 1759,
+    "column": 30
+   },
+   "message": "`@cite(Kisil12a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "poincare-extension.xtex",
+    "offset": 86256,
+    "length": 15,
+    "line": 1759,
+    "column": 46
+   },
+   "message": "`@cite(Kisil06a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

@@ -1,0 +1,310 @@
+{
+ "paper": "1905.01051",
+ "main": "main-on-arXiv.tex",
+ "files": [
+  {
+   "file": "main-on-arXiv.tex",
+   "chars_before": 3442,
+   "chars_after": 3506,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 8
+  },
+  {
+   "file": "commands.tex",
+   "chars_before": 1410,
+   "chars_after": 1410,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "parts/0-abstract.tex",
+   "chars_before": 483,
+   "chars_after": 483,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "parts/1-intro.tex",
+   "chars_before": 5219,
+   "chars_after": 5207,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "parts/2-history.tex",
+   "chars_before": 6202,
+   "chars_after": 6199,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "parts/3-fingerprinting.tex",
+   "chars_before": 44136,
+   "chars_after": 44106,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "parts/5-defense.tex",
+   "chars_before": 31751,
+   "chars_after": 31733,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "parts/6-discussion.tex",
+   "chars_before": 36713,
+   "chars_after": 36692,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "parts/7-conclusion.tex",
+   "chars_before": 4433,
+   "chars_after": 4430,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 9,
+ "chars_before": 133789,
+ "chars_after": 133766,
+ "delta_pct": -0.017191248906860804,
+ "unrepaired": {
+  "chars_after": 133766,
+  "chars_before": 133789,
+  "converted_files": 9,
+  "check_exit": 0,
+  "coverage": 0.036728,
+  "bibliography": {
+   "state": "complete",
+   "entries": 130
+  },
+  "errors": 0,
+  "advisories": 26,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.017191248906860804
+ },
+ "stats": {
+  "cite_cmds_live": 195,
+  "cite_keys_live": 207,
+  "cite_with_optarg_or_star": 2,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 29,
+  "labels_outside_grammar": 0,
+  "refs_live": 22,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 6,
+  "cite_cmds_annotated": 167,
+  "cite_keys_annotated": 172,
+  "ids_annotated": 29,
+  "refs_annotated": 22,
+  "inputs_root": 8,
+  "inputs_imported": 8,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 26,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "parts/3-fingerprinting.tex",
+   "line": 398,
+   "token": "@cite(nikiforakis13Cookieless)",
+   "wrapper": "?",
+   "context": "Cookieless Monster \\cite{nikiforakis13Cookieless} (2013) & Detection of 3 known fingerprinting libraries & 10K sites (up to 20 pages per site) & 0.4\\% & Presenc"
+  },
+  {
+   "file": "parts/3-fingerprinting.tex",
+   "line": 400,
+   "token": "@cite(acar13fpDet)",
+   "wrapper": "?",
+   "context": "FPDetective \\cite{acar13fpDet} (2013) & JS-based and Flash-based font probing & 1M sites (homepages)\\newline"
+  },
+  {
+   "file": "parts/3-fingerprinting.tex",
+   "line": 407,
+   "token": "@cite(acar14neverForgets)",
+   "wrapper": "?",
+   "context": "The Web Never Forgets \\cite{acar14neverForgets} (2014) & Canvas fingerprinting & 100K sites (homepages) & 5.5\\% & Logging calls of canvas fingerprinting related"
+  },
+  {
+   "file": "parts/3-fingerprinting.tex",
+   "line": 411,
+   "token": "@cite(englehardt2016OpenWPM)",
+   "wrapper": "?",
+   "context": "1M Alexa study with OpenWPM \\cite{englehardt2016OpenWPM} (2016) & Canvas fingerprinting, canvas-based font probing, WebRTC and AudioContext & 1M sites (homepage"
+  },
+  {
+   "file": "parts/3-fingerprinting.tex",
+   "line": 413,
+   "token": "@cite(alFannah18amensia)",
+   "wrapper": "?",
+   "context": "10K Majestic study \\cite{alFannah18amensia} (2018) & 17 attributes (including OS, screen, geolocation, IP address among others) & 10K sites (homepages) & 68.8\\%"
+  },
+  {
+   "file": "parts/5-defense.tex",
+   "line": 32,
+   "token": "@cite(torres15FPBlock)",
+   "wrapper": "?",
+   "context": "\\multirow{20}{*}{\\rotatebox[origin=c]{90}{Scientific publications}} & FP-Block & \\cite{torres15FPBlock} & M"
+  },
+  {
+   "file": "parts/5-defense.tex",
+   "line": 34,
+   "token": "@cite(faiz15FPguard)",
+   "wrapper": "?",
+   "context": "& FPGuard & \\cite{faiz15FPguard} & M"
+  },
+  {
+   "file": "parts/5-defense.tex",
+   "line": 36,
+   "token": "@cite(fiore14countering)",
+   "wrapper": "?",
+   "context": "& Fiore et al. & \\cite{fiore14countering} & M"
+  },
+  {
+   "file": "parts/5-defense.tex",
+   "line": 38,
+   "token": "@cite(baumann16disguised)",
+   "wrapper": "?",
+   "context": "& DCB & \\cite{baumann16disguised} & M"
+  },
+  {
+   "file": "parts/5-defense.tex",
+   "line": 40,
+   "token": "@cite(nikiforakis15Privari)",
+   "wrapper": "?",
+   "context": "& PriVaricator & \\cite{nikiforakis15Privari} & M"
+  },
+  {
+   "file": "parts/5-defense.tex",
+   "line": 42,
+   "token": "@cite(laperdrix15Mitigating)",
+   "wrapper": "?",
+   "context": "& Blink & \\cite{laperdrix15Mitigating} & M"
+  },
+  {
+   "file": "parts/5-defense.tex",
+   "line": 44,
+   "token": "@cite(laperdrix17fprandom)",
+   "wrapper": "?",
+   "context": "& FPRandom & \\cite{laperdrix17fprandom} & M"
+  },
+  {
+   "file": "parts/5-defense.tex",
+   "line": 46,
+   "token": "@cite(boda12crossBrowser,cao17cross)",
+   "wrapper": "?",
+   "context": "& Changing browsers & \\cite{boda12crossBrowser,cao17cross} & M*"
+  },
+  {
+   "file": "parts/5-defense.tex",
+   "line": 48,
+   "token": "@cite(yu16cliqz,cliqz)",
+   "wrapper": "?",
+   "context": "& Cliqz browser & \\cite{yu16cliqz,cliqz} & BS"
+  },
+  {
+   "file": "parts/5-defense.tex",
+   "line": 50,
+   "token": "@cite(sjosten19extensions)",
+   "wrapper": "?",
+   "context": "& Latex Gloves & \\cite{sjosten19extensions} & BA"
+  },
+  {
+   "file": "parts/5-defense.tex",
+   "line": 52,
+   "token": "@cite(trickel19extensions)",
+   "wrapper": "?",
+   "context": "& CloakX & \\cite{trickel19extensions} & M"
+  },
+  {
+   "file": "parts/5-defense.tex",
+   "line": 54,
+   "token": "@cite(wu19webGL)",
+   "wrapper": "?",
+   "context": "& UniGL & \\cite{wu19webGL} & U"
+  },
+  {
+   "file": "parts/5-defense.tex",
+   "line": 58,
+   "token": "@cite(canvasDefender)",
+   "wrapper": "?",
+   "context": "\\multirow{23}{*}{\\rotatebox[origin=c]{90}{Online tools}} & Canvas Defender & \\cite{canvasDefender} & M"
+  },
+  {
+   "file": "parts/5-defense.tex",
+   "line": 60,
+   "token": "@cite(randomSpoofer)",
+   "wrapper": "?",
+   "context": "& Random Agent Spoofer & \\cite{randomSpoofer} & M"
+  },
+  {
+   "file": "parts/5-defense.tex",
+   "line": 62,
+   "token": "@cite(torBrowser)",
+   "wrapper": "?",
+   "context": "& Tor Browser & \\cite{torBrowser} & U BA"
+  },
+  {
+   "file": "parts/5-defense.tex",
+   "line": 64,
+   "token": "@cite(noscript)",
+   "wrapper": "?",
+   "context": "& NoScript & \\cite{noscript} & BS"
+  },
+  {
+   "file": "parts/5-defense.tex",
+   "line": 66,
+   "token": "@cite(adblockplus,ghostery,ublockGithub,disconnect)",
+   "wrapper": "?",
+   "context": "& Filter list-based ad/tracker blocker & \\cite{adblockplus,ghostery,ublockGithub,disconnect} & BS"
+  },
+  {
+   "file": "parts/5-defense.tex",
+   "line": 68,
+   "token": "@cite(privacyBadger)",
+   "wrapper": "?",
+   "context": "& Privacy Badger & \\cite{privacyBadger} & BS"
+  },
+  {
+   "file": "parts/5-defense.tex",
+   "line": 70,
+   "token": "@cite(canvasBlocker)",
+   "wrapper": "?",
+   "context": "& Canvas Blocker & \\cite{canvasBlocker} & BA"
+  },
+  {
+   "file": "parts/5-defense.tex",
+   "line": 72,
+   "token": "@cite(brave)",
+   "wrapper": "?",
+   "context": "& Brave browser & \\cite{brave} & BA"
+  },
+  {
+   "file": "parts/5-defense.tex",
+   "line": 74,
+   "token": "@cite(firefoxProtection,torUplift,firefoxFusion)",
+   "wrapper": "?",
+   "context": "& Firefox fingerprinting resistance & \\cite{firefoxProtection,torUplift,firefoxFusion} & M BA U& \\plusminus{Blocks the entire Canvas API and reduces the quantit"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.036728,
+ "bibliography": {
+  "state": "complete",
+  "entries": 130
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

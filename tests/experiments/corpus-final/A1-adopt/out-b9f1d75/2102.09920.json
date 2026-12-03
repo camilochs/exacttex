@@ -1,0 +1,46 @@
+{
+ "paper": "2102.09920",
+ "main": "arxiv.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "arxiv.tex",
+   "converted": true,
+   "citations": 28,
+   "citation_keys": 37,
+   "ids": 44,
+   "refs": 2,
+   "imports": 1,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "style/listing.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 1
+ },
+ "check_exit": 0,
+ "coverage": 0.011506,
+ "bibliography": {
+  "state": "complete",
+  "entries": 24
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "arxiv.tex": "identical",
+  "style/listing.tex": "identical"
+ }
+}

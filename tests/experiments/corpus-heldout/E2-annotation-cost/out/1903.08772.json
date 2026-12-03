@@ -1,0 +1,151 @@
+{
+ "paper": "1903.08772",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 11460,
+   "chars_after": 11492,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "00_abstract.tex",
+   "chars_before": 1718,
+   "chars_after": 1718,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "01_motivation.tex",
+   "chars_before": 4636,
+   "chars_after": 4633,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "02_properties.tex",
+   "chars_before": 12532,
+   "chars_after": 12511,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "03_requirements.tex",
+   "chars_before": 16449,
+   "chars_after": 16419,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "04_empty_description.tex",
+   "chars_before": 7175,
+   "chars_after": 7169,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "05_experiments.tex",
+   "chars_before": 29479,
+   "chars_after": 29431,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "06_conclusions.tex",
+   "chars_before": 8510,
+   "chars_after": 8507,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "07_appendix_description.tex",
+   "chars_before": 56276,
+   "chars_after": 56186,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 9,
+ "chars_before": 148235,
+ "chars_after": 148066,
+ "delta_pct": -0.11400816271460856,
+ "unrepaired": {
+  "chars_after": 148063,
+  "chars_before": 148235,
+  "converted_files": 9,
+  "check_exit": 0,
+  "coverage": 0.02793,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "`main.bib` could not be read"
+  },
+  "errors": 0,
+  "advisories": 2,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.11603197625392114
+ },
+ "stats": {
+  "cite_cmds_live": 116,
+  "cite_keys_live": 154,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 14,
+  "other_cite_cmds": 0,
+  "labels_live": 68,
+  "labels_outside_grammar": 0,
+  "refs_live": 38,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 95,
+  "float_envs": 24,
+  "cite_cmds_annotated": 102,
+  "cite_keys_annotated": 119,
+  "ids_annotated": 67,
+  "refs_annotated": 38,
+  "inputs_root": 8,
+  "inputs_imported": 8,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 1,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "05_experiments.tex",
+   "line": 126,
+   "token": "@id(f:a:transitions:1)",
+   "wrapper": "?",
+   "context": "\\label{f:a:transitions:1}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.02793,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`main.bib` could not be read"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "07_appendix_description.xtex",
+    "offset": 3155,
+    "length": 11,
+    "line": 44,
+    "column": 177
+   },
+   "message": "citation checking unavailable: `main.bib` could not be read",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

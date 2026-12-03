@@ -1,0 +1,41 @@
+{
+ "coverage": 0.041169,
+ "bibliography": {
+  "state": "complete",
+  "entries": 109
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "table1",
+   "span": {
+    "file": "Hazra_and_Bose_2024.xtex",
+    "offset": 64539,
+    "length": 6,
+    "line": 346,
+    "column": 2758
+   },
+   "message": "identifier `table1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Hazra_and_Bose_2024.xtex",
+    "offset": 65266,
+    "length": 11,
+    "line": 355,
+    "column": 1
+   },
+   "message": "`@id(table1)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

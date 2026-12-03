@@ -1,0 +1,122 @@
+{
+ "paper": "1711.04940",
+ "main": "para.tex",
+ "files": [
+  {
+   "file": "para.tex",
+   "chars_before": 100859,
+   "chars_after": 100802,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 100859,
+ "chars_after": 100802,
+ "delta_pct": -0.056514540100536394,
+ "unrepaired": {
+  "chars_after": 100796,
+  "chars_before": 100859,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.033473,
+  "bibliography": {
+   "state": "complete",
+   "entries": 121
+  },
+  "errors": 4,
+  "advisories": 2,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.06246343905848759
+ },
+ "stats": {
+  "cite_cmds_live": 158,
+  "cite_keys_live": 236,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 3,
+  "other_cite_cmds": 0,
+  "labels_live": 21,
+  "labels_outside_grammar": 0,
+  "refs_live": 53,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 14,
+  "cite_cmds_annotated": 155,
+  "cite_keys_annotated": 228,
+  "ids_annotated": 19,
+  "refs_annotated": 49,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 4,
+  "leaks_reverted": 2,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "para.tex",
+   "line": 944,
+   "token": "@id(table2)",
+   "wrapper": "?",
+   "context": "\\label{table2}}"
+  },
+  {
+   "file": "para.tex",
+   "line": 980,
+   "token": "@id(table3)",
+   "wrapper": "?",
+   "context": "\\label{table3}}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "table2",
+   "file": "para.xtex",
+   "line": 841,
+   "message": "identifier `table2` is not declared \u2014 did you mean `table1`?",
+   "classification": "compiler-unreachable: \\label{table2} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "table2",
+   "file": "para.xtex",
+   "line": 1161,
+   "message": "identifier `table2` is not declared \u2014 did you mean `table1`?",
+   "classification": "compiler-unreachable: \\label{table2} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "table3",
+   "file": "para.xtex",
+   "line": 1308,
+   "message": "identifier `table3` is not declared \u2014 did you mean `table1`?",
+   "classification": "compiler-unreachable: \\label{table3} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "table3",
+   "file": "para.xtex",
+   "line": 1439,
+   "message": "identifier `table3` is not declared \u2014 did you mean `table1`?",
+   "classification": "compiler-unreachable: \\label{table3} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.032994,
+ "bibliography": {
+  "state": "complete",
+  "entries": 121
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

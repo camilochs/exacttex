@@ -1,0 +1,70 @@
+{
+ "paper": "1809.02432",
+ "main": "JSDMfinal-ArXiv.tex",
+ "files": [
+  {
+   "file": "JSDMfinal-ArXiv.tex",
+   "chars_before": 100098,
+   "chars_after": 99987,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 100098,
+ "chars_after": 99987,
+ "delta_pct": -0.11089132650002997,
+ "unrepaired": {
+  "chars_after": 99987,
+  "chars_before": 100098,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.045156,
+  "bibliography": {
+   "state": "complete",
+   "entries": 222
+  },
+  "errors": 0,
+  "advisories": 0,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.11089132650002997
+ },
+ "stats": {
+  "cite_cmds_live": 120,
+  "cite_keys_live": 170,
+  "cite_with_optarg_or_star": 7,
+  "cite_keys_outside_grammar": 3,
+  "other_cite_cmds": 0,
+  "labels_live": 37,
+  "labels_outside_grammar": 0,
+  "refs_live": 41,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 31,
+  "float_envs": 8,
+  "cite_cmds_annotated": 110,
+  "cite_keys_annotated": 156,
+  "ids_annotated": 37,
+  "refs_annotated": 41,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.045156,
+ "bibliography": {
+  "state": "complete",
+  "entries": 222
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

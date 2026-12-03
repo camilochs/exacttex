@@ -1,0 +1,694 @@
+{
+ "paper": "2212.12318",
+ "main": "main_v1.3.tex",
+ "files": [
+  {
+   "file": "main_v1.3.tex",
+   "chars_before": 65895,
+   "chars_after": 65895,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 65895,
+ "chars_after": 65895,
+ "delta_pct": 0.0,
+ "unrepaired": {
+  "chars_after": 65826,
+  "chars_before": 65895,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.0,
+  "bibliography": {
+   "state": "complete",
+   "entries": 19
+  },
+  "errors": 0,
+  "advisories": 0,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.10471204188481675
+ },
+ "stats": {
+  "cite_cmds_live": 39,
+  "cite_keys_live": 50,
+  "cite_with_optarg_or_star": 7,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 23,
+  "labels_outside_grammar": 0,
+  "refs_live": 34,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 36,
+  "float_envs": 10,
+  "cite_cmds_annotated": 0,
+  "cite_keys_annotated": 0,
+  "ids_annotated": 0,
+  "refs_annotated": 0,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 89,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main_v1.3.tex",
+   "line": 319,
+   "token": "@cite(Reisinger2011,Bush2011Arxiv,Reisinger2012)",
+   "wrapper": "?",
+   "context": "In this paper, we improve the performance of the large basket approximation developed by \\cite{Reisinger2011,Bush2011Arxiv,Reisinger2012} to calibrate Collatera"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 355,
+   "token": "@id(sec:introduction)",
+   "wrapper": "?",
+   "context": "\\section{Introduction}\\label{sec:introduction}"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 356,
+   "token": "@cite(Reisinger2011,Bush2011Arxiv,Reisinger2012)",
+   "wrapper": "?",
+   "context": "In this paper, we will demonstrate how to improve the Collateralized Debt Obligation (CDO) calibration scheme proposed by \\cite{Reisinger2011,Bush2011Arxiv,Reis"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 360,
+   "token": "@ref(fig:CDO)",
+   "wrapper": "?",
+   "context": "Alongside Figure \\ref{fig:CDO}\\footnote{This figure is taken from \\cite[p.~214 Figure 8.2]{CherubiniDellaLunga}.}, let us explain the market mechanism of synthe"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 370,
+   "token": "@id(fig:CDO)",
+   "wrapper": "?",
+   "context": "\\label{fig:CDO}%"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 375,
+   "token": "@cite(Brigo2013)",
+   "wrapper": "?",
+   "context": "However, CDOs were notoriously involved in the financial crisis in 2007. Without going into details, we would like to point the reader to the concept of X-Valua"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 375,
+   "token": "@cite(KM2022b)",
+   "wrapper": "?",
+   "context": "However, CDOs were notoriously involved in the financial crisis in 2007. Without going into details, we would like to point the reader to the concept of X-Valua"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 380,
+   "token": "@cite(Rutkowsky2004)",
+   "wrapper": "?",
+   "context": "There exists a vast amount of literature concerning credit models and credit risk. For a comprehensive survey on those topics, we refer the reader to the monogr"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 381,
+   "token": "@cite(Lando2004)",
+   "wrapper": "?",
+   "context": "\\cite{Lando2004}, \\cite{Duffie2012} and \\cite{Schonbucher2003}."
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 381,
+   "token": "@cite(Duffie2012)",
+   "wrapper": "?",
+   "context": "\\cite{Lando2004}, \\cite{Duffie2012} and \\cite{Schonbucher2003}."
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 381,
+   "token": "@cite(Schonbucher2003)",
+   "wrapper": "?",
+   "context": "\\cite{Lando2004}, \\cite{Duffie2012} and \\cite{Schonbucher2003}."
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 382,
+   "token": "@cite(Hu2015)",
+   "wrapper": "?",
+   "context": "As for CDO calibration, we recognize two different streams of models in the literature and refer the reader to \\cite{Hu2015} and the references therein for a mo"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 397,
+   "token": "@cite(Reisinger2011,Bush2011Arxiv)",
+   "wrapper": "?",
+   "context": "Since this paper follows the results established in \\cite{Reisinger2011,Bush2011Arxiv} in the context of structural models closely, let us first of all give a h"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 399,
+   "token": "@cite(Bush2011Arxiv)",
+   "wrapper": "?",
+   "context": "In \\cite{Bush2011Arxiv}, the authors derive the theoretical background for the \\emph{large basket approximation} in a structural diffusion model, which is funda"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 402,
+   "token": "@cite(Reisinger2011)",
+   "wrapper": "?",
+   "context": "In \\cite{Reisinger2011}, they extend the model by allowing jump-diffusions for the individual distances of default and discuss the validity of the large basket "
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 402,
+   "token": "@ref(prob:cal1)",
+   "wrapper": "?",
+   "context": "In \\cite{Reisinger2011}, they extend the model by allowing jump-diffusions for the individual distances of default and discuss the validity of the large basket "
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 402,
+   "token": "@cite(Reisinger2011)",
+   "wrapper": "?",
+   "context": "In \\cite{Reisinger2011}, they extend the model by allowing jump-diffusions for the individual distances of default and discuss the validity of the large basket "
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 409,
+   "token": "@ref(sec:CDO)",
+   "wrapper": "?",
+   "context": "The paper is structured as follows: First, in Section \\ref{sec:CDO} we recall the relevant definitions of CDOs. We divide this section further by explaining the"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 409,
+   "token": "@ref(sec:iTRAXX)",
+   "wrapper": "?",
+   "context": "The paper is structured as follows: First, in Section \\ref{sec:CDO} we recall the relevant definitions of CDOs. We divide this section further by explaining the"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 409,
+   "token": "@ref(sec:largeBasketApprox)",
+   "wrapper": "?",
+   "context": "The paper is structured as follows: First, in Section \\ref{sec:CDO} we recall the relevant definitions of CDOs. We divide this section further by explaining the"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 409,
+   "token": "@ref(sec:numerics)",
+   "wrapper": "?",
+   "context": "The paper is structured as follows: First, in Section \\ref{sec:CDO} we recall the relevant definitions of CDOs. We divide this section further by explaining the"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 409,
+   "token": "@ref(sec:dnn)",
+   "wrapper": "?",
+   "context": "The paper is structured as follows: First, in Section \\ref{sec:CDO} we recall the relevant definitions of CDOs. We divide this section further by explaining the"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 409,
+   "token": "@ref(sec:calCDO)",
+   "wrapper": "?",
+   "context": "The paper is structured as follows: First, in Section \\ref{sec:CDO} we recall the relevant definitions of CDOs. We divide this section further by explaining the"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 409,
+   "token": "@ref(sec:calibration)",
+   "wrapper": "?",
+   "context": "The paper is structured as follows: First, in Section \\ref{sec:CDO} we recall the relevant definitions of CDOs. We divide this section further by explaining the"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 409,
+   "token": "@ref(sec:conclusion)",
+   "wrapper": "?",
+   "context": "The paper is structured as follows: First, in Section \\ref{sec:CDO} we recall the relevant definitions of CDOs. We divide this section further by explaining the"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 414,
+   "token": "@id(sec:CDO)",
+   "wrapper": "?",
+   "context": "\\section{Collateralized Debt Obligations}\\label{sec:CDO}"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 516,
+   "token": "@id(sec:iTRAXX)",
+   "wrapper": "?",
+   "context": "\\subsection{iTraxx Data}\\label{sec:iTRAXX}"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 524,
+   "token": "@ref(tab:calibrationError)",
+   "wrapper": "?",
+   "context": "For our calibration exercise we will use the maturity $T=5$ years and report iTraxx Europe market data at \\dateB obtained from Bloomberg with the aforementioned"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 533,
+   "token": "@id(sec:largeBasketApprox)",
+   "wrapper": "?",
+   "context": "\\subsection{Large Basket Approximation}\\label{sec:largeBasketApprox}"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 534,
+   "token": "@cite(Reisinger2011,Bush2011Arxiv)",
+   "wrapper": "?",
+   "context": "Let us briefly recall the necessary ingredients of the large basket approximation from \\cite{Reisinger2011,Bush2011Arxiv}:"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 536,
+   "token": "@id(prop:largeBasket)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}\\label{prop:largeBasket}%"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 555,
+   "token": "@cite(Reisinger2011)",
+   "wrapper": "?",
+   "context": "Now, for the application to CDO calibration, we need to monitor the default events $X_t^k=0$ and therefore introduce a default-barrier in the formulation of the"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 555,
+   "token": "@ref(prop:largeBasket)",
+   "wrapper": "?",
+   "context": "Now, for the application to CDO calibration, we need to monitor the default events $X_t^k=0$ and therefore introduce a default-barrier in the formulation of the"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 569,
+   "token": "@id(thm:largeBasket)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}\\label{thm:largeBasket}%"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 570,
+   "token": "@ref(prop:largeBasket)",
+   "wrapper": "?",
+   "context": "Let everything be as in Proposition \\ref{prop:largeBasket} for $X_t^k$ on $(0,\\tau^k)$,"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 608,
+   "token": "@cite(Reisinger2011)",
+   "wrapper": "?",
+   "context": "Alternatively, \\cite{Reisinger2011} note that \\eqref{eq:largeBasketSPDE} can be rewritten in terms of a deterministic PDE evaluated at points shifted by Brownia"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 651,
+   "token": "@ref(sec:numerics)",
+   "wrapper": "?",
+   "context": "In Section \\ref{sec:numerics}, we will apply the Euler-Maruyama scheme and the stochastic Magnus expansion to \\eqref{eq:schemeSPDE}. Moreover, we will compare t"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 651,
+   "token": "@cite(Reisinger2011)",
+   "wrapper": "?",
+   "context": "In Section \\ref{sec:numerics}, we will apply the Euler-Maruyama scheme and the stochastic Magnus expansion to \\eqref{eq:schemeSPDE}. Moreover, we will compare t"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 658,
+   "token": "@id(sec:numerics)",
+   "wrapper": "?",
+   "context": "\\section{Numerical Experiments}\\label{sec:numerics}"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 661,
+   "token": "@id(prob:cal1)",
+   "wrapper": "?",
+   "context": "\\begin{problem}\\label{prob:cal1}%"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 686,
+   "token": "@ref(prob:cal1)",
+   "wrapper": "?",
+   "context": "As we can see, Problem \\ref{prob:cal1} consists of two nested minimization problems. The outer minimization \\eqref{eq:calOuter} is dependent on the inner minimi"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 686,
+   "token": "@cite(Reisinger2011)",
+   "wrapper": "?",
+   "context": "As we can see, Problem \\ref{prob:cal1} consists of two nested minimization problems. The outer minimization \\eqref{eq:calOuter} is dependent on the inner minimi"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 688,
+   "token": "@ref(sec:dnn)",
+   "wrapper": "?",
+   "context": "Our idea is to disentangle the calibration problems. In Section \\ref{sec:dnn}, we will demonstrate how to train a Deep-Neural-Network to learn $x_0$ for given p"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 688,
+   "token": "@cite(Reisinger2011,Bush2011Arxiv,Reisinger2012)",
+   "wrapper": "?",
+   "context": "Our idea is to disentangle the calibration problems. In Section \\ref{sec:dnn}, we will demonstrate how to train a Deep-Neural-Network to learn $x_0$ for given p"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 688,
+   "token": "@ref(sec:calCDO)",
+   "wrapper": "?",
+   "context": "Our idea is to disentangle the calibration problems. In Section \\ref{sec:dnn}, we will demonstrate how to train a Deep-Neural-Network to learn $x_0$ for given p"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 700,
+   "token": "@id(sec:dnn)",
+   "wrapper": "?",
+   "context": "\\subsection{Deep Neural Networks}\\label{sec:dnn}"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 730,
+   "token": "@cite(He2022)",
+   "wrapper": "?",
+   "context": "The design of the neural network is based on suggestions by \\cite{He2022}, in that we use convolution layers instead of only fully connected layers. We tested b"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 730,
+   "token": "@ref(tab:dnn1)",
+   "wrapper": "?",
+   "context": "The design of the neural network is based on suggestions by \\cite{He2022}, in that we use convolution layers instead of only fully connected layers. We tested b"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 748,
+   "token": "@id(tab:dnn1)",
+   "wrapper": "?",
+   "context": "\\label{tab:dnn1}"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 758,
+   "token": "@ref(fig:CDSLosses)",
+   "wrapper": "?",
+   "context": "In Figure \\ref{fig:CDSLosses}, we can see the training losses on the y-axis in a log-scale for each epoch (x-axis)."
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 765,
+   "token": "@id(fig:CDSLosses)",
+   "wrapper": "?",
+   "context": "\\label{fig:CDSLosses}%"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 778,
+   "token": "@cite(Reisinger2011)",
+   "wrapper": "?",
+   "context": "For this, we exploit two things as explained in \\cite{Reisinger2011}: By exchangeablity we may sort the market CDS quotes. We will use a descending order. This "
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 780,
+   "token": "@ref(tab:dnn1)",
+   "wrapper": "?",
+   "context": "We chose the network design of $f$ very similar to Table \\ref{tab:dnn1} and present it in"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 781,
+   "token": "@ref(tab:dnn2)",
+   "wrapper": "?",
+   "context": "Table \\ref{tab:dnn2}."
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 797,
+   "token": "@id(tab:dnn2)",
+   "wrapper": "?",
+   "context": "\\label{tab:dnn2}"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 811,
+   "token": "@ref(fig:IniLosses)",
+   "wrapper": "?",
+   "context": "In Figure \\ref{fig:IniLosses}, we can see the training losses on the y-axis in a log-scale for each epoch (x-axis)."
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 817,
+   "token": "@id(fig:IniLosses)",
+   "wrapper": "?",
+   "context": "\\label{fig:IniLosses}%"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 820,
+   "token": "@id(rem:dnnMonotonicity)",
+   "wrapper": "?",
+   "context": "\\begin{remark}\\label{rem:dnnMonotonicity}%"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 821,
+   "token": "@cite(Gupta2019)",
+   "wrapper": "?",
+   "context": "Monotonicity is a well-researched property of DNNs. There are several ways to ensure that an output of a DNN is monotonically increasing. We can add a simple pe"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 821,
+   "token": "@cite(Wehenkel2021)",
+   "wrapper": "?",
+   "context": "Monotonicity is a well-researched property of DNNs. There are several ways to ensure that an output of a DNN is monotonically increasing. We can add a simple pe"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 833,
+   "token": "@id(sec:calCDO)",
+   "wrapper": "?",
+   "context": "\\subsection{CDO calibration}\\label{sec:calCDO}"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 848,
+   "token": "@ref(sec:largeBasketApprox)",
+   "wrapper": "?",
+   "context": "For this, we need an efficient numerical method to evaluate the tranche $[\\aPoint_j,\\dPoint_j]$-CDO spreads $\\mathrm{C}_{0,T}^j$ and the index $\\mathrm{I}_{0,T}"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 870,
+   "token": "@cite(KPP2021,KPP2022)",
+   "wrapper": "?",
+   "context": "As described in \\cite{KPP2021,KPP2022}, we approximate \\eqref{eq:largeBasketSPDE} by"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 887,
+   "token": "@cite(KPP2021,KPP2022)",
+   "wrapper": "?",
+   "context": "(cf. \\cite{KPP2021,KPP2022}) using the case of constant coefficients."
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 888,
+   "token": "@cite(KPP2021,KPP2022)",
+   "wrapper": "?",
+   "context": "Let us recall the first two orders of the Magnus expansion formula from \\cite{KPP2021,KPP2022} in the case of constant coefficients"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 897,
+   "token": "@cite(KPP2022)",
+   "wrapper": "?",
+   "context": "where $\\exp\\left(Y\\right)\\coloneqq \\sum_{k=0}^{\\infty}{\\frac{1}{k!}Y^k}$ denotes the matrix exponential and $[B,A]\\coloneqq BA-AB$ the matrix commutator. We use"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 919,
+   "token": "@cite(Blanes2009)",
+   "wrapper": "?",
+   "context": "For a comprehensive overview of the deterministic Magnus expansion, we refer the reader to the excellent work of \\cite{Blanes2009}."
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 929,
+   "token": "@cite(Reisinger2011)",
+   "wrapper": "?",
+   "context": "Again, if we further discretize the time grid as above, we get the pathwise theta-scheme suggested in \\cite{Reisinger2011}:"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 947,
+   "token": "@ref(tab:comparisonSchemes)",
+   "wrapper": "?",
+   "context": "In Table \\ref{tab:comparisonSchemes}, we show the comparison of the schemes for the same parameters $\\sigma=0.0543$, $\\rho=0.158$, $r=0.015$ and $x_0$ as in Fig"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 947,
+   "token": "@ref(fig:x0_26_09_22)",
+   "wrapper": "?",
+   "context": "In Table \\ref{tab:comparisonSchemes}, we show the comparison of the schemes for the same parameters $\\sigma=0.0543$, $\\rho=0.158$, $r=0.015$ and $x_0$ as in Fig"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 948,
+   "token": "@ref(fig:x0_26_09_22)",
+   "wrapper": "?",
+   "context": "Figure \\ref{fig:x0_26_09_22} shows the histogram of the chosen $x_0\\in \\R^K$ illustrated by the light blue columns and the corresponding initial density $v^{(0)"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 952,
+   "token": "@ref(fig:x0_26_09_22)",
+   "wrapper": "caption",
+   "context": "\\caption{Comparison of the different numerical schemes for a CDO evaluation with $M=10^5$ simulations of the Brownian motions, $\\sigma=0.0543$, $\\rho=0.158$, $r"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 968,
+   "token": "@id(tab:comparisonSchemes)",
+   "wrapper": "?",
+   "context": "\\label{tab:comparisonSchemes}"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 977,
+   "token": "@ref(tab:comparisonSchemes)",
+   "wrapper": "?",
+   "context": "\\caption{Initial distribution of $x_0$ as a histogram and initial density $v^{(0)}(x)$ used in Table \\ref{tab:comparisonSchemes}.}%"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 978,
+   "token": "@id(fig:x0_26_09_22)",
+   "wrapper": "?",
+   "context": "\\label{fig:x0_26_09_22}%"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 985,
+   "token": "@id(sec:calibration)",
+   "wrapper": "?",
+   "context": "\\subsection{Calibration Results}\\label{sec:calibration}"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 986,
+   "token": "@cite(Reisinger2011)",
+   "wrapper": "footnote",
+   "context": "Now, we are finally able to calibrate \\eqref{eq:calOuter} using the pre-trained DNN $f$ and the deterministic Magnus expansion for the large basket approximatio"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 988,
+   "token": "@ref(tab:calibrationError)",
+   "wrapper": "?",
+   "context": "We will use the same parameters and grids for the numerical schemes as in the previous paragraph. In Table \\ref{tab:calibrationError}, we present the calibratio"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 988,
+   "token": "@ref(tab:compTimes)",
+   "wrapper": "?",
+   "context": "We will use the same parameters and grids for the numerical schemes as in the previous paragraph. In Table \\ref{tab:calibrationError}, we present the calibratio"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 1001,
+   "token": "@id(tab:calibrationError)",
+   "wrapper": "?",
+   "context": "\\label{tab:calibrationError}"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 1004,
+   "token": "@ref(fig:x0_05_12_22)",
+   "wrapper": "?",
+   "context": "We found that small values for the volatility worked best as initial point for the optimization and chose $\\sigma_0=0.05$ and $\\rho_0=0.5$ as starting points. W"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 1004,
+   "token": "@ref(fig:x0_26_09_22)",
+   "wrapper": "?",
+   "context": "We found that small values for the volatility worked best as initial point for the optimization and chose $\\sigma_0=0.05$ and $\\rho_0=0.5$ as starting points. W"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 1009,
+   "token": "@ref(tab:calibrationError)",
+   "wrapper": "?",
+   "context": "\\caption{Initial distribution of $x_0$ as a histogram and initial density $v^{(0)}(x)$ used in Table \\ref{tab:calibrationError}.}%"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 1010,
+   "token": "@id(fig:x0_05_12_22)",
+   "wrapper": "?",
+   "context": "\\label{fig:x0_05_12_22}%"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 1027,
+   "token": "@id(tab:compTimes)",
+   "wrapper": "?",
+   "context": "\\label{tab:compTimes}"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 1036,
+   "token": "@id(sec:conclusion)",
+   "wrapper": "?",
+   "context": "\\section{Conclusion and Future Research}\\label{sec:conclusion}"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 1037,
+   "token": "@ref(prob:cal1)",
+   "wrapper": "?",
+   "context": "In this paper, we have shown how to efficiently calibrate a structural CDO model to the available market data by using the large basket approximation. We applie"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 1039,
+   "token": "@cite(Reisinger2011)",
+   "wrapper": "?",
+   "context": "It is straightforward to increase the flexibility of this model by adding jumps like \\cite{Reisinger2011}, while still using the deterministic Magnus expansion,"
+  },
+  {
+   "file": "main_v1.3.tex",
+   "line": 1045,
+   "token": "@cite(Lu2021)",
+   "wrapper": "?",
+   "context": "Moreover, we would like to improve the DNN for $f$ such that it does not have to be re-trained for different CDS quotes. One possibility could involve DeepONets"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.0,
+ "bibliography": {
+  "state": "complete",
+  "entries": 19
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

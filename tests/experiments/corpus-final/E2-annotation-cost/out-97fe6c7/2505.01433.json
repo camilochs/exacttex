@@ -1,0 +1,107 @@
+{
+ "paper": "2505.01433",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 7558,
+   "chars_after": 7590,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 4
+  },
+  {
+   "file": "sections/introduction.tex",
+   "chars_before": 12629,
+   "chars_after": 12629,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/methods.tex",
+   "chars_before": 11802,
+   "chars_after": 11793,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/results.tex",
+   "chars_before": 23931,
+   "chars_after": 23919,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/conclusion.tex",
+   "chars_before": 4109,
+   "chars_after": 4109,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 5,
+ "chars_before": 60029,
+ "chars_after": 60040,
+ "delta_pct": 0.01832447650302354,
+ "unrepaired": {
+  "chars_after": 60040,
+  "chars_before": 60029,
+  "converted_files": 5,
+  "check_exit": 0,
+  "coverage": 0.017123,
+  "bibliography": {
+   "state": "complete",
+   "entries": 48
+  },
+  "errors": 0,
+  "advisories": 1,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": 0.01832447650302354
+ },
+ "stats": {
+  "cite_cmds_live": 46,
+  "cite_keys_live": 69,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 1,
+  "other_cite_cmds": 0,
+  "labels_live": 7,
+  "labels_outside_grammar": 0,
+  "refs_live": 6,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 11,
+  "cite_cmds_annotated": 44,
+  "cite_keys_annotated": 65,
+  "ids_annotated": 7,
+  "refs_annotated": 6,
+  "inputs_root": 4,
+  "inputs_imported": 4,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 1,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "sections/introduction.tex",
+   "line": 42,
+   "token": "@cite(ref15)",
+   "wrapper": "?",
+   "context": "Accurate representation of TCR and peptide sequences is critical to predictive performance. Most studies focus on the CDR3 region of the TCR, particularly the $"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.017123,
+ "bibliography": {
+  "state": "complete",
+  "entries": 48
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

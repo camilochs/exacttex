@@ -1,0 +1,40 @@
+{
+ "paper": "2206.03026",
+ "main": "mismatch.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "mismatch.tex",
+   "converted": true,
+   "citations": 30,
+   "citation_keys": 41,
+   "ids": 24,
+   "refs": 25,
+   "imports": 0,
+   "left": 31,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 7,
+  "the identifier is outside the grammar's ident": 24
+ },
+ "check_exit": 1,
+ "coverage": 0.012284,
+ "bibliography": {
+  "state": "complete",
+  "entries": 55
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "overallfidelity",
+   "file": "mismatch.xtex",
+   "line": 359,
+   "message": "identifier `overallfidelity` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

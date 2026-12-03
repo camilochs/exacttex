@@ -1,0 +1,36 @@
+{
+ "paper": "1811.08134",
+ "main": "letrec.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "letrec.tex",
+   "converted": true,
+   "citations": 16,
+   "citation_keys": 16,
+   "ids": 55,
+   "refs": 20,
+   "imports": 0,
+   "left": 31,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "the path is not literal: \\, #, $, a quote, a parenthesis or edge spaces": 1,
+  "a star or an optional argument keeps the citation as written": 30
+ },
+ "check_exit": 0,
+ "coverage": 0.01299,
+ "bibliography": {
+  "state": "complete",
+  "entries": 40
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "letrec.tex": "identical"
+ }
+}

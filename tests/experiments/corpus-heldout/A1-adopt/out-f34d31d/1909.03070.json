@@ -1,0 +1,39 @@
+{
+ "paper": "1909.03070",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 10,
+   "citation_keys": 11,
+   "ids": 2,
+   "refs": 5,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 2
+ },
+ "check_exit": 1,
+ "coverage": 0.027582,
+ "bibliography": {
+  "state": "complete",
+  "entries": 7
+ },
+ "errors": [
+  {
+   "code": "XT1005",
+   "name": "hauert2007via",
+   "file": "main.xtex",
+   "line": 121,
+   "message": "citation key `hauert2007via` is not in the bibliography"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

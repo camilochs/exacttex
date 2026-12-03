@@ -1,0 +1,99 @@
+{
+ "paper": "2312.15362",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 89995,
+   "chars_after": 89923,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 89995,
+ "chars_after": 89923,
+ "delta_pct": -0.08000444469137175,
+ "unrepaired": {
+  "chars_after": 89923,
+  "chars_before": 89995,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.036842,
+  "bibliography": {
+   "state": "complete",
+   "entries": 561
+  },
+  "errors": 0,
+  "advisories": 4,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.08000444469137175
+ },
+ "stats": {
+  "cite_cmds_live": 80,
+  "cite_keys_live": 94,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 11,
+  "other_cite_cmds": 0,
+  "labels_live": 25,
+  "labels_outside_grammar": 1,
+  "refs_live": 64,
+  "refs_outside_grammar": 1,
+  "other_ref_cmds": 37,
+  "float_envs": 1,
+  "cite_cmds_annotated": 69,
+  "cite_keys_annotated": 70,
+  "ids_annotated": 24,
+  "refs_annotated": 59,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 4,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 665,
+   "token": "@ref(t:pricechanges)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorem \\ref{t:pricechanges}]"
+  },
+  {
+   "file": "main.tex",
+   "line": 815,
+   "token": "@ref(l:OMavrg)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Lemma \\ref{l:OMavrg} and Theorem \\ref{t:OMg}]"
+  },
+  {
+   "file": "main.tex",
+   "line": 815,
+   "token": "@ref(t:OMg)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Lemma \\ref{l:OMavrg} and Theorem \\ref{t:OMg}]"
+  },
+  {
+   "file": "main.tex",
+   "line": 865,
+   "token": "@ref(t:breakhulten)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Proposition \\ref{t:breakhulten}]"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.036842,
+ "bibliography": {
+  "state": "complete",
+  "entries": 561
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

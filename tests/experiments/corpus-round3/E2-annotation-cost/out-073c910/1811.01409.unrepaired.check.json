@@ -1,0 +1,185 @@
+{
+ "coverage": 0.023684,
+ "bibliography": {
+  "state": "complete",
+  "entries": 33
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "./tex_new/algorithm.xtex",
+    "offset": 8125,
+    "length": 10,
+    "line": 87,
+    "column": 18
+   },
+   "message": "`@ref(alg2)` is inside an argument of `\\If`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "./tex_new/algorithm.xtex",
+    "offset": 8218,
+    "length": 15,
+    "line": 90,
+    "column": 67
+   },
+   "message": "`@ref(lst:Q1bis)` is inside an argument of `\\Else`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "./tex_new/algorithm.xtex",
+    "offset": 8369,
+    "length": 12,
+    "line": 92,
+    "column": 98
+   },
+   "message": "`@ref(lst:Q8)` is inside an argument of `\\If`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "./tex_new/algorithm.xtex",
+    "offset": 8480,
+    "length": 12,
+    "line": 93,
+    "column": 86
+   },
+   "message": "`@ref(lst:Q4)` is inside an argument of `\\If`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "./tex_new/algorithm.xtex",
+    "offset": 8531,
+    "length": 10,
+    "line": 96,
+    "column": 18
+   },
+   "message": "`@ref(alg2)` is inside an argument of `\\Else`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "./tex_new/algorithm.xtex",
+    "offset": 9135,
+    "length": 12,
+    "line": 112,
+    "column": 81
+   },
+   "message": "`@ref(lst:Q8)` is inside an argument of `\\If`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "./tex_new/algorithm.xtex",
+    "offset": 9237,
+    "length": 12,
+    "line": 113,
+    "column": 77
+   },
+   "message": "`@ref(lst:Q4)` is inside an argument of `\\If`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "./tex_new/algorithm.xtex",
+    "offset": 10148,
+    "length": 12,
+    "line": 137,
+    "column": 79
+   },
+   "message": "`@ref(lst:Q8)` is inside an argument of `\\ElseIf`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "./tex_new/algorithm.xtex",
+    "offset": 10278,
+    "length": 12,
+    "line": 139,
+    "column": 70
+   },
+   "message": "`@ref(lst:Q4)` is inside an argument of `\\ElseIf`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "./tex_new/algorithm.xtex",
+    "offset": 10386,
+    "length": 12,
+    "line": 141,
+    "column": 84
+   },
+   "message": "`@ref(lst:Q8)` is inside an argument of `\\Else`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "./tex_new/algorithm.xtex",
+    "offset": 10546,
+    "length": 12,
+    "line": 147,
+    "column": 68
+   },
+   "message": "`@ref(lst:Q4)` is inside an argument of `\\Else`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

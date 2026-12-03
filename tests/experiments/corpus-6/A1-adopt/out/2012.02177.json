@@ -1,0 +1,167 @@
+{
+ "paper": "2012.02177",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 11,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tex/hyperref.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tex/title.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tex/teaser.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tex/abstract.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tex/introduction.tex",
+   "converted": true,
+   "citations": 15,
+   "citation_keys": 16,
+   "ids": 0,
+   "refs": 3,
+   "imports": 0,
+   "left": 4,
+   "reason": ""
+  },
+  {
+   "file": "tex/related_work.tex",
+   "converted": true,
+   "citations": 18,
+   "citation_keys": 18,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 5,
+   "reason": ""
+  },
+  {
+   "file": "tex/method.tex",
+   "converted": true,
+   "citations": 13,
+   "citation_keys": 13,
+   "ids": 5,
+   "refs": 11,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "tex/experiments.tex",
+   "converted": true,
+   "citations": 14,
+   "citation_keys": 14,
+   "ids": 11,
+   "refs": 12,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "tex/conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "bib/bibliography.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tex/supplementary.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 5,
+   "ids": 10,
+   "refs": 13,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 13
+ },
+ "check_exit": 0,
+ "coverage": 0.057355,
+ "bibliography": {
+  "state": "complete",
+  "entries": 59
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "tex/hyperref.tex": "identical",
+  "tex/title.tex": "identical",
+  "tex/teaser.tex": "identical",
+  "tex/abstract.tex": "identical",
+  "tex/introduction.tex": "identical",
+  "tex/related_work.tex": "identical",
+  "tex/method.tex": "identical",
+  "tex/experiments.tex": "identical",
+  "tex/conclusion.tex": "identical",
+  "bib/bibliography.tex": "identical",
+  "tex/supplementary.tex": "identical"
+ }
+}

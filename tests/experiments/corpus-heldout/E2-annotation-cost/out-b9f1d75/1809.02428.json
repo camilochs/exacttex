@@ -1,0 +1,206 @@
+{
+ "paper": "1809.02428",
+ "main": "template.tex",
+ "files": [
+  {
+   "file": "template.tex",
+   "chars_before": 23743,
+   "chars_after": 23728,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 23743,
+ "chars_after": 23728,
+ "delta_pct": -0.06317651518342249,
+ "unrepaired": {
+  "chars_after": 23728,
+  "chars_before": 23743,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.027099,
+  "bibliography": {
+   "state": "complete",
+   "entries": 12
+  },
+  "errors": 0,
+  "advisories": 5,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.06317651518342249
+ },
+ "stats": {
+  "cite_cmds_live": 12,
+  "cite_keys_live": 18,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 6,
+  "labels_outside_grammar": 1,
+  "refs_live": 13,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 4,
+  "cite_cmds_annotated": 12,
+  "cite_keys_annotated": 18,
+  "ids_annotated": 5,
+  "refs_annotated": 13,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.027099,
+ "bibliography": {
+  "state": "complete",
+  "entries": 12
+ },
+ "diagnostics": [
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "rq:stag",
+   "span": {
+    "file": "template.xtex",
+    "offset": 13256,
+    "length": 7,
+    "line": 207,
+    "column": 24
+   },
+   "message": "identifier `rq:stag` is declared by no `\\label`; `\\rtask{rq:stag}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`rq:stag` is an argument of `\\rtask` here",
+     "span": {
+      "file": "template.xtex",
+      "offset": 13352,
+      "length": 9,
+      "line": 207,
+      "column": 120
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "rq:mtl",
+   "span": {
+    "file": "template.xtex",
+    "offset": 13385,
+    "length": 6,
+    "line": 208,
+    "column": 24
+   },
+   "message": "identifier `rq:mtl` is declared by no `\\label`; `\\rtask{rq:mtl}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`rq:mtl` is an argument of `\\rtask` here",
+     "span": {
+      "file": "template.xtex",
+      "offset": 13462,
+      "length": 8,
+      "line": 208,
+      "column": 101
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "rq:sts",
+   "span": {
+    "file": "template.xtex",
+    "offset": 13494,
+    "length": 6,
+    "line": 209,
+    "column": 24
+   },
+   "message": "identifier `rq:sts` is declared by no `\\label`; `\\rtask{rq:sts}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`rq:sts` is an argument of `\\rtask` here",
+     "span": {
+      "file": "template.xtex",
+      "offset": 13632,
+      "length": 8,
+      "line": 209,
+      "column": 162
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "rq:multiling",
+   "span": {
+    "file": "template.xtex",
+    "offset": 13664,
+    "length": 12,
+    "line": 210,
+    "column": 24
+   },
+   "message": "identifier `rq:multiling` is declared by no `\\label`; `\\rtask{rq:multiling}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`rq:multiling` is an argument of `\\rtask` here",
+     "span": {
+      "file": "template.xtex",
+      "offset": 13841,
+      "length": 14,
+      "line": 210,
+      "column": 201
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "rq:mmmt",
+   "span": {
+    "file": "template.xtex",
+    "offset": 13879,
+    "length": 7,
+    "line": 211,
+    "column": 24
+   },
+   "message": "identifier `rq:mmmt` is declared by no `\\label`; `\\rtask{rq:mmmt}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`rq:mmmt` is an argument of `\\rtask` here",
+     "span": {
+      "file": "template.xtex",
+      "offset": 14008,
+      "length": 9,
+      "line": 211,
+      "column": 153
+     }
+    }
+   ]
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

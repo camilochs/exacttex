@@ -1,0 +1,89 @@
+{
+ "coverage": 0.025897,
+ "bibliography": {
+  "state": "complete",
+  "entries": 36
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sigma18-119.xtex",
+    "offset": 4508,
+    "length": 12,
+    "line": 92,
+    "column": 39
+   },
+   "message": "`@cite(MoK10)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sigma18-119.xtex",
+    "offset": 7753,
+    "length": 12,
+    "line": 117,
+    "column": 38
+   },
+   "message": "`@cite(MoK10)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sigma18-119.xtex",
+    "offset": 9727,
+    "length": 11,
+    "line": 128,
+    "column": 27
+   },
+   "message": "`@cite(Mo09)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sigma18-119.xtex",
+    "offset": 19153,
+    "length": 12,
+    "line": 209,
+    "column": 13
+   },
+   "message": "`@cite(MoK10)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sigma18-119.xtex",
+    "offset": 49267,
+    "length": 12,
+    "line": 611,
+    "column": 38
+   },
+   "message": "`@cite(MoK10)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

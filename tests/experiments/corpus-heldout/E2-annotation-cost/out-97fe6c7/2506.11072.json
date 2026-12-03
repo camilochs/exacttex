@@ -1,0 +1,78 @@
+{
+ "paper": "2506.11072",
+ "main": "Interspeech_draft.tex",
+ "files": [
+  {
+   "file": "Interspeech_draft.tex",
+   "chars_before": 49926,
+   "chars_after": 49914,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 49926,
+ "chars_after": 49914,
+ "delta_pct": -0.02403557264751833,
+ "unrepaired": {
+  "chars_after": 49914,
+  "chars_before": 49926,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.016747,
+  "bibliography": {
+   "state": "complete",
+   "entries": 74
+  },
+  "errors": 0,
+  "advisories": 1,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.02403557264751833
+ },
+ "stats": {
+  "cite_cmds_live": 31,
+  "cite_keys_live": 45,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 6,
+  "other_cite_cmds": 0,
+  "labels_live": 4,
+  "labels_outside_grammar": 0,
+  "refs_live": 4,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 4,
+  "cite_cmds_annotated": 24,
+  "cite_keys_annotated": 25,
+  "ids_annotated": 4,
+  "refs_annotated": 4,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 1,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "Interspeech_draft.tex",
+   "line": 625,
+   "token": "@cite(nordahl2023we)",
+   "wrapper": "?",
+   "context": "The language of this dataset is English only, and whether our finding generalizes to other languages is left for the future. \\blue {We also acknowledge the gend"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.016747,
+ "bibliography": {
+  "state": "complete",
+  "entries": 74
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

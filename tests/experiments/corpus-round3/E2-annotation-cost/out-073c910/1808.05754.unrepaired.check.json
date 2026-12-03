@@ -1,0 +1,89 @@
+{
+ "coverage": 0.053828,
+ "bibliography": {
+  "state": "complete",
+  "entries": 63
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "accv2018submission.xtex",
+    "offset": 10949,
+    "length": 21,
+    "line": 126,
+    "column": 13
+   },
+   "message": "`@cite(staal2004ridge)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "accv2018submission.xtex",
+    "offset": 11052,
+    "length": 24,
+    "line": 127,
+    "column": 12
+   },
+   "message": "`@cite(rajpurkar2017mura)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "accv2018submission.xtex",
+    "offset": 11184,
+    "length": 22,
+    "line": 128,
+    "column": 24
+   },
+   "message": "`@cite(gertych2007bone)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "accv2018submission.xtex",
+    "offset": 11303,
+    "length": 21,
+    "line": 129,
+    "column": 18
+   },
+   "message": "`@cite(wang2017chestx)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "accv2018submission.xtex",
+    "offset": 11402,
+    "length": 23,
+    "line": 130,
+    "column": 10
+   },
+   "message": "`@cite(heath2000digital)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "coverage": 0.030043,
+ "bibliography": {
+  "state": "complete",
+  "entries": 40
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "table_yinyang",
+   "span": {
+    "file": "STCO.xtex",
+    "offset": 41796,
+    "length": 13,
+    "line": 426,
+    "column": 501
+   },
+   "message": "identifier `table_yinyang` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "STCO.xtex",
+    "offset": 42639,
+    "length": 18,
+    "line": 435,
+    "column": 1
+   },
+   "message": "`@id(table_yinyang)` is inside an argument of `\\color`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "STCO.xtex",
+    "offset": 50990,
+    "length": 17,
+    "line": 565,
+    "column": 162
+   },
+   "message": "`@ref(fig:hivsub1)` is inside an argument of `\\color`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

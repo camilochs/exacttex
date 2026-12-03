@@ -1,0 +1,361 @@
+{
+ "coverage": 0.015173,
+ "bibliography": {
+  "state": "complete",
+  "entries": 32
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "import",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 5880,
+    "length": 21,
+    "line": 145,
+    "column": 18
+   },
+   "message": "`@import(\"paths.xtex\")` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 19255,
+    "length": 15,
+    "line": 413,
+    "column": 4
+   },
+   "message": "`@cite(psa-arch)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 19273,
+    "length": 15,
+    "line": 413,
+    "column": 22
+   },
+   "message": "`@cite(pna-arch)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 19291,
+    "length": 11,
+    "line": 413,
+    "column": 40
+   },
+   "message": "`@cite(p416)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 19305,
+    "length": 14,
+    "line": 413,
+    "column": 54
+   },
+   "message": "`@cite(v1model)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 19322,
+    "length": 13,
+    "line": 413,
+    "column": 71
+   },
+   "message": "`@cite(DPDK16)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 19699,
+    "length": 18,
+    "line": 414,
+    "column": 346
+   },
+   "message": "`@cite(hypertester)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 19749,
+    "length": 12,
+    "line": 414,
+    "column": 396
+   },
+   "message": "`@cite(lucid)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 20125,
+    "length": 18,
+    "line": 415,
+    "column": 341
+   },
+   "message": "`@cite(smartcookie)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 20180,
+    "length": 13,
+    "line": 415,
+    "column": 396
+   },
+   "message": "`@cite(dejavu)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 20570,
+    "length": 11,
+    "line": 416,
+    "column": 348
+   },
+   "message": "`@cite(ahab)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 20619,
+    "length": 11,
+    "line": 416,
+    "column": 397
+   },
+   "message": "`@cite(dart)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 20994,
+    "length": 14,
+    "line": 417,
+    "column": 341
+   },
+   "message": "`@cite(bedrock)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 21041,
+    "length": 16,
+    "line": 417,
+    "column": 388
+   },
+   "message": "`@cite(spidermon)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 21436,
+    "length": 13,
+    "line": 418,
+    "column": 345
+   },
+   "message": "`@cite(flymon)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 21480,
+    "length": 15,
+    "line": 418,
+    "column": 389
+   },
+   "message": "`@cite(redplane)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 21871,
+    "length": 13,
+    "line": 419,
+    "column": 349
+   },
+   "message": "`@cite(dejavu)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 21910,
+    "length": 12,
+    "line": 419,
+    "column": 388
+   },
+   "message": "`@cite(blink)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 22292,
+    "length": 12,
+    "line": 420,
+    "column": 338
+   },
+   "message": "`@cite(lucid)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 22339,
+    "length": 13,
+    "line": 420,
+    "column": 385
+   },
+   "message": "`@cite(ripple)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 22733,
+    "length": 11,
+    "line": 421,
+    "column": 344
+   },
+   "message": "`@cite(slog)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 22773,
+    "length": 16,
+    "line": 421,
+    "column": 384
+   },
+   "message": "`@cite(siconinp4)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

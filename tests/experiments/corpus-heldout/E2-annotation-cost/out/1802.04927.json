@@ -1,0 +1,537 @@
+{
+ "paper": "1802.04927",
+ "main": "Arxiv.tex",
+ "files": [
+  {
+   "file": "Arxiv.tex",
+   "chars_before": 12707,
+   "chars_after": 12801,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 14
+  },
+  {
+   "file": "LaTeX-headers.tex",
+   "chars_before": 7152,
+   "chars_after": 7152,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "DiffusionMapsH.tex",
+   "chars_before": 1681,
+   "chars_after": 1675,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "MGC.tex",
+   "chars_before": 842,
+   "chars_after": 842,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "KernelBandwidth.tex",
+   "chars_before": 1622,
+   "chars_after": 1622,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Method.tex",
+   "chars_before": 4852,
+   "chars_after": 4843,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "DensityEqualizeNew.tex",
+   "chars_before": 7323,
+   "chars_after": 7311,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "DensityExpNew.tex",
+   "chars_before": 5007,
+   "chars_after": 5007,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "ArtificialMani.tex",
+   "chars_before": 5254,
+   "chars_after": 5251,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Bunny.tex",
+   "chars_before": 2209,
+   "chars_after": 2206,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "MnistMani.tex",
+   "chars_before": 3711,
+   "chars_after": 3702,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Classification.tex",
+   "chars_before": 3148,
+   "chars_after": 3145,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "clustering.tex",
+   "chars_before": 3299,
+   "chars_after": 3299,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "BioMani.tex",
+   "chars_before": 5137,
+   "chars_after": 5137,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Appendix.tex",
+   "chars_before": 12291,
+   "chars_after": 12285,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 15,
+ "chars_before": 76235,
+ "chars_after": 76278,
+ "delta_pct": 0.05640453859775694,
+ "unrepaired": {
+  "chars_after": 76221,
+  "chars_before": 76235,
+  "converted_files": 15,
+  "check_exit": 1,
+  "coverage": 0.040907,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "`Bib.bib` could not be read"
+  },
+  "errors": 27,
+  "advisories": 20,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.018364268380665048
+ },
+ "stats": {
+  "cite_cmds_live": 48,
+  "cite_keys_live": 58,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 1,
+  "other_cite_cmds": 0,
+  "labels_live": 42,
+  "labels_outside_grammar": 0,
+  "refs_live": 64,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 7,
+  "cite_cmds_annotated": 47,
+  "cite_keys_annotated": 55,
+  "ids_annotated": 23,
+  "refs_annotated": 40,
+  "inputs_root": 14,
+  "inputs_imported": 14,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 24,
+  "leaks_reverted": 19,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "DensityExpNew.tex",
+   "line": 7,
+   "token": "@id(fig:circ1)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[]{\\label{fig:circ1} \\includegraphics[width=0.22\\textwidth] {Circ1.png}}"
+  },
+  {
+   "file": "DensityExpNew.tex",
+   "line": 8,
+   "token": "@id(fig:circZt0)",
+   "wrapper": "?",
+   "context": "\\subfigure[] {\\label{fig:circZt0} \\includegraphics[width=0.22\\textwidth] {CircZt0.png}}"
+  },
+  {
+   "file": "DensityExpNew.tex",
+   "line": 9,
+   "token": "@id(fig:circZt1)",
+   "wrapper": "?",
+   "context": "\\subfigure[] {\\label{fig:circZt1} \\includegraphics[width=0.22\\textwidth] {CircZt1.png}}"
+  },
+  {
+   "file": "DensityExpNew.tex",
+   "line": 10,
+   "token": "@id(fig:p_val)",
+   "wrapper": "?",
+   "context": "\\subfigure[] {\\label{fig:p_val} \\includegraphics[width=0.22\\textwidth] {p_value-circle.png}}"
+  },
+  {
+   "file": "ArtificialMani.tex",
+   "line": 37,
+   "token": "@id(fig:SwissNonUniform)",
+   "wrapper": "?",
+   "context": "\\subfigure[] {\\label{fig:SwissNonUniform} \\includegraphics[width=0.32\\textwidth] {SwissOrig.png}}"
+  },
+  {
+   "file": "ArtificialMani.tex",
+   "line": 38,
+   "token": "@id(fig:Magict1)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[ ]{\\label{fig:Magict1} \\includegraphics[width=0.32\\textwidth] {SwissT0.png}}"
+  },
+  {
+   "file": "ArtificialMani.tex",
+   "line": 39,
+   "token": "@id(fig:Magict10)",
+   "wrapper": "?",
+   "context": "\\subfigure[] {\\label{fig:Magict10} \\includegraphics[width=0.32\\textwidth] {SwissT1.png}}"
+  },
+  {
+   "file": "ArtificialMani.tex",
+   "line": 40,
+   "token": "@id(fig:MagicCDF)",
+   "wrapper": "?",
+   "context": "\\subfigure[] {\\label{fig:MagicCDF} \\includegraphics[width=0.32\\textwidth]  {CDFSwiss.png}}"
+  },
+  {
+   "file": "Bunny.tex",
+   "line": 7,
+   "token": "@id(fig:bunny_kde)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[ ]{\\label{fig:bunny_kde} \\includegraphics[width=0.32\\textwidth] {Bunny_KDE.png}}"
+  },
+  {
+   "file": "Bunny.tex",
+   "line": 8,
+   "token": "@id(fig:bunny_t0)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[ ]{\\label{fig:bunny_t0}. \\includegraphics[width=0.32\\textwidth] {Bunny_t0.png}}"
+  },
+  {
+   "file": "Bunny.tex",
+   "line": 9,
+   "token": "@id(fig:bunny_t1)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[ ]{\\label{fig:bunny_t1} \\includegraphics[width=0.32\\textwidth] {Bunny_t1.png}}"
+  },
+  {
+   "file": "Bunny.tex",
+   "line": 10,
+   "token": "@id(fig:bunny_kde_z)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[ ]{\\label{fig:bunny_kde_z} \\includegraphics[width=0.32\\textwidth] {Bunny_KDE_Z.png}}"
+  },
+  {
+   "file": "clustering.tex",
+   "line": 6,
+   "token": "@id(fig:sugar_manifold)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[ ]{\\label{fig:sugar_manifold} \\includegraphics[width=0.26\\textwidth] {SUGAR_manifold_spectral2.png}}"
+  },
+  {
+   "file": "clustering.tex",
+   "line": 7,
+   "token": "@id(fig:sugar_eigenvalues)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[ ]{\\label{fig:sugar_eigenvalues} \\includegraphics[width=0.33\\textwidth] {sugar_eigenvalues.png}}"
+  },
+  {
+   "file": "clustering.tex",
+   "line": 8,
+   "token": "@id(fig:sugar_ri)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[ ]{\\label{fig:sugar_ri} \\includegraphics[width=0.25\\textwidth] {sugar_ri2.png}}"
+  },
+  {
+   "file": "BioMani.tex",
+   "line": 10,
+   "token": "@id(fig:populationembedding)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[ ]{\\label{fig:populationembedding} \\includegraphics[width=0.29\\textwidth] {populationembedding.png}}"
+  },
+  {
+   "file": "BioMani.tex",
+   "line": 11,
+   "token": "@id(fig:populationbar)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[ ]{\\label{fig:populationbar}"
+  },
+  {
+   "file": "BioMani.tex",
+   "line": 13,
+   "token": "@id(fig:bioregression)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[ ]{\\label{fig:bioregression} \\includegraphics[width=0.29\\textwidth] {bioregression.png}}"
+  },
+  {
+   "file": "BioMani.tex",
+   "line": 14,
+   "token": "@id(fig:biomi)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[ ]{\\label{fig:biomi} \\includegraphics[width=0.29\\textwidth] {newmi.png}}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "fig:populationembedding",
+   "file": "BioMani.xtex",
+   "line": 3,
+   "message": "identifier `fig:populationembedding` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:populationembedding} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:populationbar",
+   "file": "BioMani.xtex",
+   "line": 3,
+   "message": "identifier `fig:populationbar` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:populationbar} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:bioregression",
+   "file": "BioMani.xtex",
+   "line": 6,
+   "message": "identifier `fig:bioregression` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:bioregression} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:biomi",
+   "file": "BioMani.xtex",
+   "line": 6,
+   "message": "identifier `fig:biomi` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:biomi} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:populationembedding",
+   "file": "BioMani.xtex",
+   "line": 16,
+   "message": "identifier `fig:populationembedding` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:populationembedding} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:populationbar",
+   "file": "BioMani.xtex",
+   "line": 17,
+   "message": "identifier `fig:populationbar` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:populationbar} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:bioregression",
+   "file": "BioMani.xtex",
+   "line": 17,
+   "message": "identifier `fig:bioregression` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:bioregression} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:biomi",
+   "file": "BioMani.xtex",
+   "line": 17,
+   "message": "identifier `fig:biomi` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:biomi} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:sugar_manifold",
+   "file": "clustering.xtex",
+   "line": 1,
+   "message": "identifier `fig:sugar_manifold` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:sugar_manifold} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:sugar_eigenvalues",
+   "file": "clustering.xtex",
+   "line": 3,
+   "message": "identifier `fig:sugar_eigenvalues` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:sugar_eigenvalues} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:sugar_ri",
+   "file": "clustering.xtex",
+   "line": 13,
+   "message": "identifier `fig:sugar_ri` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:sugar_ri} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:bunny_kde",
+   "file": "Bunny.xtex",
+   "line": 1,
+   "message": "identifier `fig:bunny_kde` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:bunny_kde} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:bunny_t0",
+   "file": "Bunny.xtex",
+   "line": 1,
+   "message": "identifier `fig:bunny_t0` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:bunny_t0} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:bunny_t1",
+   "file": "Bunny.xtex",
+   "line": 1,
+   "message": "identifier `fig:bunny_t1` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:bunny_t1} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:bunny_kde_z",
+   "file": "Bunny.xtex",
+   "line": 1,
+   "message": "identifier `fig:bunny_kde_z` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:bunny_kde_z} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:SwissNonUniform",
+   "file": "ArtificialMani.xtex",
+   "line": 22,
+   "message": "identifier `fig:SwissNonUniform` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:SwissNonUniform} exists (3x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:SwissNonUniform",
+   "file": "ArtificialMani.xtex",
+   "line": 44,
+   "message": "identifier `fig:SwissNonUniform` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:SwissNonUniform} exists (3x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:Magict1",
+   "file": "ArtificialMani.xtex",
+   "line": 44,
+   "message": "identifier `fig:Magict1` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:Magict1} exists (2x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:Magict10",
+   "file": "ArtificialMani.xtex",
+   "line": 44,
+   "message": "identifier `fig:Magict10` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:Magict10} exists (2x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:MagicCDF",
+   "file": "ArtificialMani.xtex",
+   "line": 45,
+   "message": "identifier `fig:MagicCDF` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:MagicCDF} exists (2x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:circ1",
+   "file": "DensityExpNew.xtex",
+   "line": 3,
+   "message": "identifier `fig:circ1` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:circ1} exists (2x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:circZt0",
+   "file": "DensityExpNew.xtex",
+   "line": 3,
+   "message": "identifier `fig:circZt0` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:circZt0} exists (2x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:circZt1",
+   "file": "DensityExpNew.xtex",
+   "line": 3,
+   "message": "identifier `fig:circZt1` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:circZt1} exists (2x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:p_val",
+   "file": "DensityExpNew.xtex",
+   "line": 3,
+   "message": "identifier `fig:p_val` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:p_val} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.033561,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`Bib.bib` could not be read"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "Arxiv.xtex",
+    "offset": 2375,
+    "length": 8,
+    "line": 41,
+    "column": 88
+   },
+   "message": "citation checking unavailable: `Bib.bib` could not be read",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

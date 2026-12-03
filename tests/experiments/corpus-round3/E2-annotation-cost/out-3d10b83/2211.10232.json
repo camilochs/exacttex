@@ -1,0 +1,113 @@
+{
+ "paper": "2211.10232",
+ "main": "lefloch_volatility_asymptotics.tex",
+ "files": [
+  {
+   "file": "lefloch_volatility_asymptotics.tex",
+   "chars_before": 16720,
+   "chars_after": 16702,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 16720,
+ "chars_after": 16702,
+ "delta_pct": -0.1076555023923445,
+ "unrepaired": {
+  "chars_after": 16684,
+  "chars_before": 16720,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.035543,
+  "bibliography": {
+   "state": "complete",
+   "entries": 21
+  },
+  "errors": 0,
+  "advisories": 6,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.215311004784689
+ },
+ "stats": {
+  "cite_cmds_live": 13,
+  "cite_keys_live": 14,
+  "cite_with_optarg_or_star": 1,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 12,
+  "labels_outside_grammar": 0,
+  "refs_live": 6,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 3,
+  "cite_cmds_annotated": 12,
+  "cite_keys_annotated": 13,
+  "ids_annotated": 6,
+  "refs_annotated": 6,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 6,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "lefloch_volatility_asymptotics.tex",
+   "line": 202,
+   "token": "@id(fig:bachelier_08)",
+   "wrapper": "?",
+   "context": "\\subfigure[\\label{fig:bachelier_08} Bachelier]{"
+  },
+  {
+   "file": "lefloch_volatility_asymptotics.tex",
+   "line": 205,
+   "token": "@id(fig:black_08)",
+   "wrapper": "?",
+   "context": "\\subfigure[\\label{fig:black_08} Black]{"
+  },
+  {
+   "file": "lefloch_volatility_asymptotics.tex",
+   "line": 213,
+   "token": "@id(fig:bachelier_black_1_n)",
+   "wrapper": "?",
+   "context": "\\subfigure[\\label{fig:bachelier_black_1_n} Bachelier]{"
+  },
+  {
+   "file": "lefloch_volatility_asymptotics.tex",
+   "line": 215,
+   "token": "@id(fig:bachelier_black_1_b)",
+   "wrapper": "?",
+   "context": "\\subfigure[\\label{fig:bachelier_black_1_b} Black]{"
+  },
+  {
+   "file": "lefloch_volatility_asymptotics.tex",
+   "line": 221,
+   "token": "@id(fig:black_bachelier_05_n)",
+   "wrapper": "?",
+   "context": "\\subfigure[\\label{fig:black_bachelier_05_n} Bachelier]{"
+  },
+  {
+   "file": "lefloch_volatility_asymptotics.tex",
+   "line": 223,
+   "token": "@id(fig:black_bachelier_05_b)",
+   "wrapper": "?",
+   "context": "\\subfigure[\\label{fig:black_bachelier_05_b} Black]{"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.035505,
+ "bibliography": {
+  "state": "complete",
+  "entries": 21
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

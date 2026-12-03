@@ -1,0 +1,41 @@
+{
+ "coverage": 0.014898,
+ "bibliography": {
+  "state": "complete",
+  "entries": 21
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sigma18-062.xtex",
+    "offset": 26056,
+    "length": 15,
+    "line": 234,
+    "column": 64
+   },
+   "message": "`@ref(bonnetsec)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sigma18-062.xtex",
+    "offset": 42985,
+    "length": 14,
+    "line": 353,
+    "column": 17
+   },
+   "message": "`@cite(Blaom_F)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

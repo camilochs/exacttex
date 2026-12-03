@@ -1,0 +1,893 @@
+{
+ "paper": "2204.12409",
+ "main": "m.tex",
+ "files": [
+  {
+   "file": "m.tex",
+   "chars_before": 3638,
+   "chars_after": 3718,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 10
+  },
+  {
+   "file": "kl.tex",
+   "chars_before": 4970,
+   "chars_after": 4970,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "preamble.tex",
+   "chars_before": 7597,
+   "chars_after": 7597,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "declarations.tex",
+   "chars_before": 7521,
+   "chars_after": 7521,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "intro.tex",
+   "chars_before": 15417,
+   "chars_after": 15417,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "prelims.tex",
+   "chars_before": 13247,
+   "chars_after": 13208,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "two.tex",
+   "chars_before": 66974,
+   "chars_after": 66878,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "exclusive.tex",
+   "chars_before": 16171,
+   "chars_after": 16150,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "nested.tex",
+   "chars_before": 18310,
+   "chars_after": 18292,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "four-locks-no-init.tex",
+   "chars_before": 16095,
+   "chars_after": 16077,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "conclusion.tex",
+   "chars_before": 2713,
+   "chars_after": 2713,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 11,
+ "chars_before": 172653,
+ "chars_after": 172541,
+ "delta_pct": -0.06486999936288393,
+ "unrepaired": {
+  "chars_after": 172541,
+  "chars_before": 172653,
+  "converted_files": 11,
+  "check_exit": 0,
+  "coverage": 0.026464,
+  "bibliography": {
+   "state": "complete",
+   "entries": 66
+  },
+  "errors": 0,
+  "advisories": 30,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.06486999936288393
+ },
+ "stats": {
+  "cite_cmds_live": 44,
+  "cite_keys_live": 59,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 65,
+  "labels_outside_grammar": 1,
+  "refs_live": 166,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 32,
+  "float_envs": 0,
+  "cite_cmds_annotated": 44,
+  "cite_keys_annotated": 59,
+  "ids_annotated": 64,
+  "refs_annotated": 163,
+  "inputs_root": 10,
+  "inputs_imported": 10,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 11,
+  "defects_reverted": 0,
+  "leaks_reverted": 3,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "two.tex",
+   "line": 1344,
+   "token": "@ref(H1)",
+   "wrapper": "Comment",
+   "context": "\\Repeat \\Comment{from now on $H$ satisfies properties \\ref{H1}, \\ref{H2} and \\ref{H3}}"
+  },
+  {
+   "file": "two.tex",
+   "line": 1344,
+   "token": "@ref(H2)",
+   "wrapper": "?",
+   "context": "\\Repeat \\Comment{from now on $H$ satisfies properties \\ref{H1}, \\ref{H2} and \\ref{H3}}"
+  },
+  {
+   "file": "two.tex",
+   "line": 1344,
+   "token": "@ref(H3)",
+   "wrapper": "?",
+   "context": "\\Repeat \\Comment{from now on $H$ satisfies properties \\ref{H1}, \\ref{H2} and \\ref{H3}}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.026464,
+ "bibliography": {
+  "state": "complete",
+  "entries": 66
+ },
+ "diagnostics": [
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "H1",
+   "span": {
+    "file": "two.xtex",
+    "offset": 48537,
+    "length": 2,
+    "line": 1062,
+    "column": 15
+   },
+   "message": "identifier `H1` is declared by no `\\label`; `\\namedlabel{H1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`H1` is an argument of `\\namedlabel` here",
+     "span": {
+      "file": "two.xtex",
+      "offset": 48259,
+      "length": 4,
+      "line": 1053,
+      "column": 21
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "H2",
+   "span": {
+    "file": "two.xtex",
+    "offset": 49127,
+    "length": 2,
+    "line": 1072,
+    "column": 6
+   },
+   "message": "identifier `H2` is declared by no `\\label`; `\\namedlabel{H2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`H2` is an argument of `\\namedlabel` here",
+     "span": {
+      "file": "two.xtex",
+      "offset": 48311,
+      "length": 4,
+      "line": 1055,
+      "column": 21
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "H3",
+   "span": {
+    "file": "two.xtex",
+    "offset": 49177,
+    "length": 2,
+    "line": 1074,
+    "column": 24
+   },
+   "message": "identifier `H3` is declared by no `\\label`; `\\namedlabel{H3}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`H3` is an argument of `\\namedlabel` here",
+     "span": {
+      "file": "two.xtex",
+      "offset": 48424,
+      "length": 4,
+      "line": 1057,
+      "column": 21
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "H1",
+   "span": {
+    "file": "two.xtex",
+    "offset": 50164,
+    "length": 2,
+    "line": 1099,
+    "column": 33
+   },
+   "message": "identifier `H1` is declared by no `\\label`; `\\namedlabel{H1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`H1` is an argument of `\\namedlabel` here",
+     "span": {
+      "file": "two.xtex",
+      "offset": 48259,
+      "length": 4,
+      "line": 1053,
+      "column": 21
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "H1",
+   "span": {
+    "file": "two.xtex",
+    "offset": 50529,
+    "length": 2,
+    "line": 1106,
+    "column": 19
+   },
+   "message": "identifier `H1` is declared by no `\\label`; `\\namedlabel{H1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`H1` is an argument of `\\namedlabel` here",
+     "span": {
+      "file": "two.xtex",
+      "offset": 48259,
+      "length": 4,
+      "line": 1053,
+      "column": 21
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "H1",
+   "span": {
+    "file": "two.xtex",
+    "offset": 50750,
+    "length": 2,
+    "line": 1112,
+    "column": 46
+   },
+   "message": "identifier `H1` is declared by no `\\label`; `\\namedlabel{H1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`H1` is an argument of `\\namedlabel` here",
+     "span": {
+      "file": "two.xtex",
+      "offset": 48259,
+      "length": 4,
+      "line": 1053,
+      "column": 21
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "H2",
+   "span": {
+    "file": "two.xtex",
+    "offset": 50763,
+    "length": 2,
+    "line": 1112,
+    "column": 59
+   },
+   "message": "identifier `H2` is declared by no `\\label`; `\\namedlabel{H2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`H2` is an argument of `\\namedlabel` here",
+     "span": {
+      "file": "two.xtex",
+      "offset": 48311,
+      "length": 4,
+      "line": 1055,
+      "column": 21
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "H2",
+   "span": {
+    "file": "two.xtex",
+    "offset": 51043,
+    "length": 2,
+    "line": 1120,
+    "column": 54
+   },
+   "message": "identifier `H2` is declared by no `\\label`; `\\namedlabel{H2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`H2` is an argument of `\\namedlabel` here",
+     "span": {
+      "file": "two.xtex",
+      "offset": 48311,
+      "length": 4,
+      "line": 1055,
+      "column": 21
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "H2",
+   "span": {
+    "file": "two.xtex",
+    "offset": 51634,
+    "length": 2,
+    "line": 1132,
+    "column": 8
+   },
+   "message": "identifier `H2` is declared by no `\\label`; `\\namedlabel{H2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`H2` is an argument of `\\namedlabel` here",
+     "span": {
+      "file": "two.xtex",
+      "offset": 48311,
+      "length": 4,
+      "line": 1055,
+      "column": 21
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "H1",
+   "span": {
+    "file": "two.xtex",
+    "offset": 52396,
+    "length": 2,
+    "line": 1153,
+    "column": 44
+   },
+   "message": "identifier `H1` is declared by no `\\label`; `\\namedlabel{H1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`H1` is an argument of `\\namedlabel` here",
+     "span": {
+      "file": "two.xtex",
+      "offset": 48259,
+      "length": 4,
+      "line": 1053,
+      "column": 21
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "H2",
+   "span": {
+    "file": "two.xtex",
+    "offset": 52406,
+    "length": 2,
+    "line": 1153,
+    "column": 54
+   },
+   "message": "identifier `H2` is declared by no `\\label`; `\\namedlabel{H2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`H2` is an argument of `\\namedlabel` here",
+     "span": {
+      "file": "two.xtex",
+      "offset": 48311,
+      "length": 4,
+      "line": 1055,
+      "column": 21
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "H3",
+   "span": {
+    "file": "two.xtex",
+    "offset": 52419,
+    "length": 2,
+    "line": 1153,
+    "column": 67
+   },
+   "message": "identifier `H3` is declared by no `\\label`; `\\namedlabel{H3}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`H3` is an argument of `\\namedlabel` here",
+     "span": {
+      "file": "two.xtex",
+      "offset": 48424,
+      "length": 4,
+      "line": 1057,
+      "column": 21
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "H1",
+   "span": {
+    "file": "two.xtex",
+    "offset": 52745,
+    "length": 2,
+    "line": 1160,
+    "column": 43
+   },
+   "message": "identifier `H1` is declared by no `\\label`; `\\namedlabel{H1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`H1` is an argument of `\\namedlabel` here",
+     "span": {
+      "file": "two.xtex",
+      "offset": 48259,
+      "length": 4,
+      "line": 1053,
+      "column": 21
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "H3",
+   "span": {
+    "file": "two.xtex",
+    "offset": 52758,
+    "length": 2,
+    "line": 1160,
+    "column": 56
+   },
+   "message": "identifier `H3` is declared by no `\\label`; `\\namedlabel{H3}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`H3` is an argument of `\\namedlabel` here",
+     "span": {
+      "file": "two.xtex",
+      "offset": 48424,
+      "length": 4,
+      "line": 1057,
+      "column": 21
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "H2",
+   "span": {
+    "file": "two.xtex",
+    "offset": 52815,
+    "length": 2,
+    "line": 1161,
+    "column": 20
+   },
+   "message": "identifier `H2` is declared by no `\\label`; `\\namedlabel{H2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`H2` is an argument of `\\namedlabel` here",
+     "span": {
+      "file": "two.xtex",
+      "offset": 48311,
+      "length": 4,
+      "line": 1055,
+      "column": 21
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "H2",
+   "span": {
+    "file": "two.xtex",
+    "offset": 55736,
+    "length": 2,
+    "line": 1214,
+    "column": 115
+   },
+   "message": "identifier `H2` is declared by no `\\label`; `\\namedlabel{H2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`H2` is an argument of `\\namedlabel` here",
+     "span": {
+      "file": "two.xtex",
+      "offset": 48311,
+      "length": 4,
+      "line": 1055,
+      "column": 21
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "H1",
+   "span": {
+    "file": "two.xtex",
+    "offset": 56698,
+    "length": 2,
+    "line": 1242,
+    "column": 29
+   },
+   "message": "identifier `H1` is declared by no `\\label`; `\\namedlabel{H1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`H1` is an argument of `\\namedlabel` here",
+     "span": {
+      "file": "two.xtex",
+      "offset": 48259,
+      "length": 4,
+      "line": 1053,
+      "column": 21
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "H2",
+   "span": {
+    "file": "two.xtex",
+    "offset": 56708,
+    "length": 2,
+    "line": 1242,
+    "column": 39
+   },
+   "message": "identifier `H2` is declared by no `\\label`; `\\namedlabel{H2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`H2` is an argument of `\\namedlabel` here",
+     "span": {
+      "file": "two.xtex",
+      "offset": 48311,
+      "length": 4,
+      "line": 1055,
+      "column": 21
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "H3",
+   "span": {
+    "file": "two.xtex",
+    "offset": 56721,
+    "length": 2,
+    "line": 1242,
+    "column": 52
+   },
+   "message": "identifier `H3` is declared by no `\\label`; `\\namedlabel{H3}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`H3` is an argument of `\\namedlabel` here",
+     "span": {
+      "file": "two.xtex",
+      "offset": 48424,
+      "length": 4,
+      "line": 1057,
+      "column": 21
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "H1",
+   "span": {
+    "file": "two.xtex",
+    "offset": 56910,
+    "length": 2,
+    "line": 1245,
+    "column": 24
+   },
+   "message": "identifier `H1` is declared by no `\\label`; `\\namedlabel{H1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`H1` is an argument of `\\namedlabel` here",
+     "span": {
+      "file": "two.xtex",
+      "offset": 48259,
+      "length": 4,
+      "line": 1053,
+      "column": 21
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "H2",
+   "span": {
+    "file": "two.xtex",
+    "offset": 56920,
+    "length": 2,
+    "line": 1245,
+    "column": 34
+   },
+   "message": "identifier `H2` is declared by no `\\label`; `\\namedlabel{H2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`H2` is an argument of `\\namedlabel` here",
+     "span": {
+      "file": "two.xtex",
+      "offset": 48311,
+      "length": 4,
+      "line": 1055,
+      "column": 21
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "H3",
+   "span": {
+    "file": "two.xtex",
+    "offset": 56933,
+    "length": 2,
+    "line": 1245,
+    "column": 47
+   },
+   "message": "identifier `H3` is declared by no `\\label`; `\\namedlabel{H3}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`H3` is an argument of `\\namedlabel` here",
+     "span": {
+      "file": "two.xtex",
+      "offset": 48424,
+      "length": 4,
+      "line": 1057,
+      "column": 21
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "H1",
+   "span": {
+    "file": "two.xtex",
+    "offset": 57179,
+    "length": 2,
+    "line": 1251,
+    "column": 27
+   },
+   "message": "identifier `H1` is declared by no `\\label`; `\\namedlabel{H1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`H1` is an argument of `\\namedlabel` here",
+     "span": {
+      "file": "two.xtex",
+      "offset": 48259,
+      "length": 4,
+      "line": 1053,
+      "column": 21
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "H3",
+   "span": {
+    "file": "two.xtex",
+    "offset": 57192,
+    "length": 2,
+    "line": 1251,
+    "column": 40
+   },
+   "message": "identifier `H3` is declared by no `\\label`; `\\namedlabel{H3}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`H3` is an argument of `\\namedlabel` here",
+     "span": {
+      "file": "two.xtex",
+      "offset": 48424,
+      "length": 4,
+      "line": 1057,
+      "column": 21
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "H2",
+   "span": {
+    "file": "two.xtex",
+    "offset": 57270,
+    "length": 2,
+    "line": 1252,
+    "column": 65
+   },
+   "message": "identifier `H2` is declared by no `\\label`; `\\namedlabel{H2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`H2` is an argument of `\\namedlabel` here",
+     "span": {
+      "file": "two.xtex",
+      "offset": 48311,
+      "length": 4,
+      "line": 1055,
+      "column": 21
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "H2",
+   "span": {
+    "file": "two.xtex",
+    "offset": 59918,
+    "length": 2,
+    "line": 1300,
+    "column": 122
+   },
+   "message": "identifier `H2` is declared by no `\\label`; `\\namedlabel{H2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`H2` is an argument of `\\namedlabel` here",
+     "span": {
+      "file": "two.xtex",
+      "offset": 48311,
+      "length": 4,
+      "line": 1055,
+      "column": 21
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "H3",
+   "span": {
+    "file": "two.xtex",
+    "offset": 60235,
+    "length": 2,
+    "line": 1306,
+    "column": 77
+   },
+   "message": "identifier `H3` is declared by no `\\label`; `\\namedlabel{H3}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`H3` is an argument of `\\namedlabel` here",
+     "span": {
+      "file": "two.xtex",
+      "offset": 48424,
+      "length": 4,
+      "line": 1057,
+      "column": 21
+     }
+    }
+   ]
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,38 @@
+{
+ "paper": "2302.00788",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 25,
+   "citation_keys": 27,
+   "ids": 13,
+   "refs": 2,
+   "imports": 0,
+   "left": 9,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 9
+ },
+ "check_exit": 1,
+ "coverage": 0.024206,
+ "bibliography": {
+  "state": "complete",
+  "entries": 130
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "sec1:express",
+   "file": "main.xtex",
+   "line": 160,
+   "message": "identifier `sec1:express` is already declared"
+  }
+ ],
+ "advisories": {}
+}

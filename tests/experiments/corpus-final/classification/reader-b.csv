@@ -1,0 +1,150 @@
+item,verdict,reason
+1,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+2,not a defect,The label is defined by a live \label (inside a figure/table/caption argument) in a file the main document inputs.
+3,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+4,not a defect,Label is defined by a live \label in UnmeasConfound_renamed.tex or WebAppendix_renamed.tex (xr externaldocument + shipped .aux).
+5,not a defect,paper.tex has a live \label of this name (no conditionals or comments around it).
+6,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+7,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+8,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+9,not a defect,paper.tex has a live \label of this name (no conditionals or comments around it).
+10,not a defect,paper.tex has a live \label of this name (no conditionals or comments around it).
+11,not a defect,paper.tex has a live \label of this name (no conditionals or comments around it).
+12,defect,DKN_main_supp.tex lines 336 and 708 both define \label{sec:real} in one compiled file with no conditionals.
+13,not a defect,paper.tex has a live \label of this name (no conditionals or comments around it).
+14,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+15,not a defect,paper.tex has a live \label of this name (no conditionals or comments around it).
+16,defect,"main_for_rxiv.tex lines 248, 537, 645 each define \label{eq:18} in live equations."
+17,not a defect,Label is defined by a live \label in UnmeasConfound_renamed.tex or WebAppendix_renamed.tex (xr externaldocument + shipped .aux).
+18,not a defect,The label is defined by a live \label (inside a figure/table/caption argument) in a file the main document inputs.
+19,not a defect,Label is defined by a live \label in UnmeasConfound_renamed.tex or WebAppendix_renamed.tex (xr externaldocument + shipped .aux).
+20,not a defect,paper.tex has a live \label of this name (no conditionals or comments around it).
+21,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+22,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+23,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+24,not a defect,paper.tex has a live \label of this name (no conditionals or comments around it).
+25,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+26,not a defect,paper.tex has a live \label of this name (no conditionals or comments around it).
+27,not a defect,Label is defined by a live \label in UnmeasConfound_renamed.tex or WebAppendix_renamed.tex (xr externaldocument + shipped .aux).
+28,not a defect,paper.tex has a live \label of this name (no conditionals or comments around it).
+29,not a defect,paper.tex has a live \label of this name (no conditionals or comments around it).
+30,not a defect,The label is defined by a live \label (inside a figure/table/caption argument) in a file the main document inputs.
+31,not a defect,The label is defined by a live \label (inside a figure/table/caption argument) in a file the main document inputs.
+32,not a defect,manuscript_arxiv_v2.tex:1671 defines it inside the longtable caption; ref at 1749 is after \end{comment} (1743).
+33,defect,"paper_sj.tex:497 attaches eq:stacking to a \subsection, not an equation."
+34,not a defect,The label is defined by a live \label (inside a figure/table/caption argument) in a file the main document inputs.
+35,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+36,not a defect,paper.tex has a live \label of this name (no conditionals or comments around it).
+37,not a defect,The label is defined by a live \label (inside a figure/table/caption argument) in a file the main document inputs.
+38,defect,experiments.tex:164 writes 'Table \ref{table:classification}' but the label (line 115) sits in a subfigure panel of a figure.
+39,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+40,not a defect,The label is defined by a live \label (inside a figure/table/caption argument) in a file the main document inputs.
+41,not a defect,The label is defined by a live \label (inside a figure/table/caption argument) in a file the main document inputs.
+42,not a defect,The label is defined by a live \label (inside a figure/table/caption argument) in a file the main document inputs.
+43,not a defect,The label is defined by a live \label (inside a figure/table/caption argument) in a file the main document inputs.
+44,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+45,not a defect,The label is defined by a live \label (inside a figure/table/caption argument) in a file the main document inputs.
+46,defect,paper_sj.tex:466 writes 'Section \ref{eq:interactive}' but the label (line 291) is on an align equation.
+47,not a defect,paper.tex has a live \label of this name (no conditionals or comments around it).
+48,not a defect,paper.tex has a live \label of this name (no conditionals or comments around it).
+49,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+50,defect,src/methods.tex:8 writes 'Table \ref{fig:train_samples}' but the label (src/isic2019.tex:21) is on a figure.
+51,not a defect,The label is defined by a live \label (inside a figure/table/caption argument) in a file the main document inputs.
+52,not a defect,paper.tex has a live \label of this name (no conditionals or comments around it).
+53,defect,"TinPal_archive.tex defines this label twice in live subfigures (first figure block ~1030-1057, second ~1062-1092, no conditionals)."
+54,not a defect,Label is defined by a live \label in UnmeasConfound_renamed.tex or WebAppendix_renamed.tex (xr externaldocument + shipped .aux).
+55,not a defect,Label is defined by a live \label in UnmeasConfound_renamed.tex or WebAppendix_renamed.tex (xr externaldocument + shipped .aux).
+56,not a defect,The label is defined by a live \label (inside a figure/table/caption argument) in a file the main document inputs.
+57,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+58,not a defect,The label is defined by a live \label (inside a figure/table/caption argument) in a file the main document inputs.
+59,defect,"TinPal_archive.tex defines this label twice in live subfigures (first figure block ~1030-1057, second ~1062-1092, no conditionals)."
+60,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+61,not a defect,paper.tex has a live \label of this name (no conditionals or comments around it).
+62,not a defect,paper.tex has a live \label of this name (no conditionals or comments around it).
+63,not a defect,The label is defined by a live \label (inside a figure/table/caption argument) in a file the main document inputs.
+64,not a defect,The label is defined by a live \label (inside a figure/table/caption argument) in a file the main document inputs.
+65,not a defect,paper.tex has a live \label of this name (no conditionals or comments around it).
+66,defect,"TinPal_archive.tex defines this label twice in live subfigures (first figure block ~1030-1057, second ~1062-1092, no conditionals)."
+67,not a defect,The label is defined by a live \label (inside a figure/table/caption argument) in a file the main document inputs.
+68,not a defect,paper.tex has a live \label of this name (no conditionals or comments around it).
+69,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+70,not a defect,paper.tex has a live \label of this name (no conditionals or comments around it).
+71,defect,"elsarticle-template.tex:121 cites Regenauer_Lieb_2003, absent from the shipped .bbl (refs.bib not shipped; all other 37 cites are in the .bbl)."
+72,defect,main.tex lines 502 and 508 define \label{eqn-population-market-share} in two live equations.
+73,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+74,not a defect,The label is defined by a live \label (inside a figure/table/caption argument) in a file the main document inputs.
+75,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+76,not a defect,The label is defined by a live \label (inside a figure/table/caption argument) in a file the main document inputs.
+77,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+78,not a defect,Label is defined by a live \label in UnmeasConfound_renamed.tex or WebAppendix_renamed.tex (xr externaldocument + shipped .aux).
+79,defect,"main.tex lines 249 and 282 both define \label{def}, outside the \iffalse regions (195-206, 451-477)."
+80,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+81,not a defect,The label is defined by a live \label (inside a figure/table/caption argument) in a file the main document inputs.
+82,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+83,not a defect,paper.tex has a live \label of this name (no conditionals or comments around it).
+84,not a defect,The label is defined by a live \label (inside a figure/table/caption argument) in a file the main document inputs.
+85,not a defect,paper.tex has a live \label of this name (no conditionals or comments around it).
+86,not a defect,Label is defined by a live \label in UnmeasConfound_renamed.tex or WebAppendix_renamed.tex (xr externaldocument + shipped .aux).
+87,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+88,not a defect,Label is defined by a live \label in UnmeasConfound_renamed.tex or WebAppendix_renamed.tex (xr externaldocument + shipped .aux).
+89,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+90,not a defect,Label is defined by a live \label in UnmeasConfound_renamed.tex or WebAppendix_renamed.tex (xr externaldocument + shipped .aux).
+91,not a defect,paper.tex has a live \label of this name (no conditionals or comments around it).
+92,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+93,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+94,not a defect,paper.tex has a live \label of this name (no conditionals or comments around it).
+95,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+96,not a defect,The label is defined by a live \label (inside a figure/table/caption argument) in a file the main document inputs.
+97,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+98,not a defect,Label is defined by a live \label in UnmeasConfound_renamed.tex or WebAppendix_renamed.tex (xr externaldocument + shipped .aux).
+99,not a defect,RJwrapper.tex:22 inputs tang-li which exists as tang-li.tex; nothing references tang-li.xtex.
+100,not a defect,The label is defined by a live \label (inside a figure/table/caption argument) in a file the main document inputs.
+101,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+102,defect,"sample-sigconf.tex defines \label{tab:kolmogorov_u64} at lines 589, 861, 882 etc. in live tables."
+103,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+104,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+105,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+106,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+107,not a defect,The label is defined by a live \label (inside a figure/table/caption argument) in a file the main document inputs.
+108,not a defect,The label is defined by a live \label (inside a figure/table/caption argument) in a file the main document inputs.
+109,defect,"TinPal_archive.tex defines this label twice in live subfigures (first figure block ~1030-1057, second ~1062-1092, no conditionals)."
+110,defect,"root.tex defines \label{figurelabel} in five live figures (lines 94, 127, 192, 219, 230)."
+111,defect,montecarloMIL.tex lines 132 and 167 both define \label{fig:mnist_comparison} in live figures.
+112,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+113,not a defect,paper.tex has a live \label of this name (no conditionals or comments around it).
+114,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+115,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+116,not a defect,paper.tex has a live \label of this name (no conditionals or comments around it).
+117,not a defect,The label is defined by a live \label (inside a figure/table/caption argument) in a file the main document inputs.
+118,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+119,not a defect,paper.tex has a live \label of this name (no conditionals or comments around it).
+120,not a defect,paper.tex has a live \label of this name (no conditionals or comments around it).
+121,defect,"st-ssvs.tex lines 242, 423, 461, 527 each define \label{fig:subfigures} in live figure* environments."
+122,not a defect,paper.tex has a live \label of this name (no conditionals or comments around it).
+123,not a defect,The label is defined by a live \label (inside a figure/table/caption argument) in a file the main document inputs.
+124,not a defect,paper.tex has a live \label of this name (no conditionals or comments around it).
+125,not a defect,Label is defined by a live \label in UnmeasConfound_renamed.tex or WebAppendix_renamed.tex (xr externaldocument + shipped .aux).
+126,not a defect,paper.tex has a live \label of this name (no conditionals or comments around it).
+127,defect,"TinPal_archive.tex defines this label twice in live subfigures (first figure block ~1030-1057, second ~1062-1092, no conditionals)."
+128,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+129,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+130,not a defect,Label is defined by a live \label in UnmeasConfound_renamed.tex or WebAppendix_renamed.tex (xr externaldocument + shipped .aux).
+131,not a defect,new.tex:578 label is on a figure* and the refs say 'Fig.'.
+132,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+133,defect,dimer.tex line 66 and line 72 both define \label{pot1} (second after \end{eqnarray}).
+134,defect,revtex_template.tex:85 cites paszke2017pytorch; thebibliography has no such \bibitem.
+135,not a defect,The label is defined by a live \label (inside a figure/table/caption argument) in a file the main document inputs.
+136,not a defect,The label is defined by a live \label (inside a figure/table/caption argument) in a file the main document inputs.
+137,not a defect,Label is defined by a live \label in UnmeasConfound_renamed.tex or WebAppendix_renamed.tex (xr externaldocument + shipped .aux).
+138,not a defect,The label is defined by a live \label (inside a figure/table/caption argument) in a file the main document inputs.
+139,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+140,defect,main.tex:554 (and main_rev.tex:641) writes 'Table \ref{fig:avg-results-exp3}' but the label is on a figure.
+141,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+142,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+143,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+144,not a defect,paper.tex has a live \label of this name (no conditionals or comments around it).
+145,not a defect,JJH_24.tex defines this key with a live \bibitem in thebibliography (before \end{document}).
+146,not a defect,The label is defined by a live \label (inside a figure/table/caption argument) in a file the main document inputs.
+147,not a defect,The label is defined by a live \label (inside a figure/table/caption argument) in a file the main document inputs.
+148,defect,"paper_sj.tex:522 attaches eq:stacking_mc to a \subsection, not an equation."
+149,not a defect,The label is defined by a live \label (inside a figure/table/caption argument) in a file the main document inputs.

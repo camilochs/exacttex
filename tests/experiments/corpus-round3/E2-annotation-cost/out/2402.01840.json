@@ -1,0 +1,711 @@
+{
+ "paper": "2402.01840",
+ "main": "fics2024ruit.tex",
+ "files": [
+  {
+   "file": "fics2024ruit.tex",
+   "chars_before": 151342,
+   "chars_after": 151339,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 151342,
+ "chars_after": 151339,
+ "delta_pct": -0.0019822653328223495,
+ "unrepaired": {
+  "chars_after": 151270,
+  "chars_before": 151342,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.001322,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "the document declares no bibliography"
+  },
+  "errors": 0,
+  "advisories": 1,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.047574367987736385
+ },
+ "stats": {
+  "cite_cmds_live": 58,
+  "cite_keys_live": 93,
+  "cite_with_optarg_or_star": 7,
+  "cite_keys_outside_grammar": 1,
+  "other_cite_cmds": 0,
+  "labels_live": 24,
+  "labels_outside_grammar": 0,
+  "refs_live": 20,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 27,
+  "float_envs": 0,
+  "cite_cmds_annotated": 4,
+  "cite_keys_annotated": 11,
+  "ids_annotated": 1,
+  "refs_annotated": 0,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 89,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "fics2024ruit.tex",
+   "line": 334,
+   "token": "@cite(Ruitenburg84:jsl)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}[\\cite{Ruitenburg84:jsl}, Lemma 1.1] \\label{lem:cpc_ugpsp}"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 334,
+   "token": "@id(lem:cpc_ugpsp)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}[\\cite{Ruitenburg84:jsl}, Lemma 1.1] \\label{lem:cpc_ugpsp}"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 365,
+   "token": "@ref(lem:cpc_ugpsp)",
+   "wrapper": "?",
+   "context": "So, do standard non-classical propositional calculi, \\ipc\\ in particular, have at least \\emph{plps} (\\emph{parametrically locally periodic sequences})?\\footnote"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 367,
+   "token": "@cite(BlokP89:ams,FontJP03a:sl)",
+   "wrapper": "?",
+   "context": "One of many peculiarities of \\cpc\\ as seen from the general perspective of \\emph{abstract algebraic logic} \\cite{BlokP89:ams,FontJP03a:sl} is that it is \\emph{f"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 369,
+   "token": "@id(lem:llf)",
+   "wrapper": "?",
+   "context": "\\begin{lemma} \\label{lem:llf}"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 378,
+   "token": "@cite(Rieger49,Nishimura60:jsl)",
+   "wrapper": "?",
+   "context": "It is, however, well-known that \\ipc\\ is not locally finite: even in one propositional variable, there are infinitely many nonequivalent formulas. The exact des"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 381,
+   "token": "@cite(Ruitenburg84:jsl)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[\\cite{Ruitenburg84:jsl}, Theorem 1.9]"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 386,
+   "token": "@ref(sec:bounds_ens)",
+   "wrapper": "?",
+   "context": "is effective: the proof provides an algorithm to compute $b$ in question, as discussed in Sections \\ref{sec:bounds_ens} and \\ref{sec:bounds_lists} below. Moreov"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 386,
+   "token": "@ref(sec:bounds_lists)",
+   "wrapper": "?",
+   "context": "is effective: the proof provides an algorithm to compute $b$ in question, as discussed in Sections \\ref{sec:bounds_ens} and \\ref{sec:bounds_lists} below. Moreov"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 390,
+   "token": "@cite(Mardaev1993:al,Mardaev1994:al,Mardaev1997:bsl,Mardaev1998:al,Mardaev2007:jancl)",
+   "wrapper": "?",
+   "context": "}: If $A(p)$ is a monotone formula, then  $\\{A^n(p)\\}_{n \\in \\omega}$ stabilizes when reaching a cycle. In particular, substituting $\\bot$ for $p$ in $A^b(p)$ p"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 390,
+   "token": "@cite(Pitts92:jsl)",
+   "wrapper": "?",
+   "context": "}: If $A(p)$ is a monotone formula, then  $\\{A^n(p)\\}_{n \\in \\omega}$ stabilizes when reaching a cycle. In particular, substituting $\\bot$ for $p$ in $A^b(p)$ p"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 391,
+   "token": "@ref(th:square)",
+   "wrapper": "?",
+   "context": "this criterion is not generally met by substructural logics such as those covered by Theorem \\ref{th:square}. They generally fail to %be, in the relevance termi"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 392,
+   "token": "@cite(Pitts92:jsl)",
+   "wrapper": "?",
+   "context": "satisfy axioms ensuring EDPC \\cite[Theorem 3.55]{GalatosJKO07}. Same problems arise with non-transitive modalities, even in the classical unimodal setting.} plu"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 394,
+   "token": "@ref(cor:modclass)",
+   "wrapper": "?",
+   "context": "Finally, as suggested by a referee, a clarification might be in order. The reader might be aware of results on definability of fixpoints in modal logics (classi"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 394,
+   "token": "@ref(cor:intclas)",
+   "wrapper": "?",
+   "context": "Finally, as suggested by a referee, a clarification might be in order. The reader might be aware of results on definability of fixpoints in modal logics (classi"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 394,
+   "token": "@cite(Benthem06:sl)",
+   "wrapper": "?",
+   "context": "Finally, as suggested by a referee, a clarification might be in order. The reader might be aware of results on definability of fixpoints in modal logics (classi"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 394,
+   "token": "@cite(Visser05:lncs)",
+   "wrapper": "?",
+   "context": "Finally, as suggested by a referee, a clarification might be in order. The reader might be aware of results on definability of fixpoints in modal logics (classi"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 399,
+   "token": "@id(sec:related)",
+   "wrapper": "?",
+   "context": "\\subsection{Related work} \\label{sec:related}"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 401,
+   "token": "@cite(GhilardiS18,GhilardiS20)",
+   "wrapper": "?",
+   "context": "was produced, Ruitenburg's original and poorly understood syntactic proof\\footnote{It is worth mentioning here that Wim Ruitenburg himself (p.c.) claims that hi"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 401,
+   "token": "@cite(ghil:shea02)",
+   "wrapper": "?",
+   "context": "was produced, Ruitenburg's original and poorly understood syntactic proof\\footnote{It is worth mentioning here that Wim Ruitenburg himself (p.c.) claims that hi"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 411,
+   "token": "@ref(probl:pll)",
+   "wrapper": "?",
+   "context": "in the light of \\Cref{sec:context} herein requires qualification: outside of locally finite modal logics, there seems to be little hope and scope for periodicit"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 413,
+   "token": "@cite(FereeG23)",
+   "wrapper": "?",
+   "context": "Of all Coq formalizations of non-trivial results concerning various propositional calculi, the recent work of F{\\'{e}}r{\\'{e}}e and van Gool \\cite{FereeG23} is "
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 413,
+   "token": "@cite(ghil:shea02)",
+   "wrapper": "footnote",
+   "context": "Of all Coq formalizations of non-trivial results concerning various propositional calculi, the recent work of F{\\'{e}}r{\\'{e}}e and van Gool \\cite{FereeG23} is "
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 413,
+   "token": "@cite(ghil:shea95)",
+   "wrapper": "?",
+   "context": "Of all Coq formalizations of non-trivial results concerning various propositional calculi, the recent work of F{\\'{e}}r{\\'{e}}e and van Gool \\cite{FereeG23} is "
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 413,
+   "token": "@cite(viss:laye96)",
+   "wrapper": "?",
+   "context": "Of all Coq formalizations of non-trivial results concerning various propositional calculi, the recent work of F{\\'{e}}r{\\'{e}}e and van Gool \\cite{FereeG23} is "
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 413,
+   "token": "@cite(hude:boun89,dyck:cont92)",
+   "wrapper": "?",
+   "context": "Of all Coq formalizations of non-trivial results concerning various propositional calculi, the recent work of F{\\'{e}}r{\\'{e}}e and van Gool \\cite{FereeG23} is "
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 413,
+   "token": "@cite(FereeG23)",
+   "wrapper": "?",
+   "context": "Of all Coq formalizations of non-trivial results concerning various propositional calculi, the recent work of F{\\'{e}}r{\\'{e}}e and van Gool \\cite{FereeG23} is "
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 415,
+   "token": "@cite(ShillitoGGI23,ShillitoG22,GoreRS21)",
+   "wrapper": "?",
+   "context": "Finally, there is an entire recent body of work mechanizing in Coq \\lname{G4ip}-style calculi for several propositional logics (over classical and intuitionisti"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 415,
+   "token": "@cite(litakpr17)",
+   "wrapper": "?",
+   "context": "Finally, there is an entire recent body of work mechanizing in Coq \\lname{G4ip}-style calculi for several propositional logics (over classical and intuitionisti"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 423,
+   "token": "@id(sec:nonclassical)",
+   "wrapper": "?",
+   "context": "\\section{Periodic sequences in nonclassical logics} \\label{sec:nonclassical} \\label{sec:context}"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 423,
+   "token": "@id(sec:context)",
+   "wrapper": "?",
+   "context": "\\section{Periodic sequences in nonclassical logics} \\label{sec:nonclassical} \\label{sec:context}"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 440,
+   "token": "@cite(ChagrovZ97:ml)",
+   "wrapper": "?",
+   "context": "For modal logics over the boolean propositional base, the reader can refer to, e.g., Chagrov and Zakharyaschev \\cite{ChagrovZ97:ml} for notation, syntax and sem"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 440,
+   "token": "@ref(lem:llf)",
+   "wrapper": "?",
+   "context": "For modal logics over the boolean propositional base, the reader can refer to, e.g., Chagrov and Zakharyaschev \\cite{ChagrovZ97:ml} for notation, syntax and sem"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 443,
+   "token": "@id(th:transfail)",
+   "wrapper": "?",
+   "context": "\\begin{theorem} \\label{th:transfail}"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 454,
+   "token": "@id(cor:modclass)",
+   "wrapper": "?",
+   "context": "\\begin{corollary} \\label{cor:modclass}"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 458,
+   "token": "@ref(th:sfail)",
+   "wrapper": "?",
+   "context": "For subsystems of \\cln{GL.3}, this can be proved via a simpler alternative technique that remains useful when the propositional base is weakened to \\ipc; see Th"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 460,
+   "token": "@cite(Shapirovsky18:aiml)",
+   "wrapper": "?",
+   "context": "Moreover, even without transitivity it does not appear easy to find examples of logics with plps which are not locally finite. Shapirovsky \\cite{Shapirovsky18:a"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 460,
+   "token": "@ref(th:transfail)",
+   "wrapper": "?",
+   "context": "Moreover, even without transitivity it does not appear easy to find examples of logics with plps which are not locally finite. Shapirovsky \\cite{Shapirovsky18:a"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 465,
+   "token": "@cite(Simpson94:phd,WolterZ97:al,WolterZ98:lw,Litak14:trends)",
+   "wrapper": "?",
+   "context": "The reader is referred to the extensive literature \\cite{Simpson94:phd,WolterZ97:al,WolterZ98:lw,Litak14:trends} for basic information about intuitionistic moda"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 466,
+   "token": "@ref(th:transfail)",
+   "wrapper": "?",
+   "context": "Theorem \\ref{th:transfail} immediately extends to intuitionistic modal logics being counterparts of standard extensions of \\cln{K} (see Simpson's \\cite{Simpson9"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 466,
+   "token": "@cite(Simpson94:phd)",
+   "wrapper": "?",
+   "context": "Theorem \\ref{th:transfail} immediately extends to intuitionistic modal logics being counterparts of standard extensions of \\cln{K} (see Simpson's \\cite{Simpson9"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 468,
+   "token": "@id(cor:intclas)",
+   "wrapper": "?",
+   "context": "\\begin{corollary} \\label{cor:intclas}"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 472,
+   "token": "@id(cor:intclas)",
+   "wrapper": "?",
+   "context": "{\\begin{corollary}  \\label{cor:intclas}"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 473,
+   "token": "@cite(BellinPR01:m4m,Simpson94:phd,Wolter97:sl,WolterZ97:al,WolterZ98:lw,Litak14:trends)",
+   "wrapper": "footnote",
+   "context": "All extensions of \\iln{K} contained in either \\cln{S4Grz.3} \\bro including, for example, \\cln{K}, \\cln{K4},  \\cln{S4},  \\cln{T}, \\iln{K4},  \\iln{T}, \\iln{S4},  "
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 478,
+   "token": "@cite(Litak14:trends)",
+   "wrapper": "?",
+   "context": "Some intuitionistic modal logics of  computational interest have ``degenerate'' classical counterparts \\ifdef{\\longv}{(see \\cite{Litak14:trends} for a discussio"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 478,
+   "token": "@ref(cor:intclas)",
+   "wrapper": "?",
+   "context": "Some intuitionistic modal logics of  computational interest have ``degenerate'' classical counterparts \\ifdef{\\longv}{(see \\cite{Litak14:trends} for a discussio"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 478,
+   "token": "@cite(McBrideP08:jfp)",
+   "wrapper": "?",
+   "context": "Some intuitionistic modal logics of  computational interest have ``degenerate'' classical counterparts \\ifdef{\\longv}{(see \\cite{Litak14:trends} for a discussio"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 486,
+   "token": "@cite(ChagrovZ97:ml)",
+   "wrapper": "?",
+   "context": "denoted as \\lname{Ver} \\cite{ChagrovZ97:ml}.}{}  %and determined by a single irreflexive point."
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 492,
+   "token": "@id(th:sfail)",
+   "wrapper": "?",
+   "context": "\\begin{theorem} \\label{th:sfail}"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 493,
+   "token": "@cite(CloustonG15:fossacs)",
+   "wrapper": "textup",
+   "context": "No sublogic of  $\\iln{KM.3}$, also denoted as $\\lname{KM_{lin}}$ \\textup{\\cite{CloustonG15:fossacs}} has parametrically locally periodic sequences; this in part"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 503,
+   "token": "@ref(th:transfail)",
+   "wrapper": "?",
+   "context": "To contrast this with Theorem \\ref{th:transfail}, note that $\\iln{KM.3}$, the propositional fragment of the logic of the Mitchell-B\\'enabou logic of the \\emph{t"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 503,
+   "token": "@cite(BirkedalMSS12:lmcs,CloustonG15:fossacs,Litak14:trends)",
+   "wrapper": "?",
+   "context": "To contrast this with Theorem \\ref{th:transfail}, note that $\\iln{KM.3}$, the propositional fragment of the logic of the Mitchell-B\\'enabou logic of the \\emph{t"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 504,
+   "token": "@ref(th:transfail)",
+   "wrapper": "?",
+   "context": "Interestingly, neither the proof Theorem \\ref{th:transfail} nor the proof of Theorem \\ref{th:sfail} apply to the Propositional Lax Logic \\iln{PLL} \\cite{Fairtlo"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 504,
+   "token": "@ref(th:sfail)",
+   "wrapper": "?",
+   "context": "Interestingly, neither the proof Theorem \\ref{th:transfail} nor the proof of Theorem \\ref{th:sfail} apply to the Propositional Lax Logic \\iln{PLL} \\cite{Fairtlo"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 504,
+   "token": "@cite(FairtloughM97:ic)",
+   "wrapper": "?",
+   "context": "Interestingly, neither the proof Theorem \\ref{th:transfail} nor the proof of Theorem \\ref{th:sfail} apply to the Propositional Lax Logic \\iln{PLL} \\cite{Fairtlo"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 504,
+   "token": "@cite(BentonBP98:jfp)",
+   "wrapper": "?",
+   "context": "Interestingly, neither the proof Theorem \\ref{th:transfail} nor the proof of Theorem \\ref{th:sfail} apply to the Propositional Lax Logic \\iln{PLL} \\cite{Fairtlo"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 506,
+   "token": "@id(probl:pll)",
+   "wrapper": "?",
+   "context": "\\begin{probl} \\label{probl:pll}"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 517,
+   "token": "@cite(GalatosJKO07)",
+   "wrapper": "?",
+   "context": "Arguments analogous to those above establish that in the realm of substructural logics \\cite{GalatosJKO07}, plps as a rule coincides with local finiteness. Cons"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 517,
+   "token": "@cite(Reynolds02:lics)",
+   "wrapper": "?",
+   "context": "Arguments analogous to those above establish that in the realm of substructural logics \\cite{GalatosJKO07}, plps as a rule coincides with local finiteness. Cons"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 519,
+   "token": "@id(th:square)",
+   "wrapper": "?",
+   "context": "\\begin{theorem} \\label{th:square}"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 520,
+   "token": "@cite(BrotherstonK14:jacm,OHearnP99:jsl,PymOHY04:tcs,Reynolds02:lics)",
+   "wrapper": "textup",
+   "context": "The product logic \\lname{\\Pi},  the infinite valued \\L ukasiewicz logic \\luka{\\infty} or the logic of the \\emph{heap model} of \\lname{BBI} \\bro boolean logic of"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 520,
+   "token": "@cite(GalatosJKO07)",
+   "wrapper": "footnote",
+   "context": "The product logic \\lname{\\Pi},  the infinite valued \\L ukasiewicz logic \\luka{\\infty} or the logic of the \\emph{heap model} of \\lname{BBI} \\bro boolean logic of"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 530,
+   "token": "@cite(Dunn70)",
+   "wrapper": "?",
+   "context": "Thus, in order to find a natural substructural logic $L$ enjoying the plps without local finiteness, one should look at those where the sequence $\\{A_\\otimes^n("
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 530,
+   "token": "@cite(Raftery07,GilFJM20)",
+   "wrapper": "?",
+   "context": "Thus, in order to find a natural substructural logic $L$ enjoying the plps without local finiteness, one should look at those where the sequence $\\{A_\\otimes^n("
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 533,
+   "token": "@id(probl:relevance)",
+   "wrapper": "?",
+   "context": "\\begin{probl} \\label{probl:relevance}"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 546,
+   "token": "@id(sec:formalization)",
+   "wrapper": "?",
+   "context": "\\section{Coq Formalization: The Basics} \\label{sec:formalization}"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 564,
+   "token": "@id(sec:setup)",
+   "wrapper": "?",
+   "context": "\\subsection{Setup and basic lemmas} \\label{sec:setup}"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 638,
+   "token": "@cite(BlokP89:ams,FontJP03a:sl)",
+   "wrapper": "?",
+   "context": "Ruitenburg's paper uses a formulation of \\ipc\\ in terms of syntactic consequence (turnstile) relation between (finite) sets of formulas and formulas themselves."
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 639,
+   "token": "@cite(Ruitenburg84:jsl)",
+   "wrapper": "?",
+   "context": "The chosen formalization of \\ipc, however, is convenient for our purposes and stays as close to the development in the original article \\cite{Ruitenburg84:jsl} "
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 772,
+   "token": "@id(rem:extensions)",
+   "wrapper": "?",
+   "context": "\\begin{remark} \\label{rem:extensions}"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 819,
+   "token": "@ref(rem:pll)",
+   "wrapper": "?",
+   "context": "However, \\iln{PLL} singled out in \\Cref{probl:pll} and more broadly all extensions of \\iln{S}provides an important example of a logic enjoying simultaneously al"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 823,
+   "token": "@id(sec:turnstile)",
+   "wrapper": "?",
+   "context": "\\subsection{Decidability of the turnstile relation} \\label{sec:turnstile}"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 839,
+   "token": "@cite(Ruitenburg84:jsl)",
+   "wrapper": "?",
+   "context": "But a constructive proof of decidability of turnstile relation would require incorporating an actual decidability proof for \\ipc. As the present development is "
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 863,
+   "token": "@id(sec:aux)",
+   "wrapper": "?",
+   "context": "\\section{Proving Ruitenburg's auxiliary lemmas} \\label{sec:aux}"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 920,
+   "token": "@id(rem:pll)",
+   "wrapper": "?",
+   "context": "\\begin{remark} \\label{rem:pll}"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 921,
+   "token": "@ref(rem:extensions)",
+   "wrapper": "?",
+   "context": "It is worth noting that unlike the main theorem itself (\\coqdockw{Theorem} \\coqdef{Ruitenburg1984Main.rui 1 9 Ens}{rui\\_1\\_9\\_Ens}{\\coqdoclemma{rui\\_1\\_9\\_Ens}}"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 921,
+   "token": "@ref(probl:pll)",
+   "wrapper": "?",
+   "context": "It is worth noting that unlike the main theorem itself (\\coqdockw{Theorem} \\coqdef{Ruitenburg1984Main.rui 1 9 Ens}{rui\\_1\\_9\\_Ens}{\\coqdoclemma{rui\\_1\\_9\\_Ens}}"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 926,
+   "token": "@id(sec:bounds_ens)",
+   "wrapper": "?",
+   "context": "\\section{Bounds as Ensembles: proving  the main result} \\label{sec:bounds_ens}"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 947,
+   "token": "@cite(Ruitenburg84:jsl)",
+   "wrapper": "?",
+   "context": "There is a minor discrepancy between the definition of \\coqref{BoundsSubformulas.Bound}{\\coqdocdefinition{Bound}} used here and the one used in the original pap"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 973,
+   "token": "@cite(Rieger49)",
+   "wrapper": "footnote",
+   "context": "The first larger theorem proved in this file, before actual \\coqdockw{Theorem} \\coqdef{Ruitenburg1984KeyTheorem.rui 1 4}{rui\\_1\\_4}{\\coqdoclemma{rui\\_1\\_4}}, de"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 973,
+   "token": "@cite(Nishimura60:jsl)",
+   "wrapper": "?",
+   "context": "The first larger theorem proved in this file, before actual \\coqdockw{Theorem} \\coqdef{Ruitenburg1984KeyTheorem.rui 1 4}{rui\\_1\\_4}{\\coqdoclemma{rui\\_1\\_4}}, de"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 1124,
+   "token": "@id(sec:bounds_lists)",
+   "wrapper": "?",
+   "context": "\\section{Bounds as lists: computations and program extraction} \\label{sec:bounds_lists}"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 1191,
+   "token": "@cite(Ruitenburg84:jsl)",
+   "wrapper": "?",
+   "context": "However, this is obviously suboptimal. To begin with, the output of \\coqdef{BoundsLists.mb red}{mb\\_red}{\\coqdocdefinition{mb\\_red}} is almost guaranteed to con"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 1205,
+   "token": "@id(sec:conclusions)",
+   "wrapper": "?",
+   "context": "\\label{sec:conclusions}"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 1207,
+   "token": "@cite(FereeG23)",
+   "wrapper": "?",
+   "context": "As the formalization was developed in 2015--2016, and it was an exercise for the author in understanding Ruitenburg's paper and improving his own skills, it doe"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 1207,
+   "token": "@cite(ShillitoGGI23,ShillitoG22,GoreRS21)",
+   "wrapper": "?",
+   "context": "As the formalization was developed in 2015--2016, and it was an exercise for the author in understanding Ruitenburg's paper and improving his own skills, it doe"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 1214,
+   "token": "@ref(probl:pll)",
+   "wrapper": "?",
+   "context": "The routes for future development have been already suggested in the paper. I find the question whether there are other natural non-locally-finite logics with l"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 1214,
+   "token": "@ref(probl:relevance)",
+   "wrapper": "?",
+   "context": "The routes for future development have been already suggested in the paper. I find the question whether there are other natural non-locally-finite logics with l"
+  },
+  {
+   "file": "fics2024ruit.tex",
+   "line": 1218,
+   "token": "@id(sect:bib)",
+   "wrapper": "?",
+   "context": "\\label{sect:bib}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.001322,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "the document declares no bibliography"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "fics2024ruit.xtex",
+    "offset": 9755,
+    "length": 16,
+    "line": 314,
+    "column": 31
+   },
+   "message": "citation checking unavailable: the document declares no bibliography",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,313 @@
+{
+ "coverage": 0.0338,
+ "bibliography": {
+  "state": "complete",
+  "entries": 100
+ },
+ "diagnostics": [
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "journal/jair/li07",
+   "span": {
+    "file": "aaai20.xtex",
+    "offset": 37760,
+    "length": 17,
+    "line": 580,
+    "column": 14
+   },
+   "message": "citation key `journal/jair/li07` is in no `.bib` this document declares, and `aaai20.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "journal/jair/li07",
+   "span": {
+    "file": "aaai20.xtex",
+    "offset": 37894,
+    "length": 17,
+    "line": 582,
+    "column": 7
+   },
+   "message": "citation key `journal/jair/li07` is in no `.bib` this document declares, and `aaai20.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "aaai20.xtex",
+    "offset": 7226,
+    "length": 60,
+    "line": 144,
+    "column": 272
+   },
+   "message": "`@cite(DBLP:conf/ijcai/FenceZK18,DBLP:conf/acl/BranavanKLB12)` is inside an argument of `\\ignore`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "aaai20.xtex",
+    "offset": 8420,
+    "length": 32,
+    "line": 147,
+    "column": 103
+   },
+   "message": "`@cite(DBLP:conf/aaai/AghighiB17)` is inside an argument of `\\ignore`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "aaai20.xtex",
+    "offset": 12095,
+    "length": 34,
+    "line": 157,
+    "column": 314
+   },
+   "message": "`@cite(DBLP:conf/acl/BranavanKLB12)` is inside an argument of `\\ignore`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "aaai20.xtex",
+    "offset": 15482,
+    "length": 29,
+    "line": 196,
+    "column": 9
+   },
+   "message": "`@cite(DBLP:conf/aaai/AsaiF18)` is inside an argument of `\\ignore`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "aaai20.xtex",
+    "offset": 15998,
+    "length": 31,
+    "line": 196,
+    "column": 525
+   },
+   "message": "`@cite(DBLP:conf/aips/Helmert04)` is inside an argument of `\\ignore`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "aaai20.xtex",
+    "offset": 16204,
+    "length": 20,
+    "line": 197,
+    "column": 58
+   },
+   "message": "`@cite(NIPS2018_8090)` is inside an argument of `\\ignore`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "aaai20.xtex",
+    "offset": 16315,
+    "length": 39,
+    "line": 199,
+    "column": 1
+   },
+   "message": "`@cite(DBLP:journals/jair/KonidarisKL18)` is inside an argument of `\\ignore`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "aaai20.xtex",
+    "offset": 16607,
+    "length": 55,
+    "line": 199,
+    "column": 293
+   },
+   "message": "`@cite(DBLP:conf/icra/BarbuNS10,DBLP:conf/aaai/Kaiser12)` is inside an argument of `\\ignore`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "aaai20.xtex",
+    "offset": 22232,
+    "length": 13,
+    "line": 290,
+    "column": 2
+   },
+   "message": "`@id(tab:ipop)` is inside an argument of `\\ignore`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "aaai20.xtex",
+    "offset": 22395,
+    "length": 19,
+    "line": 297,
+    "column": 124
+   },
+   "message": "`@ref(example:input)` is inside an argument of `\\ignore`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "aaai20.xtex",
+    "offset": 22483,
+    "length": 19,
+    "line": 297,
+    "column": 212
+   },
+   "message": "`@ref(example:input)` is inside an argument of `\\ignore`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "aaai20.xtex",
+    "offset": 22549,
+    "length": 19,
+    "line": 297,
+    "column": 278
+   },
+   "message": "`@ref(example:input)` is inside an argument of `\\ignore`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "aaai20.xtex",
+    "offset": 22605,
+    "length": 19,
+    "line": 297,
+    "column": 334
+   },
+   "message": "`@ref(example:input)` is inside an argument of `\\ignore`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "aaai20.xtex",
+    "offset": 22640,
+    "length": 19,
+    "line": 297,
+    "column": 369
+   },
+   "message": "`@ref(example:input)` is inside an argument of `\\ignore`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "aaai20.xtex",
+    "offset": 22722,
+    "length": 19,
+    "line": 297,
+    "column": 451
+   },
+   "message": "`@ref(example:input)` is inside an argument of `\\ignore`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "aaai20.xtex",
+    "offset": 22901,
+    "length": 19,
+    "line": 297,
+    "column": 630
+   },
+   "message": "`@ref(example:input)` is inside an argument of `\\ignore`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "aaai20.xtex",
+    "offset": 23189,
+    "length": 18,
+    "line": 303,
+    "column": 1
+   },
+   "message": "`@id(example:input)` is inside an argument of `\\ignore`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

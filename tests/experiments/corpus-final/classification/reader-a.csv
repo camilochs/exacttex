@@ -1,0 +1,150 @@
+item,verdict,reason
+1,not a defect,\bibitem{levin+al_1990} is in the inline thebibliography at JJH_24.tex line 382; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+2,not a defect,\label{fig:overview_flow} is defined at introduction.tex line 5; compiling the paper writes it to the .aux and reports no undefined reference.
+3,not a defect,\bibitem{mead_1990} is in the inline thebibliography at JJH_24.tex line 394; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+4,not a defect,\label{fig:front6b} is defined at UnmeasConfound_renamed.tex line 392; compiling the paper writes it to the .aux and reports no undefined reference.
+5,not a defect,\label{our_auto_acc_compare} is defined at paper.tex line 945; compiling the paper writes it to the .aux and reports no undefined reference.
+6,not a defect,\bibitem{major+al_2004b} is in the inline thebibliography at JJH_24.tex line 406; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+7,not a defect,\bibitem{jumper+al_2021} is in the inline thebibliography at JJH_24.tex line 487; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+8,not a defect,\bibitem{watkin+al_1993} is in the inline thebibliography at JJH_24.tex line 385; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+9,not a defect,\label{our_alonso_smooth} is defined at paper.tex line 1020; compiling the paper writes it to the .aux and reports no undefined reference.
+10,not a defect,\label{range_viol_8} is defined at paper.tex line 1083; compiling the paper writes it to the .aux and reports no undefined reference.
+11,not a defect,\label{alonso_compare_1_traj} is defined at paper.tex line 990; compiling the paper writes it to the .aux and reports no undefined reference.
+12,defect,"\section{The ADNI analysis}\label{sec:real} appears at DKN_main_supp.tex lines 336 and 708, both compiled (pdflatex reports sec:real multiply defined)."
+13,not a defect,\label{sample_traj_ccp} is defined at paper.tex line 843; compiling the paper writes it to the .aux and reports no undefined reference.
+14,not a defect,\bibitem{denker+al_1987} is in the inline thebibliography at JJH_24.tex line 445; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+15,not a defect,\label{auto_comapre_1_traj} is defined at paper.tex line 922; compiling the paper writes it to the .aux and reports no undefined reference.
+16,defect,"\label{eq:18} is defined in three compiled equations, main_for_rxiv.tex lines 248, 537 and 645 (pdflatex reports multiply defined)."
+17,not a defect,"\label{sec:EIF_deriv} is defined at WebAppendix_renamed.tex line 527 and UnmeasConfound_renamed.tex loads it through xr \externaldocument{WebAppendix} (line 120) with the shipped WebAppendix.aux, which holds the label; compiling the paper writes it to the .aux and reports no undefined reference."
+18,not a defect,\label{fig:clusteringKa} is defined at Experimentos.tex line 314; the subfigure-package \subfigure body holds the label and a compile of the paper writes it to the .aux as a panel of Figure 5.
+19,not a defect,"\label{sec:asymp} is defined at WebAppendix_renamed.tex line 912 and UnmeasConfound_renamed.tex loads it through xr \externaldocument{WebAppendix} (line 120) with the shipped WebAppendix.aux, which holds the label; compiling the paper writes it to the .aux and reports no undefined reference."
+20,not a defect,\label{sample_traj_2} is defined at paper.tex line 800; compiling the paper writes it to the .aux and reports no undefined reference.
+21,not a defect,\bibitem{hinton_2002} is in the inline thebibliography at JJH_24.tex line 457; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+22,not a defect,\bibitem{tank+hopfield_1987} is in the inline thebibliography at JJH_24.tex line 367; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+23,not a defect,\bibitem{seelig+jayaraman_2015} is in the inline thebibliography at JJH_24.tex line 412; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+24,not a defect,\label{auto_compare_2_traj} is defined at paper.tex line 926; compiling the paper writes it to the .aux and reports no undefined reference.
+25,not a defect,\bibitem{hopfield_1999} is in the inline thebibliography at JJH_24.tex line 421; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+26,not a defect,\label{our_auto_comptime_compare} is defined at paper.tex line 949; compiling the paper writes it to the .aux and reports no undefined reference.
+27,not a defect,\label{fig:front2a} is defined at UnmeasConfound_renamed.tex line 557; compiling the paper writes it to the .aux and reports no undefined reference.
+28,not a defect,\label{hardware_snap_1a} is defined at paper.tex line 1115; compiling the paper writes it to the .aux and reports no undefined reference.
+29,not a defect,\label{alonso_cost_heatmap} is defined at paper.tex line 165; compiling the paper writes it to the .aux and reports no undefined reference.
+30,not a defect,\label{sfig:term:t1CR} is defined at filterbubble.tex line 514; compiling the paper writes it to the .aux and reports no undefined reference.
+31,not a defect,\label{eq::augmented} is defined at main.tex line 507; compiling the paper writes it to the .aux and reports no undefined reference.
+32,not a defect,\label{tab:metrics} is defined at manuscript_arxiv_v2.tex line 1671; compiling the paper writes it to the .aux and reports no undefined reference.
+33,defect,"eq:stacking is attached to \subsection{DDML and stacking} at paper_sj.tex line 497, a section, not an equation."
+34,not a defect,\label{subfig:sir} is defined at sd.tex line 642; compiling the paper writes it to the .aux and reports no undefined reference.
+35,not a defect,\bibitem{ramsauer+al_2020} is in the inline thebibliography at JJH_24.tex line 475; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+36,not a defect,\label{cost_map_1} is defined at paper.tex line 305; compiling the paper writes it to the .aux and reports no undefined reference.
+37,not a defect,\label{eqn.11} is defined at LYZ20.tex line 917; compiling the paper writes it to the .aux and reports no undefined reference.
+38,defect,"experiments.tex line 164 writes 'Table \ref{table:classification}' but the label (line 115) sits in a subfigure of the figure ending at line 119, so the PDF prints 'Table 3c' for a figure panel."
+39,not a defect,\bibitem{seung_1996} is in the inline thebibliography at JJH_24.tex line 400; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+40,not a defect,\label{tab:neuromodulator-roles} is defined at section/neuromodulation.tex line 85; compiling the paper writes it to the .aux and reports no undefined reference.
+41,not a defect,\label{DeeDuk1} is defined at IEEESHT.tex line 730; compiling the paper writes it to the .aux and reports no undefined reference.
+42,not a defect,\label{fig:liidapril10} is defined at 3-methodology.tex line 96; compiling the paper writes it to the .aux and reports no undefined reference.
+43,not a defect,\label{fig:clusteringKb} is defined at Experimentos.tex line 317; the subfigure-package \subfigure body holds the label and a compile of the paper writes it to the .aux as a panel of Figure 5.
+44,not a defect,\bibitem{major+al_2004a} is in the inline thebibliography at JJH_24.tex line 403; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+45,not a defect,\label{subfig:seiz} is defined at sd.tex line 644; compiling the paper writes it to the .aux and reports no undefined reference.
+46,defect,"paper_sj.tex line 466 writes 'Section \ref{eq:interactive}' but the label is on the align equation at line 291, so the PDF prints an equation number as a section."
+47,not a defect,\label{ours_visi_static} is defined at paper.tex line 937; compiling the paper writes it to the .aux and reports no undefined reference.
+48,not a defect,\label{conv_traj_3} is defined at paper.tex line 812; compiling the paper writes it to the .aux and reports no undefined reference.
+49,not a defect,\bibitem{rumelhardt+al_1986} is in the inline thebibliography at JJH_24.tex line 442; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+50,defect,src/methods.tex line 8 writes 'Table \ref{fig:train_samples}' but the label is in the figure environment at src/isic2019.tex lines 4-22.
+51,not a defect,\label{sfig:term:t1ASC} is defined at filterbubble.tex line 573; compiling the paper writes it to the .aux and reports no undefined reference.
+52,not a defect,\label{alonso_vis_dynamic} is defined at paper.tex line 1016; compiling the paper writes it to the .aux and reports no undefined reference.
+53,defect,"\label{fig:enhanced_end} is defined in two compiled subfigures, TinPal_archive.tex lines 1039 and 1074 (pdflatex reports multiply defined)."
+54,not a defect,"\label{sec:extrasim} is defined at WebAppendix_renamed.tex line 842 and UnmeasConfound_renamed.tex loads it through xr \externaldocument{WebAppendix} (line 120) with the shipped WebAppendix.aux, which holds the label; compiling the paper writes it to the .aux and reports no undefined reference."
+55,not a defect,"\label{eg:fulcher} is defined at WebAppendix_renamed.tex line 154 and UnmeasConfound_renamed.tex loads it through xr \externaldocument{WebAppendix} (line 120) with the shipped WebAppendix.aux, which holds the label; compiling the paper writes it to the .aux and reports no undefined reference."
+56,not a defect,\label{fig:EOG_CHANNELS} is defined at Bayesian_nonparametric_models_for_BCI_arXiv.tex line 632; compiling the paper writes it to the .aux and reports no undefined reference.
+57,not a defect,\bibitem{fu+anderson_1986} is in the inline thebibliography at JJH_24.tex line 373; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+58,not a defect,\label{fig:liidapril12} is defined at 3-methodology.tex line 103; compiling the paper writes it to the .aux and reports no undefined reference.
+59,defect,"\label{fig:syspal1_end} is defined in two compiled subfigures, TinPal_archive.tex lines 1045 and 1080 (pdflatex reports multiply defined)."
+60,not a defect,\bibitem{herz+hopfield_1995} is in the inline thebibliography at JJH_24.tex line 430; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+61,not a defect,\label{range_viol_1} is defined at paper.tex line 1055; compiling the paper writes it to the .aux and reports no undefined reference.
+62,not a defect,\label{autochaser_vis_static} is defined at paper.tex line 941; compiling the paper writes it to the .aux and reports no undefined reference.
+63,not a defect,\label{sfig:author:t1ASC} is defined at filterbubble.tex line 577; compiling the paper writes it to the .aux and reports no undefined reference.
+64,not a defect,\label{fig:compare-vpc-proposed-utility} is defined at main.tex line 180; compiling the paper writes it to the .aux and reports no undefined reference.
+65,not a defect,\label{sample_traj_1} is defined at paper.tex line 792; compiling the paper writes it to the .aux and reports no undefined reference.
+66,defect,"\label{fig:syspal3_end} is defined in two compiled subfigures, TinPal_archive.tex lines 1057 and 1092 (pdflatex reports multiply defined)."
+67,not a defect,\label{subfig:sihr} is defined at sd.tex line 643; compiling the paper writes it to the .aux and reports no undefined reference.
+68,not a defect,\label{comp_ccp} is defined at paper.tex line 851; compiling the paper writes it to the .aux and reports no undefined reference.
+69,not a defect,\bibitem{hinton_2024} is in the inline thebibliography at JJH_24.tex line 466; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+70,not a defect,\label{hardware_snap_3b} is defined at paper.tex line 1135; compiling the paper writes it to the .aux and reports no undefined reference.
+71,defect,\citet{Regenauer_Lieb_2003} at elsarticle-template.tex line 121 has no \bibitem in the shipped elsarticle-template.bbl and refs.bib is not shipped (pdflatex reports the citation undefined).
+72,defect,"\label{eqn-population-market-share} is on two compiled equations, main.tex lines 502 and 508 (pdflatex reports multiply defined)."
+73,not a defect,\bibitem{yoon+al_2013} is in the inline thebibliography at JJH_24.tex line 409; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+74,not a defect,\label{fig:clusteringKc} is defined at Experimentos.tex line 320; the subfigure-package \subfigure body holds the label and a compile of the paper writes it to the .aux as a panel of Figure 5.
+75,not a defect,\bibitem{hopfield_1995} is in the inline thebibliography at JJH_24.tex line 415; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+76,not a defect,\label{tab:general-reinforcement} is defined at section/neuromodulation.tex line 41; compiling the paper writes it to the .aux and reports no undefined reference.
+77,not a defect,\bibitem{hopfield+brody_2001} is in the inline thebibliography at JJH_24.tex line 424; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+78,not a defect,\label{fig:front1} is defined at UnmeasConfound_renamed.tex line 525; compiling the paper writes it to the .aux and reports no undefined reference.
+79,defect,"\begin{definition}\label{def} appears at main.tex lines 249 and 282, both outside the \iffalse blocks (195-206, 451-477); pdflatex reports def multiply defined."
+80,not a defect,\bibitem{smolensky_1986} is in the inline thebibliography at JJH_24.tex line 454; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+81,not a defect,\label{eq::cbf_two_states} is defined at main.tex line 1108; compiling the paper writes it to the .aux and reports no undefined reference.
+82,not a defect,\bibitem{hopfield+tank_1985} is in the inline thebibliography at JJH_24.tex line 361; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+83,not a defect,\label{ours_cost_heatmap} is defined at paper.tex line 775; compiling the paper writes it to the .aux and reports no undefined reference.
+84,not a defect,\label{fig:overview_ui} is defined at introduction.tex line 3; compiling the paper writes it to the .aux and reports no undefined reference.
+85,not a defect,\label{sample_traj_tracking} is defined at paper.tex line 876; compiling the paper writes it to the .aux and reports no undefined reference.
+86,not a defect,"\label{app:sepeff_generalid} is defined at WebAppendix_renamed.tex line 316 and UnmeasConfound_renamed.tex loads it through xr \externaldocument{WebAppendix} (line 120) with the shipped WebAppendix.aux, which holds the label; compiling the paper writes it to the .aux and reports no undefined reference."
+87,not a defect,\bibitem{lecun+al_1998} is in the inline thebibliography at JJH_24.tex line 451; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+88,not a defect,"\label{sec:appendix_nongen} is defined at WebAppendix_renamed.tex line 235 and UnmeasConfound_renamed.tex loads it through xr \externaldocument{WebAppendix} (line 120) with the shipped WebAppendix.aux, which holds the label; compiling the paper writes it to the .aux and reports no undefined reference."
+89,not a defect,\bibitem{bialek_2012} is in the inline thebibliography at JJH_24.tex line 490; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+90,not a defect,"\label{sec:appendix_estimators} is defined at WebAppendix_renamed.tex line 718 and UnmeasConfound_renamed.tex loads it through xr \externaldocument{WebAppendix} (line 120) with the shipped WebAppendix.aux, which holds the label; compiling the paper writes it to the .aux and reports no undefined reference."
+91,not a defect,\label{acc_ccp} is defined at paper.tex line 855; compiling the paper writes it to the .aux and reports no undefined reference.
+92,not a defect,\bibitem{krotov+hopfield_2021} is in the inline thebibliography at JJH_24.tex line 481; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+93,not a defect,\bibitem{seung+al_1992} is in the inline thebibliography at JJH_24.tex line 391; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+94,not a defect,\label{alonso_cost_surface} is defined at paper.tex line 161; compiling the paper writes it to the .aux and reports no undefined reference.
+95,not a defect,\bibitem{hopfield+tank_1986} is in the inline thebibliography at JJH_24.tex line 364; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+96,not a defect,\label{fig:liidapril9} is defined at 3-methodology.tex line 93; compiling the paper writes it to the .aux and reports no undefined reference.
+97,not a defect,\bibitem{monasson+al_1999} is in the inline thebibliography at JJH_24.tex line 376; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+98,not a defect,\label{fig:front2b} is defined at UnmeasConfound_renamed.tex line 589; compiling the paper writes it to the .aux and reports no undefined reference.
+99,not a defect,RJwrapper.tex line 22 does \input{tang-li} and tang-li.tex is present in the paper folder; no file named tang-li.xtex is requested anywhere.
+100,not a defect,\label{fig:EEG_CHANNELS} is defined at Bayesian_nonparametric_models_for_BCI_arXiv.tex line 631; compiling the paper writes it to the .aux and reports no undefined reference.
+101,not a defect,\bibitem{geman+geman_1984} is in the inline thebibliography at JJH_24.tex line 433; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+102,defect,"\label{tab:kolmogorov_u64} is on several compiled tables, sample-sigconf.tex lines 589, 861, 882, 903, 924 and more (pdflatex reports multiply defined)."
+103,not a defect,\bibitem{vaswani+al_2017} is in the inline thebibliography at JJH_24.tex line 469; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+104,not a defect,\bibitem{treves+al_1992} is in the inline thebibliography at JJH_24.tex line 397; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+105,not a defect,\bibitem{schneidman+al_2006} is in the inline thebibliography at JJH_24.tex line 439; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+106,not a defect,\bibitem{haussler+al_1996} is in the inline thebibliography at JJH_24.tex line 388; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+107,not a defect,\label{fig:compare-vpc-proposed-privacy} is defined at main.tex line 178; compiling the paper writes it to the .aux and reports no undefined reference.
+108,not a defect,\label{fig:ldapril10} is defined at 3-methodology.tex line 50; compiling the paper writes it to the .aux and reports no undefined reference.
+109,defect,"\label{fig:existing_end} is defined in two compiled subfigures, TinPal_archive.tex lines 1033 and 1068 (pdflatex reports multiply defined)."
+110,defect,"\label{figurelabel} is on five compiled figures, root.tex lines 94, 127, 192, 219 and 230 (pdflatex reports multiply defined)."
+111,defect,"\label{fig:mnist_comparison} is on two compiled figures, montecarloMIL.tex lines 132 and 167 (pdflatex reports multiply defined)."
+112,not a defect,\bibitem{kozachkov+al_2023} is in the inline thebibliography at JJH_24.tex line 478; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+113,not a defect,\label{cost_map_2} is defined at paper.tex line 309; compiling the paper writes it to the .aux and reports no undefined reference.
+114,not a defect,\bibitem{lecun+al_1989} is in the inline thebibliography at JJH_24.tex line 448; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+115,not a defect,\bibitem{gardner_1988} is in the inline thebibliography at JJH_24.tex line 379; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+116,not a defect,\label{our_alonso_comptime} is defined at paper.tex line 1024; compiling the paper writes it to the .aux and reports no undefined reference.
+117,not a defect,\label{eq::dynamics_general} is defined at main.tex line 275; compiling the paper writes it to the .aux and reports no undefined reference.
+118,not a defect,\bibitem{hopfield+herz_1995} is in the inline thebibliography at JJH_24.tex line 427; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+119,not a defect,\label{ours_vis_dynamic} is defined at paper.tex line 1012; compiling the paper writes it to the .aux and reports no undefined reference.
+120,not a defect,\label{ours_cost_surface} is defined at paper.tex line 771; compiling the paper writes it to the .aux and reports no undefined reference.
+121,defect,"\label{fig:subfigures} is on four compiled figures, st-ssvs.tex lines 242, 423, 461 and 527 (pdflatex reports multiply defined)."
+122,not a defect,\label{sample_traj_3} is defined at paper.tex line 808; compiling the paper writes it to the .aux and reports no undefined reference.
+123,not a defect,\label{fig:ldapril11} is defined at 3-methodology.tex line 54; compiling the paper writes it to the .aux and reports no undefined reference.
+124,not a defect,\label{alonso_compare_2_traj} is defined at paper.tex line 994; compiling the paper writes it to the .aux and reports no undefined reference.
+125,not a defect,\label{fig:front6a} is defined at UnmeasConfound_renamed.tex line 359; compiling the paper writes it to the .aux and reports no undefined reference.
+126,not a defect,\label{conv_ccp} is defined at paper.tex line 847; compiling the paper writes it to the .aux and reports no undefined reference.
+127,defect,"\label{fig:syspal2_end} is defined in two compiled subfigures, TinPal_archive.tex lines 1051 and 1086 (pdflatex reports multiply defined)."
+128,not a defect,\bibitem{kirkpatrick+al_1983} is in the inline thebibliography at JJH_24.tex line 370; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+129,not a defect,\bibitem{meshulam+bialek_2024} is in the inline thebibliography at JJH_24.tex line 436; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+130,not a defect,"\label{sec:appendix_robust} is defined at WebAppendix_renamed.tex line 592 and UnmeasConfound_renamed.tex loads it through xr \externaldocument{WebAppendix} (line 120) with the shipped WebAppendix.aux, which holds the label; compiling the paper writes it to the .aux and reports no undefined reference."
+131,defect,"new.tex line 562 writes 'Table \ref{fig:CoMem_HumanPancreas}c' but the label (line 578) is on a figure* environment, so the PDF prints 'Table 7c' for a figure panel."
+132,not a defect,\bibitem{hinton+al_2006} is in the inline thebibliography at JJH_24.tex line 460; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+133,defect,"\label{pot1} is set inside the eqnarray at dimer.tex line 66 and again after \end{eqnarray} at line 72, both compiled (pdflatex reports multiply defined)."
+134,defect,"\cite{paszke2017pytorch} at revtex_template.tex line 85 has no \bibitem in the inline thebibliography (lines 863-1473), and no other bibliography is loaded."
+135,not a defect,\label{fig:ldapril12} is defined at 3-methodology.tex line 57; compiling the paper writes it to the .aux and reports no undefined reference.
+136,not a defect,\label{fig:liidapril11} is defined at 3-methodology.tex line 100; compiling the paper writes it to the .aux and reports no undefined reference.
+137,not a defect,"\label{sec:appendix_discrete} is defined at WebAppendix_renamed.tex line 778 and UnmeasConfound_renamed.tex loads it through xr \externaldocument{WebAppendix} (line 120) with the shipped WebAppendix.aux, which holds the label; compiling the paper writes it to the .aux and reports no undefined reference."
+138,not a defect,\label{fig:clusteringKd} is defined at Experimentos.tex line 323; the subfigure-package \subfigure body holds the label and a compile of the paper writes it to the .aux as a panel of Figure 5.
+139,not a defect,\bibitem{hopfield_1991} is in the inline thebibliography at JJH_24.tex line 418; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+140,defect,main.tex line 554 (and main_rev.tex line 641) writes 'Table \ref{fig:avg-results-exp3}' but the label is in the figure environment at main.tex line 577 (main_rev.tex 664); the table is tab:avg-results-exp3.
+141,not a defect,\bibitem{hopfield_2014} is in the inline thebibliography at JJH_24.tex line 493; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+142,not a defect,\bibitem{hinton_youtube} is in the inline thebibliography at JJH_24.tex line 484; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+143,not a defect,\bibitem{krotov+hopfield_2016} is in the inline thebibliography at JJH_24.tex line 472; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+144,not a defect,\label{convergence_tracking} is defined at paper.tex line 880; compiling the paper writes it to the .aux and reports no undefined reference.
+145,not a defect,\bibitem{lecun+al_2015} is in the inline thebibliography at JJH_24.tex line 463; a compile of the paper reports no undefined citations (the %20 in the \href URL at line 359 is handled by hyperref).
+146,not a defect,\label{fig:ldapril9} is defined at 3-methodology.tex line 47; compiling the paper writes it to the .aux and reports no undefined reference.
+147,not a defect,\label{sfig:term:avgCR} is defined at filterbubble.tex line 510; compiling the paper writes it to the .aux and reports no undefined reference.
+148,defect,"eq:stacking_mc is attached to \subsection{Monte Carlo simulation} at paper_sj.tex line 522, a section, not an equation."
+149,not a defect,\label{cbnd} is defined at LYZ20.tex line 938; compiling the paper writes it to the .aux and reports no undefined reference.

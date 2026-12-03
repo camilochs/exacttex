@@ -1,0 +1,41 @@
+{
+ "coverage": 0.027568,
+ "bibliography": {
+  "state": "complete",
+  "entries": 84
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:fsmooth_core_syntax",
+   "span": {
+    "file": "overview.xtex",
+    "offset": 3439,
+    "length": 23,
+    "line": 50,
+    "column": 13
+   },
+   "message": "identifier `fig:fsmooth_core_syntax` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "overview.xtex",
+    "offset": 3383,
+    "length": 28,
+    "line": 47,
+    "column": 1
+   },
+   "message": "`@id(fig:fsmooth_core_syntax)` is inside an argument of `\\parbox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

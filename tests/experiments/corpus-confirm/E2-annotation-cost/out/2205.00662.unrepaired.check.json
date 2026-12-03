@@ -1,0 +1,260 @@
+{
+ "coverage": 0.034053,
+ "bibliography": {
+  "state": "complete",
+  "entries": 452
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:compaalgonaive",
+   "span": {
+    "file": "ML_BR_optimal.xtex",
+    "offset": 35899,
+    "length": 18,
+    "line": 382,
+    "column": 301
+   },
+   "message": "identifier `fig:compaalgonaive` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:compaalgonaivepractical",
+   "span": {
+    "file": "ML_BR_optimal.xtex",
+    "offset": 36303,
+    "length": 27,
+    "line": 382,
+    "column": 705
+   },
+   "message": "identifier `fig:compaalgonaivepractical` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:iqdasamplingresults",
+   "span": {
+    "file": "ML_BR_optimal.xtex",
+    "offset": 103955,
+    "length": 23,
+    "line": 1061,
+    "column": 50
+   },
+   "message": "identifier `fig:iqdasamplingresults` is not declared \u2014 did you mean `fig:igdasamplingresults`?",
+   "related": [
+    {
+     "message": "`fig:igdasamplingresults` is declared here",
+     "span": {
+      "file": "images/images_resampling_igda.xtex",
+      "offset": 3392,
+      "length": 23,
+      "line": 71,
+      "column": 6
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "ML_BR_optimal.xtex",
+    "offset": 36777,
+    "length": 23,
+    "line": 387,
+    "column": 8
+   },
+   "message": "`@id(fig:compaalgonaive)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "ML_BR_optimal.xtex",
+    "offset": 38738,
+    "length": 32,
+    "line": 446,
+    "column": 3
+   },
+   "message": "`@id(fig:compaalgonaivepractical)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "import",
+   "span": {
+    "file": "ML_BR_optimal.xtex",
+    "offset": 82718,
+    "length": 44,
+    "line": 877,
+    "column": 4
+   },
+   "message": "`@import(\"images/reject/legends_reject.xtex\")` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "appendix_proofs.xtex",
+    "offset": 6037,
+    "length": 18,
+    "line": 93,
+    "column": 34
+   },
+   "message": "`@ref(prop:expcond)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "appendix_proofs.xtex",
+    "offset": 9724,
+    "length": 22,
+    "line": 152,
+    "column": 40
+   },
+   "message": "`@ref(prop:newdecision)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "appendix_proofs.xtex",
+    "offset": 10423,
+    "length": 27,
+    "line": 163,
+    "column": 40
+   },
+   "message": "`@ref(prop:Ham_partial_loss)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "appendix_proofs.xtex",
+    "offset": 12089,
+    "length": 24,
+    "line": 190,
+    "column": 40
+   },
+   "message": "`@ref(prop:algcomplexity)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "appendix_proofs.xtex",
+    "offset": 13693,
+    "length": 24,
+    "line": 213,
+    "column": 34
+   },
+   "message": "`@ref(lem:partialbincond)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "appendix_proofs.xtex",
+    "offset": 15692,
+    "length": 27,
+    "line": 227,
+    "column": 40
+   },
+   "message": "`@ref(prop:HammingPartialBR)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "appendix_proofs.xtex",
+    "offset": 17511,
+    "length": 23,
+    "line": 244,
+    "column": 40
+   },
+   "message": "`@ref(prop:EadmEqualMax)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "appendix_proofs.xtex",
+    "offset": 19608,
+    "length": 22,
+    "line": 255,
+    "column": 40
+   },
+   "message": "`@ref(prop:gammaminmax)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "images/images_resampling_igda.xtex",
+    "offset": 2390,
+    "length": 28,
+    "line": 56,
+    "column": 16
+   },
+   "message": "`@id(fig:iqdasamplingresults)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

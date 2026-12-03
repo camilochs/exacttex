@@ -1,0 +1,105 @@
+{
+ "coverage": 0.020082,
+ "bibliography": {
+  "state": "complete",
+  "entries": 339
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Clear.xtex",
+    "offset": 88601,
+    "length": 28,
+    "line": 1309,
+    "column": 351
+   },
+   "message": "`@cite(letten2019mechanistic)` is inside an argument of `\\par`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Clear.xtex",
+    "offset": 89022,
+    "length": 23,
+    "line": 1309,
+    "column": 772
+   },
+   "message": "`@cite(levine2017beyond)` is inside an argument of `\\par`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Clear.xtex",
+    "offset": 89183,
+    "length": 23,
+    "line": 1309,
+    "column": 933
+   },
+   "message": "`@cite(grilli2017higher)` is inside an argument of `\\par`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Clear.xtex",
+    "offset": 89326,
+    "length": 28,
+    "line": 1309,
+    "column": 1076
+   },
+   "message": "`@cite(letten2019mechanistic)` is inside an argument of `\\par`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Clear.xtex",
+    "offset": 89592,
+    "length": 23,
+    "line": 1311,
+    "column": 173
+   },
+   "message": "`@cite(grilli2017higher)` is inside an argument of `\\par`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Clear.xtex",
+    "offset": 89864,
+    "length": 99,
+    "line": 1311,
+    "column": 445
+   },
+   "message": "`@cite(buss1979competitive,sinervo1996rock,paquin1983relative,kerr2002local,allesina2011competitive)` is inside an argument of `\\par`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

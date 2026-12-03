@@ -1,0 +1,143 @@
+{
+ "paper": "2401.00379",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 9,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "pkgs.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "todo.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "src/abs.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "src/intro.tex",
+   "converted": true,
+   "citations": 13,
+   "citation_keys": 18,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "src/bg.tex",
+   "converted": true,
+   "citations": 29,
+   "citation_keys": 56,
+   "ids": 3,
+   "refs": 0,
+   "imports": 0,
+   "left": 5,
+   "reason": ""
+  },
+  {
+   "file": "src/moti.tex",
+   "converted": true,
+   "citations": 6,
+   "citation_keys": 11,
+   "ids": 3,
+   "refs": 0,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "src/design.tex",
+   "converted": true,
+   "citations": 14,
+   "citation_keys": 28,
+   "ids": 5,
+   "refs": 20,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "src/eval.tex",
+   "converted": true,
+   "citations": 7,
+   "citation_keys": 7,
+   "ids": 2,
+   "refs": 0,
+   "imports": 0,
+   "left": 4,
+   "reason": ""
+  },
+  {
+   "file": "src/conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "\\input is converted in the root file only": 10,
+  "a key is outside the grammar's bibkey, or the list carries spaces": 4
+ },
+ "check_exit": 0,
+ "coverage": 0.062188,
+ "bibliography": {
+  "state": "complete",
+  "entries": 204
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "pkgs.tex": "identical",
+  "todo.tex": "identical",
+  "src/abs.tex": "identical",
+  "src/intro.tex": "identical",
+  "src/bg.tex": "identical",
+  "src/moti.tex": "identical",
+  "src/design.tex": "identical",
+  "src/eval.tex": "identical",
+  "src/conclusion.tex": "identical"
+ }
+}

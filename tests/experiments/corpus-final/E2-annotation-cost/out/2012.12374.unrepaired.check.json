@@ -1,0 +1,313 @@
+{
+ "coverage": 0.038697,
+ "bibliography": {
+  "state": "complete",
+  "entries": 62
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "cbnd",
+   "span": {
+    "file": "LYZ20.xtex",
+    "offset": 50565,
+    "length": 4,
+    "line": 955,
+    "column": 65
+   },
+   "message": "identifier `cbnd` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "eqn.11",
+   "span": {
+    "file": "LYZ20.xtex",
+    "offset": 50602,
+    "length": 6,
+    "line": 955,
+    "column": 102
+   },
+   "message": "identifier `eqn.11` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "LYZ20.xtex",
+    "offset": 48789,
+    "length": 12,
+    "line": 916,
+    "column": 115
+   },
+   "message": "`@ref(wl2err)` is inside an argument of `\\tb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "LYZ20.xtex",
+    "offset": 48815,
+    "length": 11,
+    "line": 917,
+    "column": 4
+   },
+   "message": "`@id(eqn.11)` is inside an argument of `\\tb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "LYZ20.xtex",
+    "offset": 49126,
+    "length": 12,
+    "line": 924,
+    "column": 134
+   },
+   "message": "`@ref(wl2err)` is inside an argument of `\\tb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "LYZ20.xtex",
+    "offset": 49148,
+    "length": 10,
+    "line": 925,
+    "column": 4
+   },
+   "message": "`@id(xibdd)` is inside an argument of `\\tb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "LYZ20.xtex",
+    "offset": 49235,
+    "length": 12,
+    "line": 929,
+    "column": 4
+   },
+   "message": "`@id(xinvbdd)` is inside an argument of `\\tb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "LYZ20.xtex",
+    "offset": 49365,
+    "length": 10,
+    "line": 932,
+    "column": 89
+   },
+   "message": "`@ref(femw)` is inside an argument of `\\tb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "LYZ20.xtex",
+    "offset": 49432,
+    "length": 10,
+    "line": 933,
+    "column": 4
+   },
+   "message": "`@id(wnbdd)` is inside an argument of `\\tb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "LYZ20.xtex",
+    "offset": 49623,
+    "length": 12,
+    "line": 937,
+    "column": 33
+   },
+   "message": "`@ref(errbdd)` is inside an argument of `\\tb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "LYZ20.xtex",
+    "offset": 49642,
+    "length": 12,
+    "line": 937,
+    "column": 52
+   },
+   "message": "`@ref(scoefh)` is inside an argument of `\\tb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "LYZ20.xtex",
+    "offset": 49658,
+    "length": 13,
+    "line": 937,
+    "column": 68
+   },
+   "message": "`@ref(xinvbdd)` is inside an argument of `\\tb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "LYZ20.xtex",
+    "offset": 49678,
+    "length": 11,
+    "line": 937,
+    "column": 88
+   },
+   "message": "`@ref(wnbdd)` is inside an argument of `\\tb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "LYZ20.xtex",
+    "offset": 49703,
+    "length": 9,
+    "line": 938,
+    "column": 4
+   },
+   "message": "`@id(cbnd)` is inside an argument of `\\tb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "LYZ20.xtex",
+    "offset": 50178,
+    "length": 11,
+    "line": 948,
+    "column": 22
+   },
+   "message": "`@ref(xibdd)` is inside an argument of `\\tb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "LYZ20.xtex",
+    "offset": 50193,
+    "length": 11,
+    "line": 948,
+    "column": 37
+   },
+   "message": "`@ref(wnbdd)` is inside an argument of `\\tb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "LYZ20.xtex",
+    "offset": 50211,
+    "length": 12,
+    "line": 948,
+    "column": 55
+   },
+   "message": "`@ref(eqn.11)` is inside an argument of `\\tb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "LYZ20.xtex",
+    "offset": 62633,
+    "length": 12,
+    "line": 1125,
+    "column": 112
+   },
+   "message": "`@ref(wh1err)` is inside an argument of `\\tb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "LYZ20.xtex",
+    "offset": 62652,
+    "length": 12,
+    "line": 1125,
+    "column": 131
+   },
+   "message": "`@ref(wl2err)` is inside an argument of `\\tb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

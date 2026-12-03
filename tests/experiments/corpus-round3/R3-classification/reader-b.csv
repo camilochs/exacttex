@@ -1,0 +1,98 @@
+item,verdict,reason
+1,not a defect,"BibTeX keys are case-insensitive; references.bib:29 defines the key differing only in Multirobot case, loaded at root.tex:320"
+2,defect,manuscript_single.tex:333 and :394 both define \label{optimal_CF_n} in compiled text
+3,defect,is2jss20181031.tex:1393 and :1394 both define sec:conclusion
+4,not a defect,label sits inside \subfloat caption at mdpg_ice.tex:1617
+5,not a defect,label sits inside \subfloat caption at mdpg_ice.tex:1828
+6,not a defect,\label{speedup} defined in table at rec_speedup_2024.tex:1537
+7,not a defect,\label{benchrev} defined in table at rec_speedup_2024.tex:2062
+8,not a defect,lowerbound.tex:89 defines theorem:r-matrix in the compiled main.tex (the only other mention is the commented-out coverletter)
+9,defect,is2jss20181031.tex:1337 and :1346 both define fig:malaria
+10,defect,main.tex:68 puts fig:pipeline on a figure but :74 writes Section~\ref{fig:pipeline}
+11,not a defect,main.tex:251 defines alg:fedpca_training after the algorithm caption
+12,not a defect,label sits inside \subfloat caption at mdpg_ice.tex:481
+13,not a defect,fastfloat.tex:352 defines line:failure inside \IIf in the algorithm
+14,not a defect,\label{speedupexamples} defined in table at rec_speedup_2024.tex:2514
+15,not a defect,Carbon_revised.tex:832 defines C3abn in \tablecaption
+16,defect,LiWei21.tex:342 and :746 both define eq:kerI
+17,defect,03app.tex:9 and :13 both define eq:expected_loss; 03app is \input in main.tex:209
+18,not a defect,manuscript_single.tex:532 defines fig4b inside a \subfigure
+19,defect,main.tex:222 puts tab:pairwise inside a figure environment
+20,not a defect,Kavak_HF...tex:150 puts table:3gauss on a table and :164 writes Table~\ref{...}
+21,not a defect,manuscript_single.tex:568 defines fig_EE_alpha inside a \subfigure (the :554 copy is commented)
+22,not a defect,results.tex:49 defines fig:column_traj2 in a \subfloat (:87 copy is commented)
+23,defect,main.tex:189 puts tab:transform-cd inside a figure environment
+24,not a defect,MPF_SparseGeneralizedInversev5.tex:543 defines table2 in a table caption
+25,not a defect,Carbon_revised.tex:696 defines tabhot in \tablecaption
+26,not a defect,approach.tex:98 defines eq:p_coll in an \addConstraint argument of the optimization environment
+27,defect,LiWei21.tex:276 and :296 both define eq:w
+28,defect,sections/reliability.tex:54 and :62 both define eq:placement; file is \input in cal19a.tex:563
+29,defect,08-Appendix.tex:154 attaches code:extractKthBit to a figure but 05-Evaluation.tex:12 writes Appendix~\ref{...}
+30,not a defect,STCO.tex:435 defines table_yinyang in a table after its caption
+31,not a defect,manuscript_single.tex:563 defines fig_EE_bandwidth inside a \subfigure (the :547 copy is commented)
+32,not a defect,\label{comporig} defined in table at rec_speedup_2024.tex:1451
+33,not a defect,D.wt2018...tex:490 defines tab.logD.age in \tablecaption
+34,not a defect,template.tex:621 defines it in a specialtable after the caption
+35,defect,D.wt2018...tex:342 writes Figure \ref{eq:fit} but the label is on an equation (:313)
+36,not a defect,0007.tex:193 defines f_table in the table after its caption
+37,not a defect,bare_jrnl.tex:724 defines fig:fedova-para2 inside a \subfigure
+38,not a defect,approach.tex:97 defines eq:controls in an \addConstraint argument
+39,not a defect,label sits inside \subfloat caption at mdpg_ice.tex:1620
+40,not a defect,ICDE_FullVersion.tex:3121 defines taskdrivenex1a in a \subfloat
+41,not a defect,label sits inside \subfloat caption at mdpg_ice.tex:491
+42,not a defect,template.tex:795 defines it in a specialtable after the caption
+43,not a defect,Nowhere_to_Hide_Catalog.tex:519 defines it in the longtable caption
+44,not a defect,Carbon_revised.tex:864 defines Final in \tablecaption
+45,defect,08-Appendix.tex:167 attaches code:polygon to a figure but 03-Related-Work.tex:57 and 06-Discussion.tex:79 write Appendix~\ref{...}
+46,not a defect,fastfloat.tex:374 defines line:inf inside \IIf in the algorithm
+47,not a defect,\label{comprrru} defined in table at rec_speedup_2024.tex:1468
+48,defect,P0276.tex:157 and :162 both define profit
+49,not a defect,\label{benchsum} defined in table at rec_speedup_2024.tex:1782
+50,defect,LiWei21.tex:111 and :667 both define eq:D
+51,not a defect,template.tex:912 defines it in a specialtable after the caption
+52,not a defect,results.tex:48 defines fig:column_traj1 in a \subfloat (:86 copy is commented)
+53,defect,algorithm.tex:183 puts tab:language on a table but :235 writes Figure~\ref{tab:language}
+54,not a defect,fastfloat.tex:346 defines line:guard1 inside \IIf in the algorithm
+55,not a defect,ICDE_FullVersion.tex:3125 defines taskdrivenex2 in a \subfloat
+56,defect,"Joseph_helimagnet_PRB.tex:225,500,504,510,514 all define cur_dnsy"
+57,not a defect,MPF_SparseGeneralizedInversev5.tex:739 defines table3a in a table caption
+58,defect,P0277_Zoib_Extended.tex:90 and :150 both define J4
+59,not a defect,results.tex:47 defines fig:4obs3 in a \subfloat
+60,not a defect,label sits inside \subfloat caption at mdpg_ice.tex:1724
+61,not a defect,label sits inside \subfloat caption at mdpg_ice.tex:1902
+62,not a defect,bare_jrnl.tex:722 defines fig:fedova-para1 inside a \subfigure
+63,not a defect,results.tex:45 defines fig:4obs1 in a \subfloat
+64,not a defect,fastfloat.tex:348 defines line:guard2 inside \IIf in the algorithm
+65,defect,08-Appendix.tex:141 attaches code:modulo to a figure but 05-Evaluation.tex:12 writes Appendix~\ref{code:modulo}
+66,defect,"manuscript_single.tex:586, :619, :636 all define App:theo_1"
+67,not a defect,MPF_SparseGeneralizedInversev5.tex:688 defines table3 in a table caption
+68,not a defect,label sits inside \subfloat caption at mdpg_ice.tex:1503
+69,not a defect,D.wt2018...tex:261 defines table_1 in \tablecaption
+70,not a defect,Carbon_revised.tex:207 defines tab1 in \tablecaption
+71,not a defect,manuscript_single.tex:502 defines fig2b inside a \subfigure
+72,not a defect,label sits inside \subfloat caption at mdpg_ice.tex:1835
+73,not a defect,manuscript_single.tex:166/271/465 define fig1b inside \subfigure
+74,not a defect,fastfloat.tex:371 defines line:roundoverflow inside \IIf in the algorithm
+75,not a defect,\label{speedupnew} defined in table at rec_speedup_2024.tex:1597
+76,defect,Key seznec2011new is not in fastfloat.bib nor in the shipped fastfloat.bbl; cited at fastfloat.tex:1293
+77,not a defect,fastfloat.tex:360 defines line:subnormal inside \If in the algorithm
+78,not a defect,Nowhere_to_Hide_Catalog.tex:470 defines it in the longtable caption
+79,defect,main.tex:203 and :262 both define snr
+80,defect,Kavak_HF...tex:348 puts fig:HFSEDs on a figure but :208 writes Appendix~\ref{fig:HFSEDs}
+81,defect,main.tex:113 writes Figure \ref{S5} but S5 is the label of a subsection (:370)
+82,not a defect,template.tex:1221 defines it in a specialtable after the caption
+83,not a defect,0007.tex:174 defines f_table_rgbd in the table after its caption
+84,defect,main.tex:879 and :913 both define pq1
+85,defect,bare_jrnl.tex:440 and :480 both define eq-14
+86,not a defect,Carbon_revised.tex:512 defines tab_param in \tablecaption
+87,not a defect,label sits inside \subfloat caption at mdpg_ice.tex:1483
+88,defect,sections/Section6-DemoApplication.tex:407 and :430 both define sec:portfolio_allocation; file is \input in main.tex:164
+89,defect,LiWei21.tex:170 and :174 both define eq:P2mn
+90,not a defect,fastfloat.tex:356 defines line:binaryexponenttoosmall inside \IIf in the algorithm
+91,not a defect,template.tex:1291 defines it in a specialtable after the caption
+92,not a defect,root.tex:153 defines fig-symmetrical-env inside a \subfigure
+93,defect,main.tex:157 and :966 both define thm:patterns
+94,not a defect,template.tex:974 defines it in a specialtable after the caption
+95,not a defect,fastfloat.tex:366 defines line:smallerthanone inside \If in the algorithm
+96,not a defect,\label{benchsort} defined in table at rec_speedup_2024.tex:2334
+97,defect,coling2016.tex:174 (subfigure) and :178 (figure) both define fig:expander_exp

@@ -1,0 +1,41 @@
+{
+ "coverage": 0.044382,
+ "bibliography": {
+  "state": "complete",
+  "entries": 188
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "tables/embeddings.xtex",
+    "offset": 503,
+    "length": 29,
+    "line": 9,
+    "column": 74
+   },
+   "message": "`@citep(fitzgerald2022massive)` is inside an argument of `\\multicolumn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "tables/embeddings.xtex",
+    "offset": 1847,
+    "length": 28,
+    "line": 27,
+    "column": 63
+   },
+   "message": "`@citep(madabushi2022semeval)` is inside an argument of `\\multicolumn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

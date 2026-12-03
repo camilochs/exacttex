@@ -1,0 +1,124 @@
+{
+ "paper": "1807.08137",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 6,
+   "refs": 0,
+   "imports": 7,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "abstract.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "introduction.tex",
+   "converted": true,
+   "citations": 15,
+   "citation_keys": 28,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "background.tex",
+   "converted": true,
+   "citations": 4,
+   "citation_keys": 4,
+   "ids": 11,
+   "refs": 7,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "algorithms.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 14,
+   "refs": 24,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "analysis.tex",
+   "converted": true,
+   "citations": 4,
+   "citation_keys": 4,
+   "ids": 2,
+   "refs": 22,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "experiments.tex",
+   "converted": true,
+   "citations": 10,
+   "citation_keys": 11,
+   "ids": 7,
+   "refs": 2,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "\\include is never converted": 1,
+  "\\input is converted in the root file only": 1
+ },
+ "check_exit": 1,
+ "coverage": 0.063422,
+ "bibliography": {
+  "state": "complete",
+  "entries": 35
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "fig:Booth",
+   "file": "experiments.xtex",
+   "line": 80,
+   "message": "identifier `fig:Booth` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:Ackley",
+   "file": "experiments.xtex",
+   "line": 87,
+   "message": "identifier `fig:Ackley` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

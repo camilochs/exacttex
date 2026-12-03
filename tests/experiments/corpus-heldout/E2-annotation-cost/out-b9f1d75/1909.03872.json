@@ -1,0 +1,125 @@
+{
+ "paper": "1909.03872",
+ "main": "samplepaper.tex",
+ "files": [
+  {
+   "file": "samplepaper.tex",
+   "chars_before": 75550,
+   "chars_after": 75502,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 75550,
+ "chars_after": 75502,
+ "delta_pct": -0.06353408338848444,
+ "unrepaired": {
+  "chars_after": 75490,
+  "chars_before": 75550,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.015247,
+  "bibliography": {
+   "state": "complete",
+   "entries": 20
+  },
+  "errors": 2,
+  "advisories": 5,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.07941760423560557
+ },
+ "stats": {
+  "cite_cmds_live": 21,
+  "cite_keys_live": 23,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 20,
+  "labels_outside_grammar": 0,
+  "refs_live": 23,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 3,
+  "cite_cmds_annotated": 21,
+  "cite_keys_annotated": 23,
+  "ids_annotated": 16,
+  "refs_annotated": 20,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 2,
+  "leaks_reverted": 5,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "samplepaper.tex",
+   "line": 182,
+   "token": "@id(fig:udg-nphard-1)",
+   "wrapper": "?",
+   "context": "\\label{fig:udg-nphard-1}"
+  },
+  {
+   "file": "samplepaper.tex",
+   "line": 186,
+   "token": "@id(fig:udg-nphard-2)",
+   "wrapper": "?",
+   "context": "\\label{fig:udg-nphard-2}"
+  },
+  {
+   "file": "samplepaper.tex",
+   "line": 535,
+   "token": "@ref(algo_1.1)",
+   "wrapper": "?",
+   "context": "Below in \\ref{algo_1.1}, we describe an algorithm to find maximum balanced connected subgraph in an interval graph."
+  },
+  {
+   "file": "samplepaper.tex",
+   "line": 561,
+   "token": "@id(algo_1.1)",
+   "wrapper": "?",
+   "context": "\\caption{ Compute$\\_$\\bcs$\\_$interval$\\_$graph$ (G) $}\\label{algo_1.1}"
+  },
+  {
+   "file": "samplepaper.tex",
+   "line": 582,
+   "token": "@id(algo_1.2)",
+   "wrapper": "?",
+   "context": "\\caption{ Compute$\\_$\\bcs$\\_$interval$\\_$graph$ (H,u,v) $}\\label{algo_1.2}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "fig:udg-nphard-1",
+   "file": "samplepaper.xtex",
+   "line": 171,
+   "message": "identifier `fig:udg-nphard-1` is not declared \u2014 did you mean `fig:udg-nphard`?",
+   "classification": "compiler-unreachable: \\label{fig:udg-nphard-1} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:udg-nphard-2",
+   "file": "samplepaper.xtex",
+   "line": 173,
+   "message": "identifier `fig:udg-nphard-2` is not declared \u2014 did you mean `fig:udg-nphard`?",
+   "classification": "compiler-unreachable: \\label{fig:udg-nphard-2} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.014661,
+ "bibliography": {
+  "state": "complete",
+  "entries": 20
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

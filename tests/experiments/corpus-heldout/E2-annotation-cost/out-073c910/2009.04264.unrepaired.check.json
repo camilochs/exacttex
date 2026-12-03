@@ -1,0 +1,36 @@
+{
+ "coverage": 0.055161,
+ "bibliography": {
+  "state": "complete",
+  "entries": 76
+ },
+ "diagnostics": [
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:methodappearanceinvariancsb",
+   "span": {
+    "file": "tex_files/paper.xtex",
+    "offset": 4911,
+    "length": 36,
+    "line": 83,
+    "column": 5
+   },
+   "message": "identifier `fig:methodappearanceinvariancsb` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "tex_files/paper.xtex",
+      "offset": 4586,
+      "length": 36,
+      "line": 76,
+      "column": 9
+     }
+    }
+   ]
+  }
+ ]
+}

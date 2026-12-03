@@ -1,0 +1,105 @@
+{
+ "paper": "2011.07906",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 6,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "01intro.tex",
+   "converted": true,
+   "citations": 33,
+   "citation_keys": 33,
+   "ids": 0,
+   "refs": 4,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "02meth.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 8,
+   "refs": 4,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "03app.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 8,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "04emp.tex",
+   "converted": true,
+   "citations": 6,
+   "citation_keys": 6,
+   "ids": 2,
+   "refs": 18,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "05conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "appendix.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 9,
+   "refs": 0,
+   "imports": 0,
+   "left": 8,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "the identifier is outside the grammar's ident": 5,
+  "\\input is converted in the root file only": 5
+ },
+ "check_exit": 1,
+ "coverage": 0.022842,
+ "bibliography": {
+  "state": "complete",
+  "entries": 84
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "eq:expected_loss",
+   "file": "03app.xtex",
+   "line": 13,
+   "message": "identifier `eq:expected_loss` is already declared"
+  }
+ ],
+ "advisories": {}
+}

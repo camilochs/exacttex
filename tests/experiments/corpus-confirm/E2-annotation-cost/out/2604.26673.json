@@ -1,0 +1,85 @@
+{
+ "paper": "2604.26673",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 75128,
+   "chars_after": 74942,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 75128,
+ "chars_after": 74942,
+ "delta_pct": -0.24757746778830794,
+ "unrepaired": {
+  "chars_after": 74942,
+  "chars_before": 75128,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.04218,
+  "bibliography": {
+   "state": "complete",
+   "entries": 72
+  },
+  "errors": 0,
+  "advisories": 2,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.24757746778830794
+ },
+ "stats": {
+  "cite_cmds_live": 66,
+  "cite_keys_live": 77,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 9,
+  "other_cite_cmds": 0,
+  "labels_live": 62,
+  "labels_outside_grammar": 0,
+  "refs_live": 38,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 36,
+  "float_envs": 9,
+  "cite_cmds_annotated": 55,
+  "cite_keys_annotated": 55,
+  "ids_annotated": 62,
+  "refs_annotated": 38,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 2,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 150,
+   "token": "@citep(TD_Kolda_2009)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[Canonical polyadic decomposition (CPD)~\\citep{TD_Kolda_2009}]\\label{CPD_Kron}"
+  },
+  {
+   "file": "main.tex",
+   "line": 177,
+   "token": "@citep(QTNM_Wesel_2024)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[CPD kernel machine~\\citep{QTNM_Wesel_2024}]"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.04218,
+ "bibliography": {
+  "state": "complete",
+  "entries": 72
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,95 @@
+{
+ "coverage": 0.014846,
+ "bibliography": {
+  "state": "complete",
+  "entries": 55
+ },
+ "diagnostics": [
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "table",
+   "name": "my-label",
+   "span": {
+    "file": "arxiv3_2018.xtex",
+    "offset": 69752,
+    "length": 13,
+    "line": 1050,
+    "column": 1
+   },
+   "message": "identifier `my-label` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "arxiv3_2018.xtex",
+      "offset": 64927,
+      "length": 13,
+      "line": 975,
+      "column": 1
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "table",
+   "name": "my-label",
+   "span": {
+    "file": "arxiv3_2018.xtex",
+    "offset": 70177,
+    "length": 13,
+    "line": 1058,
+    "column": 1
+   },
+   "message": "identifier `my-label` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "arxiv3_2018.xtex",
+      "offset": 64927,
+      "length": 13,
+      "line": 975,
+      "column": 1
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "arxiv3_2018.xtex",
+    "offset": 53489,
+    "length": 14,
+    "line": 777,
+    "column": 12
+   },
+   "message": "`@id(fig:first)` is inside an argument of `\\centering`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "arxiv3_2018.xtex",
+    "offset": 62934,
+    "length": 14,
+    "line": 938,
+    "column": 12
+   },
+   "message": "`@id(fig:first)` is inside an argument of `\\centering`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "coverage": 0.013126,
+ "bibliography": {
+  "state": "complete",
+  "entries": 28
+ },
+ "diagnostics": [
+  {
+   "code": "XT1005",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "CapDun07",
+   "span": {
+    "file": "./introduction.xtex",
+    "offset": 3331,
+    "length": 8,
+    "line": 32,
+    "column": 112
+   },
+   "message": "citation key `CapDun07` is not in the bibliography",
+   "related": []
+  }
+ ]
+}

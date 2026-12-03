@@ -1,0 +1,118 @@
+{
+ "paper": "2101.10782",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 7,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "chapters/1-intro.tex",
+   "converted": true,
+   "citations": 12,
+   "citation_keys": 17,
+   "ids": 1,
+   "refs": 6,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "chapters/2-backG.tex",
+   "converted": true,
+   "citations": 18,
+   "citation_keys": 19,
+   "ids": 4,
+   "refs": 7,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "chapters/3-FeaturesEval.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 2,
+   "refs": 4,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "chapters/4-BehavA_New.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 5,
+   "ids": 25,
+   "refs": 47,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "chapters/5bis-Discussion.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 2,
+   "refs": 5,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "chapters/5-RW-shortened.tex",
+   "converted": true,
+   "citations": 30,
+   "citation_keys": 32,
+   "ids": 1,
+   "refs": 1,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "chapters/6-Concl.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "\\input is converted in the root file only": 6
+ },
+ "check_exit": 0,
+ "coverage": 0.023283,
+ "bibliography": {
+  "state": "complete",
+  "entries": 123
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "chapters/1-intro.tex": "identical",
+  "chapters/2-backG.tex": "identical",
+  "chapters/3-FeaturesEval.tex": "identical",
+  "chapters/4-BehavA_New.tex": "identical",
+  "chapters/5bis-Discussion.tex": "identical",
+  "chapters/5-RW-shortened.tex": "identical",
+  "chapters/6-Concl.tex": "identical"
+ }
+}

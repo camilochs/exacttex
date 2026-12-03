@@ -1,0 +1,99 @@
+{
+ "paper": "1909.04078",
+ "main": "DICTA19-ensamble.tex",
+ "files": [
+  {
+   "file": "DICTA19-ensamble.tex",
+   "chars_before": 51571,
+   "chars_after": 51508,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 51571,
+ "chars_after": 51508,
+ "delta_pct": -0.12216168001396134,
+ "unrepaired": {
+  "chars_after": 51508,
+  "chars_before": 51571,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.030945,
+  "bibliography": {
+   "state": "complete",
+   "entries": 35
+  },
+  "errors": 0,
+  "advisories": 4,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.12216168001396134
+ },
+ "stats": {
+  "cite_cmds_live": 36,
+  "cite_keys_live": 47,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 22,
+  "labels_outside_grammar": 1,
+  "refs_live": 30,
+  "refs_outside_grammar": 6,
+  "other_ref_cmds": 0,
+  "float_envs": 15,
+  "cite_cmds_annotated": 32,
+  "cite_keys_annotated": 43,
+  "ids_annotated": 21,
+  "refs_annotated": 24,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 4,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "DICTA19-ensamble.tex",
+   "line": 651,
+   "token": "@cite(2018:Krakovna:interpretable)",
+   "wrapper": "?",
+   "context": "& \\multicolumn{13}{|c|} {Krakovna \\textit{et al.}~\\cite{2018:Krakovna:interpretable} and La Grassa \\textit{et al.}~\\cite{LaGrassa}}  & \\multicolumn{1}{c}{Our mo"
+  },
+  {
+   "file": "DICTA19-ensamble.tex",
+   "line": 651,
+   "token": "@cite(LaGrassa)",
+   "wrapper": "?",
+   "context": "& \\multicolumn{13}{|c|} {Krakovna \\textit{et al.}~\\cite{2018:Krakovna:interpretable} and La Grassa \\textit{et al.}~\\cite{LaGrassa}}  & \\multicolumn{1}{c}{Our mo"
+  },
+  {
+   "file": "DICTA19-ensamble.tex",
+   "line": 669,
+   "token": "@cite(2019:Abpeykar)",
+   "wrapper": "?",
+   "context": "& \\multicolumn{12}{|c|} {Abpeykar \\textit{et al.}~\\cite{2019:Abpeykar} and La Grassa \\textit{et al.}~\\cite{LaGrassa}}      & \\multicolumn{1}{c}{Our model}      "
+  },
+  {
+   "file": "DICTA19-ensamble.tex",
+   "line": 669,
+   "token": "@cite(LaGrassa)",
+   "wrapper": "?",
+   "context": "& \\multicolumn{12}{|c|} {Abpeykar \\textit{et al.}~\\cite{2019:Abpeykar} and La Grassa \\textit{et al.}~\\cite{LaGrassa}}      & \\multicolumn{1}{c}{Our model}      "
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.030945,
+ "bibliography": {
+  "state": "complete",
+  "entries": 35
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

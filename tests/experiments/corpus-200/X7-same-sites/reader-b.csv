@@ -1,0 +1,323 @@
+item,verdict,reason
+1,not a defect,The word before the reference matches the kind of object the label is attached to (main.tex:488).
+2,not a defect,The label is defined in the compiled text (tftex/algorithm.tex:49).
+3,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:248).
+4,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (appendix.tex:9).
+5,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (07-appendix.tex:49).
+6,not a defect,The label is defined in the compiled text (JFP submission (1)/form/fsmooth-opt.tex:188; form/fsmooth-opt.tex:188).
+7,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:136).
+8,not a defect,"The label is inside an equation/eqnarray opened through the \EQ/\EQA macros, so eq: matches."
+9,not a defect,The label is defined in the compiled text (tftex/algorithm.tex:50).
+10,not a defect,The paper.tex copy at line ~534 is inside a comment environment; only one label is compiled (paper.tex:480; paper.tex:486).
+11,defect,"\label{tab:comparison} is compiled more than once (wiki16v1.tex:731), so LaTeX reports it multiply defined."
+12,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:299).
+13,not a defect,The word before the reference matches the kind of object the label is attached to (06_demonstration.tex:17).
+14,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (mgrit_cg_selection.tex:1049).
+15,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (05-analysis.tex:92).
+16,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (sigma16-026.tex:1560).
+17,not a defect,The word before the reference matches the kind of object the label is attached to (the-pile.tex:700).
+18,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (07-appendix.tex:36).
+19,not a defect,"The label is inside gather*, matching eq:."
+20,not a defect,The word before the reference matches the kind of object the label is attached to (body.tex:416).
+21,not a defect,The label is defined in the compiled text (algos/mab-thompson-sampling.tex:25).
+22,not a defect,"The label follows \captionof{figure}{...} in the same minipage, so fig: matches."
+23,not a defect,The key has a \bibitem in the shipped .bbl (hardcaml.bbl:303).
+24,not a defect,The word before the reference matches the kind of object the label is attached to (arxiv-main-with-supplement.tex:673).
+25,defect,"\label{eq.LASSO.beta.j} is compiled more than once (main.tex:409; main.tex:629), so LaTeX reports it multiply defined."
+26,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (luca171228-pt_and_qt.tex:1511).
+27,defect,"multiscale.tex:353 cites banigan2017, which is neither in multiscale.bib (only banigan17 etc.) nor in multiscale.bbl."
+28,not a defect,"Defined through the \newtag{k}{label} macro in tftex/operation_table.tex, whose body calls \label{#2}."
+29,not a defect,"The label is inside an equation/eqnarray opened through the \EQ/\EQA macros, so eq: matches."
+30,not a defect,The label is defined in the compiled text (decay_yes.tex:1).
+31,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (05_application.tex:1).
+32,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (GOE_sq.tex:297).
+33,not a defect,Defined as an lstlisting label= option (sec/03_fundamental_defects.tex:200); no \ref to it is compiled in the main document.
+34,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:641).
+35,defect,main.tex says 'Figure \ref{tab:matched_set}' but the label is in a table.
+36,defect,The reference (BicoloringCover_journal_19.02.15.tex:1710) is compiled but no live \label{cor:cgraph} exists (only commented-out ones: BicoloringCover_journal_19.02.15.tex:646; BicoloringCover_journal_19.02.15.tex:695).
+37,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:120).
+38,not a defect,The label is defined in the compiled text (JFP submission (1)/form/fsmooth-opt.tex:79; form/fsmooth-opt.tex:79).
+39,not a defect,The label is defined in the compiled text (sections/ts_results.tex:111).
+40,defect,"The label is defined in appendix.tex and again in pate_appendix.tex, both \input by the main file, so it is compiled twice."
+41,not a defect,Defined as an lstlisting label= option (sec/02_compilation.tex:3); no \ref to it is compiled in the main document.
+42,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (07_discussion.tex:1).
+43,not a defect,The word before the reference matches the kind of object the label is attached to (04_framework.tex:1).
+44,not a defect,The word before the reference matches the kind of object the label is attached to (body.tex:1187).
+45,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:389).
+46,not a defect,The key is defined by a \bibitem in the document's thebibliography.
+47,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:41).
+48,not a defect,The key has a \bibitem in the shipped .bbl (hardcaml.bbl:136).
+49,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (entprod.tex:1947).
+50,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (luca171228-pt_and_qt.tex:1535).
+51,not a defect,"Defined through the \newtag{k}{label} macro in tftex/operation_table.tex, whose body calls \label{#2}."
+52,not a defect,The label is defined in the compiled text (algos/GAGeneration.tex:43).
+53,not a defect,Defined as an lstlisting label= option (sec/03_fundamental_defects.tex:95); no \ref to it is compiled in the main document.
+54,not a defect,The word before the reference matches the kind of object the label is attached to (BicoloringCover_journal_19.02.15.tex:3834).
+55,not a defect,The key has a \bibitem in the shipped .bbl (hardcaml.bbl:317).
+56,not a defect,The label is defined in the compiled text (algos/GAGeneration.tex:49).
+57,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:548).
+58,not a defect,The word before the reference matches the kind of object the label is attached to (Main_SI_combined.tex:393).
+59,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:495).
+60,not a defect,The key has a \bibitem in the shipped .bbl (hardcaml.bbl:281).
+61,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (05-analysis.tex:128).
+62,not a defect,"The label is on a section/subsection of the appendix or supplement, which app: may name."
+63,not a defect,The label is defined in the compiled text (05_Results.tex:95; 05_Results.tex:99).
+64,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:290).
+65,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:261).
+66,not a defect,The label is defined in the compiled text (algos/GAGeneration.tex:48).
+67,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (07-appendix.tex:61).
+68,not a defect,"The label is inside an equation/eqnarray opened through the \EQ/\EQA macros, so eq: matches."
+69,not a defect,The label is defined in the compiled text (tftex/algorithm.tex:46).
+70,not a defect,"The label follows \captionof{figure}{...} in the same minipage, so fig: matches."
+71,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (body.tex:416).
+72,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:170).
+73,not a defect,The label is defined in the compiled text (tables/comp-codex-incoder.tex:3).
+74,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (appendix.evaluation.tex:38).
+75,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:274).
+76,not a defect,The label is defined in the compiled text (2-1.tex:27).
+77,not a defect,The paper.tex copy is inside a comment environment; only the appendix.tex label is compiled (appendix.tex:705; paper.tex:339).
+78,not a defect,The label is defined in the compiled text (algos/mab-thompson-sampling.tex:41).
+79,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (appendix.tex:694).
+80,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:216).
+81,not a defect,The key has a \bibitem in the shipped .bbl (hardcaml.bbl:255).
+82,not a defect,The word before the reference matches the kind of object the label is attached to (05_application.tex:1).
+83,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:622).
+84,not a defect,The label is defined in the compiled text (Tables/01_tab_CNN_hyperparameters.tex:3).
+85,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:92).
+86,not a defect,The label is defined in the compiled text (JFP submission (1)/form/fsmooth-diff-api.tex:20; form/fsmooth-diff-api.tex:20).
+87,not a defect,Only one \label{eq:bayes-regret} is compiled; the other occurrences (paper.tex:368; paper.tex:391; paper.tex:399) are commented out or inside a comment environment or are substrings of longer labels.
+88,not a defect,The key has a \bibitem in the shipped .bbl (hardcaml.bbl:89).
+89,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:335).
+90,not a defect,The label is defined in the compiled text (algos/GAGeneration.tex:5).
+91,not a defect,The key has a \bibitem in the shipped .bbl (hardcaml.bbl:211).
+92,not a defect,"app:tab: marks a table inside the appendix and the label is on that longtable caption, so the name does not contradict the object."
+93,not a defect,The label is defined in the compiled text (JFP submission (1)/form/fsmooth-opt.tex:123; form/fsmooth-opt.tex:123).
+94,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:558).
+95,not a defect,The label is defined in the compiled text (algos/GAGeneration.tex:44).
+96,defect,"pate_appendix.tex:160 refers to lem:determinant, which is \input by the main file and defined nowhere in the sources."
+97,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:362).
+98,not a defect,The label is defined in the compiled text (intro_background.tex:34; main_text.tex:488).
+99,defect,"\label{sec:intro} is compiled more than once (VersionIPSE.tex:71; VersionIPSE.tex:123), so LaTeX reports it multiply defined."
+100,defect,"\label{sec:testc-minim} is compiled more than once (paper.tex:399; paper.tex:1341), so LaTeX reports it multiply defined."
+101,defect,The same \label{fig:1} is reused for many floats/equations compiled in openwork.tex (e.g. openwork.tex:118; openwork.tex:132).
+102,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:119).
+103,not a defect,The first \begin{lemma}\label{lem:multdom} in main_text.tex (line 45) sits inside \begin{comment}; only the line 54 label is compiled.
+104,not a defect,Defined as an lstlisting label= option (sec/03_fundamental_defects.tex:135); no \ref to it is compiled in the main document.
+105,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (appendix.tex:460).
+106,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:90).
+107,not a defect,The word before the reference matches the kind of object the label is attached to (body.tex:232).
+108,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:613).
+109,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (body.tex:1382).
+110,not a defect,"Defined through the \newtag{k}{label} macro in tftex/operation_table.tex, whose body calls \label{#2}."
+111,not a defect,The key has a \bibitem in the shipped .bbl (hardcaml.bbl:165).
+112,not a defect,The label is defined in the compiled text (JFP submission (1)/form/fsmooth-opt.tex:38; form/fsmooth-opt.tex:38).
+113,not a defect,The key is defined by a \bibitem in the document's thebibliography.
+114,not a defect,The label is defined in the compiled text (Tables/02_tab_CS_features.tex:3).
+115,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:54).
+116,defect,"\label{rho_dynamics} is compiled more than once (Main_SI_combined.tex:157; Main_SI_combined.tex:402), so LaTeX reports it multiply defined."
+117,not a defect,The word before the reference matches the kind of object the label is attached to (06_demonstration.tex:42).
+118,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (06_demonstration.tex:42).
+119,not a defect,"The label is inside an equation/eqnarray opened through the \EQ/\EQA macros, so eq: matches."
+120,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (acl_latex.tex:432).
+121,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:355).
+122,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:655).
+123,not a defect,The label is defined in the compiled text (Tables/03_tab_CS_hyperparameters.tex:3).
+124,not a defect,The label is defined in the compiled text (JFP submission (1)/form/fsmooth-opt.tex:60; form/fsmooth-opt.tex:60).
+125,not a defect,Defined as an lstlisting label= option (sec/03_fundamental_defects.tex:146); no \ref to it is compiled in the main document.
+126,defect,"main_elife.tex 'Fig. \ref{figattractor}' but the label comes before \captionof{figure}, so it resolves to the enclosing section number."
+127,not a defect,The label is defined in the compiled text (tftex/algorithm.tex:32).
+128,not a defect,The label is defined in the compiled text (01_Introduction.tex:37; 03_Model_description.tex:133).
+129,not a defect,"Defined through the \newtag{k}{label} macro in tftex/operation_table.tex, whose body calls \label{#2}."
+130,not a defect,The word before the reference matches the kind of object the label is attached to (the-pile.tex:711).
+131,defect,"pate_appendix.tex:227 refers to lem:tailbound2DP, which is \input by the main file and defined nowhere in the sources."
+132,not a defect,The word before the reference matches the kind of object the label is attached to (appendix.evaluation.tex:38).
+133,not a defect,The label is defined in the compiled text (tftex/algorithm.tex:35).
+134,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:560).
+135,defect,"\label{fig:darts_norm} is compiled more than once (main.tex:115; main.tex:157), so LaTeX reports it multiply defined."
+136,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:472).
+137,not a defect,"The first copy in main.tex lies inside an \iffalse...\fi block (lines 569-592), so only one label is typeset."
+138,defect,"\label{eq.work} is compiled more than once (Main_SI_combined.tex:225; Main_SI_combined.tex:619), so LaTeX reports it multiply defined."
+139,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:451).
+140,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (Gonium.tex:684).
+141,not a defect,The label is defined in the compiled text (algos/GAGeneration.tex:53).
+142,not a defect,"Defined by the label= key of the lstlisting at projectq.tex:233, which the listings package registers."
+143,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (luca171228-pt_and_qt.tex:924).
+144,not a defect,main.tex defines it with \harvarditem inside thebibliography.
+145,not a defect,Only one of the two main.tex labels is compiled (the other is commented); templatePRIME.tex is a separate document with none.
+146,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:58).
+147,defect,templateArxiv.tex:235 says 'Figure \ref{tab:Carbon}' but the label is in a table.
+148,defect,The reference (BicoloringCover_journal_19.02.15.tex:1047) is compiled but no live \label{cor:kncover} exists (only commented-out ones: BicoloringCover_journal_19.02.15.tex:626).
+149,not a defect,Defined as an lstlisting label= option (sec/03_fundamental_defects.tex:40); no \ref to it is compiled in the main document.
+150,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:196).
+151,not a defect,The key has a \bibitem in the shipped .bbl (hardcaml.bbl:226).
+152,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:401).
+153,not a defect,The label is defined in the compiled text (JFP submission (1)/form/fsmooth-opt.tex:167; form/fsmooth-opt.tex:167).
+154,defect,'We identified in Section~\ref{tab:03_challenges}' but the label is in a table.
+155,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (05_application.tex:361).
+156,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (appendix-body.tex:809).
+157,not a defect,The label is defined in the compiled text (decay_yes.tex:40; intro_background.tex:19).
+158,not a defect,The label is defined in the compiled text (tables/ablation-fitness.tex:3).
+159,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:413).
+160,not a defect,The key is defined by a \bibitem in the document's thebibliography.
+161,not a defect,Defined as an lstlisting label= option (sec/03_fundamental_defects.tex:62); no \ref to it is compiled in the main document.
+162,not a defect,The paper.tex copy at line ~534 is inside a comment environment; only one label is compiled (paper.tex:486; paper.tex:540).
+163,defect,The reference (BicoloringCover_journal_19.02.15.tex:1205; BicoloringCover_journal_19.02.15.tex:1294) is compiled but no live \label{thm:complete} exists (only commented-out ones: BicoloringCover_journal_19.02.15.tex:462).
+164,defect,"\label{table:hardware} is compiled more than once (main.tex:252; main.tex:583), so LaTeX reports it multiply defined."
+165,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:426).
+166,defect,"The label is defined in appendix.tex and again in pate_appendix.tex, both \input by the main file, so it is compiled twice."
+167,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (06_demonstration.tex:17).
+168,not a defect,The key has a \bibitem in the shipped .bbl (hardcaml.bbl:268).
+169,not a defect,Only one \label{fig:physical_circuit_impact} is compiled; the other occurrences (main.tex:737; main.tex:815) are commented out or inside a comment environment or are substrings of longer labels.
+170,not a defect,The word before the reference matches the kind of object the label is attached to (the-pile.tex:1032).
+171,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:600).
+172,not a defect,"The first copy in main.tex lies inside an \iffalse...\fi block (lines 569-592), so only one label is typeset."
+173,not a defect,The label is defined in the compiled text (algos/mab-thompson-sampling.tex:32).
+174,not a defect,The word before the reference matches the kind of object the label is attached to (06_demonstration.tex:1).
+175,not a defect,The label is defined in the compiled text (JFP submission (1)/form/fsmooth-diff-api.tex:20; JFP submission (1)/form/fsmooth-diff.tex:120).
+176,not a defect,The word before the reference matches the kind of object the label is attached to (body.tex:1382).
+177,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:460).
+178,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:66).
+179,defect,"thesis_arxiv.tex:405 puts \label{fig:NCE-GAN} after \end{figure}, outside the float, so it takes the surrounding section number rather than the figure's."
+180,not a defect,The label is defined in the compiled text (JFP submission (1)/form/deriv.tex:42; form/deriv.tex:42).
+181,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (acl_latex.tex:408).
+182,not a defect,The word before the reference matches the kind of object the label is attached to (03-framework.tex:2).
+183,defect,"\label{t3} is compiled more than once (MaterialsandMethods.tex:227; ResultsandDiscussion.tex:94), so LaTeX reports it multiply defined."
+184,not a defect,"The label is on a section/subsection of the appendix or supplement, which app: may name."
+185,not a defect,The word before the reference matches the kind of object the label is attached to (04-experiments.tex:18).
+186,defect,artigo.tex:446 says 'Figure \ref{Eq_bayesLamdas}' but the label is in an equation.
+187,not a defect,Defined as an lstlisting label= option (sec/03_fundamental_defects.tex:18); no \ref to it is compiled in the main document.
+188,defect,The same \label{eq:placeholder_label} is reused for many floats/equations compiled in openwork.tex (e.g. openwork.tex:222; openwork.tex:229).
+189,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (sigma16-026.tex:1479).
+190,not a defect,"The label is inside a wraptable, matching tab:."
+191,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:522).
+192,not a defect,The key is defined by a \bibitem in the document's thebibliography.
+193,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (04_framework.tex:1).
+194,not a defect,The label is defined in the compiled text (intro_background.tex:111).
+195,not a defect,The label is defined in the compiled text (algos/mab-thompson-sampling.tex:4).
+196,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:160).
+197,not a defect,The label is defined in the compiled text (tftex/algorithm.tex:54).
+198,defect,'From Fig. \ref{F1Eval}' (line 394) points at a table* label.
+199,not a defect,"Defined by the label= key of the lstlisting at 2018_Feb8_ANN_Nuclear_Physics_camera_ready.tex:820, which the listings package registers."
+200,not a defect,The label is defined in the compiled text (tftex/algorithm.tex:38).
+201,not a defect,The key is defined by a \bibitem in the document's thebibliography.
+202,not a defect,The key has a \bibitem in the shipped .bbl (hardcaml.bbl:104).
+203,not a defect,The label is defined in the compiled text (tftex/algorithm.tex:59).
+204,not a defect,The word before the reference matches the kind of object the label is attached to (07_discussion.tex:1).
+205,not a defect,The word before the reference matches the kind of object the label is attached to (04_framework.tex:10).
+206,not a defect,"The label is inside an equation/eqnarray opened through the \EQ/\EQA macros, so eq: matches."
+207,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:408).
+208,defect,"\label{geometry} is compiled more than once (hetero-tangencial.tex:170; hetero-tangencial.tex:279; hetero-tangencial.tex:382), so LaTeX reports it multiply defined."
+209,not a defect,The label is defined in the compiled text (algos/GAGeneration.tex:51).
+210,defect,introduction.tex:32 cites CapDun07; iccc2016.bbl (the only bibliography shipped; iccc2016.bib is absent) has no such \bibitem.
+211,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:274).
+212,not a defect,The key has a \bibitem in the shipped .bbl (hardcaml.bbl:191).
+213,defect,"\label{eq4} is compiled more than once (CASE_ver2.tex:80; CASE_ver2.tex:117; CASE_ver2.tex:153), so LaTeX reports it multiply defined."
+214,not a defect,The key has a \bibitem in the shipped .bbl (hardcaml.bbl:226).
+215,not a defect,The paper.tex copy is inside a comment environment; only the appendix.tex label is compiled (appendix.tex:711; paper.tex:345).
+216,not a defect,The label is defined in the compiled text (algos/mab-thompson-sampling.tex:40; algos/mab-thompson-sampling.tex:41).
+217,not a defect,Defined as an lstlisting label= option (sec/02_compilation.tex:63); no \ref to it is compiled in the main document.
+218,not a defect,The paper.tex copy at line ~534 is inside a comment environment; only one label is compiled (paper.tex:492; paper.tex:546).
+219,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (body.tex:104).
+220,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:233).
+221,not a defect,The label is defined in the compiled text (appendix.relatedwork.tex:9).
+222,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:372).
+223,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (luca171228-pt_and_qt.tex:1035).
+224,not a defect,The label is defined in the compiled text (JFP submission (1)/form/fsmooth-lib.tex:158; form/fsmooth-lib.tex:158).
+225,not a defect,The label is defined in the compiled text (sigma19-014.tex:592; sigma19-014.tex:594).
+226,not a defect,"The label is inside an equation/eqnarray opened through the \EQ/\EQA macros, so eq: matches."
+227,not a defect,"Defined through the \newtag{k}{label} macro in tftex/operation_table.tex, whose body calls \label{#2}."
+228,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (03-framework.tex:2).
+229,not a defect,The word before the reference matches the kind of object the label is attached to (arxiv-main-with-supplement.tex:532).
+230,not a defect,"Defined through the \newtag{k}{label} macro in tftex/operation_table.tex, whose body calls \label{#2}."
+231,not a defect,"The label is on a section/subsection of the appendix or supplement, which app: may name."
+232,not a defect,The word before the reference matches the kind of object the label is attached to (04-experiments.tex:3).
+233,not a defect,The key is defined by a \bibitem in the document's thebibliography.
+234,not a defect,The label is defined in the compiled text (JFP submission (1)/form/fsmooth-opt.tex:193; form/fsmooth-opt.tex:193).
+235,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:391).
+236,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:428).
+237,not a defect,The paper.tex copy at line ~534 is inside a comment environment; only one label is compiled (paper.tex:480; paper.tex:534).
+238,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (Gonium.tex:872).
+239,not a defect,The label is defined in the compiled text (tftex/algorithm.tex:43).
+240,not a defect,Defined in bibfile.bib and in the shipped paper.bbl.
+241,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:322).
+242,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (body.tex:1187).
+243,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (04-experiments.tex:3).
+244,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:306).
+245,not a defect,Defined as an lstlisting label= option (sec/03_fundamental_defects.tex:85); no \ref to it is compiled in the main document.
+246,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:154).
+247,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:605).
+248,not a defect,"The label is inside an equation/eqnarray opened through the \EQ/\EQA macros, so eq: matches."
+249,not a defect,"Defined through the \newtag{k}{label} macro in tftex/operation_table.tex, whose body calls \label{#2}."
+250,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:133).
+251,not a defect,"The label is inside an equation/eqnarray opened through the \EQ/\EQA macros, so eq: matches."
+252,not a defect,The label is defined in the compiled text (tftex/algorithm.tex:57).
+253,defect,'Appendix~\ref{sec:primer}' in appendix.example.tex:157 points at the body section 'A Primer' in body.tex:104.
+254,defect,"\label{eq:Omega} is compiled more than once (Main_SI_combined.tex:123; Main_SI_combined.tex:353), so LaTeX reports it multiply defined."
+255,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:75).
+256,not a defect,The key has a \bibitem in the shipped .bbl (hardcaml.bbl:290).
+257,not a defect,The word before the reference matches the kind of object the label is attached to (04_framework.tex:142).
+258,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:570).
+259,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (body.tex:232).
+260,not a defect,The label is defined in the compiled text (Generalized PTR (1)/private_linear_regression.tex:30; private_linear_regression.tex:30).
+261,defect,"The label is defined in appendix.tex and again in pate_appendix.tex, both \input by the main file, so it is compiled twice."
+262,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:107).
+263,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (07-appendix.tex:68).
+264,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:465).
+265,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:172).
+266,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (03_challenges.tex:2).
+267,not a defect,The key has a \bibitem in the shipped .bbl (hardcaml.bbl:41).
+268,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:526).
+269,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (03_challenges.tex:97).
+270,not a defect,The key is defined by a \bibitem in the document's thebibliography.
+271,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:184).
+272,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:585).
+273,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:260).
+274,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (06_demonstration.tex:100).
+275,not a defect,The label is defined in the compiled text (JFP submission (1)/form/ba.tex:46; form/ba.tex:46).
+276,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:41).
+277,not a defect,The key has a \bibitem in the shipped .bbl (hardcaml.bbl:152).
+278,not a defect,main.tex defines it with \harvarditem inside thebibliography.
+279,not a defect,"Defined through the \newtag{k}{label} macro in tftex/operation_table.tex, whose body calls \label{#2}."
+280,not a defect,"The label is inside an equation/eqnarray opened through the \EQ/\EQA macros, so eq: matches."
+281,not a defect,The key has a \bibitem in the shipped .bbl (hardcaml.bbl:69).
+282,not a defect,The label is defined in the compiled text (appendix.tex:3).
+283,defect,"\label{Sec:Intro} is compiled more than once (main.tex:79; main.tex:368), so LaTeX reports it multiply defined."
+284,defect,the-pile.tex:262 says 'Figure~\ref{table:pile_perplexity_utf8}' but the label is in a table*.
+285,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:544).
+286,not a defect,The word before the reference matches the kind of object the label is attached to (05-analysis.tex:92).
+287,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (04-experiments.tex:18).
+288,not a defect,The word before the reference matches the kind of object the label is attached to (sample-sigconf.tex:566).
+289,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:106).
+290,not a defect,The key has a \bibitem in the shipped .bbl (hardcaml.bbl:332).
+291,not a defect,The label is defined in the compiled text (JFP submission (1)/form/fsmooth-opt.tex:139; form/fsmooth-opt.tex:139).
+292,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:508).
+293,not a defect,"The first copy in main.tex lies inside an \iffalse...\fi block (lines 569-592), so only one label is typeset."
+294,defect,"BicoloringCover_journal_19.02.15.tex:1713 attaches eq:ind to a lemma environment, not an equation (cited as 'Lemma')."
+295,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:339).
+296,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:221).
+297,not a defect,The label is defined in the compiled text (algos/GAGeneration.tex:47).
+298,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (06_demonstration.tex:1).
+299,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:438).
+300,not a defect,The label is defined in the compiled text (algos/mab-thompson-sampling.tex:24; algos/mab-thompson-sampling.tex:25).
+301,defect,"\label{tab:train_query} is compiled more than once (openwork.tex:638; openwork.tex:669), so LaTeX reports it multiply defined."
+302,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:286).
+303,not a defect,"The label is on a section/subsection of the appendix or supplement, which app: may name."
+304,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (04_framework.tex:142).
+305,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (07-appendix.tex:31).
+306,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:625).
+307,not a defect,The word before the reference matches the kind of object the label is attached to (appendix-body.tex:809).
+308,not a defect,"Defined by the label= key of the lstlisting at main.tex:741, which the listings package registers."
+309,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:480).
+310,not a defect,The label is defined in the compiled text (tables/comp-pycov.tex:2).
+311,not a defect,The label is defined in the compiled text (algos/GAGeneration.tex:50).
+312,not a defect,"The label is inside an equation/eqnarray opened through the \EQ/\EQA macros, so eq: matches."
+313,not a defect,The key has a \bibitem in the shipped .bbl (hardcaml.bbl:53).
+314,not a defect,The label is defined in the compiled text (algos/GAGeneration.tex:46).
+315,not a defect,Defined as an lstlisting label= option (sec/05_mogan.tex:59); no \ref to it is compiled in the main document.
+316,not a defect,"Defined through the \newtag{k}{label} macro in tftex/operation_table.tex, whose body calls \label{#2}."
+317,not a defect,"The label is inside an equation/eqnarray opened through the \EQ/\EQA macros, so eq: matches."
+318,not a defect,The label sits on an object matching its prefix (section/subsection/equation/figure) (04_framework.tex:10).
+319,not a defect,The paper.tex copy is inside a comment environment; only the appendix.tex label is compiled (appendix.tex:705; appendix.tex:711; appendix.tex:717).
+320,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:484).
+321,not a defect,The key has a \bibitem in the shipped .bbl (main.bbl:79).
+322,not a defect,The word before the reference matches the kind of object the label is attached to (03_challenges.tex:2).

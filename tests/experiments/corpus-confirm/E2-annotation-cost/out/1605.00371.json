@@ -1,0 +1,205 @@
+{
+ "paper": "1605.00371",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 1674,
+   "chars_after": 1746,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 9
+  },
+  {
+   "file": "packages.tex",
+   "chars_before": 1184,
+   "chars_after": 1184,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "definitions.tex",
+   "chars_before": 2073,
+   "chars_after": 2073,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "abstract.tex",
+   "chars_before": 631,
+   "chars_after": 631,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "introduction.tex",
+   "chars_before": 9877,
+   "chars_after": 9877,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "preliminaries.tex",
+   "chars_before": 12412,
+   "chars_after": 12397,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "narrowing.tex",
+   "chars_before": 17132,
+   "chars_after": 17126,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "lowering.tex",
+   "chars_before": 56270,
+   "chars_after": 56216,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "conclusions.tex",
+   "chars_before": 1289,
+   "chars_after": 1286,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "appendix.tex",
+   "chars_before": 1458,
+   "chars_after": 1455,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 10,
+ "chars_before": 104000,
+ "chars_after": 103991,
+ "delta_pct": -0.008653846153846154,
+ "unrepaired": {
+  "chars_after": 103982,
+  "chars_before": 104000,
+  "converted_files": 10,
+  "check_exit": 0,
+  "coverage": 0.020708,
+  "bibliography": {
+   "state": "complete",
+   "entries": 28
+  },
+  "errors": 0,
+  "advisories": 10,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.01730769230769231
+ },
+ "stats": {
+  "cite_cmds_live": 40,
+  "cite_keys_live": 42,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 30,
+  "labels_outside_grammar": 0,
+  "refs_live": 52,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 2,
+  "cite_cmds_annotated": 39,
+  "cite_keys_annotated": 41,
+  "ids_annotated": 27,
+  "refs_annotated": 46,
+  "inputs_root": 9,
+  "inputs_imported": 9,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 4,
+  "defects_reverted": 0,
+  "leaks_reverted": 10,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "narrowing.tex",
+   "line": 80,
+   "token": "@cite(broadbent10:_recur_schem_logic_reflec)",
+   "wrapper": "?",
+   "context": "operation~\\cite{broadbent10:_recur_schem_logic_reflec}."
+  },
+  {
+   "file": "narrowing.tex",
+   "line": 83,
+   "token": "@ref(app:lem:prod-aut)",
+   "wrapper": "?",
+   "context": "The proof is presented in Appendix~\\ref{app:lem:prod-aut}."
+  },
+  {
+   "file": "narrowing.tex",
+   "line": 95,
+   "token": "@id(lem:prod-aut)",
+   "wrapper": "?",
+   "context": "\\label{lem:prod-aut}"
+  },
+  {
+   "file": "narrowing.tex",
+   "line": 104,
+   "token": "@ref(lem:prod-aut)",
+   "wrapper": "?",
+   "context": "Using Lemma \\ref{lem:prod-aut}, we can implement the above idea of restricting"
+  },
+  {
+   "file": "narrowing.tex",
+   "line": 121,
+   "token": "@id(coro:narrowing)",
+   "wrapper": "?",
+   "context": "\\begin{corollary}\\label{coro:narrowing}"
+  },
+  {
+   "file": "narrowing.tex",
+   "line": 189,
+   "token": "@ref(lem:prod-aut)",
+   "wrapper": "?",
+   "context": "Take $\\Ss'$ to be the scheme obtained by Lemma~\\ref{lem:prod-aut} from"
+  },
+  {
+   "file": "lowering.tex",
+   "line": 548,
+   "token": "@ref(lem:sound)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Lemma \\ref{lem:sound}]"
+  },
+  {
+   "file": "lowering.tex",
+   "line": 798,
+   "token": "@ref(lem:compl)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Lemma \\ref{lem:compl}]"
+  },
+  {
+   "file": "appendix.tex",
+   "line": 5,
+   "token": "@ref(lem:prod-aut)",
+   "wrapper": "section",
+   "context": "\\section{Proof of Lemma~\\ref{lem:prod-aut}}\\label{app:lem:prod-aut}"
+  },
+  {
+   "file": "appendix.tex",
+   "line": 5,
+   "token": "@id(app:lem:prod-aut)",
+   "wrapper": "?",
+   "context": "\\section{Proof of Lemma~\\ref{lem:prod-aut}}\\label{app:lem:prod-aut}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.020707,
+ "bibliography": {
+  "state": "complete",
+  "entries": 28
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

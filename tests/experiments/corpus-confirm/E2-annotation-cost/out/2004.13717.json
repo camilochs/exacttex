@@ -1,0 +1,80 @@
+{
+ "paper": "2004.13717",
+ "main": "IGpaper5AG.tex",
+ "files": [
+  {
+   "file": "IGpaper5AG.tex",
+   "chars_before": 181638,
+   "chars_after": 181434,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 181638,
+ "chars_after": 181434,
+ "delta_pct": -0.1123113004987943,
+ "unrepaired": {
+  "chars_after": 181434,
+  "chars_before": 181638,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.002669,
+  "bibliography": {
+   "state": "complete",
+   "entries": 81
+  },
+  "errors": 1,
+  "advisories": 0,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.1123113004987943
+ },
+ "stats": {
+  "cite_cmds_live": 91,
+  "cite_keys_live": 145,
+  "cite_with_optarg_or_star": 1,
+  "cite_keys_outside_grammar": 5,
+  "other_cite_cmds": 0,
+  "labels_live": 69,
+  "labels_outside_grammar": 1,
+  "refs_live": 104,
+  "refs_outside_grammar": 2,
+  "other_ref_cmds": 1,
+  "float_envs": 48,
+  "cite_cmds_annotated": 85,
+  "cite_keys_annotated": 129,
+  "ids_annotated": 68,
+  "refs_annotated": 102,
+  "inputs_root": 252,
+  "inputs_imported": 0,
+  "inputs_left": 252,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 1,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [
+  {
+   "code": "XT1020",
+   "name": "table:addsch",
+   "file": "IGpaper5AG.xtex",
+   "line": 602,
+   "message": "prose says `Appendix` but `table:addsch` is a table",
+   "classification": "prose-word mismatch on a real document [target classed as table]: `table:` prefix; the paper uses \\appendix",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.002659,
+ "bibliography": {
+  "state": "complete",
+  "entries": 81
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

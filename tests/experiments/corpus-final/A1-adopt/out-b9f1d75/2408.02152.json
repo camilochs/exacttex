@@ -1,0 +1,140 @@
+{
+ "paper": "2408.02152",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 9,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/00.abstract.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/01.introduction.tex",
+   "converted": true,
+   "citations": 11,
+   "citation_keys": 19,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/02.method.tex",
+   "converted": true,
+   "citations": 4,
+   "citation_keys": 7,
+   "ids": 2,
+   "refs": 4,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/03.setup.tex",
+   "converted": true,
+   "citations": 20,
+   "citation_keys": 28,
+   "ids": 2,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/04.result.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/05.analysis.tex",
+   "converted": true,
+   "citations": 4,
+   "citation_keys": 4,
+   "ids": 3,
+   "refs": 3,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/06.conclusion.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 12,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/99.ack.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/100.appendix.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 2,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 0,
+ "coverage": 0.042488,
+ "bibliography": {
+  "state": "complete",
+  "entries": 49
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "sections/00.abstract.tex": "identical",
+  "sections/01.introduction.tex": "identical",
+  "sections/02.method.tex": "identical",
+  "sections/03.setup.tex": "identical",
+  "sections/04.result.tex": "identical",
+  "sections/05.analysis.tex": "identical",
+  "sections/06.conclusion.tex": "identical",
+  "sections/99.ack.tex": "identical",
+  "sections/100.appendix.tex": "identical"
+ }
+}

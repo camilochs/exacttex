@@ -1,0 +1,143 @@
+{
+ "paper": "2110.07567",
+ "main": "bare_jrnl.tex",
+ "files": [
+  {
+   "file": "bare_jrnl.tex",
+   "chars_before": 80940,
+   "chars_after": 80817,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 80940,
+ "chars_after": 80817,
+ "delta_pct": -0.15196441808747221,
+ "unrepaired": {
+  "chars_after": 80805,
+  "chars_before": 80940,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.033894,
+  "bibliography": {
+   "state": "complete",
+   "entries": 69
+  },
+  "errors": 3,
+  "advisories": 5,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.16679021497405486
+ },
+ "stats": {
+  "cite_cmds_live": 66,
+  "cite_keys_live": 82,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 45,
+  "labels_outside_grammar": 0,
+  "refs_live": 48,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 7,
+  "float_envs": 9,
+  "cite_cmds_annotated": 63,
+  "cite_keys_annotated": 79,
+  "ids_annotated": 41,
+  "refs_annotated": 46,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 4,
+  "leaks_reverted": 5,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "bare_jrnl.tex",
+   "line": 134,
+   "token": "@cite(9533409)",
+   "wrapper": "?",
+   "context": "\\noindent {\\textbf{Remark:} Please note that this work is an extension of the authors' prior conference publication \\cite{9533409}. Based on \\cite{9533409}, we "
+  },
+  {
+   "file": "bare_jrnl.tex",
+   "line": 134,
+   "token": "@cite(9533409)",
+   "wrapper": "?",
+   "context": "\\noindent {\\textbf{Remark:} Please note that this work is an extension of the authors' prior conference publication \\cite{9533409}. Based on \\cite{9533409}, we "
+  },
+  {
+   "file": "bare_jrnl.tex",
+   "line": 333,
+   "token": "@cite(chen2014large)",
+   "wrapper": "?",
+   "context": "\\STATE {Compute a direction ${p_t} =  - {H_t}\\nabla f({\\omega _t})$ by using two-loop recursion algorithm \\cite{chen2014large}}"
+  },
+  {
+   "file": "bare_jrnl.tex",
+   "line": 722,
+   "token": "@id(fig:fedova-para1)",
+   "wrapper": "?",
+   "context": "\\label{fig:fedova-para1}}"
+  },
+  {
+   "file": "bare_jrnl.tex",
+   "line": 724,
+   "token": "@id(fig:fedova-para2)",
+   "wrapper": "?",
+   "context": "\\label{fig:fedova-para2}}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1001",
+   "name": "eq-14",
+   "file": "bare_jrnl.xtex",
+   "line": 480,
+   "message": "identifier `eq-14` is already declared",
+   "classification": "real: \\label{eq-14} appears 4x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:fedova-para1",
+   "file": "bare_jrnl.xtex",
+   "line": 735,
+   "message": "identifier `fig:fedova-para1` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:fedova-para1} exists (2x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:fedova-para2",
+   "file": "bare_jrnl.xtex",
+   "line": 739,
+   "message": "identifier `fig:fedova-para2` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:fedova-para2} exists (2x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "eq-14",
+   "file": "bare_jrnl.xtex",
+   "line": 440,
+   "message": "identifier `eq-14` is already declared by a `\\label{eq-14}` in the source",
+   "classification": "real: \\label{eq-14} appears 4x in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.033097,
+ "bibliography": {
+  "state": "complete",
+  "entries": 69
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

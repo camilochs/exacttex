@@ -1,0 +1,37 @@
+{
+ "paper": "1812.09167",
+ "main": "revtex_template.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "revtex_template.tex",
+   "converted": true,
+   "citations": 109,
+   "citation_keys": 133,
+   "ids": 10,
+   "refs": 33,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 1,
+ "coverage": 0.034174,
+ "bibliography": {
+  "state": "complete",
+  "entries": 110
+ },
+ "errors": [
+  {
+   "code": "XT1005",
+   "name": "paszke2017pytorch",
+   "file": "revtex_template.xtex",
+   "line": 85,
+   "message": "citation key `paszke2017pytorch` is not in the bibliography"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

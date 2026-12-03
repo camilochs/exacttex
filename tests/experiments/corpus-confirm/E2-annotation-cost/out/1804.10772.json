@@ -1,0 +1,280 @@
+{
+ "paper": "1804.10772",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 1865,
+   "chars_after": 1929,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 8
+  },
+  {
+   "file": "macros.tex",
+   "chars_before": 7665,
+   "chars_after": 7665,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "packages.tex",
+   "chars_before": 876,
+   "chars_after": 876,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "introduction.tex",
+   "chars_before": 15811,
+   "chars_after": 15808,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "qe.tex",
+   "chars_before": 4616,
+   "chars_after": 4607,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "tpda.tex",
+   "chars_before": 19152,
+   "chars_after": 19128,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "fractional.tex",
+   "chars_before": 20675,
+   "chars_after": 20651,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "frac2reg.tex",
+   "chars_before": 17145,
+   "chars_after": 17121,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "appendix.tex",
+   "chars_before": 47373,
+   "chars_after": 47328,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 9,
+ "chars_before": 135178,
+ "chars_after": 135113,
+ "delta_pct": -0.048084747518087265,
+ "unrepaired": {
+  "chars_after": 135083,
+  "chars_before": 135178,
+  "converted_files": 9,
+  "check_exit": 1,
+  "coverage": 0.02152,
+  "bibliography": {
+   "state": "complete",
+   "entries": 24
+  },
+  "errors": 1,
+  "advisories": 19,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.07027770791105062
+ },
+ "stats": {
+  "cite_cmds_live": 47,
+  "cite_keys_live": 57,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 53,
+  "labels_outside_grammar": 0,
+  "refs_live": 31,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 23,
+  "float_envs": 0,
+  "cite_cmds_annotated": 45,
+  "cite_keys_annotated": 55,
+  "ids_annotated": 43,
+  "refs_annotated": 22,
+  "inputs_root": 8,
+  "inputs_imported": 8,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 1,
+  "defects_reverted": 2,
+  "leaks_reverted": 19,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "tpda.tex",
+   "line": 108,
+   "token": "@id(rem:invariance)",
+   "wrapper": "?",
+   "context": "\\label{rem:invariance}"
+  },
+  {
+   "file": "tpda.tex",
+   "line": 113,
+   "token": "@ref(sec:fractional)",
+   "wrapper": "?",
+   "context": "In Sec.~\\ref{sec:fractional}, it will be useful to separate a constraint into its invariant and non-invariant part,"
+  },
+  {
+   "file": "fractional.tex",
+   "line": 214,
+   "token": "@ref(app:push-copy:calculation)",
+   "wrapper": "?",
+   "context": "(cf. the detailed calculation in Sec.~\\ref{app:push-copy:calculation}),"
+  },
+  {
+   "file": "frac2reg.tex",
+   "line": 189,
+   "token": "@cite(VSS05)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}[Theorem 4 of \\cite{VSS05}] \\label{lem:ParIm}"
+  },
+  {
+   "file": "frac2reg.tex",
+   "line": 223,
+   "token": "@ref(thm:fract)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorem~\\ref{thm:fract}]"
+  },
+  {
+   "file": "frac2reg.tex",
+   "line": 385,
+   "token": "@cite(FerranteRackoff:QE:Reals)",
+   "wrapper": "?",
+   "context": "there is just one existential quantification (which can be notabene eliminated, cf.~\\cite{FerranteRackoff:QE:Reals}) and"
+  },
+  {
+   "file": "frac2reg.tex",
+   "line": 397,
+   "token": "@ref(lem:cfg)",
+   "wrapper": "?",
+   "context": "grammar in Lemma~\\ref{lem:cfg}."
+  },
+  {
+   "file": "appendix.tex",
+   "line": 221,
+   "token": "@id(app:push-copy:calculation)",
+   "wrapper": "?",
+   "context": "\\label{app:push-copy:calculation}"
+  },
+  {
+   "file": "appendix.tex",
+   "line": 280,
+   "token": "@id(eq:replacement:1)",
+   "wrapper": "?",
+   "context": "\\label{eq:replacement:1}"
+  },
+  {
+   "file": "appendix.tex",
+   "line": 518,
+   "token": "@id(rem:invariance)",
+   "wrapper": "?",
+   "context": "\\label{rem:invariance}"
+  },
+  {
+   "file": "appendix.tex",
+   "line": 523,
+   "token": "@ref(sec:fractional)",
+   "wrapper": "?",
+   "context": "In Sec.~\\ref{sec:fractional}, it will be useful to separate a constraint into its invariant and non-invariant part,"
+  },
+  {
+   "file": "appendix.tex",
+   "line": 1033,
+   "token": "@id(eq:cons)",
+   "wrapper": "?",
+   "context": "\\begin{align} \\label{eq:cons}"
+  },
+  {
+   "file": "appendix.tex",
+   "line": 1067,
+   "token": "@id(eq:psi)",
+   "wrapper": "?",
+   "context": "\\begin{align} \\label{eq:psi}"
+  },
+  {
+   "file": "appendix.tex",
+   "line": 1078,
+   "token": "@id(claim:cons2)",
+   "wrapper": "?",
+   "context": "\\begin{claim} \\label{claim:cons2}"
+  },
+  {
+   "file": "appendix.tex",
+   "line": 1083,
+   "token": "@id(claim:cons3)",
+   "wrapper": "?",
+   "context": "\\begin{claim} \\label{claim:cons3}"
+  },
+  {
+   "file": "appendix.tex",
+   "line": 1093,
+   "token": "@ref(claim:cons)",
+   "wrapper": "?",
+   "context": "By Claims~\\ref{claim:cons}--\\ref{claim:cons3} and Cor.~\\ref{cor:reach}"
+  },
+  {
+   "file": "appendix.tex",
+   "line": 1093,
+   "token": "@ref(claim:cons3)",
+   "wrapper": "?",
+   "context": "By Claims~\\ref{claim:cons}--\\ref{claim:cons3} and Cor.~\\ref{cor:reach}"
+  },
+  {
+   "file": "appendix.tex",
+   "line": 1093,
+   "token": "@ref(cor:reach)",
+   "wrapper": "?",
+   "context": "By Claims~\\ref{claim:cons}--\\ref{claim:cons3} and Cor.~\\ref{cor:reach}"
+  },
+  {
+   "file": "appendix.tex",
+   "line": 1095,
+   "token": "@ref(thm:fract)",
+   "wrapper": "?",
+   "context": "This completes the proof of Theorem~\\ref{thm:fract}."
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1001",
+   "name": "lem:qe-clocks-int-rat",
+   "file": "qe.xtex",
+   "line": 85,
+   "message": "identifier `lem:qe-clocks-int-rat` is already declared",
+   "classification": "real: \\label{lem:qe-clocks-int-rat} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "lem:qe-clocks-int-rat",
+   "file": "appendix.xtex",
+   "line": 37,
+   "message": "identifier `lem:qe-clocks-int-rat` is already declared by a `\\label{lem:qe-clocks-int-rat}` in the source",
+   "classification": "real: \\label{lem:qe-clocks-int-rat} appears 2x in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.021135,
+ "bibliography": {
+  "state": "complete",
+  "entries": 24
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

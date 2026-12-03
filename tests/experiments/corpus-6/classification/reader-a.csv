@@ -1,0 +1,44 @@
+item,verdict,reason
+1,defect,"paper.tex:657 puts \label{fig:detailedlocalsearch} after the caption of a table environment (paper.tex:652), so a fig: prefix sits on a table."
+2,defect,"main.tex:160 cites {13}; joi.bib is not shipped and main.bbl has no \bibitem{13}, so it prints [?]."
+3,defect,RLMI_arXiv.tex:245 references Info-BackGroud-EstMethod but no \label with that name exists anywhere in the sources.
+4,not a defect,"mainfinal.tex:304 defines it as \label {eq:ga2}; the space after \label is ignored by TeX, so the label exists."
+5,defect,"main.tex:1587 (compiled, before \end{document} at 1877) writes Section~\ref{alg:generalise-sbad}, but the label is in the algorithm environment at main.tex:261-310."
+6,not a defect,"mainfinal.tex:287 defines it as \label {eq:generalg} inside an equation; the space is ignored, so the label exists."
+7,defect,"\label{PCM} is defined at Manuscript.tex:345 (equation in myDef) and again at Manuscript.tex:836 (sidewaystable), both uncommented and compiled."
+8,defect,experiments.tex:57 and experiments.tex:87 both define \label{fig:Ackley}; experiments.tex is \input at main.tex:69.
+9,defect,itkSSLIC.tex:420 and itkSSLIC.tex:443 both define \label{fig:a} in compiled figures.
+10,defect,"eccv2020submission.tex:406 puts \label{tab:funit} in a figure environment (begins at line 336), and the text calls it Fig.; a tab: prefix on a figure."
+11,defect,"\label{eq:36} is defined at mainfinal.tex:481 (align) and again at mainfinal.tex:497 (equation), both compiled."
+12,defect,mainText.tex:1040 puts \label{eq:numericalResults} right after \subsection{Numerical Results}; an eq: prefix on a section.
+13,not a defect,SBM.tex:226-271 is a figure* whose content is an algorithmic pseudo-code block; the alg: prefix names that content truthfully and the text cites it as Figure (SBM.tex:281).
+14,defect,ARPS_methodology.tex:497 (\subsection) and ARPS_methodology.tex:615 (\subsubsection) both define \label{sec:arima} in the same document.
+15,defect,mainText.tex:650 puts \label{eq:measErrors} right after \subsection{Measurement Errors}; an eq: prefix on a section.
+16,defect,"\label{appendix17} is defined at mainfinal.tex:827, 878 and 884, all in compiled align environments."
+17,not a defect,"mainfinal.tex:300 defines it as \label {eq:ga}; the space after \label is ignored, so the label exists."
+18,defect,root.tex:348 cites he2023point; ref.bib is not shipped and root.bbl (24 entries) has no such \bibitem.
+19,not a defect,"mainfinal.tex:143 defines it as \label {eq:vsc_single}; the space is ignored, so the label exists."
+20,not a defect,"mainfinal.tex:247 defines it as \label {eq:deltar}; the space is ignored, so the label exists."
+21,defect,"\label{key} is defined in two compiled equations, access_Arxiv.tex:344 and access_Arxiv.tex:458."
+22,defect,mainText.tex:894 puts \label{eq:covarianceSettings} right after \subsection{Covariance Analysis - Numerical Models}; an eq: prefix on a section.
+23,defect,"evaluation.tex:159 (uncommented, \input at main.tex:61) writes Table~\ref{fig:reversedtriggers}, but the label is on a figure at appendix.tex:178."
+24,defect,"\label{eq38} is defined at flowshop-percolation.tex:1338 and again at flowshop-percolation.tex:1382, both in compiled eqnarray blocks outside any \if 0."
+25,defect,mainText.tex:1103 puts \label{eq:gravityFieldScience} right after \subsection{Gravity Fields and Orbit Determination}; an eq: prefix on a section.
+26,not a defect,"The only compiled reference, Manuscript.tex:881 Tab.\ref{PCM}, resolves to the last definition (sidewaystable at Manuscript.tex:836), so it prints a table number; the duplicate is a separate problem."
+27,defect,experiments.tex:73 and experiments.tex:80 both define \label{fig:Booth} in compiled subfigures.
+28,not a defect,"compositional.bib:386 defines wadoux2021; BibTeX (natbib via sn-jnl) matches keys case-insensitively and writes \bibitem{Wadoux2021}, so sn-article.tex:150 resolves."
+29,defect,"\label{eq:3} is defined in eleven compiled equations in paper.tex, e.g. lines 102 and 125."
+30,defect,"\label{gt621} is defined on two compiled theorems, main.tex:187 and main.tex:195."
+31,defect,itkSSLIC.tex:425 and itkSSLIC.tex:448 both define \label{fig:b} in compiled figures.
+32,defect,"main.tex:211 (uncommented, outside any \iffalse) writes Section~\ref{model}, but \label{model} is on a figure at main.tex:292."
+33,defect,"\label{cor2} is defined at main.tex:162 and again at main.tex:204, both in compiled subfigures."
+34,not a defect,"compositional.bib:1258 defines zhang2013; BibTeX matches keys case-insensitively and emits \bibitem{Zhang2013}, so sn-article.tex:133 and 152 resolve."
+35,defect,"\label{eq4} is defined in two compiled equations, main_text.tex:141 and main_text.tex:251."
+36,defect,"99_appendix.tex:836 (\input at main.tex:205) writes Fig.~\ref{tab:trigger_accuracy_1}, but the label is in a table* at 99_appendix.tex:837-927."
+37,not a defect,"mainfinal.tex:294 defines it as \label {eq:gs}; the space is ignored, so the label exists."
+38,defect,"sections/1_introduction.tex:10 and sections/3_method.tex:44 both define \label{fig:slack_dist}, and both files are \input in root.tex:89 and 91."
+39,defect,"\label{eq:lambdaa2} is defined at mainfinal.tex:888 and again at mainfinal.tex:910, both compiled."
+40,not a defect,"main.bbl:34 (the .bbl shipped for main.tex, which loads natbib with \harvarditem support) defines Glicko, so main.tex:348 and 1095 resolve."
+41,defect,"main.tex:188 cites {24}; joi.bib is not shipped and main.bbl has no \bibitem{24}, so it prints [?]."
+42,defect,coincidence_detection.tex:1257 puts \label{sec:LIFspikessimulation} inside the caption of a figure; a sec: prefix on a figure.
+43,not a defect,"mainfinal.tex:274 defines it as \label {eq:current}; the space is ignored, so the label exists."

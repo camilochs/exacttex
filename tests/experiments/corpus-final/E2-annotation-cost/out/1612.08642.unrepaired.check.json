@@ -1,0 +1,73 @@
+{
+ "coverage": 0.017319,
+ "bibliography": {
+  "state": "complete",
+  "entries": 24
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:EEG_CHANNELS",
+   "span": {
+    "file": "Bayesian_nonparametric_models_for_BCI_arXiv.xtex",
+    "offset": 36949,
+    "length": 16,
+    "line": 625,
+    "column": 448
+   },
+   "message": "identifier `fig:EEG_CHANNELS` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:EOG_CHANNELS",
+   "span": {
+    "file": "Bayesian_nonparametric_models_for_BCI_arXiv.xtex",
+    "offset": 39017,
+    "length": 16,
+    "line": 649,
+    "column": 235
+   },
+   "message": "identifier `fig:EOG_CHANNELS` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Bayesian_nonparametric_models_for_BCI_arXiv.xtex",
+    "offset": 38307,
+    "length": 21,
+    "line": 631,
+    "column": 96
+   },
+   "message": "`@id(fig:EEG_CHANNELS)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Bayesian_nonparametric_models_for_BCI_arXiv.xtex",
+    "offset": 38431,
+    "length": 21,
+    "line": 632,
+    "column": 96
+   },
+   "message": "`@id(fig:EOG_CHANNELS)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

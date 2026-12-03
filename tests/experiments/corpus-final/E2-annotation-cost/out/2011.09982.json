@@ -1,0 +1,299 @@
+{
+ "paper": "2011.09982",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 4289,
+   "chars_after": 4321,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 2
+  },
+  {
+   "file": "1-intro.tex",
+   "chars_before": 17555,
+   "chars_after": 17549,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "2-covid19data.tex",
+   "chars_before": 20238,
+   "chars_after": 20202,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "2-threatmodel.tex",
+   "chars_before": 17920,
+   "chars_after": 17884,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "3-methodology.tex",
+   "chars_before": 18690,
+   "chars_after": 18663,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "5-conclusions.tex",
+   "chars_before": 2328,
+   "chars_after": 2325,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Biography.tex",
+   "chars_before": 3642,
+   "chars_after": 3639,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 7,
+ "chars_before": 84662,
+ "chars_after": 84583,
+ "delta_pct": -0.09331222980794217,
+ "unrepaired": {
+  "chars_after": 84538,
+  "chars_before": 84662,
+  "converted_files": 7,
+  "check_exit": 1,
+  "coverage": 0.033307,
+  "bibliography": {
+   "state": "complete",
+   "entries": 49
+  },
+  "errors": 9,
+  "advisories": 16,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.1464647657744915
+ },
+ "stats": {
+  "cite_cmds_live": 58,
+  "cite_keys_live": 61,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 3,
+  "other_cite_cmds": 0,
+  "labels_live": 52,
+  "labels_outside_grammar": 0,
+  "refs_live": 46,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 4,
+  "float_envs": 20,
+  "cite_cmds_annotated": 54,
+  "cite_keys_annotated": 54,
+  "ids_annotated": 37,
+  "refs_annotated": 38,
+  "inputs_root": 6,
+  "inputs_imported": 6,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 8,
+  "leaks_reverted": 16,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "1-intro.tex",
+   "line": 29,
+   "token": "@cite(isp)",
+   "wrapper": "?",
+   "context": "Health check -- ISPs, cloud providers, &\\multirow{2}{*}{\\cite{isp}%{https://www.networkworld.com/article/3534130/covid-19}"
+  },
+  {
+   "file": "2-covid19data.tex",
+   "line": 32,
+   "token": "@id(fig:5)",
+   "wrapper": "?",
+   "context": "\\subfigure[] { \\label{fig:5}"
+  },
+  {
+   "file": "2-covid19data.tex",
+   "line": 35,
+   "token": "@id(fig:6)",
+   "wrapper": "?",
+   "context": "\\subfigure[] { \\label{fig:6}"
+  },
+  {
+   "file": "2-covid19data.tex",
+   "line": 38,
+   "token": "@id(fig:7)",
+   "wrapper": "?",
+   "context": "\\subfigure[] { \\label{fig:7}"
+  },
+  {
+   "file": "2-covid19data.tex",
+   "line": 42,
+   "token": "@id(fig:8)",
+   "wrapper": "?",
+   "context": "\\subfigure[] { \\label{fig:8}"
+  },
+  {
+   "file": "2-covid19data.tex",
+   "line": 44,
+   "token": "@id(fig:9)",
+   "wrapper": "?",
+   "context": "\\subfigure[] { \\label{fig:9}"
+  },
+  {
+   "file": "2-covid19data.tex",
+   "line": 46,
+   "token": "@id(fig:10)",
+   "wrapper": "?",
+   "context": "\\subfigure[] { \\label{fig:10}"
+  },
+  {
+   "file": "2-covid19data.tex",
+   "line": 49,
+   "token": "@id(fig:11)",
+   "wrapper": "?",
+   "context": "\\subfigure[] { \\label{fig:11}"
+  },
+  {
+   "file": "3-methodology.tex",
+   "line": 47,
+   "token": "@id(fig:ldapril9)",
+   "wrapper": "?",
+   "context": "\\subfigure[] { \\label{fig:ldapril9}"
+  },
+  {
+   "file": "3-methodology.tex",
+   "line": 50,
+   "token": "@id(fig:ldapril10)",
+   "wrapper": "?",
+   "context": "\\subfigure[] { \\label{fig:ldapril10}"
+  },
+  {
+   "file": "3-methodology.tex",
+   "line": 54,
+   "token": "@id(fig:ldapril11)",
+   "wrapper": "?",
+   "context": "\\subfigure[] { \\label{fig:ldapril11}"
+  },
+  {
+   "file": "3-methodology.tex",
+   "line": 57,
+   "token": "@id(fig:ldapril12)",
+   "wrapper": "?",
+   "context": "\\subfigure[] { \\label{fig:ldapril12}"
+  },
+  {
+   "file": "3-methodology.tex",
+   "line": 93,
+   "token": "@id(fig:liidapril9)",
+   "wrapper": "?",
+   "context": "\\subfigure[] { \\label{fig:liidapril9}"
+  },
+  {
+   "file": "3-methodology.tex",
+   "line": 96,
+   "token": "@id(fig:liidapril10)",
+   "wrapper": "?",
+   "context": "\\subfigure[] { \\label{fig:liidapril10}"
+  },
+  {
+   "file": "3-methodology.tex",
+   "line": 100,
+   "token": "@id(fig:liidapril11)",
+   "wrapper": "?",
+   "context": "\\subfigure[] { \\label{fig:liidapril11}"
+  },
+  {
+   "file": "3-methodology.tex",
+   "line": 103,
+   "token": "@id(fig:liidapril12)",
+   "wrapper": "?",
+   "context": "\\subfigure[] { \\label{fig:liidapril12}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "fig:ldapril9",
+   "file": "3-methodology.xtex",
+   "line": 113,
+   "message": "identifier `fig:ldapril9` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:ldapril9} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:liidapril9",
+   "file": "3-methodology.xtex",
+   "line": 113,
+   "message": "identifier `fig:liidapril9` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:liidapril9} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:ldapril10",
+   "file": "3-methodology.xtex",
+   "line": 125,
+   "message": "identifier `fig:ldapril10` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:ldapril10} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:liidapril10",
+   "file": "3-methodology.xtex",
+   "line": 125,
+   "message": "identifier `fig:liidapril10` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:liidapril10} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:ldapril11",
+   "file": "3-methodology.xtex",
+   "line": 144,
+   "message": "identifier `fig:ldapril11` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:ldapril11} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:liidapril11",
+   "file": "3-methodology.xtex",
+   "line": 144,
+   "message": "identifier `fig:liidapril11` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:liidapril11} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:ldapril12",
+   "file": "3-methodology.xtex",
+   "line": 166,
+   "message": "identifier `fig:ldapril12` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:ldapril12} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:liidapril12",
+   "file": "3-methodology.xtex",
+   "line": 166,
+   "message": "identifier `fig:liidapril12` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:liidapril12} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.031185,
+ "bibliography": {
+  "state": "complete",
+  "entries": 49
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

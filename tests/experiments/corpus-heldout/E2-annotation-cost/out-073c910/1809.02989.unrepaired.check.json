@@ -1,0 +1,36 @@
+{
+ "coverage": 0.012786,
+ "bibliography": {
+  "state": "complete",
+  "entries": 5
+ },
+ "diagnostics": [
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:2d_world_udacity_world",
+   "span": {
+    "file": "simultaneous_localization_and_mapping_using_rtabmap.xtex",
+    "offset": 24158,
+    "length": 31,
+    "line": 293,
+    "column": 7
+   },
+   "message": "identifier `fig:2d_world_udacity_world` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "simultaneous_localization_and_mapping_using_rtabmap.xtex",
+      "offset": 23510,
+      "length": 31,
+      "line": 284,
+      "column": 7
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "coverage": 0.022842,
+ "bibliography": {
+  "state": "complete",
+  "entries": 84
+ },
+ "diagnostics": [
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "equation",
+   "name": "eq:expected_loss",
+   "span": {
+    "file": "03app.xtex",
+    "offset": 1023,
+    "length": 21,
+    "line": 13,
+    "column": 17
+   },
+   "message": "identifier `eq:expected_loss` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "03app.xtex",
+      "offset": 819,
+      "length": 21,
+      "line": 9,
+      "column": 17
+     }
+    }
+   ]
+  }
+ ]
+}

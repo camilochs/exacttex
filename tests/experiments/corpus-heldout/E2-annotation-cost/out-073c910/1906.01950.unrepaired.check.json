@@ -1,0 +1,41 @@
+{
+ "coverage": 0.042316,
+ "bibliography": {
+  "state": "complete",
+  "entries": 42
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 16342,
+    "length": 12,
+    "line": 171,
+    "column": 25
+   },
+   "message": "`@ref(lindas)` is inside an argument of `\\textsuperscript`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 58682,
+    "length": 9,
+    "line": 589,
+    "column": 945
+   },
+   "message": "`@ref(mex)` is inside an argument of `\\textsuperscript`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

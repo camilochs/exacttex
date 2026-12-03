@@ -1,0 +1,25 @@
+{
+ "coverage": 0.030407,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "the document declares no bibliography"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "SEIR_Approximant_Final.xtex",
+    "offset": 2679,
+    "length": 89,
+    "line": 62,
+    "column": 15
+   },
+   "message": "citation checking unavailable: the document declares no bibliography",
+   "related": []
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "paper": "2011.14965",
+ "main": "access.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "access.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 5,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "introduction.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 3,
+   "ids": 1,
+   "refs": 2,
+   "imports": 0,
+   "left": 4,
+   "reason": ""
+  },
+  {
+   "file": "backgroud.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 5,
+   "ids": 0,
+   "refs": 15,
+   "imports": 0,
+   "left": 6,
+   "reason": ""
+  },
+  {
+   "file": "approach.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 2,
+   "refs": 22,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "experiments.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 8,
+   "refs": 18,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "conclusion.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 10,
+  "the identifier is outside the grammar's ident": 1
+ },
+ "check_exit": 1,
+ "coverage": 0.034058,
+ "bibliography": {
+  "state": "complete",
+  "entries": 38
+ },
+ "errors": [
+  {
+   "code": "XT1020",
+   "name": "algo:training",
+   "file": "approach.xtex",
+   "line": 61,
+   "message": "prose says `Algorithm` but `algo:training` is a figure"
+  }
+ ],
+ "advisories": {}
+}

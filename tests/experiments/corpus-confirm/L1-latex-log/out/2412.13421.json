@@ -1,0 +1,36 @@
+{
+ "paper": "2412.13421",
+ "main": "main.tex",
+ "exit": 0,
+ "secs": 3.7,
+ "pdf": true,
+ "log": true,
+ "shipped_bbl": false,
+ "latex_errors": 0,
+ "undefined_references": [],
+ "undefined_citations": [
+  "praher2021veracity"
+ ],
+ "labels_defined_twice": [],
+ "aux_labels": {
+  "sec:intro": "Doc-Start",
+  "sec:related": "Doc-Start",
+  "sec:experiments": "Doc-Start",
+  "tab:hyperparameters": "table.caption.1",
+  "tab:model_performance": "table.caption.3",
+  "tab:outofdomain": "table.caption.4",
+  "fig:auc-roc": "figure.caption.2",
+  "tab:multimodality": "table.caption.5",
+  "fig:multiculture": "figure.caption.6",
+  "fig:xai_heatmap": "figure.caption.8",
+  "tab:case study": "table.caption.7",
+  "fig:xai_overlap_heatmap": "figure.caption.9",
+  "sec:xai": "table.caption.7",
+  "tab:xai_fidelity1": "table.caption.10",
+  "tab:xai_fidelity2": "table.caption.11",
+  "sec:discussion": "table.caption.11",
+  "fig:pipeline": "figure.caption.12",
+  "sec:conclusion": "figure.caption.12",
+  "LastPage": "page.13"
+ }
+}

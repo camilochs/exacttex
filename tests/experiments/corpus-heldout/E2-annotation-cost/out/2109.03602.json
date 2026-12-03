@@ -1,0 +1,277 @@
+{
+ "paper": "2109.03602",
+ "main": "paper.tex",
+ "files": [
+  {
+   "file": "paper.tex",
+   "chars_before": 142823,
+   "chars_after": 142724,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 142823,
+ "chars_after": 142724,
+ "delta_pct": -0.0693165666594316,
+ "unrepaired": {
+  "chars_after": 142682,
+  "chars_before": 142823,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.018657,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "`references.bib` could not be read"
+  },
+  "errors": 0,
+  "advisories": 1,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.09872359493919047
+ },
+ "stats": {
+  "cite_cmds_live": 86,
+  "cite_keys_live": 124,
+  "cite_with_optarg_or_star": 7,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 47,
+  "labels_outside_grammar": 0,
+  "refs_live": 0,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 88,
+  "float_envs": 11,
+  "cite_cmds_annotated": 66,
+  "cite_keys_annotated": 104,
+  "ids_annotated": 33,
+  "refs_annotated": 0,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 27,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "paper.tex",
+   "line": 544,
+   "token": "@cite(ExtendedVersion)",
+   "wrapper": "?",
+   "context": "paper, which can be found in the appendices in the extended version~\\cite{ExtendedVersion}.\\fi"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1550,
+   "token": "@citet(ExtendedVersion)",
+   "wrapper": "?",
+   "context": "\\ifExtended \\cref{app} as \\cref{defn:assn-sem}\\else \\citet{ExtendedVersion}\\fi. For"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1602,
+   "token": "@citet(ExtendedVersion)",
+   "wrapper": "?",
+   "context": "We relegate its definition to \\ifExtended \\cref{defn:local-valid} in \\cref{app}\\else \\citet{ExtendedVersion}\\fi."
+  },
+  {
+   "file": "paper.tex",
+   "line": 1663,
+   "token": "@citet(ExtendedVersion)",
+   "wrapper": "?",
+   "context": "formally in \\ifExtended \\cref{app} as \\cref{defn:triple}\\else \\citet{ExtendedVersion}\\fi. Its formal definition uses"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1688,
+   "token": "@citet(ExtendedVersion)",
+   "wrapper": "?",
+   "context": "safety} (\\ifExtended \\cref{defn:safe} in \\cref{app}\\else defined in \\citet{ExtendedVersion}\\fi). Configuration safety"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1711,
+   "token": "@citet(ExtendedVersion)",
+   "wrapper": "?",
+   "context": "(\\cref{defn:pcons})\\else \\citet{ExtendedVersion}\\fi."
+  },
+  {
+   "file": "paper.tex",
+   "line": 1798,
+   "token": "@citet(ExtendedVersion)",
+   "wrapper": "?",
+   "context": "The definitions of local relational validity (\\ifExtended \\cref{defn:local-valid}\\else see \\citet{ExtendedVersion}\\fi)"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1848,
+   "token": "@citet(ExtendedVersion)",
+   "wrapper": "?",
+   "context": "is sketched in \\ifExtended \\cref{spinlock}, in \\cref{app:proofs-spinlock}\\else \\citet{ExtendedVersion}\\fi."
+  },
+  {
+   "file": "paper.tex",
+   "line": 1949,
+   "token": "@citet(ExtendedVersion)",
+   "wrapper": "?",
+   "context": "The proof sketch for this example appears in \\ifExtended \\cref{app:proofs-spinlock-clas}\\else \\citet{ExtendedVersion}\\fi."
+  },
+  {
+   "file": "paper.tex",
+   "line": 2110,
+   "token": "@citet(ExtendedVersion)",
+   "wrapper": "?",
+   "context": "(see \\ifExtended \\cref{app:syncchannel-proof}\\else \\citet{ExtendedVersion}\\fi)."
+  },
+  {
+   "file": "paper.tex",
+   "line": 2114,
+   "token": "@citet(ExtendedVersion)",
+   "wrapper": "?",
+   "context": "The proof sketch appears in \\ifExtended \\cref{app:syncchannel-proof}\\else \\citet{ExtendedVersion}\\fi."
+  },
+  {
+   "file": "paper.tex",
+   "line": 2140,
+   "token": "@citet(ExtendedVersion)",
+   "wrapper": "?",
+   "context": "\\ifExtended \\cref{fig:baseline} (in \\cref{app:baseline})\\else \\citet{ExtendedVersion}\\fi. We constructed this implementation by taking the"
+  },
+  {
+   "file": "paper.tex",
+   "line": 2312,
+   "token": "@id(app)",
+   "wrapper": "?",
+   "context": "\\section{Formal Definitions}\\label{app}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 2318,
+   "token": "@id(app:assertion)",
+   "wrapper": "?",
+   "context": "\\subsection{Assertion Semantics}\\label{app:assertion}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 2319,
+   "token": "@id(defn:assn-sem)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[Assertion Semantics]\\label{defn:assn-sem}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 2356,
+   "token": "@id(defn:local-valid)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[Local Relational Validity]\\label{defn:local-valid}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 2439,
+   "token": "@citet(Vafeiadis_Narayan_13)",
+   "wrapper": "?",
+   "context": "memory model, introduced in~\\citet{Vafeiadis_Narayan_13}."
+  },
+  {
+   "file": "paper.tex",
+   "line": 2441,
+   "token": "@id(defn:pcons)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[Partial Consistency]\\label{defn:pcons}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 2456,
+   "token": "@id(defn:safe)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[Configuration Safety]\\label{defn:safe}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 2487,
+   "token": "@id(defn:triple)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[Relational Validity]\\label{defn:triple}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 2501,
+   "token": "@id(app:proofs)",
+   "wrapper": "?",
+   "context": "\\section{Proof Sketches for Case Studies}\\label{app:proofs}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 2503,
+   "token": "@id(app:proofs-spinlock)",
+   "wrapper": "?",
+   "context": "\\subsection{The Spinlock}\\label{app:proofs-spinlock}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 2523,
+   "token": "@id(spinlock)",
+   "wrapper": "?",
+   "context": "\\label{spinlock}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 2526,
+   "token": "@id(app:proofs-spinlock-clas)",
+   "wrapper": "?",
+   "context": "\\subsection{Mixed-Sensitivity Mutex}\\label{app:proofs-spinlock-clas}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 2568,
+   "token": "@id(app:syncchannel-proof)",
+   "wrapper": "?",
+   "context": "\\subsection{Release/Acquire Synchronous Channel}\\label{app:syncchannel-proof}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 2741,
+   "token": "@id(app:baseline)",
+   "wrapper": "?",
+   "context": "\\section{Sequentially-Consistent Channel Implementation}\\label{app:baseline}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 2794,
+   "token": "@id(fig:baseline)",
+   "wrapper": "caption",
+   "context": "\\caption{The sequentially-consistent synchronous channel implementation (baseline).\\label{fig:baseline}}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.018651,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`references.bib` could not be read"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "paper.xtex",
+    "offset": 14859,
+    "length": 104,
+    "line": 419,
+    "column": 13
+   },
+   "message": "citation checking unavailable: `references.bib` could not be read",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

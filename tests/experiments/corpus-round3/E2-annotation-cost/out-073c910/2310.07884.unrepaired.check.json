@@ -1,0 +1,57 @@
+{
+ "coverage": 0.010196,
+ "bibliography": {
+  "state": "complete",
+  "entries": 64
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "supplement_content.xtex",
+    "offset": 6582,
+    "length": 21,
+    "line": 152,
+    "column": 31
+   },
+   "message": "`@ref(lm:adv-strategy)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "supplement_content.xtex",
+    "offset": 24682,
+    "length": 30,
+    "line": 415,
+    "column": 31
+   },
+   "message": "`@ref(lemma:supp-delta_dist_lb)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "supplement_content.xtex",
+    "offset": 27177,
+    "length": 21,
+    "line": 451,
+    "column": 31
+   },
+   "message": "`@ref(lm:supp-max_sup)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

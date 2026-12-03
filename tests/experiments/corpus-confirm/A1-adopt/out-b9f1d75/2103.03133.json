@@ -1,0 +1,106 @@
+{
+ "paper": "2103.03133",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 6,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "texts/1_introduction.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 5,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "texts/2_related_work.tex",
+   "converted": true,
+   "citations": 20,
+   "citation_keys": 20,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "texts/3_materials_and_methods.tex",
+   "converted": true,
+   "citations": 27,
+   "citation_keys": 27,
+   "ids": 4,
+   "refs": 4,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "texts/4_results.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 2,
+   "refs": 2,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "texts/5_discussion.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 0,
+   "refs": 1,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "texts/6_conclusion.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "\\input is converted in the root file only": 5
+ },
+ "check_exit": 0,
+ "coverage": 0.04055,
+ "bibliography": {
+  "state": "complete",
+  "entries": 35
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "texts/1_introduction.tex": "identical",
+  "texts/2_related_work.tex": "identical",
+  "texts/3_materials_and_methods.tex": "identical",
+  "texts/4_results.tex": "identical",
+  "texts/5_discussion.tex": "identical",
+  "texts/6_conclusion.tex": "identical"
+ }
+}

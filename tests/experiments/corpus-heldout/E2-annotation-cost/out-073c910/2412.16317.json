@@ -1,0 +1,246 @@
+{
+ "paper": "2412.16317",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 116639,
+   "chars_after": 116501,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 116639,
+ "chars_after": 116501,
+ "delta_pct": -0.11831377155153937,
+ "unrepaired": {
+  "chars_after": 116501,
+  "chars_before": 116639,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.039737,
+  "bibliography": {
+   "state": "complete",
+   "entries": 274
+  },
+  "errors": 3,
+  "advisories": 21,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.11831377155153937
+ },
+ "stats": {
+  "cite_cmds_live": 105,
+  "cite_keys_live": 129,
+  "cite_with_optarg_or_star": 18,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 46,
+  "labels_outside_grammar": 0,
+  "refs_live": 75,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 4,
+  "float_envs": 13,
+  "cite_cmds_annotated": 76,
+  "cite_keys_annotated": 95,
+  "ids_annotated": 46,
+  "refs_annotated": 63,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 2,
+  "leaks_reverted": 21,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 212,
+   "token": "@cite(epstein1903theorieI,epstein1903theorieII)",
+   "wrapper": "?",
+   "context": "compared to the original notation introduced by Epstein \\cite{epstein1903theorieI,epstein1903theorieII}."
+  },
+  {
+   "file": "main.tex",
+   "line": 398,
+   "token": "@cite(riemann)",
+   "wrapper": "new",
+   "context": "\\new{Closely related decompositions already appear in the classical literature. Riemann's meromorphic continuation of the Riemann zeta function uses a correspon"
+  },
+  {
+   "file": "main.tex",
+   "line": 398,
+   "token": "@cite(epstein1903theorieI,epstein1903theorieII)",
+   "wrapper": "?",
+   "context": "\\new{Closely related decompositions already appear in the classical literature. Riemann's meromorphic continuation of the Riemann zeta function uses a correspon"
+  },
+  {
+   "file": "main.tex",
+   "line": 398,
+   "token": "@cite(ewald1921berechnung)",
+   "wrapper": "?",
+   "context": "\\new{Closely related decompositions already appear in the classical literature. Riemann's meromorphic continuation of the Riemann zeta function uses a correspon"
+  },
+  {
+   "file": "main.tex",
+   "line": 629,
+   "token": "@cite(buchheitEpsteinZetaMethod2025,robles-navarroExactLatticeSummations2025)",
+   "wrapper": "new",
+   "context": "$\\bm x$, $\\bm y$ and $\\nu$. Since holomorphy implies smoothness, the theorem guarantees the existence of arbitrary higher-order derivatives of the Epstein zeta "
+  },
+  {
+   "file": "main.tex",
+   "line": 629,
+   "token": "@cite(buchheitZetaExpansionLongrange2025)",
+   "wrapper": "?",
+   "context": "$\\bm x$, $\\bm y$ and $\\nu$. Since holomorphy implies smoothness, the theorem guarantees the existence of arbitrary higher-order derivatives of the Epstein zeta "
+  },
+  {
+   "file": "main.tex",
+   "line": 750,
+   "token": "@cite(denlinger2017fast,wood1902xlii,bruno2020evaluation)",
+   "wrapper": "new",
+   "context": "for some sufficiently regular function \\(f\\). In order to evaluate the integral precisely, specialised quadrature rules are required that take into account the "
+  },
+  {
+   "file": "main.tex",
+   "line": 1276,
+   "token": "@cite(SpecialFunctions_jl)",
+   "wrapper": "new",
+   "context": "We address this problem and provide a fast and precise implementation based on the work of \\cite{gautschi,gil} that evaluates the incomplete Gamma function to f"
+  },
+  {
+   "file": "main.tex",
+   "line": 1352,
+   "token": "@ref(fig:gammatm)",
+   "wrapper": "?",
+   "context": "The error of our algorithm in comparison with high-precision reference values is shown in Figure~\\ref{fig:gammatm}."
+  },
+  {
+   "file": "main.tex",
+   "line": 1358,
+   "token": "@cite(arb)",
+   "wrapper": "?",
+   "context": "In comparison, the median evaluation time of the incomplete gamma function to double precision in the arbitrary-precision C library Arb/Flint \\cite{arb} over th"
+  },
+  {
+   "file": "main.tex",
+   "line": 1364,
+   "token": "@cite(greengard2019algorithm)",
+   "wrapper": "new",
+   "context": "\\new{We note recent developments on $\\mathcal O(1)$ algorithms for the evaluation of the upper incomplete gamma function in \\cite{greengard2019algorithm}. Howev"
+  },
+  {
+   "file": "main.tex",
+   "line": 1376,
+   "token": "@ref(fig:gammareg)",
+   "wrapper": "?",
+   "context": "which follows directly from \\cite[6.5.32]{abramowitz}. Specifically, we use this expansion in the regions $\\nu\\in (-1,5)$ and $|\\bm z|\\ge 3.15$, or $\\nu\\in (-20"
+  },
+  {
+   "file": "main.tex",
+   "line": 1525,
+   "token": "@ref(tab:defanalyticsums)",
+   "wrapper": "?",
+   "context": "Number of calls and fraction of CPU time spent in the different functions of \\hyperref[alg]{Algorithm 1} for the benchmark functions defined in Table~\\ref{tab:d"
+  },
+  {
+   "file": "main.tex",
+   "line": 1526,
+   "token": "@ref(tab:defanalyticsums)",
+   "wrapper": "?",
+   "context": "Each entry gives the total number of calls and the percentage of the total runtime for the sums in Table~\\ref{tab:defanalyticsums}, evaluated for a range of val"
+  },
+  {
+   "file": "main.tex",
+   "line": 1526,
+   "token": "@ref(fig:epsteinerror)",
+   "wrapper": "?",
+   "context": "Each entry gives the total number of calls and the percentage of the total runtime for the sums in Table~\\ref{tab:defanalyticsums}, evaluated for a range of val"
+  },
+  {
+   "file": "main.tex",
+   "line": 1627,
+   "token": "@ref(tab:stability)",
+   "wrapper": "?",
+   "context": "\\new{We verify the numerical stability of our method with respect to $\\bm x$ and $\\bm y$ by comparison with an arbitrary-precision implementation of our method "
+  },
+  {
+   "file": "main.tex",
+   "line": 1627,
+   "token": "@ref(sec:ogammaalg)",
+   "wrapper": "?",
+   "context": "\\new{We verify the numerical stability of our method with respect to $\\bm x$ and $\\bm y$ by comparison with an arbitrary-precision implementation of our method "
+  },
+  {
+   "file": "main.tex",
+   "line": 1629,
+   "token": "@ref(tab:percentages)",
+   "wrapper": "new",
+   "context": "\\new{Finally, Table~\\ref{tab:percentages} summarizes both the number of function calls and the runtime percentages for the complete summand function and for the"
+  },
+  {
+   "file": "main.tex",
+   "line": 1629,
+   "token": "@ref(tab:defanalyticsums)",
+   "wrapper": "?",
+   "context": "\\new{Finally, Table~\\ref{tab:percentages} summarizes both the number of function calls and the runtime percentages for the complete summand function and for the"
+  },
+  {
+   "file": "main.tex",
+   "line": 1815,
+   "token": "@cite(buchheitZetaExpansionLongrange2025)",
+   "wrapper": "new",
+   "context": "This method forms the foundation for an ongoing rigorous investigation of the influence of many-body interactions on the stability of \\new{three-dimensional} cr"
+  },
+  {
+   "file": "main.tex",
+   "line": 1963,
+   "token": "@ref(theorem:trunc)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorem \\ref{theorem:trunc}]"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1004",
+   "name": "fig:perfacc",
+   "file": "main.xtex",
+   "line": 1476,
+   "message": "reference `fig:perfacc` requires figure, but its target is table",
+   "classification": "prefix-class mismatch on a real document [target classed as table]: `fig:` prefix; the paper uses \\appendix",
+   "reverted": true
+  },
+  {
+   "code": "XT1004",
+   "name": "fig:perfacc",
+   "file": "main.xtex",
+   "line": 1564,
+   "message": "reference `fig:perfacc` requires figure, but its target is table",
+   "classification": "prefix-class mismatch on a real document [target classed as table]: `fig:` prefix; the paper uses \\appendix",
+   "reverted": true
+  },
+  {
+   "code": "XT1020",
+   "name": "fig:perfacc",
+   "file": "main.xtex",
+   "line": 1564,
+   "message": "prose says `Figure` but `fig:perfacc` is a table",
+   "classification": "prose-word mismatch on a real document [target classed as table]: `fig:` prefix; the paper uses \\appendix",
+   "reverted": false
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.039446,
+ "bibliography": {
+  "state": "complete",
+  "entries": 274
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

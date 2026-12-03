@@ -1,0 +1,142 @@
+{
+ "paper": "2207.00495",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 14850,
+   "chars_after": 14914,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 8
+  },
+  {
+   "file": "sections/introduction.tex",
+   "chars_before": 37475,
+   "chars_after": 37457,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/karma.tex",
+   "chars_before": 19479,
+   "chars_after": 19473,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/model.tex",
+   "chars_before": 54546,
+   "chars_after": 54462,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/strategymodeling.tex",
+   "chars_before": 11843,
+   "chars_after": 11825,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/numerical.tex",
+   "chars_before": 42224,
+   "chars_after": 42185,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/conclusion.tex",
+   "chars_before": 2204,
+   "chars_after": 2201,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/computation.tex",
+   "chars_before": 5363,
+   "chars_after": 5354,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/alpha1.tex",
+   "chars_before": 6335,
+   "chars_after": 6323,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 9,
+ "chars_before": 194319,
+ "chars_after": 194194,
+ "delta_pct": -0.06432721452868737,
+ "unrepaired": {
+  "chars_after": 194194,
+  "chars_before": 194319,
+  "converted_files": 9,
+  "check_exit": 0,
+  "coverage": 0.025948,
+  "bibliography": {
+   "state": "complete",
+   "entries": 114
+  },
+  "errors": 0,
+  "advisories": 2,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.06432721452868737
+ },
+ "stats": {
+  "cite_cmds_live": 65,
+  "cite_keys_live": 82,
+  "cite_with_optarg_or_star": 7,
+  "cite_keys_outside_grammar": 1,
+  "other_cite_cmds": 0,
+  "labels_live": 63,
+  "labels_outside_grammar": 0,
+  "refs_live": 67,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 36,
+  "float_envs": 8,
+  "cite_cmds_annotated": 55,
+  "cite_keys_annotated": 71,
+  "ids_annotated": 63,
+  "refs_annotated": 67,
+  "inputs_root": 8,
+  "inputs_imported": 8,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 2,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "sections/model.tex",
+   "line": 359,
+   "token": "@cite(treves1967topological)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[Equismall at infinity, \\cite{treves1967topological}~p.451]"
+  },
+  {
+   "file": "sections/alpha1.tex",
+   "line": 8,
+   "token": "@cite(bertsekas2007dynamic)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}[\\cite{bertsekas2007dynamic}~Propositions~4.2.1--4.2.2]"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.025948,
+ "bibliography": {
+  "state": "complete",
+  "entries": 114
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

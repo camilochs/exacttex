@@ -1,0 +1,71 @@
+{
+ "paper": "1809.02428",
+ "main": "template.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "template.tex",
+   "converted": true,
+   "citations": 12,
+   "citation_keys": 18,
+   "ids": 5,
+   "refs": 13,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 0,
+ "coverage": 0.027099,
+ "bibliography": {
+  "state": "complete",
+  "entries": 12
+ },
+ "errors": [],
+ "advisories": {
+  "XT2004": 5
+ },
+ "advisory_items": [
+  {
+   "code": "XT2004",
+   "name": "rq:stag",
+   "file": "template.xtex",
+   "line": 207,
+   "message": "identifier `rq:stag` is declared by no `\\label`; `\\rtask{rq:stag}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "rq:mtl",
+   "file": "template.xtex",
+   "line": 208,
+   "message": "identifier `rq:mtl` is declared by no `\\label`; `\\rtask{rq:mtl}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "rq:sts",
+   "file": "template.xtex",
+   "line": 209,
+   "message": "identifier `rq:sts` is declared by no `\\label`; `\\rtask{rq:sts}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "rq:multiling",
+   "file": "template.xtex",
+   "line": 210,
+   "message": "identifier `rq:multiling` is declared by no `\\label`; `\\rtask{rq:multiling}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "rq:mmmt",
+   "file": "template.xtex",
+   "line": 211,
+   "message": "identifier `rq:mmmt` is declared by no `\\label`; `\\rtask{rq:mmmt}` may declare it, and the check cannot tell"
+  }
+ ],
+ "build_exit": 0,
+ "identity": {
+  "template.tex": "identical"
+ }
+}

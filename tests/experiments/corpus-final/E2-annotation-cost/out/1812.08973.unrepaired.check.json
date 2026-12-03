@@ -1,0 +1,121 @@
+{
+ "coverage": 0.02042,
+ "bibliography": {
+  "state": "complete",
+  "entries": 31
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "DeeDuk1",
+   "span": {
+    "file": "IEEESHT.xtex",
+    "offset": 59440,
+    "length": 7,
+    "line": 691,
+    "column": 730
+   },
+   "message": "identifier `DeeDuk1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "DeeDuk1",
+   "span": {
+    "file": "IEEESHT.xtex",
+    "offset": 68298,
+    "length": 7,
+    "line": 736,
+    "column": 736
+   },
+   "message": "identifier `DeeDuk1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "DeeDuk1",
+   "span": {
+    "file": "IEEESHT.xtex",
+    "offset": 70078,
+    "length": 7,
+    "line": 737,
+    "column": 1003
+   },
+   "message": "identifier `DeeDuk1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "IEEESHT.xtex",
+    "offset": 61754,
+    "length": 9,
+    "line": 708,
+    "column": 56
+   },
+   "message": "`@id(com1)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "IEEESHT.xtex",
+    "offset": 61821,
+    "length": 9,
+    "line": 709,
+    "column": 56
+   },
+   "message": "`@id(com2)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "IEEESHT.xtex",
+    "offset": 65582,
+    "length": 11,
+    "line": 729,
+    "column": 167
+   },
+   "message": "`@id(DeeDuk)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "IEEESHT.xtex",
+    "offset": 65810,
+    "length": 12,
+    "line": 730,
+    "column": 215
+   },
+   "message": "`@id(DeeDuk1)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

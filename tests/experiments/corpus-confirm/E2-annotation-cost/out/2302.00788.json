@@ -1,0 +1,89 @@
+{
+ "paper": "2302.00788",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 33748,
+   "chars_after": 33715,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 33748,
+ "chars_after": 33715,
+ "delta_pct": -0.09778357235984354,
+ "unrepaired": {
+  "chars_after": 33709,
+  "chars_before": 33748,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.024206,
+  "bibliography": {
+   "state": "complete",
+   "entries": 130
+  },
+  "errors": 1,
+  "advisories": 0,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.11556240369799692
+ },
+ "stats": {
+  "cite_cmds_live": 34,
+  "cite_keys_live": 58,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 9,
+  "other_cite_cmds": 0,
+  "labels_live": 13,
+  "labels_outside_grammar": 0,
+  "refs_live": 8,
+  "refs_outside_grammar": 6,
+  "other_ref_cmds": 2,
+  "float_envs": 6,
+  "cite_cmds_annotated": 25,
+  "cite_keys_annotated": 27,
+  "ids_annotated": 11,
+  "refs_annotated": 2,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 2,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [
+  {
+   "code": "XT1001",
+   "name": "sec1:express",
+   "file": "main.xtex",
+   "line": 160,
+   "message": "identifier `sec1:express` is already declared",
+   "classification": "real: \\label{sec1:express} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "sec1:express",
+   "file": "main.xtex",
+   "line": 105,
+   "message": "identifier `sec1:express` is already declared by a `\\label{sec1:express}` in the source",
+   "classification": "real: \\label{sec1:express} appears 2x in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.023194,
+ "bibliography": {
+  "state": "complete",
+  "entries": 130
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

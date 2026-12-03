@@ -1,0 +1,70 @@
+{
+ "paper": "1802.01881",
+ "main": "GirthRegular_arXiv.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "GirthRegular_arXiv.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 3,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "GirthRegular_preamble.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "GirthRegular_theorems.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "GirthRegular.tex",
+   "converted": true,
+   "citations": 13,
+   "citation_keys": 14,
+   "ids": 44,
+   "refs": 95,
+   "imports": 0,
+   "left": 5,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a star or an optional argument keeps the citation as written": 5
+ },
+ "check_exit": 0,
+ "coverage": 0.03128,
+ "bibliography": {
+  "state": "complete",
+  "entries": 16
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "GirthRegular_arXiv.tex": "identical",
+  "GirthRegular_preamble.tex": "identical",
+  "GirthRegular_theorems.tex": "identical",
+  "GirthRegular.tex": "identical"
+ }
+}

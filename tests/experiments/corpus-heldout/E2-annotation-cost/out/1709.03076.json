@@ -1,0 +1,113 @@
+{
+ "paper": "1709.03076",
+ "main": "arxiv3_2018.tex",
+ "files": [
+  {
+   "file": "arxiv3_2018.tex",
+   "chars_before": 102303,
+   "chars_after": 102303,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 102303,
+ "chars_after": 102303,
+ "delta_pct": 0.0,
+ "unrepaired": {
+  "chars_after": 102288,
+  "chars_before": 102303,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.014846,
+  "bibliography": {
+   "state": "complete",
+   "entries": 55
+  },
+  "errors": 2,
+  "advisories": 2,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.014662326617987742
+ },
+ "stats": {
+  "cite_cmds_live": 52,
+  "cite_keys_live": 73,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 1,
+  "other_cite_cmds": 0,
+  "labels_live": 5,
+  "labels_outside_grammar": 0,
+  "refs_live": 0,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 11,
+  "cite_cmds_annotated": 51,
+  "cite_keys_annotated": 60,
+  "ids_annotated": 0,
+  "refs_annotated": 0,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 3,
+  "leaks_reverted": 2,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "arxiv3_2018.tex",
+   "line": 777,
+   "token": "@id(fig:first)",
+   "wrapper": "centering",
+   "context": "\\centering{\\label{fig:first}\\includegraphics[]{SwissMun2018.png}}"
+  },
+  {
+   "file": "arxiv3_2018.tex",
+   "line": 938,
+   "token": "@id(fig:first)",
+   "wrapper": "centering",
+   "context": "\\centering{\\label{fig:first}\\includegraphics[]{chromiters.png}}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1001",
+   "name": "my-label",
+   "file": "arxiv3_2018.xtex",
+   "line": 1050,
+   "message": "identifier `my-label` is already declared",
+   "classification": "real: \\label{my-label} appears 3x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "my-label",
+   "file": "arxiv3_2018.xtex",
+   "line": 1058,
+   "message": "identifier `my-label` is already declared",
+   "classification": "real: \\label{my-label} appears 3x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "my-label",
+   "file": "arxiv3_2018.xtex",
+   "line": 975,
+   "message": "identifier `my-label` is already declared by a `\\label{my-label}` in the source",
+   "classification": "real: \\label{my-label} appears 3x in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.014463,
+ "bibliography": {
+  "state": "complete",
+  "entries": 55
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

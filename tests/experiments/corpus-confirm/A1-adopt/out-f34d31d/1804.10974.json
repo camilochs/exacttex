@@ -1,0 +1,129 @@
+{
+ "paper": "1804.10974",
+ "main": "acl2018.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "acl2018.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 8,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "intro.tex",
+   "converted": true,
+   "citations": 11,
+   "citation_keys": 17,
+   "ids": 1,
+   "refs": 4,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "theory.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 4,
+   "ids": 4,
+   "refs": 5,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "connection.tex",
+   "converted": true,
+   "citations": 4,
+   "citation_keys": 6,
+   "ids": 5,
+   "refs": 2,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "algo.tex",
+   "converted": true,
+   "citations": 11,
+   "citation_keys": 11,
+   "ids": 5,
+   "refs": 11,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "related.tex",
+   "converted": true,
+   "citations": 13,
+   "citation_keys": 14,
+   "ids": 0,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "exp.tex",
+   "converted": true,
+   "citations": 19,
+   "citation_keys": 20,
+   "ids": 7,
+   "refs": 13,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "conc.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "appendix.tex",
+   "converted": true,
+   "citations": 12,
+   "citation_keys": 13,
+   "ids": 15,
+   "refs": 11,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 0,
+ "coverage": 0.050858,
+ "bibliography": {
+  "state": "complete",
+  "entries": 36
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "acl2018.tex": "identical but for the extension an import writes",
+  "intro.tex": "identical",
+  "theory.tex": "identical",
+  "connection.tex": "identical",
+  "algo.tex": "identical",
+  "related.tex": "identical",
+  "exp.tex": "identical",
+  "conc.tex": "identical",
+  "appendix.tex": "identical"
+ }
+}

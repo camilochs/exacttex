@@ -1,0 +1,41 @@
+{
+ "coverage": 0.01774,
+ "bibliography": {
+  "state": "complete",
+  "entries": 19
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sigma19-086.xtex",
+    "offset": 25216,
+    "length": 19,
+    "line": 411,
+    "column": 32
+   },
+   "message": "`@ref(thm:alg_indep)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sigma19-086.xtex",
+    "offset": 46987,
+    "length": 25,
+    "line": 866,
+    "column": 32
+   },
+   "message": "`@ref(thm:main_ramificant)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

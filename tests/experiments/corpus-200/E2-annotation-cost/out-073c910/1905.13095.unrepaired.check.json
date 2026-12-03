@@ -1,0 +1,41 @@
+{
+ "coverage": 0.021211,
+ "bibliography": {
+  "state": "complete",
+  "entries": 23
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "paperQuantum.xtex",
+    "offset": 26609,
+    "length": 11,
+    "line": 277,
+    "column": 29
+   },
+   "message": "`@cite(LL16)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "paperQuantum.xtex",
+    "offset": 107972,
+    "length": 17,
+    "line": 1195,
+    "column": 63
+   },
+   "message": "`@ref(alg:BFSlist)` is inside an argument of `\\Comment`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

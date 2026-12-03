@@ -1,0 +1,45 @@
+{
+ "paper": "1709.03076",
+ "main": "arxiv3_2018.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "arxiv3_2018.tex",
+   "converted": true,
+   "citations": 51,
+   "citation_keys": 60,
+   "ids": 3,
+   "refs": 0,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 1
+ },
+ "check_exit": 1,
+ "coverage": 0.014845,
+ "bibliography": {
+  "state": "complete",
+  "entries": 55
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "my-label",
+   "file": "arxiv3_2018.xtex",
+   "line": 1050,
+   "message": "identifier `my-label` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "my-label",
+   "file": "arxiv3_2018.xtex",
+   "line": 1058,
+   "message": "identifier `my-label` is already declared"
+  }
+ ],
+ "advisories": {}
+}

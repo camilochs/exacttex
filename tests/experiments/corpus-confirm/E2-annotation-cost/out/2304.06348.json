@@ -1,0 +1,744 @@
+{
+ "paper": "2304.06348",
+ "main": "Main.tex",
+ "files": [
+  {
+   "file": "Main.tex",
+   "chars_before": 9991,
+   "chars_after": 10103,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 10
+  },
+  {
+   "file": "notation.tex",
+   "chars_before": 12143,
+   "chars_after": 12143,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "introproper.tex",
+   "chars_before": 15147,
+   "chars_after": 15147,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "prelims.tex",
+   "chars_before": 7798,
+   "chars_after": 7795,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "easypart.tex",
+   "chars_before": 2193,
+   "chars_after": 2190,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "decidability.tex",
+   "chars_before": 34132,
+   "chars_after": 34126,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "partition-width.tex",
+   "chars_before": 72382,
+   "chars_after": 72355,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "closedness_under_mso_interpretations.tex",
+   "chars_before": 9834,
+   "chars_after": 9834,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "preservation-definitions.tex",
+   "chars_before": 3708,
+   "chars_after": 3696,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "clique-vs-hyperclique.tex",
+   "chars_before": 6017,
+   "chars_after": 6011,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "prelims-second.tex",
+   "chars_before": 8570,
+   "chars_after": 8564,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "erules-setup.tex",
+   "chars_before": 4678,
+   "chars_after": 4672,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "stratification.tex",
+   "chars_before": 5594,
+   "chars_after": 5591,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "layering.tex",
+   "chars_before": 7755,
+   "chars_after": 7746,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "conclusion.tex",
+   "chars_before": 2973,
+   "chars_after": 2973,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "app-logicoverview.tex",
+   "chars_before": 19761,
+   "chars_after": 19755,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "app-finiteuniversality.tex",
+   "chars_before": 5557,
+   "chars_after": 5554,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "appendices/fo-well-decoration.tex",
+   "chars_before": 3214,
+   "chars_after": 3214,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "appendices/appendix.tex",
+   "chars_before": 35751,
+   "chars_after": 35724,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "app-sec-9-proofs.tex",
+   "chars_before": 2682,
+   "chars_after": 2682,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "app-sec-5-proofs.tex",
+   "chars_before": 9653,
+   "chars_after": 9653,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "app-sec-4-proofs.tex",
+   "chars_before": 1433,
+   "chars_after": 1433,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 22,
+ "chars_before": 280966,
+ "chars_after": 280961,
+ "delta_pct": -0.0017795747528170668,
+ "unrepaired": {
+  "chars_after": 280895,
+  "chars_before": 280966,
+  "converted_files": 22,
+  "check_exit": 0,
+  "coverage": 0.008586,
+  "bibliography": {
+   "state": "complete",
+   "entries": 107
+  },
+  "errors": 0,
+  "advisories": 4,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.025269961490002348
+ },
+ "stats": {
+  "cite_cmds_live": 101,
+  "cite_keys_live": 138,
+  "cite_with_optarg_or_star": 19,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 66,
+  "labels_outside_grammar": 1,
+  "refs_live": 13,
+  "refs_outside_grammar": 2,
+  "other_ref_cmds": 93,
+  "float_envs": 2,
+  "cite_cmds_annotated": 35,
+  "cite_keys_annotated": 53,
+  "ids_annotated": 43,
+  "refs_annotated": 5,
+  "inputs_root": 21,
+  "inputs_imported": 21,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 2,
+  "defects_reverted": 0,
+  "leaks_reverted": 75,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "easypart.tex",
+   "line": 16,
+   "token": "@cite(God29FOLcomp)",
+   "wrapper": "?",
+   "context": "Thanks to this insight, we immediately obtain semidecidability of $\\textsc{Entailment}(\\mathrm{FO},\\!\\forall\\mathrm{SO})$: Exploiting the completeness of FO \\ci"
+  },
+  {
+   "file": "easypart.tex",
+   "line": 18,
+   "token": "@cite(LSTheorem)",
+   "wrapper": "?",
+   "context": "Said relation to FO also helps with co-semidecidability: as every model of $\\Phi \\wedge \\neg\\Psi^*$ can immediately serve as a witness of $\\Phi \\not\\models \\Psi"
+  },
+  {
+   "file": "decidability.tex",
+   "line": 29,
+   "token": "@id(tab:friendly)",
+   "wrapper": "caption",
+   "context": "\\caption{Width notions discussed in this article and their friendliness toward certain logics.\\label{tab:friendly}}"
+  },
+  {
+   "file": "decidability.tex",
+   "line": 38,
+   "token": "@cite(ROBERTSON198449)",
+   "wrapper": "?",
+   "context": "A somewhat less trivial example of a width measure is the popular notion of \\emph{treewidth} \\cite{ROBERTSON198449}."
+  },
+  {
+   "file": "decidability.tex",
+   "line": 60,
+   "token": "@cite(ICDT2023)",
+   "wrapper": "?",
+   "context": "Yet another example of a width measure is the notion of \\emph{cliquewidth} \\cite{ICDT2023}, denoted $\\fcn{cw}$, whose technical description is somewhat involved"
+  },
+  {
+   "file": "decidability.tex",
+   "line": 60,
+   "token": "@cite(CourEngBook)",
+   "wrapper": "?",
+   "context": "Yet another example of a width measure is the notion of \\emph{cliquewidth} \\cite{ICDT2023}, denoted $\\fcn{cw}$, whose technical description is somewhat involved"
+  },
+  {
+   "file": "decidability.tex",
+   "line": 60,
+   "token": "@cite(Cou04)",
+   "wrapper": "?",
+   "context": "Yet another example of a width measure is the notion of \\emph{cliquewidth} \\cite{ICDT2023}, denoted $\\fcn{cw}$, whose technical description is somewhat involved"
+  },
+  {
+   "file": "decidability.tex",
+   "line": 61,
+   "token": "@cite(GroheT04)",
+   "wrapper": "?",
+   "context": "Grohe and Tur\u00e1n's cliquewidth notion for finite instances of arbitrary arity \\cite{GroheT04}. %, the notion of multi-cliquewidth introduced by F\u00fcrer \\cite{Furer"
+  },
+  {
+   "file": "decidability.tex",
+   "line": 94,
+   "token": "@id(thm:decidablequerying)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}\\label{thm:decidablequerying}"
+  },
+  {
+   "file": "decidability.tex",
+   "line": 136,
+   "token": "@id(fig:algo)",
+   "wrapper": "?",
+   "context": "\\label{fig:algo}}"
+  },
+  {
+   "file": "decidability.tex",
+   "line": 140,
+   "token": "@id(ex:ALCHOIQb)",
+   "wrapper": "?",
+   "context": "\\begin{example}\\label{ex:ALCHOIQb}"
+  },
+  {
+   "file": "decidability.tex",
+   "line": 141,
+   "token": "@cite(RudolphG10)",
+   "wrapper": "?",
+   "context": "The proof of the previously long-standing open problem of decidability of UCQ entailment in the description logic $\\mathcal{ALCHOIQ}b$ \\cite{RudolphG10} can be "
+  },
+  {
+   "file": "decidability.tex",
+   "line": 170,
+   "token": "@cite(trakhtenbrot50)",
+   "wrapper": "?",
+   "context": "which forces every model's domain to be a finite total order with successor relation~$\\pred{S}$. Due to this, every countermodel for $\\Phi \\wedge \\Phi' \\models "
+  },
+  {
+   "file": "decidability.tex",
+   "line": 180,
+   "token": "@cite(BorgerGG1997)",
+   "wrapper": "?",
+   "context": "the majority of the prefix classes of FO with a decidable satisfiability problem \\cite{BorgerGG1997},"
+  },
+  {
+   "file": "decidability.tex",
+   "line": 181,
+   "token": "@cite(Mortimer75,GradelKV97)",
+   "wrapper": "?",
+   "context": "the two-variable fragment of FO (FO$^2$~\\cite{Mortimer75,GradelKV97}),"
+  },
+  {
+   "file": "decidability.tex",
+   "line": 182,
+   "token": "@cite(AndrekaNB98,Gradel99)",
+   "wrapper": "?",
+   "context": "the guarded fragment (GF~\\cite{AndrekaNB98,Gradel99}),"
+  },
+  {
+   "file": "decidability.tex",
+   "line": 183,
+   "token": "@cite(SegoufinC13)",
+   "wrapper": "?",
+   "context": "the unary negation fragment (UNF~\\cite{SegoufinC13}),"
+  },
+  {
+   "file": "decidability.tex",
+   "line": 184,
+   "token": "@cite(GuardedNegation)",
+   "wrapper": "?",
+   "context": "the guarded negation fragment (GNF~\\cite{GuardedNegation})"
+  },
+  {
+   "file": "decidability.tex",
+   "line": 185,
+   "token": "@cite(RudolphS18,KieronskiR21)",
+   "wrapper": "?",
+   "context": "and the triguarded fragment (TGF~\\cite{RudolphS18,KieronskiR21})."
+  },
+  {
+   "file": "decidability.tex",
+   "line": 186,
+   "token": "@cite(GradelOR97)",
+   "wrapper": "?",
+   "context": "An interesting case in this respect is the counting two-variable fragment of FO ($\\mathcal{C}^2$~\\cite{GradelOR97}). It is known to not have the finite-model pr"
+  },
+  {
+   "file": "decidability.tex",
+   "line": 187,
+   "token": "@cite(BaranyGO13)",
+   "wrapper": "?",
+   "context": "\\item $\\fcn{w}$ generalizes $\\fcn{expansion}$,  $\\mathfrak{Q}$ contains only conjunctive queries and $\\mathfrak{F}$ is finitely controllable. This applies to de"
+  },
+  {
+   "file": "decidability.tex",
+   "line": 187,
+   "token": "@cite(Rosati07)",
+   "wrapper": "?",
+   "context": "\\item $\\fcn{w}$ generalizes $\\fcn{expansion}$,  $\\mathfrak{Q}$ contains only conjunctive queries and $\\mathfrak{F}$ is finitely controllable. This applies to de"
+  },
+  {
+   "file": "decidability.tex",
+   "line": 193,
+   "token": "@id(sec:homclosedqueries)",
+   "wrapper": "?",
+   "context": "\\section{The Case of Homomorphism-Closed Queries}\\label{sec:homclosedqueries}"
+  },
+  {
+   "file": "decidability.tex",
+   "line": 216,
+   "token": "@cite(BourhisMMP16)",
+   "wrapper": "?",
+   "context": "The following Theorem is folklore for universal models and well-known for universal model sets \\cite{BourhisMMP16}."
+  },
+  {
+   "file": "decidability.tex",
+   "line": 219,
+   "token": "@id(thm:universal)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[finite universality and homclosedness]\\label{thm:universal}"
+  },
+  {
+   "file": "decidability.tex",
+   "line": 226,
+   "token": "@id(lem:interpolation)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}\\label{lem:interpolation}"
+  },
+  {
+   "file": "decidability.tex",
+   "line": 232,
+   "token": "@cite(BMR2023)",
+   "wrapper": "footnote",
+   "context": "\\Cref{thm:universal} ensures that for homomorphism-closed queries, the search for countermodels can be confined to any finitely universal model set of $\\Phi$. T"
+  },
+  {
+   "file": "decidability.tex",
+   "line": 234,
+   "token": "@id(thm:univmodelset)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}\\label{thm:univmodelset}"
+  },
+  {
+   "file": "decidability.tex",
+   "line": 246,
+   "token": "@id(cor:dechomquerying)",
+   "wrapper": "?",
+   "context": "\\begin{corollary}\\label{cor:dechomquerying}"
+  },
+  {
+   "file": "decidability.tex",
+   "line": 268,
+   "token": "@cite(RudKro13)",
+   "wrapper": "?",
+   "context": "This well-investigated fragment (abbreviated NEMODEQs) constitutes a very expressive yet computationally manageable formalism, admitting polytime translations i"
+  },
+  {
+   "file": "decidability.tex",
+   "line": 270,
+   "token": "@cite(Cosmadakis88)",
+   "wrapper": "?",
+   "context": "\\emph{monadic datalog queries} \\cite{Cosmadakis88}, \\emph{(unions of) conjunctive 2-way regular path queries}~((U)C2RPQs)~\\cite{FlorescuLS98}, and nested versio"
+  },
+  {
+   "file": "decidability.tex",
+   "line": 270,
+   "token": "@cite(FlorescuLS98)",
+   "wrapper": "?",
+   "context": "\\emph{monadic datalog queries} \\cite{Cosmadakis88}, \\emph{(unions of) conjunctive 2-way regular path queries}~((U)C2RPQs)~\\cite{FlorescuLS98}, and nested versio"
+  },
+  {
+   "file": "decidability.tex",
+   "line": 270,
+   "token": "@cite(ReutterRV17)",
+   "wrapper": "?",
+   "context": "\\emph{monadic datalog queries} \\cite{Cosmadakis88}, \\emph{(unions of) conjunctive 2-way regular path queries}~((U)C2RPQs)~\\cite{FlorescuLS98}, and nested versio"
+  },
+  {
+   "file": "decidability.tex",
+   "line": 270,
+   "token": "@cite(BourhisKR14)",
+   "wrapper": "?",
+   "context": "\\emph{monadic datalog queries} \\cite{Cosmadakis88}, \\emph{(unions of) conjunctive 2-way regular path queries}~((U)C2RPQs)~\\cite{FlorescuLS98}, and nested versio"
+  },
+  {
+   "file": "decidability.tex",
+   "line": 276,
+   "token": "@cite(BienvenuCLW14,FeierKL19)",
+   "wrapper": "?",
+   "context": "to witness effective MSO-expressibility. Homomorphism-closedness follows from the containedness in disjunctive datalog. MDDlog queries can verify complex proper"
+  },
+  {
+   "file": "decidability.tex",
+   "line": 285,
+   "token": "@cite(BourhisKR15)",
+   "wrapper": "?",
+   "context": "The arguably most expressive known effectively GSO-expressible homomorphism-closed query languages in $\\forall$SO are \\emph{frontier-guarded disjunctive datalog"
+  },
+  {
+   "file": "decidability.tex",
+   "line": 290,
+   "token": "@cite(BourhisKR15)",
+   "wrapper": "?",
+   "context": "GQ$^+$ is expressible in datalog (hence homomorphism-closed and in $\\forall$SO) \\cite{BourhisKR15} and has also been shown to be expressible in GSO \\cite[Prop. "
+  },
+  {
+   "file": "decidability.tex",
+   "line": 295,
+   "token": "@cite(baader_horrocks_lutz_sattler_2017,Rudolph11)",
+   "wrapper": "?",
+   "context": "as well as a variety of very expressive description logics \\cite{baader_horrocks_lutz_sattler_2017,Rudolph11}, specific techniques commonly referred to as \\emph"
+  },
+  {
+   "file": "decidability.tex",
+   "line": 295,
+   "token": "@cite(GradelHO02,BenediktBB16,BednarczykR19,BednarczykR23,CalvaneseEO09,BourhisKR14)",
+   "wrapper": "?",
+   "context": "as well as a variety of very expressive description logics \\cite{baader_horrocks_lutz_sattler_2017,Rudolph11}, specific techniques commonly referred to as \\emph"
+  },
+  {
+   "file": "decidability.tex",
+   "line": 309,
+   "token": "@cite(EiterGM97)",
+   "wrapper": "?",
+   "context": "In this case, the semantic definition of the most expressive eligible query language simplifies to that of all homomorphism-closed $\\forall$SO sentences. A very"
+  },
+  {
+   "file": "closedness_under_mso_interpretations.tex",
+   "line": 55,
+   "token": "@id(lem:computable-mso-tree-interpretations)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}\\label{lem:computable-mso-tree-interpretations}"
+  },
+  {
+   "file": "closedness_under_mso_interpretations.tex",
+   "line": 63,
+   "token": "@id(thm:cliquewidth-k-MSO-decidable)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}\\label{thm:cliquewidth-k-MSO-decidable}"
+  },
+  {
+   "file": "closedness_under_mso_interpretations.tex",
+   "line": 81,
+   "token": "@id(thm:pw-coincides-mso-interpretability-trees)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}\\label{thm:pw-coincides-mso-interpretability-trees} For every instance $\\inst$ the following holds:"
+  },
+  {
+   "file": "clique-vs-hyperclique.tex",
+   "line": 63,
+   "token": "@id(ex:srfamily)",
+   "wrapper": "?",
+   "context": "\\begin{example}\\label{ex:srfamily}"
+  },
+  {
+   "file": "clique-vs-hyperclique.tex",
+   "line": 64,
+   "token": "@cite(Kazakov08,CalvaneseEO09)",
+   "wrapper": "?",
+   "context": "The description logics $\\mathcal{SRIQ}b_s$, $\\mathcal{SROI}b_s$, and $\\mathcal{SROQ}b_s$ are extensions of the mentioned $\\mathcal{ALCHIQ}b$, $\\mathcal{ALCHOI}b"
+  },
+  {
+   "file": "clique-vs-hyperclique.tex",
+   "line": 64,
+   "token": "@cite(CalvaneseEO09,BednarczykR19)",
+   "wrapper": "?",
+   "context": "The description logics $\\mathcal{SRIQ}b_s$, $\\mathcal{SROI}b_s$, and $\\mathcal{SROQ}b_s$ are extensions of the mentioned $\\mathcal{ALCHIQ}b$, $\\mathcal{ALCHOI}b"
+  },
+  {
+   "file": "prelims-second.tex",
+   "line": 57,
+   "token": "@cite(fkmp05,marnette09)",
+   "wrapper": "?",
+   "context": "$\\ksat{0}{\\inst,\\ruleset} = \\inst$ as well as $\\ksat{i+1}{\\inst,\\ruleset} = \\ksat{1}{\\ksat{i}{\\inst,\\ruleset}, \\ruleset}$, and obtain the \\emph{Skolem chase} $$"
+  },
+  {
+   "file": "prelims-second.tex",
+   "line": 66,
+   "token": "@cite(BagLecMugSal11)",
+   "wrapper": "?",
+   "context": "A ruleset $\\ruleset$ is a {\\em finite-unification set} ($\\fus$) \\iffi for every CQ, there exists a UCQ rewriting~\\cite{BagLecMugSal11}, in which case it is also"
+  },
+  {
+   "file": "prelims-second.tex",
+   "line": 66,
+   "token": "@cite(fusalgo)",
+   "wrapper": "?",
+   "context": "A ruleset $\\ruleset$ is a {\\em finite-unification set} ($\\fus$) \\iffi for every CQ, there exists a UCQ rewriting~\\cite{BagLecMugSal11}, in which case it is also"
+  },
+  {
+   "file": "erules-setup.tex",
+   "line": 9,
+   "token": "@cite(ICDT2023)",
+   "wrapper": "?",
+   "context": "Various previously defined classes of rulesets with decidable querying can be seen as instances of this framework: \\emph{finite-expansion sets} ($\\fes$) are obt"
+  },
+  {
+   "file": "erules-setup.tex",
+   "line": 17,
+   "token": "@cite(BagLecMugSal11,CaliGK13,KrotzschR11)",
+   "wrapper": "?",
+   "context": "By virtue of entirely subsuming $\\bts$ (\\cref{thm:tree-width-implies-clique-width}), $\\fhcs$ contains all fragments of the guarded family, ranging from the most"
+  },
+  {
+   "file": "erules-setup.tex",
+   "line": 17,
+   "token": "@cite(GHKKMMW2013)",
+   "wrapper": "?",
+   "context": "By virtue of entirely subsuming $\\bts$ (\\cref{thm:tree-width-implies-clique-width}), $\\fhcs$ contains all fragments of the guarded family, ranging from the most"
+  },
+  {
+   "file": "erules-setup.tex",
+   "line": 18,
+   "token": "@cite(ICDT2023)",
+   "wrapper": "?",
+   "context": "By virtue of subsuming $\\fcs$, $\\fhcs$ inherits the corresponding decidable subclasses~\\cite{ICDT2023}; in particular, any $\\fus$ ruleset consisting of single-h"
+  },
+  {
+   "file": "erules-setup.tex",
+   "line": 19,
+   "token": "@cite(ijcai2017-110)",
+   "wrapper": "?",
+   "context": "While for all of these, decidability of querying was previously only established for query formalisms of significantly lower expressivity (though sometimes beyo"
+  },
+  {
+   "file": "erules-setup.tex",
+   "line": 35,
+   "token": "@cite(BourgauxCKRT21)",
+   "wrapper": "?",
+   "context": "It should be noted that, similar to the general case discussed in the first part of the paper, no general complexity bounds exist for any of the width-based exi"
+  },
+  {
+   "file": "erules-setup.tex",
+   "line": 37,
+   "token": "@cite(BagLecMugSal11)",
+   "wrapper": "?",
+   "context": "Moreover, it is undecidable to determine if a given ruleset is in $\\fes$, $\\bts$, $\\fcs$, or $\\fhcs$, as can be shown via slight modifications of a known argume"
+  },
+  {
+   "file": "stratification.tex",
+   "line": 21,
+   "token": "@cite(BagLecMugSal11)",
+   "wrapper": "?",
+   "context": "It was shown that \\mbox{$\\fes \\cut \\fes = \\fes$}, \\mbox{$\\fes \\cut \\bts = \\bts$}, \\mbox{$\\fus \\cut \\fus = \\fus$}, and also that $\\bts \\cut \\fus$ exhibits decida"
+  },
+  {
+   "file": "stratification.tex",
+   "line": 27,
+   "token": "@id(lem:n-cut-layered-chase)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}\\label{lem:n-cut-layered-chase}"
+  },
+  {
+   "file": "stratification.tex",
+   "line": 53,
+   "token": "@id(prop:nicerelations)",
+   "wrapper": "?",
+   "context": "\\begin{corollary}\\label{prop:nicerelations}"
+  },
+  {
+   "file": "stratification.tex",
+   "line": 63,
+   "token": "@cite(BagetBMR15,GanzingerMV99,KieronskiR21,SzwastT04)",
+   "wrapper": "?",
+   "context": "The $\\reds$ class includes transitivity rules of the form $\\ppred(x,y) \\wedge \\ppred(y,z) \\to \\ppred(x,z)$, which have been known as notoriously difficult to in"
+  },
+  {
+   "file": "stratification.tex",
+   "line": 64,
+   "token": "@cite(SROIQ)",
+   "wrapper": "?",
+   "context": "More complex cases of $\\reds$ can be derived from regular grammars and have in fact been described and used under the name \\emph{(regular) RBoxes} in expressive"
+  },
+  {
+   "file": "stratification.tex",
+   "line": 65,
+   "token": "@cite(BourhisMP17,RudolphKH08)",
+   "wrapper": "?",
+   "context": "An easy example for $\\fods$ are concept products \\cite{BourhisMP17,RudolphKH08} like $\\pred{A}(x) \\wedge \\pred{B}(y) \\to \\ppred(x,y)$, but $\\fods$ goes far beyo"
+  },
+  {
+   "file": "stratification.tex",
+   "line": 68,
+   "token": "@id(ex:Rbio-good)",
+   "wrapper": "?",
+   "context": "\\begin{example}\\label{ex:Rbio-good}"
+  },
+  {
+   "file": "app-finiteuniversality.tex",
+   "line": 26,
+   "token": "@ref(thm:universal)",
+   "wrapper": "?",
+   "context": "\\begin{customthm}{\\ref{thm:universal}}"
+  },
+  {
+   "file": "app-finiteuniversality.tex",
+   "line": 37,
+   "token": "@ref(lem:interpolation)",
+   "wrapper": "?",
+   "context": "\\begin{customlem}{\\ref{lem:interpolation}}"
+  },
+  {
+   "file": "appendices/appendix.tex",
+   "line": 72,
+   "token": "@ref(thm:tree-width-implies-clique-width)",
+   "wrapper": "?",
+   "context": "\\begin{customthm}{\\ref{thm:tree-width-implies-clique-width}}"
+  },
+  {
+   "file": "appendices/appendix.tex",
+   "line": 155,
+   "token": "@id(def:recolcycl)",
+   "wrapper": "?",
+   "context": "\\begin{definition}\\label{def:recolcycl}"
+  },
+  {
+   "file": "appendices/appendix.tex",
+   "line": 160,
+   "token": "@id(def:hcwtocw-bin)",
+   "wrapper": "?",
+   "context": "\\begin{definition}\\label{def:hcwtocw-bin}"
+  },
+  {
+   "file": "appendices/appendix.tex",
+   "line": 212,
+   "token": "@id(obs:hcwtocw-bin)",
+   "wrapper": "?",
+   "context": "\\begin{observation}\\label{obs:hcwtocw-bin}"
+  },
+  {
+   "file": "appendices/appendix.tex",
+   "line": 215,
+   "token": "@id(item:obshcwtocw-bin-1)",
+   "wrapper": "?",
+   "context": "\\item \\label{item:obshcwtocw-bin-1} $\\mathcal{T}_{\\mathrm{cw}}$ is a $(\\cols_{\\mathrm{cw}}, \\mathrm{Const}, \\Sigma)$-well-decorated tree (in the cliquewidth sen"
+  },
+  {
+   "file": "appendices/appendix.tex",
+   "line": 216,
+   "token": "@id(item:obshcwtocw-bin-2)",
+   "wrapper": "?",
+   "context": "\\item \\label{item:obshcwtocw-bin-2} By construction, $\\fcn{h}^{\\mathcal{T}}$ is a bijection between the terms of $ \\inst^{\\mathcal{T}}$ and $\\inst^{\\mathcal{T}_"
+  },
+  {
+   "file": "appendices/appendix.tex",
+   "line": 219,
+   "token": "@id(lem:hcwtocw-bin-cols)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}\\label{lem:hcwtocw-bin-cols}"
+  },
+  {
+   "file": "app-sec-9-proofs.tex",
+   "line": 5,
+   "token": "@ref(lem:n-cut-layered-chase)",
+   "wrapper": "?",
+   "context": "\\begin{customlem}{\\ref{lem:n-cut-layered-chase}}"
+  },
+  {
+   "file": "app-sec-5-proofs.tex",
+   "line": 5,
+   "token": "@ref(prop:frone-fusddl)",
+   "wrapper": "?",
+   "context": "\\begin{customprop}{\\ref{prop:frone-fusddl}}"
+  },
+  {
+   "file": "app-sec-4-proofs.tex",
+   "line": 1,
+   "token": "@ref(thm:fcs-fus-decidable)",
+   "wrapper": "?",
+   "context": "\\begin{customthm}{\\ref{thm:fcs-fus-decidable}}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.008584,
+ "bibliography": {
+  "state": "complete",
+  "entries": 107
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

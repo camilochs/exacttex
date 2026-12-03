@@ -1,0 +1,191 @@
+{
+ "paper": "2502.04953",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 2,
+   "refs": 0,
+   "imports": 13,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "intro.tex",
+   "converted": true,
+   "citations": 10,
+   "citation_keys": 20,
+   "ids": 4,
+   "refs": 5,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "rw.tex",
+   "converted": true,
+   "citations": 18,
+   "citation_keys": 18,
+   "ids": 1,
+   "refs": 2,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "methodology.tex",
+   "converted": true,
+   "citations": 4,
+   "citation_keys": 7,
+   "ids": 7,
+   "refs": 10,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "RQ1_Results.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 31,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "RQ2_Results.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 4,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "RQ3_Results.tex",
+   "converted": true,
+   "citations": 6,
+   "citation_keys": 6,
+   "ids": 3,
+   "refs": 26,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "RQ4_Results.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 7,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "RQ5_Results.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 8,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "RQ6_Results.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 1,
+   "refs": 12,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "discussion.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 6,
+   "ids": 2,
+   "refs": 23,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "ttv.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tables/papers.tex",
+   "converted": true,
+   "citations": 63,
+   "citation_keys": 63,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 4,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 8,
+  "\\input is converted in the root file only": 9
+ },
+ "check_exit": 0,
+ "coverage": 0.028621,
+ "bibliography": {
+  "state": "complete",
+  "entries": 144
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "intro.tex": "identical",
+  "rw.tex": "identical",
+  "methodology.tex": "identical",
+  "RQ1_Results.tex": "identical",
+  "RQ2_Results.tex": "identical",
+  "RQ3_Results.tex": "identical",
+  "RQ4_Results.tex": "identical",
+  "RQ5_Results.tex": "identical",
+  "RQ6_Results.tex": "identical",
+  "discussion.tex": "identical",
+  "ttv.tex": "identical",
+  "conclusion.tex": "identical",
+  "tables/papers.tex": "identical"
+ }
+}

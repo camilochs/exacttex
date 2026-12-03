@@ -1,0 +1,473 @@
+{
+ "coverage": 0.023074,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "the document declares no bibliography"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "cont-frac-cycles.xtex",
+    "offset": 32889,
+    "length": 10,
+    "line": 600,
+    "column": 7
+   },
+   "message": "citation checking unavailable: the document declares no bibliography",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "cont-frac-cycles.xtex",
+    "offset": 32371,
+    "length": 20,
+    "line": 591,
+    "column": 28
+   },
+   "message": "`@cite(Khrushchev08a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "cont-frac-cycles.xtex",
+    "offset": 32394,
+    "length": 38,
+    "line": 592,
+    "column": 3
+   },
+   "message": "`@cite(BorweinPoortenShallitZudilin14a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "cont-frac-cycles.xtex",
+    "offset": 32433,
+    "length": 21,
+    "line": 592,
+    "column": 42
+   },
+   "message": "`@cite(Karpenkov2013a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "cont-frac-cycles.xtex",
+    "offset": 32457,
+    "length": 17,
+    "line": 593,
+    "column": 3
+   },
+   "message": "`@cite(Kirillov06)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "cont-frac-cycles.xtex",
+    "offset": 32738,
+    "length": 20,
+    "line": 597,
+    "column": 18
+   },
+   "message": "`@cite(PaydonWall42a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "cont-frac-cycles.xtex",
+    "offset": 32759,
+    "length": 23,
+    "line": 597,
+    "column": 39
+   },
+   "message": "`@cite(Schwerdtfeger45a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "cont-frac-cycles.xtex",
+    "offset": 32785,
+    "length": 23,
+    "line": 598,
+    "column": 3
+   },
+   "message": "`@cite(PiranianThron57a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "cont-frac-cycles.xtex",
+    "offset": 32809,
+    "length": 17,
+    "line": 598,
+    "column": 27
+   },
+   "message": "`@cite(Beardon04b)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "cont-frac-cycles.xtex",
+    "offset": 32829,
+    "length": 23,
+    "line": 599,
+    "column": 3
+   },
+   "message": "`@cite(Schwerdtfeger79a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "cont-frac-cycles.xtex",
+    "offset": 33427,
+    "length": 17,
+    "line": 608,
+    "column": 39
+   },
+   "message": "`@cite(Beardon03a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "cont-frac-cycles.xtex",
+    "offset": 33447,
+    "length": 21,
+    "line": 609,
+    "column": 3
+   },
+   "message": "`@cite(Karpenkov2013a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "cont-frac-cycles.xtex",
+    "offset": 33796,
+    "length": 23,
+    "line": 616,
+    "column": 16
+   },
+   "message": "`@cite(Schwerdtfeger79a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "cont-frac-cycles.xtex",
+    "offset": 33820,
+    "length": 15,
+    "line": 616,
+    "column": 40
+   },
+   "message": "`@cite(Cnops02a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "cont-frac-cycles.xtex",
+    "offset": 33847,
+    "length": 26,
+    "line": 617,
+    "column": 3
+   },
+   "message": "`@cite(FillmoreSpringer90a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "cont-frac-cycles.xtex",
+    "offset": 33874,
+    "length": 17,
+    "line": 617,
+    "column": 30
+   },
+   "message": "`@cite(Kirillov06)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "cont-frac-cycles.xtex",
+    "offset": 33903,
+    "length": 15,
+    "line": 618,
+    "column": 3
+   },
+   "message": "`@cite(Kisil06a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "cont-frac-cycles.xtex",
+    "offset": 33919,
+    "length": 15,
+    "line": 618,
+    "column": 19
+   },
+   "message": "`@cite(Kisil12a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "cont-frac-cycles.xtex",
+    "offset": 42824,
+    "length": 15,
+    "line": 878,
+    "column": 43
+   },
+   "message": "`@cite(Cnops02a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "cont-frac-cycles.xtex",
+    "offset": 42851,
+    "length": 26,
+    "line": 879,
+    "column": 3
+   },
+   "message": "`@cite(FillmoreSpringer90a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "cont-frac-cycles.xtex",
+    "offset": 42878,
+    "length": 17,
+    "line": 879,
+    "column": 30
+   },
+   "message": "`@cite(Kirillov06)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "cont-frac-cycles.xtex",
+    "offset": 44270,
+    "length": 17,
+    "line": 905,
+    "column": 21
+   },
+   "message": "`@cite(Kirillov06)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "cont-frac-cycles.xtex",
+    "offset": 44304,
+    "length": 15,
+    "line": 906,
+    "column": 3
+   },
+   "message": "`@cite(Kisil12a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "cont-frac-cycles.xtex",
+    "offset": 45961,
+    "length": 15,
+    "line": 947,
+    "column": 16
+   },
+   "message": "`@cite(Kisil12a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "cont-frac-cycles.xtex",
+    "offset": 45985,
+    "length": 15,
+    "line": 947,
+    "column": 40
+   },
+   "message": "`@cite(Kisil05b)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "cont-frac-cycles.xtex",
+    "offset": 54052,
+    "length": 17,
+    "line": 1115,
+    "column": 16
+   },
+   "message": "`@cite(Beardon03a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "cont-frac-cycles.xtex",
+    "offset": 54077,
+    "length": 15,
+    "line": 1115,
+    "column": 41
+   },
+   "message": "`@cite(Cnops02a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "cont-frac-cycles.xtex",
+    "offset": 56095,
+    "length": 26,
+    "line": 1167,
+    "column": 34
+   },
+   "message": "`@cite(FillmoreSpringer90a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "cont-frac-cycles.xtex",
+    "offset": 56122,
+    "length": 15,
+    "line": 1167,
+    "column": 61
+   },
+   "message": "`@cite(Cnops02a)` is inside an argument of `\\citelist`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

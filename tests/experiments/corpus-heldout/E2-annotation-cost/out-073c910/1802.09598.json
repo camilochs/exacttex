@@ -1,0 +1,128 @@
+{
+ "paper": "1802.09598",
+ "main": "icalp18_arxiv.tex",
+ "files": [
+  {
+   "file": "icalp18_arxiv.tex",
+   "chars_before": 58984,
+   "chars_after": 58942,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 3
+  },
+  {
+   "file": "prooftree.tex",
+   "chars_before": 12552,
+   "chars_after": 12552,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "beta-bern.tex",
+   "chars_before": 4264,
+   "chars_after": 4264,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "appendix.tex",
+   "chars_before": 5832,
+   "chars_after": 5829,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 4,
+ "chars_before": 81632,
+ "chars_after": 81587,
+ "delta_pct": -0.05512544100352803,
+ "unrepaired": {
+  "chars_after": 81581,
+  "chars_before": 81632,
+  "converted_files": 4,
+  "check_exit": 0,
+  "coverage": 0.026892,
+  "bibliography": {
+   "state": "complete",
+   "entries": 33
+  },
+  "errors": 0,
+  "advisories": 5,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.062475499803998434
+ },
+ "stats": {
+  "cite_cmds_live": 33,
+  "cite_keys_live": 45,
+  "cite_with_optarg_or_star": 5,
+  "cite_keys_outside_grammar": 2,
+  "other_cite_cmds": 0,
+  "labels_live": 25,
+  "labels_outside_grammar": 0,
+  "refs_live": 40,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 3,
+  "float_envs": 5,
+  "cite_cmds_annotated": 24,
+  "cite_keys_annotated": 34,
+  "ids_annotated": 23,
+  "refs_annotated": 39,
+  "inputs_root": 3,
+  "inputs_imported": 3,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 5,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "icalp18_arxiv.tex",
+   "line": 71,
+   "token": "@cite(Staton-BB18-short)",
+   "wrapper": "relatedversion",
+   "context": "\\relatedversion{This paper is to appear in Proc.~ICALP 2018~\\cite{Staton-BB18-short}. It is here extended with a short appendix.}"
+  },
+  {
+   "file": "icalp18_arxiv.tex",
+   "line": 745,
+   "token": "@cite(neumann)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}[Neumann, {\\cite{neumann}}]"
+  },
+  {
+   "file": "appendix.tex",
+   "line": 66,
+   "token": "@id(app:picture-distribution)",
+   "wrapper": "?",
+   "context": "\\label{app:picture-distribution}"
+  },
+  {
+   "file": "appendix.tex",
+   "line": 67,
+   "token": "@ref(prop:chainli)",
+   "wrapper": "?",
+   "context": "The family of measures that arise as interpretations of Beta-Bernoulli terms consists of mixtures of pushforwards of products of beta distributions on certain h"
+  },
+  {
+   "file": "appendix.tex",
+   "line": 109,
+   "token": "@id(app:betazero)",
+   "wrapper": "?",
+   "context": "\\label{app:betazero}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.02689,
+ "bibliography": {
+  "state": "complete",
+  "entries": 33
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

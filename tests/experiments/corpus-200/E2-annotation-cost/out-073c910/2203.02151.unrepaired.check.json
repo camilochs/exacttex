@@ -1,0 +1,2489 @@
+{
+ "coverage": 0.052468,
+ "bibliography": {
+  "state": "complete",
+  "entries": 222
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 6579,
+    "length": 70,
+    "line": 60,
+    "column": 369
+   },
+   "message": "`@citep(wiltschko2015mapping,findley2021sniff,recanatesi2022metastable)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 7921,
+    "length": 33,
+    "line": 76,
+    "column": 364
+   },
+   "message": "`@citep(honegger2018stochasticity)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 11970,
+    "length": 16,
+    "line": 91,
+    "column": 80
+   },
+   "message": "`@ref(box:videos)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 12410,
+    "length": 25,
+    "line": 95,
+    "column": 274
+   },
+   "message": "`@citep(brown2018ethology)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 12473,
+    "length": 26,
+    "line": 95,
+    "column": 337
+   },
+   "message": "`@citep(anderson2014toward)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 12962,
+    "length": 55,
+    "line": 95,
+    "column": 826
+   },
+   "message": "`@citep(berman2016predictability,marshall2021continuous)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 14396,
+    "length": 16,
+    "line": 103,
+    "column": 363
+   },
+   "message": "`@ref(box:videos)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 14423,
+    "length": 21,
+    "line": 103,
+    "column": 390
+   },
+   "message": "`@ref(box:definitions)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 15218,
+    "length": 16,
+    "line": 103,
+    "column": 1185
+   },
+   "message": "`@ref(box:videos)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 15423,
+    "length": 50,
+    "line": 103,
+    "column": 1390
+   },
+   "message": "`@citep(berman2014mapping,berman2016predictability)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 15482,
+    "length": 30,
+    "line": 103,
+    "column": 1449
+   },
+   "message": "`@citep(marshall2021continuous)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 15519,
+    "length": 12,
+    "line": 103,
+    "column": 1486
+   },
+   "message": "`@ref(figtwo)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 15782,
+    "length": 12,
+    "line": 103,
+    "column": 1749
+   },
+   "message": "`@ref(figtwo)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 15857,
+    "length": 33,
+    "line": 103,
+    "column": 1824
+   },
+   "message": "`@citep(linderman2019hierarchical)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 15909,
+    "length": 26,
+    "line": 103,
+    "column": 1876
+   },
+   "message": "`@citep(tao2019statistical)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 16005,
+    "length": 21,
+    "line": 103,
+    "column": 1972
+   },
+   "message": "`@citep(maye2007order)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 16039,
+    "length": 32,
+    "line": 103,
+    "column": 2006
+   },
+   "message": "`@citep(johnson2020probabilistic)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 16084,
+    "length": 50,
+    "line": 103,
+    "column": 2051
+   },
+   "message": "`@citep(wiltschko2015mapping,markowitz2018striatum)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 16272,
+    "length": 29,
+    "line": 103,
+    "column": 2239
+   },
+   "message": "`@citep(killeen1988behavioral)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 16380,
+    "length": 14,
+    "line": 103,
+    "column": 2347
+   },
+   "message": "`@ref(figthree)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 16772,
+    "length": 16,
+    "line": 103,
+    "column": 2739
+   },
+   "message": "`@ref(box:videos)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 20739,
+    "length": 14,
+    "line": 126,
+    "column": 257
+   },
+   "message": "`@ref(figthree)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 22297,
+    "length": 102,
+    "line": 128,
+    "column": 129
+   },
+   "message": "`@citep(wiltschko2015mapping,batty2019behavenet,johnson2020probabilistic,2021distance,findley2021sniff)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 22444,
+    "length": 80,
+    "line": 128,
+    "column": 276
+   },
+   "message": "`@citep(maboudi2018uncovering,linderman2019hierarchical,recanatesi2022metastable)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 26926,
+    "length": 14,
+    "line": 148,
+    "column": 759
+   },
+   "message": "`@ref(figthree)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 27172,
+    "length": 13,
+    "line": 148,
+    "column": 1005
+   },
+   "message": "`@ref(figfive)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 30513,
+    "length": 20,
+    "line": 156,
+    "column": 218
+   },
+   "message": "`@ref(box:attractors)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 31865,
+    "length": 16,
+    "line": 160,
+    "column": 465
+   },
+   "message": "`@ref(box:videos)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 32546,
+    "length": 13,
+    "line": 162,
+    "column": 590
+   },
+   "message": "`@ref(figfive)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 32570,
+    "length": 14,
+    "line": 162,
+    "column": 614
+   },
+   "message": "`@ref(figeight)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 41342,
+    "length": 23,
+    "line": 197,
+    "column": 820
+   },
+   "message": "`@citep(wyrick2021state)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 45430,
+    "length": 12,
+    "line": 216,
+    "column": 477
+   },
+   "message": "`@ref(figtwo)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 45450,
+    "length": 13,
+    "line": 216,
+    "column": 497
+   },
+   "message": "`@ref(figfive)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 45478,
+    "length": 16,
+    "line": 216,
+    "column": 525
+   },
+   "message": "`@ref(box:videos)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 50558,
+    "length": 14,
+    "line": 229,
+    "column": 315
+   },
+   "message": "`@ref(figthree)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 50668,
+    "length": 13,
+    "line": 229,
+    "column": 425
+   },
+   "message": "`@ref(figfour)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 50815,
+    "length": 13,
+    "line": 229,
+    "column": 572
+   },
+   "message": "`@ref(figfive)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 56226,
+    "length": 24,
+    "line": 248,
+    "column": 521
+   },
+   "message": "`@citep(kaplan2020nested)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 56607,
+    "length": 14,
+    "line": 255,
+    "column": 141
+   },
+   "message": "`@ref(fig:worm)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 56831,
+    "length": 29,
+    "line": 255,
+    "column": 365
+   },
+   "message": "`@citep(gomez2016hierarchical)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 57138,
+    "length": 24,
+    "line": 255,
+    "column": 672
+   },
+   "message": "`@citep(kaplan2020nested)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 57362,
+    "length": 28,
+    "line": 255,
+    "column": 896
+   },
+   "message": "`@citep(hallinen2021decoding)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 58061,
+    "length": 45,
+    "line": 257,
+    "column": 460
+   },
+   "message": "`@citep(ben2009molecular,flavell2013serotonin)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 62915,
+    "length": 29,
+    "line": 267,
+    "column": 1118
+   },
+   "message": "`@citep(ayroles2014behavioral)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 62972,
+    "length": 28,
+    "line": 267,
+    "column": 1175
+   },
+   "message": "`@citep(buchanan2015neuronal)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 66216,
+    "length": 22,
+    "line": 280,
+    "column": 1280
+   },
+   "message": "`@citep(kawai2015motor)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 66815,
+    "length": 12,
+    "line": 280,
+    "column": 1879
+   },
+   "message": "`@ref(figsix)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 73970,
+    "length": 14,
+    "line": 307,
+    "column": 822
+   },
+   "message": "`@ref(figseven)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 74046,
+    "length": 12,
+    "line": 307,
+    "column": 898
+   },
+   "message": "`@ref(figsix)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 78113,
+    "length": 24,
+    "line": 315,
+    "column": 713
+   },
+   "message": "`@ref(box:metaattractors)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 78342,
+    "length": 14,
+    "line": 315,
+    "column": 942
+   },
+   "message": "`@ref(figseven)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 81940,
+    "length": 26,
+    "line": 322,
+    "column": 1971
+   },
+   "message": "`@citep(stern2021reservoir)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 81977,
+    "length": 14,
+    "line": 322,
+    "column": 2008
+   },
+   "message": "`@ref(figseven)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 82092,
+    "length": 27,
+    "line": 322,
+    "column": 2123
+   },
+   "message": "`@citep(schaub2015emergence)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 82966,
+    "length": 31,
+    "line": 322,
+    "column": 2997
+   },
+   "message": "`@citep(mckenzie2014hippocampal)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 83068,
+    "length": 29,
+    "line": 322,
+    "column": 3099
+   },
+   "message": "`@citep(rigotti2013importance)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 83225,
+    "length": 29,
+    "line": 322,
+    "column": 3256
+   },
+   "message": "`@citep(mazzucato2015dynamics)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 83273,
+    "length": 32,
+    "line": 322,
+    "column": 3304
+   },
+   "message": "`@citep(recanatesi2022metastable)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 83754,
+    "length": 24,
+    "line": 322,
+    "column": 3785
+   },
+   "message": "`@citep(kaplan2020nested)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 83785,
+    "length": 14,
+    "line": 322,
+    "column": 3816
+   },
+   "message": "`@ref(fig:worm)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 84726,
+    "length": 32,
+    "line": 332,
+    "column": 128
+   },
+   "message": "`@citep(berman2016predictability)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 84771,
+    "length": 30,
+    "line": 332,
+    "column": 173
+   },
+   "message": "`@citep(marshall2021continuous)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 86008,
+    "length": 31,
+    "line": 332,
+    "column": 1410
+   },
+   "message": "`@citep(dawkins1976hierarchical)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 86091,
+    "length": 46,
+    "line": 332,
+    "column": 1493
+   },
+   "message": "`@citep(gomez2016hierarchical,gupta2019context)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 86168,
+    "length": 24,
+    "line": 332,
+    "column": 1570
+   },
+   "message": "`@citep(reddy2022lexical)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 89290,
+    "length": 23,
+    "line": 341,
+    "column": 142
+   },
+   "message": "`@citep(dhawale2017role)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 89557,
+    "length": 29,
+    "line": 341,
+    "column": 409
+   },
+   "message": "`@citep(churchland2006central)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 89862,
+    "length": 47,
+    "line": 341,
+    "column": 714
+   },
+   "message": "`@citep(schwarz2015changes,szigeti2015searching)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 90005,
+    "length": 64,
+    "line": 341,
+    "column": 857
+   },
+   "message": "`@citep(costa2019adaptive,costa2021maximally,ahamed2021capturing)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 90245,
+    "length": 19,
+    "line": 341,
+    "column": 1097
+   },
+   "message": "`@citep(van2004role)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 90505,
+    "length": 33,
+    "line": 342,
+    "column": 237
+   },
+   "message": "`@citep(honegger2018stochasticity)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 90895,
+    "length": 45,
+    "line": 343,
+    "column": 227
+   },
+   "message": "`@citep(kawai2015motor,marshall2021continuous)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 90969,
+    "length": 25,
+    "line": 343,
+    "column": 301
+   },
+   "message": "`@citep(berman2014mapping)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 91246,
+    "length": 32,
+    "line": 343,
+    "column": 578
+   },
+   "message": "`@citep(recanatesi2022metastable)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 91701,
+    "length": 28,
+    "line": 344,
+    "column": 73
+   },
+   "message": "`@citep(corrales2016internal)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 91753,
+    "length": 26,
+    "line": 344,
+    "column": 125
+   },
+   "message": "`@citep(patke2020molecular)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 92276,
+    "length": 41,
+    "line": 344,
+    "column": 648
+   },
+   "message": "`@citep(dissel2014logic,yao2014drosophila)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 92470,
+    "length": 48,
+    "line": 344,
+    "column": 842
+   },
+   "message": "`@citep(hastings2018generation,schibler2015clock)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 92683,
+    "length": 30,
+    "line": 344,
+    "column": 1055
+   },
+   "message": "`@citep(nelson2005introduction)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 93016,
+    "length": 25,
+    "line": 344,
+    "column": 1388
+   },
+   "message": "`@citep(schibler2015clock)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 93251,
+    "length": 13,
+    "line": 344,
+    "column": 1623
+   },
+   "message": "`@ref(figfive)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 93663,
+    "length": 14,
+    "line": 344,
+    "column": 2035
+   },
+   "message": "`@ref(figthree)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 93679,
+    "length": 28,
+    "line": 344,
+    "column": 2051
+   },
+   "message": "`@citep(murakami2017distinct)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 94121,
+    "length": 31,
+    "line": 345,
+    "column": 144
+   },
+   "message": "`@citep(churgin2017longitudinal)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 94454,
+    "length": 41,
+    "line": 345,
+    "column": 477
+   },
+   "message": "`@citep(prinz2004similar,bucher2005animal)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 94621,
+    "length": 45,
+    "line": 345,
+    "column": 644
+   },
+   "message": "`@citep(sowell2004mapping,yeatman2014lifespan)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 94730,
+    "length": 27,
+    "line": 345,
+    "column": 753
+   },
+   "message": "`@citep(yeatman2014lifespan)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 95403,
+    "length": 42,
+    "line": 347,
+    "column": 366
+   },
+   "message": "`@citep(hoy2016vision,michaiel2020dynamics)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 95889,
+    "length": 31,
+    "line": 347,
+    "column": 852
+   },
+   "message": "`@citep(calhoun2019unsupervised)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 96205,
+    "length": 23,
+    "line": 347,
+    "column": 1168
+   },
+   "message": "`@citep(coen2014dynamic)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 96433,
+    "length": 31,
+    "line": 347,
+    "column": 1396
+   },
+   "message": "`@citep(calhoun2019unsupervised)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 97281,
+    "length": 25,
+    "line": 347,
+    "column": 2244
+   },
+   "message": "`@citep(nummela2017social)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 97355,
+    "length": 33,
+    "line": 347,
+    "column": 2318
+   },
+   "message": "`@citep(macdougall2016optogenetic)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 97431,
+    "length": 39,
+    "line": 347,
+    "column": 2394
+   },
+   "message": "`@citep(pereira2020sleap,lauer2021multi)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 97532,
+    "length": 27,
+    "line": 347,
+    "column": 2495
+   },
+   "message": "`@citep(eliades2017marmoset)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 97894,
+    "length": 46,
+    "line": 349,
+    "column": 277
+   },
+   "message": "`@citep(olveczky2005vocal,kao2005contributions)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 98389,
+    "length": 28,
+    "line": 349,
+    "column": 772
+   },
+   "message": "`@citep(darshan2017canonical)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 98706,
+    "length": 22,
+    "line": 349,
+    "column": 1089
+   },
+   "message": "`@citep(wu2014temporal)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 99497,
+    "length": 12,
+    "line": 351,
+    "column": 167
+   },
+   "message": "`@ref(figsix)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 99630,
+    "length": 14,
+    "line": 351,
+    "column": 300
+   },
+   "message": "`@ref(figeight)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 99832,
+    "length": 32,
+    "line": 351,
+    "column": 502
+   },
+   "message": "`@citep(berman2016predictability)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 100234,
+    "length": 25,
+    "line": 351,
+    "column": 904
+   },
+   "message": "`@citep(wang2015landscape)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 100382,
+    "length": 44,
+    "line": 351,
+    "column": 1052
+   },
+   "message": "`@citep(genkin2020moving,duncker2019learning)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 100718,
+    "length": 30,
+    "line": 351,
+    "column": 1388
+   },
+   "message": "`@citep(bowman2013introduction)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 100800,
+    "length": 26,
+    "line": 351,
+    "column": 1470
+   },
+   "message": "`@citep(costa2021maximally)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 100950,
+    "length": 14,
+    "line": 352,
+    "column": 120
+   },
+   "message": "`@ref(figeight)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 101164,
+    "length": 32,
+    "line": 352,
+    "column": 334
+   },
+   "message": "`@citep(berman2016predictability)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 101206,
+    "length": 30,
+    "line": 352,
+    "column": 376
+   },
+   "message": "`@citep(marshall2021continuous)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 102010,
+    "length": 14,
+    "line": 352,
+    "column": 1180
+   },
+   "message": "`@ref(figseven)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 102497,
+    "length": 13,
+    "line": 353,
+    "column": 322
+   },
+   "message": "`@ref(figfive)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 102653,
+    "length": 27,
+    "line": 353,
+    "column": 478
+   },
+   "message": "`@citep(logiaco2021thalamic)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 102790,
+    "length": 26,
+    "line": 353,
+    "column": 615
+   },
+   "message": "`@citep(murray2017learning)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 103131,
+    "length": 45,
+    "line": 353,
+    "column": 956
+   },
+   "message": "`@citep(zhang2019correlated,zhang2021unifying)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 103353,
+    "length": 24,
+    "line": 354,
+    "column": 173
+   },
+   "message": "`@ref(box:metaattractors)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 103647,
+    "length": 32,
+    "line": 354,
+    "column": 467
+   },
+   "message": "`@citep(recanatesi2022metastable)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 104107,
+    "length": 37,
+    "line": 354,
+    "column": 927
+   },
+   "message": "`@citep(huang2017once,shi2022cortical)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 104457,
+    "length": 48,
+    "line": 354,
+    "column": 1277
+   },
+   "message": "`@citep(mazzucato2019expectation,wyrick2021state)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 104850,
+    "length": 26,
+    "line": 354,
+    "column": 1670
+   },
+   "message": "`@citep(stern2021reservoir)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 106602,
+    "length": 61,
+    "line": 372,
+    "column": 510
+   },
+   "message": "`@citep(mathis2018deeplabcut,segalin2020mouse,pereira2019fast)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 106861,
+    "length": 47,
+    "line": 372,
+    "column": 769
+   },
+   "message": "`@citep(wiltschko2015mapping,batty2019behavenet)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 107018,
+    "length": 46,
+    "line": 372,
+    "column": 926
+   },
+   "message": "`@citep(berman2014mapping,szigeti2015searching)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 107895,
+    "length": 68,
+    "line": 373,
+    "column": 562
+   },
+   "message": "`@citep(brown2018ethology,berman2018measuring,pereira2020quantifying)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 108354,
+    "length": 55,
+    "line": 373,
+    "column": 1021
+   },
+   "message": "`@citep(stephens2008dimensionality,szigeti2015searching)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 108483,
+    "length": 70,
+    "line": 373,
+    "column": 1150
+   },
+   "message": "`@citep(brown2013dictionary,vogelstein2014discovery,schwarz2015changes)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 108666,
+    "length": 27,
+    "line": 373,
+    "column": 1333
+   },
+   "message": "`@citep(ahamed2021capturing)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 108807,
+    "length": 28,
+    "line": 373,
+    "column": 1474
+   },
+   "message": "`@citep(marques2018structure)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 109175,
+    "length": 26,
+    "line": 373,
+    "column": 1842
+   },
+   "message": "`@citep(bateson1976growing)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 109572,
+    "length": 12,
+    "line": 373,
+    "column": 2239
+   },
+   "message": "`@ref(figtwo)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 109590,
+    "length": 13,
+    "line": 373,
+    "column": 2257
+   },
+   "message": "`@ref(figfive)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 110060,
+    "length": 28,
+    "line": 373,
+    "column": 2727
+   },
+   "message": "`@citep(wiltschko2015mapping)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 110120,
+    "length": 33,
+    "line": 373,
+    "column": 2787
+   },
+   "message": "`@citep(linderman2019hierarchical)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 110580,
+    "length": 43,
+    "line": 373,
+    "column": 3247
+   },
+   "message": "`@citep(findley2021sniff,parker2021distance)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 110703,
+    "length": 28,
+    "line": 373,
+    "column": 3370
+   },
+   "message": "`@citep(wiltschko2015mapping)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 110738,
+    "length": 12,
+    "line": 373,
+    "column": 3405
+   },
+   "message": "`@ref(figtwo)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 111249,
+    "length": 12,
+    "line": 374,
+    "column": 393
+   },
+   "message": "`@ref(figtwo)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 111336,
+    "length": 25,
+    "line": 374,
+    "column": 480
+   },
+   "message": "`@citep(berman2014mapping)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 111377,
+    "length": 30,
+    "line": 374,
+    "column": 521
+   },
+   "message": "`@citep(marshall2021continuous)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 112661,
+    "length": 72,
+    "line": 375,
+    "column": 898
+   },
+   "message": "`@citep(tinbergen2020study,dawkins1976hierarchical,simon1991architecture)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 112796,
+    "length": 26,
+    "line": 375,
+    "column": 1033
+   },
+   "message": "`@citep(tao2019statistical)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 113258,
+    "length": 50,
+    "line": 375,
+    "column": 1495
+   },
+   "message": "`@citep(berman2016predictability,alba2020exploring)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 119466,
+    "length": 27,
+    "line": 398,
+    "column": 565
+   },
+   "message": "`@citep(inagaki2019discrete)` is inside an argument of `\\captionof`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 121177,
+    "length": 23,
+    "line": 413,
+    "column": 1299
+   },
+   "message": "`@citep(wyrick2021state)` is inside an argument of `\\captionof`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 121202,
+    "length": 21,
+    "line": 413,
+    "column": 1324
+   },
+   "message": "`@id(figattractormeta)` is inside an argument of `\\captionof`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 125435,
+    "length": 40,
+    "line": 421,
+    "column": 898
+   },
+   "message": "`@citep(brunel2000dynamics,huang2017once)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 125679,
+    "length": 62,
+    "line": 421,
+    "column": 1142
+   },
+   "message": "`@citep(hanggi1990reaction,huang2017once,LitwinKumarDoiron2012)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 126287,
+    "length": 28,
+    "line": 421,
+    "column": 1750
+   },
+   "message": "`@citep(fourcaud2002dynamics)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 126531,
+    "length": 26,
+    "line": 421,
+    "column": 1994
+   },
+   "message": "`@citep(stern2021reservoir)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 126637,
+    "length": 62,
+    "line": 421,
+    "column": 2100
+   },
+   "message": "`@citep(hanggi1990reaction,huang2017once,LitwinKumarDoiron2012)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 126859,
+    "length": 26,
+    "line": 421,
+    "column": 2322
+   },
+   "message": "`@citep(stern2021reservoir)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 127801,
+    "length": 54,
+    "line": 421,
+    "column": 3264
+   },
+   "message": "`@citep(LitwinKumarDoiron2012,mazzucato2019expectation)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 128025,
+    "length": 42,
+    "line": 421,
+    "column": 3488
+   },
+   "message": "`@citep(rostami2020spiking,wyrick2021state)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 128215,
+    "length": 14,
+    "line": 421,
+    "column": 3678
+   },
+   "message": "`@ref(figseven)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 128231,
+    "length": 26,
+    "line": 421,
+    "column": 3694
+   },
+   "message": "`@citep(stern2021reservoir)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 130331,
+    "length": 44,
+    "line": 427,
+    "column": 371
+   },
+   "message": "`@citep(genkin2020moving,duncker2019learning)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_elife.xtex",
+    "offset": 130595,
+    "length": 32,
+    "line": 427,
+    "column": 635
+   },
+   "message": "`@citep(recanatesi2022metastable)` is inside an argument of `\\lm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

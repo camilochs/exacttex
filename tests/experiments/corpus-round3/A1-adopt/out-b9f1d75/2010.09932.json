@@ -1,0 +1,38 @@
+{
+ "paper": "2010.09932",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 48,
+   "citation_keys": 48,
+   "ids": 22,
+   "refs": 52,
+   "imports": 0,
+   "left": 14,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 14
+ },
+ "check_exit": 1,
+ "coverage": 0.025478,
+ "bibliography": {
+  "state": "complete",
+  "entries": 61
+ },
+ "errors": [
+  {
+   "code": "XT1020",
+   "name": "S5",
+   "file": "main.xtex",
+   "line": 113,
+   "message": "prose says `Figure` but `S5` is a section"
+  }
+ ],
+ "advisories": {}
+}

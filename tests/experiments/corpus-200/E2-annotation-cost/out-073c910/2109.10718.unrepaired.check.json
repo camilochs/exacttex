@@ -1,0 +1,41 @@
+{
+ "coverage": 0.015919,
+ "bibliography": {
+  "state": "complete",
+  "entries": 144
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 65226,
+    "length": 11,
+    "line": 1044,
+    "column": 83
+   },
+   "message": "`@id(fig:h1)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 65321,
+    "length": 11,
+    "line": 1045,
+    "column": 83
+   },
+   "message": "`@id(fig:h2)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

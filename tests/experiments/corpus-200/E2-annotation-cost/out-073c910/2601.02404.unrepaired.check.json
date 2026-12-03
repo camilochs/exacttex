@@ -1,0 +1,121 @@
+{
+ "coverage": 0.01764,
+ "bibliography": {
+  "state": "complete",
+  "entries": 67
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 15101,
+    "length": 24,
+    "line": 238,
+    "column": 78
+   },
+   "message": "`@ref(Appendix:Interview)` is inside an argument of `\\small`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main.xtex",
+    "offset": 33361,
+    "length": 26,
+    "line": 396,
+    "column": 46
+   },
+   "message": "`@citep(chen2021evaluating)` is inside an argument of `\\shortstack`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main.xtex",
+    "offset": 33394,
+    "length": 25,
+    "line": 396,
+    "column": 79
+   },
+   "message": "`@citep(austin2021program)` is inside an argument of `\\shortstack`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main.xtex",
+    "offset": 33606,
+    "length": 26,
+    "line": 399,
+    "column": 48
+   },
+   "message": "`@citep(liu2023verilogeval)` is inside an argument of `\\shortstack`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main.xtex",
+    "offset": 33643,
+    "length": 23,
+    "line": 399,
+    "column": 85
+   },
+   "message": "`@citep(guo2025resbench)` is inside an argument of `\\shortstack`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main.xtex",
+    "offset": 33911,
+    "length": 27,
+    "line": 402,
+    "column": 46
+   },
+   "message": "`@citep(yang2024embedgenius)` is inside an argument of `\\shortstack`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main.xtex",
+    "offset": 33948,
+    "length": 23,
+    "line": 402,
+    "column": 83
+   },
+   "message": "`@citep(jansen2023words)` is inside an argument of `\\shortstack`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

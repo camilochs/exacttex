@@ -1,0 +1,143 @@
+{
+ "paper": "2412.13993",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 46763,
+   "chars_after": 46706,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 46763,
+ "chars_after": 46706,
+ "delta_pct": -0.1218912387999059,
+ "unrepaired": {
+  "chars_after": 46682,
+  "chars_before": 46763,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.034484,
+  "bibliography": {
+   "state": "complete",
+   "entries": 166
+  },
+  "errors": 4,
+  "advisories": 0,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.17321386566302419
+ },
+ "stats": {
+  "cite_cmds_live": 35,
+  "cite_keys_live": 44,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 6,
+  "other_cite_cmds": 0,
+  "labels_live": 27,
+  "labels_outside_grammar": 0,
+  "refs_live": 29,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 48,
+  "cite_cmds_annotated": 29,
+  "cite_keys_annotated": 29,
+  "ids_annotated": 19,
+  "refs_annotated": 29,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 8,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [
+  {
+   "code": "XT1001",
+   "name": "fig:vel_mse",
+   "file": "main.xtex",
+   "line": 580,
+   "message": "identifier `fig:vel_mse` is already declared",
+   "classification": "real: \\label{fig:vel_mse} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:vel_std",
+   "file": "main.xtex",
+   "line": 585,
+   "message": "identifier `fig:vel_std` is already declared",
+   "classification": "real: \\label{fig:vel_std} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:second",
+   "file": "main.xtex",
+   "line": 614,
+   "message": "identifier `fig:second` is already declared",
+   "classification": "real: \\label{fig:second} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:third",
+   "file": "main.xtex",
+   "line": 619,
+   "message": "identifier `fig:third` is already declared",
+   "classification": "real: \\label{fig:third} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:second",
+   "file": "main.xtex",
+   "line": 604,
+   "message": "identifier `fig:second` is already declared by a `\\label{fig:second}` in the source",
+   "classification": "real: \\label{fig:second} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:third",
+   "file": "main.xtex",
+   "line": 609,
+   "message": "identifier `fig:third` is already declared by a `\\label{fig:third}` in the source",
+   "classification": "real: \\label{fig:third} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:vel_mse",
+   "file": "main.xtex",
+   "line": 570,
+   "message": "identifier `fig:vel_mse` is already declared by a `\\label{fig:vel_mse}` in the source",
+   "classification": "real: \\label{fig:vel_mse} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:vel_std",
+   "file": "main.xtex",
+   "line": 575,
+   "message": "identifier `fig:vel_std` is already declared by a `\\label{fig:vel_std}` in the source",
+   "classification": "real: \\label{fig:vel_std} appears 2x in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.031855,
+ "bibliography": {
+  "state": "complete",
+  "entries": 166
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

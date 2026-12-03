@@ -1,0 +1,39 @@
+{
+ "paper": "2102.03823",
+ "main": "predelays1812.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "predelays1812.tex",
+   "converted": true,
+   "citations": 19,
+   "citation_keys": 47,
+   "ids": 43,
+   "refs": 35,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a star or an optional argument keeps the citation as written": 1
+ },
+ "check_exit": 1,
+ "coverage": 0.025136,
+ "bibliography": {
+  "state": "complete",
+  "entries": 31
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "StagHuntGranica",
+   "file": "predelays1812.xtex",
+   "line": 807,
+   "message": "identifier `StagHuntGranica` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

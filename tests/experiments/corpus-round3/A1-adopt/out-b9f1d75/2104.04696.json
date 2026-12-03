@@ -1,0 +1,140 @@
+{
+ "paper": "2104.04696",
+ "main": "paper.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "paper.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 4,
+   "refs": 0,
+   "imports": 9,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "packages.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "commands.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "intro.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 5,
+   "ids": 1,
+   "refs": 5,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "related_work.tex",
+   "converted": true,
+   "citations": 22,
+   "citation_keys": 22,
+   "ids": 0,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "preliminaries.tex",
+   "converted": true,
+   "citations": 7,
+   "citation_keys": 7,
+   "ids": 1,
+   "refs": 3,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "methodology.tex",
+   "converted": true,
+   "citations": 13,
+   "citation_keys": 13,
+   "ids": 9,
+   "refs": 9,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "results.tex",
+   "converted": true,
+   "citations": 8,
+   "citation_keys": 8,
+   "ids": 14,
+   "refs": 25,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "discussion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 0,
+ "coverage": 0.022986,
+ "bibliography": {
+  "state": "complete",
+  "entries": 61
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "paper.tex": "identical but for the extension an import writes",
+  "packages.tex": "identical",
+  "commands.tex": "identical",
+  "intro.tex": "identical",
+  "related_work.tex": "identical",
+  "preliminaries.tex": "identical",
+  "methodology.tex": "identical",
+  "results.tex": "identical",
+  "discussion.tex": "identical",
+  "conclusion.tex": "identical"
+ }
+}

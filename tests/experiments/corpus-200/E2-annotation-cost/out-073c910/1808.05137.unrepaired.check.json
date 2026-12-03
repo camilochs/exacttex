@@ -1,0 +1,249 @@
+{
+ "coverage": 0.023277,
+ "bibliography": {
+  "state": "complete",
+  "entries": 24
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "layout",
+   "span": {
+    "file": "eye-ghost-imaging.xtex",
+    "offset": 11316,
+    "length": 6,
+    "line": 86,
+    "column": 81
+   },
+   "message": "identifier `layout` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "einstein",
+   "span": {
+    "file": "eye-ghost-imaging.xtex",
+    "offset": 13809,
+    "length": 8,
+    "line": 99,
+    "column": 237
+   },
+   "message": "identifier `einstein` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "einstein",
+   "span": {
+    "file": "eye-ghost-imaging.xtex",
+    "offset": 14531,
+    "length": 8,
+    "line": 99,
+    "column": 959
+   },
+   "message": "identifier `einstein` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "diagram",
+   "span": {
+    "file": "eye-ghost-imaging.xtex",
+    "offset": 15945,
+    "length": 7,
+    "line": 117,
+    "column": 39
+   },
+   "message": "identifier `diagram` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "decomp",
+   "span": {
+    "file": "eye-ghost-imaging.xtex",
+    "offset": 16466,
+    "length": 6,
+    "line": 117,
+    "column": 560
+   },
+   "message": "identifier `decomp` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "decomp",
+   "span": {
+    "file": "eye-ghost-imaging.xtex",
+    "offset": 16547,
+    "length": 6,
+    "line": 117,
+    "column": 641
+   },
+   "message": "identifier `decomp` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "decomp",
+   "span": {
+    "file": "eye-ghost-imaging.xtex",
+    "offset": 16653,
+    "length": 6,
+    "line": 117,
+    "column": 747
+   },
+   "message": "identifier `decomp` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "diagram",
+   "span": {
+    "file": "eye-ghost-imaging.xtex",
+    "offset": 18449,
+    "length": 7,
+    "line": 130,
+    "column": 211
+   },
+   "message": "identifier `diagram` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "letters",
+   "span": {
+    "file": "eye-ghost-imaging.xtex",
+    "offset": 19145,
+    "length": 7,
+    "line": 132,
+    "column": 13
+   },
+   "message": "identifier `letters` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "eye-ghost-imaging.xtex",
+    "offset": 5194,
+    "length": 11,
+    "line": 56,
+    "column": 1
+   },
+   "message": "`@id(layout)` is inside an argument of `\\centering`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "eye-ghost-imaging.xtex",
+    "offset": 13047,
+    "length": 13,
+    "line": 93,
+    "column": 1
+   },
+   "message": "`@id(einstein)` is inside an argument of `\\centering`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "eye-ghost-imaging.xtex",
+    "offset": 15876,
+    "length": 12,
+    "line": 111,
+    "column": 1
+   },
+   "message": "`@id(diagram)` is inside an argument of `\\centering`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "eye-ghost-imaging.xtex",
+    "offset": 18210,
+    "length": 11,
+    "line": 125,
+    "column": 1
+   },
+   "message": "`@id(decomp)` is inside an argument of `\\centering`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "eye-ghost-imaging.xtex",
+    "offset": 20687,
+    "length": 12,
+    "line": 137,
+    "column": 295
+   },
+   "message": "`@ref(decomp)` is inside an argument of `\\centering`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "eye-ghost-imaging.xtex",
+    "offset": 20891,
+    "length": 12,
+    "line": 138,
+    "column": 1
+   },
+   "message": "`@id(letters)` is inside an argument of `\\centering`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

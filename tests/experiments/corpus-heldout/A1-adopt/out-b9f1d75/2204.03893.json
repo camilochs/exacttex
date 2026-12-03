@@ -1,0 +1,35 @@
+{
+ "paper": "2204.03893",
+ "main": "Publication_ArXiv.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "Publication_ArXiv.tex",
+   "converted": true,
+   "citations": 15,
+   "citation_keys": 15,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 62,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 4,
+  "the identifier is outside the grammar's ident": 58
+ },
+ "check_exit": 0,
+ "coverage": 0.004558,
+ "bibliography": {
+  "state": "complete",
+  "entries": 21
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "Publication_ArXiv.tex": "identical"
+ }
+}

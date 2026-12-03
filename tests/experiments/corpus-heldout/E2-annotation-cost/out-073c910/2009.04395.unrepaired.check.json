@@ -1,0 +1,137 @@
+{
+ "coverage": 0.031886,
+ "bibliography": {
+  "state": "complete",
+  "entries": 21
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "case1-a",
+   "span": {
+    "file": "tex/Online_Serving.xtex",
+    "offset": 2602,
+    "length": 7,
+    "line": 31,
+    "column": 100
+   },
+   "message": "identifier `case1-a` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "case2-a",
+   "span": {
+    "file": "tex/Online_Serving.xtex",
+    "offset": 2721,
+    "length": 7,
+    "line": 31,
+    "column": 219
+   },
+   "message": "identifier `case2-a` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "case1-b",
+   "span": {
+    "file": "tex/Online_Serving.xtex",
+    "offset": 3719,
+    "length": 7,
+    "line": 31,
+    "column": 1217
+   },
+   "message": "identifier `case1-b` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "case2-b",
+   "span": {
+    "file": "tex/Online_Serving.xtex",
+    "offset": 3828,
+    "length": 7,
+    "line": 31,
+    "column": 1326
+   },
+   "message": "identifier `case2-b` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "tex/Online_Serving.xtex",
+    "offset": 1956,
+    "length": 12,
+    "line": 18,
+    "column": 3
+   },
+   "message": "`@id(case1-a)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "tex/Online_Serving.xtex",
+    "offset": 2117,
+    "length": 12,
+    "line": 21,
+    "column": 6
+   },
+   "message": "`@id(case1-b)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "tex/Online_Serving.xtex",
+    "offset": 2269,
+    "length": 12,
+    "line": 24,
+    "column": 3
+   },
+   "message": "`@id(case2-a)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "tex/Online_Serving.xtex",
+    "offset": 2430,
+    "length": 12,
+    "line": 27,
+    "column": 6
+   },
+   "message": "`@id(case2-b)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

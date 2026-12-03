@@ -1,0 +1,144 @@
+{
+ "paper": "2106.13900",
+ "main": "elsarticle-template.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "elsarticle-template.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 9,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "Sections/Introduction.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 6,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "Sections/RelatedWork.tex",
+   "converted": true,
+   "citations": 14,
+   "citation_keys": 14,
+   "ids": 1,
+   "refs": 2,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "Sections/Methodology.tex",
+   "converted": true,
+   "citations": 9,
+   "citation_keys": 13,
+   "ids": 1,
+   "refs": 3,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "Sections/Results.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 1,
+   "refs": 4,
+   "imports": 0,
+   "left": 8,
+   "reason": ""
+  },
+  {
+   "file": "Sections/Discussion.tex",
+   "converted": true,
+   "citations": 6,
+   "citation_keys": 12,
+   "ids": 1,
+   "refs": 3,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "Sections/Implication.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 3,
+   "ids": 1,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "Sections/Threats.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 3,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "Sections/Conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "Sections/Appendix_A.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "\\input is converted in the root file only": 11,
+  "the identifier is outside the grammar's ident": 3
+ },
+ "check_exit": 0,
+ "coverage": 0.039786,
+ "bibliography": {
+  "state": "complete",
+  "entries": 73
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "elsarticle-template.tex": "identical but for the extension an import writes",
+  "Sections/Introduction.tex": "identical",
+  "Sections/RelatedWork.tex": "identical",
+  "Sections/Methodology.tex": "identical",
+  "Sections/Results.tex": "identical",
+  "Sections/Discussion.tex": "identical",
+  "Sections/Implication.tex": "identical",
+  "Sections/Threats.tex": "identical",
+  "Sections/Conclusion.tex": "identical",
+  "Sections/Appendix_A.tex": "identical"
+ }
+}

@@ -1,0 +1,239 @@
+{
+ "paper": "2106.09011",
+ "main": "000main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "000main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 3,
+   "refs": 0,
+   "imports": 17,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "preambular.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "000abstract.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "010introduction.tex",
+   "converted": true,
+   "citations": 12,
+   "citation_keys": 14,
+   "ids": 2,
+   "refs": 3,
+   "imports": 0,
+   "left": 4,
+   "reason": ""
+  },
+  {
+   "file": "020background.tex",
+   "converted": true,
+   "citations": 13,
+   "citation_keys": 13,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 5,
+   "reason": ""
+  },
+  {
+   "file": "030method.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 6,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "040experiment.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "042implementation.tex",
+   "converted": true,
+   "citations": 4,
+   "citation_keys": 4,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "043ImageClassify.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 4,
+   "refs": 2,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "044localization.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 1,
+   "refs": 2,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "045transfer.tex",
+   "converted": true,
+   "citations": 7,
+   "citation_keys": 7,
+   "ids": 2,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "046robustness.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 2,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "052ablationAnalysis.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 2,
+   "refs": 2,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "053ablationFitnessFunc.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 2,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "070conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "080appendix.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 6,
+   "refs": 10,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "051searchAnalysis.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 2,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "081appendix.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 9,
+   "refs": 6,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 9
+ },
+ "check_exit": 0,
+ "coverage": 0.044954,
+ "bibliography": {
+  "state": "complete",
+  "entries": 63
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "000main.tex": "identical but for the extension an import writes",
+  "preambular.tex": "identical",
+  "000abstract.tex": "identical",
+  "010introduction.tex": "identical",
+  "020background.tex": "identical",
+  "030method.tex": "identical",
+  "040experiment.tex": "identical",
+  "042implementation.tex": "identical",
+  "043ImageClassify.tex": "identical",
+  "044localization.tex": "identical",
+  "045transfer.tex": "identical",
+  "046robustness.tex": "identical",
+  "052ablationAnalysis.tex": "identical",
+  "053ablationFitnessFunc.tex": "identical",
+  "070conclusion.tex": "identical",
+  "080appendix.tex": "identical",
+  "051searchAnalysis.tex": "identical",
+  "081appendix.tex": "identical"
+ }
+}

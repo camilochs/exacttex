@@ -1,0 +1,134 @@
+{
+ "paper": "2204.02731",
+ "main": "MEAanalysisPRE_Apr.tex",
+ "files": [
+  {
+   "file": "MEAanalysisPRE_Apr.tex",
+   "chars_before": 75071,
+   "chars_after": 75011,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 75071,
+ "chars_after": 75011,
+ "delta_pct": -0.07992433829308254,
+ "unrepaired": {
+  "chars_after": 75005,
+  "chars_before": 75071,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.031398,
+  "bibliography": {
+   "state": "complete",
+   "entries": 74
+  },
+  "errors": 0,
+  "advisories": 0,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.08791677212239081
+ },
+ "stats": {
+  "cite_cmds_live": 69,
+  "cite_keys_live": 110,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 22,
+  "labels_outside_grammar": 0,
+  "refs_live": 45,
+  "refs_outside_grammar": 1,
+  "other_ref_cmds": 0,
+  "float_envs": 13,
+  "cite_cmds_annotated": 66,
+  "cite_keys_annotated": 107,
+  "ids_annotated": 20,
+  "refs_annotated": 40,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 9,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "MEAanalysisPRE_Apr.tex",
+   "line": 1299,
+   "token": "@cite(Newmann2002)",
+   "wrapper": "?",
+   "context": "of the nodes at the two ends of a link ~\\cite{Newmann2002} and $-1"
+  },
+  {
+   "file": "MEAanalysisPRE_Apr.tex",
+   "line": 1305,
+   "token": "@ref(fig2)",
+   "wrapper": "?",
+   "context": "Table~\\ref{fig2}. We found that there is a higher tendency for"
+  },
+  {
+   "file": "MEAanalysisPRE_Apr.tex",
+   "line": 1314,
+   "token": "@ref(fig2)",
+   "wrapper": "?",
+   "context": "Table~\\ref{fig2})."
+  },
+  {
+   "file": "MEAanalysisPRE_Apr.tex",
+   "line": 1333,
+   "token": "@id(table2)",
+   "wrapper": "?",
+   "context": "patterns.} \\label{table2}"
+  },
+  {
+   "file": "MEAanalysisPRE_Apr.tex",
+   "line": 1370,
+   "token": "@cite(Varshney2011)",
+   "wrapper": "?",
+   "context": "network of C. elegans~\\cite{Varshney2011} are included for"
+  },
+  {
+   "file": "MEAanalysisPRE_Apr.tex",
+   "line": 1372,
+   "token": "@id(table1)",
+   "wrapper": "?",
+   "context": "\\label{table1}"
+  },
+  {
+   "file": "MEAanalysisPRE_Apr.tex",
+   "line": 1378,
+   "token": "@ref(fig7)",
+   "wrapper": "?",
+   "context": "partial network and subnetwork~(see Fig~\\ref{fig7}). Furthermore,"
+  },
+  {
+   "file": "MEAanalysisPRE_Apr.tex",
+   "line": 1384,
+   "token": "@ref(fig8)",
+   "wrapper": "?",
+   "context": "nodes. As can be seen in Fig~\\ref{fig8}, the partial network"
+  },
+  {
+   "file": "MEAanalysisPRE_Apr.tex",
+   "line": 1397,
+   "token": "@cite(Pastore2018)",
+   "wrapper": "?",
+   "context": "function $f_{ij}(\\tau)$ was defined in Ref.~\\cite{Pastore2018}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.031395,
+ "bibliography": {
+  "state": "complete",
+  "entries": 74
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,52 @@
+{
+ "paper": "1603.02780",
+ "main": "new_manuscript.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "new_manuscript.tex",
+   "converted": true,
+   "citations": 26,
+   "citation_keys": 40,
+   "ids": 10,
+   "refs": 0,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "the identifier is outside the grammar's ident": 1
+ },
+ "check_exit": 1,
+ "coverage": 0.016187,
+ "bibliography": {
+  "state": "complete",
+  "entries": 16
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "fig_sim",
+   "file": "new_manuscript.xtex",
+   "line": 905,
+   "message": "identifier `fig_sim` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "fig_sim",
+   "file": "new_manuscript.xtex",
+   "line": 920,
+   "message": "identifier `fig_sim` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "fig_sim",
+   "file": "new_manuscript.xtex",
+   "line": 933,
+   "message": "identifier `fig_sim` is already declared"
+  }
+ ],
+ "advisories": {}
+}

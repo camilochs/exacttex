@@ -1,0 +1,113 @@
+{
+ "paper": "1709.01776",
+ "main": "Isotropy_Classes_VF_BT_V20_Sans_Rouge.tex",
+ "files": [
+  {
+   "file": "Isotropy_Classes_VF_BT_V20_Sans_Rouge.tex",
+   "chars_before": 93446,
+   "chars_after": 93281,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 93446,
+ "chars_after": 93281,
+ "delta_pct": -0.17657256597393148,
+ "unrepaired": {
+  "chars_after": 93263,
+  "chars_before": 93446,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.027224,
+  "bibliography": {
+   "state": "complete",
+   "entries": 44
+  },
+  "errors": 0,
+  "advisories": 6,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.19583502771654218
+ },
+ "stats": {
+  "cite_cmds_live": 55,
+  "cite_keys_live": 73,
+  "cite_with_optarg_or_star": 9,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 61,
+  "labels_outside_grammar": 0,
+  "refs_live": 32,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 87,
+  "float_envs": 17,
+  "cite_cmds_annotated": 46,
+  "cite_keys_annotated": 64,
+  "ids_annotated": 55,
+  "refs_annotated": 32,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 6,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "Isotropy_Classes_VF_BT_V20_Sans_Rouge.tex",
+   "line": 739,
+   "token": "@id(fig:clips-Z2n-Z2m)",
+   "wrapper": "?",
+   "context": "\\label{fig:clips-Z2n-Z2m}"
+  },
+  {
+   "file": "Isotropy_Classes_VF_BT_V20_Sans_Rouge.tex",
+   "line": 743,
+   "token": "@id(fig:clips-Dn-Z2m)",
+   "wrapper": "?",
+   "context": "\\label{fig:clips-Dn-Z2m}"
+  },
+  {
+   "file": "Isotropy_Classes_VF_BT_V20_Sans_Rouge.tex",
+   "line": 772,
+   "token": "@id(fig:clips-cubic-Z2m)",
+   "wrapper": "?",
+   "context": "\\label{fig:clips-cubic-Z2m}}"
+  },
+  {
+   "file": "Isotropy_Classes_VF_BT_V20_Sans_Rouge.tex",
+   "line": 775,
+   "token": "@id(fig:clips-cubic-D2m)",
+   "wrapper": "?",
+   "context": "\\label{fig:clips-cubic-D2m}"
+  },
+  {
+   "file": "Isotropy_Classes_VF_BT_V20_Sans_Rouge.tex",
+   "line": 1512,
+   "token": "@id(fig:D3-D6)",
+   "wrapper": "?",
+   "context": "\\subfigure[Characteristic axes for $\\DD_{6}\\supset \\DD_{3}$\\label{fig:D3-D6}]{\\includegraphics[scale=0.9]{D3-D6}}"
+  },
+  {
+   "file": "Isotropy_Classes_VF_BT_V20_Sans_Rouge.tex",
+   "line": 1513,
+   "token": "@id(fig:D4-D8)",
+   "wrapper": "?",
+   "context": "\\subfigure[Characteristic axes for $\\DD_{8}\\supset \\DD_{4}$\\label{fig:D4-D8}]{\\includegraphics[scale=0.9]{D4-D8}}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.027219,
+ "bibliography": {
+  "state": "complete",
+  "entries": 44
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

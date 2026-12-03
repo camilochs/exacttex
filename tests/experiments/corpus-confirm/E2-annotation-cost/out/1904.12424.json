@@ -1,0 +1,225 @@
+{
+ "paper": "1904.12424",
+ "main": "ms.tex",
+ "files": [
+  {
+   "file": "ms.tex",
+   "chars_before": 4914,
+   "chars_after": 4986,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 9
+  },
+  {
+   "file": "pcsptables.tex",
+   "chars_before": 34721,
+   "chars_after": 34721,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Introduction.tex",
+   "chars_before": 7032,
+   "chars_after": 7032,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Basic.tex",
+   "chars_before": 5455,
+   "chars_after": 5452,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "TheoremAndP.tex",
+   "chars_before": 4008,
+   "chars_after": 4002,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "OurNotation.tex",
+   "chars_before": 4506,
+   "chars_after": 4503,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Hardness.tex",
+   "chars_before": 8102,
+   "chars_after": 8090,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Sketch.tex",
+   "chars_before": 11811,
+   "chars_after": 11787,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "ManyOneSets.tex",
+   "chars_before": 24870,
+   "chars_after": 24810,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "FewOneSets.tex",
+   "chars_before": 15871,
+   "chars_after": 15838,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 10,
+ "chars_before": 121290,
+ "chars_after": 121221,
+ "delta_pct": -0.05688844917140737,
+ "unrepaired": {
+  "chars_after": 121221,
+  "chars_before": 121290,
+  "converted_files": 10,
+  "check_exit": 0,
+  "coverage": 0.025474,
+  "bibliography": {
+   "state": "complete",
+   "entries": 15
+  },
+  "errors": 0,
+  "advisories": 7,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.05688844917140737
+ },
+ "stats": {
+  "cite_cmds_live": 35,
+  "cite_keys_live": 43,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 47,
+  "labels_outside_grammar": 0,
+  "refs_live": 86,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 10,
+  "cite_cmds_annotated": 34,
+  "cite_keys_annotated": 42,
+  "ids_annotated": 47,
+  "refs_annotated": 82,
+  "inputs_root": 9,
+  "inputs_imported": 9,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 5,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "Hardness.tex",
+   "line": 56,
+   "token": "@cite(AlgebraicApproach)",
+   "wrapper": "?",
+   "context": "\\begin{lemm}[Corollary~5.8 from \\cite{AlgebraicApproach}]\\label{l:erobust}"
+  },
+  {
+   "file": "Sketch.tex",
+   "line": 53,
+   "token": "@ref(arel-crel)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Proposition~\\ref{arel-crel}]"
+  },
+  {
+   "file": "Sketch.tex",
+   "line": 108,
+   "token": "@ref(antichain-equivalent)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Proposition~\\ref{antichain-equivalent}]"
+  },
+  {
+   "file": "Sketch.tex",
+   "line": 117,
+   "token": "@ref(get-xor-at)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof sketch of Proposition~\\ref{get-xor-at}]"
+  },
+  {
+   "file": "Sketch.tex",
+   "line": 150,
+   "token": "@ref(get-small-fixing)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof sketch of Proposition~\\ref{get-small-fixing}]"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.025474,
+ "bibliography": {
+  "state": "complete",
+  "entries": 15
+ },
+ "diagnostics": [
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "f:anis",
+   "span": {
+    "file": "ManyOneSets.xtex",
+    "offset": 9914,
+    "length": 6,
+    "line": 155,
+    "column": 46
+   },
+   "message": "identifier `f:anis` is declared by no `\\label`; `\\centfig{f:anis}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`f:anis` is an argument of `\\centfig` here",
+     "span": {
+      "file": "ManyOneSets.xtex",
+      "offset": 10008,
+      "length": 8,
+      "line": 156,
+      "column": 86
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "f:aniss",
+   "span": {
+    "file": "ManyOneSets.xtex",
+    "offset": 10828,
+    "length": 7,
+    "line": 188,
+    "column": 46
+   },
+   "message": "identifier `f:aniss` is declared by no `\\label`; `\\centfig{f:aniss}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`f:aniss` is an argument of `\\centfig` here",
+     "span": {
+      "file": "ManyOneSets.xtex",
+      "offset": 10954,
+      "length": 9,
+      "line": 189,
+      "column": 117
+     }
+    }
+   ]
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

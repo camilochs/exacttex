@@ -1,0 +1,70 @@
+{
+ "paper": "1612.08299",
+ "main": "conformally_correct.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "conformally_correct.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 5,
+   "ids": 12,
+   "refs": 0,
+   "imports": 3,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "header_basic.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "header_article.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "header_subtle.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 1
+ },
+ "check_exit": 0,
+ "coverage": 0.011565,
+ "bibliography": {
+  "state": "complete",
+  "entries": 7
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "conformally_correct.tex": "identical",
+  "header_basic.tex": "identical",
+  "header_article.tex": "identical",
+  "header_subtle.tex": "identical"
+ }
+}

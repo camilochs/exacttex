@@ -1,0 +1,105 @@
+{
+ "coverage": 0.017714,
+ "bibliography": {
+  "state": "complete",
+  "entries": 118
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 7059,
+    "length": 16,
+    "line": 137,
+    "column": 112
+   },
+   "message": "`@id(fig:net_enc)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 7195,
+    "length": 17,
+    "line": 138,
+    "column": 119
+   },
+   "message": "`@id(fig:enc_ctrl)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 12433,
+    "length": 17,
+    "line": 194,
+    "column": 33
+   },
+   "message": "`@cite(Buchmann01)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 17294,
+    "length": 13,
+    "line": 255,
+    "column": 28
+   },
+   "message": "`@cite(Katz21)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 24429,
+    "length": 16,
+    "line": 357,
+    "column": 86
+   },
+   "message": "`@id(fig:ind-cpa)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 24532,
+    "length": 16,
+    "line": 358,
+    "column": 86
+   },
+   "message": "`@id(fig:ind-pea)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

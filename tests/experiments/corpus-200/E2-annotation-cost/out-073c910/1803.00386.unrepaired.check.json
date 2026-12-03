@@ -1,0 +1,25 @@
+{
+ "coverage": 0.039794,
+ "bibliography": {
+  "state": "complete",
+  "entries": 24
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "typeinst.xtex",
+    "offset": 1861,
+    "length": 6,
+    "line": 60,
+    "column": 56
+   },
+   "message": "`@id(X)` is inside an argument of `\\author`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

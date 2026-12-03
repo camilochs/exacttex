@@ -1,0 +1,218 @@
+{
+ "paper": "2101.11408",
+ "main": "fastfloat.tex",
+ "files": [
+  {
+   "file": "fastfloat.tex",
+   "chars_before": 148946,
+   "chars_after": 148784,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 148946,
+ "chars_after": 148784,
+ "delta_pct": -0.10876425013091993,
+ "unrepaired": {
+  "chars_after": 148760,
+  "chars_before": 148946,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.024992,
+  "bibliography": {
+   "state": "complete",
+   "entries": 32
+  },
+  "errors": 10,
+  "advisories": 8,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.1248774723725377
+ },
+ "stats": {
+  "cite_cmds_live": 28,
+  "cite_keys_live": 39,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 62,
+  "labels_outside_grammar": 0,
+  "refs_live": 89,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 20,
+  "cite_cmds_annotated": 27,
+  "cite_keys_annotated": 39,
+  "ids_annotated": 54,
+  "refs_annotated": 80,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 10,
+  "leaks_reverted": 8,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "fastfloat.tex",
+   "line": 346,
+   "token": "@id(line:guard1)",
+   "wrapper": "IIf",
+   "context": "\\IIf{$w = 0$ or $q < -342$\\label{line:guard1}} \\textbf{Return} 0 \\EndIIf"
+  },
+  {
+   "file": "fastfloat.tex",
+   "line": 348,
+   "token": "@id(line:guard2)",
+   "wrapper": "IIf",
+   "context": "\\IIf{$q > 308$\\label{line:guard2}} \\textbf{Return} $\\infty$ \\EndIIf"
+  },
+  {
+   "file": "fastfloat.tex",
+   "line": 352,
+   "token": "@id(line:failure)",
+   "wrapper": "?",
+   "context": "\\IIf{$z \\bmod 2^{64} = 2^{64}-1$ and $q \\notin [-27,55]$ \\label{line:failure} } \\textbf{Abort} \\EndIIf{}"
+  },
+  {
+   "file": "fastfloat.tex",
+   "line": 356,
+   "token": "@id(line:binaryexponenttoosmall)",
+   "wrapper": "IIf",
+   "context": "\\IIf{$p \\leq -1022-64$ (64-bit) or $p \\leq -126-64$ (32-bit)\\label{line:binaryexponenttoosmall}}"
+  },
+  {
+   "file": "fastfloat.tex",
+   "line": 360,
+   "token": "@id(line:subnormal)",
+   "wrapper": "If",
+   "context": "\\If{\\label{line:subnormal}$p \\leq -1022$ (64-bit) or $p \\leq -126$ (32-bit)}\\Comment{Subnormals}"
+  },
+  {
+   "file": "fastfloat.tex",
+   "line": 366,
+   "token": "@id(line:smallerthanone)",
+   "wrapper": "If",
+   "context": "\\If{\\label{line:smallerthanone}$z \\bmod 2^{64} \\leq 1$ and $m$ is odd and $m\\div 2$ is even and ($q \\in [-4,23]$ (64-bit) or $q \\in [-17,10]$ (32-bit))} \\Commen"
+  },
+  {
+   "file": "fastfloat.tex",
+   "line": 371,
+   "token": "@id(line:roundoverflow)",
+   "wrapper": "IIf",
+   "context": "\\IIf{\\label{line:roundoverflow}$m = 2^{53}$ (64-bit) or $m = 2^{24}$ (32-bit)}"
+  },
+  {
+   "file": "fastfloat.tex",
+   "line": 374,
+   "token": "@id(line:inf)",
+   "wrapper": "IIf",
+   "context": "\\IIf{\\label{line:inf}$p>1023$ (64-bit) or $p>127$ (32-bit)}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "line:guard1",
+   "file": "fastfloat.xtex",
+   "line": 326,
+   "message": "identifier `line:guard1` is not declared",
+   "classification": "compiler-unreachable: \\label{line:guard1} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "line:guard2",
+   "file": "fastfloat.xtex",
+   "line": 326,
+   "message": "identifier `line:guard2` is not declared",
+   "classification": "compiler-unreachable: \\label{line:guard2} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "line:failure",
+   "file": "fastfloat.xtex",
+   "line": 330,
+   "message": "identifier `line:failure` is not declared",
+   "classification": "compiler-unreachable: \\label{line:failure} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "line:binaryexponenttoosmall",
+   "file": "fastfloat.xtex",
+   "line": 333,
+   "message": "identifier `line:binaryexponenttoosmall` is not declared",
+   "classification": "compiler-unreachable: \\label{line:binaryexponenttoosmall} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "line:subnormal",
+   "file": "fastfloat.xtex",
+   "line": 334,
+   "message": "identifier `line:subnormal` is not declared",
+   "classification": "compiler-unreachable: \\label{line:subnormal} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "line:smallerthanone",
+   "file": "fastfloat.xtex",
+   "line": 335,
+   "message": "identifier `line:smallerthanone` is not declared",
+   "classification": "compiler-unreachable: \\label{line:smallerthanone} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "line:roundoverflow",
+   "file": "fastfloat.xtex",
+   "line": 338,
+   "message": "identifier `line:roundoverflow` is not declared",
+   "classification": "compiler-unreachable: \\label{line:roundoverflow} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "line:inf",
+   "file": "fastfloat.xtex",
+   "line": 338,
+   "message": "identifier `line:inf` is not declared \u2014 did you mean `line:one`?",
+   "classification": "compiler-unreachable: \\label{line:inf} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "line:smallerthanone",
+   "file": "fastfloat.xtex",
+   "line": 749,
+   "message": "identifier `line:smallerthanone` is not declared",
+   "classification": "compiler-unreachable: \\label{line:smallerthanone} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "seznec2011new",
+   "file": "fastfloat.xtex",
+   "line": 1293,
+   "message": "citation key `seznec2011new` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.023556,
+ "bibliography": {
+  "state": "complete",
+  "entries": 32
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

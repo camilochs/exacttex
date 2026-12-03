@@ -1,0 +1,106 @@
+{
+ "paper": "2505.08805",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 117956,
+   "chars_after": 117854,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 117956,
+ "chars_after": 117854,
+ "delta_pct": -0.08647292210654821,
+ "unrepaired": {
+  "chars_after": 117854,
+  "chars_before": 117956,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.027296,
+  "bibliography": {
+   "state": "complete",
+   "entries": 55
+  },
+  "errors": 0,
+  "advisories": 5,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.08647292210654821
+ },
+ "stats": {
+  "cite_cmds_live": 81,
+  "cite_keys_live": 104,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 1,
+  "other_cite_cmds": 0,
+  "labels_live": 34,
+  "labels_outside_grammar": 0,
+  "refs_live": 35,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 11,
+  "cite_cmds_annotated": 75,
+  "cite_keys_annotated": 97,
+  "ids_annotated": 34,
+  "refs_annotated": 35,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 5,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 171,
+   "token": "@cite(bony01)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[\\cite{bony01}, 7.2, p.135]"
+  },
+  {
+   "file": "main.tex",
+   "line": 176,
+   "token": "@cite(bony01)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[\\cite{bony01}, 7.2, p.135]"
+  },
+  {
+   "file": "main.tex",
+   "line": 215,
+   "token": "@cite(Natterer:86)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[Range conditions for $\\mathcal{R}$ on functions,~\\cite{Natterer:86}, II.4, p.36]"
+  },
+  {
+   "file": "main.tex",
+   "line": 239,
+   "token": "@cite(ramm96)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[Range conditions for $\\mathcal{R}$ on distributions,~\\cite{ramm96}, 10.4, p.313]"
+  },
+  {
+   "file": "main.tex",
+   "line": 1012,
+   "token": "@cite(bony01)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[\\cite{bony01}, C.1, p.239]"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.027296,
+ "bibliography": {
+  "state": "complete",
+  "entries": 55
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coverage": 0.014898,
+ "bibliography": {
+  "state": "complete",
+  "entries": 68
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sigma16-058.xtex",
+    "offset": 65892,
+    "length": 17,
+    "line": 1067,
+    "column": 34
+   },
+   "message": "`@ref(prop:markov)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

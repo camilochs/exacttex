@@ -1,0 +1,204 @@
+{
+ "paper": "2208.07262",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 31646,
+   "chars_after": 31598,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 31646,
+ "chars_after": 31598,
+ "delta_pct": -0.15167793718005435,
+ "unrepaired": {
+  "chars_after": 47847,
+  "chars_before": 47863,
+  "converted_files": 5,
+  "check_exit": 0,
+  "coverage": 0.040436,
+  "bibliography": {
+   "state": "complete",
+   "entries": 39
+  },
+  "errors": 0,
+  "advisories": 19,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.0334287445417128
+ },
+ "stats": {
+  "cite_cmds_live": 41,
+  "cite_keys_live": 41,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 16,
+  "labels_outside_grammar": 0,
+  "refs_live": 10,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 10,
+  "cite_cmds_annotated": 26,
+  "cite_keys_annotated": 26,
+  "ids_annotated": 16,
+  "refs_annotated": 10,
+  "inputs_root": 4,
+  "inputs_imported": 3,
+  "inputs_left": 1,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 19,
+  "revert_rounds": 1,
+  "import_leaks": 4
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 146,
+   "token": "@cite(medelyan2008topic)",
+   "wrapper": "?",
+   "context": "wiki20~\\cite{medelyan2008topic} &     20 & 35.5 &             2.0 &        7728.0 \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 147,
+   "token": "@cite(https://doi.org/10.1002/asi.20790)",
+   "wrapper": "?",
+   "context": "fao30~\\cite{https://doi.org/10.1002/asi.20790} &     30 & 32.2 &             1.6 &        4710.3 \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 148,
+   "token": "@cite(medelyan2009human)",
+   "wrapper": "?",
+   "context": "theses100~\\cite{medelyan2009human} &    100 &  6.7 &             2.0 &        4813.9 \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 149,
+   "token": "@cite(10.5555/1699648.1699678)",
+   "wrapper": "?",
+   "context": "citeulike180~\\cite{10.5555/1699648.1699678} &    183 & 17.4 &             1.3 &        4517.9 \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 150,
+   "token": "@cite(10.1007/978-3-540-77094-7_41)",
+   "wrapper": "?",
+   "context": "Nguyen2007~\\cite{10.1007/978-3-540-77094-7_41} &    209 & 12.0 &             2.1 &        4425.6 \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 151,
+   "token": "@cite(10.5555/1859664.1859668)",
+   "wrapper": "?",
+   "context": "SemEval2010~\\cite{10.5555/1859664.1859668} &    243 & 15.6 &             2.2 &        7093.3 \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 152,
+   "token": "@cite(augenstein2017semeval)",
+   "wrapper": "?",
+   "context": "SemEval2017~\\cite{augenstein2017semeval} &    493 & 17.3 &             2.9 &         168.3 \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 153,
+   "token": "@cite(marujo2013keyphrase)",
+   "wrapper": "?",
+   "context": "500N-KPCrowd-v1.1~\\cite{marujo2013keyphrase} &    500 & 49.2 &             1.4 &         393.9 \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 154,
+   "token": "@cite(aronson2000nlm)",
+   "wrapper": "?",
+   "context": "PubMed~\\cite{aronson2000nlm} &    500 & 14.2 &             1.9 &        3880.2 \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 155,
+   "token": "@cite(gollapalli2014extracting)",
+   "wrapper": "?",
+   "context": "kdd~\\cite{gollapalli2014extracting} &    755 &  4.1 &             2.0 &          74.1 \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 156,
+   "token": "@cite(https://doi.org/10.1002/asi.20790)",
+   "wrapper": "?",
+   "context": "fao780~\\cite{https://doi.org/10.1002/asi.20790} &    779 &  8.0 &             1.6 &        4685.0 \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 157,
+   "token": "@cite(schutz2008keyphrase)",
+   "wrapper": "?",
+   "context": "Schutz2008~\\cite{schutz2008keyphrase} &   1231 & 45.3 &             1.5 &        2362.6 \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 158,
+   "token": "@cite(gollapalli2014extracting)",
+   "wrapper": "?",
+   "context": "www~\\cite{gollapalli2014extracting} &   1330 &  4.8 &             1.9 &          82.0 \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 159,
+   "token": "@cite(10.3115/1119355.1119383)",
+   "wrapper": "?",
+   "context": "Inspec~\\cite{10.3115/1119355.1119383} &   2000 & 14.1 &             2.2 &         112.5 \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 160,
+   "token": "@cite(krapivin2009large)",
+   "wrapper": "?",
+   "context": "Krapivin2009~\\cite{krapivin2009large} &   2304 &  5.3 &             2.1 &        7094.1 \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 208,
+   "token": "@import(\"resultsF110.xtex\")",
+   "wrapper": "?",
+   "context": "\\input{resultsF110}"
+  },
+  {
+   "file": "main.tex",
+   "line": 212,
+   "token": "@import(\"resultsPrecision10.xtex\")",
+   "wrapper": "?",
+   "context": "\\input{resultsPrecision10}"
+  },
+  {
+   "file": "main.tex",
+   "line": 216,
+   "token": "@import(\"resultsRecall10.xtex\")",
+   "wrapper": "?",
+   "context": "\\input{resultsRecall10}"
+  },
+  {
+   "file": "main.tex",
+   "line": 220,
+   "token": "@import(\"resultsTime.xtex\")",
+   "wrapper": "?",
+   "context": "\\input{resultsTime}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.040477,
+ "bibliography": {
+  "state": "complete",
+  "entries": 39
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

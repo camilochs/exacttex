@@ -1,0 +1,156 @@
+{
+ "paper": "2301.00301",
+ "main": "aistats_main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "aistats_main.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 6,
+   "refs": 0,
+   "imports": 8,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "introduction.tex",
+   "converted": true,
+   "citations": 4,
+   "citation_keys": 5,
+   "ids": 1,
+   "refs": 1,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "relatedwork.tex",
+   "converted": true,
+   "citations": 10,
+   "citation_keys": 13,
+   "ids": 1,
+   "refs": 1,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "preliminary.tex",
+   "converted": true,
+   "citations": 4,
+   "citation_keys": 4,
+   "ids": 3,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "genPTR.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 8,
+   "refs": 5,
+   "imports": 0,
+   "left": 5,
+   "reason": ""
+  },
+  {
+   "file": "applications.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 3,
+   "refs": 0,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "conclusion.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 0,
+   "refs": 3,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "appendix.tex",
+   "converted": true,
+   "citations": 8,
+   "citation_keys": 8,
+   "ids": 8,
+   "refs": 15,
+   "imports": 0,
+   "left": 26,
+   "reason": ""
+  },
+  {
+   "file": "pate_appendix.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 4,
+   "refs": 5,
+   "imports": 0,
+   "left": 5,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 4,
+  "the identifier is outside the grammar's ident": 34,
+  "\\input is converted in the root file only": 6
+ },
+ "check_exit": 1,
+ "coverage": 0.016816,
+ "bibliography": {
+  "state": "complete",
+  "entries": 31
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "lem:selfconcordant-hessian",
+   "file": "appendix.xtex",
+   "line": 111,
+   "message": "identifier `lem:selfconcordant-hessian` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "stability",
+   "file": "appendix.xtex",
+   "line": 120,
+   "message": "identifier `stability` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "prop:generalnorm",
+   "file": "appendix.xtex",
+   "line": 276,
+   "message": "identifier `prop:generalnorm` is already declared"
+  },
+  {
+   "code": "XT1003",
+   "name": "lem:determinant",
+   "file": "pate_appendix.xtex",
+   "line": 160,
+   "message": "identifier `lem:determinant` is not declared"
+  },
+  {
+   "code": "XT1003",
+   "name": "lem:tailbound2DP",
+   "file": "pate_appendix.xtex",
+   "line": 227,
+   "message": "identifier `lem:tailbound2DP` is not declared"
+  }
+ ],
+ "advisories": {}
+}

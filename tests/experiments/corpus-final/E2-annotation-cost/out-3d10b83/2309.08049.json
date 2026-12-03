@@ -1,0 +1,141 @@
+{
+ "paper": "2309.08049",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 58718,
+   "chars_after": 58682,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 58718,
+ "chars_after": 58682,
+ "delta_pct": -0.06130999012227937,
+ "unrepaired": {
+  "chars_after": 58676,
+  "chars_before": 58718,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.032194,
+  "bibliography": {
+   "state": "complete",
+   "entries": 43
+  },
+  "errors": 3,
+  "advisories": 6,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.07152832180932593
+ },
+ "stats": {
+  "cite_cmds_live": 56,
+  "cite_keys_live": 79,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 9,
+  "other_cite_cmds": 0,
+  "labels_live": 15,
+  "labels_outside_grammar": 1,
+  "refs_live": 19,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 10,
+  "cite_cmds_annotated": 43,
+  "cite_keys_annotated": 48,
+  "ids_annotated": 12,
+  "refs_annotated": 16,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 3,
+  "leaks_reverted": 6,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 178,
+   "token": "@id(fig:compare-vpc-proposed-privacy)",
+   "wrapper": "?",
+   "context": "\\subfloat[][Privacy]{\\includegraphics[height=2.6cm]{figures/privacy.pdf}\\label{fig:compare-vpc-proposed-privacy}}"
+  },
+  {
+   "file": "main.tex",
+   "line": 180,
+   "token": "@id(fig:compare-vpc-proposed-utility)",
+   "wrapper": "?",
+   "context": "\\subfloat[][Utility]{\\includegraphics[height=2.6cm]{figures/utility.pdf}\\label{fig:compare-vpc-proposed-utility}}\\vspace{0.0cm}\\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 250,
+   "token": "@cite(tomashenko2022voiceprivacy)",
+   "wrapper": "?",
+   "context": "{\\textbf{BL 1.a} \\cite{tomashenko2022voiceprivacy}}               & {TDNN-F}  & {x-vector}   &{SS-AM+NSF}  & {Select.}   \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 251,
+   "token": "@cite(tomashenko2022voiceprivacy)",
+   "wrapper": "?",
+   "context": "{\\textbf{BL 1.b} \\cite{tomashenko2022voiceprivacy}}               & {TDNN-F}  & {x-vector}   &{HiFi-GAN+NSF}  & {Select.}   \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 252,
+   "token": "@cite(meyer2023prosody)",
+   "wrapper": "?",
+   "context": "{\\textbf{GAN} \\cite{meyer2023prosody}}               & {Branchformer+CTC/AED }  & {GST-based}   & {FastSpeech2 + HiFi-GAN}  & {GAN}   \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 253,
+   "token": "@cite(miao2023language)",
+   "wrapper": "?",
+   "context": "\\textbf{OHNN} \\cite{miao2023language}             & {SSL}  & {ECAPA}   & {HiFi-GAN}  &   \\makecell[c]{ROH}    \\\\"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "fig:compare-vpc-proposed-privacy",
+   "file": "main.xtex",
+   "line": 332,
+   "message": "identifier `fig:compare-vpc-proposed-privacy` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:compare-vpc-proposed-privacy} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:compare-vpc-proposed-utility",
+   "file": "main.xtex",
+   "line": 345,
+   "message": "identifier `fig:compare-vpc-proposed-utility` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:compare-vpc-proposed-utility} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:compare-vpc-proposed-privacy",
+   "file": "main.xtex",
+   "line": 385,
+   "message": "identifier `fig:compare-vpc-proposed-privacy` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:compare-vpc-proposed-privacy} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.030248,
+ "bibliography": {
+  "state": "complete",
+  "entries": 43
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,490 @@
+{
+ "paper": "2301.09397",
+ "main": "paper_sj.tex",
+ "files": [
+  {
+   "file": "paper_sj.tex",
+   "chars_before": 126578,
+   "chars_after": 126628,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 11
+  },
+  {
+   "file": "partialinput.tex",
+   "chars_before": 841,
+   "chars_after": 841,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Applications/logs/partial_start.log.tex",
+   "chars_before": 171,
+   "chars_after": 171,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Applications/logs/partial_init.log.tex",
+   "chars_before": 59,
+   "chars_after": 59,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Applications/logs/partial_add.log.tex",
+   "chars_before": 645,
+   "chars_after": 645,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Applications/logs/partial_describe.log.tex",
+   "chars_before": 307,
+   "chars_after": 307,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Applications/logs/partial_crossfit.log.tex",
+   "chars_before": 265,
+   "chars_after": 265,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Applications/logs/partial_extract.log.tex",
+   "chars_before": 651,
+   "chars_after": 651,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Applications/logs/partial_estimate.log.tex",
+   "chars_before": 1146,
+   "chars_after": 1146,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Applications/logs/partial_estimate_all.log.tex",
+   "chars_before": 1608,
+   "chars_after": 1608,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Applications/logs/partial_spec.log.tex",
+   "chars_before": 1123,
+   "chars_after": 1123,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Applications/logs/partial_reg.log.tex",
+   "chars_before": 922,
+   "chars_after": 922,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Applications/logs/partial_stack_add.log.tex",
+   "chars_before": 1177,
+   "chars_after": 1177,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Applications/logs/partial_stack_crossfit.log.tex",
+   "chars_before": 898,
+   "chars_after": 898,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Applications/logs/partial_stack_estimate.log.tex",
+   "chars_before": 1001,
+   "chars_after": 1001,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Applications/logs/partial_stack_restack.log.tex",
+   "chars_before": 1161,
+   "chars_after": 1161,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Applications/logs/partial_stack_shortstackonly.log.tex",
+   "chars_before": 1051,
+   "chars_after": 1051,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Applications/logs/partial_qddml.log.tex",
+   "chars_before": 85,
+   "chars_after": 85,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Applications/logs/ivhd_start.log.tex",
+   "chars_before": 242,
+   "chars_after": 242,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Applications/logs/ivhd_init.log.tex",
+   "chars_before": 63,
+   "chars_after": 63,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Applications/logs/ivhd_add.log.tex",
+   "chars_before": 2739,
+   "chars_after": 2739,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Applications/logs/ivhd_estimate.log.tex",
+   "chars_before": 1768,
+   "chars_after": 1768,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Applications/logs/ivhd_ivreg.log.tex",
+   "chars_before": 1046,
+   "chars_after": 1046,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Simul/sim_SJ/stw_Y.tex",
+   "chars_before": 1715,
+   "chars_after": 1715,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Simul/sim_SJ/stw_D.tex",
+   "chars_before": 1715,
+   "chars_after": 1715,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Simul/sim_SJ/mspe_Y.tex",
+   "chars_before": 1475,
+   "chars_after": 1475,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Simul/sim_SJ/mspe_D.tex",
+   "chars_before": 1475,
+   "chars_after": 1475,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Applications/logs/interactive_init.log.tex",
+   "chars_before": 88,
+   "chars_after": 88,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Applications/logs/interactive_add.log.tex",
+   "chars_before": 1196,
+   "chars_after": 1196,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Applications/logs/interactive_estimate.log.tex",
+   "chars_before": 1747,
+   "chars_after": 1747,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Applications/logs/interactive_qddml.log.tex",
+   "chars_before": 56,
+   "chars_after": 56,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Applications/logs/iv_start.log.tex",
+   "chars_before": 200,
+   "chars_after": 200,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Applications/logs/iv_init.log.tex",
+   "chars_before": 43,
+   "chars_after": 43,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Applications/logs/iv_add.log.tex",
+   "chars_before": 1721,
+   "chars_after": 1721,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Applications/logs/iv_crossfit.log.tex",
+   "chars_before": 6140,
+   "chars_after": 6140,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Applications/logs/iv_estimate.log.tex",
+   "chars_before": 1071,
+   "chars_after": 1071,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Applications/logs/iv_qddml.log.tex",
+   "chars_before": 54,
+   "chars_after": 54,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Applications/logs/late_start.log.tex",
+   "chars_before": 200,
+   "chars_after": 200,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Applications/logs/late_init.log.tex",
+   "chars_before": 54,
+   "chars_after": 54,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Applications/logs/late_add.log.tex",
+   "chars_before": 1804,
+   "chars_after": 1804,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Applications/logs/late_crossfit.log.tex",
+   "chars_before": 291,
+   "chars_after": 291,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Applications/logs/late_estimate.log.tex",
+   "chars_before": 1218,
+   "chars_after": 1218,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Applications/logs/late_qddml.log.tex",
+   "chars_before": 63,
+   "chars_after": 63,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 43,
+ "chars_before": 167873,
+ "chars_after": 167923,
+ "delta_pct": 0.02978442036539527,
+ "unrepaired": {
+  "chars_after": 167923,
+  "chars_before": 167873,
+  "converted_files": 43,
+  "check_exit": 1,
+  "coverage": 0.034728,
+  "bibliography": {
+   "state": "complete",
+   "entries": 122
+  },
+  "errors": 3,
+  "advisories": 11,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": 0.02978442036539527
+ },
+ "stats": {
+  "cite_cmds_live": 67,
+  "cite_keys_live": 79,
+  "cite_with_optarg_or_star": 4,
+  "cite_keys_outside_grammar": 3,
+  "other_cite_cmds": 8,
+  "labels_live": 54,
+  "labels_outside_grammar": 0,
+  "refs_live": 55,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 25,
+  "float_envs": 5,
+  "cite_cmds_annotated": 52,
+  "cite_keys_annotated": 57,
+  "ids_annotated": 54,
+  "refs_annotated": 52,
+  "inputs_root": 42,
+  "inputs_imported": 42,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 3,
+  "leaks_reverted": 9,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "paper_sj.tex",
+   "line": 196,
+   "token": "@citet(Ahrens2023_applied)",
+   "wrapper": "revised",
+   "context": "\\item \\ddml supports data-driven combinations of multiple machine learners via stacking by leveraging \\pystacked \\citep{Ahrens2022}, our complementary Stata fro"
+  },
+  {
+   "file": "paper_sj.tex",
+   "line": 208,
+   "token": "@citet(Chernozhukov2018)",
+   "wrapper": "revised",
+   "context": "This section discusses DDML for the Partially Linear Model and the Interactive Model in turn. \\revised{The exposition follows \\citet{Chernozhukov2018}.} Both mo"
+  },
+  {
+   "file": "paper_sj.tex",
+   "line": 346,
+   "token": "@citet(Chernozhukov2018)",
+   "wrapper": "revised",
+   "context": "This section outlines the Partially Linear IV Model, the Flexible Partially Linear IV Model, and the Interactive IV Model. \\revised{The discussion is again base"
+  },
+  {
+   "file": "paper_sj.tex",
+   "line": 453,
+   "token": "@citet(imbens1994identification)",
+   "wrapper": "revised",
+   "context": "where $p_0(Z,\\bm{X})\\equiv \\Pr(D=1\\vert Z, \\bm{X})$. Here, $\\theta_0$ is a local average treatment effect (LATE). \\revised{Note that in contrast to the LATE dev"
+  },
+  {
+   "file": "paper_sj.tex",
+   "line": 453,
+   "token": "@citet(Chernozhukov2018)",
+   "wrapper": "?",
+   "context": "where $p_0(Z,\\bm{X})\\equiv \\Pr(D=1\\vert Z, \\bm{X})$. Here, $\\theta_0$ is a local average treatment effect (LATE). \\revised{Note that in contrast to the LATE dev"
+  },
+  {
+   "file": "paper_sj.tex",
+   "line": 491,
+   "token": "@citet(Ahrens2023_applied)",
+   "wrapper": "revised",
+   "context": "The relative robustness of DDML to the first-step learners leads to the question of which machine learner is the most appropriate for a given application. It is"
+  },
+  {
+   "file": "paper_sj.tex",
+   "line": 493,
+   "token": "@ref(eq:stacking)",
+   "wrapper": "revised",
+   "context": "\\revised{We discuss stacking approaches to DDML estimation in Section~\\ref{eq:stacking}.} Section~\\ref{eq:stacking_mc} demonstrates the performance of DDML in c"
+  },
+  {
+   "file": "paper_sj.tex",
+   "line": 571,
+   "token": "@citet(Ahrens2023_applied)",
+   "wrapper": "revised",
+   "context": "There are overall little performance differences among the \\revised{six stacking estimators considered., suggesting that short-stacking has a substantial practi"
+  },
+  {
+   "file": "paper_sj.tex",
+   "line": 905,
+   "token": "@citep(Ahrens2022,scikit-learn,sklearn_api)",
+   "wrapper": "?",
+   "context": "\\item \\revised{\\pystacked facilitates the stacking of a wide range of machine learners including regularized regression, random forests, support vector machines"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1004",
+   "name": "eq:stacking_mc",
+   "file": "paper_sj.xtex",
+   "line": 493,
+   "message": "reference `eq:stacking_mc` requires equation, but its target is section",
+   "classification": "prefix-class mismatch on a real document [target classed as section]: `eq:` prefix; the paper uses \\appendix",
+   "reverted": true
+  },
+  {
+   "code": "XT1004",
+   "name": "eq:stacking",
+   "file": "paper_sj.xtex",
+   "line": 976,
+   "message": "reference `eq:stacking` requires equation, but its target is section",
+   "classification": "prefix-class mismatch on a real document [target classed as section]: `eq:` prefix; the paper uses \\appendix",
+   "reverted": true
+  },
+  {
+   "code": "XT1020",
+   "name": "eq:interactive",
+   "file": "paper_sj.xtex",
+   "line": 466,
+   "message": "prose says `Section` but `eq:interactive` is an equation",
+   "classification": "prose-word mismatch on a real document [target classed as equation]: `eq:` prefix; the paper uses \\appendix",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.034389,
+ "bibliography": {
+  "state": "complete",
+  "entries": 122
+ },
+ "diagnostics": [
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "hangartner2021a",
+   "span": {
+    "file": "paper_sj.xtex",
+    "offset": 9114,
+    "length": 15,
+    "line": 185,
+    "column": 576
+   },
+   "message": "citation key `hangartner2021a` is in no `.bib` this document declares, and `paper_sj.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Hahn1998",
+   "span": {
+    "file": "paper_sj.xtex",
+    "offset": 29830,
+    "length": 8,
+    "line": 315,
+    "column": 391
+   },
+   "message": "citation key `Hahn1998` is in no `.bib` this document declares, and `paper_sj.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

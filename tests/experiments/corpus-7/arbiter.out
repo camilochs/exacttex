@@ -1,0 +1,31 @@
+   14  LaTeX only: a label defined twice
+   36  LaTeX only: an undefined citation, and the check says the bibliography is unavailable (XT2001)
+   12  LaTeX only: an undefined reference
+    1  advisory XT2004: LaTeX has the name defined
+    4  advisory XT2007: LaTeX's counter agrees with the kind the check gave
+   23  error XT1001: LaTeX reports it too
+    1  error XT1003: LaTeX has the name undefined
+    6  error XT1005: LaTeX reports it too
+    3  error XT1020: LaTeX's counter agrees with the kind the check gave
+  200  papers
+   24  papers LaTeX builds with errors (not compared)
+    5  papers LaTeX does not build
+  171  papers compared
+    1  papers compared, citations not (a biblatex .bbl of another format version)
+
+LaTeX only: a label defined twice: 14 in 8 papers
+    2503.09194: 5  e.g. ['coro:alg_eq_invariance_sigma_transform', 'eq:', 'eq:epsilon_prime_prime_q_transform', 'eq:sigma_block']
+    1506.08657: 2  e.g. ['m1thanks', 'm2thanks']
+    1803.11298: 2  e.g. ['2.5', '4.39']
+    1604.01426: 1  e.g. ['f-rt']
+    1807.09381: 1  e.g. ['LastBibItem']
+    2004.00379: 1  e.g. ['sunstein2009conspiracy']
+    2011.07631: 1  e.g. ['eq:1']
+    2203.15263: 1  e.g. ['source']
+
+LaTeX only: an undefined citation, and the check says the bibliography is unavailable (XT2001): 36 in 1 papers
+    1901.00802: 36  e.g. ['ALP82', 'And86', 'And89', 'Bra11']
+
+LaTeX only: an undefined reference: 12 in 2 papers
+    2412.01114: 7  e.g. ['eq:demo_pot', 'eq:demo_reward', 'eq:goals', 'eq:reshaped_q']
+    1901.00802: 5  e.g. ['cell_schem', 'eq:da', 'simple_phorco', 'snapshot']

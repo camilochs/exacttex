@@ -1,0 +1,89 @@
+{
+ "paper": "1908.10796",
+ "main": "arxiv_version.tex",
+ "files": [
+  {
+   "file": "arxiv_version.tex",
+   "chars_before": 37048,
+   "chars_after": 37024,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 37048,
+ "chars_after": 37024,
+ "delta_pct": -0.06478082487583675,
+ "unrepaired": {
+  "chars_after": 37018,
+  "chars_before": 37048,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.038198,
+  "bibliography": {
+   "state": "complete",
+   "entries": 116
+  },
+  "errors": 1,
+  "advisories": 0,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.08097603109479594
+ },
+ "stats": {
+  "cite_cmds_live": 58,
+  "cite_keys_live": 61,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 2,
+  "other_cite_cmds": 0,
+  "labels_live": 10,
+  "labels_outside_grammar": 0,
+  "refs_live": 9,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 6,
+  "cite_cmds_annotated": 56,
+  "cite_keys_annotated": 56,
+  "ids_annotated": 8,
+  "refs_annotated": 9,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 2,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [
+  {
+   "code": "XT1001",
+   "name": "fig:workflow",
+   "file": "arxiv_version.xtex",
+   "line": 212,
+   "message": "identifier `fig:workflow` is already declared",
+   "classification": "real: \\label{fig:workflow} appears 4x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:workflow",
+   "file": "arxiv_version.xtex",
+   "line": 121,
+   "message": "identifier `fig:workflow` is already declared by a `\\label{fig:workflow}` in the source",
+   "classification": "real: \\label{fig:workflow} appears 4x in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.037273,
+ "bibliography": {
+  "state": "complete",
+  "entries": 116
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

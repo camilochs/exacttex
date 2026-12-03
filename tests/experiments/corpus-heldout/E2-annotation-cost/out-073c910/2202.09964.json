@@ -1,0 +1,155 @@
+{
+ "paper": "2202.09964",
+ "main": "pz_bias.tex",
+ "files": [
+  {
+   "file": "pz_bias.tex",
+   "chars_before": 134579,
+   "chars_after": 134423,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 134579,
+ "chars_after": 134423,
+ "delta_pct": -0.1159170450070219,
+ "unrepaired": {
+  "chars_after": 134411,
+  "chars_before": 134579,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.031988,
+  "bibliography": {
+   "state": "complete",
+   "entries": 110
+  },
+  "errors": 0,
+  "advisories": 12,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.12483374077679281
+ },
+ "stats": {
+  "cite_cmds_live": 87,
+  "cite_keys_live": 160,
+  "cite_with_optarg_or_star": 28,
+  "cite_keys_outside_grammar": 7,
+  "other_cite_cmds": 0,
+  "labels_live": 56,
+  "labels_outside_grammar": 0,
+  "refs_live": 130,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 28,
+  "cite_cmds_annotated": 52,
+  "cite_keys_annotated": 52,
+  "ids_annotated": 52,
+  "refs_annotated": 122,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 12,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "pz_bias.tex",
+   "line": 32,
+   "token": "@ref(inst1)",
+   "wrapper": "inst",
+   "context": "\\author{Q. Lin\\inst{\\ref{inst1}}"
+  },
+  {
+   "file": "pz_bias.tex",
+   "line": 33,
+   "token": "@ref(inst1)",
+   "wrapper": "inst",
+   "context": "\\and D. Fouchez\\inst{\\ref{inst1}}"
+  },
+  {
+   "file": "pz_bias.tex",
+   "line": 34,
+   "token": "@ref(inst2)",
+   "wrapper": "inst",
+   "context": "\\and J. Pasquet\\inst{\\ref{inst2}, \\ref{inst3}}"
+  },
+  {
+   "file": "pz_bias.tex",
+   "line": 34,
+   "token": "@ref(inst3)",
+   "wrapper": "?",
+   "context": "\\and J. Pasquet\\inst{\\ref{inst2}, \\ref{inst3}}"
+  },
+  {
+   "file": "pz_bias.tex",
+   "line": 35,
+   "token": "@ref(inst4)",
+   "wrapper": "inst",
+   "context": "\\and M. Treyer\\inst{\\ref{inst4}}"
+  },
+  {
+   "file": "pz_bias.tex",
+   "line": 36,
+   "token": "@ref(inst4)",
+   "wrapper": "inst",
+   "context": "\\and R. Ait Ouahmed\\inst{\\ref{inst4}}"
+  },
+  {
+   "file": "pz_bias.tex",
+   "line": 37,
+   "token": "@ref(inst4)",
+   "wrapper": "inst",
+   "context": "\\and S. Arnouts\\inst{\\ref{inst4}}"
+  },
+  {
+   "file": "pz_bias.tex",
+   "line": 38,
+   "token": "@ref(inst4)",
+   "wrapper": "inst",
+   "context": "\\and O. Ilbert\\inst{\\ref{inst4}}}"
+  },
+  {
+   "file": "pz_bias.tex",
+   "line": 40,
+   "token": "@id(inst1)",
+   "wrapper": "institute",
+   "context": "\\institute{Aix-Marseille Univ., CNRS/IN2P3, CPPM, Marseille, France\\label{inst1}"
+  },
+  {
+   "file": "pz_bias.tex",
+   "line": 41,
+   "token": "@id(inst2)",
+   "wrapper": "?",
+   "context": "\\and UMR TETIS, Univ. Montpellier, France\\label{inst2}"
+  },
+  {
+   "file": "pz_bias.tex",
+   "line": 42,
+   "token": "@id(inst3)",
+   "wrapper": "?",
+   "context": "\\and AgroParisTech, Cirad, CNRS, Irstea, Montpellier, France\\label{inst3}"
+  },
+  {
+   "file": "pz_bias.tex",
+   "line": 43,
+   "token": "@id(inst4)",
+   "wrapper": "?",
+   "context": "\\and Aix Marseille Univ., CNRS, CNES, LAM, Marseille, France\\label{inst4}}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.031985,
+ "bibliography": {
+  "state": "complete",
+  "entries": 110
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

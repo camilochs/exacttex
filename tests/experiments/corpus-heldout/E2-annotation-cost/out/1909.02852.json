@@ -1,0 +1,451 @@
+{
+ "paper": "1909.02852",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 8395,
+   "chars_after": 8483,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 10
+  },
+  {
+   "file": "abstract.tex",
+   "chars_before": 537,
+   "chars_after": 537,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "intoduction.tex",
+   "chars_before": 10709,
+   "chars_after": 10706,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "overview.tex",
+   "chars_before": 13792,
+   "chars_after": 13768,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "LinkFree.tex",
+   "chars_before": 12460,
+   "chars_after": 12442,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "SOFT.tex",
+   "chars_before": 16854,
+   "chars_after": 16833,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "mm.tex",
+   "chars_before": 5603,
+   "chars_after": 5600,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "results.tex",
+   "chars_before": 12419,
+   "chars_after": 12413,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "related_work.tex",
+   "chars_before": 4279,
+   "chars_after": 4276,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "conclusion.tex",
+   "chars_before": 1133,
+   "chars_after": 1130,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "appendix_terminology.tex",
+   "chars_before": 10618,
+   "chars_after": 10603,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "link_free_correctness_gali.tex",
+   "chars_before": 471,
+   "chars_after": 468,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "soft_correctness_gali.tex",
+   "chars_before": 644,
+   "chars_after": 641,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 13,
+ "chars_before": 97914,
+ "chars_after": 97900,
+ "delta_pct": -0.014298261739894192,
+ "unrepaired": {
+  "chars_after": 97900,
+  "chars_before": 97914,
+  "converted_files": 13,
+  "check_exit": 1,
+  "coverage": 0.0209,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "`main.bib` could not be read"
+  },
+  "errors": 32,
+  "advisories": 2,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.014298261739894192
+ },
+ "stats": {
+  "cite_cmds_live": 56,
+  "cite_keys_live": 98,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 10,
+  "other_cite_cmds": 0,
+  "labels_live": 34,
+  "labels_outside_grammar": 0,
+  "refs_live": 87,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 0,
+  "cite_cmds_annotated": 45,
+  "cite_keys_annotated": 45,
+  "ids_annotated": 34,
+  "refs_annotated": 57,
+  "inputs_root": 12,
+  "inputs_imported": 12,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 10,
+  "defects_reverted": 30,
+  "leaks_reverted": 1,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "appendix_terminology.tex",
+   "line": 51,
+   "token": "@citep(Herlihy:1990:LCC:78969.78972)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[Linearizability~\\citep{Herlihy:1990:LCC:78969.78972}]"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "line:stateMethods",
+   "file": "SOFT.xtex",
+   "line": 78,
+   "message": "identifier `line:stateMethods` is not declared",
+   "classification": "compiler-unreachable: \\label{line:stateMethods} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "code:last_psuedo",
+   "file": "SOFT.xtex",
+   "line": 78,
+   "message": "identifier `code:last_psuedo` is not declared",
+   "classification": "compiler-unreachable: \\label{code:last_psuedo} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "code.soft_insert_find",
+   "file": "SOFT.xtex",
+   "line": 157,
+   "message": "identifier `code.soft_insert_find` is not declared",
+   "classification": "compiler-unreachable: \\label{code.soft_insert_find} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "code.soft_link_node",
+   "file": "SOFT.xtex",
+   "line": 165,
+   "message": "identifier `code.soft_link_node` is not declared",
+   "classification": "compiler-unreachable: \\label{code.soft_link_node} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "code.soft_init_pnode",
+   "file": "SOFT.xtex",
+   "line": 168,
+   "message": "identifier `code.soft_init_pnode` is not declared",
+   "classification": "compiler-unreachable: \\label{code.soft_init_pnode} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "code.soft_complete_insert",
+   "file": "SOFT.xtex",
+   "line": 168,
+   "message": "identifier `code.soft_complete_insert` is not declared",
+   "classification": "compiler-unreachable: \\label{code.soft_complete_insert} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "code.soft_init_pnode",
+   "file": "SOFT.xtex",
+   "line": 170,
+   "message": "identifier `code.soft_init_pnode` is not declared",
+   "classification": "compiler-unreachable: \\label{code.soft_init_pnode} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "code.soft_complete_insert",
+   "file": "SOFT.xtex",
+   "line": 171,
+   "message": "identifier `code.soft_complete_insert` is not declared",
+   "classification": "compiler-unreachable: \\label{code.soft_complete_insert} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "code.soft_mark_node",
+   "file": "SOFT.xtex",
+   "line": 224,
+   "message": "identifier `code.soft_mark_node` is not declared",
+   "classification": "compiler-unreachable: \\label{code.soft_mark_node} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "code.trim_unlink_cas",
+   "file": "LinkFree.xtex",
+   "line": 30,
+   "message": "identifier `code.trim_unlink_cas` is not declared",
+   "classification": "compiler-unreachable: \\label{code.trim_unlink_cas} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "code.trim_flush",
+   "file": "LinkFree.xtex",
+   "line": 30,
+   "message": "identifier `code.trim_flush` is not declared",
+   "classification": "compiler-unreachable: \\label{code.trim_flush} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "code.call_trim",
+   "file": "LinkFree.xtex",
+   "line": 35,
+   "message": "identifier `code.call_trim` is not declared",
+   "classification": "compiler-unreachable: \\label{code.call_trim} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "code.lf_start_loop",
+   "file": "LinkFree.xtex",
+   "line": 65,
+   "message": "identifier `code.lf_start_loop` is not declared",
+   "classification": "compiler-unreachable: \\label{code.lf_start_loop} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "code.lf_end_loop",
+   "file": "LinkFree.xtex",
+   "line": 65,
+   "message": "identifier `code.lf_end_loop` is not declared",
+   "classification": "compiler-unreachable: \\label{code.lf_end_loop} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "code.lf_key_not_found",
+   "file": "LinkFree.xtex",
+   "line": 66,
+   "message": "identifier `code.lf_key_not_found` is not declared",
+   "classification": "compiler-unreachable: \\label{code.lf_key_not_found} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "code.lf_node_deleted",
+   "file": "LinkFree.xtex",
+   "line": 67,
+   "message": "identifier `code.lf_node_deleted` is not declared",
+   "classification": "compiler-unreachable: \\label{code.lf_node_deleted} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "code.lf_node_exists",
+   "file": "LinkFree.xtex",
+   "line": 69,
+   "message": "identifier `code.lf_node_exists` is not declared",
+   "classification": "compiler-unreachable: \\label{code.lf_node_exists} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "code.insert_find",
+   "file": "LinkFree.xtex",
+   "line": 92,
+   "message": "identifier `code.insert_find` is not declared",
+   "classification": "compiler-unreachable: \\label{code.insert_find} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "code.make_node_invalid",
+   "file": "LinkFree.xtex",
+   "line": 95,
+   "message": "identifier `code.make_node_invalid` is not declared",
+   "classification": "compiler-unreachable: \\label{code.make_node_invalid} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "code.init_next",
+   "file": "LinkFree.xtex",
+   "line": 98,
+   "message": "identifier `code.init_next` is not declared",
+   "classification": "compiler-unreachable: \\label{code.init_next} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "code.insert_cas",
+   "file": "LinkFree.xtex",
+   "line": 98,
+   "message": "identifier `code.insert_cas` is not declared",
+   "classification": "compiler-unreachable: \\label{code.insert_cas} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "code.insert_make_valid",
+   "file": "LinkFree.xtex",
+   "line": 100,
+   "message": "identifier `code.insert_make_valid` is not declared",
+   "classification": "compiler-unreachable: \\label{code.insert_make_valid} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "code.lf_insert_node_exists",
+   "file": "LinkFree.xtex",
+   "line": 103,
+   "message": "identifier `code.lf_insert_node_exists` is not declared",
+   "classification": "compiler-unreachable: \\label{code.lf_insert_node_exists} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "code.lf_insert_node_exists_returning_false",
+   "file": "LinkFree.xtex",
+   "line": 103,
+   "message": "identifier `code.lf_insert_node_exists_returning_false` is not declared",
+   "classification": "compiler-unreachable: \\label{code.lf_insert_node_exists_returning_false} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "code.remove_find",
+   "file": "LinkFree.xtex",
+   "line": 145,
+   "message": "identifier `code.remove_find` is not declared",
+   "classification": "compiler-unreachable: \\label{code.remove_find} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "code.logically_remove",
+   "file": "LinkFree.xtex",
+   "line": 147,
+   "message": "identifier `code.logically_remove` is not declared",
+   "classification": "compiler-unreachable: \\label{code.logically_remove} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "code.remove_make_valid",
+   "file": "LinkFree.xtex",
+   "line": 151,
+   "message": "identifier `code.remove_make_valid` is not declared",
+   "classification": "compiler-unreachable: \\label{code.remove_make_valid} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "code.logically_remove",
+   "file": "LinkFree.xtex",
+   "line": 151,
+   "message": "identifier `code.logically_remove` is not declared",
+   "classification": "compiler-unreachable: \\label{code.logically_remove} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "code.remove_make_valid",
+   "file": "LinkFree.xtex",
+   "line": 153,
+   "message": "identifier `code.remove_make_valid` is not declared",
+   "classification": "compiler-unreachable: \\label{code.remove_make_valid} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "code.logically_remove",
+   "file": "LinkFree.xtex",
+   "line": 153,
+   "message": "identifier `code.logically_remove` is not declared",
+   "classification": "compiler-unreachable: \\label{code.logically_remove} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.016981,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`main.bib` could not be read"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "appendix_terminology.xtex",
+    "offset": 697,
+    "length": 28,
+    "line": 7,
+    "column": 60
+   },
+   "message": "citation checking unavailable: `main.bib` could not be read",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

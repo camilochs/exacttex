@@ -1,0 +1,85 @@
+{
+ "paper": "1906.01950",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 65478,
+   "chars_after": 65382,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 65478,
+ "chars_after": 65382,
+ "delta_pct": -0.14661412993677267,
+ "unrepaired": {
+  "chars_after": 65382,
+  "chars_before": 65478,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.042316,
+  "bibliography": {
+   "state": "complete",
+   "entries": 42
+  },
+  "errors": 0,
+  "advisories": 2,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.14661412993677267
+ },
+ "stats": {
+  "cite_cmds_live": 54,
+  "cite_keys_live": 54,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 32,
+  "labels_outside_grammar": 0,
+  "refs_live": 70,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 9,
+  "cite_cmds_annotated": 54,
+  "cite_keys_annotated": 54,
+  "ids_annotated": 32,
+  "refs_annotated": 68,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 2,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 171,
+   "token": "@ref(lindas)",
+   "wrapper": "textsuperscript",
+   "context": "LINDAS\\textsuperscript{\\ref{lindas}} & https://lindas-data.ch/sparql  \\\\ \\hline"
+  },
+  {
+   "file": "main.tex",
+   "line": 589,
+   "token": "@ref(mex)",
+   "wrapper": "textsuperscript",
+   "context": "Although, to manage the virtual link set evolution  is out of the scope of this article, we recommend to annotate the link sets with the issued and modified dat"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.042316,
+ "bibliography": {
+  "state": "complete",
+  "entries": 42
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

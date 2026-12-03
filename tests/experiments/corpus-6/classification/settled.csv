@@ -1,0 +1,2 @@
+item,label,reason
+13,defect,"SBM.tex:226-271: the \label sits in a figure* environment (LaTeX numbers it with the figure counter, hyperref anchor figure.caption.1 in the .aux) and the text cites it as Figure at SBM.tex:281; the brief defines the defect by the kind of object the label is attached to, and the alg: prefix names an algorithm. Settled the same way as item 10 (tab:funit, a figure holding a grid laid out as a table), which both readers called a defect."

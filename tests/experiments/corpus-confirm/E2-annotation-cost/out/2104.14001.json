@@ -1,0 +1,156 @@
+{
+ "paper": "2104.14001",
+ "main": "CDC-2021-CBF-main.tex",
+ "files": [
+  {
+   "file": "CDC-2021-CBF-main.tex",
+   "chars_before": 2921,
+   "chars_after": 2977,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 7
+  },
+  {
+   "file": "Introduction.tex",
+   "chars_before": 4172,
+   "chars_after": 4169,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Related.tex",
+   "chars_before": 2438,
+   "chars_after": 2435,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Preliminaries.tex",
+   "chars_before": 1812,
+   "chars_after": 1806,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Formulation-v2.tex",
+   "chars_before": 13093,
+   "chars_after": 13027,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Construction.tex",
+   "chars_before": 22875,
+   "chars_after": 22815,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Simulation.tex",
+   "chars_before": 2577,
+   "chars_after": 2568,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Conclusions.tex",
+   "chars_before": 803,
+   "chars_after": 800,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 8,
+ "chars_before": 50691,
+ "chars_after": 50597,
+ "delta_pct": -0.18543725710678424,
+ "unrepaired": {
+  "chars_after": 50597,
+  "chars_before": 50691,
+  "converted_files": 8,
+  "check_exit": 0,
+  "coverage": 0.079313,
+  "bibliography": {
+   "state": "complete",
+   "entries": 35
+  },
+  "errors": 0,
+  "advisories": 5,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.18543725710678424
+ },
+ "stats": {
+  "cite_cmds_live": 37,
+  "cite_keys_live": 49,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 50,
+  "labels_outside_grammar": 0,
+  "refs_live": 76,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 1,
+  "cite_cmds_annotated": 32,
+  "cite_keys_annotated": 44,
+  "ids_annotated": 50,
+  "refs_annotated": 76,
+  "inputs_root": 7,
+  "inputs_imported": 7,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 5,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "Preliminaries.tex",
+   "line": 11,
+   "token": "@cite(stengle1974nullstellensatz)",
+   "wrapper": "?",
+   "context": "\\begin{Theorem}[Positivstellensatz \\cite{stengle1974nullstellensatz}]"
+  },
+  {
+   "file": "Formulation-v2.tex",
+   "line": 35,
+   "token": "@cite(ames2014control)",
+   "wrapper": "?",
+   "context": "\\begin{Theorem}[\\cite{ames2014control}]"
+  },
+  {
+   "file": "Formulation-v2.tex",
+   "line": 42,
+   "token": "@cite(xiao2019control)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[\\cite{xiao2019control}]"
+  },
+  {
+   "file": "Formulation-v2.tex",
+   "line": 60,
+   "token": "@cite(xiao2019control)",
+   "wrapper": "?",
+   "context": "\\begin{Theorem}[\\cite{xiao2019control}]"
+  },
+  {
+   "file": "Construction.tex",
+   "line": 130,
+   "token": "@cite(richeson2002fixed)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}[\\cite{richeson2002fixed}]"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.079313,
+ "bibliography": {
+  "state": "complete",
+  "entries": 35
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

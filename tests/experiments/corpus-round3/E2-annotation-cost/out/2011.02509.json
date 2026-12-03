@@ -1,0 +1,228 @@
+{
+ "paper": "2011.02509",
+ "main": "MPF_SparseGeneralizedInversev5.tex",
+ "files": [
+  {
+   "file": "MPF_SparseGeneralizedInversev5.tex",
+   "chars_before": 59563,
+   "chars_after": 59500,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 59563,
+ "chars_after": 59500,
+ "delta_pct": -0.10577036079445293,
+ "unrepaired": {
+  "chars_after": 59491,
+  "chars_before": 59563,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.022204,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "`ginv.bib` could not be read"
+  },
+  "errors": 10,
+  "advisories": 8,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.12088041233651764
+ },
+ "stats": {
+  "cite_cmds_live": 9,
+  "cite_keys_live": 13,
+  "cite_with_optarg_or_star": 1,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 24,
+  "labels_outside_grammar": 0,
+  "refs_live": 68,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 23,
+  "float_envs": 10,
+  "cite_cmds_annotated": 7,
+  "cite_keys_annotated": 11,
+  "ids_annotated": 21,
+  "refs_annotated": 55,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 10,
+  "leaks_reverted": 7,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "MPF_SparseGeneralizedInversev5.tex",
+   "line": 180,
+   "token": "@cite(Penrose)",
+   "wrapper": "?",
+   "context": "\\begin{theo}[\\cite{Penrose}]"
+  },
+  {
+   "file": "MPF_SparseGeneralizedInversev5.tex",
+   "line": 193,
+   "token": "@ref(property1)",
+   "wrapper": "?",
+   "context": "\\noindent {\\bf \\ref{property1}:} Following \\cite{RohdeThesis}, we say that a \\emph{generalized inverse} of $A$ is any $H$ satisfying  \\ref{property1}.  Note tha"
+  },
+  {
+   "file": "MPF_SparseGeneralizedInversev5.tex",
+   "line": 200,
+   "token": "@ref(property2)",
+   "wrapper": "?",
+   "context": "\\noindent  {\\bf \\ref{property2}:} A generalized inverse is \\emph{reflexive} if it satisfies \\ref{property2}.  Theorem 3.14 in \\cite{RohdeThesis} states that: ($"
+  },
+  {
+   "file": "MPF_SparseGeneralizedInversev5.tex",
+   "line": 204,
+   "token": "@ref(property3)",
+   "wrapper": "?",
+   "context": "\\noindent  {\\bf \\ref{property3}:} Following \\cite{XuFampaLee},  we say that $H$ is \\emph{ah-symmetric} if it satisfies \\ref{property3}. That is, ah-symmetric me"
+  },
+  {
+   "file": "MPF_SparseGeneralizedInversev5.tex",
+   "line": 543,
+   "token": "@id(table2)",
+   "wrapper": "caption",
+   "context": "\\caption{Trade-off between norms and rank for ah-symmetric generalized inverses \\label{table2}}"
+  },
+  {
+   "file": "MPF_SparseGeneralizedInversev5.tex",
+   "line": 688,
+   "token": "@id(table3)",
+   "wrapper": "caption",
+   "context": "\\caption{Number of instances where the methods find (at least one solution, the solution of minimum norm) \\label{table3}}"
+  },
+  {
+   "file": "MPF_SparseGeneralizedInversev5.tex",
+   "line": 739,
+   "token": "@id(table3a)",
+   "wrapper": "caption",
+   "context": "\\caption{Number of solutions nondominated by other methods \\label{table3a}}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "table2",
+   "file": "MPF_SparseGeneralizedInversev5.xtex",
+   "line": 509,
+   "message": "identifier `table2` is not declared \u2014 did you mean `table1`?",
+   "classification": "compiler-unreachable: \\label{table2} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "table2",
+   "file": "MPF_SparseGeneralizedInversev5.xtex",
+   "line": 546,
+   "message": "identifier `table2` is not declared \u2014 did you mean `table1`?",
+   "classification": "compiler-unreachable: \\label{table2} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "table2",
+   "file": "MPF_SparseGeneralizedInversev5.xtex",
+   "line": 551,
+   "message": "identifier `table2` is not declared \u2014 did you mean `table1`?",
+   "classification": "compiler-unreachable: \\label{table2} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "table2",
+   "file": "MPF_SparseGeneralizedInversev5.xtex",
+   "line": 561,
+   "message": "identifier `table2` is not declared \u2014 did you mean `table1`?",
+   "classification": "compiler-unreachable: \\label{table2} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "table2",
+   "file": "MPF_SparseGeneralizedInversev5.xtex",
+   "line": 571,
+   "message": "identifier `table2` is not declared \u2014 did you mean `table1`?",
+   "classification": "compiler-unreachable: \\label{table2} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "table3",
+   "file": "MPF_SparseGeneralizedInversev5.xtex",
+   "line": 692,
+   "message": "identifier `table3` is not declared \u2014 did you mean `table1`?",
+   "classification": "compiler-unreachable: \\label{table3} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "table3",
+   "file": "MPF_SparseGeneralizedInversev5.xtex",
+   "line": 696,
+   "message": "identifier `table3` is not declared \u2014 did you mean `table1`?",
+   "classification": "compiler-unreachable: \\label{table3} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "table3a",
+   "file": "MPF_SparseGeneralizedInversev5.xtex",
+   "line": 748,
+   "message": "identifier `table3a` is not declared \u2014 did you mean `table1`?",
+   "classification": "compiler-unreachable: \\label{table3a} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "table3",
+   "file": "MPF_SparseGeneralizedInversev5.xtex",
+   "line": 748,
+   "message": "identifier `table3` is not declared \u2014 did you mean `table1`?",
+   "classification": "compiler-unreachable: \\label{table3} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "table3a",
+   "file": "MPF_SparseGeneralizedInversev5.xtex",
+   "line": 755,
+   "message": "identifier `table3a` is not declared \u2014 did you mean `table1`?",
+   "classification": "compiler-unreachable: \\label{table3a} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.02015,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`ginv.bib` could not be read"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "MPF_SparseGeneralizedInversev5.xtex",
+    "offset": 7315,
+    "length": 7,
+    "line": 172,
+    "column": 252
+   },
+   "message": "citation checking unavailable: `ginv.bib` could not be read",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

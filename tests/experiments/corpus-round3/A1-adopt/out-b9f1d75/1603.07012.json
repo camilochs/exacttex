@@ -1,0 +1,36 @@
+{
+ "paper": "1603.07012",
+ "main": "coling2016.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "coling2016.tex",
+   "converted": true,
+   "citations": 58,
+   "citation_keys": 73,
+   "ids": 24,
+   "refs": 36,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 1,
+ "coverage": 0.061327,
+ "bibliography": {
+  "state": "complete",
+  "entries": 39
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "fig:expander_exp",
+   "file": "coling2016.xtex",
+   "line": 178,
+   "message": "identifier `fig:expander_exp` is already declared"
+  }
+ ],
+ "advisories": {}
+}

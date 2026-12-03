@@ -1,0 +1,35 @@
+{
+ "paper": "2009.04518",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 50,
+   "citation_keys": 52,
+   "ids": 6,
+   "refs": 9,
+   "imports": 0,
+   "left": 7,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 3,
+  "a star or an optional argument keeps the citation as written": 4
+ },
+ "check_exit": 0,
+ "coverage": 0.02293,
+ "bibliography": {
+  "state": "complete",
+  "entries": 39
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical"
+ }
+}

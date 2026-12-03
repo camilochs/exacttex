@@ -1,0 +1,78 @@
+{
+ "paper": "2011.14570",
+ "main": "lipics-v2019-sample-article.tex",
+ "files": [
+  {
+   "file": "lipics-v2019-sample-article.tex",
+   "chars_before": 120007,
+   "chars_after": 119992,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 120007,
+ "chars_after": 119992,
+ "delta_pct": -0.012499270875865574,
+ "unrepaired": {
+  "chars_after": 119992,
+  "chars_before": 120007,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.008559,
+  "bibliography": {
+   "state": "complete",
+   "entries": 476
+  },
+  "errors": 0,
+  "advisories": 1,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.012499270875865574
+ },
+ "stats": {
+  "cite_cmds_live": 31,
+  "cite_keys_live": 68,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 4,
+  "other_cite_cmds": 0,
+  "labels_live": 27,
+  "labels_outside_grammar": 22,
+  "refs_live": 61,
+  "refs_outside_grammar": 55,
+  "other_ref_cmds": 0,
+  "float_envs": 3,
+  "cite_cmds_annotated": 26,
+  "cite_keys_annotated": 48,
+  "ids_annotated": 5,
+  "refs_annotated": 6,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 1,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "lipics-v2019-sample-article.tex",
+   "line": 380,
+   "token": "@cite(bergemann2018design)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}[Adapted from Proposition 1 from~\\cite{bergemann2018design}]\\label{lem:responsive menu}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.008559,
+ "bibliography": {
+  "state": "complete",
+  "entries": 476
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

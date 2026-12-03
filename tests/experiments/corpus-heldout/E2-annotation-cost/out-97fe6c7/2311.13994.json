@@ -1,0 +1,1380 @@
+{
+ "paper": "2311.13994",
+ "main": "cdnes_eventtrigger_arxiv.tex",
+ "files": [
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "chars_before": 90135,
+   "chars_after": 90135,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 90135,
+ "chars_after": 90135,
+ "delta_pct": 0.0,
+ "unrepaired": {
+  "chars_after": 89964,
+  "chars_before": 90135,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.0,
+  "bibliography": {
+   "state": "complete",
+   "entries": 30
+  },
+  "errors": 0,
+  "advisories": 0,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.18971542685971043
+ },
+ "stats": {
+  "cite_cmds_live": 63,
+  "cite_keys_live": 78,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 3,
+  "other_cite_cmds": 0,
+  "labels_live": 57,
+  "labels_outside_grammar": 0,
+  "refs_live": 70,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 41,
+  "float_envs": 5,
+  "cite_cmds_annotated": 0,
+  "cite_keys_annotated": 0,
+  "ids_annotated": 0,
+  "refs_annotated": 0,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 187,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 60,
+   "token": "@cite(ma2011decentralized)",
+   "wrapper": "?",
+   "context": "\\IEEEPARstart{N}{oncooperative} games have been studied extensively  primarily due to its wide applications  in a large variety of fields, such as congestion co"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 60,
+   "token": "@cite(grammatico2017dynamic)",
+   "wrapper": "?",
+   "context": "\\IEEEPARstart{N}{oncooperative} games have been studied extensively  primarily due to its wide applications  in a large variety of fields, such as congestion co"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 60,
+   "token": "@cite(saad2012game)",
+   "wrapper": "?",
+   "context": "\\IEEEPARstart{N}{oncooperative} games have been studied extensively  primarily due to its wide applications  in a large variety of fields, such as congestion co"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 63,
+   "token": "@cite(yu2017distributed,belgioioso2018projected,shamma2005dynamic)",
+   "wrapper": "?",
+   "context": "A large body of works on NE seeking  have been reported in the recent literature (see e.g.\\cite{yu2017distributed,belgioioso2018projected,shamma2005dynamic} and"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 63,
+   "token": "@cite(ghaderi2014opinion)",
+   "wrapper": "?",
+   "context": "A large body of works on NE seeking  have been reported in the recent literature (see e.g.\\cite{yu2017distributed,belgioioso2018projected,shamma2005dynamic} and"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 65,
+   "token": "@cite(liao2022compressed,kovalev2021linearly,liu2021linear,beznosikov2020biased,zhang2023innovation)",
+   "wrapper": "?",
+   "context": "To alleviate  the communication burden in distributed networks, a large number of communication-efficient approaches have emerged. The key idea is to lessen the"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 65,
+   "token": "@cite(nekouei2016performance)",
+   "wrapper": "?",
+   "context": "To alleviate  the communication burden in distributed networks, a large number of communication-efficient approaches have emerged. The key idea is to lessen the"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 65,
+   "token": "@cite(chen2022distributed)",
+   "wrapper": "?",
+   "context": "To alleviate  the communication burden in distributed networks, a large number of communication-efficient approaches have emerged. The key idea is to lessen the"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 65,
+   "token": "@cite(chen2022linear)",
+   "wrapper": "?",
+   "context": "To alleviate  the communication burden in distributed networks, a large number of communication-efficient approaches have emerged. The key idea is to lessen the"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 68,
+   "token": "@cite(shi2019distributed)",
+   "wrapper": "?",
+   "context": "While compression effectively reduces the amount of information transmitted, it does not  reduce the number of communication rounds. In some instances, the tran"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 68,
+   "token": "@cite(zhang2021distributed)",
+   "wrapper": "?",
+   "context": "While compression effectively reduces the amount of information transmitted, it does not  reduce the number of communication rounds. In some instances, the tran"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 68,
+   "token": "@cite(xu2021event)",
+   "wrapper": "?",
+   "context": "While compression effectively reduces the amount of information transmitted, it does not  reduce the number of communication rounds. In some instances, the tran"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 68,
+   "token": "@cite(han2015stochastic)",
+   "wrapper": "?",
+   "context": "While compression effectively reduces the amount of information transmitted, it does not  reduce the number of communication rounds. In some instances, the tran"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 68,
+   "token": "@cite(tsang2022stochastic)",
+   "wrapper": "?",
+   "context": "While compression effectively reduces the amount of information transmitted, it does not  reduce the number of communication rounds. In some instances, the tran"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 68,
+   "token": "@cite(huo2023distributed)",
+   "wrapper": "?",
+   "context": "While compression effectively reduces the amount of information transmitted, it does not  reduce the number of communication rounds. In some instances, the tran"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 68,
+   "token": "@cite(singh2022sparq)",
+   "wrapper": "?",
+   "context": "While compression effectively reduces the amount of information transmitted, it does not  reduce the number of communication rounds. In some instances, the tran"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 72,
+   "token": "@cite(chen2022linear)",
+   "wrapper": "?",
+   "context": "Inspired by the aforementioned discussions, we  develop a novel communication-efficient NE seeking algorithm for distributed non-cooperative games over unbalanc"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 82,
+   "token": "@cite(chen2022distributed,chen2022linear)",
+   "wrapper": "?",
+   "context": "Compared with the compression approach in \\cite{chen2022distributed,chen2022linear} and the event-triggered approach in \\cite{shi2019distributed,zhang2021distri"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 82,
+   "token": "@cite(shi2019distributed,zhang2021distributed,xu2021event)",
+   "wrapper": "?",
+   "context": "Compared with the compression approach in \\cite{chen2022distributed,chen2022linear} and the event-triggered approach in \\cite{shi2019distributed,zhang2021distri"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 86,
+   "token": "@cite(shi2019distributed,xu2021event,huo2023distributed)",
+   "wrapper": "?",
+   "context": "\\item    The proposed strategies accommodate a broad  class of compressors with bounded relative compression error, encompassing commonly used compressors inclu"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 92,
+   "token": "@cite(singh2022sparq)",
+   "wrapper": "?",
+   "context": "{\\color{black}Different from  the recent compressed and event-triggered algorithms  in \\cite{singh2022sparq}, which focus on distributed optimization problems o"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 103,
+   "token": "@id(asp3)",
+   "wrapper": "?",
+   "context": "\\begin{assumption}\\label{asp3}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 116,
+   "token": "@id(c3)",
+   "wrapper": "?",
+   "context": "\\begin{assumption}\\label{c3}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 119,
+   "token": "@id(asp2)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{asp2}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 129,
+   "token": "@cite(liu2021linear)",
+   "wrapper": "?",
+   "context": "The above class of compressors incorporate the widely used unbiased compressors and biased but contractive compressors, such as stochastic quantization \\cite{li"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 129,
+   "token": "@cite(beznosikov2020biased)",
+   "wrapper": "?",
+   "context": "The above class of compressors incorporate the widely used unbiased compressors and biased but contractive compressors, such as stochastic quantization \\cite{li"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 129,
+   "token": "@ref(c3)",
+   "wrapper": "?",
+   "context": "The above class of compressors incorporate the widely used unbiased compressors and biased but contractive compressors, such as stochastic quantization \\cite{li"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 150,
+   "token": "@id(cvx)",
+   "wrapper": "?",
+   "context": "\\begin{assumption}\\label{cvx}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 173,
+   "token": "@id(mono)",
+   "wrapper": "?",
+   "context": "\\begin{assumption}\\label{mono}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 188,
+   "token": "@id(asp2)",
+   "wrapper": "?",
+   "context": "\\begin{assumption}\\label{asp2}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 198,
+   "token": "@ref(asp3)",
+   "wrapper": "?",
+   "context": "In this paper, we are interested in distributed seeking of an NE in a game $\\Gamma(n, \\{J_{i}\\}, \\{\\Omega_i =\\mathbb{R}\\})$ where Assumption \\ref{asp3},\\ref{cvx"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 198,
+   "token": "@ref(cvx)",
+   "wrapper": "?",
+   "context": "In this paper, we are interested in distributed seeking of an NE in a game $\\Gamma(n, \\{J_{i}\\}, \\{\\Omega_i =\\mathbb{R}\\})$ where Assumption \\ref{asp3},\\ref{cvx"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 198,
+   "token": "@ref(mono)",
+   "wrapper": "?",
+   "context": "In this paper, we are interested in distributed seeking of an NE in a game $\\Gamma(n, \\{J_{i}\\}, \\{\\Omega_i =\\mathbb{R}\\})$ where Assumption \\ref{asp3},\\ref{cvx"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 198,
+   "token": "@ref(asp2)",
+   "wrapper": "?",
+   "context": "In this paper, we are interested in distributed seeking of an NE in a game $\\Gamma(n, \\{J_{i}\\}, \\{\\Omega_i =\\mathbb{R}\\})$ where Assumption \\ref{asp3},\\ref{cvx"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 198,
+   "token": "@ref(cvx)",
+   "wrapper": "?",
+   "context": "In this paper, we are interested in distributed seeking of an NE in a game $\\Gamma(n, \\{J_{i}\\}, \\{\\Omega_i =\\mathbb{R}\\})$ where Assumption \\ref{asp3},\\ref{cvx"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 198,
+   "token": "@ref(mono)",
+   "wrapper": "?",
+   "context": "In this paper, we are interested in distributed seeking of an NE in a game $\\Gamma(n, \\{J_{i}\\}, \\{\\Omega_i =\\mathbb{R}\\})$ where Assumption \\ref{asp3},\\ref{cvx"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 198,
+   "token": "@cite(chen2022linear)",
+   "wrapper": "?",
+   "context": "In this paper, we are interested in distributed seeking of an NE in a game $\\Gamma(n, \\{J_{i}\\}, \\{\\Omega_i =\\mathbb{R}\\})$ where Assumption \\ref{asp3},\\ref{cvx"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 199,
+   "token": "@id(ne)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{ne}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 213,
+   "token": "@id(det)",
+   "wrapper": "?",
+   "context": "\\section{Event-triggered and Compressed Distributed NE Seeking Algorithm (ETC-DNES)}\\label{det}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 216,
+   "token": "@cite(chen2022linear)",
+   "wrapper": "?",
+   "context": "In this subsection, we introduce the ETC-DNES algorithm which is a distributed algorithm that carefully incorporates the difference  compression technique from "
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 216,
+   "token": "@cite(tatarenko2020geometric1)",
+   "wrapper": "?",
+   "context": "In this subsection, we introduce the ETC-DNES algorithm which is a distributed algorithm that carefully incorporates the difference  compression technique from "
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 217,
+   "token": "@ref(alg1)",
+   "wrapper": "?",
+   "context": "The detailed procedures of ETC-DNES are outlined in Algorithm \\ref{alg1} , and we provide a summary of the notations used throughout the algorithm in Table \\ref"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 217,
+   "token": "@ref(table)",
+   "wrapper": "?",
+   "context": "The detailed procedures of ETC-DNES are outlined in Algorithm \\ref{alg1} , and we provide a summary of the notations used throughout the algorithm in Table \\ref"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 226,
+   "token": "@ref(alg1)",
+   "wrapper": "caption",
+   "context": "\\caption{Descriptions of notations in  Algorithm \\ref{alg1}}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 227,
+   "token": "@id(table)",
+   "wrapper": "?",
+   "context": "\\label{table}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 253,
+   "token": "@id(alg1)",
+   "wrapper": "?",
+   "context": "\\label{alg1}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 264,
+   "token": "@ref(alg_et)",
+   "wrapper": "?",
+   "context": "\\State  Run Algorithm \\ref{alg_et} and obtain the triggering indicator $\\mathbb{I}_{i,k}$"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 284,
+   "token": "@id(alg_et)",
+   "wrapper": "?",
+   "context": "\\label{alg_et}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 302,
+   "token": "@ref(alg_et)",
+   "wrapper": "?",
+   "context": "\\textbf{Transmission of Compressed Value:}  In ETC-DNES, the transmission of information occurs only when an event is triggered at iteration $k$, denoted as $\\m"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 302,
+   "token": "@ref(alg_et)",
+   "wrapper": "?",
+   "context": "\\textbf{Transmission of Compressed Value:}  In ETC-DNES, the transmission of information occurs only when an event is triggered at iteration $k$, denoted as $\\m"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 302,
+   "token": "@ref(alg_et)",
+   "wrapper": "?",
+   "context": "\\textbf{Transmission of Compressed Value:}  In ETC-DNES, the transmission of information occurs only when an event is triggered at iteration $k$, denoted as $\\m"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 302,
+   "token": "@ref(alg_et)",
+   "wrapper": "?",
+   "context": "\\textbf{Transmission of Compressed Value:}  In ETC-DNES, the transmission of information occurs only when an event is triggered at iteration $k$, denoted as $\\m"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 308,
+   "token": "@ref(alg_et)",
+   "wrapper": "?",
+   "context": "\\textbf{Event-triggered Mechanism:} To determine when messages should be sent to neighboring agents, each agent executes Algorithm \\ref{alg_et} to calculate the"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 308,
+   "token": "@ref(alg_et)",
+   "wrapper": "?",
+   "context": "\\textbf{Event-triggered Mechanism:} To determine when messages should be sent to neighboring agents, each agent executes Algorithm \\ref{alg_et} to calculate the"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 310,
+   "token": "@cite(chen2022linear)",
+   "wrapper": "?",
+   "context": "Specifically, agent $i$ transmits their current compressed value, $\\mathbf{q}_{i,k}$, to their neighbors and updates the latest sent value, $ \\mathbf{\\tilde q}_"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 317,
+   "token": "@id(thres)",
+   "wrapper": "?",
+   "context": "\\begin{assumption}\\label{thres}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 324,
+   "token": "@ref(thres)",
+   "wrapper": "?",
+   "context": "Assumption \\ref{thres} is  a mild assumption satisfied by many sequences.  For example,  the threshold can be chosen as a fraction form $\\tau_{i,k}=\\frac{a_i}{("
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 341,
+   "token": "@ref(alg1)",
+   "wrapper": "?",
+   "context": "Algorithm \\ref{alg1} can be written in compact form as follows:"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 342,
+   "token": "@id(eq:alg1)",
+   "wrapper": "?",
+   "context": "\\begin{subequations}\\label{eq:alg1}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 354,
+   "token": "@cite(chen2022linear)",
+   "wrapper": "?",
+   "context": "Since $\\mathbf{H}^{k}_w=W\\mathbf{H}^{k}$ and $\\mathbf{\\hat X}^{k}_w=W\\mathbf{\\hat X}^{k}$  for all $k$ \\cite{chen2022linear},   the state variable update in \\eq"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 355,
+   "token": "@id(algx)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{algx}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 360,
+   "token": "@cite(tatarenko2020geometric1)",
+   "wrapper": "?",
+   "context": "\\end{equation}where $\\mathbf{F}_a(\\mathbf{X}_k)=(I-W)\\mathbf{X}_k+\\eta\\mathbf{\\tilde F}(\\mathbf{X}_k)$ denotes  the \\textit{augmented mapping}  \\cite{tatarenko2"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 362,
+   "token": "@id(lml)",
+   "wrapper": "?",
+   "context": "\\begin{lemma} \\label{lml}(Lemma 1 in \\cite{tatarenko2020geometric1})"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 362,
+   "token": "@cite(tatarenko2020geometric1)",
+   "wrapper": "?",
+   "context": "\\begin{lemma} \\label{lml}(Lemma 1 in \\cite{tatarenko2020geometric1})"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 363,
+   "token": "@ref(asp2)",
+   "wrapper": "?",
+   "context": "Given Assumption \\ref{asp2}, the augmented mapping $\\mathbf{F}_a$\tof game $\\Gamma$ is Lipschitz continuous  with  $L_F=\\eta L_m+||I-W||_{\\text{F}}$, where $L_m="
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 365,
+   "token": "@id(lmmu)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}\\label{lmmu} (Lemma 3 in \\cite{tatarenko2020geometric1})"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 365,
+   "token": "@cite(tatarenko2020geometric1)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}\\label{lmmu} (Lemma 3 in \\cite{tatarenko2020geometric1})"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 366,
+   "token": "@ref(asp3)",
+   "wrapper": "?",
+   "context": "Given Assumption \\ref{asp3}, \\ref{mono} and \\ref{asp2}, the augmented mapping $\\mathbf{F}_a$\tof game $\\Gamma(n, \\{J_{i}\\}, \\{\\Omega_i\\})$ is restricted strongly"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 366,
+   "token": "@ref(mono)",
+   "wrapper": "?",
+   "context": "Given Assumption \\ref{asp3}, \\ref{mono} and \\ref{asp2}, the augmented mapping $\\mathbf{F}_a$\tof game $\\Gamma(n, \\{J_{i}\\}, \\{\\Omega_i\\})$ is restricted strongly"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 366,
+   "token": "@ref(asp2)",
+   "wrapper": "?",
+   "context": "Given Assumption \\ref{asp3}, \\ref{mono} and \\ref{asp2}, the augmented mapping $\\mathbf{F}_a$\tof game $\\Gamma(n, \\{J_{i}\\}, \\{\\Omega_i\\})$ is restricted strongly"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 375,
+   "token": "@id(lme)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}\\label{lme}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 376,
+   "token": "@ref(thres)",
+   "wrapper": "?",
+   "context": "Suppose Assumption \\ref{thres} holds and   $0<\\beta<1$. Under ETC-DNES, there is"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 383,
+   "token": "@ref(alg1)",
+   "wrapper": "?",
+   "context": "\\ref{alg1}, we can obtain that for all realization of $\\mathbf{q}_{i,k}, \\forall k\\ge 0$, if $||\\mathbf{q}_{i,k+1}- \\mathbf{\\tilde q}_{i,k}||\\ge \\tau_{i,k+1}$, "
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 385,
+   "token": "@ref(thres)",
+   "wrapper": "?",
+   "context": "Thus, $||\\mathbf{E}_k||^2_{\\text{F}}=\\sum_i^n ||\\mathbf{e}_{i,k}||^2\\le \\sum_i^n \\tau_{i,k}^2$.  Given Assumption \\ref{thres}, we have $\\lim_{k\\rightarrow\\infty"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 385,
+   "token": "@cite(sundhar2010distributed)",
+   "wrapper": "?",
+   "context": "Thus, $||\\mathbf{E}_k||^2_{\\text{F}}=\\sum_i^n ||\\mathbf{e}_{i,k}||^2\\le \\sum_i^n \\tau_{i,k}^2$.  Given Assumption \\ref{thres}, we have $\\lim_{k\\rightarrow\\infty"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 387,
+   "token": "@id(lmm)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}\\label{lmm}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 388,
+   "token": "@ref(c3)",
+   "wrapper": "?",
+   "context": "Suppose Assumption \\ref{c3} holds, the following inequality holds for ETC-DNES"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 395,
+   "token": "@id(comp)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{comp}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 446,
+   "token": "@id(mainl)",
+   "wrapper": "?",
+   "context": "The following lemma is crucial for establishing a linear system of inequalities that  bound $\\mathbb{E}_{\\xi}[||\\mathbf{X}_{k}-\\mathbf{X}^\\star||^2_{\\text{F}}]$"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 447,
+   "token": "@ref(asp3)",
+   "wrapper": "?",
+   "context": "Given Assumptions \\ref{asp3}--\\ref{asp2}, when $\\alpha \\in(0,\\frac{1}{r}]$, the following  component-wise inequalities holds  for ETC-DNES %\\begin{equation}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 447,
+   "token": "@ref(asp2)",
+   "wrapper": "?",
+   "context": "Given Assumptions \\ref{asp3}--\\ref{asp2}, when $\\alpha \\in(0,\\frac{1}{r}]$, the following  component-wise inequalities holds  for ETC-DNES %\\begin{equation}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 448,
+   "token": "@id(inequlity)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{inequlity}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 476,
+   "token": "@cite(tatarenko2020geometric1)",
+   "wrapper": "?",
+   "context": "Based on Proposition 1 in \\cite{tatarenko2020geometric1} , we conclude that $\\mathbf{X}^\\star=\\mathbf{X}^\\star-\\gamma\\mathbf{F}_a(\\mathbf{X}^\\star), \\forall \\ga"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 477,
+   "token": "@id(eqxstar1)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{eqxstar1}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 486,
+   "token": "@id(eqxstar)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{eqxstar}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 493,
+   "token": "@ref(lml)",
+   "wrapper": "?",
+   "context": "where the last inequality is based on Lemma \\ref{lml} and Lemma \\ref{lmmu}."
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 493,
+   "token": "@ref(lmmu)",
+   "wrapper": "?",
+   "context": "where the last inequality is based on Lemma \\ref{lml} and Lemma \\ref{lmmu}."
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 504,
+   "token": "@ref(lmm)",
+   "wrapper": "?",
+   "context": "Then, from Lemma \\ref{lmm}, we can obtain"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 505,
+   "token": "@id(nee)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{nee}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 517,
+   "token": "@id(cpe1)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{cpe1}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 529,
+   "token": "@id(cpe2)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{cpe2}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 536,
+   "token": "@ref(c3)",
+   "wrapper": "?",
+   "context": "where the inequality holds based on Assumption \\ref{c3}."
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 538,
+   "token": "@ref(lmm)",
+   "wrapper": "?",
+   "context": "Moreover, based on Lemma \\ref{lmm}, we have"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 539,
+   "token": "@id(cpe3)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{cpe3}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 547,
+   "token": "@id(cpe4)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{cpe4}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 558,
+   "token": "@ref(mainl)",
+   "wrapper": "?",
+   "context": "Lemma \\ref{mainl} shows that the behavior of the error vector $\\mathbf{V}_{k}$ relies on the transition matrix $\\mathbf{A}$ as well as the additive error terms "
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 565,
+   "token": "@id(th1)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}\\label{th1}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 566,
+   "token": "@ref(asp3)",
+   "wrapper": "?",
+   "context": "Let Assumptions \\ref{asp3}--\\ref{thres} hold. When $\\gamma=\\mu_F/L_F^2$,  the scaling parameter $\\alpha$ and the gradient stepsize $\\eta$ satisfy"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 566,
+   "token": "@ref(thres)",
+   "wrapper": "?",
+   "context": "Let Assumptions \\ref{asp3}--\\ref{thres} hold. When $\\gamma=\\mu_F/L_F^2$,  the scaling parameter $\\alpha$ and the gradient stepsize $\\eta$ satisfy"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 568,
+   "token": "@id(pa2)",
+   "wrapper": "?",
+   "context": "\\begin{equation*}\\label{pa2}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 577,
+   "token": "@ref(mainl)",
+   "wrapper": "?",
+   "context": "Since $0<\\alpha\\le \\frac{1}{r}$, Lemma \\ref{mainl} holds for ETC-DNES. To establish the convergence of ETC-DNES, it is essential to determine the range of the s"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 577,
+   "token": "@cite(horn2012matrix)",
+   "wrapper": "?",
+   "context": "Since $0<\\alpha\\le \\frac{1}{r}$, Lemma \\ref{mainl} holds for ETC-DNES. To establish the convergence of ETC-DNES, it is essential to determine the range of the s"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 578,
+   "token": "@id(pr1)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{pr1}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 604,
+   "token": "@id(m1)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{m1}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 609,
+   "token": "@id(muf)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{muf}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 615,
+   "token": "@id(ine:b)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{ine:b}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 622,
+   "token": "@ref(lmmu)",
+   "wrapper": "?",
+   "context": "Based on \tLemma \\ref{lmmu}, we have $\\beta^2+2\\beta="
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 626,
+   "token": "@id(m2)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{m2}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 644,
+   "token": "@id(v1)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{v1}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 647,
+   "token": "@cite(horn2012matrix)",
+   "wrapper": "?",
+   "context": "Since $ \\mathbf{A}^2$ is a positive matrix, $ \\mathbf{A}$ is primitive (Theorem 8.5.2 in \\cite{horn2012matrix}). Then each element of $ \\mathbf{A}^k$ decreases "
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 647,
+   "token": "@cite(horn2012matrix)",
+   "wrapper": "?",
+   "context": "Since $ \\mathbf{A}^2$ is a positive matrix, $ \\mathbf{A}$ is primitive (Theorem 8.5.2 in \\cite{horn2012matrix}). Then each element of $ \\mathbf{A}^k$ decreases "
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 648,
+   "token": "@id(v2)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{v2}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 654,
+   "token": "@id(v3)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{v3}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 661,
+   "token": "@id(v4)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{v4}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 665,
+   "token": "@ref(lme)",
+   "wrapper": "?",
+   "context": "With Lemma \\ref{lme}, we have"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 673,
+   "token": "@id(co1)",
+   "wrapper": "?",
+   "context": "\\begin{corollary}\\label{co1}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 674,
+   "token": "@ref(asp3)",
+   "wrapper": "?",
+   "context": "Suppose Assumptions \\ref{asp3}--\\ref{thres} hold and the algorithm parameters satisfy \\eqref{pa2}."
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 674,
+   "token": "@ref(thres)",
+   "wrapper": "?",
+   "context": "Suppose Assumptions \\ref{asp3}--\\ref{thres} hold and the algorithm parameters satisfy \\eqref{pa2}."
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 675,
+   "token": "@ref(alg1)",
+   "wrapper": "?",
+   "context": "If the threshold sequence is chosen in an exponential form, i.e., $\\tau_{i,k}=C_i p_i^k$ with $C_i>0$ and $0<p_i<1$, the error vector $\\mathbf{V}_k$ converges t"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 686,
+   "token": "@cite(hayashi2018event)",
+   "wrapper": "?",
+   "context": "where  $0<\\max\\{\\rho_ {A}, \\bar p\\}<m<1$ and the last inequality can be obtained from Lemma 2 in \\cite{hayashi2018event}."
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 692,
+   "token": "@ref(th1)",
+   "wrapper": "?",
+   "context": "Theorem \\ref{th1} demonstrates the asymptotic convergence of each agent's state to the  NE. In the compression-based method \\cite{chen2022linear} without event-"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 692,
+   "token": "@cite(chen2022linear)",
+   "wrapper": "?",
+   "context": "Theorem \\ref{th1} demonstrates the asymptotic convergence of each agent's state to the  NE. In the compression-based method \\cite{chen2022linear} without event-"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 692,
+   "token": "@ref(co1)",
+   "wrapper": "?",
+   "context": "Theorem \\ref{th1} demonstrates the asymptotic convergence of each agent's state to the  NE. In the compression-based method \\cite{chen2022linear} without event-"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 704,
+   "token": "@id(alg_set)",
+   "wrapper": "?",
+   "context": "\\label{alg_set}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 722,
+   "token": "@ref(det)",
+   "wrapper": "?",
+   "context": "In this subsection, we extend the deterministic event-triggered mechanism from Section \\ref{det} to a stochastic one. Given that SETC-DNES and ETC-DNES only dif"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 722,
+   "token": "@ref(alg_set)",
+   "wrapper": "?",
+   "context": "In this subsection, we extend the deterministic event-triggered mechanism from Section \\ref{det} to a stochastic one. Given that SETC-DNES and ETC-DNES only dif"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 726,
+   "token": "@ref(alg_set)",
+   "wrapper": "?",
+   "context": "\\textbf{Stochastic Event-triggered Mechanism:}  In Algorithm \\ref{alg_set}, a novel stochastic event-triggered mechanism is proposed.  The intuition behind the "
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 726,
+   "token": "@ref(det)",
+   "wrapper": "?",
+   "context": "\\textbf{Stochastic Event-triggered Mechanism:}  In Algorithm \\ref{alg_set}, a novel stochastic event-triggered mechanism is proposed.  The intuition behind the "
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 728,
+   "token": "@ref(alg_set)",
+   "wrapper": "?",
+   "context": "Here is how it works: at each iteration $k\\geq 1$, a random variable $\\zeta_{i,k}$ is drawn from a stationary ergodic random process with an identical probabili"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 730,
+   "token": "@ref(alg_et)",
+   "wrapper": "?",
+   "context": "Differing from the event-triggering condition in Algorithm \\ref{alg_et}, which requires a threshold $\\tau_{i,k}$, this approach dispenses with the need for $\\ta"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 730,
+   "token": "@ref(analysis2)",
+   "wrapper": "?",
+   "context": "Differing from the event-triggering condition in Algorithm \\ref{alg_et}, which requires a threshold $\\tau_{i,k}$, this approach dispenses with the need for $\\ta"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 745,
+   "token": "@id(analysis2)",
+   "wrapper": "?",
+   "context": "\\subsection{Convergence Analysis}\\label{analysis2}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 747,
+   "token": "@id(eq_e)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{eq_e}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 752,
+   "token": "@id(eq_e1)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{eq_e1}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 758,
+   "token": "@id(mainl2)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}\\label{mainl2}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 759,
+   "token": "@ref(asp3)",
+   "wrapper": "?",
+   "context": "Given Assumption \\ref{asp3}--\\ref{asp2}, when $\\alpha \\in(0,\\frac{1}{r}]$, the following linear system of  component-wise inequalities holds  for SETC-DNES, %\\b"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 759,
+   "token": "@ref(asp2)",
+   "wrapper": "?",
+   "context": "Given Assumption \\ref{asp3}--\\ref{asp2}, when $\\alpha \\in(0,\\frac{1}{r}]$, the following linear system of  component-wise inequalities holds  for SETC-DNES, %\\b"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 760,
+   "token": "@id(inequlity1)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{inequlity1}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 774,
+   "token": "@ref(mainl)",
+   "wrapper": "?",
+   "context": "Since  SETC-DNES and  ETC-DNES differ only in their event-triggering methods, Lemma \\ref{mainl} also applies to SETC-DNES."
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 798,
+   "token": "@id(th2)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}\\label{th2}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 799,
+   "token": "@ref(asp3)",
+   "wrapper": "?",
+   "context": "Let Assumptions \\ref{asp3}--\\ref{asp2} hold. When  $\\gamma=\\mu_L/L_F^2$, the scaling parameter $\\alpha$ and the gradient stepsize $\\eta$ satisfy"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 799,
+   "token": "@ref(asp2)",
+   "wrapper": "?",
+   "context": "Let Assumptions \\ref{asp3}--\\ref{asp2} hold. When  $\\gamma=\\mu_L/L_F^2$, the scaling parameter $\\alpha$ and the gradient stepsize $\\eta$ satisfy"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 807,
+   "token": "@ref(mainl2)",
+   "wrapper": "?",
+   "context": "{\\color{black} Since $0<\\alpha\\leq \\frac{1}{r}$, Lemma \\ref{mainl2} holds for SETC-DNES.}  \tTo establish the convergence of SETC-DNES, it is essential to determ"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 807,
+   "token": "@cite(horn2012matrix)",
+   "wrapper": "?",
+   "context": "{\\color{black} Since $0<\\alpha\\leq \\frac{1}{r}$, Lemma \\ref{mainl2} holds for SETC-DNES.}  \tTo establish the convergence of SETC-DNES, it is essential to determ"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 808,
+   "token": "@id(pr2)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{pr2}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 829,
+   "token": "@id(ine:mu2)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{ine:mu2}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 834,
+   "token": "@id(m1)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{m1}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 839,
+   "token": "@id(muf2)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{muf2}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 845,
+   "token": "@id(ine:2b)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{ine:2b}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 852,
+   "token": "@ref(lmmu)",
+   "wrapper": "?",
+   "context": "Based on \tLemma \\ref{lmmu}, we have $\\beta^2+2\\beta="
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 856,
+   "token": "@id(m2)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{m2}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 876,
+   "token": "@ref(th2)",
+   "wrapper": "?",
+   "context": "Theorem \\ref{th2} establishes the linear convergence of the proposed SETC-DNES algorithm. As indicated in \\eqref{eq_e1}, the event error $\\mathbf{E}_k$ is bound"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 876,
+   "token": "@ref(th2)",
+   "wrapper": "?",
+   "context": "Theorem \\ref{th2} establishes the linear convergence of the proposed SETC-DNES algorithm. As indicated in \\eqref{eq_e1}, the event error $\\mathbf{E}_k$ is bound"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 896,
+   "token": "@cite(chen2022linear)",
+   "wrapper": "?",
+   "context": "\\textbf{Task.} The connectivity control game defined in \\cite{chen2022linear} is considered, where the sensors in the network try to find a tradeoff between the"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 910,
+   "token": "@cite(liu2021linear)",
+   "wrapper": "?",
+   "context": "\\textbf{Compressor.} For information compression, we implement the stochastic quantization compressor  with $b=2$ and $q=\\infty$ as  shown in  \\cite{liu2021line"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 910,
+   "token": "@cite(zhang2023innovation)",
+   "wrapper": "?",
+   "context": "\\textbf{Compressor.} For information compression, we implement the stochastic quantization compressor  with $b=2$ and $q=\\infty$ as  shown in  \\cite{liu2021line"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 912,
+   "token": "@cite(chen2022linear)",
+   "wrapper": "?",
+   "context": "\\textbf{Algorithms.} We compare our proposed algorithms, ETC-DNES with various triggering thresholds and SETC-DNES, against several benchmarks: C-DNES \\cite{che"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 912,
+   "token": "@cite(xu2021event)",
+   "wrapper": "?",
+   "context": "\\textbf{Algorithms.} We compare our proposed algorithms, ETC-DNES with various triggering thresholds and SETC-DNES, against several benchmarks: C-DNES \\cite{che"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 912,
+   "token": "@cite(huo2023distributed)",
+   "wrapper": "?",
+   "context": "\\textbf{Algorithms.} We compare our proposed algorithms, ETC-DNES with various triggering thresholds and SETC-DNES, against several benchmarks: C-DNES \\cite{che"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 912,
+   "token": "@ref(table1)",
+   "wrapper": "?",
+   "context": "\\textbf{Algorithms.} We compare our proposed algorithms, ETC-DNES with various triggering thresholds and SETC-DNES, against several benchmarks: C-DNES \\cite{che"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 915,
+   "token": "@id(table1)",
+   "wrapper": "?",
+   "context": "\\label{table1}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 920,
+   "token": "@cite(chen2022linear)",
+   "wrapper": "?",
+   "context": "C-DNES  \\cite{chen2022linear}      &  $\\eta=0.01, \\gamma=0.5 , \\alpha=0.05$    \\\\"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 921,
+   "token": "@cite(xu2021event)",
+   "wrapper": "?",
+   "context": "ET-NE \\cite{xu2021event}       &  $\\eta=0.01, \\tau_k=10/k^{1.1}$    \\\\"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 922,
+   "token": "@cite(huo2023distributed)",
+   "wrapper": "?",
+   "context": "SET-NE \\cite{huo2023distributed}       &  $\\eta=0.01, \\zeta_{i,k} \\sim U(0.05,1),\\kappa=1.075$   \\\\"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 980,
+   "token": "@id(simu)",
+   "wrapper": "?",
+   "context": "transmitted bits.}\t\\label{simu}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 1015,
+   "token": "@cite(xu2021event)",
+   "wrapper": "caption",
+   "context": "\\caption{(a) Triggering instants for  ET-NE \\cite{xu2021event}; (b) Triggering instants for SETC-NE \\cite{huo2023distributed}; (c) Triggering instants for ETC-D"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 1015,
+   "token": "@cite(huo2023distributed)",
+   "wrapper": "?",
+   "context": "\\caption{(a) Triggering instants for  ET-NE \\cite{xu2021event}; (b) Triggering instants for SETC-NE \\cite{huo2023distributed}; (c) Triggering instants for ETC-D"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 1015,
+   "token": "@id(instants)",
+   "wrapper": "?",
+   "context": "\\caption{(a) Triggering instants for  ET-NE \\cite{xu2021event}; (b) Triggering instants for SETC-NE \\cite{huo2023distributed}; (c) Triggering instants for ETC-D"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 1023,
+   "token": "@id(tot_comp)",
+   "wrapper": "?",
+   "context": "\\label{tot_comp}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 1027,
+   "token": "@ref(simu)",
+   "wrapper": "?",
+   "context": "\\textbf{Results.} We use the normalized residual $\\mathcal{R}_k=\\frac{||\\mathbf{X}_k-\\mathbf{X}^\\star||_{\\text{F}}}{||\\mathbf{X}_0-\\mathbf{X}^\\star||_{\\text{F}}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 1027,
+   "token": "@ref(instants)",
+   "wrapper": "?",
+   "context": "\\textbf{Results.} We use the normalized residual $\\mathcal{R}_k=\\frac{||\\mathbf{X}_k-\\mathbf{X}^\\star||_{\\text{F}}}{||\\mathbf{X}_0-\\mathbf{X}^\\star||_{\\text{F}}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 1027,
+   "token": "@ref(tot_comp)",
+   "wrapper": "?",
+   "context": "\\textbf{Results.} We use the normalized residual $\\mathcal{R}_k=\\frac{||\\mathbf{X}_k-\\mathbf{X}^\\star||_{\\text{F}}}{||\\mathbf{X}_0-\\mathbf{X}^\\star||_{\\text{F}}"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 1030,
+   "token": "@ref(simu)",
+   "wrapper": "?",
+   "context": "\\item From Fig. \\ref{simu} (a),  we can see that proposed communication-efficient algorithm with different triggering conditions all converge  to the NE   of th"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 1030,
+   "token": "@cite(chen2022linear)",
+   "wrapper": "?",
+   "context": "\\item From Fig. \\ref{simu} (a),  we can see that proposed communication-efficient algorithm with different triggering conditions all converge  to the NE   of th"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 1031,
+   "token": "@ref(instants)",
+   "wrapper": "?",
+   "context": "\\item   The effectiveness of different triggering conditions is depicted in Fig. \\ref{instants} (a)--(e), clearly demonstrating a reduction in communication rou"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 1031,
+   "token": "@ref(instants)",
+   "wrapper": "?",
+   "context": "\\item   The effectiveness of different triggering conditions is depicted in Fig. \\ref{instants} (a)--(e), clearly demonstrating a reduction in communication rou"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 1031,
+   "token": "@cite(xu2021event)",
+   "wrapper": "?",
+   "context": "\\item   The effectiveness of different triggering conditions is depicted in Fig. \\ref{instants} (a)--(e), clearly demonstrating a reduction in communication rou"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 1031,
+   "token": "@cite(huo2023distributed)",
+   "wrapper": "?",
+   "context": "\\item   The effectiveness of different triggering conditions is depicted in Fig. \\ref{instants} (a)--(e), clearly demonstrating a reduction in communication rou"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 1032,
+   "token": "@ref(simu)",
+   "wrapper": "?",
+   "context": "\\item From Fig. \\ref{simu} (b), we observe that our proposed algorithms converge faster than C-DNES \\cite{chen2022linear}, ET-NE\\cite{xu2021event}, and SET-NE\\c"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 1032,
+   "token": "@cite(chen2022linear)",
+   "wrapper": "?",
+   "context": "\\item From Fig. \\ref{simu} (b), we observe that our proposed algorithms converge faster than C-DNES \\cite{chen2022linear}, ET-NE\\cite{xu2021event}, and SET-NE\\c"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 1032,
+   "token": "@cite(xu2021event)",
+   "wrapper": "?",
+   "context": "\\item From Fig. \\ref{simu} (b), we observe that our proposed algorithms converge faster than C-DNES \\cite{chen2022linear}, ET-NE\\cite{xu2021event}, and SET-NE\\c"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 1032,
+   "token": "@cite(huo2023distributed)",
+   "wrapper": "?",
+   "context": "\\item From Fig. \\ref{simu} (b), we observe that our proposed algorithms converge faster than C-DNES \\cite{chen2022linear}, ET-NE\\cite{xu2021event}, and SET-NE\\c"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 1032,
+   "token": "@ref(tot_comp)",
+   "wrapper": "?",
+   "context": "\\item From Fig. \\ref{simu} (b), we observe that our proposed algorithms converge faster than C-DNES \\cite{chen2022linear}, ET-NE\\cite{xu2021event}, and SET-NE\\c"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 1032,
+   "token": "@cite(xu2021event)",
+   "wrapper": "?",
+   "context": "\\item From Fig. \\ref{simu} (b), we observe that our proposed algorithms converge faster than C-DNES \\cite{chen2022linear}, ET-NE\\cite{xu2021event}, and SET-NE\\c"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 1032,
+   "token": "@cite(huo2023distributed)",
+   "wrapper": "?",
+   "context": "\\item From Fig. \\ref{simu} (b), we observe that our proposed algorithms converge faster than C-DNES \\cite{chen2022linear}, ET-NE\\cite{xu2021event}, and SET-NE\\c"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 1032,
+   "token": "@cite(xu2021event)",
+   "wrapper": "?",
+   "context": "\\item From Fig. \\ref{simu} (b), we observe that our proposed algorithms converge faster than C-DNES \\cite{chen2022linear}, ET-NE\\cite{xu2021event}, and SET-NE\\c"
+  },
+  {
+   "file": "cdnes_eventtrigger_arxiv.tex",
+   "line": 1032,
+   "token": "@cite(huo2023distributed)",
+   "wrapper": "?",
+   "context": "\\item From Fig. \\ref{simu} (b), we observe that our proposed algorithms converge faster than C-DNES \\cite{chen2022linear}, ET-NE\\cite{xu2021event}, and SET-NE\\c"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.0,
+ "bibliography": {
+  "state": "complete",
+  "entries": 30
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,45 @@
+{
+ "paper": "2004.12308",
+ "main": "ND_luzhenzhen-submitted_version.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "ND_luzhenzhen-submitted_version.tex",
+   "converted": true,
+   "citations": 26,
+   "citation_keys": 34,
+   "ids": 5,
+   "refs": 0,
+   "imports": 0,
+   "left": 22,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "the identifier is outside the grammar's ident": 22
+ },
+ "check_exit": 1,
+ "coverage": 0.016376,
+ "bibliography": {
+  "state": "complete",
+  "entries": 30
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "sec:1",
+   "file": "ND_luzhenzhen-submitted_version.xtex",
+   "line": 204,
+   "message": "identifier `sec:1` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "sec:2",
+   "file": "ND_luzhenzhen-submitted_version.xtex",
+   "line": 248,
+   "message": "identifier `sec:2` is already declared"
+  }
+ ],
+ "advisories": {}
+}

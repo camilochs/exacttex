@@ -1,0 +1,25 @@
+{
+ "coverage": 0.027582,
+ "bibliography": {
+  "state": "complete",
+  "entries": 7
+ },
+ "diagnostics": [
+  {
+   "code": "XT1005",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "hauert2007via",
+   "span": {
+    "file": "main.xtex",
+    "offset": 5453,
+    "length": 13,
+    "line": 121,
+    "column": 786
+   },
+   "message": "citation key `hauert2007via` is not in the bibliography",
+   "related": []
+  }
+ ]
+}

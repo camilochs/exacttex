@@ -1,0 +1,2895 @@
+{
+ "paper": "2211.03308",
+ "main": "Q_message_QPIR_H11.tex",
+ "files": [
+  {
+   "file": "Q_message_QPIR_H11.tex",
+   "chars_before": 115153,
+   "chars_after": 115150,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 115153,
+ "chars_after": 115150,
+ "delta_pct": -0.002605229564145094,
+ "unrepaired": {
+  "chars_after": 115150,
+  "chars_before": 115153,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.011201,
+  "bibliography": {
+   "state": "complete",
+   "entries": 54
+  },
+  "errors": 0,
+  "advisories": 107,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.002605229564145094
+ },
+ "stats": {
+  "cite_cmds_live": 16,
+  "cite_keys_live": 66,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 4,
+  "other_cite_cmds": 0,
+  "labels_live": 2,
+  "labels_outside_grammar": 1,
+  "refs_live": 109,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 11,
+  "float_envs": 3,
+  "cite_cmds_annotated": 12,
+  "cite_keys_annotated": 42,
+  "ids_annotated": 1,
+  "refs_annotated": 103,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 6,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "Q_message_QPIR_H11.tex",
+   "line": 527,
+   "token": "@ref(PR1)",
+   "wrapper": "?",
+   "context": "\\multirow{2}{*}{Protocol~\\ref{PR1}}\t&\treal qubit \t\t&\t\\multirow{2}{*}{$2\\sff$ bits}"
+  },
+  {
+   "file": "Q_message_QPIR_H11.tex",
+   "line": 531,
+   "token": "@ref(PR2)",
+   "wrapper": "?",
+   "context": "\\multirow{2}{*}{Protocol~\\ref{PR2}}\t&\treal qudit \t\t&\t\\multirow{2}{*}{$2\\sff$ bits}"
+  },
+  {
+   "file": "Q_message_QPIR_H11.tex",
+   "line": 536,
+   "token": "@ref(PR3)",
+   "wrapper": "?",
+   "context": "\\multirow{2}{*}{Protocol~\\ref{PR3}}\t&\tqudit commutative\t&\t\\multirow{2}{*}{$2\\sff$ bits\t}"
+  },
+  {
+   "file": "Q_message_QPIR_H11.tex",
+   "line": 540,
+   "token": "@ref(PR4)",
+   "wrapper": "?",
+   "context": "\\multirow{3}{*}{Protocol~\\ref{PR4}}&\tqudit \t&\t$2\\sff$ bits\t\t&"
+  },
+  {
+   "file": "Q_message_QPIR_H11.tex",
+   "line": 1612,
+   "token": "@ref(PR2)",
+   "wrapper": "?",
+   "context": "as Answer of Protocol~\\ref{PR2} for $j=1,2,\\ldots, n$."
+  },
+  {
+   "file": "Q_message_QPIR_H11.tex",
+   "line": 1613,
+   "token": "@ref(PR4)",
+   "wrapper": "?",
+   "context": "\\item The servers perform the same operations on $A_j,A_j',B_j,B_j'$ as Answer 2 of Protocol~\\ref{PR4} for $j=1,2,\\ldots, n$."
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.011201,
+ "bibliography": {
+  "state": "complete",
+  "entries": 54
+ },
+ "diagnostics": [
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "S2",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 14409,
+    "length": 2,
+    "line": 349,
+    "column": 14
+   },
+   "message": "identifier `S2` is declared by no `\\label`; `\\Label{S2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`S2` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 14789,
+      "length": 4,
+      "line": 356,
+      "column": 48
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "S3",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 14469,
+    "length": 2,
+    "line": 350,
+    "column": 14
+   },
+   "message": "identifier `S3` is declared by no `\\label`; `\\Label{S3}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`S3` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 22607,
+      "length": 4,
+      "line": 513,
+      "column": 46
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "section",
+   "name": "sec:prelim",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 14538,
+    "length": 10,
+    "line": 351,
+    "column": 14
+   },
+   "message": "identifier `sec:prelim` is declared by no `\\label`; `\\Label{sec:prelim}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`sec:prelim` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 27715,
+      "length": 12,
+      "line": 620,
+      "column": 31
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "SPR1",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 14609,
+    "length": 4,
+    "line": 352,
+    "column": 15
+   },
+   "message": "identifier `SPR1` is declared by no `\\label`; `\\Label{SPR1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`SPR1` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 31357,
+      "length": 6,
+      "line": 702,
+      "column": 67
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "section",
+   "name": "sec:mix",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 14622,
+    "length": 7,
+    "line": 352,
+    "column": 28
+   },
+   "message": "identifier `sec:mix` is declared by no `\\label`; `\\Label{sec:mix}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`sec:mix` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 80452,
+      "length": 9,
+      "line": 1773,
+      "column": 90
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "section",
+   "name": "sec:conclusion",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 14692,
+    "length": 14,
+    "line": 353,
+    "column": 14
+   },
+   "message": "identifier `sec:conclusion` is declared by no `\\label`; `\\Label{sec:conclusion}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`sec:conclusion` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 88895,
+      "length": 16,
+      "line": 1947,
+      "column": 28
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "table",
+   "name": "tab:vis",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 22723,
+    "length": 7,
+    "line": 514,
+    "column": 112
+   },
+   "message": "identifier `tab:vis` is declared by no `\\label`; `\\Label{tab:vis}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`tab:vis` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 22979,
+      "length": 9,
+      "line": 520,
+      "column": 52
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR5",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 24564,
+    "length": 3,
+    "line": 548,
+    "column": 15
+   },
+   "message": "identifier `PR5` is declared by no `\\label`; `\\Label{PR5}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR5` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 61781,
+      "length": 5,
+      "line": 1384,
+      "column": 58
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR6",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 24821,
+    "length": 3,
+    "line": 555,
+    "column": 15
+   },
+   "message": "identifier `PR6` is declared by no `\\label`; `\\Label{PR6}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR6` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 70830,
+      "length": 5,
+      "line": 1576,
+      "column": 59
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR7",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 25044,
+    "length": 3,
+    "line": 561,
+    "column": 15
+   },
+   "message": "identifier `PR7` is declared by no `\\label`; `\\Label{PR7}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR7` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 84531,
+      "length": 5,
+      "line": 1854,
+      "column": 60
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR4",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 25240,
+    "length": 3,
+    "line": 567,
+    "column": 16
+   },
+   "message": "identifier `PR4` is declared by no `\\label`; `\\Label{PR4}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR4` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 53322,
+      "length": 5,
+      "line": 1204,
+      "column": 59
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR5",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 25254,
+    "length": 3,
+    "line": 567,
+    "column": 30
+   },
+   "message": "identifier `PR5` is declared by no `\\label`; `\\Label{PR5}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR5` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 61781,
+      "length": 5,
+      "line": 1384,
+      "column": 58
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR7",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 25409,
+    "length": 3,
+    "line": 570,
+    "column": 40
+   },
+   "message": "identifier `PR7` is declared by no `\\label`; `\\Label{PR7}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR7` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 84531,
+      "length": 5,
+      "line": 1854,
+      "column": 60
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "F1",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 25609,
+    "length": 2,
+    "line": 573,
+    "column": 11
+   },
+   "message": "identifier `F1` is declared by no `\\label`; `\\Label{F1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`F1` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 26597,
+      "length": 4,
+      "line": 594,
+      "column": 8
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR1",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 25831,
+    "length": 3,
+    "line": 577,
+    "column": 33
+   },
+   "message": "identifier `PR1` is declared by no `\\label`; `\\Label{PR1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR1` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 33654,
+      "length": 5,
+      "line": 777,
+      "column": 64
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR1",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 25907,
+    "length": 3,
+    "line": 578,
+    "column": 27
+   },
+   "message": "identifier `PR1` is declared by no `\\label`; `\\Label{PR1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR1` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 33654,
+      "length": 5,
+      "line": 777,
+      "column": 64
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR2",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 25939,
+    "length": 3,
+    "line": 579,
+    "column": 26
+   },
+   "message": "identifier `PR2` is declared by no `\\label`; `\\Label{PR2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR2` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 39905,
+      "length": 5,
+      "line": 922,
+      "column": 64
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR3",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 26020,
+    "length": 3,
+    "line": 580,
+    "column": 32
+   },
+   "message": "identifier `PR3` is declared by no `\\label`; `\\Label{PR3}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR3` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 46272,
+      "length": 5,
+      "line": 1053,
+      "column": 86
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR2",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 26642,
+    "length": 3,
+    "line": 598,
+    "column": 25
+   },
+   "message": "identifier `PR2` is declared by no `\\label`; `\\Label{PR2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR2` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 39905,
+      "length": 5,
+      "line": 922,
+      "column": 64
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR3",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 26691,
+    "length": 3,
+    "line": 598,
+    "column": 74
+   },
+   "message": "identifier `PR3` is declared by no `\\label`; `\\Label{PR3}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR3` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 46272,
+      "length": 5,
+      "line": 1053,
+      "column": 86
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR4",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 26745,
+    "length": 3,
+    "line": 599,
+    "column": 48
+   },
+   "message": "identifier `PR4` is declared by no `\\label`; `\\Label{PR4}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR4` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 53322,
+      "length": 5,
+      "line": 1204,
+      "column": 59
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR2",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 27084,
+    "length": 3,
+    "line": 607,
+    "column": 26
+   },
+   "message": "identifier `PR2` is declared by no `\\label`; `\\Label{PR2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR2` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 39905,
+      "length": 5,
+      "line": 922,
+      "column": 64
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR3",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 27098,
+    "length": 3,
+    "line": 607,
+    "column": 40
+   },
+   "message": "identifier `PR3` is declared by no `\\label`; `\\Label{PR3}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR3` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 46272,
+      "length": 5,
+      "line": 1053,
+      "column": 86
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR5",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 27130,
+    "length": 3,
+    "line": 608,
+    "column": 26
+   },
+   "message": "identifier `PR5` is declared by no `\\label`; `\\Label{PR5}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR5` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 61781,
+      "length": 5,
+      "line": 1384,
+      "column": 58
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR2",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 27332,
+    "length": 3,
+    "line": 612,
+    "column": 26
+   },
+   "message": "identifier `PR2` is declared by no `\\label`; `\\Label{PR2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR2` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 39905,
+      "length": 5,
+      "line": 922,
+      "column": 64
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR3",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 27346,
+    "length": 3,
+    "line": 612,
+    "column": 40
+   },
+   "message": "identifier `PR3` is declared by no `\\label`; `\\Label{PR3}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR3` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 46272,
+      "length": 5,
+      "line": 1053,
+      "column": 86
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR5",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 27389,
+    "length": 3,
+    "line": 612,
+    "column": 83
+   },
+   "message": "identifier `PR5` is declared by no `\\label`; `\\Label{PR5}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR5` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 61781,
+      "length": 5,
+      "line": 1384,
+      "column": 58
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR6",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 27420,
+    "length": 3,
+    "line": 613,
+    "column": 26
+   },
+   "message": "identifier `PR6` is declared by no `\\label`; `\\Label{PR6}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR6` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 70830,
+      "length": 5,
+      "line": 1576,
+      "column": 59
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR6",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 27592,
+    "length": 3,
+    "line": 617,
+    "column": 25
+   },
+   "message": "identifier `PR6` is declared by no `\\label`; `\\Label{PR6}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR6` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 70830,
+      "length": 5,
+      "line": 1576,
+      "column": 59
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR7",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 27623,
+    "length": 3,
+    "line": 618,
+    "column": 26
+   },
+   "message": "identifier `PR7` is declared by no `\\label`; `\\Label{PR7}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR7` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 84531,
+      "length": 5,
+      "line": 1854,
+      "column": 60
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR1",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 37202,
+    "length": 3,
+    "line": 861,
+    "column": 15
+   },
+   "message": "identifier `PR1` is declared by no `\\label`; `\\Label{PR1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR1` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 33654,
+      "length": 5,
+      "line": 777,
+      "column": 64
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR1",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 37341,
+    "length": 3,
+    "line": 864,
+    "column": 15
+   },
+   "message": "identifier `PR1` is declared by no `\\label`; `\\Label{PR1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR1` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 33654,
+      "length": 5,
+      "line": 777,
+      "column": 64
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR1",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 41021,
+    "length": 3,
+    "line": 946,
+    "column": 30
+   },
+   "message": "identifier `PR1` is declared by no `\\label`; `\\Label{PR1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR1` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 33654,
+      "length": 5,
+      "line": 777,
+      "column": 64
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR1",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 42319,
+    "length": 3,
+    "line": 976,
+    "column": 59
+   },
+   "message": "identifier `PR1` is declared by no `\\label`; `\\Label{PR1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR1` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 33654,
+      "length": 5,
+      "line": 777,
+      "column": 64
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR2",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 44058,
+    "length": 3,
+    "line": 1010,
+    "column": 15
+   },
+   "message": "identifier `PR2` is declared by no `\\label`; `\\Label{PR2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR2` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 39905,
+      "length": 5,
+      "line": 922,
+      "column": 64
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR2",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 44197,
+    "length": 3,
+    "line": 1013,
+    "column": 15
+   },
+   "message": "identifier `PR2` is declared by no `\\label`; `\\Label{PR2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR2` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 39905,
+      "length": 5,
+      "line": 922,
+      "column": 64
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR1",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 47242,
+    "length": 3,
+    "line": 1070,
+    "column": 27
+   },
+   "message": "identifier `PR1` is declared by no `\\label`; `\\Label{PR1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR1` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 33654,
+      "length": 5,
+      "line": 777,
+      "column": 64
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR3",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 48861,
+    "length": 3,
+    "line": 1113,
+    "column": 15
+   },
+   "message": "identifier `PR3` is declared by no `\\label`; `\\Label{PR3}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR3` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 46272,
+      "length": 5,
+      "line": 1053,
+      "column": 86
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR3",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 49000,
+    "length": 3,
+    "line": 1116,
+    "column": 15
+   },
+   "message": "identifier `PR3` is declared by no `\\label`; `\\Label{PR3}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR3` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 46272,
+      "length": 5,
+      "line": 1053,
+      "column": 86
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR1",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 51043,
+    "length": 3,
+    "line": 1152,
+    "column": 49
+   },
+   "message": "identifier `PR1` is declared by no `\\label`; `\\Label{PR1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR1` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 33654,
+      "length": 5,
+      "line": 777,
+      "column": 64
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR2",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 54308,
+    "length": 3,
+    "line": 1220,
+    "column": 54
+   },
+   "message": "identifier `PR2` is declared by no `\\label`; `\\Label{PR2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR2` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 39905,
+      "length": 5,
+      "line": 922,
+      "column": 64
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR1",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 54381,
+    "length": 3,
+    "line": 1222,
+    "column": 39
+   },
+   "message": "identifier `PR1` is declared by no `\\label`; `\\Label{PR1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR1` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 33654,
+      "length": 5,
+      "line": 777,
+      "column": 64
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR2",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 54456,
+    "length": 3,
+    "line": 1224,
+    "column": 40
+   },
+   "message": "identifier `PR2` is declared by no `\\label`; `\\Label{PR2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR2` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 39905,
+      "length": 5,
+      "line": 922,
+      "column": 64
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR2",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 54583,
+    "length": 3,
+    "line": 1229,
+    "column": 45
+   },
+   "message": "identifier `PR2` is declared by no `\\label`; `\\Label{PR2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR2` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 39905,
+      "length": 5,
+      "line": 922,
+      "column": 64
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR4",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 56228,
+    "length": 3,
+    "line": 1270,
+    "column": 15
+   },
+   "message": "identifier `PR4` is declared by no `\\label`; `\\Label{PR4}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR4` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 53322,
+      "length": 5,
+      "line": 1204,
+      "column": 59
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR4",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 56367,
+    "length": 3,
+    "line": 1273,
+    "column": 15
+   },
+   "message": "identifier `PR4` is declared by no `\\label`; `\\Label{PR4}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR4` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 53322,
+      "length": 5,
+      "line": 1204,
+      "column": 59
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR1",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 58587,
+    "length": 3,
+    "line": 1325,
+    "column": 42
+   },
+   "message": "identifier `PR1` is declared by no `\\label`; `\\Label{PR1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR1` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 33654,
+      "length": 5,
+      "line": 777,
+      "column": 64
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR4",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 58767,
+    "length": 3,
+    "line": 1330,
+    "column": 44
+   },
+   "message": "identifier `PR4` is declared by no `\\label`; `\\Label{PR4}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR4` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 53322,
+      "length": 5,
+      "line": 1204,
+      "column": 59
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR4",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 58886,
+    "length": 3,
+    "line": 1332,
+    "column": 57
+   },
+   "message": "identifier `PR4` is declared by no `\\label`; `\\Label{PR4}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR4` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 53322,
+      "length": 5,
+      "line": 1204,
+      "column": 59
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR4",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 58957,
+    "length": 3,
+    "line": 1334,
+    "column": 58
+   },
+   "message": "identifier `PR4` is declared by no `\\label`; `\\Label{PR4}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR4` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 53322,
+      "length": 5,
+      "line": 1204,
+      "column": 59
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR4",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 58983,
+    "length": 3,
+    "line": 1335,
+    "column": 21
+   },
+   "message": "identifier `PR4` is declared by no `\\label`; `\\Label{PR4}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR4` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 53322,
+      "length": 5,
+      "line": 1204,
+      "column": 59
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR4",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 59684,
+    "length": 3,
+    "line": 1348,
+    "column": 22
+   },
+   "message": "identifier `PR4` is declared by no `\\label`; `\\Label{PR4}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR4` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 53322,
+      "length": 5,
+      "line": 1204,
+      "column": 59
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR4",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 59786,
+    "length": 3,
+    "line": 1350,
+    "column": 65
+   },
+   "message": "identifier `PR4` is declared by no `\\label`; `\\Label{PR4}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR4` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 53322,
+      "length": 5,
+      "line": 1204,
+      "column": 59
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR4",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 59812,
+    "length": 3,
+    "line": 1351,
+    "column": 21
+   },
+   "message": "identifier `PR4` is declared by no `\\label`; `\\Label{PR4}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR4` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 53322,
+      "length": 5,
+      "line": 1204,
+      "column": 59
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR4",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 60794,
+    "length": 3,
+    "line": 1367,
+    "column": 22
+   },
+   "message": "identifier `PR4` is declared by no `\\label`; `\\Label{PR4}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR4` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 53322,
+      "length": 5,
+      "line": 1204,
+      "column": 59
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "S6-H",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 61035,
+    "length": 4,
+    "line": 1374,
+    "column": 26
+   },
+   "message": "identifier `S6-H` is declared by no `\\label`; `\\Label{S6-H}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`S6-H` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 58778,
+      "length": 6,
+      "line": 1330,
+      "column": 55
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR4",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 61056,
+    "length": 3,
+    "line": 1374,
+    "column": 47
+   },
+   "message": "identifier `PR4` is declared by no `\\label`; `\\Label{PR4}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR4` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 53322,
+      "length": 5,
+      "line": 1204,
+      "column": 59
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR4",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 61134,
+    "length": 3,
+    "line": 1376,
+    "column": 18
+   },
+   "message": "identifier `PR4` is declared by no `\\label`; `\\Label{PR4}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR4` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 53322,
+      "length": 5,
+      "line": 1204,
+      "column": 59
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR4",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 61376,
+    "length": 3,
+    "line": 1378,
+    "column": 34
+   },
+   "message": "identifier `PR4` is declared by no `\\label`; `\\Label{PR4}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR4` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 53322,
+      "length": 5,
+      "line": 1204,
+      "column": 59
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR1",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 63313,
+    "length": 3,
+    "line": 1407,
+    "column": 30
+   },
+   "message": "identifier `PR1` is declared by no `\\label`; `\\Label{PR1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR1` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 33654,
+      "length": 5,
+      "line": 777,
+      "column": 64
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR2",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 63975,
+    "length": 3,
+    "line": 1420,
+    "column": 28
+   },
+   "message": "identifier `PR2` is declared by no `\\label`; `\\Label{PR2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR2` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 39905,
+      "length": 5,
+      "line": 922,
+      "column": 64
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR4",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 64079,
+    "length": 3,
+    "line": 1421,
+    "column": 99
+   },
+   "message": "identifier `PR4` is declared by no `\\label`; `\\Label{PR4}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR4` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 53322,
+      "length": 5,
+      "line": 1204,
+      "column": 59
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR2",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 64319,
+    "length": 3,
+    "line": 1428,
+    "column": 39
+   },
+   "message": "identifier `PR2` is declared by no `\\label`; `\\Label{PR2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR2` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 39905,
+      "length": 5,
+      "line": 922,
+      "column": 64
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR5",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 65257,
+    "length": 3,
+    "line": 1453,
+    "column": 15
+   },
+   "message": "identifier `PR5` is declared by no `\\label`; `\\Label{PR5}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR5` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 61781,
+      "length": 5,
+      "line": 1384,
+      "column": 58
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR5",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 65396,
+    "length": 3,
+    "line": 1456,
+    "column": 15
+   },
+   "message": "identifier `PR5` is declared by no `\\label`; `\\Label{PR5}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR5` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 61781,
+      "length": 5,
+      "line": 1384,
+      "column": 58
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR5",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 69467,
+    "length": 3,
+    "line": 1547,
+    "column": 15
+   },
+   "message": "identifier `PR5` is declared by no `\\label`; `\\Label{PR5}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR5` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 61781,
+      "length": 5,
+      "line": 1384,
+      "column": 58
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR5",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 69570,
+    "length": 3,
+    "line": 1549,
+    "column": 21
+   },
+   "message": "identifier `PR5` is declared by no `\\label`; `\\Label{PR5}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR5` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 61781,
+      "length": 5,
+      "line": 1384,
+      "column": 58
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR5",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 70140,
+    "length": 3,
+    "line": 1558,
+    "column": 22
+   },
+   "message": "identifier `PR5` is declared by no `\\label`; `\\Label{PR5}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR5` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 61781,
+      "length": 5,
+      "line": 1384,
+      "column": 58
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR4",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 70290,
+    "length": 3,
+    "line": 1563,
+    "column": 16
+   },
+   "message": "identifier `PR4` is declared by no `\\label`; `\\Label{PR4}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR4` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 53322,
+      "length": 5,
+      "line": 1204,
+      "column": 59
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR5",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 70304,
+    "length": 3,
+    "line": 1563,
+    "column": 30
+   },
+   "message": "identifier `PR5` is declared by no `\\label`; `\\Label{PR5}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR5` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 61781,
+      "length": 5,
+      "line": 1384,
+      "column": 58
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR1",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 70418,
+    "length": 3,
+    "line": 1565,
+    "column": 77
+   },
+   "message": "identifier `PR1` is declared by no `\\label`; `\\Label{PR1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR1` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 33654,
+      "length": 5,
+      "line": 777,
+      "column": 64
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR1",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 72332,
+    "length": 3,
+    "line": 1599,
+    "column": 30
+   },
+   "message": "identifier `PR1` is declared by no `\\label`; `\\Label{PR1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR1` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 33654,
+      "length": 5,
+      "line": 777,
+      "column": 64
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR5",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 72807,
+    "length": 3,
+    "line": 1608,
+    "column": 66
+   },
+   "message": "identifier `PR5` is declared by no `\\label`; `\\Label{PR5}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR5` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 61781,
+      "length": 5,
+      "line": 1384,
+      "column": 58
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR2",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 73385,
+    "length": 3,
+    "line": 1621,
+    "column": 39
+   },
+   "message": "identifier `PR2` is declared by no `\\label`; `\\Label{PR2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR2` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 39905,
+      "length": 5,
+      "line": 922,
+      "column": 64
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR6",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 74314,
+    "length": 3,
+    "line": 1645,
+    "column": 15
+   },
+   "message": "identifier `PR6` is declared by no `\\label`; `\\Label{PR6}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR6` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 70830,
+      "length": 5,
+      "line": 1576,
+      "column": 59
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR6",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 74453,
+    "length": 3,
+    "line": 1648,
+    "column": 15
+   },
+   "message": "identifier `PR6` is declared by no `\\label`; `\\Label{PR6}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR6` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 70830,
+      "length": 5,
+      "line": 1576,
+      "column": 59
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR5",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 74925,
+    "length": 3,
+    "line": 1658,
+    "column": 82
+   },
+   "message": "identifier `PR5` is declared by no `\\label`; `\\Label{PR5}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR5` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 61781,
+      "length": 5,
+      "line": 1384,
+      "column": 58
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "LPR5",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 74944,
+    "length": 4,
+    "line": 1658,
+    "column": 101
+   },
+   "message": "identifier `LPR5` is declared by no `\\label`; `\\Label{LPR5}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`LPR5` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 65375,
+      "length": 6,
+      "line": 1455,
+      "column": 20
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "append:decomp",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 82786,
+    "length": 13,
+    "line": 1818,
+    "column": 48
+   },
+   "message": "identifier `append:decomp` is declared by no `\\label`; `\\Label{append:decomp}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`append:decomp` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 91007,
+      "length": 15,
+      "line": 2009,
+      "column": 57
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR6",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 83643,
+    "length": 3,
+    "line": 1839,
+    "column": 29
+   },
+   "message": "identifier `PR6` is declared by no `\\label`; `\\Label{PR6}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR6` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 70830,
+      "length": 5,
+      "line": 1576,
+      "column": 59
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR4",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 83702,
+    "length": 3,
+    "line": 1840,
+    "column": 54
+   },
+   "message": "identifier `PR4` is declared by no `\\label`; `\\Label{PR4}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR4` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 53322,
+      "length": 5,
+      "line": 1204,
+      "column": 59
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR5",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 83716,
+    "length": 3,
+    "line": 1840,
+    "column": 68
+   },
+   "message": "identifier `PR5` is declared by no `\\label`; `\\Label{PR5}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR5` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 61781,
+      "length": 5,
+      "line": 1384,
+      "column": 58
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "append:decomp",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 83890,
+    "length": 13,
+    "line": 1842,
+    "column": 167
+   },
+   "message": "identifier `append:decomp` is declared by no `\\label`; `\\Label{append:decomp}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`append:decomp` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 91007,
+      "length": 15,
+      "line": 2009,
+      "column": 57
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR6",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 84454,
+    "length": 3,
+    "line": 1852,
+    "column": 64
+   },
+   "message": "identifier `PR6` is declared by no `\\label`; `\\Label{PR6}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR6` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 70830,
+      "length": 5,
+      "line": 1576,
+      "column": 59
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "append:decomp",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 84767,
+    "length": 13,
+    "line": 1857,
+    "column": 48
+   },
+   "message": "identifier `append:decomp` is declared by no `\\label`; `\\Label{append:decomp}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`append:decomp` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 91007,
+      "length": 15,
+      "line": 2009,
+      "column": 57
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR1",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 86338,
+    "length": 3,
+    "line": 1885,
+    "column": 30
+   },
+   "message": "identifier `PR1` is declared by no `\\label`; `\\Label{PR1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR1` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 33654,
+      "length": 5,
+      "line": 777,
+      "column": 64
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR6",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 86997,
+    "length": 3,
+    "line": 1898,
+    "column": 65
+   },
+   "message": "identifier `PR6` is declared by no `\\label`; `\\Label{PR6}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR6` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 70830,
+      "length": 5,
+      "line": 1576,
+      "column": 59
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR6",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 87222,
+    "length": 3,
+    "line": 1903,
+    "column": 70
+   },
+   "message": "identifier `PR6` is declared by no `\\label`; `\\Label{PR6}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR6` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 70830,
+      "length": 5,
+      "line": 1576,
+      "column": 59
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR7",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 87403,
+    "length": 3,
+    "line": 1909,
+    "column": 44
+   },
+   "message": "identifier `PR7` is declared by no `\\label`; `\\Label{PR7}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR7` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 84531,
+      "length": 5,
+      "line": 1854,
+      "column": 60
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR6",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 87544,
+    "length": 3,
+    "line": 1912,
+    "column": 44
+   },
+   "message": "identifier `PR6` is declared by no `\\label`; `\\Label{PR6}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR6` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 70830,
+      "length": 5,
+      "line": 1576,
+      "column": 59
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR6",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 87699,
+    "length": 3,
+    "line": 1915,
+    "column": 34
+   },
+   "message": "identifier `PR6` is declared by no `\\label`; `\\Label{PR6}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR6` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 70830,
+      "length": 5,
+      "line": 1576,
+      "column": 59
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR7",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 87747,
+    "length": 3,
+    "line": 1916,
+    "column": 34
+   },
+   "message": "identifier `PR7` is declared by no `\\label`; `\\Label{PR7}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR7` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 84531,
+      "length": 5,
+      "line": 1854,
+      "column": 60
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR7",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 87796,
+    "length": 3,
+    "line": 1917,
+    "column": 44
+   },
+   "message": "identifier `PR7` is declared by no `\\label`; `\\Label{PR7}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR7` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 84531,
+      "length": 5,
+      "line": 1854,
+      "column": 60
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR6",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 87838,
+    "length": 3,
+    "line": 1918,
+    "column": 38
+   },
+   "message": "identifier `PR6` is declared by no `\\label`; `\\Label{PR6}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR6` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 70830,
+      "length": 5,
+      "line": 1576,
+      "column": 59
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR6",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 87878,
+    "length": 3,
+    "line": 1919,
+    "column": 35
+   },
+   "message": "identifier `PR6` is declared by no `\\label`; `\\Label{PR6}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR6` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 70830,
+      "length": 5,
+      "line": 1576,
+      "column": 59
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR7",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 87925,
+    "length": 3,
+    "line": 1920,
+    "column": 43
+   },
+   "message": "identifier `PR7` is declared by no `\\label`; `\\Label{PR7}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR7` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 84531,
+      "length": 5,
+      "line": 1854,
+      "column": 60
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR6",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 87967,
+    "length": 3,
+    "line": 1921,
+    "column": 37
+   },
+   "message": "identifier `PR6` is declared by no `\\label`; `\\Label{PR6}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR6` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 70830,
+      "length": 5,
+      "line": 1576,
+      "column": 59
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR7",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 88112,
+    "length": 3,
+    "line": 1924,
+    "column": 44
+   },
+   "message": "identifier `PR7` is declared by no `\\label`; `\\Label{PR7}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR7` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 84531,
+      "length": 5,
+      "line": 1854,
+      "column": 60
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR7",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 88144,
+    "length": 3,
+    "line": 1925,
+    "column": 21
+   },
+   "message": "identifier `PR7` is declared by no `\\label`; `\\Label{PR7}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR7` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 84531,
+      "length": 5,
+      "line": 1854,
+      "column": 60
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR6",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 88219,
+    "length": 3,
+    "line": 1926,
+    "column": 27
+   },
+   "message": "identifier `PR6` is declared by no `\\label`; `\\Label{PR6}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR6` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 70830,
+      "length": 5,
+      "line": 1576,
+      "column": 59
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "PR7",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 88307,
+    "length": 3,
+    "line": 1930,
+    "column": 15
+   },
+   "message": "identifier `PR7` is declared by no `\\label`; `\\Label{PR7}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`PR7` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 84531,
+      "length": 5,
+      "line": 1854,
+      "column": 60
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "theo:mix",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 88699,
+    "length": 8,
+    "line": 1942,
+    "column": 14
+   },
+   "message": "identifier `theo:mix` is declared by no `\\label`; `\\Label{theo:mix}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`theo:mix` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 80674,
+      "length": 10,
+      "line": 1777,
+      "column": 20
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "LPR7",
+   "span": {
+    "file": "Q_message_QPIR_H11.xtex",
+    "offset": 88746,
+    "length": 4,
+    "line": 1943,
+    "column": 12
+   },
+   "message": "identifier `LPR7` is declared by no `\\label`; `\\Label{LPR7}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`LPR7` is an argument of `\\Label` here",
+     "span": {
+      "file": "Q_message_QPIR_H11.xtex",
+      "offset": 88286,
+      "length": 6,
+      "line": 1929,
+      "column": 20
+     }
+    }
+   ]
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

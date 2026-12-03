@@ -1,0 +1,123 @@
+{
+ "paper": "1808.05754",
+ "main": "accv2018submission.tex",
+ "files": [
+  {
+   "file": "accv2018submission.tex",
+   "chars_before": 41118,
+   "chars_after": 41094,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 41118,
+ "chars_after": 41094,
+ "delta_pct": -0.05836859769444039,
+ "unrepaired": {
+  "chars_after": 41094,
+  "chars_before": 41118,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.053828,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "`egbib.bib` could not be read"
+  },
+  "errors": 0,
+  "advisories": 6,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.05836859769444039
+ },
+ "stats": {
+  "cite_cmds_live": 71,
+  "cite_keys_live": 85,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 8,
+  "labels_outside_grammar": 0,
+  "refs_live": 12,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 8,
+  "cite_cmds_annotated": 66,
+  "cite_keys_annotated": 80,
+  "ids_annotated": 8,
+  "refs_annotated": 12,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 5,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "accv2018submission.tex",
+   "line": 126,
+   "token": "@cite(staal2004ridge)",
+   "wrapper": "?",
+   "context": "~~DRIVE \\cite{staal2004ridge} & ~~~~Retina & ~~~~~~Retinal Vessel Segmentation  & ~~~~~~40\\\\ \\hline"
+  },
+  {
+   "file": "accv2018submission.tex",
+   "line": 127,
+   "token": "@cite(rajpurkar2017mura)",
+   "wrapper": "?",
+   "context": "~~MURA \\cite{rajpurkar2017mura} & ~~~~Musculoskeletal (Upper Extremity) & ~~~~~~Abnormality & ~~~~~~40,561\\\\ \\hline"
+  },
+  {
+   "file": "accv2018submission.tex",
+   "line": 128,
+   "token": "@cite(gertych2007bone)",
+   "wrapper": "?",
+   "context": "Digital Hand Atlas \\cite{gertych2007bone} & ~~~~Musculoskeletal (Left Hand) & ~~~~~~Bone Age & ~~~~~~1,390 \\\\  \\hline"
+  },
+  {
+   "file": "accv2018submission.tex",
+   "line": 129,
+   "token": "@cite(wang2017chestx)",
+   "wrapper": "?",
+   "context": "ChestX-ray14 \\cite{wang2017chestx} & ~~~~Chest & ~~~~~~Multiple Pathologies & ~~~~~~112,120 \\\\  \\hline"
+  },
+  {
+   "file": "accv2018submission.tex",
+   "line": 130,
+   "token": "@cite(heath2000digital)",
+   "wrapper": "?",
+   "context": "DDSM \\cite{heath2000digital}& ~~~~Mammogram & ~~~~~~Breast Cancer & ~~~~~~10,239 \\\\  \\hline"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.053828,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`egbib.bib` could not be read"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "accv2018submission.xtex",
+    "offset": 3838,
+    "length": 37,
+    "line": 83,
+    "column": 45
+   },
+   "message": "citation checking unavailable: `egbib.bib` could not be read",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

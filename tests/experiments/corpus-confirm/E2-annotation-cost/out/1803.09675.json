@@ -1,0 +1,141 @@
+{
+ "paper": "1803.09675",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 77340,
+   "chars_after": 77280,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 77340,
+ "chars_after": 77280,
+ "delta_pct": -0.07757951900698215,
+ "unrepaired": {
+  "chars_after": 77280,
+  "chars_before": 77340,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.016459,
+  "bibliography": {
+   "state": "complete",
+   "entries": 25
+  },
+  "errors": 0,
+  "advisories": 3,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.07757951900698215
+ },
+ "stats": {
+  "cite_cmds_live": 27,
+  "cite_keys_live": 48,
+  "cite_with_optarg_or_star": 2,
+  "cite_keys_outside_grammar": 5,
+  "other_cite_cmds": 0,
+  "labels_live": 21,
+  "labels_outside_grammar": 1,
+  "refs_live": 34,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 4,
+  "cite_cmds_annotated": 18,
+  "cite_keys_annotated": 20,
+  "ids_annotated": 20,
+  "refs_annotated": 26,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 10,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 389,
+   "token": "@ref(sec:dyn-arrays)",
+   "wrapper": "conf",
+   "context": "\\conf{Some proofs in Section~\\ref{sec:dyn-arrays} are omitted, but can be found in the appendix and"
+  },
+  {
+   "file": "main.tex",
+   "line": 390,
+   "token": "@cite(KamS18b)",
+   "wrapper": "?",
+   "context": "in a full version of the paper~\\cite{KamS18b}.}"
+  },
+  {
+   "file": "main.tex",
+   "line": 758,
+   "token": "@ref(lem:place-in-array)",
+   "wrapper": "?",
+   "context": "Theorem~\\ref{lem:place-in-array}}."
+  },
+  {
+   "file": "main.tex",
+   "line": 1420,
+   "token": "@cite(PatT14)",
+   "wrapper": "?",
+   "context": "Thorup~\\cite{PatT14}. All three data structures can be implemented using a fixed size array"
+  },
+  {
+   "file": "main.tex",
+   "line": 1422,
+   "token": "@ref(lem:static-array)",
+   "wrapper": "?",
+   "context": "(Lemmas~\\ref{lem:static-array}~and~\\ref{lem:several-data-structures})."
+  },
+  {
+   "file": "main.tex",
+   "line": 1422,
+   "token": "@ref(lem:several-data-structures)",
+   "wrapper": "?",
+   "context": "(Lemmas~\\ref{lem:static-array}~and~\\ref{lem:several-data-structures})."
+  },
+  {
+   "file": "main.tex",
+   "line": 1736,
+   "token": "@ref(sec:complex-solution)",
+   "wrapper": "?",
+   "context": "Take $\\psi$ as the total number of verification chains similar to Subsection~\\ref{sec:complex-solution},"
+  },
+  {
+   "file": "main.tex",
+   "line": 1801,
+   "token": "@ref(sec:complex-solution)",
+   "wrapper": "?",
+   "context": "\\item \\textsc{shrink}: In Subsection~\\ref{sec:complex-solution}, we already analyzed the"
+  },
+  {
+   "file": "main.tex",
+   "line": 1852,
+   "token": "@ref(lem:dictionary)",
+   "wrapper": "?",
+   "context": "\\renewcommand{\\thetheorem}{\\ref{lem:dictionary}}"
+  },
+  {
+   "file": "main.tex",
+   "line": 1862,
+   "token": "@ref(thm:dynArr)",
+   "wrapper": "?",
+   "context": "\\renewcommand{\\thetheorem}{\\ref{thm:dynArr}}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.016459,
+ "bibliography": {
+  "state": "complete",
+  "entries": 25
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

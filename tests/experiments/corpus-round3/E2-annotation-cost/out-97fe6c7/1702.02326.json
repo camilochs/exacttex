@@ -1,0 +1,127 @@
+{
+ "paper": "1702.02326",
+ "main": "sigma19-084.tex",
+ "files": [
+  {
+   "file": "sigma19-084.tex",
+   "chars_before": 198369,
+   "chars_after": 198174,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 198369,
+ "chars_after": 198174,
+ "delta_pct": -0.09830164995538618,
+ "unrepaired": {
+  "chars_after": 198174,
+  "chars_before": 198369,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.029,
+  "bibliography": {
+   "state": "complete",
+   "entries": 16
+  },
+  "errors": 0,
+  "advisories": 8,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.09830164995538618
+ },
+ "stats": {
+  "cite_cmds_live": 66,
+  "cite_keys_live": 69,
+  "cite_with_optarg_or_star": 25,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 66,
+  "labels_outside_grammar": 1,
+  "refs_live": 137,
+  "refs_outside_grammar": 5,
+  "other_ref_cmds": 95,
+  "float_envs": 0,
+  "cite_cmds_annotated": 41,
+  "cite_keys_annotated": 44,
+  "ids_annotated": 65,
+  "refs_annotated": 124,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 8,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "sigma19-084.tex",
+   "line": 232,
+   "token": "@ref(thm:TranslationPrinciple)",
+   "wrapper": "?",
+   "context": "\\begin{thmalph}[see Theorem~\\ref{thm:TranslationPrinciple} and Proposition~\\ref{prop:TranslationPrincipleDistributionKernel}]\\label{thm:IntroA}"
+  },
+  {
+   "file": "sigma19-084.tex",
+   "line": 232,
+   "token": "@ref(prop:TranslationPrincipleDistributionKernel)",
+   "wrapper": "?",
+   "context": "\\begin{thmalph}[see Theorem~\\ref{thm:TranslationPrinciple} and Proposition~\\ref{prop:TranslationPrincipleDistributionKernel}]\\label{thm:IntroA}"
+  },
+  {
+   "file": "sigma19-084.tex",
+   "line": 258,
+   "token": "@ref(cor:VectorValuedKnappSteinKernels)",
+   "wrapper": "?",
+   "context": "\\begin{coralph}[see Corollary~\\ref{cor:VectorValuedKnappSteinKernels}]\\label{cor:IntroB}"
+  },
+  {
+   "file": "sigma19-084.tex",
+   "line": 298,
+   "token": "@ref(thm:SBOsOppositeSign)",
+   "wrapper": "?",
+   "context": "\\begin{thmalph}[see Theorems~\\ref{thm:SBOsOppositeSign} and \\ref{thm:SBOsOppositeSignClassification}]\\label{thm:IntroC}"
+  },
+  {
+   "file": "sigma19-084.tex",
+   "line": 298,
+   "token": "@ref(thm:SBOsOppositeSignClassification)",
+   "wrapper": "?",
+   "context": "\\begin{thmalph}[see Theorems~\\ref{thm:SBOsOppositeSign} and \\ref{thm:SBOsOppositeSignClassification}]\\label{thm:IntroC}"
+  },
+  {
+   "file": "sigma19-084.tex",
+   "line": 332,
+   "token": "@ref(thm:SBOsSpinors-)",
+   "wrapper": "?",
+   "context": "\\begin{thmalph}[see Theorems~\\ref{thm:SBOsSpinors+}, \\ref{thm:SBOsSpinors-} and \\ref{thm:ClassificationSBOsSpinors}]\\label{thm:IntroD}\\quad"
+  },
+  {
+   "file": "sigma19-084.tex",
+   "line": 332,
+   "token": "@ref(thm:ClassificationSBOsSpinors)",
+   "wrapper": "?",
+   "context": "\\begin{thmalph}[see Theorems~\\ref{thm:SBOsSpinors+}, \\ref{thm:SBOsSpinors-} and \\ref{thm:ClassificationSBOsSpinors}]\\label{thm:IntroD}\\quad"
+  },
+  {
+   "file": "sigma19-084.tex",
+   "line": 351,
+   "token": "@ref(thm:MultiplicitiesCompositionFactors)",
+   "wrapper": "?",
+   "context": "\\begin{thmalph}[see Theorem~\\ref{thm:MultiplicitiesCompositionFactors}]\\label{thm:IntroE}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.029,
+ "bibliography": {
+  "state": "complete",
+  "entries": 16
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

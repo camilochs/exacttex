@@ -1,0 +1,132 @@
+{
+ "paper": "2106.14824",
+ "main": "_Second_revision_Risk_contributions_of_lambda_quantiles.tex",
+ "files": [
+  {
+   "file": "_Second_revision_Risk_contributions_of_lambda_quantiles.tex",
+   "chars_before": 132197,
+   "chars_after": 131939,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 132197,
+ "chars_after": 131939,
+ "delta_pct": -0.1951632790456667,
+ "unrepaired": {
+  "chars_after": 131939,
+  "chars_before": 132197,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.038548,
+  "bibliography": {
+   "state": "complete",
+   "entries": 35
+  },
+  "errors": 0,
+  "advisories": 6,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.1951632790456667
+ },
+ "stats": {
+  "cite_cmds_live": 80,
+  "cite_keys_live": 92,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 1,
+  "other_cite_cmds": 0,
+  "labels_live": 86,
+  "labels_outside_grammar": 0,
+  "refs_live": 217,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 45,
+  "float_envs": 5,
+  "cite_cmds_annotated": 76,
+  "cite_keys_annotated": 84,
+  "ids_annotated": 86,
+  "refs_annotated": 216,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 4,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "_Second_revision_Risk_contributions_of_lambda_quantiles.tex",
+   "line": 533,
+   "token": "@ref(thm:tlqrc)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorem \\ref{thm:tlqrc}]"
+  },
+  {
+   "file": "_Second_revision_Risk_contributions_of_lambda_quantiles.tex",
+   "line": 1149,
+   "token": "@cite(d19)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}[Theorem A.5.1 of \\cite{d19}]\\label{lem:d19}"
+  },
+  {
+   "file": "_Second_revision_Risk_contributions_of_lambda_quantiles.tex",
+   "line": 1160,
+   "token": "@cite(t99)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[Definition 4.2 of \\cite{t99}]\\label{defn:pm}"
+  },
+  {
+   "file": "_Second_revision_Risk_contributions_of_lambda_quantiles.tex",
+   "line": 1186,
+   "token": "@cite(t99)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}[Theorem 4.4 of \\cite{t99}]\\label{lem:tspm}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.038548,
+ "bibliography": {
+  "state": "complete",
+  "entries": 35
+ },
+ "diagnostics": [
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "kalkbrener2005MF",
+   "span": {
+    "file": "_Second_revision_Risk_contributions_of_lambda_quantiles.xtex",
+    "offset": 9544,
+    "length": 16,
+    "line": 72,
+    "column": 1590
+   },
+   "message": "citation key `kalkbrener2005MF` is in no `.bib` this document declares, and `_Second_revision_Risk_contributions_of_lambda_quantiles.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "kalkbrener2005MF",
+   "span": {
+    "file": "_Second_revision_Risk_contributions_of_lambda_quantiles.xtex",
+    "offset": 89313,
+    "length": 16,
+    "line": 785,
+    "column": 944
+   },
+   "message": "citation key `kalkbrener2005MF` is in no `.bib` this document declares, and `_Second_revision_Risk_contributions_of_lambda_quantiles.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

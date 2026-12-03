@@ -1,0 +1,319 @@
+{
+ "paper": "2504.15458",
+ "main": "QDNN.tex",
+ "files": [
+  {
+   "file": "QDNN.tex",
+   "chars_before": 187487,
+   "chars_after": 187349,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 187487,
+ "chars_after": 187349,
+ "delta_pct": -0.07360510328716124,
+ "unrepaired": {
+  "chars_after": 187277,
+  "chars_before": 187487,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.029942,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "the document declares no bibliography"
+  },
+  "errors": 0,
+  "advisories": 34,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.11200776587176711
+ },
+ "stats": {
+  "cite_cmds_live": 91,
+  "cite_keys_live": 168,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 2,
+  "other_cite_cmds": 0,
+  "labels_live": 70,
+  "labels_outside_grammar": 0,
+  "refs_live": 80,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 13,
+  "float_envs": 19,
+  "cite_cmds_annotated": 80,
+  "cite_keys_annotated": 152,
+  "ids_annotated": 46,
+  "refs_annotated": 80,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 33,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "QDNN.tex",
+   "line": 597,
+   "token": "@id(fig:c-fvsphi-1)",
+   "wrapper": "?",
+   "context": "\\subfloat[]{\\includegraphics[width=0.45\\textwidth]{c-fvsphi-26_update.png}\\label{fig:c-fvsphi-1}}"
+  },
+  {
+   "file": "QDNN.tex",
+   "line": 599,
+   "token": "@id(fig:q-fvsphi-1)",
+   "wrapper": "?",
+   "context": "\\subfloat[]{\\includegraphics[width=0.45\\textwidth]{q-fvsphi-26_update.png}\\label{fig:q-fvsphi-1}}"
+  },
+  {
+   "file": "QDNN.tex",
+   "line": 624,
+   "token": "@id(fig:c-fvsphi-3)",
+   "wrapper": "?",
+   "context": "\\subfloat[]{\\includegraphics[width=0.45\\textwidth]{c-fvsphi-165_update.png}\\label{fig:c-fvsphi-3}}"
+  },
+  {
+   "file": "QDNN.tex",
+   "line": 626,
+   "token": "@id(fig:q-fvsphi-3)",
+   "wrapper": "?",
+   "context": "\\subfloat[]{\\includegraphics[width=0.45\\textwidth]{q-fvsphi-165_update.png}\\label{fig:q-fvsphi-3}}"
+  },
+  {
+   "file": "QDNN.tex",
+   "line": 717,
+   "token": "@id(fig:c-fvsphi-all)",
+   "wrapper": "?",
+   "context": "\\subfloat[CDNN]{\\includegraphics[width=0.45\\textwidth]{fvsphi-cdnn-48.png}\\label{fig:c-fvsphi-all}} \\\\"
+  },
+  {
+   "file": "QDNN.tex",
+   "line": 718,
+   "token": "@id(fig:bq-fvsphi-all)",
+   "wrapper": "?",
+   "context": "\\subfloat[Basic QDNN]{\\includegraphics[width=0.45\\textwidth]{fvsphi-bqdnn-48.png}\\label{fig:bq-fvsphi-all}} \\\\"
+  },
+  {
+   "file": "QDNN.tex",
+   "line": 719,
+   "token": "@id(fig:fq-fvsphi-all)",
+   "wrapper": "?",
+   "context": "\\subfloat[Full QDNN]{\\includegraphics[width=0.45\\textwidth]{fvsphi-fqdnn-48.png}\\label{fig:fq-fvsphi-all}} \\\\"
+  },
+  {
+   "file": "QDNN.tex",
+   "line": 756,
+   "token": "@id(fig:comparison_fit_0sigma)",
+   "wrapper": "?",
+   "context": "\\subfloat[$0\\sigma_F$ experimental error]{\\includegraphics[width=0.45\\textwidth]{comparison_fit_0sigma.png}\\label{fig:comparison_fit_0sigma}}"
+  },
+  {
+   "file": "QDNN.tex",
+   "line": 758,
+   "token": "@id(fig:comparison_fit_2sigma)",
+   "wrapper": "?",
+   "context": "\\subfloat[$2\\sigma_F$ experimental error]{\\includegraphics[width=0.45\\textwidth]{comparison_fit_2sigma.png}\\label{fig:comparison_fit_2sigma}}"
+  },
+  {
+   "file": "QDNN.tex",
+   "line": 875,
+   "token": "@id(fig:fit-gen-ReH)",
+   "wrapper": "?",
+   "context": "\\subfloat[$\\Re e\\mathcal{H}$ vs. $-t$ with $x_B=0.275$]{\\includegraphics[width=0.45\\textwidth]{fitted_generator_ReH_xB=0.275_update.png}\\label{fig:fit-gen-ReH}}"
+  },
+  {
+   "file": "QDNN.tex",
+   "line": 876,
+   "token": "@id(fig:fit-gen-ReE)",
+   "wrapper": "?",
+   "context": "\\subfloat[$\\Re e\\mathcal{E}$ vs. $-t$ with $x_B=0.365$]{\\includegraphics[width=0.45\\textwidth]{fitted_generator_ReE_xB=0.365_update.png}\\label{fig:fit-gen-ReE}}"
+  },
+  {
+   "file": "QDNN.tex",
+   "line": 877,
+   "token": "@id(fig:fit-gen-ReHt)",
+   "wrapper": "?",
+   "context": "\\subfloat[$\\Re e\\widetilde{\\mathcal{H}}$ vs. $-t$ with $x_B=0.399$]{\\includegraphics[width=0.45\\textwidth]{fitted_generator_ReHt_xB=0.399_update.png}\\label{fig:"
+  },
+  {
+   "file": "QDNN.tex",
+   "line": 878,
+   "token": "@id(fig:fit-gen-dvcs)",
+   "wrapper": "?",
+   "context": "\\subfloat[$DVCS$ vs. $-t$ with $x_B=0.244$]{\\includegraphics[width=0.45\\textwidth]{fitted_generator_DVCS_xB=0.244_update.png}\\label{fig:fit-gen-dvcs}}"
+  },
+  {
+   "file": "QDNN.tex",
+   "line": 895,
+   "token": "@id(fig:iter-pseudodata-ReH)",
+   "wrapper": "?",
+   "context": "\\subfloat[$\\Re e\\mathcal{H}$ vs $-t$ with $x_B=0.244$]{\\includegraphics[width=0.375\\textwidth]{iter_pseudodata_ReH_xb_0.244_update.png}\\label{fig:iter-pseudodat"
+  },
+  {
+   "file": "QDNN.tex",
+   "line": 896,
+   "token": "@id(fig:iter-pseudodata-ReE)",
+   "wrapper": "?",
+   "context": "\\subfloat[$\\Re e\\mathcal{E}$ vs $-t$ with $x_B=0.304$]{\\includegraphics[width=0.375\\textwidth]{iter_pseudodata_ReE_xb_0.304_update.png}\\label{fig:iter-pseudodat"
+  },
+  {
+   "file": "QDNN.tex",
+   "line": 897,
+   "token": "@id(fig:iter-pseudodata-ReHt)",
+   "wrapper": "?",
+   "context": "\\subfloat[$\\Re e\\widetilde{\\mathcal{H}}$ vs $-t$ with $x_B=0.399$]{\\includegraphics[width=0.375\\textwidth]{iter_pseudodata_ReHt_xb_0.399_update.png}\\label{fig:i"
+  },
+  {
+   "file": "QDNN.tex",
+   "line": 898,
+   "token": "@id(fig:iter-pseudodata-dvcs)",
+   "wrapper": "?",
+   "context": "\\subfloat[$DVCS$ vs $-t$ with $x_B=0.335$]{\\includegraphics[width=0.375\\textwidth]{iter_pseudodata_dvcs_xb_0.335_update.png}\\label{fig:iter-pseudodata-dvcs}}"
+  },
+  {
+   "file": "QDNN.tex",
+   "line": 908,
+   "token": "@id(fig:3D-ReHt)",
+   "wrapper": "?",
+   "context": "\\subfloat[$\\Re e\\widetilde{\\mathcal{H}}$ vs. $x_B$ and $-t$]{\\includegraphics[width=0.4\\textwidth]{3D-ReHt.png}\\label{fig:3D-ReHt}} \\\\"
+  },
+  {
+   "file": "QDNN.tex",
+   "line": 943,
+   "token": "@id(fig:iter-real-ReH)",
+   "wrapper": "?",
+   "context": "\\subfloat[$\\Re e\\mathcal{H}$ vs $-t$ with $x_B=0.365$]{\\includegraphics[width=0.45\\textwidth]{iter_real_ReH_vs_t_xb_0.365.png}\\label{fig:iter-real-ReH}} \\\\"
+  },
+  {
+   "file": "QDNN.tex",
+   "line": 944,
+   "token": "@id(fig:iter-real-ReE)",
+   "wrapper": "?",
+   "context": "\\subfloat[$\\Re e\\mathcal{E}$ vs $-t$ with $x_B=0.275$]{\\includegraphics[width=0.45\\textwidth]{iter_real_ReE_vs_t_xb_0.275_2.png}\\label{fig:iter-real-ReE}} \\\\"
+  },
+  {
+   "file": "QDNN.tex",
+   "line": 945,
+   "token": "@id(fig:iter-real-ReHt)",
+   "wrapper": "?",
+   "context": "\\subfloat[$\\Re e\\widetilde{\\mathcal{H}}$ vs $-t$ with $x_B=0.305$]{\\includegraphics[width=0.45\\textwidth]{iter_real_ReHt_vs_t_xb_0.305_2.png}\\label{fig:iter-rea"
+  },
+  {
+   "file": "QDNN.tex",
+   "line": 972,
+   "token": "@cite(Moutarde:ANN2019)",
+   "wrapper": "?",
+   "context": "\\subfloat[Global DNN predictions for $\\Re e\\mathcal{H}$ versus $\\xi$ at fixed $Q^2 = 2~\\mathrm{GeV}^2$ and $t = -0.3~\\mathrm{GeV}^2$ in comparison with results "
+  },
+  {
+   "file": "QDNN.tex",
+   "line": 972,
+   "token": "@cite(Diaz:2025)",
+   "wrapper": "?",
+   "context": "\\subfloat[Global DNN predictions for $\\Re e\\mathcal{H}$ versus $\\xi$ at fixed $Q^2 = 2~\\mathrm{GeV}^2$ and $t = -0.3~\\mathrm{GeV}^2$ in comparison with results "
+  },
+  {
+   "file": "QDNN.tex",
+   "line": 972,
+   "token": "@cite(Kumericki2015)",
+   "wrapper": "?",
+   "context": "\\subfloat[Global DNN predictions for $\\Re e\\mathcal{H}$ versus $\\xi$ at fixed $Q^2 = 2~\\mathrm{GeV}^2$ and $t = -0.3~\\mathrm{GeV}^2$ in comparison with results "
+  },
+  {
+   "file": "QDNN.tex",
+   "line": 972,
+   "token": "@id(fig:comparison1)",
+   "wrapper": "?",
+   "context": "\\subfloat[Global DNN predictions for $\\Re e\\mathcal{H}$ versus $\\xi$ at fixed $Q^2 = 2~\\mathrm{GeV}^2$ and $t = -0.3~\\mathrm{GeV}^2$ in comparison with results "
+  },
+  {
+   "file": "QDNN.tex",
+   "line": 973,
+   "token": "@cite(kumericki:2020)",
+   "wrapper": "?",
+   "context": "\\subfloat[Global DNN predictions for $\\Re e\\mathcal{E}$ versus $\\xi$ at fixed $Q^2 = 4~\\mathrm{GeV}^2$ and $t = -0.2~\\mathrm{GeV}^2$ in comparison with results "
+  },
+  {
+   "file": "QDNN.tex",
+   "line": 973,
+   "token": "@cite(Diaz:2025)",
+   "wrapper": "?",
+   "context": "\\subfloat[Global DNN predictions for $\\Re e\\mathcal{E}$ versus $\\xi$ at fixed $Q^2 = 4~\\mathrm{GeV}^2$ and $t = -0.2~\\mathrm{GeV}^2$ in comparison with results "
+  },
+  {
+   "file": "QDNN.tex",
+   "line": 973,
+   "token": "@cite(Kumericki2015)",
+   "wrapper": "?",
+   "context": "\\subfloat[Global DNN predictions for $\\Re e\\mathcal{E}$ versus $\\xi$ at fixed $Q^2 = 4~\\mathrm{GeV}^2$ and $t = -0.2~\\mathrm{GeV}^2$ in comparison with results "
+  },
+  {
+   "file": "QDNN.tex",
+   "line": 973,
+   "token": "@id(fig:comparison2)",
+   "wrapper": "?",
+   "context": "\\subfloat[Global DNN predictions for $\\Re e\\mathcal{E}$ versus $\\xi$ at fixed $Q^2 = 4~\\mathrm{GeV}^2$ and $t = -0.2~\\mathrm{GeV}^2$ in comparison with results "
+  },
+  {
+   "file": "QDNN.tex",
+   "line": 974,
+   "token": "@cite(Moutarde:ANN2019)",
+   "wrapper": "?",
+   "context": "\\subfloat[Global DNN predictions for $\\Re e\\widetilde{\\mathcal{H}}$ versus $\\xi$ at fixed $Q^2 = 2~\\mathrm{GeV}^2$ and $t = -0.3~\\mathrm{GeV}^2$ in comparison w"
+  },
+  {
+   "file": "QDNN.tex",
+   "line": 974,
+   "token": "@cite(Diaz:2025)",
+   "wrapper": "?",
+   "context": "\\subfloat[Global DNN predictions for $\\Re e\\widetilde{\\mathcal{H}}$ versus $\\xi$ at fixed $Q^2 = 2~\\mathrm{GeV}^2$ and $t = -0.3~\\mathrm{GeV}^2$ in comparison w"
+  },
+  {
+   "file": "QDNN.tex",
+   "line": 974,
+   "token": "@cite(Kumericki2015)",
+   "wrapper": "?",
+   "context": "\\subfloat[Global DNN predictions for $\\Re e\\widetilde{\\mathcal{H}}$ versus $\\xi$ at fixed $Q^2 = 2~\\mathrm{GeV}^2$ and $t = -0.3~\\mathrm{GeV}^2$ in comparison w"
+  },
+  {
+   "file": "QDNN.tex",
+   "line": 974,
+   "token": "@id(fig:comparison3)",
+   "wrapper": "?",
+   "context": "\\subfloat[Global DNN predictions for $\\Re e\\widetilde{\\mathcal{H}}$ versus $\\xi$ at fixed $Q^2 = 2~\\mathrm{GeV}^2$ and $t = -0.3~\\mathrm{GeV}^2$ in comparison w"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.02993,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "the document declares no bibliography"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "QDNN.xtex",
+    "offset": 3329,
+    "length": 39,
+    "line": 84,
+    "column": 452
+   },
+   "message": "citation checking unavailable: the document declares no bibliography",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

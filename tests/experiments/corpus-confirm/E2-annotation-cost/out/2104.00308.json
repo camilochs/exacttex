@@ -1,0 +1,240 @@
+{
+ "paper": "2104.00308",
+ "main": "sgg_arxiv.tex",
+ "files": [
+  {
+   "file": "sgg_arxiv.tex",
+   "chars_before": 5141,
+   "chars_after": 5193,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 5
+  },
+  {
+   "file": "sec/intro.tex",
+   "chars_before": 34739,
+   "chars_after": 34736,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sec/related.tex",
+   "chars_before": 20279,
+   "chars_after": 20276,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sec/method.tex",
+   "chars_before": 72307,
+   "chars_after": 72277,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sec/experiment.tex",
+   "chars_before": 36732,
+   "chars_after": 36702,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sec/conclusion.tex",
+   "chars_before": 1372,
+   "chars_after": 1372,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sup_section/rce.tex",
+   "chars_before": 2689,
+   "chars_after": 2686,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sup_section/mod_cmp.tex",
+   "chars_before": 1603,
+   "chars_after": 1603,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sup_section/q_sty.tex",
+   "chars_before": 9283,
+   "chars_after": 9265,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 9,
+ "chars_before": 184145,
+ "chars_after": 184110,
+ "delta_pct": -0.019006760976404465,
+ "unrepaired": {
+  "chars_after": 184110,
+  "chars_before": 184145,
+  "converted_files": 9,
+  "check_exit": 0,
+  "coverage": 0.013999,
+  "bibliography": {
+   "state": "complete",
+   "entries": 74
+  },
+  "errors": 0,
+  "advisories": 16,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.019006760976404465
+ },
+ "stats": {
+  "cite_cmds_live": 91,
+  "cite_keys_live": 191,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 28,
+  "other_cite_cmds": 0,
+  "labels_live": 29,
+  "labels_outside_grammar": 0,
+  "refs_live": 27,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 15,
+  "cite_cmds_annotated": 47,
+  "cite_keys_annotated": 56,
+  "ids_annotated": 29,
+  "refs_annotated": 27,
+  "inputs_root": 8,
+  "inputs_imported": 8,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 16,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "sec/method.tex",
+   "line": 350,
+   "token": "@cite(zellers_neural_2017,tang_learning_2018)",
+   "wrapper": "?",
+   "context": "Motifs\\cite{zellers_neural_2017,tang_learning_2018}& 14.0~/~15.3 & 65.2~/~67.1  &  7.7~/~8.2  & 35.8~/~36.5 & 5.7~/~6.6 & 27.2~/~30.3 \\\\  % VGG16 results"
+  },
+  {
+   "file": "sec/method.tex",
+   "line": 351,
+   "token": "@cite(zellers_neural_2017,tang_learning_2018)",
+   "wrapper": "?",
+   "context": "& FREQ \\cite{zellers_neural_2017,tang_learning_2018} & 13.0~/~16.0 & 60.6~/~62.2 & 7.2~/~8.5 & 32.3~/~32.9 & 6.1~/~ 7.1 & 26.2~/~30.1  \\\\"
+  },
+  {
+   "file": "sec/method.tex",
+   "line": 352,
+   "token": "@cite(yang_graph_2018)",
+   "wrapper": "?",
+   "context": "& G-RCNN \\cite{yang_graph_2018}                      & ~~-~~/~~-~~ & 54.2~/~59.1 &  ~~-~~/~~-~~ & 31.6~/~29.6 & ~~-~~/~~-~~ &  11.4~/~13.7  \\\\"
+  },
+  {
+   "file": "sec/method.tex",
+   "line": 353,
+   "token": "@cite(tang_learning_2018)",
+   "wrapper": "?",
+   "context": "&  VCTree\\cite{tang_learning_2018}                   & 17.9~/~19.4 & 66.4~/~68.1 &  10.1~/~10.8 &  38.1~/~38.8 & 6.9~/~8.0  & 27.9~/~31.3 \\\\"
+  },
+  {
+   "file": "sec/method.tex",
+   "line": 354,
+   "token": "@cite(zhang_graphical_2019)",
+   "wrapper": "?",
+   "context": "& RelDN\\cite{zhang_graphical_2019}                   & ~~-~~/~~-~~ & 68.4~/~68.4 & ~~-~~ /~~-~~ & 36.8~/~36.8 & ~~-~~ /~~-~~ & 28.3~/~32.7  \\\\"
+  },
+  {
+   "file": "sec/method.tex",
+   "line": 355,
+   "token": "@cite(chen_knowledge-embedded_2019)",
+   "wrapper": "?",
+   "context": "& KERN \\cite{chen_knowledge-embedded_2019}           & 17.7~/~19.2 & 67.6~/~65.8 &  ~9.4~/~10.0 & 36.7~/~37.4  & 6.4~/~7.3  &  29.8~/~27.1    \\\\"
+  },
+  {
+   "file": "sec/method.tex",
+   "line": 356,
+   "token": "@cite(lin_gps-net_2020)",
+   "wrapper": "?",
+   "context": "& GPS-Net\\cite{lin_gps-net_2020}                     & ~~-~~ /~22.8& 66.9~/~68.8 & ~~-~~ /~12.6 & 39.2~/~40.1 & ~~-~~ /~ 9.8 & 28.4~/~31.7  \\\\"
+  },
+  {
+   "file": "sec/method.tex",
+   "line": 357,
+   "token": "@cite(yan_pcpl_2020)",
+   "wrapper": "?",
+   "context": "& PCPL\\cite{yan_pcpl_2020}        & ~35.2~ /~37.8& 50.8~/~52.6 & ~18.6~ /~19.6 & 27.6~/~28.4 & ~9.5~ /~ 11.7 & 14.6~/~18.6  \\\\"
+  },
+  {
+   "file": "sec/method.tex",
+   "line": 362,
+   "token": "@cite(tang_unbiased_2020)",
+   "wrapper": "?",
+   "context": "& Motifs\\cite{tang_unbiased_2020}                    & 14.6~/~15.8 & 66.0~/~67.9 & 8.0~/~8.5  & 39.1~/~39.9  & 5.5~/~6.8 &  32.1~/~36.9     \\\\"
+  },
+  {
+   "file": "sec/method.tex",
+   "line": 363,
+   "token": "@cite(tang_unbiased_2020)",
+   "wrapper": "?",
+   "context": "&  Motifs$^{*}$\\cite{tang_unbiased_2020}             & 18.5~/~20.0 & 64.6~/~66.7 & 11.1~/~11.8 & 37.9~/~38.8 & 8.2~/~9.7 & 30.5~/~35.4    \\\\"
+  },
+  {
+   "file": "sec/method.tex",
+   "line": 364,
+   "token": "@cite(tang_unbiased_2020)",
+   "wrapper": "?",
+   "context": "& VCTree\\cite{tang_unbiased_2020}                    & 15.4~/~16.6 & 65.5~/~67.4 & 7.4~/~7.9 & 38.9~/~39.8 & 6.6~/~7.7 &   31.8~/~36.1    \\\\"
+  },
+  {
+   "file": "sec/method.tex",
+   "line": 366,
+   "token": "@cite(li_scene_2017)",
+   "wrapper": "?",
+   "context": "&  MSDN$^\\dagger$ \\cite{li_scene_2017}               & 15.9~/~17.5 & 64.6~/~66.6 & 9.3~/~9.7  & 38.4~/~39.8  & 6.1~/~7.2 &  31.9~/~36.6  \\\\"
+  },
+  {
+   "file": "sec/method.tex",
+   "line": 367,
+   "token": "@cite(tang_unbiased_2020)",
+   "wrapper": "?",
+   "context": "&  Unbiased\\cite{tang_unbiased_2020}                 & 25.4~/~28.7 & 47.2~/~51.6 & 12.2~/~14.0 & 25.4~/~27.9 & 9.3~/~11.1 &  19.4~/~23.2   \\\\"
+  },
+  {
+   "file": "sec/experiment.tex",
+   "line": 157,
+   "token": "@cite(gupta_lvis:_2019)",
+   "wrapper": "?",
+   "context": "RFS\\cite{gupta_lvis:_2019}"
+  },
+  {
+   "file": "sec/experiment.tex",
+   "line": 387,
+   "token": "@cite(lin_gps-net_2020)",
+   "wrapper": "?",
+   "context": "& RelDN\\cite{lin_gps-net_2020}"
+  },
+  {
+   "file": "sec/experiment.tex",
+   "line": 389,
+   "token": "@cite(lin_gps-net_2020)",
+   "wrapper": "?",
+   "context": "& GPS-Net\\cite{lin_gps-net_2020}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.013999,
+ "bibliography": {
+  "state": "complete",
+  "entries": 74
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

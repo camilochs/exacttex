@@ -1,0 +1,132 @@
+{
+ "paper": "2011.07906",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 7227,
+   "chars_after": 7275,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 6
+  },
+  {
+   "file": "01intro.tex",
+   "chars_before": 10181,
+   "chars_after": 10181,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "02meth.tex",
+   "chars_before": 12017,
+   "chars_after": 11993,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "03app.tex",
+   "chars_before": 13133,
+   "chars_after": 13115,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "04emp.tex",
+   "chars_before": 16804,
+   "chars_after": 16798,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "05conclusion.tex",
+   "chars_before": 1685,
+   "chars_after": 1682,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "appendix.tex",
+   "chars_before": 12693,
+   "chars_after": 12666,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 7,
+ "chars_before": 73740,
+ "chars_after": 73710,
+ "delta_pct": -0.04068348250610252,
+ "unrepaired": {
+  "chars_after": 73704,
+  "chars_before": 73740,
+  "converted_files": 7,
+  "check_exit": 1,
+  "coverage": 0.022842,
+  "bibliography": {
+   "state": "complete",
+   "entries": 84
+  },
+  "errors": 1,
+  "advisories": 0,
+  "build_exit": 1,
+  "build_emitted": true,
+  "delta_pct": -0.04882017900732303
+ },
+ "stats": {
+  "cite_cmds_live": 41,
+  "cite_keys_live": 41,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 31,
+  "labels_outside_grammar": 3,
+  "refs_live": 29,
+  "refs_outside_grammar": 2,
+  "other_ref_cmds": 10,
+  "float_envs": 13,
+  "cite_cmds_annotated": 41,
+  "cite_keys_annotated": 41,
+  "ids_annotated": 26,
+  "refs_annotated": 27,
+  "inputs_root": 6,
+  "inputs_imported": 6,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 5,
+  "defects_reverted": 2,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [
+  {
+   "code": "XT1001",
+   "name": "eq:expected_loss",
+   "file": "03app.xtex",
+   "line": 13,
+   "message": "identifier `eq:expected_loss` is already declared",
+   "classification": "real: \\label{eq:expected_loss} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:expected_loss",
+   "file": "03app.xtex",
+   "line": 9,
+   "message": "identifier `eq:expected_loss` is already declared by a `\\label{eq:expected_loss}` in the source",
+   "classification": "real: \\label{eq:expected_loss} appears 2x in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.02239,
+ "bibliography": {
+  "state": "complete",
+  "entries": 84
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

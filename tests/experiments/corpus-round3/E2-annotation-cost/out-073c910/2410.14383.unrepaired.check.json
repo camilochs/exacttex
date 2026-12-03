@@ -1,0 +1,153 @@
+{
+ "coverage": 0.047827,
+ "bibliography": {
+  "state": "complete",
+  "entries": 93
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "fig-symmetrical-env",
+   "span": {
+    "file": "root.xtex",
+    "offset": 14843,
+    "length": 19,
+    "line": 168,
+    "column": 1407
+   },
+   "message": "identifier `fig-symmetrical-env` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2005",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "bettiniHeterogeneousMultiRobotReinforcement2023",
+   "span": {
+    "file": "root.xtex",
+    "offset": 14922,
+    "length": 47,
+    "line": 168,
+    "column": 1486
+   },
+   "message": "citation key `bettiniHeterogeneousMultiRobotReinforcement2023` is defined as `bettiniHeterogeneousMultirobotReinforcement2023`: BibTeX matches the two, and Biber would not",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "root.xtex",
+    "offset": 10567,
+    "length": 25,
+    "line": 150,
+    "column": 91
+   },
+   "message": "`@id(fig-asymmetrical-env)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "root.xtex",
+    "offset": 10699,
+    "length": 17,
+    "line": 151,
+    "column": 91
+   },
+   "message": "`@id(fig-maze-env)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "root.xtex",
+    "offset": 10825,
+    "length": 19,
+    "line": 152,
+    "column": 93
+   },
+   "message": "`@id(fig-single-env)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "root.xtex",
+    "offset": 10950,
+    "length": 24,
+    "line": 153,
+    "column": 90
+   },
+   "message": "`@id(fig-symmetrical-env)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "root.xtex",
+    "offset": 11080,
+    "length": 16,
+    "line": 154,
+    "column": 90
+   },
+   "message": "`@id(fig-two-env)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "root.xtex",
+    "offset": 30198,
+    "length": 17,
+    "line": 248,
+    "column": 34
+   },
+   "message": "`@id(fig-real-env)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "root.xtex",
+    "offset": 30295,
+    "length": 18,
+    "line": 249,
+    "column": 65
+   },
+   "message": "`@id(fig-turtlebot)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

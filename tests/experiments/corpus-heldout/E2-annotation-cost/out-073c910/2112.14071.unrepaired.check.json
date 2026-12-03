@@ -1,0 +1,250 @@
+{
+ "coverage": 0.003552,
+ "bibliography": {
+  "state": "complete",
+  "entries": 46
+ },
+ "diagnostics": [
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "equation",
+   "name": "key",
+   "span": {
+    "file": "numerics.xtex",
+    "offset": 2364,
+    "length": 8,
+    "line": 36,
+    "column": 17
+   },
+   "message": "identifier `key` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "numerics.xtex",
+      "offset": 1615,
+      "length": 8,
+      "line": 27,
+      "column": 17
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "equation",
+   "name": "key",
+   "span": {
+    "file": "numerics.xtex",
+    "offset": 3412,
+    "length": 8,
+    "line": 49,
+    "column": 17
+   },
+   "message": "identifier `key` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "numerics.xtex",
+      "offset": 1615,
+      "length": 8,
+      "line": 27,
+      "column": 17
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "equation",
+   "name": "key",
+   "span": {
+    "file": "numerics.xtex",
+    "offset": 8669,
+    "length": 8,
+    "line": 139,
+    "column": 17
+   },
+   "message": "identifier `key` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "numerics.xtex",
+      "offset": 1615,
+      "length": 8,
+      "line": 27,
+      "column": 17
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "inverse.xtex",
+    "offset": 2233,
+    "length": 25,
+    "line": 34,
+    "column": 90
+   },
+   "message": "`@ref(Pro:state:exis_uni1)` is inside an argument of `\\corrBK`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "inverse.xtex",
+    "offset": 2260,
+    "length": 25,
+    "line": 34,
+    "column": 117
+   },
+   "message": "`@ref(Pro:state:exis_uni2)` is inside an argument of `\\corrBK`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "inverse.xtex",
+    "offset": 2630,
+    "length": 9,
+    "line": 35,
+    "column": 17
+   },
+   "message": "`@id(Jeta)` is inside an argument of `\\corrBK`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "inverse.xtex",
+    "offset": 8468,
+    "length": 14,
+    "line": 125,
+    "column": 17
+   },
+   "message": "`@id(isotropic)` is inside an argument of `\\corrBK`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "modelling.xtex",
+    "offset": 1459,
+    "length": 16,
+    "line": 24,
+    "column": 20
+   },
+   "message": "`@ref(rem:models)` is inside an argument of `\\corrBK`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "modelling.xtex",
+    "offset": 3872,
+    "length": 12,
+    "line": 63,
+    "column": 17
+   },
+   "message": "`@id(ass:rho)` is inside an argument of `\\corrBK`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "modelling.xtex",
+    "offset": 4066,
+    "length": 11,
+    "line": 67,
+    "column": 17
+   },
+   "message": "`@id(ass:CA)` is inside an argument of `\\corrBK`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "modelling.xtex",
+    "offset": 4712,
+    "length": 8,
+    "line": 83,
+    "column": 17
+   },
+   "message": "`@id(Sym)` is inside an argument of `\\corrBK`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "modelling.xtex",
+    "offset": 5801,
+    "length": 21,
+    "line": 96,
+    "column": 20
+   },
+   "message": "`@ref(lem:coercivityI)` is inside an argument of `\\corrBK`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "modelling.xtex",
+    "offset": 7698,
+    "length": 10,
+    "line": 130,
+    "column": 17
+   },
+   "message": "`@id(CArem)` is inside an argument of `\\corrBK`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

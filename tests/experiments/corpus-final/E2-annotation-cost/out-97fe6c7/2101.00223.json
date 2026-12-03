@@ -1,0 +1,87 @@
+{
+ "paper": "2101.00223",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 69052,
+   "chars_after": 68902,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 69052,
+ "chars_after": 68902,
+ "delta_pct": -0.21722759659387128,
+ "unrepaired": {
+  "chars_after": 68902,
+  "chars_before": 69052,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.02621,
+  "bibliography": {
+   "state": "complete",
+   "entries": 47
+  },
+  "errors": 0,
+  "advisories": 1,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.21722759659387128
+ },
+ "stats": {
+  "cite_cmds_live": 30,
+  "cite_keys_live": 33,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 50,
+  "labels_outside_grammar": 0,
+  "refs_live": 32,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 51,
+  "float_envs": 26,
+  "cite_cmds_annotated": 30,
+  "cite_keys_annotated": 33,
+  "ids_annotated": 50,
+  "refs_annotated": 32,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.02621,
+ "bibliography": {
+  "state": "complete",
+  "entries": 47
+ },
+ "diagnostics": [
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "chen",
+   "span": {
+    "file": "main.xtex",
+    "offset": 26457,
+    "length": 4,
+    "line": 352,
+    "column": 307
+   },
+   "message": "citation key `chen` is in no `.bib` this document declares, and `main.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

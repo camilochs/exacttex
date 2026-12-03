@@ -1,0 +1,534 @@
+{
+ "paper": "2104.04696",
+ "main": "paper.tex",
+ "files": [
+  {
+   "file": "paper.tex",
+   "chars_before": 4663,
+   "chars_after": 4723,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 9
+  },
+  {
+   "file": "packages.tex",
+   "chars_before": 2661,
+   "chars_after": 2661,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "commands.tex",
+   "chars_before": 913,
+   "chars_after": 913,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "intro.tex",
+   "chars_before": 10521,
+   "chars_after": 10518,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "related_work.tex",
+   "chars_before": 11148,
+   "chars_after": 11148,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "preliminaries.tex",
+   "chars_before": 12111,
+   "chars_after": 12108,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "methodology.tex",
+   "chars_before": 34357,
+   "chars_after": 34330,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "results.tex",
+   "chars_before": 34973,
+   "chars_after": 34931,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "discussion.tex",
+   "chars_before": 3457,
+   "chars_after": 3457,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "conclusion.tex",
+   "chars_before": 1282,
+   "chars_after": 1282,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 10,
+ "chars_before": 116086,
+ "chars_after": 116071,
+ "delta_pct": -0.012921454783522562,
+ "unrepaired": {
+  "chars_after": 116050,
+  "chars_before": 116086,
+  "converted_files": 10,
+  "check_exit": 0,
+  "coverage": 0.02299,
+  "bibliography": {
+   "state": "complete",
+   "entries": 61
+  },
+  "errors": 0,
+  "advisories": 54,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.031011491480454147
+ },
+ "stats": {
+  "cite_cmds_live": 84,
+  "cite_keys_live": 94,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 1,
+  "other_cite_cmds": 0,
+  "labels_live": 36,
+  "labels_outside_grammar": 0,
+  "refs_live": 62,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 17,
+  "cite_cmds_annotated": 53,
+  "cite_keys_annotated": 53,
+  "ids_annotated": 29,
+  "refs_annotated": 42,
+  "inputs_root": 9,
+  "inputs_imported": 9,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 57,
+  "revert_rounds": 2,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "related_work.tex",
+   "line": 5,
+   "token": "@cite(erdem2011ICRA)",
+   "wrapper": "?",
+   "context": "The genesis of TMP can be credited to Fikes and Nilsson for their work on STRIPS~\\cite{fikes1971strips} which further led to the Shakey project~\\cite{nilsson198"
+  },
+  {
+   "file": "related_work.tex",
+   "line": 8,
+   "token": "@cite(pandey2012BIOROB,de2013RSSws)",
+   "wrapper": "revtext",
+   "context": "Kaelbling and Lozano-P\\'{e}res~\\cite{kaelbling2012aTR} propose a hierarchical approach that tightly integrates logical and geometric planning. The complexities "
+  },
+  {
+   "file": "related_work.tex",
+   "line": 8,
+   "token": "@cite(lagriffoul2014IJRR)",
+   "wrapper": "?",
+   "context": "Kaelbling and Lozano-P\\'{e}res~\\cite{kaelbling2012aTR} propose a hierarchical approach that tightly integrates logical and geometric planning. The complexities "
+  },
+  {
+   "file": "related_work.tex",
+   "line": 14,
+   "token": "@cite(toussaint2017ICRA)",
+   "wrapper": "?",
+   "context": "Toussaint~\\cite{toussaint2015IJCAI} performs optimization over an objective function based on the final geometric configuration (and the cost thereby), finding "
+  },
+  {
+   "file": "related_work.tex",
+   "line": 18,
+   "token": "@cite(stilman2008IJRR)",
+   "wrapper": "revtext",
+   "context": "\\revtext{Task planning for robot Navigation Among Movable Obstacles (NAMO) is introduced in~\\cite{stilman2008IJRR}, where each object is displace at most once t"
+  },
+  {
+   "file": "related_work.tex",
+   "line": 18,
+   "token": "@cite(van2009WAFR)",
+   "wrapper": "?",
+   "context": "\\revtext{Task planning for robot Navigation Among Movable Obstacles (NAMO) is introduced in~\\cite{stilman2008IJRR}, where each object is displace at most once t"
+  },
+  {
+   "file": "related_work.tex",
+   "line": 18,
+   "token": "@cite(hauser2009ICAPSws,hauser2010IJRR)",
+   "wrapper": "?",
+   "context": "\\revtext{Task planning for robot Navigation Among Movable Obstacles (NAMO) is introduced in~\\cite{stilman2008IJRR}, where each object is displace at most once t"
+  },
+  {
+   "file": "related_work.tex",
+   "line": 18,
+   "token": "@cite(khandelwal2017IJRR)",
+   "wrapper": "?",
+   "context": "\\revtext{Task planning for robot Navigation Among Movable Obstacles (NAMO) is introduced in~\\cite{stilman2008IJRR}, where each object is displace at most once t"
+  },
+  {
+   "file": "related_work.tex",
+   "line": 18,
+   "token": "@cite(lifschitz2002AI)",
+   "wrapper": "?",
+   "context": "\\revtext{Task planning for robot Navigation Among Movable Obstacles (NAMO) is introduced in~\\cite{stilman2008IJRR}, where each object is displace at most once t"
+  },
+  {
+   "file": "related_work.tex",
+   "line": 18,
+   "token": "@cite(jiang2019FITEE)",
+   "wrapper": "?",
+   "context": "\\revtext{Task planning for robot Navigation Among Movable Obstacles (NAMO) is introduced in~\\cite{stilman2008IJRR}, where each object is displace at most once t"
+  },
+  {
+   "file": "related_work.tex",
+   "line": 21,
+   "token": "@cite(jiang2019IROS)",
+   "wrapper": "?",
+   "context": "\\revtext{Jiang \\textit{et al.}~\\cite{jiang2019IROS} introduced a framework that integrates TMP with reinforcement learning that is robust to changes in the envi"
+  },
+  {
+   "file": "related_work.tex",
+   "line": 21,
+   "token": "@cite(lo2018AAMAS)",
+   "wrapper": "?",
+   "context": "\\revtext{Jiang \\textit{et al.}~\\cite{jiang2019IROS} introduced a framework that integrates TMP with reinforcement learning that is robust to changes in the envi"
+  },
+  {
+   "file": "related_work.tex",
+   "line": 21,
+   "token": "@cite(jiang2019IROS)",
+   "wrapper": "?",
+   "context": "\\revtext{Jiang \\textit{et al.}~\\cite{jiang2019IROS} introduced a framework that integrates TMP with reinforcement learning that is robust to changes in the envi"
+  },
+  {
+   "file": "preliminaries.tex",
+   "line": 151,
+   "token": "@cite(kalman1960ASME)",
+   "wrapper": "revtext",
+   "context": "Given the current belief $b[X_k]$ and the control $u_k$, the propagated belief parameters can be computed using the standard Extended Kalman Filter (EKF)\\revtex"
+  },
+  {
+   "file": "methodology.tex",
+   "line": 74,
+   "token": "@ref(fig:office)",
+   "wrapper": "revtext",
+   "context": "We consider a robot navigating in an office environment \\revtext{to collect and deliver documents. The map of the environment following a SLAM session is shown "
+  },
+  {
+   "file": "methodology.tex",
+   "line": 74,
+   "token": "@ref(fig:gazebo)",
+   "wrapper": "?",
+   "context": "We consider a robot navigating in an office environment \\revtext{to collect and deliver documents. The map of the environment following a SLAM session is shown "
+  },
+  {
+   "file": "methodology.tex",
+   "line": 77,
+   "token": "@ref(sec:preliminaries)",
+   "wrapper": "?",
+   "context": "A fragment of the PDDL domain is shown in Fig.~\\ref{fig:domain}. \\revtext{The PDDL domain dynamics is specified through a set of durative actions (\\texttt{:dura"
+  },
+  {
+   "file": "methodology.tex",
+   "line": 144,
+   "token": "@cite(prentice2009IJRR)",
+   "wrapper": "revtext",
+   "context": "Independently of the domain, we use a sampling based PRM to instantiate robot poses for the task actions. To begin with, the initial mean and covariance of the "
+  },
+  {
+   "file": "methodology.tex",
+   "line": 146,
+   "token": "@cite(olson2011ICRA)",
+   "wrapper": "revtext",
+   "context": "Since we plan in the belief space of the robot state, given the mean and covariance of the starting node we propagate the belief along the edges of the PRM as t"
+  },
+  {
+   "file": "methodology.tex",
+   "line": 220,
+   "token": "@ref(eq:predict)",
+   "wrapper": "State",
+   "context": "\\State{Propagate the belief (\\ref{eq:predict})}"
+  },
+  {
+   "file": "methodology.tex",
+   "line": 222,
+   "token": "@ref(eq:update)",
+   "wrapper": "State",
+   "context": "\\State{Compute posterior belief (\\ref{eq:update}).}"
+  },
+  {
+   "file": "methodology.tex",
+   "line": 240,
+   "token": "@ref(algo:bsp)",
+   "wrapper": "revtext",
+   "context": "An overview of our TMP approach is presented in Algorithm~\\ref{algo:TMP}. The external module computes the $V^{ind}$ values and is invoked only when a change oc"
+  },
+  {
+   "file": "results.tex",
+   "line": 100,
+   "token": "@cite(lo2018AAMAS)",
+   "wrapper": "revtext",
+   "context": "\\item \\textit{\\revtext{PETLON cost}}: In this configuration, the motion planner returns the trajectory length or the geometric-level cost of traversing from $s_"
+  },
+  {
+   "file": "results.tex",
+   "line": 110,
+   "token": "@ref(fig:gazebo)",
+   "wrapper": "revtext",
+   "context": "This domain is simulated in Gazebo~\\cite{koenig2004IROS} by constructing an office environment of $36m \\times 25m$; top view of the simulated environment is sho"
+  },
+  {
+   "file": "results.tex",
+   "line": 115,
+   "token": "@ref(sec:approach)",
+   "wrapper": "?",
+   "context": "\\caption{\\revtext{Top view of the simulated environment in Gazebo. See \\textit{office domain} in Section~\\ref{sec:approach} for a detailed description.}}"
+  },
+  {
+   "file": "results.tex",
+   "line": 125,
+   "token": "@cite(wong2018optimal)",
+   "wrapper": "?",
+   "context": "This plan is then given to the motion planner, to compute the corresponding cost due to uncertainty \\revtext{$c_{\\Sigma}$ which is the trace of the robot state "
+  },
+  {
+   "file": "results.tex",
+   "line": 180,
+   "token": "@id(fig:1)",
+   "wrapper": "?",
+   "context": "\\subfloat{\\includegraphics[scale=0.146]{figures/normal}\\label{fig:1}}"
+  },
+  {
+   "file": "results.tex",
+   "line": 182,
+   "token": "@id(fig:2)",
+   "wrapper": "?",
+   "context": "\\subfloat{\\includegraphics[scale=0.147]{figures/bsp}\\label{fig:2}}"
+  },
+  {
+   "file": "results.tex",
+   "line": 184,
+   "token": "@id(fig:3)",
+   "wrapper": "?",
+   "context": "\\subfloat{\\includegraphics[scale=0.16]{figures/simulation}\\label{fig:3}}"
+  },
+  {
+   "file": "results.tex",
+   "line": 252,
+   "token": "@cite(lo2018AAMAS)",
+   "wrapper": "?",
+   "context": "In ~\\cite{lo2018AAMAS}, TMP for navigation is performed by evaluating the geometric cost of traversing. \\revtext{They} consider a scenario in which \\revtext{nin"
+  },
+  {
+   "file": "results.tex",
+   "line": 252,
+   "token": "@ref(table:result1)",
+   "wrapper": "revtext",
+   "context": "In ~\\cite{lo2018AAMAS}, TMP for navigation is performed by evaluating the geometric cost of traversing. \\revtext{They} consider a scenario in which \\revtext{nin"
+  },
+  {
+   "file": "results.tex",
+   "line": 252,
+   "token": "@ref(fig:scale)",
+   "wrapper": "?",
+   "context": "In ~\\cite{lo2018AAMAS}, TMP for navigation is performed by evaluating the geometric cost of traversing. \\revtext{They} consider a scenario in which \\revtext{nin"
+  },
+  {
+   "file": "results.tex",
+   "line": 252,
+   "token": "@cite(lo2018AAMAS)",
+   "wrapper": "?",
+   "context": "In ~\\cite{lo2018AAMAS}, TMP for navigation is performed by evaluating the geometric cost of traversing. \\revtext{They} consider a scenario in which \\revtext{nin"
+  },
+  {
+   "file": "results.tex",
+   "line": 254,
+   "token": "@ref(fig:anytime)",
+   "wrapper": "?",
+   "context": "\\revtext{POPF-TIF supports \\textit{anytime} planning which means that the planner searches for improved solutions until it has exhausted the search space or is "
+  },
+  {
+   "file": "results.tex",
+   "line": 265,
+   "token": "@ref(fig:april)",
+   "wrapper": "revtext",
+   "context": "\\revtext{We stress here the fact that in this paper we are mainly concerned with planning and the synthesized plans are given to the robot for execution. Thus, "
+  },
+  {
+   "file": "results.tex",
+   "line": 265,
+   "token": "@cite(park2018IEEE,zhu2019RAL)",
+   "wrapper": "revtext",
+   "context": "\\revtext{We stress here the fact that in this paper we are mainly concerned with planning and the synthesized plans are given to the robot for execution. Thus, "
+  },
+  {
+   "file": "results.tex",
+   "line": 265,
+   "token": "@ref(fig:execution)",
+   "wrapper": "?",
+   "context": "\\revtext{We stress here the fact that in this paper we are mainly concerned with planning and the synthesized plans are given to the robot for execution. Thus, "
+  },
+  {
+   "file": "results.tex",
+   "line": 265,
+   "token": "@ref(subsec:scalability)",
+   "wrapper": "?",
+   "context": "\\revtext{We stress here the fact that in this paper we are mainly concerned with planning and the synthesized plans are given to the robot for execution. Thus, "
+  },
+  {
+   "file": "results.tex",
+   "line": 289,
+   "token": "@ref(sec:nav_domain2)",
+   "wrapper": "?",
+   "context": "\\revtext{Our \\textit{corridor domain} (see Section~\\ref{sec:nav_domain2} for a detailed description) is a variant of the robot navigation domain in~\\cite{jiang2"
+  },
+  {
+   "file": "results.tex",
+   "line": 289,
+   "token": "@cite(jiang2019FITEE)",
+   "wrapper": "?",
+   "context": "\\revtext{Our \\textit{corridor domain} (see Section~\\ref{sec:nav_domain2} for a detailed description) is a variant of the robot navigation domain in~\\cite{jiang2"
+  },
+  {
+   "file": "results.tex",
+   "line": 289,
+   "token": "@ref(sec:nav_domain2)",
+   "wrapper": "?",
+   "context": "\\revtext{Our \\textit{corridor domain} (see Section~\\ref{sec:nav_domain2} for a detailed description) is a variant of the robot navigation domain in~\\cite{jiang2"
+  },
+  {
+   "file": "results.tex",
+   "line": 313,
+   "token": "@id(fig:1)",
+   "wrapper": "?",
+   "context": "\\subfloat{\\includegraphics[scale=0.33]{figures/normal2}\\label{fig:1}}"
+  },
+  {
+   "file": "results.tex",
+   "line": 315,
+   "token": "@id(fig:2)",
+   "wrapper": "?",
+   "context": "\\subfloat{\\includegraphics[scale=0.33]{figures/bsp2}\\label{fig:2}}"
+  },
+  {
+   "file": "results.tex",
+   "line": 317,
+   "token": "@id(fig:3)",
+   "wrapper": "?",
+   "context": "\\subfloat{\\includegraphics[scale=0.348]{figures/simulation2}\\label{fig:3}}"
+  },
+  {
+   "file": "results.tex",
+   "line": 319,
+   "token": "@id(fig:3)",
+   "wrapper": "?",
+   "context": "\\subfloat{\\includegraphics[scale=0.35]{figures/simulation3}\\label{fig:3}}"
+  },
+  {
+   "file": "results.tex",
+   "line": 325,
+   "token": "@cite(jiang2019FITEE)",
+   "wrapper": "?",
+   "context": "First, we run the planner with \\revtext{\\textit{MPTP cost}}. For a fixed set cardinality $\\vert R \\vert$ (set elements are the rooms to be visited), 25 trials a"
+  },
+  {
+   "file": "results.tex",
+   "line": 325,
+   "token": "@ref(fig:planning_time)",
+   "wrapper": "?",
+   "context": "First, we run the planner with \\revtext{\\textit{MPTP cost}}. For a fixed set cardinality $\\vert R \\vert$ (set elements are the rooms to be visited), 25 trials a"
+  },
+  {
+   "file": "results.tex",
+   "line": 325,
+   "token": "@cite(jiang2019FITEE)",
+   "wrapper": "?",
+   "context": "First, we run the planner with \\revtext{\\textit{MPTP cost}}. For a fixed set cardinality $\\vert R \\vert$ (set elements are the rooms to be visited), 25 trials a"
+  },
+  {
+   "file": "results.tex",
+   "line": 325,
+   "token": "@cite(jiang2019FITEE)",
+   "wrapper": "?",
+   "context": "First, we run the planner with \\revtext{\\textit{MPTP cost}}. For a fixed set cardinality $\\vert R \\vert$ (set elements are the rooms to be visited), 25 trials a"
+  },
+  {
+   "file": "discussion.tex",
+   "line": 6,
+   "token": "@cite(saha2003ICRA)",
+   "wrapper": "?",
+   "context": "Multi-Goal Planning (MGP)~\\cite{saha2003ICRA}, where a robot visits a sequence of goal configurations is a subset of the general class of TMP problems. Most exi"
+  },
+  {
+   "file": "discussion.tex",
+   "line": 6,
+   "token": "@cite(saha2003ICRA,imeson2014ICRA,alatartsev2015JIRS,imeson2019TRO)",
+   "wrapper": "?",
+   "context": "Multi-Goal Planning (MGP)~\\cite{saha2003ICRA}, where a robot visits a sequence of goal configurations is a subset of the general class of TMP problems. Most exi"
+  },
+  {
+   "file": "discussion.tex",
+   "line": 6,
+   "token": "@cite(applegate2006book)",
+   "wrapper": "?",
+   "context": "Multi-Goal Planning (MGP)~\\cite{saha2003ICRA}, where a robot visits a sequence of goal configurations is a subset of the general class of TMP problems. Most exi"
+  },
+  {
+   "file": "discussion.tex",
+   "line": 6,
+   "token": "@ref(sec:nav_domain1)",
+   "wrapper": "?",
+   "context": "Multi-Goal Planning (MGP)~\\cite{saha2003ICRA}, where a robot visits a sequence of goal configurations is a subset of the general class of TMP problems. Most exi"
+  },
+  {
+   "file": "discussion.tex",
+   "line": 6,
+   "token": "@ref(sec:nav_domain2)",
+   "wrapper": "?",
+   "context": "Multi-Goal Planning (MGP)~\\cite{saha2003ICRA}, where a robot visits a sequence of goal configurations is a subset of the general class of TMP problems. Most exi"
+  },
+  {
+   "file": "results.tex",
+   "line": 252,
+   "token": "@cite(lo2018AAMAS)",
+   "wrapper": "?",
+   "context": "In ~\\cite{lo2018AAMAS}, TMP for navigation is performed by evaluating the geometric cost of traversing. \\revtext{They} consider a scenario in which \\revtext{nin"
+  },
+  {
+   "file": "results.tex",
+   "line": 325,
+   "token": "@ref(fig:planning_time)",
+   "wrapper": "?",
+   "context": "First, we run the planner with \\revtext{\\textit{MPTP cost}}. For a fixed set cardinality $\\vert R \\vert$ (set elements are the rooms to be visited), 25 trials a"
+  },
+  {
+   "file": "results.tex",
+   "line": 325,
+   "token": "@cite(jiang2019FITEE)",
+   "wrapper": "?",
+   "context": "First, we run the planner with \\revtext{\\textit{MPTP cost}}. For a fixed set cardinality $\\vert R \\vert$ (set elements are the rooms to be visited), 25 trials a"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.022452,
+ "bibliography": {
+  "state": "complete",
+  "entries": 61
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

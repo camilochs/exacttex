@@ -1,0 +1,177 @@
+{
+ "paper": "2203.12719",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 3869,
+   "chars_after": 3973,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 13
+  },
+  {
+   "file": "tex/plots.tex",
+   "chars_before": 5398,
+   "chars_after": 5398,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "tex/abbrev.tex",
+   "chars_before": 7164,
+   "chars_after": 7164,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "tex/macro.tex",
+   "chars_before": 1519,
+   "chars_after": 1519,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "tex/intro.tex",
+   "chars_before": 4844,
+   "chars_after": 4838,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "tex/related.tex",
+   "chars_before": 4805,
+   "chars_after": 4802,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "tex/method.tex",
+   "chars_before": 13910,
+   "chars_after": 13889,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "tex/exp-setup.tex",
+   "chars_before": 3377,
+   "chars_after": 3371,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "tex/exp-analysis.tex",
+   "chars_before": 10711,
+   "chars_after": 10696,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "tex/exp-bench.tex",
+   "chars_before": 7791,
+   "chars_after": 7776,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "tex/exp-ablation.tex",
+   "chars_before": 2782,
+   "chars_after": 2776,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "tex/conclusion.tex",
+   "chars_before": 884,
+   "chars_after": 881,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "tex/acknowledgments.tex",
+   "chars_before": 645,
+   "chars_after": 645,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "tex/supp.tex",
+   "chars_before": 19440,
+   "chars_after": 19401,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 14,
+ "chars_before": 87139,
+ "chars_after": 87129,
+ "delta_pct": -0.011475917786524978,
+ "unrepaired": {
+  "chars_after": 87126,
+  "chars_before": 87139,
+  "converted_files": 14,
+  "check_exit": 0,
+  "coverage": 0.037233,
+  "bibliography": {
+   "state": "complete",
+   "entries": 93
+  },
+  "errors": 0,
+  "advisories": 2,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.01491869312248247
+ },
+ "stats": {
+  "cite_cmds_live": 160,
+  "cite_keys_live": 201,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 11,
+  "other_cite_cmds": 0,
+  "labels_live": 39,
+  "labels_outside_grammar": 0,
+  "refs_live": 3,
+  "refs_outside_grammar": 1,
+  "other_ref_cmds": 62,
+  "float_envs": 20,
+  "cite_cmds_annotated": 148,
+  "cite_keys_annotated": 151,
+  "ids_annotated": 38,
+  "refs_annotated": 2,
+  "inputs_root": 13,
+  "inputs_imported": 13,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 5,
+  "defects_reverted": 0,
+  "leaks_reverted": 2,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "tex/exp-analysis.tex",
+   "line": 49,
+   "token": "@cite(beit)",
+   "wrapper": "caption",
+   "context": "\\caption{Top-1 $k$-NN accuracy on ImageNet-1k validation for iBOT pre-training on different percentage (\\%) of ImageNet-1k. $\\dagger$: default iBOT masking stra"
+  },
+  {
+   "file": "tex/exp-analysis.tex",
+   "line": 50,
+   "token": "@id(tab:INPercAttMask)",
+   "wrapper": "?",
+   "context": "\\label{tab:INPercAttMask}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.037232,
+ "bibliography": {
+  "state": "complete",
+  "entries": 93
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

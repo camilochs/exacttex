@@ -1,0 +1,78 @@
+{
+ "paper": "1804.10381",
+ "main": "Development_of_Rehabilitation_System.tex",
+ "files": [
+  {
+   "file": "Development_of_Rehabilitation_System.tex",
+   "chars_before": 33218,
+   "chars_after": 33218,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 33218,
+ "chars_after": 33218,
+ "delta_pct": 0.0,
+ "unrepaired": {
+  "chars_after": 33215,
+  "chars_before": 33218,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.046824,
+  "bibliography": {
+   "state": "complete",
+   "entries": 41
+  },
+  "errors": 0,
+  "advisories": 1,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.009031248118489975
+ },
+ "stats": {
+  "cite_cmds_live": 65,
+  "cite_keys_live": 65,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 8,
+  "labels_outside_grammar": 7,
+  "refs_live": 10,
+  "refs_outside_grammar": 10,
+  "other_ref_cmds": 0,
+  "float_envs": 7,
+  "cite_cmds_annotated": 65,
+  "cite_keys_annotated": 65,
+  "ids_annotated": 0,
+  "refs_annotated": 0,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 1,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "Development_of_Rehabilitation_System.tex",
+   "line": 45,
+   "token": "@id(sec:introduction)",
+   "wrapper": "?",
+   "context": "\\IEEEraisesectionheading{\\section{Introduction}\\label{sec:introduction}}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.04682,
+ "bibliography": {
+  "state": "complete",
+  "entries": 41
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

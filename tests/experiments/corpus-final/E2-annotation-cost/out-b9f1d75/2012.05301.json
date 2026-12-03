@@ -1,0 +1,190 @@
+{
+ "paper": "2012.05301",
+ "main": "WWTT.tex",
+ "files": [
+  {
+   "file": "WWTT.tex",
+   "chars_before": 31532,
+   "chars_after": 31517,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 31532,
+ "chars_after": 31517,
+ "delta_pct": -0.04757072180641888,
+ "unrepaired": {
+  "chars_after": 31466,
+  "chars_before": 31532,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.019958,
+  "bibliography": {
+   "state": "complete",
+   "entries": 13
+  },
+  "errors": 0,
+  "advisories": 17,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.20931117594824306
+ },
+ "stats": {
+  "cite_cmds_live": 11,
+  "cite_keys_live": 14,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 3,
+  "other_cite_cmds": 0,
+  "labels_live": 22,
+  "labels_outside_grammar": 0,
+  "refs_live": 17,
+  "refs_outside_grammar": 4,
+  "other_ref_cmds": 14,
+  "float_envs": 4,
+  "cite_cmds_annotated": 8,
+  "cite_keys_annotated": 8,
+  "ids_annotated": 5,
+  "refs_annotated": 13,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 17,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "WWTT.tex",
+   "line": 95,
+   "token": "@id(background)",
+   "wrapper": "?",
+   "context": "\\section{Background}\\label{background}}"
+  },
+  {
+   "file": "WWTT.tex",
+   "line": 133,
+   "token": "@id(sources-of-community-standards)",
+   "wrapper": "?",
+   "context": "standards}\\label{sources-of-community-standards}}"
+  },
+  {
+   "file": "WWTT.tex",
+   "line": 182,
+   "token": "@id(seeking-efficiencies)",
+   "wrapper": "?",
+   "context": "\\section{Seeking efficiencies}\\label{seeking-efficiencies}}"
+  },
+  {
+   "file": "WWTT.tex",
+   "line": 238,
+   "token": "@id(efficient-simulation-of-33)",
+   "wrapper": "?",
+   "context": "3+3}\\label{efficient-simulation-of-33}}"
+  },
+  {
+   "file": "WWTT.tex",
+   "line": 323,
+   "token": "@id(ordinalization-of-toxicity)",
+   "wrapper": "?",
+   "context": "toxicity}\\label{ordinalization-of-toxicity}}"
+  },
+  {
+   "file": "WWTT.tex",
+   "line": 367,
+   "token": "@id(solving-the-inverse-problem)",
+   "wrapper": "?",
+   "context": "problem}\\label{solving-the-inverse-problem}}"
+  },
+  {
+   "file": "WWTT.tex",
+   "line": 375,
+   "token": "@id(treating-the-dose-domain-logarithmically)",
+   "wrapper": "?",
+   "context": "logarithmically}\\label{treating-the-dose-domain-logarithmically}}"
+  },
+  {
+   "file": "WWTT.tex",
+   "line": 392,
+   "token": "@id(natural-scales-for-mathbfmu-mathbfsigma-and-mathbfkappa)",
+   "wrapper": "?",
+   "context": "\\(\\mathbf{\\kappa}\\)}{Natural scales for \\textbackslash mathbf\\{\\textbackslash mu\\}, \\textbackslash mathbf\\{\\textbackslash sigma\\} and \\textbackslash mathbf\\{\\te"
+  },
+  {
+   "file": "WWTT.tex",
+   "line": 420,
+   "token": "@id(further-dimension-reduction-via-minimax)",
+   "wrapper": "?",
+   "context": "minimax}\\label{further-dimension-reduction-via-minimax}}"
+  },
+  {
+   "file": "WWTT.tex",
+   "line": 464,
+   "token": "@id(interpreting-the-generic-safety-schematic)",
+   "wrapper": "?",
+   "context": "schematic}\\label{interpreting-the-generic-safety-schematic}}"
+  },
+  {
+   "file": "WWTT.tex",
+   "line": 479,
+   "token": "@id(mathbfkappasigma-as-suitability-for-1-size-fits-all-dosing)",
+   "wrapper": "?",
+   "context": "dosing}{\\textbackslash mathbf\\{\\textbackslash kappa/\\textbackslash sigma\\} as suitability for 1-size-fits-all dosing}}\\label{mathbfkappasigma-as-suitability-for"
+  },
+  {
+   "file": "WWTT.tex",
+   "line": 500,
+   "token": "@id(mathbfdeltasigma-measures-a-signal-to-noise-balance-in-dose-escalation)",
+   "wrapper": "?",
+   "context": "escalation}{\\textbackslash mathbf\\{\\textbackslash delta/\\textbackslash sigma\\} measures a signal-to-noise balance in dose escalation}}\\label{mathbfdeltasigma-me"
+  },
+  {
+   "file": "WWTT.tex",
+   "line": 514,
+   "token": "@id(critical-application-of-the-safety-schematic)",
+   "wrapper": "?",
+   "context": "schematic}\\label{critical-application-of-the-safety-schematic}}"
+  },
+  {
+   "file": "WWTT.tex",
+   "line": 531,
+   "token": "@id(extensions-of-the-approach)",
+   "wrapper": "?",
+   "context": "\\section{Extensions of the approach}\\label{extensions-of-the-approach}}"
+  },
+  {
+   "file": "WWTT.tex",
+   "line": 551,
+   "token": "@id(data-availability)",
+   "wrapper": "?",
+   "context": "\\subsection{Data availability}\\label{data-availability}}"
+  },
+  {
+   "file": "WWTT.tex",
+   "line": 557,
+   "token": "@id(competing-interests)",
+   "wrapper": "?",
+   "context": "\\subsection{Competing interests}\\label{competing-interests}}"
+  },
+  {
+   "file": "WWTT.tex",
+   "line": 564,
+   "token": "@id(grant-information)",
+   "wrapper": "?",
+   "context": "\\subsection{Grant information}\\label{grant-information}}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.019926,
+ "bibliography": {
+  "state": "complete",
+  "entries": 13
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,52 @@
+{
+ "coverage": 0.035189,
+ "bibliography": {
+  "state": "complete",
+  "entries": 17
+ },
+ "diagnostics": [
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "thm:patterns",
+   "span": {
+    "file": "main.xtex",
+    "offset": 81654,
+    "length": 17,
+    "line": 966,
+    "column": 3
+   },
+   "message": "identifier `thm:patterns` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "main.xtex",
+      "offset": 11081,
+      "length": 17,
+      "line": 157,
+      "column": 2
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 1269,
+    "length": 13,
+    "line": 57,
+    "column": 42
+   },
+   "message": "`@cite(AHMPWN)` is inside an argument of `\\newtheorem`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

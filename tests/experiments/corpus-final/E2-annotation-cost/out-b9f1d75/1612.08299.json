@@ -1,0 +1,127 @@
+{
+ "paper": "1612.08299",
+ "main": "conformally_correct.tex",
+ "files": [
+  {
+   "file": "conformally_correct.tex",
+   "chars_before": 17069,
+   "chars_after": 17045,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "header_basic.tex",
+   "chars_before": 11246,
+   "chars_after": 11246,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "header_article.tex",
+   "chars_before": 3156,
+   "chars_after": 3156,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "header_subtle.tex",
+   "chars_before": 3390,
+   "chars_after": 3390,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 4,
+ "chars_before": 34861,
+ "chars_after": 34837,
+ "delta_pct": -0.06884484093973207,
+ "unrepaired": {
+  "chars_after": 34822,
+  "chars_before": 34861,
+  "converted_files": 4,
+  "check_exit": 0,
+  "coverage": 0.01157,
+  "bibliography": {
+   "state": "complete",
+   "entries": 7
+  },
+  "errors": 0,
+  "advisories": 5,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.11187286652706463
+ },
+ "stats": {
+  "cite_cmds_live": 6,
+  "cite_keys_live": 7,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 1,
+  "other_cite_cmds": 0,
+  "labels_live": 18,
+  "labels_outside_grammar": 1,
+  "refs_live": 21,
+  "refs_outside_grammar": 21,
+  "other_ref_cmds": 0,
+  "float_envs": 7,
+  "cite_cmds_annotated": 5,
+  "cite_keys_annotated": 5,
+  "ids_annotated": 12,
+  "refs_annotated": 0,
+  "inputs_root": 3,
+  "inputs_imported": 3,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 5,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "conformally_correct.tex",
+   "line": 141,
+   "token": "@id(Fig:442_cylinder)",
+   "wrapper": "?",
+   "context": "\\label{Fig:442_cylinder}"
+  },
+  {
+   "file": "conformally_correct.tex",
+   "line": 146,
+   "token": "@id(Fig:442_torus)",
+   "wrapper": "?",
+   "context": "\\label{Fig:442_torus}"
+  },
+  {
+   "file": "conformally_correct.tex",
+   "line": 319,
+   "token": "@id(Fig:chmutov_half_and_tet)",
+   "wrapper": "?",
+   "context": "\\label{Fig:chmutov_half_and_tet}"
+  },
+  {
+   "file": "conformally_correct.tex",
+   "line": 324,
+   "token": "@id(Fig:chmutov_quads)",
+   "wrapper": "?",
+   "context": "\\label{Fig:chmutov_quads}"
+  },
+  {
+   "file": "conformally_correct.tex",
+   "line": 329,
+   "token": "@id(Fig:quads_in_H2)",
+   "wrapper": "?",
+   "context": "\\label{Fig:quads_in_H2}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.011565,
+ "bibliography": {
+  "state": "complete",
+  "entries": 7
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

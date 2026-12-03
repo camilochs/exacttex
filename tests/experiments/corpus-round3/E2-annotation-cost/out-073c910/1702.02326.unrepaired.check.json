@@ -1,0 +1,137 @@
+{
+ "coverage": 0.029,
+ "bibliography": {
+  "state": "complete",
+  "entries": 16
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sigma19-084.xtex",
+    "offset": 12019,
+    "length": 30,
+    "line": 232,
+    "column": 29
+   },
+   "message": "`@ref(thm:TranslationPrinciple)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sigma19-084.xtex",
+    "offset": 12066,
+    "length": 49,
+    "line": 232,
+    "column": 76
+   },
+   "message": "`@ref(prop:TranslationPrincipleDistributionKernel)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sigma19-084.xtex",
+    "offset": 15943,
+    "length": 39,
+    "line": 258,
+    "column": 31
+   },
+   "message": "`@ref(cor:VectorValuedKnappSteinKernels)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sigma19-084.xtex",
+    "offset": 21355,
+    "length": 26,
+    "line": 298,
+    "column": 30
+   },
+   "message": "`@ref(thm:SBOsOppositeSign)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sigma19-084.xtex",
+    "offset": 21386,
+    "length": 40,
+    "line": 298,
+    "column": 61
+   },
+   "message": "`@ref(thm:SBOsOppositeSignClassification)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sigma19-084.xtex",
+    "offset": 27131,
+    "length": 22,
+    "line": 332,
+    "column": 54
+   },
+   "message": "`@ref(thm:SBOsSpinors-)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sigma19-084.xtex",
+    "offset": 27158,
+    "length": 35,
+    "line": 332,
+    "column": 81
+   },
+   "message": "`@ref(thm:ClassificationSBOsSpinors)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sigma19-084.xtex",
+    "offset": 30645,
+    "length": 42,
+    "line": 351,
+    "column": 29
+   },
+   "message": "`@ref(thm:MultiplicitiesCompositionFactors)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

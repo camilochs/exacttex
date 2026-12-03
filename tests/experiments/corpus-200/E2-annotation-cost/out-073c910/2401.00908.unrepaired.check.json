@@ -1,0 +1,41 @@
+{
+ "coverage": 0.032174,
+ "bibliography": {
+  "state": "complete",
+  "entries": 76
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 10094,
+    "length": 27,
+    "line": 225,
+    "column": 51
+   },
+   "message": "`@cite(penedo2023refinedweb)` is inside an argument of `\\multicolumn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 10175,
+    "length": 23,
+    "line": 225,
+    "column": 132
+   },
+   "message": "`@cite(touvron2023llama)` is inside an argument of `\\multicolumn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

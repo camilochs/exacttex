@@ -1,0 +1,95 @@
+{
+ "coverage": 0.028194,
+ "bibliography": {
+  "state": "complete",
+  "entries": 50
+ },
+ "diagnostics": [
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:malaria",
+   "span": {
+    "file": "is2jss20181031.xtex",
+    "offset": 74635,
+    "length": 16,
+    "line": 1346,
+    "column": 1
+   },
+   "message": "identifier `fig:malaria` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "is2jss20181031.xtex",
+      "offset": 74266,
+      "length": 16,
+      "line": 1337,
+      "column": 15
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "section",
+   "name": "sec:conclusion",
+   "span": {
+    "file": "is2jss20181031.xtex",
+    "offset": 77295,
+    "length": 19,
+    "line": 1394,
+    "column": 1
+   },
+   "message": "identifier `sec:conclusion` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "is2jss20181031.xtex",
+      "offset": 77275,
+      "length": 19,
+      "line": 1393,
+      "column": 21
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "is2jss20181031.xtex",
+    "offset": 32585,
+    "length": 16,
+    "line": 601,
+    "column": 100
+   },
+   "message": "`@id(alg:mif:sim)` is inside an argument of `\\For`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "is2jss20181031.xtex",
+    "offset": 34353,
+    "length": 11,
+    "line": 618,
+    "column": 115
+   },
+   "message": "`@id(alg:pd)` is inside an argument of `\\For`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

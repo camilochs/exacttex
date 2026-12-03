@@ -1,0 +1,95 @@
+{
+ "paper": "2105.00216",
+ "main": "COMSOC_notes_21.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "COMSOC_notes_21.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 2,
+   "refs": 0,
+   "imports": 5,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "one_two.tex",
+   "converted": true,
+   "citations": 6,
+   "citation_keys": 6,
+   "ids": 17,
+   "refs": 20,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "one_many.tex",
+   "converted": true,
+   "citations": 21,
+   "citation_keys": 23,
+   "ids": 37,
+   "refs": 55,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "truthful.tex",
+   "converted": true,
+   "citations": 21,
+   "citation_keys": 24,
+   "ids": 16,
+   "refs": 49,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "many_many.tex",
+   "converted": true,
+   "citations": 7,
+   "citation_keys": 9,
+   "ids": 9,
+   "refs": 21,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "topics.tex",
+   "converted": true,
+   "citations": 19,
+   "citation_keys": 39,
+   "ids": 0,
+   "refs": 2,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "no .tex file exists at that path beside the root": 1,
+  "a star or an optional argument keeps the citation as written": 10
+ },
+ "check_exit": 0,
+ "coverage": 0.032668,
+ "bibliography": {
+  "state": "complete",
+  "entries": 101
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "COMSOC_notes_21.tex": "identical",
+  "one_two.tex": "identical",
+  "one_many.tex": "identical",
+  "truthful.tex": "identical",
+  "many_many.tex": "identical",
+  "topics.tex": "identical"
+ }
+}

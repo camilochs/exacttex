@@ -1,0 +1,197 @@
+{
+ "coverage": 0.037855,
+ "bibliography": {
+  "state": "complete",
+  "entries": 40
+ },
+ "diagnostics": [
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "equation",
+   "name": "eq:gammav",
+   "span": {
+    "file": "arxiv.xtex",
+    "offset": 38557,
+    "length": 14,
+    "line": 676,
+    "column": 17
+   },
+   "message": "identifier `eq:gammav` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "arxiv.xtex",
+      "offset": 15144,
+      "length": 14,
+      "line": 217,
+      "column": 17
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "equation",
+   "name": "eq:gamman",
+   "span": {
+    "file": "arxiv.xtex",
+    "offset": 38714,
+    "length": 14,
+    "line": 680,
+    "column": 17
+   },
+   "message": "identifier `eq:gamman` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "arxiv.xtex",
+      "offset": 15471,
+      "length": 14,
+      "line": 222,
+      "column": 17
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "equation",
+   "name": "eq:NT",
+   "span": {
+    "file": "arxiv.xtex",
+    "offset": 43856,
+    "length": 10,
+    "line": 761,
+    "column": 17
+   },
+   "message": "identifier `eq:NT` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "arxiv.xtex",
+      "offset": 11691,
+      "length": 10,
+      "line": 174,
+      "column": 17
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "equation",
+   "name": "eq:FFT",
+   "span": {
+    "file": "arxiv.xtex",
+    "offset": 44268,
+    "length": 11,
+    "line": 766,
+    "column": 17
+   },
+   "message": "identifier `eq:FFT` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "arxiv.xtex",
+      "offset": 12233,
+      "length": 11,
+      "line": 182,
+      "column": 17
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "arxiv.xtex",
+    "offset": 42169,
+    "length": 17,
+    "line": 727,
+    "column": 60
+   },
+   "message": "`@id(subfig:thick)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "arxiv.xtex",
+    "offset": 42264,
+    "length": 17,
+    "line": 728,
+    "column": 64
+   },
+   "message": "`@id(subfig:thick)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "arxiv.xtex",
+    "offset": 42353,
+    "length": 17,
+    "line": 729,
+    "column": 58
+   },
+   "message": "`@id(subfig:thick)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "arxiv.xtex",
+    "offset": 42464,
+    "length": 17,
+    "line": 730,
+    "column": 80
+   },
+   "message": "`@id(subfig:thick)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "arxiv.xtex",
+    "offset": 43398,
+    "length": 22,
+    "line": 756,
+    "column": 147
+   },
+   "message": "`@cite(Davidovitch2011)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

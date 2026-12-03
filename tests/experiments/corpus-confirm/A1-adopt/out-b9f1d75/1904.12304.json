@@ -1,0 +1,105 @@
+{
+ "paper": "1904.12304",
+ "main": "egbib.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "egbib.tex",
+   "converted": true,
+   "citations": 21,
+   "citation_keys": 21,
+   "ids": 21,
+   "refs": 22,
+   "imports": 5,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "introduction.tex",
+   "converted": true,
+   "citations": 7,
+   "citation_keys": 16,
+   "ids": 2,
+   "refs": 2,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "relatedwork.tex",
+   "converted": true,
+   "citations": 22,
+   "citation_keys": 33,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "methods.tex",
+   "converted": true,
+   "citations": 13,
+   "citation_keys": 17,
+   "ids": 6,
+   "refs": 10,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "results.tex",
+   "converted": true,
+   "citations": 9,
+   "citation_keys": 13,
+   "ids": 10,
+   "refs": 12,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "conclusion.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 1,
+ "coverage": 0.041127,
+ "bibliography": {
+  "state": "complete",
+  "entries": 43
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "fig:results20",
+   "file": "results.xtex",
+   "line": 23,
+   "message": "identifier `fig:results20` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:angela",
+   "file": "results.xtex",
+   "line": 110,
+   "message": "identifier `fig:angela` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:results70",
+   "file": "introduction.xtex",
+   "line": 6,
+   "message": "identifier `fig:results70` is already declared"
+  }
+ ],
+ "advisories": {}
+}

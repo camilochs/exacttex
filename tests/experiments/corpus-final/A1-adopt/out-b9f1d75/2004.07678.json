@@ -1,0 +1,35 @@
+{
+ "paper": "2004.07678",
+ "main": "sd.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "sd.tex",
+   "converted": true,
+   "citations": 189,
+   "citation_keys": 190,
+   "ids": 49,
+   "refs": 32,
+   "imports": 0,
+   "left": 35,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 32,
+  "the identifier is outside the grammar's ident": 3
+ },
+ "check_exit": 0,
+ "coverage": 0.044107,
+ "bibliography": {
+  "state": "complete",
+  "entries": 325
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "sd.tex": "identical"
+ }
+}

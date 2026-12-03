@@ -1,0 +1,89 @@
+{
+ "paper": "1812.11560",
+ "main": "montecarloMIL.tex",
+ "files": [
+  {
+   "file": "montecarloMIL.tex",
+   "chars_before": 25035,
+   "chars_after": 25005,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 25035,
+ "chars_after": 25005,
+ "delta_pct": -0.11983223487118035,
+ "unrepaired": {
+  "chars_after": 24999,
+  "chars_before": 25035,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.031041,
+  "bibliography": {
+   "state": "complete",
+   "entries": 11
+  },
+  "errors": 1,
+  "advisories": 0,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.14379868184541642
+ },
+ "stats": {
+  "cite_cmds_live": 18,
+  "cite_keys_live": 18,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 12,
+  "labels_outside_grammar": 0,
+  "refs_live": 8,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 7,
+  "cite_cmds_annotated": 18,
+  "cite_keys_annotated": 18,
+  "ids_annotated": 10,
+  "refs_annotated": 8,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 2,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [
+  {
+   "code": "XT1001",
+   "name": "fig:mnist_comparison",
+   "file": "montecarloMIL.xtex",
+   "line": 167,
+   "message": "identifier `fig:mnist_comparison` is already declared",
+   "classification": "real: \\label{fig:mnist_comparison} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:mnist_comparison",
+   "file": "montecarloMIL.xtex",
+   "line": 132,
+   "message": "identifier `fig:mnist_comparison` is already declared by a `\\label{fig:mnist_comparison}` in the source",
+   "classification": "real: \\label{fig:mnist_comparison} appears 2x in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.029034,
+ "bibliography": {
+  "state": "complete",
+  "entries": 11
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

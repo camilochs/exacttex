@@ -1,0 +1,198 @@
+{
+ "coverage": 0.005773,
+ "bibliography": {
+  "state": "complete",
+  "entries": 23
+ },
+ "diagnostics": [
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "section",
+   "name": "sec:2",
+   "span": {
+    "file": "WH.xtex",
+    "offset": 13681,
+    "length": 10,
+    "line": 223,
+    "column": 1
+   },
+   "message": "identifier `sec:2` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "WH.xtex",
+      "offset": 10636,
+      "length": 10,
+      "line": 146,
+      "column": 1
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "section",
+   "name": "sec:2",
+   "span": {
+    "file": "WH.xtex",
+    "offset": 15213,
+    "length": 10,
+    "line": 246,
+    "column": 1
+   },
+   "message": "identifier `sec:2` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "WH.xtex",
+      "offset": 10636,
+      "length": 10,
+      "line": 146,
+      "column": 1
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "section",
+   "name": "sec:2",
+   "span": {
+    "file": "WH.xtex",
+    "offset": 17084,
+    "length": 10,
+    "line": 261,
+    "column": 1
+   },
+   "message": "identifier `sec:2` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "WH.xtex",
+      "offset": 10636,
+      "length": 10,
+      "line": 146,
+      "column": 1
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "section",
+   "name": "sec:2",
+   "span": {
+    "file": "WH.xtex",
+    "offset": 18262,
+    "length": 10,
+    "line": 273,
+    "column": 1
+   },
+   "message": "identifier `sec:2` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "WH.xtex",
+      "offset": 10636,
+      "length": 10,
+      "line": 146,
+      "column": 1
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "section",
+   "name": "sec:1",
+   "span": {
+    "file": "WH.xtex",
+    "offset": 20048,
+    "length": 10,
+    "line": 294,
+    "column": 1
+   },
+   "message": "identifier `sec:1` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "WH.xtex",
+      "offset": 10579,
+      "length": 10,
+      "line": 144,
+      "column": 1
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "section",
+   "name": "sec:1",
+   "span": {
+    "file": "WH.xtex",
+    "offset": 41743,
+    "length": 10,
+    "line": 675,
+    "column": 1
+   },
+   "message": "identifier `sec:1` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "WH.xtex",
+      "offset": 10579,
+      "length": 10,
+      "line": 144,
+      "column": 1
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "section",
+   "name": "sec:1",
+   "span": {
+    "file": "WH.xtex",
+    "offset": 52715,
+    "length": 10,
+    "line": 852,
+    "column": 1
+   },
+   "message": "identifier `sec:1` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "WH.xtex",
+      "offset": 10579,
+      "length": 10,
+      "line": 144,
+      "column": 1
+     }
+    }
+   ]
+  }
+ ]
+}

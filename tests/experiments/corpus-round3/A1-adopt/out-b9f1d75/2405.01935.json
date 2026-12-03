@@ -1,0 +1,46 @@
+{
+ "paper": "2405.01935",
+ "main": "FICS.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "FICS.tex",
+   "converted": true,
+   "citations": 7,
+   "citation_keys": 7,
+   "ids": 19,
+   "refs": 36,
+   "imports": 1,
+   "left": 4,
+   "reason": ""
+  },
+  {
+   "file": "CEmacros.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 4
+ },
+ "check_exit": 0,
+ "coverage": 0.01623,
+ "bibliography": {
+  "state": "complete",
+  "entries": 15
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "FICS.tex": "identical but for the extension an import writes",
+  "CEmacros.tex": "identical"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "coverage": 0.02793,
+ "bibliography": {
+  "state": "complete",
+  "entries": 102
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "05_experiments.xtex",
+    "offset": 16455,
+    "length": 22,
+    "line": 126,
+    "column": 10
+   },
+   "message": "`@id(f:a:transitions:1)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

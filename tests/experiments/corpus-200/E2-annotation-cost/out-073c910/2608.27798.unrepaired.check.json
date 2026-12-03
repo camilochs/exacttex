@@ -1,0 +1,25 @@
+{
+ "coverage": 0.016787,
+ "bibliography": {
+  "state": "complete",
+  "entries": 47
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 90120,
+    "length": 20,
+    "line": 1509,
+    "column": 31
+   },
+   "message": "`@cite(free-theorems)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

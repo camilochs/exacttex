@@ -1,0 +1,121 @@
+{
+ "coverage": 0.034174,
+ "bibliography": {
+  "state": "complete",
+  "entries": 52
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "src/crypto-primitives.xtex",
+    "offset": 4375,
+    "length": 26,
+    "line": 49,
+    "column": 68
+   },
+   "message": "`@id(algs:enter-a-password)` is inside an argument of `\\triplealgorithm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "src/crypto-primitives.xtex",
+    "offset": 4492,
+    "length": 24,
+    "line": 49,
+    "column": 185
+   },
+   "message": "`@ref(sec:enter-password)` is inside an argument of `\\triplealgorithm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "src/crypto-primitives.xtex",
+    "offset": 4537,
+    "length": 29,
+    "line": 49,
+    "column": 230
+   },
+   "message": "`@ref(sec:enter-password:deny)` is inside an argument of `\\triplealgorithm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "src/crypto-primitives.xtex",
+    "offset": 13972,
+    "length": 21,
+    "line": 161,
+    "column": 91
+   },
+   "message": "`@id(fig:decommitment)` is inside an argument of `\\triplealgorithm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "src/crypto-primitives.xtex",
+    "offset": 14074,
+    "length": 21,
+    "line": 161,
+    "column": 193
+   },
+   "message": "`@ref(ex:decommitment)` is inside an argument of `\\triplealgorithm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "src/entailment.xtex",
+    "offset": 6911,
+    "length": 16,
+    "line": 85,
+    "column": 62
+   },
+   "message": "`@id(algs:hybrid)` is inside an argument of `\\triplealgorithm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "src/entailment.xtex",
+    "offset": 6965,
+    "length": 33,
+    "line": 85,
+    "column": 116
+   },
+   "message": "`@ref(sec:entailment:partial-spec)` is inside an argument of `\\triplealgorithm`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "paper": "1811.02963",
+ "main": "is2jss20181031.tex",
+ "files": [
+  {
+   "file": "is2jss20181031.tex",
+   "chars_before": 98005,
+   "chars_after": 97912,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 98005,
+ "chars_after": 97912,
+ "delta_pct": -0.09489311769807662,
+ "unrepaired": {
+  "chars_after": 97894,
+  "chars_before": 98005,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.028194,
+  "bibliography": {
+   "state": "complete",
+   "entries": 50
+  },
+  "errors": 2,
+  "advisories": 2,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.11325952757512371
+ },
+ "stats": {
+  "cite_cmds_live": 77,
+  "cite_keys_live": 92,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 3,
+  "other_cite_cmds": 0,
+  "labels_live": 37,
+  "labels_outside_grammar": 0,
+  "refs_live": 17,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 14,
+  "float_envs": 7,
+  "cite_cmds_annotated": 74,
+  "cite_keys_annotated": 80,
+  "ids_annotated": 31,
+  "refs_annotated": 17,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 4,
+  "leaks_reverted": 2,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "is2jss20181031.tex",
+   "line": 601,
+   "token": "@id(alg:mif:sim)",
+   "wrapper": "?",
+   "context": "${X}_{n,j}^{P}\\sim{f}_n\\big({x}_{n}|{X}_{n-1,j}^{F};{\\Theta_{n,j}^{P}}\\big)$ for $j$ in $1:J$\\label{alg:mif:sim}\\;"
+  },
+  {
+   "file": "is2jss20181031.tex",
+   "line": 618,
+   "token": "@id(alg:pd)",
+   "wrapper": "?",
+   "context": "$I_{m}=-c^{-4(m-1)}\\Psi^{-1}\\left[\\sum_{n=1}^{N}\\left(V_{n,n}^{m}/(N+1)-c^{2(m-1)}\\Psi\\right)\\right]\\Psi^{-1}$\\label{alg:pd}\\;"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1001",
+   "name": "fig:malaria",
+   "file": "is2jss20181031.xtex",
+   "line": 1346,
+   "message": "identifier `fig:malaria` is already declared",
+   "classification": "real: \\label{fig:malaria} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "sec:conclusion",
+   "file": "is2jss20181031.xtex",
+   "line": 1394,
+   "message": "identifier `sec:conclusion` is already declared",
+   "classification": "real: \\label{sec:conclusion} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:malaria",
+   "file": "is2jss20181031.xtex",
+   "line": 1337,
+   "message": "identifier `fig:malaria` is already declared by a `\\label{fig:malaria}` in the source",
+   "classification": "real: \\label{fig:malaria} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "sec:conclusion",
+   "file": "is2jss20181031.xtex",
+   "line": 1393,
+   "message": "identifier `sec:conclusion` is already declared by a `\\label{sec:conclusion}` in the source",
+   "classification": "real: \\label{sec:conclusion} appears 2x in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.027474,
+ "bibliography": {
+  "state": "complete",
+  "entries": 50
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

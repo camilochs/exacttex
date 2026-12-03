@@ -1,0 +1,103 @@
+{
+ "paper": "2404.13687",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 40999,
+   "chars_after": 40983,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 1
+  },
+  {
+   "file": "macros.tex",
+   "chars_before": 5793,
+   "chars_after": 5793,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 2,
+ "chars_before": 46792,
+ "chars_after": 46776,
+ "delta_pct": -0.034193879295606085,
+ "unrepaired": {
+  "chars_after": 46776,
+  "chars_before": 46792,
+  "converted_files": 2,
+  "check_exit": 0,
+  "coverage": 0.013725,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "`lib.bib` could not be read"
+  },
+  "errors": 0,
+  "advisories": 2,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.034193879295606085
+ },
+ "stats": {
+  "cite_cmds_live": 20,
+  "cite_keys_live": 25,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 8,
+  "labels_outside_grammar": 0,
+  "refs_live": 7,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 0,
+  "cite_cmds_annotated": 19,
+  "cite_keys_annotated": 24,
+  "ids_annotated": 8,
+  "refs_annotated": 7,
+  "inputs_root": 1,
+  "inputs_imported": 1,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 1,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 429,
+   "token": "@cite(BaldanKMP19)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}[\\cite{BaldanKMP19}]"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.013725,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`lib.bib` could not be read"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "main.xtex",
+    "offset": 6188,
+    "length": 46,
+    "line": 161,
+    "column": 150
+   },
+   "message": "citation checking unavailable: `lib.bib` could not be read",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

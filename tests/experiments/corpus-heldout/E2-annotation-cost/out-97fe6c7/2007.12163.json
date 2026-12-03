@@ -1,0 +1,232 @@
+{
+ "paper": "2007.12163",
+ "main": "arxiv_paper.tex",
+ "files": [
+  {
+   "file": "arxiv_paper.tex",
+   "chars_before": 9857,
+   "chars_after": 9857,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 9857,
+ "chars_after": 9857,
+ "delta_pct": 0.0,
+ "unrepaired": {
+  "chars_after": 77390,
+  "chars_before": 77471,
+  "converted_files": 13,
+  "check_exit": 0,
+  "coverage": 0.0,
+  "bibliography": {
+   "state": "complete",
+   "entries": 78
+  },
+  "errors": 0,
+  "advisories": 0,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.10455525293335571
+ },
+ "stats": {
+  "cite_cmds_live": 0,
+  "cite_keys_live": 0,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 11,
+  "labels_outside_grammar": 0,
+  "refs_live": 0,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 0,
+  "cite_cmds_annotated": 0,
+  "cite_keys_annotated": 0,
+  "ids_annotated": 0,
+  "refs_annotated": 0,
+  "inputs_root": 12,
+  "inputs_imported": 11,
+  "inputs_left": 1,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 23,
+  "revert_rounds": 1,
+  "import_leaks": 12
+ },
+ "leaks": [
+  {
+   "file": "arxiv_paper.tex",
+   "line": 153,
+   "token": "@import(\"arxiv_sec/intro.xtex\")",
+   "wrapper": "?",
+   "context": "\\input{arxiv_sec/intro.tex}"
+  },
+  {
+   "file": "arxiv_paper.tex",
+   "line": 154,
+   "token": "@id(sec:intro)",
+   "wrapper": "?",
+   "context": "\\label{sec:intro}"
+  },
+  {
+   "file": "arxiv_paper.tex",
+   "line": 159,
+   "token": "@import(\"arxiv_sec/related_work.xtex\")",
+   "wrapper": "?",
+   "context": "\\input{arxiv_sec/related_work.tex}"
+  },
+  {
+   "file": "arxiv_paper.tex",
+   "line": 160,
+   "token": "@id(sec:related)",
+   "wrapper": "?",
+   "context": "\\label{sec:related}"
+  },
+  {
+   "file": "arxiv_paper.tex",
+   "line": 165,
+   "token": "@import(\"arxiv_sec/background.xtex\")",
+   "wrapper": "?",
+   "context": "\\input{arxiv_sec/background.tex}"
+  },
+  {
+   "file": "arxiv_paper.tex",
+   "line": 166,
+   "token": "@id(sec:background)",
+   "wrapper": "?",
+   "context": "\\label{sec:background}"
+  },
+  {
+   "file": "arxiv_paper.tex",
+   "line": 171,
+   "token": "@import(\"arxiv_sec/method.xtex\")",
+   "wrapper": "?",
+   "context": "\\input{arxiv_sec/method.tex}"
+  },
+  {
+   "file": "arxiv_paper.tex",
+   "line": 172,
+   "token": "@id(sec:method)",
+   "wrapper": "?",
+   "context": "\\label{sec:method}"
+  },
+  {
+   "file": "arxiv_paper.tex",
+   "line": 177,
+   "token": "@import(\"arxiv_sec/experiment.xtex\")",
+   "wrapper": "?",
+   "context": "\\input{arxiv_sec/experiment.tex}"
+  },
+  {
+   "file": "arxiv_paper.tex",
+   "line": 178,
+   "token": "@id(sec:experimental_setup)",
+   "wrapper": "?",
+   "context": "\\label{sec:experimental_setup}"
+  },
+  {
+   "file": "arxiv_paper.tex",
+   "line": 184,
+   "token": "@import(\"arxiv_sec/results.xtex\")",
+   "wrapper": "?",
+   "context": "\\input{arxiv_sec/results.tex}"
+  },
+  {
+   "file": "arxiv_paper.tex",
+   "line": 185,
+   "token": "@id(sec:experimental_results)",
+   "wrapper": "?",
+   "context": "\\label{sec:experimental_results}"
+  },
+  {
+   "file": "arxiv_paper.tex",
+   "line": 190,
+   "token": "@import(\"arxiv_sec/conclusion.xtex\")",
+   "wrapper": "?",
+   "context": "\\input{arxiv_sec/conclusion.tex}"
+  },
+  {
+   "file": "arxiv_paper.tex",
+   "line": 191,
+   "token": "@id(sec:conclusion)",
+   "wrapper": "?",
+   "context": "\\label{sec:conclusion}"
+  },
+  {
+   "file": "arxiv_paper.tex",
+   "line": 238,
+   "token": "@import(\"arxiv_sec/E.xtex\")",
+   "wrapper": "?",
+   "context": "\\input{arxiv_sec/E.tex}"
+  },
+  {
+   "file": "arxiv_paper.tex",
+   "line": 239,
+   "token": "@id(sec:qual_results)",
+   "wrapper": "?",
+   "context": "\\label{sec:qual_results}"
+  },
+  {
+   "file": "arxiv_paper.tex",
+   "line": 247,
+   "token": "@import(\"arxiv_sec/pseudo_code.xtex\")",
+   "wrapper": "?",
+   "context": "\\input{arxiv_sec/pseudo_code.tex}"
+  },
+  {
+   "file": "arxiv_paper.tex",
+   "line": 254,
+   "token": "@import(\"arxiv_sec/C.xtex\")",
+   "wrapper": "?",
+   "context": "\\input{arxiv_sec/C.tex}"
+  },
+  {
+   "file": "arxiv_paper.tex",
+   "line": 255,
+   "token": "@id(sec:method)",
+   "wrapper": "?",
+   "context": "\\label{sec:method}"
+  },
+  {
+   "file": "arxiv_paper.tex",
+   "line": 260,
+   "token": "@import(\"arxiv_sec/D.xtex\")",
+   "wrapper": "?",
+   "context": "\\input{arxiv_sec/D.tex}"
+  },
+  {
+   "file": "arxiv_paper.tex",
+   "line": 261,
+   "token": "@id(sec:method)",
+   "wrapper": "?",
+   "context": "\\label{sec:method}"
+  },
+  {
+   "file": "arxiv_paper.tex",
+   "line": 266,
+   "token": "@import(\"arxiv_sec/A.xtex\")",
+   "wrapper": "?",
+   "context": "\\input{arxiv_sec/A.tex}"
+  },
+  {
+   "file": "arxiv_paper.tex",
+   "line": 267,
+   "token": "@id(sec:related)",
+   "wrapper": "?",
+   "context": "\\label{sec:related}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.0,
+ "bibliography": {
+  "state": "complete",
+  "entries": 78
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

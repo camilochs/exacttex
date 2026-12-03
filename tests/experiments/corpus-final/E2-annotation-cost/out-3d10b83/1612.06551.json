@@ -1,0 +1,178 @@
+{
+ "paper": "1612.06551",
+ "main": "filterbubble.tex",
+ "files": [
+  {
+   "file": "filterbubble.tex",
+   "chars_before": 43813,
+   "chars_after": 43759,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 43813,
+ "chars_after": 43759,
+ "delta_pct": -0.12325108985917421,
+ "unrepaired": {
+  "chars_after": 43729,
+  "chars_before": 43813,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.027053,
+  "bibliography": {
+   "state": "complete",
+   "entries": 14
+  },
+  "errors": 4,
+  "advisories": 10,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.19172391755871546
+ },
+ "stats": {
+  "cite_cmds_live": 17,
+  "cite_keys_live": 18,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 28,
+  "labels_outside_grammar": 0,
+  "refs_live": 20,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 7,
+  "cite_cmds_annotated": 17,
+  "cite_keys_annotated": 18,
+  "ids_annotated": 18,
+  "refs_annotated": 16,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 4,
+  "leaks_reverted": 10,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "filterbubble.tex",
+   "line": 510,
+   "token": "@id(sfig:term:avgCR)",
+   "wrapper": "?",
+   "context": "\\label{sfig:term:avgCR}"
+  },
+  {
+   "file": "filterbubble.tex",
+   "line": 514,
+   "token": "@id(sfig:term:t1CR)",
+   "wrapper": "?",
+   "context": "\\label{sfig:term:t1CR}"
+  },
+  {
+   "file": "filterbubble.tex",
+   "line": 525,
+   "token": "@id(sfig:author:avgCR)",
+   "wrapper": "?",
+   "context": "\\label{sfig:author:avgCR}"
+  },
+  {
+   "file": "filterbubble.tex",
+   "line": 529,
+   "token": "@id(sfig:author:t1CR)",
+   "wrapper": "?",
+   "context": "\\label{sfig:author:t1CR}"
+  },
+  {
+   "file": "filterbubble.tex",
+   "line": 573,
+   "token": "@id(sfig:term:t1ASC)",
+   "wrapper": "?",
+   "context": "\\label{sfig:term:t1ASC}"
+  },
+  {
+   "file": "filterbubble.tex",
+   "line": 577,
+   "token": "@id(sfig:author:t1ASC)",
+   "wrapper": "?",
+   "context": "\\label{sfig:author:t1ASC}"
+  },
+  {
+   "file": "filterbubble.tex",
+   "line": 593,
+   "token": "@id(sfig:term:t1AV)",
+   "wrapper": "?",
+   "context": "\\label{sfig:term:t1AV}"
+  },
+  {
+   "file": "filterbubble.tex",
+   "line": 597,
+   "token": "@id(sfig:author:t1AV)",
+   "wrapper": "?",
+   "context": "\\label{sfig:author:t1AV}"
+  },
+  {
+   "file": "filterbubble.tex",
+   "line": 618,
+   "token": "@id(sfig:term:t1p)",
+   "wrapper": "?",
+   "context": "\\label{sfig:term:t1p}"
+  },
+  {
+   "file": "filterbubble.tex",
+   "line": 622,
+   "token": "@id(sfig:author:t1p)",
+   "wrapper": "?",
+   "context": "\\label{sfig:author:t1p}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "sfig:term:avgCR",
+   "file": "filterbubble.xtex",
+   "line": 541,
+   "message": "identifier `sfig:term:avgCR` is not declared",
+   "classification": "compiler-unreachable: \\label{sfig:term:avgCR} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "sfig:term:t1CR",
+   "file": "filterbubble.xtex",
+   "line": 548,
+   "message": "identifier `sfig:term:t1CR` is not declared",
+   "classification": "compiler-unreachable: \\label{sfig:term:t1CR} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "sfig:term:t1ASC",
+   "file": "filterbubble.xtex",
+   "line": 562,
+   "message": "identifier `sfig:term:t1ASC` is not declared",
+   "classification": "compiler-unreachable: \\label{sfig:term:t1ASC} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "sfig:author:t1ASC",
+   "file": "filterbubble.xtex",
+   "line": 562,
+   "message": "identifier `sfig:author:t1ASC` is not declared",
+   "classification": "compiler-unreachable: \\label{sfig:author:t1ASC} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.025092,
+ "bibliography": {
+  "state": "complete",
+  "entries": 14
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

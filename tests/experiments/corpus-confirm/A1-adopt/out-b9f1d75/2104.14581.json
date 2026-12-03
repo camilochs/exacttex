@@ -1,0 +1,46 @@
+{
+ "paper": "2104.14581",
+ "main": "MuyGPs.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "MuyGPs.tex",
+   "converted": true,
+   "citations": 38,
+   "citation_keys": 40,
+   "ids": 26,
+   "refs": 33,
+   "imports": 1,
+   "left": 9,
+   "reason": ""
+  },
+  {
+   "file": "ex_shared.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 9
+ },
+ "check_exit": 0,
+ "coverage": 0.035252,
+ "bibliography": {
+  "state": "complete",
+  "entries": 41
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "MuyGPs.tex": "identical but for the extension an import writes",
+  "ex_shared.tex": "identical"
+ }
+}

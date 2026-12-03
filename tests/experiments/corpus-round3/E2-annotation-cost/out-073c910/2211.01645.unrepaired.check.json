@@ -1,0 +1,41 @@
+{
+ "coverage": 0.033743,
+ "bibliography": {
+  "state": "complete",
+  "entries": 20
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "algorithm",
+   "name": "alg:fedpca_training",
+   "span": {
+    "file": "main.xtex",
+    "offset": 20725,
+    "length": 19,
+    "line": 186,
+    "column": 239
+   },
+   "message": "identifier `alg:fedpca_training` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 27114,
+    "length": 24,
+    "line": 251,
+    "column": 1
+   },
+   "message": "`@id(alg:fedpca_training)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "paper": "2009.04755",
+ "main": "paper.tex",
+ "files": [
+  {
+   "file": "paper.tex",
+   "chars_before": 3283,
+   "chars_after": 3371,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 11
+  },
+  {
+   "file": "sections/pygment.tex",
+   "chars_before": 7690,
+   "chars_after": 7690,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/abstract.tex",
+   "chars_before": 1303,
+   "chars_after": 1303,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/introduction.tex",
+   "chars_before": 10416,
+   "chars_after": 10407,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/related_work.tex",
+   "chars_before": 6059,
+   "chars_after": 6056,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/design.tex",
+   "chars_before": 5835,
+   "chars_after": 5826,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/implementation.tex",
+   "chars_before": 22026,
+   "chars_after": 22002,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/applications.tex",
+   "chars_before": 6803,
+   "chars_after": 6800,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/results.tex",
+   "chars_before": 23011,
+   "chars_after": 22966,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/future_work.tex",
+   "chars_before": 1650,
+   "chars_after": 1647,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/conclusion.tex",
+   "chars_before": 3312,
+   "chars_after": 3309,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/acknowledgment.tex",
+   "chars_before": 424,
+   "chars_after": 424,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 12,
+ "chars_before": 91812,
+ "chars_after": 91801,
+ "delta_pct": -0.011981004661699995,
+ "unrepaired": {
+  "chars_after": 91801,
+  "chars_before": 91812,
+  "converted_files": 12,
+  "check_exit": 0,
+  "coverage": 0.028506,
+  "bibliography": {
+   "state": "complete",
+   "entries": 41
+  },
+  "errors": 0,
+  "advisories": 0,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.011981004661699995
+ },
+ "stats": {
+  "cite_cmds_live": 43,
+  "cite_keys_live": 50,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 33,
+  "labels_outside_grammar": 0,
+  "refs_live": 9,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 36,
+  "float_envs": 16,
+  "cite_cmds_annotated": 43,
+  "cite_keys_annotated": 50,
+  "ids_annotated": 33,
+  "refs_annotated": 9,
+  "inputs_root": 11,
+  "inputs_imported": 11,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.028506,
+ "bibliography": {
+  "state": "complete",
+  "entries": 41
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

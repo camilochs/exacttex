@@ -1,0 +1,148 @@
+{
+ "paper": "2305.00324",
+ "main": "POMS_Template_V1.tex",
+ "files": [
+  {
+   "file": "POMS_Template_V1.tex",
+   "chars_before": 111394,
+   "chars_after": 111262,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 111394,
+ "chars_after": 111262,
+ "delta_pct": -0.11849830331974792,
+ "unrepaired": {
+  "chars_after": 111262,
+  "chars_before": 111394,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.03728,
+  "bibliography": {
+   "state": "complete",
+   "entries": 139
+  },
+  "errors": 0,
+  "advisories": 11,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.11849830331974792
+ },
+ "stats": {
+  "cite_cmds_live": 39,
+  "cite_keys_live": 48,
+  "cite_with_optarg_or_star": 2,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 44,
+  "labels_outside_grammar": 0,
+  "refs_live": 105,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 89,
+  "float_envs": 7,
+  "cite_cmds_annotated": 35,
+  "cite_keys_annotated": 44,
+  "ids_annotated": 44,
+  "refs_annotated": 96,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 11,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "POMS_Template_V1.tex",
+   "line": 425,
+   "token": "@cite(chen2022kernel)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[\\cite{chen2022kernel}]"
+  },
+  {
+   "file": "POMS_Template_V1.tex",
+   "line": 865,
+   "token": "@ref(alg:inverse_v)",
+   "wrapper": "specialcell",
+   "context": "$\\BFb_{\\BFy}$   &\\specialcell{ Algorithm \\ref{alg:inverse_v} and \\\\ LU decomposition    }& $\\CalO(n\\log n)$\\\\"
+  },
+  {
+   "file": "POMS_Template_V1.tex",
+   "line": 873,
+   "token": "@ref(alg:inverse_v)",
+   "wrapper": "specialcell",
+   "context": "$\\BFM$& \\specialcell{ Algorithm \\ref{alg:inverse_v} and \\\\ LU decomposition    } &$\\CalO(n^2)$\\\\"
+  },
+  {
+   "file": "POMS_Template_V1.tex",
+   "line": 875,
+   "token": "@ref(alg:inverse_v)",
+   "wrapper": "specialcell",
+   "context": "$\\BFphi^T(\\BFx^*)\\BFM\\BFphi(\\BFx^*)$ &\\specialcell{sparse vector\\\\ multiplication or \\\\Algorithm \\ref{alg:inverse_v}}& \\specialcell{$\\CalO(1)$ if  $\\BFM$ and no"
+  },
+  {
+   "file": "POMS_Template_V1.tex",
+   "line": 877,
+   "token": "@ref(alg:inverse_v)",
+   "wrapper": "specialcell",
+   "context": "quad-$\\mathcal{A},\\mathcal{B}$& \\specialcell{ Algorithm \\ref{alg:inverse_v} and \\\\ LU decomposition    } & $\\CalO(n\\log n)$\\\\"
+  },
+  {
+   "file": "POMS_Template_V1.tex",
+   "line": 879,
+   "token": "@ref(alg:power_method)",
+   "wrapper": "specialcell",
+   "context": "log det-$\\mathcal{A}$& \\specialcell{ Algorithms \\ref{alg:power_method}, \\ref{alg:log_det}, and \\\\ LU decomposition    } & $\\CalO(n\\log n)$\\\\"
+  },
+  {
+   "file": "POMS_Template_V1.tex",
+   "line": 879,
+   "token": "@ref(alg:log_det)",
+   "wrapper": "?",
+   "context": "log det-$\\mathcal{A}$& \\specialcell{ Algorithms \\ref{alg:power_method}, \\ref{alg:log_det}, and \\\\ LU decomposition    } & $\\CalO(n\\log n)$\\\\"
+  },
+  {
+   "file": "POMS_Template_V1.tex",
+   "line": 881,
+   "token": "@cite(kamgnia2014some)",
+   "wrapper": "specialcell",
+   "context": "log det-$\\mathcal{B},\\mathcal{C}$& \\specialcell{sequential method\\\\ in \\cite{kamgnia2014some} } & $\\CalO(\\nu^2n)$\\\\"
+  },
+  {
+   "file": "POMS_Template_V1.tex",
+   "line": 886,
+   "token": "@ref(alg:inverse_v)",
+   "wrapper": "specialcell",
+   "context": "quad-$\\mathcal{D}$ &\\specialcell{Algorithm \\ref{alg:inverse_v} and LU decomposition}& \\specialcell{$\\CalO(n\\log n)$ }\\\\\\hline"
+  },
+  {
+   "file": "POMS_Template_V1.tex",
+   "line": 887,
+   "token": "@ref(alg:inverse_v)",
+   "wrapper": "specialcell",
+   "context": "$\\text{Trace}$ &\\specialcell{Algorithm \\ref{alg:inverse_v} and \\ref{alg:trace_rand}  }& \\specialcell{$\\CalO(n\\log n)$}\\\\\\hline"
+  },
+  {
+   "file": "POMS_Template_V1.tex",
+   "line": 887,
+   "token": "@ref(alg:trace_rand)",
+   "wrapper": "?",
+   "context": "$\\text{Trace}$ &\\specialcell{Algorithm \\ref{alg:inverse_v} and \\ref{alg:trace_rand}  }& \\specialcell{$\\CalO(n\\log n)$}\\\\\\hline"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.03728,
+ "bibliography": {
+  "state": "complete",
+  "entries": 139
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coverage": 0.01558,
+ "bibliography": {
+  "state": "complete",
+  "entries": 16
+ },
+ "diagnostics": [
+  {
+   "code": "XT1009",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "definitions.xtex",
+   "span": {
+    "file": "wacv17 17.41.04/main.xtex",
+    "offset": 1117,
+    "length": 27,
+    "line": 35,
+    "column": 1
+   },
+   "message": "import path `definitions.xtex` does not resolve",
+   "related": []
+  }
+ ]
+}

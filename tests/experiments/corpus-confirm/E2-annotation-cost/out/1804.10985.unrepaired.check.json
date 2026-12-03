@@ -1,0 +1,132 @@
+{
+ "coverage": 0.029258,
+ "bibliography": {
+  "state": "complete",
+  "entries": 36
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "alg-line-7",
+   "span": {
+    "file": "polynomial.xtex",
+    "offset": 17865,
+    "length": 10,
+    "line": 411,
+    "column": 15
+   },
+   "message": "identifier `alg-line-7` is not declared \u2014 did you mean `alg-line-1`?",
+   "related": [
+    {
+     "message": "`alg-line-1` is declared here",
+     "span": {
+      "file": "polynomial.xtex",
+      "offset": 6987,
+      "length": 10,
+      "line": 169,
+      "column": 80
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "polynomial.xtex",
+    "offset": 7291,
+    "length": 15,
+    "line": 178,
+    "column": 15
+   },
+   "message": "`@id(alg-line-7)` is inside an argument of `\\proc`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "polynomial.xtex",
+    "offset": 7371,
+    "length": 15,
+    "line": 179,
+    "column": 63
+   },
+   "message": "`@id(alg-line-8)` is inside an argument of `\\proc`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "polynomial.xtex",
+    "offset": 7498,
+    "length": 16,
+    "line": 182,
+    "column": 40
+   },
+   "message": "`@id(alg-line-10)` is inside an argument of `\\proc`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "polynomial.xtex",
+    "offset": 7581,
+    "length": 16,
+    "line": 183,
+    "column": 67
+   },
+   "message": "`@id(alg-line-11)` is inside an argument of `\\proc`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "polynomial.xtex",
+    "offset": 7662,
+    "length": 16,
+    "line": 184,
+    "column": 63
+   },
+   "message": "`@id(alg-line-12)` is inside an argument of `\\proc`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "polynomial.xtex",
+    "offset": 14107,
+    "length": 11,
+    "line": 355,
+    "column": 28
+   },
+   "message": "`@cite(KS88)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

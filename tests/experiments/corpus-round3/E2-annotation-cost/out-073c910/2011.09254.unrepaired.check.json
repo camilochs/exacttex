@@ -1,0 +1,36 @@
+{
+ "coverage": 0.01277,
+ "bibliography": {
+  "state": "complete",
+  "entries": 3
+ },
+ "diagnostics": [
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "equation",
+   "name": "profit",
+   "span": {
+    "file": "P0276.xtex",
+    "offset": 8887,
+    "length": 11,
+    "line": 162,
+    "column": 4
+   },
+   "message": "identifier `profit` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "P0276.xtex",
+      "offset": 8824,
+      "length": 11,
+      "line": 157,
+      "column": 4
+     }
+    }
+   ]
+  }
+ ]
+}

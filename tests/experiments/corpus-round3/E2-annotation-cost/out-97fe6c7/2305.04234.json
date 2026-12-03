@@ -1,0 +1,107 @@
+{
+ "paper": "2305.04234",
+ "main": "lmcs2023.tex",
+ "files": [
+  {
+   "file": "lmcs2023.tex",
+   "chars_before": 115462,
+   "chars_after": 115230,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 1
+  },
+  {
+   "file": "mymacros.tex",
+   "chars_before": 3362,
+   "chars_after": 3362,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 2,
+ "chars_before": 118824,
+ "chars_after": 118592,
+ "delta_pct": -0.19524675149801388,
+ "unrepaired": {
+  "chars_after": 118592,
+  "chars_before": 118824,
+  "converted_files": 2,
+  "check_exit": 0,
+  "coverage": 0.034319,
+  "bibliography": {
+   "state": "complete",
+   "entries": 22
+  },
+  "errors": 0,
+  "advisories": 4,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.19524675149801388
+ },
+ "stats": {
+  "cite_cmds_live": 37,
+  "cite_keys_live": 37,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 80,
+  "labels_outside_grammar": 0,
+  "refs_live": 68,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 30,
+  "float_envs": 25,
+  "cite_cmds_annotated": 35,
+  "cite_keys_annotated": 35,
+  "ids_annotated": 80,
+  "refs_annotated": 66,
+  "inputs_root": 1,
+  "inputs_imported": 1,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 4,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "lmcs2023.tex",
+   "line": 426,
+   "token": "@cite(federV03)",
+   "wrapper": "?",
+   "context": "\\begin{thmC}[\\cite{federV03}]\\label{th:monotone-hom-closed}"
+  },
+  {
+   "file": "lmcs2023.tex",
+   "line": 573,
+   "token": "@ref(th:gmmsnpineq_embeds_mmsnp)",
+   "wrapper": "?",
+   "context": "\\proof[Proof of Theorem~\\ref{th:gmmsnpineq_embeds_mmsnp}]"
+  },
+  {
+   "file": "lmcs2023.tex",
+   "line": 819,
+   "token": "@ref(th:gmsnp)",
+   "wrapper": "?",
+   "context": "\\proof[Proof of Theorem~\\ref{th:gmsnp}]"
+  },
+  {
+   "file": "lmcs2023.tex",
+   "line": 975,
+   "token": "@cite(federvardi1998)",
+   "wrapper": "?",
+   "context": "\\begin{thmC}[\\cite{federvardi1998}]\\label{th:np_subset_mmsnpineq}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.034319,
+ "bibliography": {
+  "state": "complete",
+  "entries": 22
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

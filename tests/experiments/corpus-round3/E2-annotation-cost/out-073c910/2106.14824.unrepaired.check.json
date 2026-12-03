@@ -1,0 +1,105 @@
+{
+ "coverage": 0.038548,
+ "bibliography": {
+  "state": "complete",
+  "entries": 35
+ },
+ "diagnostics": [
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "kalkbrener2005MF",
+   "span": {
+    "file": "_Second_revision_Risk_contributions_of_lambda_quantiles.xtex",
+    "offset": 9544,
+    "length": 16,
+    "line": 72,
+    "column": 1590
+   },
+   "message": "citation key `kalkbrener2005MF` is in no `.bib` this document declares, and `_Second_revision_Risk_contributions_of_lambda_quantiles.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "kalkbrener2005MF",
+   "span": {
+    "file": "_Second_revision_Risk_contributions_of_lambda_quantiles.xtex",
+    "offset": 89313,
+    "length": 16,
+    "line": 785,
+    "column": 944
+   },
+   "message": "citation key `kalkbrener2005MF` is in no `.bib` this document declares, and `_Second_revision_Risk_contributions_of_lambda_quantiles.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "_Second_revision_Risk_contributions_of_lambda_quantiles.xtex",
+    "offset": 62774,
+    "length": 15,
+    "line": 533,
+    "column": 32
+   },
+   "message": "`@ref(thm:tlqrc)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "_Second_revision_Risk_contributions_of_lambda_quantiles.xtex",
+    "offset": 129022,
+    "length": 10,
+    "line": 1149,
+    "column": 32
+   },
+   "message": "`@cite(d19)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "_Second_revision_Risk_contributions_of_lambda_quantiles.xtex",
+    "offset": 129699,
+    "length": 10,
+    "line": 1160,
+    "column": 38
+   },
+   "message": "`@cite(t99)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "_Second_revision_Risk_contributions_of_lambda_quantiles.xtex",
+    "offset": 131182,
+    "length": 10,
+    "line": 1186,
+    "column": 30
+   },
+   "message": "`@cite(t99)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

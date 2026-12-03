@@ -1,0 +1,985 @@
+{
+ "coverage": 0.051798,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`FaceMorph.bib` did not parse \u2014 a value opened at line 1019 is never closed"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 4307,
+    "length": 16,
+    "line": 79,
+    "column": 179
+   },
+   "message": "citation checking unavailable: `FaceMorph.bib` did not parse \u2014 a value opened at line 1019 is never closed",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 23819,
+    "length": 18,
+    "line": 196,
+    "column": 18
+   },
+   "message": "`@cite(Ferrara2014)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 23939,
+    "length": 18,
+    "line": 198,
+    "column": 18
+   },
+   "message": "`@cite(Ferrara2016)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 24067,
+    "length": 22,
+    "line": 201,
+    "column": 22
+   },
+   "message": "`@cite(Raghavendra2016)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 24196,
+    "length": 21,
+    "line": 203,
+    "column": 20
+   },
+   "message": "`@cite(visapp17_Morph)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 24393,
+    "length": 16,
+    "line": 205,
+    "column": 19
+   },
+   "message": "`@cite(Scher2017)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 24554,
+    "length": 26,
+    "line": 207,
+    "column": 22
+   },
+   "message": "`@cite(raghavendra2017face)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 24731,
+    "length": 34,
+    "line": 209,
+    "column": 22
+   },
+   "message": "`@cite(raghavendra2017transferable)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 24886,
+    "length": 17,
+    "line": 211,
+    "column": 24
+   },
+   "message": "`@cite(Gomez_2017)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 24984,
+    "length": 29,
+    "line": 213,
+    "column": 13
+   },
+   "message": "`@cite(Biometix_MorphDatabase)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 25097,
+    "length": 22,
+    "line": 215,
+    "column": 18
+   },
+   "message": "`@cite(ferrara2018face)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 25238,
+    "length": 13,
+    "line": 217,
+    "column": 16
+   },
+   "message": "`@cite(MorGAN)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 25347,
+    "length": 18,
+    "line": 219,
+    "column": 22
+   },
+   "message": "`@cite(RagCVIP2018)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 25509,
+    "length": 21,
+    "line": 221,
+    "column": 19
+   },
+   "message": "`@cite(PRNU_TBIOM2019)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 25874,
+    "length": 30,
+    "line": 225,
+    "column": 18
+   },
+   "message": "`@cite(ferrara_decoupling_2019)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 26012,
+    "length": 23,
+    "line": 227,
+    "column": 19
+   },
+   "message": "`@cite(scherhag2020deep)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 26220,
+    "length": 24,
+    "line": 229,
+    "column": 16
+   },
+   "message": "`@cite(Jag_ABC_gate_2019)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 26363,
+    "length": 26,
+    "line": 231,
+    "column": 20
+   },
+   "message": "`@cite(Venkatesh_2020_IJCB)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 26506,
+    "length": 26,
+    "line": 233,
+    "column": 20
+   },
+   "message": "`@cite(StyleGAN_morph_2020)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 26651,
+    "length": 25,
+    "line": 235,
+    "column": 15
+   },
+   "message": "`@cite(Raja2020MorphingAD)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 26843,
+    "length": 30,
+    "line": 237,
+    "column": 26
+   },
+   "message": "`@cite(MeiNGAN-morph-FRVT-2020)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 42649,
+    "length": 22,
+    "line": 322,
+    "column": 43
+   },
+   "message": "`@cite(Raghavendra2016)` is inside an argument of `\\multirow`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 43150,
+    "length": 21,
+    "line": 326,
+    "column": 22
+   },
+   "message": "`@cite(visapp17_Morph)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 43299,
+    "length": 34,
+    "line": 328,
+    "column": 39
+   },
+   "message": "`@cite(neubert2017Imagedegradation)` is inside an argument of `\\multirow`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 43671,
+    "length": 34,
+    "line": 331,
+    "column": 20
+   },
+   "message": "`@cite(seibold2017ONLYVGGdetection)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 43831,
+    "length": 26,
+    "line": 333,
+    "column": 24
+   },
+   "message": "`@cite(raghavendra2017face)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 43977,
+    "length": 27,
+    "line": 335,
+    "column": 18
+   },
+   "message": "`@cite(asaad2017topological)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 44129,
+    "length": 16,
+    "line": 337,
+    "column": 21
+   },
+   "message": "`@cite(Scher2017)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 44310,
+    "length": 40,
+    "line": 339,
+    "column": 21
+   },
+   "message": "`@cite(Kraetzer:2017:MAP:3082031.3083244)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 44458,
+    "length": 34,
+    "line": 341,
+    "column": 24
+   },
+   "message": "`@cite(raghavendra2017transferable)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 44912,
+    "length": 21,
+    "line": 345,
+    "column": 59
+   },
+   "message": "`@cite(StirTrace_2018)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 45059,
+    "length": 11,
+    "line": 347,
+    "column": 20
+   },
+   "message": "`@cite(PRNU)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 45194,
+    "length": 18,
+    "line": 349,
+    "column": 24
+   },
+   "message": "`@cite(RagCVIP2018)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 45334,
+    "length": 25,
+    "line": 351,
+    "column": 24
+   },
+   "message": "`@cite(IWBF2017_StirTrace)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 45476,
+    "length": 28,
+    "line": 353,
+    "column": 20
+   },
+   "message": "`@cite(seibold2018reflection)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 45609,
+    "length": 17,
+    "line": 355,
+    "column": 22
+   },
+   "message": "`@cite(BenfordLaw)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 45778,
+    "length": 28,
+    "line": 357,
+    "column": 20
+   },
+   "message": "`@cite(Neubert2018ReducingTF)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 46108,
+    "length": 24,
+    "line": 361,
+    "column": 21
+   },
+   "message": "`@cite(FeatureDifference)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 46384,
+    "length": 24,
+    "line": 363,
+    "column": 20
+   },
+   "message": "`@cite(naser_fusion_2019)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 46523,
+    "length": 28,
+    "line": 365,
+    "column": 20
+   },
+   "message": "`@cite(Matteo_PrintScan_2019)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 46672,
+    "length": 25,
+    "line": 367,
+    "column": 21
+   },
+   "message": "`@cite(Ulrich_fusion_2018)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 46898,
+    "length": 24,
+    "line": 369,
+    "column": 19
+   },
+   "message": "`@cite(PRNU_Debiasi_2018)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 47046,
+    "length": 26,
+    "line": 371,
+    "column": 20
+   },
+   "message": "`@cite(seibold2018accurate)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 47206,
+    "length": 34,
+    "line": 373,
+    "column": 41
+   },
+   "message": "`@cite(DeepResidualNoise_IPTA_2019)` is inside an argument of `\\multirow`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 47603,
+    "length": 21,
+    "line": 376,
+    "column": 21
+   },
+   "message": "`@cite(PRNU_TBIOM2019)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 47739,
+    "length": 27,
+    "line": 378,
+    "column": 22
+   },
+   "message": "`@cite(Dempster_Shafer_2019)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 47926,
+    "length": 18,
+    "line": 380,
+    "column": 24
+   },
+   "message": "`@cite(RagISBA2019)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 48060,
+    "length": 29,
+    "line": 382,
+    "column": 20
+   },
+   "message": "`@cite(eMRTD_MAD_Neubert_2019)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 48311,
+    "length": 34,
+    "line": 384,
+    "column": 26
+   },
+   "message": "`@cite(StyleYourMorph_Ceibold_2019)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 48500,
+    "length": 26,
+    "line": 386,
+    "column": 22
+   },
+   "message": "`@cite(Venkatesh_2020_WACV)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 48652,
+    "length": 28,
+    "line": 388,
+    "column": 22
+   },
+   "message": "`@cite(EnsembleFeatures_2020)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 57857,
+    "length": 22,
+    "line": 450,
+    "column": 22
+   },
+   "message": "`@cite(ferrara2018face)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 57993,
+    "length": 22,
+    "line": 452,
+    "column": 22
+   },
+   "message": "`@cite(ferrara2018face)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 58121,
+    "length": 23,
+    "line": 454,
+    "column": 23
+   },
+   "message": "`@cite(Facial_LandMarks)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 58376,
+    "length": 24,
+    "line": 457,
+    "column": 23
+   },
+   "message": "`@cite(FeatureDifference)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 58795,
+    "length": 24,
+    "line": 462,
+    "column": 20
+   },
+   "message": "`@cite(naser_fusion_2019)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 59293,
+    "length": 35,
+    "line": 467,
+    "column": 20
+   },
+   "message": "`@cite(MAD_LandmarkShift_Naser_2019)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 59449,
+    "length": 16,
+    "line": 469,
+    "column": 19
+   },
+   "message": "`@cite(Peng_2019)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 59604,
+    "length": 23,
+    "line": 471,
+    "column": 23
+   },
+   "message": "`@cite(scherhag2020deep)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 59798,
+    "length": 19,
+    "line": 473,
+    "column": 41
+   },
+   "message": "`@cite(SEIBOLD_2020)` is inside an argument of `\\multirow`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 60158,
+    "length": 26,
+    "line": 476,
+    "column": 21
+   },
+   "message": "`@cite(BorderCtrl_MAD_2020)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

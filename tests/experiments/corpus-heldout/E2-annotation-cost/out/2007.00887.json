@@ -1,0 +1,418 @@
+{
+ "paper": "2007.00887",
+ "main": "review-main.tex",
+ "files": [
+  {
+   "file": "review-main.tex",
+   "chars_before": 102020,
+   "chars_after": 101978,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 102020,
+ "chars_after": 101978,
+ "delta_pct": -0.041168398353264066,
+ "unrepaired": {
+  "chars_after": 101963,
+  "chars_before": 102020,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.017418,
+  "bibliography": {
+   "state": "complete",
+   "entries": 115
+  },
+  "errors": 5,
+  "advisories": 43,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.05587139776514409
+ },
+ "stats": {
+  "cite_cmds_live": 135,
+  "cite_keys_live": 150,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 11,
+  "other_cite_cmds": 0,
+  "labels_live": 19,
+  "labels_outside_grammar": 0,
+  "refs_live": 21,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 11,
+  "cite_cmds_annotated": 86,
+  "cite_keys_annotated": 86,
+  "ids_annotated": 14,
+  "refs_annotated": 16,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 5,
+  "leaks_reverted": 43,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "review-main.tex",
+   "line": 145,
+   "token": "@id(Tab:02)",
+   "wrapper": "processtable",
+   "context": "\\processtable{Summary of methods for identifying cancer drivers \\label{Tab:02}} {\\begin{tabular}{llll}\\toprule"
+  },
+  {
+   "file": "review-main.tex",
+   "line": 148,
+   "token": "@citep(RN233)",
+   "wrapper": "?",
+   "context": "&\\specialcell[t]{Mutation-based methods\\\\(Using mutation significance)}& MutSigCV \\citep{RN233} & \\specialcell[t]{Assesses the significance of mutations in DNA "
+  },
+  {
+   "file": "review-main.tex",
+   "line": 149,
+   "token": "@citep(XRN245)",
+   "wrapper": "?",
+   "context": "&\\specialcell[t]{Mutation-based methods\\\\(Using functional impact\\\\of mutations)}& OncodriveFM \\citep{XRN245}& \\specialcell[t]{Uses the functional impact of mut"
+  },
+  {
+   "file": "review-main.tex",
+   "line": 150,
+   "token": "@citep(XRN344)",
+   "wrapper": "?",
+   "context": "&& OncodriveFML \\citep{XRN344} & \\specialcell[t]{Uses the functional impact of gene mutations to reveal both coding and non-coding\\\\cancer drivers.}\\\\"
+  },
+  {
+   "file": "review-main.tex",
+   "line": 151,
+   "token": "@citep(RN232)",
+   "wrapper": "?",
+   "context": "&& DriverML \\citep{RN232} & \\specialcell[t]{Uses the functional impact of mutations to unravel cancer drivers through a\\\\supervised machine learning approach.}\\"
+  },
+  {
+   "file": "review-main.tex",
+   "line": 152,
+   "token": "@citep(RN234)",
+   "wrapper": "?",
+   "context": "&\\specialcell[t]{Mutation-based methods\\\\(Using location of mutations)}& ActiveDriver \\citep{RN234} & \\specialcell[t]{Looks at the enrichment of mutations in ex"
+  },
+  {
+   "file": "review-main.tex",
+   "line": 153,
+   "token": "@citep(XRN246)",
+   "wrapper": "?",
+   "context": "&& OncodriveCLUST \\citep{XRN246} & \\specialcell[t]{Detects cancer genes with a large bias in clustering mutations based on the idea\\\\ that gain-of-function muta"
+  },
+  {
+   "file": "review-main.tex",
+   "line": 154,
+   "token": "@citep(XRN234)",
+   "wrapper": "?",
+   "context": "&\\specialcell[t]{Mutation-based methods\\\\(Others: Combining with\\\\gene expression, pathways)}& IntOGen-mutations \\citep{XRN234} & \\specialcell[t]{Uses somatic m"
+  },
+  {
+   "file": "review-main.tex",
+   "line": 154,
+   "token": "@citep(XRN245)",
+   "wrapper": "specialcell",
+   "context": "&\\specialcell[t]{Mutation-based methods\\\\(Others: Combining with\\\\gene expression, pathways)}& IntOGen-mutations \\citep{XRN234} & \\specialcell[t]{Uses somatic m"
+  },
+  {
+   "file": "review-main.tex",
+   "line": 154,
+   "token": "@citep(XRN246)",
+   "wrapper": "?",
+   "context": "&\\specialcell[t]{Mutation-based methods\\\\(Others: Combining with\\\\gene expression, pathways)}& IntOGen-mutations \\citep{XRN234} & \\specialcell[t]{Uses somatic m"
+  },
+  {
+   "file": "review-main.tex",
+   "line": 155,
+   "token": "@citep(XRN253)",
+   "wrapper": "?",
+   "context": "&& PathScan \\citep{XRN253} & \\specialcell[t]{Combines genomic mutations with the information of genes in known pathways to\\\\uncover cancer driver genes.}\\\\"
+  },
+  {
+   "file": "review-main.tex",
+   "line": 156,
+   "token": "@citep(XRN257)",
+   "wrapper": "?",
+   "context": "&& Sakoparnig et al. \\citep{XRN257} & \\specialcell[t]{Introduces a computational method to detect genomic alterations with low\\\\ occurrence frequencies based on"
+  },
+  {
+   "file": "review-main.tex",
+   "line": 157,
+   "token": "@citep(XRN226)",
+   "wrapper": "?",
+   "context": "&& CONEXIC \\citep{XRN226} & \\specialcell[t]{Applies a score-guided search to detect combinations of modulators which reflect\\\\ the expression of a gene module i"
+  },
+  {
+   "file": "review-main.tex",
+   "line": 158,
+   "token": "@citep(XRN238)",
+   "wrapper": "?",
+   "context": "&& ncDriver \\citep{XRN238} & \\specialcell[t]{Screens non-coding mutations with conservations and cancer specificity to reveal\\\\non-coding cancer drivers.}\\\\"
+  },
+  {
+   "file": "review-main.tex",
+   "line": 159,
+   "token": "@citep(XRN165)",
+   "wrapper": "?",
+   "context": "&\\specialcell[t]{Network-based methods}& Vinayagam et al. \\citep{XRN165} & \\specialcell[t]{Applies controllability analysis on the directed network of human pro"
+  },
+  {
+   "file": "review-main.tex",
+   "line": 160,
+   "token": "@citep(RN228)",
+   "wrapper": "?",
+   "context": "&& CBNA \\citep{RN228} & \\specialcell[t]{Identifies coding and miRNA cancer drivers by analysing the controllability of the\\\\miRNA-TF-mRNA network and mutation d"
+  },
+  {
+   "file": "review-main.tex",
+   "line": 161,
+   "token": "@citep(RN241)",
+   "wrapper": "?",
+   "context": "&& DriverNet \\citep{RN241} & \\specialcell[t]{Uncovers cancer drivers by evaluating the influence of mutations on transcriptional\\\\networks in cancer.}\\\\"
+  },
+  {
+   "file": "review-main.tex",
+   "line": 163,
+   "token": "@citep(XRN235)",
+   "wrapper": "?",
+   "context": "&\\specialcell[t]{Using mutual exclusivity\\\\of mutations}& CoMEt \\citep{XRN235} & \\specialcell[t]{Identifies cancer genes by using the exact statistical test to "
+  },
+  {
+   "file": "review-main.tex",
+   "line": 164,
+   "token": "@citep(RN242)",
+   "wrapper": "?",
+   "context": "&& WeSME \\citep{RN242} & \\specialcell[t]{Discovers cancer drivers by evaluating the mutual exclusivity of mutations of gene\\\\pairs.}\\\\"
+  },
+  {
+   "file": "review-main.tex",
+   "line": 165,
+   "token": "@citep(XRN252)",
+   "wrapper": "?",
+   "context": "&& MEMo \\citep{XRN252} & \\specialcell[t]{Analyses mutual exclusivity of mutated genes in subnetworks to identify mutual\\\\exclusivity modules in cancer.}\\\\"
+  },
+  {
+   "file": "review-main.tex",
+   "line": 166,
+   "token": "@citep(XRN228)",
+   "wrapper": "?",
+   "context": "&\\specialcell[t]{Others: Using mutations,\\\\gene expression, gene network}& iMCMC \\citep{XRN228} & \\specialcell[t]{Uses the cancer genomic data including mutatio"
+  },
+  {
+   "file": "review-main.tex",
+   "line": 167,
+   "token": "@citep(XRN255)",
+   "wrapper": "?",
+   "context": "&& NetBox \\citep{XRN255} & \\specialcell[t]{Uses biological networks to assess network modules statistically and identify core\\\\pathways in GBM.}\\\\"
+  },
+  {
+   "file": "review-main.tex",
+   "line": 168,
+   "token": "@citep(XRN254)",
+   "wrapper": "?",
+   "context": "&& TieDIE \\citep{XRN254} & \\specialcell[t]{Applies network diffusion to discover the relationship of genomic events and changes\\\\in cancer subtypes.}\\\\"
+  },
+  {
+   "file": "review-main.tex",
+   "line": 169,
+   "token": "@citep(XRN236)",
+   "wrapper": "?",
+   "context": "&& Hamilton et al. \\citep{XRN236} & \\specialcell[t]{Uses the pan-cancer dataset of TCGA and the miRNA target data of AGO-CLIP to\\\\detect a pan-cancer oncogenic "
+  },
+  {
+   "file": "review-main.tex",
+   "line": 171,
+   "token": "@citep(XRN237)",
+   "wrapper": "?",
+   "context": "&& DawnRank \\citep{XRN237} & \\specialcell[t]{A ranking framework which applies PageRank to evaluate the impact of genes in\\\\ an interaction network to detect ca"
+  },
+  {
+   "file": "review-main.tex",
+   "line": 172,
+   "token": "@citep(RN243)",
+   "wrapper": "?",
+   "context": "&& SCS \\citep{RN243} & \\specialcell[t]{Detects the minimal set of mutated genes controlling the maximal differentially\\\\expressed genes as cancer drivers.}\\\\"
+  },
+  {
+   "file": "review-main.tex",
+   "line": 173,
+   "token": "@citep(RN244)",
+   "wrapper": "?",
+   "context": "&& PNC \\citep{RN244} & \\specialcell[t]{Identifies cancer drivers as the minimum gene set which covers all the edges based on\\\\a bipartite graph.}\\\\"
+  },
+  {
+   "file": "review-main.tex",
+   "line": 328,
+   "token": "@id(Tab:03)",
+   "wrapper": "processtable",
+   "context": "\\processtable{Summary of resources for identifying cancer drivers and validating the predicted results \\label{Tab:03}} {\\begin{tabular}{llll}\\toprule"
+  },
+  {
+   "file": "review-main.tex",
+   "line": 331,
+   "token": "@citep(XRN333)",
+   "wrapper": "?",
+   "context": "& TCGA \\citep{XRN333}&\\specialcell[t]{\\href{https://www.cancer.gov/about-nci/organization/ccg/research/structural-genomics/tcga}{https://www.cancer.gov/about-nc"
+  },
+  {
+   "file": "review-main.tex",
+   "line": 332,
+   "token": "@citep(XRN276)",
+   "wrapper": "?",
+   "context": "& ICGC \\citep{XRN276}&\\specialcell[t]{\\href{https://icgc.org/}{https://icgc.org/}} & \\specialcell[t]{A data portal of cancer gemomics of 50 cancer types.}\\\\"
+  },
+  {
+   "file": "review-main.tex",
+   "line": 333,
+   "token": "@citep(XRN278)",
+   "wrapper": "?",
+   "context": "& cBioPortal \\citep{XRN278}&\\specialcell[t]{\\href{http://www.cbioportal.org/}{http://www.cbioportal.org/}} & \\specialcell[t]{A web interface for accessing cance"
+  },
+  {
+   "file": "review-main.tex",
+   "line": 334,
+   "token": "@citep(XRN285)",
+   "wrapper": "?",
+   "context": "& Cancer3D \\citep{XRN285}&\\specialcell[t]{\\href{http://cancer3d.org/search}{http://cancer3d.org/search}} & \\specialcell[t]{Contains mutations of more than 14,70"
+  },
+  {
+   "file": "review-main.tex",
+   "line": 334,
+   "token": "@citep(XRN286)",
+   "wrapper": "specialcell",
+   "context": "& Cancer3D \\citep{XRN285}&\\specialcell[t]{\\href{http://cancer3d.org/search}{http://cancer3d.org/search}} & \\specialcell[t]{Contains mutations of more than 14,70"
+  },
+  {
+   "file": "review-main.tex",
+   "line": 335,
+   "token": "@citep(XRN287)",
+   "wrapper": "?",
+   "context": "& CCLE \\citep{XRN287}&\\specialcell[t]{\\href{https://portals.broadinstitute.org/ccle}{https://portals.broadinstitute.org/ccle}} & \\specialcell[t]{Includes SNVs, "
+  },
+  {
+   "file": "review-main.tex",
+   "line": 336,
+   "token": "@citep(XRN279)",
+   "wrapper": "?",
+   "context": "& COSMIC \\citep{XRN279}&\\specialcell[t]{\\href{https://cancer.sanger.ac.uk/cosmic}{https://cancer.sanger.ac.uk/cosmic}} & \\specialcell[t]{Contains cancer mutatio"
+  },
+  {
+   "file": "review-main.tex",
+   "line": 338,
+   "token": "@citep(XRN270)",
+   "wrapper": "?",
+   "context": "& CGC \\citep{XRN270}&\\specialcell[t]{\\href{https://cancer.sanger.ac.uk/census}{https://cancer.sanger.ac.uk/census}} & \\specialcell[t]{Provides a list of cancer "
+  },
+  {
+   "file": "review-main.tex",
+   "line": 339,
+   "token": "@citep(XRN281)",
+   "wrapper": "?",
+   "context": "& AGCOH \\citep{XRN281}&\\specialcell[t]{\\href{http://atlasgeneticsoncology.org/}{http://atlasgeneticsoncology.org/}} & \\specialcell[t]{Contains about 1,500 cance"
+  },
+  {
+   "file": "review-main.tex",
+   "line": 340,
+   "token": "@cite(XRN282)",
+   "wrapper": "?",
+   "context": "& NCG \\cite{XRN282}&\\specialcell[t]{\\href{http://ncg.kcl.ac.uk/}{http://ncg.kcl.ac.uk/}} & \\specialcell[t]{Comprises more than 500 known cancer genes and over 1"
+  },
+  {
+   "file": "review-main.tex",
+   "line": 341,
+   "token": "@citep(XRN284)",
+   "wrapper": "?",
+   "context": "& DGIdb \\citep{XRN284}&\\specialcell[t]{\\href{http://www.dgidb.org/}{http://www.dgidb.org/}} & \\specialcell[t]{Includes cancer drivers and drug-gene interactions"
+  },
+  {
+   "file": "review-main.tex",
+   "line": 342,
+   "token": "@citep(XRN295)",
+   "wrapper": "?",
+   "context": "& OncomiR  \\citep{XRN295}&\\specialcell[t]{\\href{http://www.oncomir.org/}{http://www.oncomir.org/}} & \\specialcell[t]{A web interface for investigating miRNA dys"
+  },
+  {
+   "file": "review-main.tex",
+   "line": 390,
+   "token": "@id(Tab:F1Socre)",
+   "wrapper": "processtable",
+   "context": "\\processtable{$F_1 Score$ of the eight methods in predicting drivers for the five cancer types \\label{Tab:F1Socre}} {\\begin{tabular}{clrrrrr}\\toprule"
+  },
+  {
+   "file": "review-main.tex",
+   "line": 424,
+   "token": "@id(Tab:GO)",
+   "wrapper": "processtable",
+   "context": "\\processtable{GO biological processes involved in breast cancer in which the predicted cancer drivers are enriched \\label{Tab:GO}} {\\begin{tabular}{lrr}\\toprule"
+  },
+  {
+   "file": "review-main.tex",
+   "line": 440,
+   "token": "@id(Tab:KEGG)",
+   "wrapper": "processtable",
+   "context": "\\processtable{KEGG pathways involved in breast cancer in which the predicted cancer drivers are enriched \\label{Tab:KEGG}} {\\begin{tabular}{lrr}\\toprule"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "Tab:02",
+   "file": "review-main.xtex",
+   "line": 91,
+   "message": "identifier `Tab:02` is not declared",
+   "classification": "compiler-unreachable: \\label{Tab:02} exists (3x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "Tab:03",
+   "file": "review-main.xtex",
+   "line": 348,
+   "message": "identifier `Tab:03` is not declared",
+   "classification": "compiler-unreachable: \\label{Tab:03} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "Tab:F1Socre",
+   "file": "review-main.xtex",
+   "line": 377,
+   "message": "identifier `Tab:F1Socre` is not declared",
+   "classification": "compiler-unreachable: \\label{Tab:F1Socre} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "Tab:GO",
+   "file": "review-main.xtex",
+   "line": 418,
+   "message": "identifier `Tab:GO` is not declared",
+   "classification": "compiler-unreachable: \\label{Tab:GO} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "Tab:KEGG",
+   "file": "review-main.xtex",
+   "line": 418,
+   "message": "identifier `Tab:KEGG` is not declared",
+   "classification": "compiler-unreachable: \\label{Tab:KEGG} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.016759,
+ "bibliography": {
+  "state": "complete",
+  "entries": 115
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

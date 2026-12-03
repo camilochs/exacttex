@@ -1,0 +1,308 @@
+{
+ "coverage": 0.024992,
+ "bibliography": {
+  "state": "complete",
+  "entries": 32
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "line:guard1",
+   "span": {
+    "file": "fastfloat.xtex",
+    "offset": 30264,
+    "length": 11,
+    "line": 326,
+    "column": 25
+   },
+   "message": "identifier `line:guard1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "line:guard2",
+   "span": {
+    "file": "fastfloat.xtex",
+    "offset": 30286,
+    "length": 11,
+    "line": 326,
+    "column": 47
+   },
+   "message": "identifier `line:guard2` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "line:failure",
+   "span": {
+    "file": "fastfloat.xtex",
+    "offset": 31296,
+    "length": 12,
+    "line": 330,
+    "column": 24
+   },
+   "message": "identifier `line:failure` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "line:binaryexponenttoosmall",
+   "span": {
+    "file": "fastfloat.xtex",
+    "offset": 31928,
+    "length": 27,
+    "line": 333,
+    "column": 24
+   },
+   "message": "identifier `line:binaryexponenttoosmall` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "line:subnormal",
+   "span": {
+    "file": "fastfloat.xtex",
+    "offset": 32074,
+    "length": 14,
+    "line": 334,
+    "column": 24
+   },
+   "message": "identifier `line:subnormal` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "line:smallerthanone",
+   "span": {
+    "file": "fastfloat.xtex",
+    "offset": 32225,
+    "length": 19,
+    "line": 335,
+    "column": 24
+   },
+   "message": "identifier `line:smallerthanone` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "line:roundoverflow",
+   "span": {
+    "file": "fastfloat.xtex",
+    "offset": 33049,
+    "length": 18,
+    "line": 338,
+    "column": 83
+   },
+   "message": "identifier `line:roundoverflow` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "line:inf",
+   "span": {
+    "file": "fastfloat.xtex",
+    "offset": 33196,
+    "length": 8,
+    "line": 338,
+    "column": 230
+   },
+   "message": "identifier `line:inf` is not declared \u2014 did you mean `line:one`?",
+   "related": [
+    {
+     "message": "`line:one` is declared here",
+     "span": {
+      "file": "fastfloat.xtex",
+      "offset": 48847,
+      "length": 8,
+      "line": 543,
+      "column": 40
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "line:smallerthanone",
+   "span": {
+    "file": "fastfloat.xtex",
+    "offset": 71490,
+    "length": 19,
+    "line": 749,
+    "column": 203
+   },
+   "message": "identifier `line:smallerthanone` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1005",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "seznec2011new",
+   "span": {
+    "file": "fastfloat.xtex",
+    "offset": 116696,
+    "length": 13,
+    "line": 1293,
+    "column": 327
+   },
+   "message": "citation key `seznec2011new` is not in the bibliography",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "fastfloat.xtex",
+    "offset": 33764,
+    "length": 16,
+    "line": 346,
+    "column": 27
+   },
+   "message": "`@id(line:guard1)` is inside an argument of `\\IIf`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "fastfloat.xtex",
+    "offset": 33831,
+    "length": 16,
+    "line": 348,
+    "column": 15
+   },
+   "message": "`@id(line:guard2)` is inside an argument of `\\IIf`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "fastfloat.xtex",
+    "offset": 34372,
+    "length": 17,
+    "line": 352,
+    "column": 58
+   },
+   "message": "`@id(line:failure)` is inside an argument of `\\IIf`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "fastfloat.xtex",
+    "offset": 34876,
+    "length": 32,
+    "line": 356,
+    "column": 61
+   },
+   "message": "`@id(line:binaryexponenttoosmall)` is inside an argument of `\\IIf`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "fastfloat.xtex",
+    "offset": 34948,
+    "length": 19,
+    "line": 360,
+    "column": 5
+   },
+   "message": "`@id(line:subnormal)` is inside an argument of `\\If`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "fastfloat.xtex",
+    "offset": 35358,
+    "length": 24,
+    "line": 366,
+    "column": 5
+   },
+   "message": "`@id(line:smallerthanone)` is inside an argument of `\\If`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "fastfloat.xtex",
+    "offset": 35798,
+    "length": 23,
+    "line": 371,
+    "column": 6
+   },
+   "message": "`@id(line:roundoverflow)` is inside an argument of `\\IIf`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "fastfloat.xtex",
+    "offset": 35919,
+    "length": 13,
+    "line": 374,
+    "column": 6
+   },
+   "message": "`@id(line:inf)` is inside an argument of `\\IIf`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

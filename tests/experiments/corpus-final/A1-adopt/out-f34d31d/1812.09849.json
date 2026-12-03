@@ -1,0 +1,41 @@
+{
+ "paper": "1812.09849",
+ "main": "elsarticle-template.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "elsarticle-template.tex",
+   "converted": true,
+   "citations": 38,
+   "citation_keys": 46,
+   "ids": 20,
+   "refs": 11,
+   "imports": 0,
+   "left": 62,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a star or an optional argument keeps the citation as written": 17,
+  "a key is outside the grammar's bibkey, or the list carries spaces": 2,
+  "the identifier is outside the grammar's ident": 43
+ },
+ "check_exit": 1,
+ "coverage": 0.020017,
+ "bibliography": {
+  "state": "complete",
+  "entries": 37
+ },
+ "errors": [
+  {
+   "code": "XT1005",
+   "name": "Regenauer_Lieb_2003",
+   "file": "elsarticle-template.xtex",
+   "line": 121,
+   "message": "citation key `Regenauer_Lieb_2003` is not in the bibliography"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

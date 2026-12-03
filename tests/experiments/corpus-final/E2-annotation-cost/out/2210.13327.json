@@ -1,0 +1,547 @@
+{
+ "paper": "2210.13327",
+ "main": "DKN_main_supp.tex",
+ "files": [
+  {
+   "file": "DKN_main_supp.tex",
+   "chars_before": 136380,
+   "chars_after": 136190,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 1
+  },
+  {
+   "file": "shortcuts.tex",
+   "chars_before": 22821,
+   "chars_after": 22821,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 2,
+ "chars_before": 159201,
+ "chars_after": 159011,
+ "delta_pct": -0.11934598400763814,
+ "unrepaired": {
+  "chars_after": 159005,
+  "chars_before": 159201,
+  "converted_files": 2,
+  "check_exit": 1,
+  "coverage": 0.018507,
+  "bibliography": {
+   "state": "complete",
+   "entries": 196
+  },
+  "errors": 1,
+  "advisories": 24,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.12311480455524777
+ },
+ "stats": {
+  "cite_cmds_live": 34,
+  "cite_keys_live": 40,
+  "cite_with_optarg_or_star": 3,
+  "cite_keys_outside_grammar": 3,
+  "other_cite_cmds": 0,
+  "labels_live": 71,
+  "labels_outside_grammar": 3,
+  "refs_live": 141,
+  "refs_outside_grammar": 22,
+  "other_ref_cmds": 29,
+  "float_envs": 11,
+  "cite_cmds_annotated": 28,
+  "cite_keys_annotated": 28,
+  "ids_annotated": 66,
+  "refs_annotated": 109,
+  "inputs_root": 1,
+  "inputs_imported": 1,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 2,
+  "leaks_reverted": 10,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "DKN_main_supp.tex",
+   "line": 692,
+   "token": "@ref(alg)",
+   "wrapper": "tbl",
+   "context": "\\tbl{A comparison between Alternating Minimization Algorithm (Algorithm \\ref{alg} ) and Adam.}{%"
+  },
+  {
+   "file": "DKN_main_supp.tex",
+   "line": 696,
+   "token": "@ref(alg)",
+   "wrapper": "?",
+   "context": "\\multirow{2}{*}{Estimation} & Algorithm \\ref{alg} & 0.036 (0.002) & 0.035 (0.001) & 0.034 (0.001) \\\\"
+  },
+  {
+   "file": "DKN_main_supp.tex",
+   "line": 698,
+   "token": "@ref(alg)",
+   "wrapper": "?",
+   "context": "\\multirow{2}{*}{Prediction} & Algorithm \\ref{alg} & 9.952 (0.818) & 9.791 (0.462) & 9.890 (0.392) \\\\"
+  },
+  {
+   "file": "DKN_main_supp.tex",
+   "line": 700,
+   "token": "@ref(alg)",
+   "wrapper": "?",
+   "context": "\\multirow{2}{*}{Time}       & Algorithm \\ref{alg} & 3.517 (0.234) & 5.770 (0.059) & 13.64 (1.629) \\\\"
+  },
+  {
+   "file": "DKN_main_supp.tex",
+   "line": 956,
+   "token": "@ref(lm-rip)",
+   "wrapper": "noindent",
+   "context": "\\noindent{\\bf Proof of Lemma \\ref{lm-rip}.} Due to the RIP condition,"
+  },
+  {
+   "file": "DKN_main_supp.tex",
+   "line": 984,
+   "token": "@ref(lm-delta)",
+   "wrapper": "noindent",
+   "context": "\\noindent{\\bf Proof of Lemma \\ref{lm-delta}.} The minimum eigenvalue of $\\hbSigma_{(l)}^{(t)}$ is given by"
+  },
+  {
+   "file": "DKN_main_supp.tex",
+   "line": 1238,
+   "token": "@ref(lemmatau)",
+   "wrapper": "noindent",
+   "context": "\\noindent{\\bf Proof of Lemma \\ref{lemmatau}.} By a Hoeffding-type inequality, e.g., Proposition 5.10 in \\citet{vershynin2010introduction}, we have"
+  },
+  {
+   "file": "DKN_main_supp.tex",
+   "line": 1250,
+   "token": "@ref(lemmat)",
+   "wrapper": "noindent",
+   "context": "\\noindent{\\bf Proof of Theorem \\ref{lemmat}}"
+  },
+  {
+   "file": "DKN_main_supp.tex",
+   "line": 1282,
+   "token": "@ref(th-main)",
+   "wrapper": "noindent",
+   "context": "\\noindent{\\bf Proof of Theorem \\ref{th-main}}"
+  },
+  {
+   "file": "DKN_main_supp.tex",
+   "line": 1407,
+   "token": "@ref(init)",
+   "wrapper": "noindent",
+   "context": "\\noindent{\\bf Proof of Theorem \\ref{init}}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1001",
+   "name": "sec:real",
+   "file": "DKN_main_supp.xtex",
+   "line": 708,
+   "message": "identifier `sec:real` is already declared",
+   "classification": "real: \\label{sec:real} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "sec:real",
+   "file": "DKN_main_supp.xtex",
+   "line": 336,
+   "message": "identifier `sec:real` is already declared by a `\\label{sec:real}` in the source",
+   "classification": "real: \\label{sec:real} appears 2x in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.018343,
+ "bibliography": {
+  "state": "complete",
+  "entries": 196
+ },
+ "diagnostics": [
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "ini2",
+   "span": {
+    "file": "DKN_main_supp.xtex",
+    "offset": 44143,
+    "length": 4,
+    "line": 503,
+    "column": 103
+   },
+   "message": "identifier `ini2` is declared by no `\\label`; `\\bel{ini2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`ini2` is an argument of `\\bel` here",
+     "span": {
+      "file": "DKN_main_supp.xtex",
+      "offset": 43306,
+      "length": 6,
+      "line": 493,
+      "column": 6
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "lm1-5",
+   "span": {
+    "file": "DKN_main_supp.xtex",
+    "offset": 44582,
+    "length": 5,
+    "line": 507,
+    "column": 80
+   },
+   "message": "identifier `lm1-5` is declared by no `\\label`; `\\bel{lm1-5}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`lm1-5` is an argument of `\\bel` here",
+     "span": {
+      "file": "DKN_main_supp.xtex",
+      "offset": 41387,
+      "length": 7,
+      "line": 471,
+      "column": 6
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "bicc",
+   "span": {
+    "file": "DKN_main_supp.xtex",
+    "offset": 53759,
+    "length": 4,
+    "line": 562,
+    "column": 292
+   },
+   "message": "identifier `bicc` is declared by no `\\label`; `\\bel{bicc}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`bicc` is an argument of `\\bel` here",
+     "span": {
+      "file": "DKN_main_supp.xtex",
+      "offset": 49215,
+      "length": 6,
+      "line": 540,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "ini2",
+   "span": {
+    "file": "DKN_main_supp.xtex",
+    "offset": 89128,
+    "length": 4,
+    "line": 853,
+    "column": 282
+   },
+   "message": "identifier `ini2` is declared by no `\\label`; `\\bel{ini2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`ini2` is an argument of `\\bel` here",
+     "span": {
+      "file": "DKN_main_supp.xtex",
+      "offset": 43306,
+      "length": 6,
+      "line": 493,
+      "column": 6
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "model00",
+   "span": {
+    "file": "DKN_main_supp.xtex",
+    "offset": 89330,
+    "length": 7,
+    "line": 858,
+    "column": 39
+   },
+   "message": "identifier `model00` is declared by no `\\label`; `\\bel{model00}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`model00` is an argument of `\\bel` here",
+     "span": {
+      "file": "DKN_main_supp.xtex",
+      "offset": 86051,
+      "length": 9,
+      "line": 825,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "model00",
+   "span": {
+    "file": "DKN_main_supp.xtex",
+    "offset": 92219,
+    "length": 7,
+    "line": 882,
+    "column": 34
+   },
+   "message": "identifier `model00` is declared by no `\\label`; `\\bel{model00}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`model00` is an argument of `\\bel` here",
+     "span": {
+      "file": "DKN_main_supp.xtex",
+      "offset": 86051,
+      "length": 9,
+      "line": 825,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "ini2",
+   "span": {
+    "file": "DKN_main_supp.xtex",
+    "offset": 93417,
+    "length": 4,
+    "line": 889,
+    "column": 344
+   },
+   "message": "identifier `ini2` is declared by no `\\label`; `\\bel{ini2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`ini2` is an argument of `\\bel` here",
+     "span": {
+      "file": "DKN_main_supp.xtex",
+      "offset": 43306,
+      "length": 6,
+      "line": 493,
+      "column": 6
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "model00",
+   "span": {
+    "file": "DKN_main_supp.xtex",
+    "offset": 94264,
+    "length": 7,
+    "line": 904,
+    "column": 22
+   },
+   "message": "identifier `model00` is declared by no `\\label`; `\\bel{model00}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`model00` is an argument of `\\bel` here",
+     "span": {
+      "file": "DKN_main_supp.xtex",
+      "offset": 86051,
+      "length": 9,
+      "line": 825,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "ini2",
+   "span": {
+    "file": "DKN_main_supp.xtex",
+    "offset": 94480,
+    "length": 4,
+    "line": 904,
+    "column": 238
+   },
+   "message": "identifier `ini2` is declared by no `\\label`; `\\bel{ini2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`ini2` is an argument of `\\bel` here",
+     "span": {
+      "file": "DKN_main_supp.xtex",
+      "offset": 43306,
+      "length": 6,
+      "line": 493,
+      "column": 6
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "model00",
+   "span": {
+    "file": "DKN_main_supp.xtex",
+    "offset": 104013,
+    "length": 7,
+    "line": 1012,
+    "column": 22
+   },
+   "message": "identifier `model00` is declared by no `\\label`; `\\bel{model00}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`model00` is an argument of `\\bel` here",
+     "span": {
+      "file": "DKN_main_supp.xtex",
+      "offset": 86051,
+      "length": 9,
+      "line": 825,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "model00",
+   "span": {
+    "file": "DKN_main_supp.xtex",
+    "offset": 120736,
+    "length": 7,
+    "line": 1227,
+    "column": 25
+   },
+   "message": "identifier `model00` is declared by no `\\label`; `\\bel{model00}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`model00` is an argument of `\\bel` here",
+     "span": {
+      "file": "DKN_main_supp.xtex",
+      "offset": 86051,
+      "length": 9,
+      "line": 825,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "ini2",
+   "span": {
+    "file": "DKN_main_supp.xtex",
+    "offset": 132126,
+    "length": 4,
+    "line": 1409,
+    "column": 60
+   },
+   "message": "identifier `ini2` is declared by no `\\label`; `\\bel{ini2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`ini2` is an argument of `\\bel` here",
+     "span": {
+      "file": "DKN_main_supp.xtex",
+      "offset": 43306,
+      "length": 6,
+      "line": 493,
+      "column": 6
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "init11",
+   "span": {
+    "file": "DKN_main_supp.xtex",
+    "offset": 133553,
+    "length": 6,
+    "line": 1428,
+    "column": 26
+   },
+   "message": "identifier `init11` is declared by no `\\label`; `\\bel{init11}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`init11` is an argument of `\\bel` here",
+     "span": {
+      "file": "DKN_main_supp.xtex",
+      "offset": 132476,
+      "length": 8,
+      "line": 1416,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "init12",
+   "span": {
+    "file": "DKN_main_supp.xtex",
+    "offset": 133586,
+    "length": 6,
+    "line": 1428,
+    "column": 59
+   },
+   "message": "identifier `init12` is declared by no `\\label`; `\\bel{init12}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`init12` is an argument of `\\bel` here",
+     "span": {
+      "file": "DKN_main_supp.xtex",
+      "offset": 133303,
+      "length": 8,
+      "line": 1424,
+      "column": 5
+     }
+    }
+   ]
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

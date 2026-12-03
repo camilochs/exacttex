@@ -1,0 +1,79 @@
+{
+ "coverage": 0.043642,
+ "bibliography": {
+  "state": "complete",
+  "entries": 63
+ },
+ "diagnostics": [
+  {
+   "code": "XT1020",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "table:3gauss",
+   "span": {
+    "file": "Kavak_HF_23Sept2019.xtex",
+    "offset": 17967,
+    "length": 4,
+    "line": 164,
+    "column": 942
+   },
+   "message": "prose says `Fig.` but `table:3gauss` is a table",
+   "related": [
+    {
+     "message": "table declared here",
+     "span": {
+      "file": "Kavak_HF_23Sept2019.xtex",
+      "offset": 16480,
+      "length": 12,
+      "line": 150,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1020",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "appendix",
+   "name": "fig:HFSEDs",
+   "span": {
+    "file": "Kavak_HF_23Sept2019.xtex",
+    "offset": 23358,
+    "length": 8,
+    "line": 208,
+    "column": 268
+   },
+   "message": "prose says `Appendix` but `fig:HFSEDs` is a figure",
+   "related": [
+    {
+     "message": "figure declared here",
+     "span": {
+      "file": "Kavak_HF_23Sept2019.xtex",
+      "offset": 47657,
+      "length": 10,
+      "line": 348,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "Kavak_HF_23Sept2019.xtex",
+    "offset": 28258,
+    "length": 13,
+    "line": 240,
+    "column": 615
+   },
+   "message": "`@ref(results)` is inside an argument of `\\citep`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

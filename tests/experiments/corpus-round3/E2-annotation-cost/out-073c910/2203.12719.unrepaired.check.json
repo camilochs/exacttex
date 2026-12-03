@@ -1,0 +1,41 @@
+{
+ "coverage": 0.037233,
+ "bibliography": {
+  "state": "complete",
+  "entries": 93
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "tex/exp-analysis.xtex",
+    "offset": 3541,
+    "length": 11,
+    "line": 49,
+    "column": 176
+   },
+   "message": "`@cite(beit)` is inside an argument of `\\raisebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "tex/exp-analysis.xtex",
+    "offset": 3555,
+    "length": 22,
+    "line": 50,
+    "column": 1
+   },
+   "message": "`@id(tab:INPercAttMask)` is inside an argument of `\\raisebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

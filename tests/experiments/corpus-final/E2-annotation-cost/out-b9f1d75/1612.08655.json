@@ -1,0 +1,78 @@
+{
+ "paper": "1612.08655",
+ "main": "faireman.tex",
+ "files": [
+  {
+   "file": "faireman.tex",
+   "chars_before": 78118,
+   "chars_after": 78016,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 78118,
+ "chars_after": 78016,
+ "delta_pct": -0.1305716992242505,
+ "unrepaired": {
+  "chars_after": 78013,
+  "chars_before": 78118,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.014882,
+  "bibliography": {
+   "state": "complete",
+   "entries": 22
+  },
+  "errors": 0,
+  "advisories": 1,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.13441204331908138
+ },
+ "stats": {
+  "cite_cmds_live": 45,
+  "cite_keys_live": 45,
+  "cite_with_optarg_or_star": 23,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 35,
+  "labels_outside_grammar": 0,
+  "refs_live": 59,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 47,
+  "float_envs": 0,
+  "cite_cmds_annotated": 22,
+  "cite_keys_annotated": 22,
+  "ids_annotated": 34,
+  "refs_annotated": 59,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 1,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "faireman.tex",
+   "line": 403,
+   "token": "@id(E:2.1)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{E:2.1}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.014882,
+ "bibliography": {
+  "state": "complete",
+  "entries": 22
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

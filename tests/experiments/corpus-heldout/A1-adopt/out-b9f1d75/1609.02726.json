@@ -1,0 +1,35 @@
+{
+ "paper": "1609.02726",
+ "main": "damPrincipal.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "damPrincipal.tex",
+   "converted": true,
+   "citations": 33,
+   "citation_keys": 49,
+   "ids": 28,
+   "refs": 30,
+   "imports": 0,
+   "left": 11,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 1,
+  "the identifier is outside the grammar's ident": 10
+ },
+ "check_exit": 0,
+ "coverage": 0.023538,
+ "bibliography": {
+  "state": "complete",
+  "entries": 30
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "damPrincipal.tex": "identical"
+ }
+}

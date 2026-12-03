@@ -1,0 +1,256 @@
+{
+ "paper": "1608.00905",
+ "main": "llncs.tex",
+ "files": [
+  {
+   "file": "llncs.tex",
+   "chars_before": 46119,
+   "chars_after": 46101,
+   "emitted": false,
+   "identity": "missing"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 46119,
+ "chars_after": 46101,
+ "delta_pct": -0.039029467247772065,
+ "unrepaired": {
+  "chars_after": 46029,
+  "chars_before": 46119,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.025723,
+  "bibliography": {
+   "state": "complete",
+   "entries": 38
+  },
+  "errors": 0,
+  "advisories": 24,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.19514733623886035
+ },
+ "stats": {
+  "cite_cmds_live": 41,
+  "cite_keys_live": 54,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 30,
+  "labels_outside_grammar": 0,
+  "refs_live": 0,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 9,
+  "cite_cmds_annotated": 41,
+  "cite_keys_annotated": 54,
+  "ids_annotated": 6,
+  "refs_annotated": 0,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 24,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "llncs.tex",
+   "line": 104,
+   "token": "@id(main:a)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[]{\\label{main:a}\\fbox{\\includegraphics[height=1.7cm,width=2cm]{kulkarni}}}"
+  },
+  {
+   "file": "llncs.tex",
+   "line": 107,
+   "token": "@id(main:b)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[]{\\label{main:b}\\fbox{\\includegraphics[height=1.7cm,width=2cm]{RR}}}"
+  },
+  {
+   "file": "llncs.tex",
+   "line": 110,
+   "token": "@id(main:c)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[]{\\label{main:c}\\fbox{\\includegraphics[height=1.7cm,width=2cm]{kejriwal}}}"
+  },
+  {
+   "file": "llncs.tex",
+   "line": 113,
+   "token": "@id(main:d)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[]{\\label{main:d}\\fbox{\\includegraphics[height=1.7cm,width=2cm]{CH}}}"
+  },
+  {
+   "file": "llncs.tex",
+   "line": 116,
+   "token": "@id(main:e)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[]{\\label{main:e}\\fbox{\\includegraphics[height=1.7cm,width=2cm]{SS}}}"
+  },
+  {
+   "file": "llncs.tex",
+   "line": 205,
+   "token": "@id(fig:f5)",
+   "wrapper": "?",
+   "context": "{\\includegraphics[height=4cm,width=6cm]{histogram_2}\\label{fig:f5}}}"
+  },
+  {
+   "file": "llncs.tex",
+   "line": 207,
+   "token": "@id(fig:f8)",
+   "wrapper": "?",
+   "context": "{\\includegraphics[height =3.9cm,width=5.9cm]{Daisy_acc_3}\\label{fig:f8}}}"
+  },
+  {
+   "file": "llncs.tex",
+   "line": 222,
+   "token": "@id(fig:f9)",
+   "wrapper": "?",
+   "context": "{\\includegraphics[height= 4cm,width=0.5\\textwidth]{ORB_final_2}\\label{fig:f9}}}"
+  },
+  {
+   "file": "llncs.tex",
+   "line": 224,
+   "token": "@id(fig:f10)",
+   "wrapper": "?",
+   "context": "{\\includegraphics[height= 4cm,width=0.5\\textwidth]{orb_ransac_2}\\label{fig:f10}}}"
+  },
+  {
+   "file": "llncs.tex",
+   "line": 251,
+   "token": "@id(main:a)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[]{\\label{main:a}\\fbox{\\includegraphics[height=1.5cm,width=3cm]{K_1}} }"
+  },
+  {
+   "file": "llncs.tex",
+   "line": 255,
+   "token": "@id(main:2)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[]{\\label{main:2}\\fbox{\\includegraphics[height=1.5cm,width=3cm]{K_2}}}"
+  },
+  {
+   "file": "llncs.tex",
+   "line": 259,
+   "token": "@id(main:3)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[]{\\label{main:3} \\fbox{ \\includegraphics[height=1.5cm,width=3cm]{K_3}}}"
+  },
+  {
+   "file": "llncs.tex",
+   "line": 262,
+   "token": "@id(main:4)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[]{\\label{main:4}\\fbox{  \\includegraphics[height=1.5cm,width=3cm]{RR_1}}}"
+  },
+  {
+   "file": "llncs.tex",
+   "line": 265,
+   "token": "@id(main:5)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[]{\\label{main:5}\\fbox{\\includegraphics[height=1.5cm,width=3cm]{RR_2}}}"
+  },
+  {
+   "file": "llncs.tex",
+   "line": 268,
+   "token": "@id(main:6)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[]{\\label{main:6}\\fbox{\\includegraphics[height=1.5cm,width=3cm]{RR_3}}}"
+  },
+  {
+   "file": "llncs.tex",
+   "line": 272,
+   "token": "@id(main:7)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[]{\\label{main:7}\\fbox{\\includegraphics[height=1.5cm,width=3cm]{kejri_1}}}"
+  },
+  {
+   "file": "llncs.tex",
+   "line": 276,
+   "token": "@id(main:8)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[]{\\label{main:8} \\fbox{\\includegraphics[height=1.5cm,width=3cm]{kejri_2}}}"
+  },
+  {
+   "file": "llncs.tex",
+   "line": 279,
+   "token": "@id(main:9)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[]{\\label{main:9}\\fbox{\\includegraphics[height=1.5cm,width=3cm]{kejri_3}}}"
+  },
+  {
+   "file": "llncs.tex",
+   "line": 282,
+   "token": "@id(main:10)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[]{\\label{main:10}\\fbox{\\includegraphics[height=1.5cm,width=3cm]{charlie_1}}}"
+  },
+  {
+   "file": "llncs.tex",
+   "line": 286,
+   "token": "@id(main:11)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[]{\\label{main:11}\\fbox{ \\includegraphics[height=1.5cm,width=3cm]{charlie_2}}}"
+  },
+  {
+   "file": "llncs.tex",
+   "line": 290,
+   "token": "@id(main:12)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[]{\\label{main:12}\\fbox{\\includegraphics[height=1.5cm,width=3cm]{charlie_3}}}"
+  },
+  {
+   "file": "llncs.tex",
+   "line": 294,
+   "token": "@id(main:13)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[]{\\label{main:13}\\fbox{\\includegraphics[height=1.5cm,width=3cm]{SS_1}}}"
+  },
+  {
+   "file": "llncs.tex",
+   "line": 298,
+   "token": "@id(main:14)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[]{\\label{main:14}\\fbox{\\includegraphics[height=1.5cm,width=3cm]{SS_2}}}"
+  },
+  {
+   "file": "llncs.tex",
+   "line": 302,
+   "token": "@id(main:14)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[]{\\label{main:14}\\fbox{\\includegraphics[height=1.5cm,width=3cm]{SS_3}}}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 1,
+ "build_exit": 1,
+ "coverage": 0.025683,
+ "bibliography": {
+  "state": "complete",
+  "entries": 38
+ },
+ "diagnostics": [
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:f10",
+   "span": {
+    "file": "llncs.xtex",
+    "offset": 31165,
+    "length": 7,
+    "line": 236,
+    "column": 69
+   },
+   "message": "identifier `fig:f10` is already declared by a `\\label{fig:f10}` in the source",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": "error: llncs.xtex does not pass the check (1 error above); nothing was written\n"
+}

@@ -1,0 +1,54 @@
+{
+ "paper": "2110.12033",
+ "main": "arxiv.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "arxiv.tex",
+   "converted": true,
+   "citations": 54,
+   "citation_keys": 87,
+   "ids": 29,
+   "refs": 48,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 1,
+ "coverage": 0.040661,
+ "bibliography": {
+  "state": "complete",
+  "entries": 56
+ },
+ "errors": [
+  {
+   "code": "XT1020",
+   "name": "fig:cat_dist",
+   "file": "arxiv.xtex",
+   "line": 249,
+   "message": "prose says `Figure` but `fig:cat_dist` is a table"
+  }
+ ],
+ "advisories": {
+  "XT2007": 2
+ },
+ "advisory_items": [
+  {
+   "code": "XT2007",
+   "name": "fig:cat_dist",
+   "file": "arxiv.xtex",
+   "line": 249,
+   "message": "reference `fig:cat_dist` requires figure, but its target is table"
+  },
+  {
+   "code": "XT2007",
+   "name": "fig:cat_dist",
+   "file": "arxiv.xtex",
+   "line": 741,
+   "message": "reference `fig:cat_dist` requires figure, but its target is table"
+  }
+ ]
+}

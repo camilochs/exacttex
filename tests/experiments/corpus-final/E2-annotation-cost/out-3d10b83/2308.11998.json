@@ -1,0 +1,256 @@
+{
+ "paper": "2308.11998",
+ "main": "manuscript_arxiv_v2.tex",
+ "files": [
+  {
+   "file": "manuscript_arxiv_v2.tex",
+   "chars_before": 348253,
+   "chars_after": 348145,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 348253,
+ "chars_after": 348145,
+ "delta_pct": -0.03101193672416318,
+ "unrepaired": {
+  "chars_after": 348142,
+  "chars_before": 348253,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.026601,
+  "bibliography": {
+   "state": "complete",
+   "entries": 331
+  },
+  "errors": 1,
+  "advisories": 25,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.03187337941094549
+ },
+ "stats": {
+  "cite_cmds_live": 440,
+  "cite_keys_live": 903,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 169,
+  "other_cite_cmds": 29,
+  "labels_live": 37,
+  "labels_outside_grammar": 0,
+  "refs_live": 69,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 15,
+  "cite_cmds_annotated": 248,
+  "cite_keys_annotated": 255,
+  "ids_annotated": 36,
+  "refs_annotated": 67,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 1,
+  "leaks_reverted": 25,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "manuscript_arxiv_v2.tex",
+   "line": 1671,
+   "token": "@id(tab:metrics)",
+   "wrapper": "?",
+   "context": "\\label{tab:metrics} \\\\"
+  },
+  {
+   "file": "manuscript_arxiv_v2.tex",
+   "line": 1676,
+   "token": "@cite(ricci_evaluating_2022)",
+   "wrapper": "?",
+   "context": "\\cite{ricci_evaluating_2022} & \\vbox{\\begin{equation}"
+  },
+  {
+   "file": "manuscript_arxiv_v2.tex",
+   "line": 1680,
+   "token": "@cite(ricci_evaluating_2022)",
+   "wrapper": "?",
+   "context": "\\cite{ricci_evaluating_2022} & \\vbox{\\begin{equation}"
+  },
+  {
+   "file": "manuscript_arxiv_v2.tex",
+   "line": 1684,
+   "token": "@cite(ricci_evaluating_2022)",
+   "wrapper": "?",
+   "context": "\\cite{ricci_evaluating_2022} & \\vbox{\\begin{equation}"
+  },
+  {
+   "file": "manuscript_arxiv_v2.tex",
+   "line": 1691,
+   "token": "@cite(ricci_evaluating_2022)",
+   "wrapper": "?",
+   "context": "\\cite{ricci_evaluating_2022} & \\vbox{\\begin{equation}"
+  },
+  {
+   "file": "manuscript_arxiv_v2.tex",
+   "line": 1695,
+   "token": "@cite(ricci_evaluating_2022)",
+   "wrapper": "?",
+   "context": "\\cite{ricci_evaluating_2022} & \\vbox{\\begin{equation}"
+  },
+  {
+   "file": "manuscript_arxiv_v2.tex",
+   "line": 1708,
+   "token": "@cite(malthouse_multistakeholder_2019)",
+   "wrapper": "?",
+   "context": "\\cite{malthouse_multistakeholder_2019}* & \\vbox{\\begin{equation}"
+  },
+  {
+   "file": "manuscript_arxiv_v2.tex",
+   "line": 1712,
+   "token": "@cite(jannach_price_2017)",
+   "wrapper": "?",
+   "context": "\\cite{jannach_price_2017}* & \\vbox{\\begin{equation}"
+  },
+  {
+   "file": "manuscript_arxiv_v2.tex",
+   "line": 1716,
+   "token": "@cite(cai_trustworthy_2019)",
+   "wrapper": "?",
+   "context": "\\cite{cai_trustworthy_2019}* & \\vbox{\\begin{equation}"
+  },
+  {
+   "file": "manuscript_arxiv_v2.tex",
+   "line": 1719,
+   "token": "@ref(eq:profit)",
+   "wrapper": "?",
+   "context": "\\end{equation} \\vspace{-0.6cm}}                             & Value                     &  \\textit{Expected Profit} at position $k$ is the statistical profit it"
+  },
+  {
+   "file": "manuscript_arxiv_v2.tex",
+   "line": 1720,
+   "token": "@cite(kompan_exploring_2022)",
+   "wrapper": "?",
+   "context": "\\cite{kompan_exploring_2022}** & \\vbox{\\begin{equation}"
+  },
+  {
+   "file": "manuscript_arxiv_v2.tex",
+   "line": 1724,
+   "token": "@cite(louca_joint_2019)",
+   "wrapper": "?",
+   "context": "\\cite{louca_joint_2019}* & \\vbox{\\begin{equation}"
+  },
+  {
+   "file": "manuscript_arxiv_v2.tex",
+   "line": 1799,
+   "token": "@cite(maragheh_prospect-net_2022)",
+   "wrapper": "?",
+   "context": "\\cite{maragheh_prospect-net_2022} & \\citeyear{maragheh_prospect-net_2022} & A/B Test"
+  },
+  {
+   "file": "manuscript_arxiv_v2.tex",
+   "line": 1802,
+   "token": "@cite(cavenaghi_online_2022)",
+   "wrapper": "?",
+   "context": "\\cite{cavenaghi_online_2022}      & \\citeyear{cavenaghi_online_2022} & A/B Test"
+  },
+  {
+   "file": "manuscript_arxiv_v2.tex",
+   "line": 1806,
+   "token": "@cite(agarwal_improving_2022)",
+   "wrapper": "?",
+   "context": "\\cite{agarwal_improving_2022}     & \\citeyear{agarwal_improving_2022}  & A/B Test"
+  },
+  {
+   "file": "manuscript_arxiv_v2.tex",
+   "line": 1809,
+   "token": "@cite(li_revman_2021)",
+   "wrapper": "?",
+   "context": "\\cite{li_revman_2021}             & \\citeyear{li_revman_2021} & A/B Test"
+  },
+  {
+   "file": "manuscript_arxiv_v2.tex",
+   "line": 1813,
+   "token": "@cite(ji_reinforcement_2021)",
+   "wrapper": "?",
+   "context": "\\cite{ji_reinforcement_2021}      & \\citeyear{ji_reinforcement_2021}  & A/B Test"
+  },
+  {
+   "file": "manuscript_arxiv_v2.tex",
+   "line": 1816,
+   "token": "@cite(deng_personalized_2020)",
+   "wrapper": "?",
+   "context": "\\cite{deng_personalized_2020}     & \\citeyear{deng_personalized_2020}  & A/B Test"
+  },
+  {
+   "file": "manuscript_arxiv_v2.tex",
+   "line": 1820,
+   "token": "@cite(pei_value-aware_2019)",
+   "wrapper": "?",
+   "context": "\\cite{pei_value-aware_2019}       & \\citeyear{pei_value-aware_2019}  & A/B Test"
+  },
+  {
+   "file": "manuscript_arxiv_v2.tex",
+   "line": 1823,
+   "token": "@cite(lin_pareto-efficient_2019)",
+   "wrapper": "?",
+   "context": "\\cite{lin_pareto-efficient_2019}  & \\citeyear{lin_pareto-efficient_2019}  & A/B Test"
+  },
+  {
+   "file": "manuscript_arxiv_v2.tex",
+   "line": 1827,
+   "token": "@cite(zhang_smart_2017)",
+   "wrapper": "?",
+   "context": "\\cite{zhang_smart_2017}           & \\citeyear{zhang_smart_2017}  & A/B Test"
+  },
+  {
+   "file": "manuscript_arxiv_v2.tex",
+   "line": 1831,
+   "token": "@cite(panniello_impact_2016)",
+   "wrapper": "?",
+   "context": "\\cite{panniello_impact_2016}*      & \\citeyear{panniello_impact_2016}  & User Study"
+  },
+  {
+   "file": "manuscript_arxiv_v2.tex",
+   "line": 1835,
+   "token": "@cite(zhao_e-commerce_2015)",
+   "wrapper": "?",
+   "context": "\\cite{zhao_e-commerce_2015}       & \\citeyear{zhao_e-commerce_2015}  & User Study"
+  },
+  {
+   "file": "manuscript_arxiv_v2.tex",
+   "line": 1838,
+   "token": "@cite(zhu_bundle_2014)",
+   "wrapper": "?",
+   "context": "\\cite{zhu_bundle_2014}            & \\citeyear{zhu_bundle_2014}    & User Study"
+  },
+  {
+   "file": "manuscript_arxiv_v2.tex",
+   "line": 1843,
+   "token": "@cite(azaria_movie_2013)",
+   "wrapper": "?",
+   "context": "\\cite{azaria_movie_2013}          & \\citeyear{azaria_movie_2013}  & User Study"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "tab:metrics",
+   "file": "manuscript_arxiv_v2.xtex",
+   "line": 1749,
+   "message": "identifier `tab:metrics` is not declared",
+   "classification": "compiler-unreachable: \\label{tab:metrics} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.026552,
+ "bibliography": {
+  "state": "complete",
+  "entries": 331
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

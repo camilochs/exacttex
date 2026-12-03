@@ -1,0 +1,501 @@
+{
+ "coverage": 0.034167,
+ "bibliography": {
+  "state": "complete",
+  "entries": 93
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:clusteringKa",
+   "span": {
+    "file": "Experimentos.xtex",
+    "offset": 45199,
+    "length": 16,
+    "line": 307,
+    "column": 905
+   },
+   "message": "identifier `fig:clusteringKa` is not declared \u2014 did you mean `fig:clusteringK`?",
+   "related": [
+    {
+     "message": "`fig:clusteringK` is declared here",
+     "span": {
+      "file": "Experimentos.xtex",
+      "offset": 47692,
+      "length": 15,
+      "line": 327,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:clusteringKb",
+   "span": {
+    "file": "Experimentos.xtex",
+    "offset": 45226,
+    "length": 16,
+    "line": 307,
+    "column": 932
+   },
+   "message": "identifier `fig:clusteringKb` is not declared \u2014 did you mean `fig:clusteringK`?",
+   "related": [
+    {
+     "message": "`fig:clusteringK` is declared here",
+     "span": {
+      "file": "Experimentos.xtex",
+      "offset": 47692,
+      "length": 15,
+      "line": 327,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:clusteringKc",
+   "span": {
+    "file": "Experimentos.xtex",
+    "offset": 45375,
+    "length": 16,
+    "line": 307,
+    "column": 1081
+   },
+   "message": "identifier `fig:clusteringKc` is not declared \u2014 did you mean `fig:clusteringK`?",
+   "related": [
+    {
+     "message": "`fig:clusteringK` is declared here",
+     "span": {
+      "file": "Experimentos.xtex",
+      "offset": 47692,
+      "length": 15,
+      "line": 327,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:clusteringKd",
+   "span": {
+    "file": "Experimentos.xtex",
+    "offset": 45402,
+    "length": 16,
+    "line": 307,
+    "column": 1108
+   },
+   "message": "identifier `fig:clusteringKd` is not declared \u2014 did you mean `fig:clusteringK`?",
+   "related": [
+    {
+     "message": "`fig:clusteringK` is declared here",
+     "span": {
+      "file": "Experimentos.xtex",
+      "offset": 47692,
+      "length": 15,
+      "line": 327,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Experimentos.xtex",
+    "offset": 40389,
+    "length": 25,
+    "line": 265,
+    "column": 68
+   },
+   "message": "`@id(fig:IndexARI_Feature)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Experimentos.xtex",
+    "offset": 40546,
+    "length": 29,
+    "line": 268,
+    "column": 72
+   },
+   "message": "`@id(fig:IndexJaccard_Feature)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Experimentos.xtex",
+    "offset": 40703,
+    "length": 20,
+    "line": 271,
+    "column": 68
+   },
+   "message": "`@id(fig:NMI_Feature)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Experimentos.xtex",
+    "offset": 40851,
+    "length": 24,
+    "line": 274,
+    "column": 67
+   },
+   "message": "`@id(fig:IndexFM_Feature)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Experimentos.xtex",
+    "offset": 43296,
+    "length": 20,
+    "line": 291,
+    "column": 69
+   },
+   "message": "`@id(fig:IndexARI_Ne)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Experimentos.xtex",
+    "offset": 43449,
+    "length": 24,
+    "line": 294,
+    "column": 73
+   },
+   "message": "`@id(fig:IndexJaccard_Ne)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Experimentos.xtex",
+    "offset": 43602,
+    "length": 15,
+    "line": 297,
+    "column": 69
+   },
+   "message": "`@id(fig:NMI_Ne)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Experimentos.xtex",
+    "offset": 43746,
+    "length": 19,
+    "line": 300,
+    "column": 68
+   },
+   "message": "`@id(fig:IndexFM_Ne)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Experimentos.xtex",
+    "offset": 46712,
+    "length": 21,
+    "line": 314,
+    "column": 75
+   },
+   "message": "`@id(fig:clusteringKa)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Experimentos.xtex",
+    "offset": 46872,
+    "length": 21,
+    "line": 317,
+    "column": 79
+   },
+   "message": "`@id(fig:clusteringKb)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Experimentos.xtex",
+    "offset": 47022,
+    "length": 21,
+    "line": 320,
+    "column": 69
+   },
+   "message": "`@id(fig:clusteringKc)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Experimentos.xtex",
+    "offset": 47177,
+    "length": 21,
+    "line": 323,
+    "column": 73
+   },
+   "message": "`@id(fig:clusteringKd)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Experimentos.xtex",
+    "offset": 89141,
+    "length": 26,
+    "line": 808,
+    "column": 77
+   },
+   "message": "`@id(fig:Original_clusters)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Experimentos.xtex",
+    "offset": 89305,
+    "length": 26,
+    "line": 811,
+    "column": 78
+   },
+   "message": "`@id(fig:Subspace_clusters)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Experimentos.xtex",
+    "offset": 89473,
+    "length": 26,
+    "line": 814,
+    "column": 82
+   },
+   "message": "`@id(fig:Original_clusters)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Experimentos.xtex",
+    "offset": 89637,
+    "length": 26,
+    "line": 817,
+    "column": 78
+   },
+   "message": "`@id(fig:Subspace_clusters)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Experimentos.xtex",
+    "offset": 89802,
+    "length": 26,
+    "line": 820,
+    "column": 78
+   },
+   "message": "`@id(fig:Subspace_clusters)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Experimentos.xtex",
+    "offset": 89961,
+    "length": 26,
+    "line": 823,
+    "column": 72
+   },
+   "message": "`@id(fig:Subspace_clusters)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Experimentos.xtex",
+    "offset": 90662,
+    "length": 26,
+    "line": 836,
+    "column": 76
+   },
+   "message": "`@id(fig:Original_clusters)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Experimentos.xtex",
+    "offset": 90825,
+    "length": 26,
+    "line": 839,
+    "column": 77
+   },
+   "message": "`@id(fig:Subspace_clusters)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Experimentos.xtex",
+    "offset": 90992,
+    "length": 26,
+    "line": 842,
+    "column": 81
+   },
+   "message": "`@id(fig:Original_clusters)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Experimentos.xtex",
+    "offset": 91155,
+    "length": 26,
+    "line": 845,
+    "column": 77
+   },
+   "message": "`@id(fig:Subspace_clusters)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Experimentos.xtex",
+    "offset": 91319,
+    "length": 26,
+    "line": 848,
+    "column": 77
+   },
+   "message": "`@id(fig:Subspace_clusters)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Experimentos.xtex",
+    "offset": 91477,
+    "length": 26,
+    "line": 851,
+    "column": 71
+   },
+   "message": "`@id(fig:Subspace_clusters)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

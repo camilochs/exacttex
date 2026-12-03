@@ -1,0 +1,296 @@
+{
+ "paper": "1611.02007",
+ "main": "attic/acl2016.tex",
+ "files": [
+  {
+   "file": "attic/acl2016.tex",
+   "chars_before": 5656,
+   "chars_after": 5684,
+   "emitted": false,
+   "identity": "missing"
+  },
+  {
+   "file": "input/introduction.tex",
+   "chars_before": 4025,
+   "chars_after": 4022,
+   "emitted": false,
+   "identity": "missing"
+  },
+  {
+   "file": "input/related_work.tex",
+   "chars_before": 6502,
+   "chars_after": 6493,
+   "emitted": false,
+   "identity": "missing"
+  },
+  {
+   "file": "input/topiccorank.tex",
+   "chars_before": 11005,
+   "chars_after": 10990,
+   "emitted": false,
+   "identity": "missing"
+  },
+  {
+   "file": "input/experimental_setup.tex",
+   "chars_before": 11489,
+   "chars_after": 11474,
+   "emitted": false,
+   "identity": "missing"
+  },
+  {
+   "file": "input/experimental_results.tex",
+   "chars_before": 12774,
+   "chars_after": 12762,
+   "emitted": false,
+   "identity": "missing"
+  },
+  {
+   "file": "input/qualitative_example.tex",
+   "chars_before": 3463,
+   "chars_after": 3457,
+   "emitted": false,
+   "identity": "missing"
+  },
+  {
+   "file": "input/conclusion.tex",
+   "chars_before": 1507,
+   "chars_after": 1504,
+   "emitted": false,
+   "identity": "missing"
+  }
+ ],
+ "converted_files": 8,
+ "chars_before": 56421,
+ "chars_after": 56386,
+ "delta_pct": -0.06203363995675369,
+ "unrepaired": {
+  "chars_after": 56386,
+  "chars_before": 56421,
+  "converted_files": 8,
+  "check_exit": 1,
+  "coverage": 0.044983,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "`biblio.bib` could not be read"
+  },
+  "errors": 7,
+  "advisories": 0,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.06203363995675369
+ },
+ "stats": {
+  "cite_cmds_live": 21,
+  "cite_keys_live": 25,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 21,
+  "labels_outside_grammar": 0,
+  "refs_live": 14,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 1,
+  "cite_cmds_annotated": 21,
+  "cite_keys_annotated": 25,
+  "ids_annotated": 21,
+  "refs_annotated": 14,
+  "inputs_root": 7,
+  "inputs_imported": 7,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 6,
+  "defects_reverted": 0,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [
+  {
+   "code": "XT1009",
+   "name": "input/introduction.xtex",
+   "file": "attic/acl2016.xtex",
+   "line": 119,
+   "message": "import path `input/introduction.xtex` does not resolve",
+   "classification": "unexpected code, not reverted",
+   "reverted": false
+  },
+  {
+   "code": "XT1009",
+   "name": "input/related_work.xtex",
+   "file": "attic/acl2016.xtex",
+   "line": 120,
+   "message": "import path `input/related_work.xtex` does not resolve",
+   "classification": "unexpected code, not reverted",
+   "reverted": false
+  },
+  {
+   "code": "XT1009",
+   "name": "input/topiccorank.xtex",
+   "file": "attic/acl2016.xtex",
+   "line": 121,
+   "message": "import path `input/topiccorank.xtex` does not resolve",
+   "classification": "unexpected code, not reverted",
+   "reverted": false
+  },
+  {
+   "code": "XT1009",
+   "name": "input/experimental_setup.xtex",
+   "file": "attic/acl2016.xtex",
+   "line": 122,
+   "message": "import path `input/experimental_setup.xtex` does not resolve",
+   "classification": "unexpected code, not reverted",
+   "reverted": false
+  },
+  {
+   "code": "XT1009",
+   "name": "input/experimental_results.xtex",
+   "file": "attic/acl2016.xtex",
+   "line": 123,
+   "message": "import path `input/experimental_results.xtex` does not resolve",
+   "classification": "unexpected code, not reverted",
+   "reverted": false
+  },
+  {
+   "code": "XT1009",
+   "name": "input/qualitative_example.xtex",
+   "file": "attic/acl2016.xtex",
+   "line": 124,
+   "message": "import path `input/qualitative_example.xtex` does not resolve",
+   "classification": "unexpected code, not reverted",
+   "reverted": false
+  },
+  {
+   "code": "XT1009",
+   "name": "input/conclusion.xtex",
+   "file": "attic/acl2016.xtex",
+   "line": 125,
+   "message": "import path `input/conclusion.xtex` does not resolve",
+   "classification": "unexpected code, not reverted",
+   "reverted": false
+  }
+ ],
+ "check_exit": 1,
+ "build_exit": 1,
+ "coverage": 0.044983,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`biblio.bib` could not be read"
+ },
+ "diagnostics": [
+  {
+   "code": "XT1009",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "input/introduction.xtex",
+   "span": {
+    "file": "attic/acl2016.xtex",
+    "offset": 5346,
+    "length": 34,
+    "line": 119,
+    "column": 3
+   },
+   "message": "import path `input/introduction.xtex` does not resolve",
+   "related": []
+  },
+  {
+   "code": "XT1009",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "input/related_work.xtex",
+   "span": {
+    "file": "attic/acl2016.xtex",
+    "offset": 5383,
+    "length": 34,
+    "line": 120,
+    "column": 3
+   },
+   "message": "import path `input/related_work.xtex` does not resolve",
+   "related": []
+  },
+  {
+   "code": "XT1009",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "input/topiccorank.xtex",
+   "span": {
+    "file": "attic/acl2016.xtex",
+    "offset": 5420,
+    "length": 33,
+    "line": 121,
+    "column": 3
+   },
+   "message": "import path `input/topiccorank.xtex` does not resolve",
+   "related": []
+  },
+  {
+   "code": "XT1009",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "input/experimental_setup.xtex",
+   "span": {
+    "file": "attic/acl2016.xtex",
+    "offset": 5456,
+    "length": 40,
+    "line": 122,
+    "column": 3
+   },
+   "message": "import path `input/experimental_setup.xtex` does not resolve",
+   "related": []
+  },
+  {
+   "code": "XT1009",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "input/experimental_results.xtex",
+   "span": {
+    "file": "attic/acl2016.xtex",
+    "offset": 5499,
+    "length": 42,
+    "line": 123,
+    "column": 3
+   },
+   "message": "import path `input/experimental_results.xtex` does not resolve",
+   "related": []
+  },
+  {
+   "code": "XT1009",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "input/qualitative_example.xtex",
+   "span": {
+    "file": "attic/acl2016.xtex",
+    "offset": 5544,
+    "length": 41,
+    "line": 124,
+    "column": 3
+   },
+   "message": "import path `input/qualitative_example.xtex` does not resolve",
+   "related": []
+  },
+  {
+   "code": "XT1009",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "input/conclusion.xtex",
+   "span": {
+    "file": "attic/acl2016.xtex",
+    "offset": 5588,
+    "length": 32,
+    "line": 125,
+    "column": 3
+   },
+   "message": "import path `input/conclusion.xtex` does not resolve",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": "error: attic/acl2016.xtex does not pass the check (7 errors above); nothing was written\n"
+}

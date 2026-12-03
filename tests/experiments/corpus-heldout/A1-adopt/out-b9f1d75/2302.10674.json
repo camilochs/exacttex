@@ -1,0 +1,227 @@
+{
+ "paper": "2302.10674",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 16,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "macros.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "files_main/introduction.tex",
+   "converted": true,
+   "citations": 15,
+   "citation_keys": 27,
+   "ids": 11,
+   "refs": 3,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "files_main/panorama.tex",
+   "converted": true,
+   "citations": 6,
+   "citation_keys": 7,
+   "ids": 6,
+   "refs": 22,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "files_main/semantics.tex",
+   "converted": true,
+   "citations": 4,
+   "citation_keys": 4,
+   "ids": 20,
+   "refs": 16,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "files_main/dcproblog.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 2,
+   "refs": 2,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "files_main/tasks.tex",
+   "converted": true,
+   "citations": 8,
+   "citation_keys": 8,
+   "ids": 28,
+   "refs": 28,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "files_main/dc2smt.tex",
+   "converted": true,
+   "citations": 6,
+   "citation_keys": 7,
+   "ids": 10,
+   "refs": 19,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "files_main/evaluating.tex",
+   "converted": true,
+   "citations": 29,
+   "citation_keys": 32,
+   "ids": 28,
+   "refs": 36,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "files_main/related_work.tex",
+   "converted": true,
+   "citations": 23,
+   "citation_keys": 30,
+   "ids": 12,
+   "refs": 14,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "files_main/conclusions.tex",
+   "converted": true,
+   "citations": 6,
+   "citation_keys": 10,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "files_appendix2/lp_new.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "files_appendix2/app_table.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 29,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "files_appendix2/semantics_proofs.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 5,
+   "refs": 5,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "files_appendix2/syntactic_sugar_semantics.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 3,
+   "ids": 23,
+   "refs": 27,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "files_appendix2/detailed_comp_to_GutmanNittiDC.tex",
+   "converted": true,
+   "citations": 9,
+   "citation_keys": 9,
+   "ids": 3,
+   "refs": 2,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "files_appendix2/transformation_proofs.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 7,
+   "refs": 45,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a star or an optional argument keeps the citation as written": 8,
+  "the identifier is outside the grammar's ident": 1
+ },
+ "check_exit": 0,
+ "coverage": 0.05014,
+ "bibliography": {
+  "state": "complete",
+  "entries": 75
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "macros.tex": "identical",
+  "files_main/introduction.tex": "identical",
+  "files_main/panorama.tex": "identical",
+  "files_main/semantics.tex": "identical",
+  "files_main/dcproblog.tex": "identical",
+  "files_main/tasks.tex": "identical",
+  "files_main/dc2smt.tex": "identical",
+  "files_main/evaluating.tex": "identical",
+  "files_main/related_work.tex": "identical",
+  "files_main/conclusions.tex": "identical",
+  "files_appendix2/lp_new.tex": "identical",
+  "files_appendix2/app_table.tex": "identical",
+  "files_appendix2/semantics_proofs.tex": "identical",
+  "files_appendix2/syntactic_sugar_semantics.tex": "identical",
+  "files_appendix2/detailed_comp_to_GutmanNittiDC.tex": "identical",
+  "files_appendix2/transformation_proofs.tex": "identical"
+ }
+}

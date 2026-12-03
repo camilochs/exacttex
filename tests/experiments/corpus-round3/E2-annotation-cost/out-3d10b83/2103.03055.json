@@ -1,0 +1,284 @@
+{
+ "paper": "2103.03055",
+ "main": "diff.tex",
+ "files": [
+  {
+   "file": "diff.tex",
+   "chars_before": 76859,
+   "chars_after": 76826,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 76859,
+ "chars_after": 76826,
+ "delta_pct": -0.04293576549265538,
+ "unrepaired": {
+  "chars_after": 76826,
+  "chars_before": 76859,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.023415,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "`bibtex.bib` could not be read"
+  },
+  "errors": 0,
+  "advisories": 29,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.04293576549265538
+ },
+ "stats": {
+  "cite_cmds_live": 93,
+  "cite_keys_live": 94,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 11,
+  "labels_outside_grammar": 0,
+  "refs_live": 20,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 8,
+  "cite_cmds_annotated": 65,
+  "cite_keys_annotated": 66,
+  "ids_annotated": 11,
+  "refs_annotated": 20,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 28,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "diff.tex",
+   "line": 182,
+   "token": "@cite(guar21)",
+   "wrapper": "?",
+   "context": "\\cite{guar21} }%DIFAUXCMD"
+  },
+  {
+   "file": "diff.tex",
+   "line": 184,
+   "token": "@cite(rajamaran21)",
+   "wrapper": "?",
+   "context": "\\cite{rajamaran21} }%DIFAUXCMD"
+  },
+  {
+   "file": "diff.tex",
+   "line": 189,
+   "token": "@cite(heidari)",
+   "wrapper": "?",
+   "context": "\\cite{heidari} }%DIFAUXCMD"
+  },
+  {
+   "file": "diff.tex",
+   "line": 191,
+   "token": "@cite(varela)",
+   "wrapper": "?",
+   "context": "\\cite{varela} }%DIFAUXCMD"
+  },
+  {
+   "file": "diff.tex",
+   "line": 193,
+   "token": "@cite(kumar21)",
+   "wrapper": "?",
+   "context": "\\cite{kumar21} }%DIFAUXCMD"
+  },
+  {
+   "file": "diff.tex",
+   "line": 195,
+   "token": "@cite(abbas21)",
+   "wrapper": "?",
+   "context": "\\cite{abbas21} }%DIFAUXCMD"
+  },
+  {
+   "file": "diff.tex",
+   "line": 197,
+   "token": "@cite(zhang20)",
+   "wrapper": "?",
+   "context": "\\cite{zhang20}}%DIFAUXCMD"
+  },
+  {
+   "file": "diff.tex",
+   "line": 203,
+   "token": "@cite(varela)",
+   "wrapper": "?",
+   "context": "\\cite{varela}}%DIFAUXCMD"
+  },
+  {
+   "file": "diff.tex",
+   "line": 205,
+   "token": "@cite(soda21)",
+   "wrapper": "?",
+   "context": "\\cite{soda21}}%DIFAUXCMD"
+  },
+  {
+   "file": "diff.tex",
+   "line": 210,
+   "token": "@cite(heidari)",
+   "wrapper": "?",
+   "context": "\\cite{heidari} }%DIFAUXCMD"
+  },
+  {
+   "file": "diff.tex",
+   "line": 212,
+   "token": "@cite(Moris21)",
+   "wrapper": "?",
+   "context": "\\cite{Moris21} }%DIFAUXCMD"
+  },
+  {
+   "file": "diff.tex",
+   "line": 218,
+   "token": "@cite(catala21)",
+   "wrapper": "?",
+   "context": "\\cite{catala21}}%DIFAUXCMD"
+  },
+  {
+   "file": "diff.tex",
+   "line": 225,
+   "token": "@cite(abbas21_trans)",
+   "wrapper": "?",
+   "context": "\\cite{abbas21_trans} }%DIFAUXCMD"
+  },
+  {
+   "file": "diff.tex",
+   "line": 227,
+   "token": "@cite(rivero21)",
+   "wrapper": "?",
+   "context": "\\cite{rivero21} }%DIFAUXCMD"
+  },
+  {
+   "file": "diff.tex",
+   "line": 232,
+   "token": "@cite(nabavi21)",
+   "wrapper": "?",
+   "context": "\\cite{nabavi21}}%DIFAUXCMD"
+  },
+  {
+   "file": "diff.tex",
+   "line": 234,
+   "token": "@cite(ulhaq20)",
+   "wrapper": "?",
+   "context": "\\cite{ulhaq20}}%DIFAUXCMD"
+  },
+  {
+   "file": "diff.tex",
+   "line": 236,
+   "token": "@cite(bouch21)",
+   "wrapper": "?",
+   "context": "\\cite{bouch21}}%DIFAUXCMD"
+  },
+  {
+   "file": "diff.tex",
+   "line": 238,
+   "token": "@cite(shi21)",
+   "wrapper": "?",
+   "context": "\\cite{shi21}}%DIFAUXCMD"
+  },
+  {
+   "file": "diff.tex",
+   "line": 240,
+   "token": "@cite(chowd20)",
+   "wrapper": "?",
+   "context": "\\cite{chowd20}}%DIFAUXCMD"
+  },
+  {
+   "file": "diff.tex",
+   "line": 242,
+   "token": "@cite(dong21)",
+   "wrapper": "?",
+   "context": "\\cite{dong21}}%DIFAUXCMD"
+  },
+  {
+   "file": "diff.tex",
+   "line": 301,
+   "token": "@cite(chen2020simple)",
+   "wrapper": "?",
+   "context": "\\cite{chen2020simple} }%DIFAUXCMD"
+  },
+  {
+   "file": "diff.tex",
+   "line": 303,
+   "token": "@cite(chen2020simple)",
+   "wrapper": "?",
+   "context": "\\cite{chen2020simple}}%DIFAUXCMD"
+  },
+  {
+   "file": "diff.tex",
+   "line": 346,
+   "token": "@cite(wu2018unsupervised)",
+   "wrapper": "?",
+   "context": "\\cite{wu2018unsupervised} }%DIFAUXCMD"
+  },
+  {
+   "file": "diff.tex",
+   "line": 348,
+   "token": "@cite(chen2020simple)",
+   "wrapper": "?",
+   "context": "\\cite{chen2020simple}}%DIFAUXCMD"
+  },
+  {
+   "file": "diff.tex",
+   "line": 512,
+   "token": "@cite(kermany2018identifying)",
+   "wrapper": "?",
+   "context": "Cell & 85.6 & 96.6  & 99.5 & 62.4 &  86.9 & 96.9 & 99.2 & 66.2  & 91.5& 97.7 & 98.7 & 79.5 & 83.2 & 94.9& 98.2 & 58.1 &  92.8/96.8 \\cite{kermany2018identifying}"
+  },
+  {
+   "file": "diff.tex",
+   "line": 514,
+   "token": "@cite(tabik)",
+   "wrapper": "?",
+   "context": "COVIDGR & 79.5 & 86.6   & 83.5 & 75.6 &  77.8 & 86.0 & 80 & 75.6 &  78.4 & 87.1 & 83.5 & 73.3 &  71.3 &  77.7 & 69.4 & 73.2 & 76.16/na \\cite{tabik}\\\\"
+  },
+  {
+   "file": "diff.tex",
+   "line": 515,
+   "token": "@cite(wang2017chestx)",
+   "wrapper": "?",
+   "context": "ChestX-ray-14& 71.5 & 79.1 & 72.8 & 71.4 & 71.2 & 78.1 & 72.0 & 71.2 &  71.4 & 78.4 & 71.3 & 71.5& 69.6 & 75.1 & 67.0 & 69.6 &  na/65.8** \\cite{wang2017chestx}\\"
+  },
+  {
+   "file": "diff.tex",
+   "line": 546,
+   "token": "@cite(selvaraju2017grad)",
+   "wrapper": "?",
+   "context": "\\cite{selvaraju2017grad}}%DIFAUXCMD"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.023415,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`bibtex.bib` could not be read"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "diff.xtex",
+    "offset": 8798,
+    "length": 9,
+    "line": 150,
+    "column": 296
+   },
+   "message": "citation checking unavailable: `bibtex.bib` could not be read",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

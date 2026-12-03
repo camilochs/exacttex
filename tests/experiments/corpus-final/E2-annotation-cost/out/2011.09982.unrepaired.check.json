@@ -1,0 +1,409 @@
+{
+ "coverage": 0.033307,
+ "bibliography": {
+  "state": "complete",
+  "entries": 49
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:ldapril9",
+   "span": {
+    "file": "3-methodology.xtex",
+    "offset": 7082,
+    "length": 12,
+    "line": 113,
+    "column": 296
+   },
+   "message": "identifier `fig:ldapril9` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:liidapril9",
+   "span": {
+    "file": "3-methodology.xtex",
+    "offset": 7105,
+    "length": 14,
+    "line": 113,
+    "column": 319
+   },
+   "message": "identifier `fig:liidapril9` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:liidapril9",
+   "span": {
+    "file": "3-methodology.xtex",
+    "offset": 7679,
+    "length": 14,
+    "line": 113,
+    "column": 893
+   },
+   "message": "identifier `fig:liidapril9` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:ldapril10",
+   "span": {
+    "file": "3-methodology.xtex",
+    "offset": 9299,
+    "length": 13,
+    "line": 125,
+    "column": 12
+   },
+   "message": "identifier `fig:ldapril10` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:liidapril10",
+   "span": {
+    "file": "3-methodology.xtex",
+    "offset": 9323,
+    "length": 15,
+    "line": 125,
+    "column": 36
+   },
+   "message": "identifier `fig:liidapril10` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:ldapril11",
+   "span": {
+    "file": "3-methodology.xtex",
+    "offset": 12102,
+    "length": 13,
+    "line": 144,
+    "column": 281
+   },
+   "message": "identifier `fig:ldapril11` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:liidapril11",
+   "span": {
+    "file": "3-methodology.xtex",
+    "offset": 12126,
+    "length": 15,
+    "line": 144,
+    "column": 305
+   },
+   "message": "identifier `fig:liidapril11` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:ldapril12",
+   "span": {
+    "file": "3-methodology.xtex",
+    "offset": 14375,
+    "length": 13,
+    "line": 166,
+    "column": 204
+   },
+   "message": "identifier `fig:ldapril12` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:liidapril12",
+   "span": {
+    "file": "3-methodology.xtex",
+    "offset": 14399,
+    "length": 15,
+    "line": 166,
+    "column": 228
+   },
+   "message": "identifier `fig:liidapril12` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "3-methodology.xtex",
+    "offset": 2982,
+    "length": 17,
+    "line": 47,
+    "column": 16
+   },
+   "message": "`@id(fig:ldapril9)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "3-methodology.xtex",
+    "offset": 3088,
+    "length": 18,
+    "line": 50,
+    "column": 16
+   },
+   "message": "`@id(fig:ldapril10)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "3-methodology.xtex",
+    "offset": 3198,
+    "length": 18,
+    "line": 54,
+    "column": 16
+   },
+   "message": "`@id(fig:ldapril11)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "3-methodology.xtex",
+    "offset": 3305,
+    "length": 18,
+    "line": 57,
+    "column": 16
+   },
+   "message": "`@id(fig:ldapril12)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "3-methodology.xtex",
+    "offset": 6084,
+    "length": 19,
+    "line": 93,
+    "column": 16
+   },
+   "message": "`@id(fig:liidapril9)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "3-methodology.xtex",
+    "offset": 6194,
+    "length": 20,
+    "line": 96,
+    "column": 16
+   },
+   "message": "`@id(fig:liidapril10)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "3-methodology.xtex",
+    "offset": 6308,
+    "length": 20,
+    "line": 100,
+    "column": 16
+   },
+   "message": "`@id(fig:liidapril11)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "3-methodology.xtex",
+    "offset": 6419,
+    "length": 20,
+    "line": 103,
+    "column": 16
+   },
+   "message": "`@id(fig:liidapril12)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "2-covid19data.xtex",
+    "offset": 2955,
+    "length": 10,
+    "line": 32,
+    "column": 16
+   },
+   "message": "`@id(fig:5)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "2-covid19data.xtex",
+    "offset": 3072,
+    "length": 10,
+    "line": 35,
+    "column": 16
+   },
+   "message": "`@id(fig:6)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "2-covid19data.xtex",
+    "offset": 3187,
+    "length": 10,
+    "line": 38,
+    "column": 16
+   },
+   "message": "`@id(fig:7)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "2-covid19data.xtex",
+    "offset": 3310,
+    "length": 10,
+    "line": 42,
+    "column": 16
+   },
+   "message": "`@id(fig:8)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "2-covid19data.xtex",
+    "offset": 3413,
+    "length": 10,
+    "line": 44,
+    "column": 16
+   },
+   "message": "`@id(fig:9)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "2-covid19data.xtex",
+    "offset": 3519,
+    "length": 11,
+    "line": 46,
+    "column": 16
+   },
+   "message": "`@id(fig:10)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "2-covid19data.xtex",
+    "offset": 3626,
+    "length": 11,
+    "line": 49,
+    "column": 16
+   },
+   "message": "`@id(fig:11)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "1-intro.xtex",
+    "offset": 5573,
+    "length": 10,
+    "line": 29,
+    "column": 57
+   },
+   "message": "`@cite(isp)` is inside an argument of `\\multirow`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

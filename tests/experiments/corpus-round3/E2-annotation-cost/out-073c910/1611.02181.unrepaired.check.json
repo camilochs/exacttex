@@ -1,0 +1,105 @@
+{
+ "coverage": 0.021062,
+ "bibliography": {
+  "state": "complete",
+  "entries": 22
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "skm_nips_2016_e_.xtex",
+    "offset": 33341,
+    "length": 28,
+    "line": 551,
+    "column": 35
+   },
+   "message": "`@id(fig:mit_prediction_comp)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "skm_nips_2016_e_.xtex",
+    "offset": 33447,
+    "length": 27,
+    "line": 552,
+    "column": 23
+   },
+   "message": "`@id(fig:mit_smoothing_comp)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "skm_nips_2016_e_.xtex",
+    "offset": 33551,
+    "length": 27,
+    "line": 553,
+    "column": 23
+   },
+   "message": "`@id(fig:mit_expansion_comp)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "skm_nips_2016_e_.xtex",
+    "offset": 33658,
+    "length": 30,
+    "line": 554,
+    "column": 23
+   },
+   "message": "`@id(fig:dart_three_tasks_comp)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "skm_nips_2016_e_.xtex",
+    "offset": 33800,
+    "length": 17,
+    "line": 555,
+    "column": 41
+   },
+   "message": "`@id(fig:mit_stat)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "skm_nips_2016_e_.xtex",
+    "offset": 33913,
+    "length": 18,
+    "line": 556,
+    "column": 34
+   },
+   "message": "`@id(fig:dart_stat)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

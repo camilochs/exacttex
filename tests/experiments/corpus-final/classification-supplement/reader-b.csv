@@ -1,0 +1,16 @@
+item,verdict,reason
+1,not a defect,The main document inputs the existing .tex file; nothing references a file named input/related_work.xtex.
+2,not a defect,The main document inputs the existing .tex file; nothing references a file named definitions.xtex.
+3,defect,"openwork.tex defines \label{eq:placeholder_label} in eight live equations (lines 222, 229, ...)."
+4,defect,"ICDE_FullVersion.tex lines 2858 and 3072 both define \label{epsilondelta}, before the live \end{document} at 3385."
+5,not a defect,The main document inputs the existing .tex file; nothing references a file named input/introduction.xtex.
+6,not a defect,The main document inputs the existing .tex file; nothing references a file named input/experimental_setup.xtex.
+7,not a defect,The main document inputs the existing .tex file; nothing references a file named input/conclusion.xtex.
+8,defect,ICDE_FullVersion.tex lines 633 and 747 both define \label{hardness2} in live theorems.
+9,defect,"llncs.tex lines 224 and 236 define \label{fig:f10} outside the comment environments (181-187, 395-399)."
+10,not a defect,The main document inputs the existing .tex file; nothing references a file named input/qualitative_example.xtex.
+11,not a defect,The main document inputs the existing .tex file; nothing references a file named input/topiccorank.xtex.
+12,defect,"introduction.tex:32 cites CapDun07, which is absent from the shipped iccc2016.bbl (no .bib shipped)."
+13,defect,"main.tex:121 cites hauert2007via, which is absent from main.bbl (7 entries, no .bib shipped)."
+14,not a defect,The main document inputs the existing .tex file; nothing references a file named input/experimental_results.xtex.
+15,not a defect,"paper.tex:1341 label is inside \hide{...} (defined as \newcommand{\hide}[1]{} at line 25), so only line 399 is compiled."

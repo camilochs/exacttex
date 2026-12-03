@@ -1,0 +1,217 @@
+{
+ "coverage": 0.037758,
+ "bibliography": {
+  "state": "complete",
+  "entries": 160
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 82068,
+    "length": 24,
+    "line": 1394,
+    "column": 29
+   },
+   "message": "`@citep(khaled2020better)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 82867,
+    "length": 28,
+    "line": 1415,
+    "column": 29
+   },
+   "message": "`@ref(proposition:iterations)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 84194,
+    "length": 24,
+    "line": 1441,
+    "column": 29
+   },
+   "message": "`@ref(proposition:median)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 87130,
+    "length": 36,
+    "line": 1511,
+    "column": 25
+   },
+   "message": "`@ref(theorem_mindflayer_convergence)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 88730,
+    "length": 31,
+    "line": 1542,
+    "column": 23
+   },
+   "message": "`@ref(lemma_mindflayer_unbiased)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 89825,
+    "length": 31,
+    "line": 1570,
+    "column": 23
+   },
+   "message": "`@ref(lemma_mindflayer_variance)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 94260,
+    "length": 40,
+    "line": 1673,
+    "column": 25
+   },
+   "message": "`@ref(theorem_mindflayer_time_complexity)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 97954,
+    "length": 38,
+    "line": 1755,
+    "column": 23
+   },
+   "message": "`@ref(lemma_mindflayer_time_complexity)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 101653,
+    "length": 42,
+    "line": 1845,
+    "column": 25
+   },
+   "message": "`@ref(theorem_heteromindflayer_convergence)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 103523,
+    "length": 43,
+    "line": 1878,
+    "column": 23
+   },
+   "message": "`@ref(proof_lemma_heteromindflayer_unbiased)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 104701,
+    "length": 37,
+    "line": 1903,
+    "column": 23
+   },
+   "message": "`@ref(lemma_heteromindflayer_variance)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 108861,
+    "length": 46,
+    "line": 1988,
+    "column": 25
+   },
+   "message": "`@ref(theorem_heteromindflayer_time_complexity)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 112520,
+    "length": 33,
+    "line": 2059,
+    "column": 23
+   },
+   "message": "`@ref(lemma_vecna_time_complexity)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

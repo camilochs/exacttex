@@ -1,0 +1,92 @@
+{
+ "paper": "1611.02743",
+ "main": "finorbn.tex",
+ "files": [
+  {
+   "file": "finorbn.tex",
+   "chars_before": 129194,
+   "chars_after": 129119,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 129194,
+ "chars_after": 129119,
+ "delta_pct": -0.05805223152777993,
+ "unrepaired": {
+  "chars_after": 129110,
+  "chars_before": 129194,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.003733,
+  "bibliography": {
+   "state": "complete",
+   "entries": 27
+  },
+  "errors": 0,
+  "advisories": 0,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.06501849931111352
+ },
+ "stats": {
+  "cite_cmds_live": 9,
+  "cite_keys_live": 26,
+  "cite_with_optarg_or_star": 4,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 28,
+  "labels_outside_grammar": 0,
+  "refs_live": 11,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 3,
+  "cite_cmds_annotated": 5,
+  "cite_keys_annotated": 22,
+  "ids_annotated": 25,
+  "refs_annotated": 11,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 3,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "finorbn.tex",
+   "line": 2166,
+   "token": "@id(lem111)",
+   "wrapper": "?",
+   "context": "\\begin{lemma} \\label{lem111} Let $p=(x_1,x_2,x_3,x_{12},x_{13},x_{23},x_{123}) \\in \\mathcal P_3$, where $p$ is not on a coordinate  axis."
+  },
+  {
+   "file": "finorbn.tex",
+   "line": 2202,
+   "token": "@id(lems24)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}\\label{lems24} If $p=(x_1,x_2,x_3,x_{12},x_{13},x_{23},x_{123}) \\in \\mathcal P_3,$ and $p_i$ is a $\\mathcal U$-triple of $p$, then the action of  $"
+  },
+  {
+   "file": "finorbn.tex",
+   "line": 2332,
+   "token": "@id(propev1)",
+   "wrapper": "?",
+   "context": "\\begin {proposition} \\label{propev1}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.003733,
+ "bibliography": {
+  "state": "complete",
+  "entries": 27
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

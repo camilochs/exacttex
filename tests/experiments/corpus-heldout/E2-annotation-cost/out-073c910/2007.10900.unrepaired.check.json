@@ -1,0 +1,63 @@
+{
+ "coverage": 0.103049,
+ "bibliography": {
+  "state": "complete",
+  "entries": 38
+ },
+ "diagnostics": [
+  {
+   "code": "XT1004",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:conceptmatrix",
+   "span": {
+    "file": "sections/02_literature.xtex",
+    "offset": 3185,
+    "length": 17,
+    "line": 26,
+    "column": 110
+   },
+   "message": "reference `fig:conceptmatrix` requires figure, but its target is table",
+   "related": [
+    {
+     "message": "table declared here",
+     "span": {
+      "file": "sections/02_literature.xtex",
+      "offset": 6956,
+      "length": 17,
+      "line": 62,
+      "column": 9
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1004",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:conceptmatrix",
+   "span": {
+    "file": "sections/02_literature.xtex",
+    "offset": 7759,
+    "length": 17,
+    "line": 72,
+    "column": 135
+   },
+   "message": "reference `fig:conceptmatrix` requires figure, but its target is table",
+   "related": [
+    {
+     "message": "table declared here",
+     "span": {
+      "file": "sections/02_literature.xtex",
+      "offset": 6956,
+      "length": 17,
+      "line": 62,
+      "column": 9
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "paper": "2005.13252",
+ "main": "swift_notes.tex",
+ "files": [
+  {
+   "file": "swift_notes.tex",
+   "chars_before": 33971,
+   "chars_after": 33962,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 33971,
+ "chars_after": 33962,
+ "delta_pct": -0.02649318536398693,
+ "unrepaired": {
+  "chars_after": 33956,
+  "chars_before": 33971,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.029478,
+  "bibliography": {
+   "state": "complete",
+   "entries": 45
+  },
+  "errors": 1,
+  "advisories": 2,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.04415530893997822
+ },
+ "stats": {
+  "cite_cmds_live": 24,
+  "cite_keys_live": 28,
+  "cite_with_optarg_or_star": 1,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 5,
+  "labels_outside_grammar": 0,
+  "refs_live": 11,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 7,
+  "cite_cmds_annotated": 23,
+  "cite_keys_annotated": 27,
+  "ids_annotated": 3,
+  "refs_annotated": 10,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 1,
+  "leaks_reverted": 2,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "swift_notes.tex",
+   "line": 154,
+   "token": "@id(tbl:vieta_accuracy)",
+   "wrapper": "?",
+   "context": "\\centering{\\caption{$V_{m,k}$ for $m=6$, $k=-1$, $a=-1$. Vieta's formula or Simpson's quadrature use $2^{J-1}$ terms. \\label{tbl:vieta_accuracy}}"
+  },
+  {
+   "file": "swift_notes.tex",
+   "line": 284,
+   "token": "@id(tbl:heston_params)",
+   "wrapper": "caption",
+   "context": "\\centering{\\caption{Heston parameter sets.\\label{tbl:heston_params}}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "tbl:vieta_accuracy",
+   "file": "swift_notes.xtex",
+   "line": 151,
+   "message": "identifier `tbl:vieta_accuracy` is not declared",
+   "classification": "compiler-unreachable: \\label{tbl:vieta_accuracy} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.028766,
+ "bibliography": {
+  "state": "complete",
+  "entries": 45
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

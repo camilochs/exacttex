@@ -1,0 +1,553 @@
+{
+ "coverage": 0.006328,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`literature.bib` could not be read"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 6926,
+    "length": 17,
+    "line": 168,
+    "column": 23
+   },
+   "message": "`@id(introduction)` is inside an argument of `\\hypertarget`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 9416,
+    "length": 13,
+    "line": 180,
+    "column": 22
+   },
+   "message": "`@id(notation)` is inside an argument of `\\hypertarget`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 11169,
+    "length": 17,
+    "line": 189,
+    "column": 26
+   },
+   "message": "`@id(related-work)` is inside an argument of `\\hypertarget`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 16390,
+    "length": 36,
+    "line": 250,
+    "column": 45
+   },
+   "message": "`@id(categorical-encoding-benchmarks)` is inside an argument of `\\hypertarget`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 20496,
+    "length": 18,
+    "line": 279,
+    "column": 27
+   },
+   "message": "`@id(contributions)` is inside an argument of `\\hypertarget`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 21411,
+    "length": 14,
+    "line": 289,
+    "column": 20
+   },
+   "message": "`@id(encodings)` is inside an argument of `\\hypertarget`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 21674,
+    "length": 21,
+    "line": 297,
+    "column": 30
+   },
+   "message": "`@id(integer-encoding)` is inside an argument of `\\hypertarget`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 22377,
+    "length": 23,
+    "line": 306,
+    "column": 32
+   },
+   "message": "`@id(frequency-encoding)` is inside an argument of `\\hypertarget`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 22941,
+    "length": 23,
+    "line": 315,
+    "column": 32
+   },
+   "message": "`@id(indicator-encoding)` is inside an argument of `\\hypertarget`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 24196,
+    "length": 18,
+    "line": 328,
+    "column": 27
+   },
+   "message": "`@id(hash-encoding)` is inside an argument of `\\hypertarget`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 25154,
+    "length": 18,
+    "line": 339,
+    "column": 27
+   },
+   "message": "`@id(leaf-encoding)` is inside an argument of `\\hypertarget`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 26270,
+    "length": 20,
+    "line": 352,
+    "column": 29
+   },
+   "message": "`@id(impact-encoding)` is inside an argument of `\\hypertarget`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 27278,
+    "length": 18,
+    "line": 363,
+    "column": 27
+   },
+   "message": "`@id(glmm-encoding)` is inside an argument of `\\hypertarget`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 29564,
+    "length": 23,
+    "line": 384,
+    "column": 32
+   },
+   "message": "`@id(control-conditions)` is inside an argument of `\\hypertarget`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 31060,
+    "length": 20,
+    "line": 398,
+    "column": 26
+   },
+   "message": "`@id(benchmark-setup)` is inside an argument of `\\hypertarget`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 31129,
+    "length": 13,
+    "line": 401,
+    "column": 22
+   },
+   "message": "`@id(datasets)` is inside an argument of `\\hypertarget`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 32447,
+    "length": 31,
+    "line": 415,
+    "column": 40
+   },
+   "message": "`@id(high-cardinality-threshold)` is inside an argument of `\\hypertarget`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 34012,
+    "length": 45,
+    "line": 428,
+    "column": 54
+   },
+   "message": "`@id(machine-learning-pipeline-and-algorithms)` is inside an argument of `\\hypertarget`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 37041,
+    "length": 27,
+    "line": 460,
+    "column": 36
+   },
+   "message": "`@id(performance-evaluation)` is inside an argument of `\\hypertarget`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 38684,
+    "length": 22,
+    "line": 475,
+    "column": 28
+   },
+   "message": "`@id(benchmark-results)` is inside an argument of `\\hypertarget`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 39247,
+    "length": 24,
+    "line": 486,
+    "column": 33
+   },
+   "message": "`@id(encoder-performance)` is inside an argument of `\\hypertarget`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 41513,
+    "length": 41,
+    "line": 517,
+    "column": 50
+   },
+   "message": "`@id(meta-rankings-and-dataset-clustering)` is inside an argument of `\\hypertarget`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 45857,
+    "length": 35,
+    "line": 559,
+    "column": 44
+   },
+   "message": "`@id(summary-of-encoder-performance)` is inside an argument of `\\hypertarget`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 49366,
+    "length": 21,
+    "line": 588,
+    "column": 30
+   },
+   "message": "`@id(runtime-analysis)` is inside an argument of `\\hypertarget`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 53209,
+    "length": 42,
+    "line": 644,
+    "column": 51
+   },
+   "message": "`@id(analysing-high-cardinality-thresholds)` is inside an argument of `\\hypertarget`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 54271,
+    "length": 15,
+    "line": 657,
+    "column": 21
+   },
+   "message": "`@id(discussion)` is inside an argument of `\\hypertarget`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 56603,
+    "length": 16,
+    "line": 677,
+    "column": 25
+   },
+   "message": "`@id(limitations)` is inside an argument of `\\hypertarget`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 59461,
+    "length": 15,
+    "line": 699,
+    "column": 24
+   },
+   "message": "`@id(conclusion)` is inside an argument of `\\hypertarget`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 60479,
+    "length": 17,
+    "line": 708,
+    "column": 26
+   },
+   "message": "`@id(declarations)` is inside an argument of `\\hypertarget`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 60546,
+    "length": 12,
+    "line": 711,
+    "column": 24
+   },
+   "message": "`@id(funding)` is inside an argument of `\\hypertarget`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 60970,
+    "length": 26,
+    "line": 716,
+    "column": 38
+   },
+   "message": "`@id(conflicts-of-interest)` is inside an argument of `\\hypertarget`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 61112,
+    "length": 22,
+    "line": 721,
+    "column": 34
+   },
+   "message": "`@id(code-availability)` is inside an argument of `\\hypertarget`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 61330,
+    "length": 25,
+    "line": 726,
+    "column": 37
+   },
+   "message": "`@id(availability-of-data)` is inside an argument of `\\hypertarget`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 61487,
+    "length": 15,
+    "line": 731,
+    "column": 22
+   },
+   "message": "`@id(references)` is inside an argument of `\\hypertarget`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

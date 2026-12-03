@@ -1,0 +1,131 @@
+{
+ "paper": "2411.17552",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 5,
+   "refs": 0,
+   "imports": 8,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "0-Frontmatter.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "1-Introduction.tex",
+   "converted": true,
+   "citations": 16,
+   "citation_keys": 25,
+   "ids": 1,
+   "refs": 6,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "2-Preliminary.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 4,
+   "refs": 0,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "3-Problem-Statement.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 10,
+   "refs": 0,
+   "imports": 0,
+   "left": 4,
+   "reason": ""
+  },
+  {
+   "file": "4-TRUST-UP-Framework-Design.tex",
+   "converted": true,
+   "citations": 8,
+   "citation_keys": 13,
+   "ids": 28,
+   "refs": 31,
+   "imports": 0,
+   "left": 9,
+   "reason": ""
+  },
+  {
+   "file": "5-Simulation-Results.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 27,
+   "refs": 30,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "6-Conclusion.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 2,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "Appx-Abbreviations.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 4,
+   "imports": 0,
+   "left": 7,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "the identifier is outside the grammar's ident": 26,
+  "a key is outside the grammar's bibkey, or the list carries spaces": 3
+ },
+ "check_exit": 0,
+ "coverage": 0.036015,
+ "bibliography": {
+  "state": "complete",
+  "entries": 236
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "0-Frontmatter.tex": "identical",
+  "1-Introduction.tex": "identical",
+  "2-Preliminary.tex": "identical",
+  "3-Problem-Statement.tex": "identical",
+  "4-TRUST-UP-Framework-Design.tex": "identical",
+  "5-Simulation-Results.tex": "identical",
+  "6-Conclusion.tex": "identical",
+  "Appx-Abbreviations.tex": "identical"
+ }
+}

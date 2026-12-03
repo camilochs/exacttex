@@ -1,0 +1,36 @@
+{
+ "coverage": 0.017154,
+ "bibliography": {
+  "state": "complete",
+  "entries": 17
+ },
+ "diagnostics": [
+  {
+   "code": "XT1020",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "tab:language",
+   "span": {
+    "file": "algorithm.xtex",
+    "offset": 17074,
+    "length": 6,
+    "line": 235,
+    "column": 69
+   },
+   "message": "prose says `Figure` but `tab:language` is a table",
+   "related": [
+    {
+     "message": "table declared here",
+     "span": {
+      "file": "algorithm.xtex",
+      "offset": 13769,
+      "length": 12,
+      "line": 183,
+      "column": 7
+     }
+    }
+   ]
+  }
+ ]
+}

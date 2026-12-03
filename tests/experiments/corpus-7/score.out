@@ -1,0 +1,18 @@
+transport: 674 of 674 files byte-identical; 674 with no diagnostic
+readers: 61 items, agree on 61, Cohen's kappa 1.00; a {'not a defect': 20, 'defect': 41}; b {'not a defect': 20, 'defect': 41}
+adoption: 200 papers, 476 of 476 files converted; 5456 identifiers, 6614 references, 9577 citations, 276 imports written; emitted: identical 358; emitted: identical but for the extension an import writes 26
+check: 24 of 200 papers refused; 0 not checked
+   advisory: a defect the build is not stopped for                records    7  distinct    5  papers   4
+   advisory: the document is right                                records   26  distinct   18  papers   2
+   error: a defect of the published paper                         records   58  distinct   36  papers  22
+   error: a false positive of the compiler                        records    2  distinct    2  papers   2
+distinct errors that are defects: 36 of 38 (94.7%, Wilson 95% 82.7 to 98.5)
+advisory: a defect the build is not stopped for:
+    1811.08982 XT2007 tab:overall 26
+    2004.00377 XT2007 fig:firstwin 35
+    2004.00377 XT2007 fig:res-reward 8
+    2109.11406 XT2007 fig:iob 12
+    2110.12033 XT2007 fig:cat_dist 48
+error: a false positive of the compiler:
+    1904.00935 XT1020 fig:classes 37
+    2203.03906 XT1003 outline 9

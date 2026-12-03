@@ -1,0 +1,610 @@
+{
+ "paper": "1912.04939",
+ "main": "monotones_4.tex",
+ "files": [
+  {
+   "file": "monotones_4.tex",
+   "chars_before": 65493,
+   "chars_after": 65493,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 65493,
+ "chars_after": 65493,
+ "delta_pct": 0.0,
+ "unrepaired": {
+  "chars_after": 65385,
+  "chars_before": 65493,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.0,
+  "bibliography": {
+   "state": "complete",
+   "entries": 37
+  },
+  "errors": 0,
+  "advisories": 0,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.16490311941734231
+ },
+ "stats": {
+  "cite_cmds_live": 39,
+  "cite_keys_live": 52,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 36,
+  "labels_outside_grammar": 0,
+  "refs_live": 2,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 63,
+  "float_envs": 1,
+  "cite_cmds_annotated": 0,
+  "cite_keys_annotated": 0,
+  "ids_annotated": 0,
+  "refs_annotated": 0,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 77,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "monotones_4.tex",
+   "line": 146,
+   "token": "@cite(landau1959classical)",
+   "wrapper": "?",
+   "context": "At the heart of such approaches lies the far-reaching idea of symmetry. The most prominent example is perhaps provided by Noether's theorem which, in the contex"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 146,
+   "token": "@cite(sakurai2017modern)",
+   "wrapper": "?",
+   "context": "At the heart of such approaches lies the far-reaching idea of symmetry. The most prominent example is perhaps provided by Noether's theorem which, in the contex"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 148,
+   "token": "@cite(breuer2002theory)",
+   "wrapper": "?",
+   "context": "In this paper we consider open quantum systems in finite dimensions evolving under Markovian dynamics~\\cite{breuer2002theory}."
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 154,
+   "token": "@cite(albert2014symmetries)",
+   "wrapper": "?",
+   "context": "Open quantum dynamics is, in general, dissipative. As such, the role of conserved quantities can be rather limited. For instance, Markovian dynamics with a uniq"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 156,
+   "token": "@cite(Baumgartner2008analysis)",
+   "wrapper": "?",
+   "context": "An accessible discussion regarding the connection between symmetries and conserved quantities for Markovian dynamics can be found in the papers by Baumgartner a"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 156,
+   "token": "@cite(albert2014symmetries)",
+   "wrapper": "?",
+   "context": "An accessible discussion regarding the connection between symmetries and conserved quantities for Markovian dynamics can be found in the papers by Baumgartner a"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 156,
+   "token": "@cite(albert2019asymptotics)",
+   "wrapper": "?",
+   "context": "An accessible discussion regarding the connection between symmetries and conserved quantities for Markovian dynamics can be found in the papers by Baumgartner a"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 162,
+   "token": "@cite(chitambar2019quantum)",
+   "wrapper": "?",
+   "context": "From the viewpoint of quantum resource theories~\\cite{chitambar2019quantum}, consequences of symmetries in quantum dynamics have been systematically considered "
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 162,
+   "token": "@cite(bartlett2007reference,marvian2013theory)",
+   "wrapper": "?",
+   "context": "From the viewpoint of quantum resource theories~\\cite{chitambar2019quantum}, consequences of symmetries in quantum dynamics have been systematically considered "
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 162,
+   "token": "@cite(marvian2014extending)",
+   "wrapper": "?",
+   "context": "From the viewpoint of quantum resource theories~\\cite{chitambar2019quantum}, consequences of symmetries in quantum dynamics have been systematically considered "
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 162,
+   "token": "@cite(lostaglio2017markovian)",
+   "wrapper": "?",
+   "context": "From the viewpoint of quantum resource theories~\\cite{chitambar2019quantum}, consequences of symmetries in quantum dynamics have been systematically considered "
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 162,
+   "token": "@cite(buca2012note)",
+   "wrapper": "?",
+   "context": "From the viewpoint of quantum resource theories~\\cite{chitambar2019quantum}, consequences of symmetries in quantum dynamics have been systematically considered "
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 171,
+   "token": "@cite(witten2018mini,wilde2013quantum)",
+   "wrapper": "?",
+   "context": "relies on the ``infinitesimal version'' of quantum data-processing inequalities. Distinguishability measures $D(\\rho,\\sigma) \\ge 0$, defined over pairs of quant"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 171,
+   "token": "@cite(temme2010chi,kastoryano2012cutoff,kastoryano2013quantum)",
+   "wrapper": "?",
+   "context": "relies on the ``infinitesimal version'' of quantum data-processing inequalities. Distinguishability measures $D(\\rho,\\sigma) \\ge 0$, defined over pairs of quant"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 187,
+   "token": "@id(sec:monotones)",
+   "wrapper": "?",
+   "context": "\\section{Monotones of the evolution from symmetries of the dynamics} \\label{sec:monotones}"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 193,
+   "token": "@id(eq:diffential_equation)",
+   "wrapper": "?",
+   "context": "\\begin{align}\\label{eq:diffential_equation}"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 197,
+   "token": "@id(eq:Lindblad_form)",
+   "wrapper": "?",
+   "context": "\\begin{align} \\label{eq:Lindblad_form}"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 200,
+   "token": "@cite(breuer2002theory)",
+   "wrapper": "?",
+   "context": "(see, e.g., Ref.~\\cite{breuer2002theory} for more details)."
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 212,
+   "token": "@id(eq:D_properties_basic)",
+   "wrapper": "?",
+   "context": "\\begin{subequations} \\label{eq:D_properties_basic}"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 222,
+   "token": "@id(eq:D_with_s)",
+   "wrapper": "?",
+   "context": "\\begin{align}\\label{eq:D_with_s}"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 228,
+   "token": "@id(eq:fs_monotonicity)",
+   "wrapper": "?",
+   "context": "\\begin{align}\\label{eq:fs_monotonicity}"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 232,
+   "token": "@id(eq:expansion)",
+   "wrapper": "?",
+   "context": "\\begin{align} \\label{eq:expansion}"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 237,
+   "token": "@id(eq:h_monotonicity)",
+   "wrapper": "?",
+   "context": "\\begin{align} \\label{eq:h_monotonicity}"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 246,
+   "token": "@id(eq:Wigner-Yanase)",
+   "wrapper": "?",
+   "context": "\\begin{align} \\label{eq:Wigner-Yanase}"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 249,
+   "token": "@ref(sec:app:derivation)",
+   "wrapper": "?",
+   "context": "where we spectrally decomposed $\\rho = \\sum_{i} p_i \\ket{i}\\!\\bra{i}$. A detailed derivation of Eq.~\\eqref{eq:Wigner-Yanase} via elementray methods can be found"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 249,
+   "token": "@cite(hansen2008metric)",
+   "wrapper": "?",
+   "context": "where we spectrally decomposed $\\rho = \\sum_{i} p_i \\ket{i}\\!\\bra{i}$. A detailed derivation of Eq.~\\eqref{eq:Wigner-Yanase} via elementray methods can be found"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 274,
+   "token": "@id(eq:metrics_data_processing)",
+   "wrapper": "?",
+   "context": "\\begin{align} \\label{eq:metrics_data_processing}"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 278,
+   "token": "@cite(morozova1991markov,petz1996monotone,petz1996geometries,petz1998contraction)",
+   "wrapper": "?",
+   "context": "The aforementioned class of Riemannian metrics, called monotone metrics~\\cite{morozova1991markov,petz1996monotone,petz1996geometries,petz1998contraction}, const"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 278,
+   "token": "@cite(bengtsson2017geometry)",
+   "wrapper": "?",
+   "context": "The aforementioned class of Riemannian metrics, called monotone metrics~\\cite{morozova1991markov,petz1996monotone,petz1996geometries,petz1998contraction}, const"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 278,
+   "token": "@cite(petz1986quasi)",
+   "wrapper": "footnote",
+   "context": "The aforementioned class of Riemannian metrics, called monotone metrics~\\cite{morozova1991markov,petz1996monotone,petz1996geometries,petz1998contraction}, const"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 278,
+   "token": "@cite(lesniewski1999monotone)",
+   "wrapper": "?",
+   "context": "The aforementioned class of Riemannian metrics, called monotone metrics~\\cite{morozova1991markov,petz1996monotone,petz1996geometries,petz1998contraction}, const"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 280,
+   "token": "@ref(sec:app:monotone_metrics)",
+   "wrapper": "?",
+   "context": "We include for completeness an elementary discussion of monotone Riemannian metrics in Appendix~\\ref{sec:app:monotone_metrics}."
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 283,
+   "token": "@cite(lesniewski1999monotone)",
+   "wrapper": "?",
+   "context": "For the purposes of this work, the crucial property of such quantities is that they satisfy the data-processing inequality, Eq.~\\eqref{eq:metrics_data_processin"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 285,
+   "token": "@cite(lesniewski1999monotone)",
+   "wrapper": "?",
+   "context": "\\begin{theorem*}[Lesniewski and Ruskai~\\cite{lesniewski1999monotone}]"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 286,
+   "token": "@id(eq:main_inequality)",
+   "wrapper": "?",
+   "context": "\\begin{multline} \\label{eq:main_inequality}"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 305,
+   "token": "@id(eq:monotones_general_M_N)",
+   "wrapper": "?",
+   "context": "\\begin{align} \\label{eq:monotones_general_M_N}"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 310,
+   "token": "@id(eq:inequality_monotones_channel)",
+   "wrapper": "?",
+   "context": "\\begin{align} \\label{eq:inequality_monotones_channel}"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 315,
+   "token": "@id(th:main_proposition)",
+   "wrapper": "?",
+   "context": "\\begin{proposition} \\label{th:main_proposition}"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 326,
+   "token": "@id(eq:monotones_general)",
+   "wrapper": "?",
+   "context": "\\begin{align} \\label{eq:monotones_general}"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 330,
+   "token": "@id(eq:monotones_fixed_point)",
+   "wrapper": "?",
+   "context": "\\begin{align} \\label{eq:monotones_fixed_point}"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 336,
+   "token": "@id(eq:monotones_general_in_coordinates)",
+   "wrapper": "?",
+   "context": "\\begin{align} \\label{eq:monotones_general_in_coordinates}"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 347,
+   "token": "@id(eq:averaging_monotones)",
+   "wrapper": "?",
+   "context": "\\begin{align} \\label{eq:averaging_monotones}"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 350,
+   "token": "@cite(hansen2008metric)",
+   "wrapper": "?",
+   "context": "From this construction one obtains valid monotones, possibly admitting a convenient mathematical form for an appropriate choice of the measure (for explicit exp"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 371,
+   "token": "@id(sec:qubit_dephasing)",
+   "wrapper": "?",
+   "context": "\\subsection{A first example: Dephasing of a qubit} \\label{sec:qubit_dephasing}"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 378,
+   "token": "@id(eq:qubit_spiral_trajectory)",
+   "wrapper": "?",
+   "context": "\\begin{align} \\label{eq:qubit_spiral_trajectory}"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 384,
+   "token": "@id(eq:qubit_dephasing_1)",
+   "wrapper": "?",
+   "context": "\\begin{align} \\label{eq:qubit_dephasing_1}"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 390,
+   "token": "@id(eq:qubit_dephasing_2)",
+   "wrapper": "?",
+   "context": "\\begin{align}\\label{eq:qubit_dephasing_2}"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 431,
+   "token": "@cite(albert2014symmetries)",
+   "wrapper": "?",
+   "context": "A consequence is that the number of linearly independent conserved quantities equals the dimension of the subspace spanned by the steady states of the evolution"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 468,
+   "token": "@cite(idel2013structure)",
+   "wrapper": "?",
+   "context": "Steady states $\\omega$ give rise to symmetries, for instance via maps $\\mathcal N (X)=  \\Tr (X) \\omega$, as in Eq.~\\eqref{eq:monotones_fixed_point}. Although $\\"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 474,
+   "token": "@cite(novotny2018quantum)",
+   "wrapper": "?",
+   "context": "In addition, in Ref.~\\cite{novotny2018quantum} the authors constructed a family of maps that are bijections over the subspace of fixed points of the dynamics. M"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 474,
+   "token": "@cite(bhatia2013matrix)",
+   "wrapper": "?",
+   "context": "In addition, in Ref.~\\cite{novotny2018quantum} the authors constructed a family of maps that are bijections over the subspace of fixed points of the dynamics. M"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 482,
+   "token": "@id(eq:covariant_monotone)",
+   "wrapper": "?",
+   "context": "\\begin{align} \\label{eq:covariant_monotone}"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 490,
+   "token": "@cite(knill2000theory,zanardi2000stabilizing)",
+   "wrapper": "?",
+   "context": "where $\\mathcal P (X) \\coloneqq  \\int d \\mu_{\\text{Haar}}(g) \\mathcal U_g (X) $ is the projector superoperator onto the $G$-invariant subspace, i.e., for any op"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 502,
+   "token": "@id(sec:dephasing)",
+   "wrapper": "?",
+   "context": "\\section{Dephasing generators} \\label{sec:dephasing}"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 514,
+   "token": "@cite(kribs2003quantum)",
+   "wrapper": "?",
+   "context": "The last inequality expresses that fact that there are no steady states with support over any of the eigenspaces $\\mathcal P_{ij}$ with $i \\ne j$. This is true "
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 546,
+   "token": "@id(sec:Davies)",
+   "wrapper": "?",
+   "context": "\\section{Davies generators}  \\label{sec:Davies}"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 553,
+   "token": "@id(fig:Davies)",
+   "wrapper": "?",
+   "context": "\\caption{\\textbf{Constraints imposed on the time evolution by considering as symmetry the Lindbladian $\\mathcal L$ itself}. In this example $\\mathcal L$ is a si"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 558,
+   "token": "@cite(davies1974markovian)",
+   "wrapper": "?",
+   "context": "A physically significant class of Lindbladians is provided by the Davies generators~\\cite{davies1974markovian} (for a more modern treatment, see also Refs.~\\cit"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 558,
+   "token": "@cite(alicki2007quantum,roga2010davies,rivas2012open)",
+   "wrapper": "?",
+   "context": "A physically significant class of Lindbladians is provided by the Davies generators~\\cite{davies1974markovian} (for a more modern treatment, see also Refs.~\\cit"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 561,
+   "token": "@id(eq:Davies_general_all)",
+   "wrapper": "?",
+   "context": "\\begin{subequations} \\label{eq:Davies_general_all}"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 575,
+   "token": "@cite(alicki2007quantum,venuti2016dynamical)",
+   "wrapper": "?",
+   "context": "Let us recall a few useful mathematical facts regarding the detailed balance condition~\\cite{alicki2007quantum,venuti2016dynamical}. First of all, since $I \\in "
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 576,
+   "token": "@id(eq:Davies_scalar_product)",
+   "wrapper": "?",
+   "context": "\\begin{align} \\label{eq:Davies_scalar_product}"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 582,
+   "token": "@id(eq:Davies_time_evolution)",
+   "wrapper": "?",
+   "context": "\\begin{align} \\label{eq:Davies_time_evolution}"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 593,
+   "token": "@id(eq:qubit_Davies_trajectory)",
+   "wrapper": "?",
+   "context": "\\begin{multline} \\label{eq:qubit_Davies_trajectory}"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 603,
+   "token": "@id(eq:qubi_Davies_z_monotone)",
+   "wrapper": "?",
+   "context": "\\begin{align} \\label{eq:qubi_Davies_z_monotone}"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 641,
+   "token": "@id(sec:summary)",
+   "wrapper": "?",
+   "context": "\\section{Discussion and outlook} \\label{sec:summary}"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 690,
+   "token": "@id(sec:app:derivation)",
+   "wrapper": "?",
+   "context": "\\section{Derivation of Eq.~\\eqref{eq:Wigner-Yanase}} \\label{sec:app:derivation}"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 695,
+   "token": "@id(eq:app_trace_exp)",
+   "wrapper": "?",
+   "context": "\\begin{align} \\label{eq:app_trace_exp}"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 751,
+   "token": "@id(sec:app:monotone_metrics)",
+   "wrapper": "?",
+   "context": "\\section{Monotone Riemannian metrics and Eq.~\\eqref{eq:main_inequality}} \\label{sec:app:monotone_metrics}"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 755,
+   "token": "@cite(lesniewski1999monotone)",
+   "wrapper": "?",
+   "context": "Here we recall for completeness some well-known facts about monotone Riemannian metrics and discuss how the key inequality~\\eqref{eq:main_inequality}, obtained "
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 759,
+   "token": "@cite(petz1996monotone,petz1996geometries)",
+   "wrapper": "?",
+   "context": "Monotone Riemannian metrics over $\\mathcal S_{>0}(\\mathcal H)$, whose defining property is the data-processing inequality Eq.~\\eqref{eq:metrics_data_processing}"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 759,
+   "token": "@cite(morozova1991markov)",
+   "wrapper": "?",
+   "context": "Monotone Riemannian metrics over $\\mathcal S_{>0}(\\mathcal H)$, whose defining property is the data-processing inequality Eq.~\\eqref{eq:metrics_data_processing}"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 774,
+   "token": "@cite(bhatia2013matrix)",
+   "wrapper": "?",
+   "context": "It might be instructive at this point to check that the bilinear form $g_\\rho$ indeed defines a Riemannian metric. Operator monotone functions are always analyt"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 780,
+   "token": "@cite(campbell1986extended)",
+   "wrapper": "?",
+   "context": "Notice that, for all valid $k$, the diagonal part $i = j$ corresponds to the Fisher metric (up to proportionality constant). Consequently one recovers the  clas"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 790,
+   "token": "@cite(lesniewski1999monotone)",
+   "wrapper": "?",
+   "context": "Let us finally recall how inequality~\\eqref{eq:main_inequality} implies the monotonicity property Eq.~\\eqref{eq:metrics_data_processing}. In~\\cite{lesniewski199"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 791,
+   "token": "@id(eq:integral_representation)",
+   "wrapper": "?",
+   "context": "\\begin{align} \\label{eq:integral_representation}"
+  },
+  {
+   "file": "monotones_4.tex",
+   "line": 794,
+   "token": "@cite(lesniewski1999monotone,temme2010chi)",
+   "wrapper": "?",
+   "context": "where $N_g(\\lambda) d\\lambda$ is a singular measure (the detailed definition of can be found in~\\cite{lesniewski1999monotone,temme2010chi}). The important point"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.0,
+ "bibliography": {
+  "state": "complete",
+  "entries": 37
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

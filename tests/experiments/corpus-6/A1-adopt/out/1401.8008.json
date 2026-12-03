@@ -1,0 +1,124 @@
+{
+ "paper": "1401.8008",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 24,
+   "citation_keys": 24,
+   "ids": 34,
+   "refs": 59,
+   "imports": 6,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "figure-norm-data.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "figure-hard-margin.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "figure-norm-level-curves.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "figure-simulation-samples.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "figure-auc.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "chess_fig.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 1
+ },
+ "check_exit": 0,
+ "coverage": 0.007608,
+ "bibliography": {
+  "state": "complete",
+  "entries": 31
+ },
+ "errors": [],
+ "advisories": {
+  "XT2005": 2
+ },
+ "advisory_items": [
+  {
+   "code": "XT2005",
+   "name": "Glicko",
+   "file": "main.xtex",
+   "line": 348,
+   "message": "citation key `Glicko` is defined as `GLICKO`: BibTeX matches the two, and Biber would not"
+  },
+  {
+   "code": "XT2005",
+   "name": "Glicko",
+   "file": "main.xtex",
+   "line": 1095,
+   "message": "citation key `Glicko` is defined as `GLICKO`: BibTeX matches the two, and Biber would not"
+  }
+ ],
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "figure-norm-data.tex": "identical",
+  "figure-hard-margin.tex": "identical",
+  "figure-norm-level-curves.tex": "identical",
+  "figure-simulation-samples.tex": "identical",
+  "figure-auc.tex": "identical",
+  "chess_fig.tex": "identical"
+ }
+}

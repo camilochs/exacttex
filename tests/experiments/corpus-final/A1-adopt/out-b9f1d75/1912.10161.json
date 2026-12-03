@@ -1,0 +1,106 @@
+{
+ "paper": "1912.10161",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 6,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "1intro.tex",
+   "converted": true,
+   "citations": 6,
+   "citation_keys": 8,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "2relatedwork.tex",
+   "converted": true,
+   "citations": 4,
+   "citation_keys": 4,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "3implicitknowledge.tex",
+   "converted": true,
+   "citations": 6,
+   "citation_keys": 6,
+   "ids": 2,
+   "refs": 2,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "4clausetypes+cn.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 4,
+   "ids": 4,
+   "refs": 4,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "5correlations.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 10,
+   "refs": 20,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "6conclusion+outlook.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 1
+ },
+ "check_exit": 0,
+ "coverage": 0.02514,
+ "bibliography": {
+  "state": "complete",
+  "entries": 28
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical",
+  "1intro.tex": "identical",
+  "2relatedwork.tex": "identical",
+  "3implicitknowledge.tex": "identical",
+  "4clausetypes+cn.tex": "identical",
+  "5correlations.tex": "identical",
+  "6conclusion+outlook.tex": "identical"
+ }
+}

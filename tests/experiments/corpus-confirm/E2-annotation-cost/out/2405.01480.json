@@ -1,0 +1,400 @@
+{
+ "paper": "2405.01480",
+ "main": "docsiamart.tex",
+ "files": [
+  {
+   "file": "docsiamart.tex",
+   "chars_before": 45252,
+   "chars_after": 45249,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 45252,
+ "chars_after": 45249,
+ "delta_pct": -0.006629541235746487,
+ "unrepaired": {
+  "chars_after": 48662,
+  "chars_before": 48742,
+  "converted_files": 2,
+  "check_exit": 0,
+  "coverage": 0.00031,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "the document declares no bibliography"
+  },
+  "errors": 0,
+  "advisories": 0,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.16412949817405934
+ },
+ "stats": {
+  "cite_cmds_live": 14,
+  "cite_keys_live": 15,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 33,
+  "labels_outside_grammar": 1,
+  "refs_live": 0,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 74,
+  "float_envs": 4,
+  "cite_cmds_annotated": 0,
+  "cite_keys_annotated": 0,
+  "ids_annotated": 1,
+  "refs_annotated": 0,
+  "inputs_root": 9,
+  "inputs_imported": 1,
+  "inputs_left": 8,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 47,
+  "revert_rounds": 1,
+  "import_leaks": 2
+ },
+ "leaks": [
+  {
+   "file": "docsiamart.tex",
+   "line": 213,
+   "token": "@id(sec:class-options)",
+   "wrapper": "?",
+   "context": "\\label{sec:class-options}"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 235,
+   "token": "@id(sec:front)",
+   "wrapper": "?",
+   "context": "\\label{sec:front}"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 238,
+   "token": "@cite(La86)",
+   "wrapper": "?",
+   "context": "described in Lamport \\cite{La86}. The title and author should be"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 270,
+   "token": "@cite(AMSMSC2010)",
+   "wrapper": "?",
+   "context": "on the AMS web site \\cite{AMSMSC2010}. The abstract, keywords, and MSC codes"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 294,
+   "token": "@id(sec:cleveref)",
+   "wrapper": "?",
+   "context": "\\label{sec:cleveref}"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 333,
+   "token": "@id(sec:hyperef)",
+   "wrapper": "?",
+   "context": "\\label{sec:hyperef}"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 356,
+   "token": "@id(sec:math)",
+   "wrapper": "?",
+   "context": "\\label{sec:math}"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 361,
+   "token": "@cite(amsmath,shortmath)",
+   "wrapper": "?",
+   "context": "further guidance \\cite{amsmath,shortmath}."
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 363,
+   "token": "@cite(MiGo04)",
+   "wrapper": "?",
+   "context": "from Mittlebach and Goossen's guide to \\LaTeX~\\cite{MiGo04}."
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 409,
+   "token": "@id(eq:matrices)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{eq:matrices}"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 431,
+   "token": "@id(eq:range)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{eq:range}"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 484,
+   "token": "@id(eq:ml)",
+   "wrapper": "?",
+   "context": "\\begin{multline} \\label{eq:ml}"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 492,
+   "token": "@id(sec:thm)",
+   "wrapper": "?",
+   "context": "\\label{sec:thm}"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 504,
+   "token": "@cite(CalcI)",
+   "wrapper": "?",
+   "context": "Some of the calculus examples were adapted from \\cite{CalcI}."
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 521,
+   "token": "@id(thm:mvt)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[Mean Value Theorem]\\label{thm:mvt}"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 568,
+   "token": "@id(cl:constant)",
+   "wrapper": "?",
+   "context": "\\begin{claim}\\label{cl:constant}"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 571,
+   "token": "@id(hyp1)",
+   "wrapper": "?",
+   "context": "\\begin{hypothesis}\\label{hyp1}"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 574,
+   "token": "@id(hyp2)",
+   "wrapper": "?",
+   "context": "\\begin{hypothesis}\\label{hyp2}"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 598,
+   "token": "@id(sec:tab)",
+   "wrapper": "?",
+   "context": "\\label{sec:tab}"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 610,
+   "token": "@id(tab:simpletable)",
+   "wrapper": "?",
+   "context": "\\caption{Example table}\\label{tab:simpletable}"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 633,
+   "token": "@cite(KoMa14)",
+   "wrapper": "rm",
+   "context": "\\caption{Example table adapted from Kolda and Mayo \\rm{\\cite{KoMa14}}.}\\label{tab:KoMa14}"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 633,
+   "token": "@id(tab:KoMa14)",
+   "wrapper": "?",
+   "context": "\\caption{Example table adapted from Kolda and Mayo \\rm{\\cite{KoMa14}}.}\\label{tab:KoMa14}"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 666,
+   "token": "@id(sec:fig)",
+   "wrapper": "?",
+   "context": "\\label{sec:fig}"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 687,
+   "token": "@id(fig:a)",
+   "wrapper": "subfloat",
+   "context": "\\subfloat[$\\epsilon_{\\max}=5$]{\\label{fig:a}\\includegraphics{lexample_fig1}}"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 688,
+   "token": "@id(fig:b)",
+   "wrapper": "subfloat",
+   "context": "\\subfloat[$\\epsilon_{\\max}=0.5$]{\\label{fig:b}\\includegraphics{lexample_fig2}}"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 690,
+   "token": "@id(fig:testfig)",
+   "wrapper": "?",
+   "context": "\\label{fig:testfig}"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 710,
+   "token": "@cite(pgfplots)",
+   "wrapper": "?",
+   "context": "\\Cref{ex:data} and \\cref{ex:pgfplots} shows the data and code, respectively, to generate \\cref{fig:pgfplots}, adapted from \\cite{pgfplots}."
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 728,
+   "token": "@id(fig:pgfplots)",
+   "wrapper": "?",
+   "context": "\\label{fig:pgfplots}"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 743,
+   "token": "@id(sec:algs)",
+   "wrapper": "?",
+   "context": "\\label{sec:algs}"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 758,
+   "token": "@id(alg:buildtree)",
+   "wrapper": "?",
+   "context": "\\label{alg:buildtree}"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 762,
+   "token": "@id(line3)",
+   "wrapper": "?",
+   "context": "\\STATE\\label{line3}{Choose $C^\\prime\\in\\mathcal{C}_p(P)$ with $C^\\prime := \\operatorname{argmin}_{C\\in\\mathcal{C}_p(P)} \\varrho(C)$}"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 782,
+   "token": "@id(sec:sec)",
+   "wrapper": "?",
+   "context": "\\label{sec:sec}"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 843,
+   "token": "@id(sec:supplement)",
+   "wrapper": "?",
+   "context": "\\label{sec:supplement}"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 874,
+   "token": "@id(sec:template)",
+   "wrapper": "?",
+   "context": "\\label{sec:template}"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 897,
+   "token": "@import(\"ex_shared.xtex\")",
+   "wrapper": "?",
+   "context": "\\input{ex_shared}"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 913,
+   "token": "@import(\"ex_shared.xtex\")",
+   "wrapper": "?",
+   "context": "\\input{ex_shared}"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 943,
+   "token": "@id(sec:bib)",
+   "wrapper": "?",
+   "context": "\\label{sec:bib}"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 968,
+   "token": "@cite(KoMa14)",
+   "wrapper": "?",
+   "context": "A digital object identifier (DOI) is a unique alphanumeric string that provides a persistent link to its location on the Internet. The publisher assigns a DOI w"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 978,
+   "token": "@cite(Hi14)",
+   "wrapper": "?",
+   "context": "There is also now support for the  \\code{url} field. Generally, the DOI is preferred to the URL, since the DOIs should be permanent references. For that reason,"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 992,
+   "token": "@cite(PeKoPi14)",
+   "wrapper": "?",
+   "context": "the \\code{eprint} field is used to specify the identifier. The optional \\code{eprintclass} field specifies the class. \\Cref{ex:arxiv} shows the \\BibTeX for \\cit"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 1003,
+   "token": "@cite(WoZhMeSh05)",
+   "wrapper": "?",
+   "context": "\\Cref{ex:pubmed} shows the code to generate \\cite{WoZhMeSh05}, including the preprint from PubMed."
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 1014,
+   "token": "@cite(Ne03)",
+   "wrapper": "?",
+   "context": "of pages in the document. An example of an article using these fields is shown in \\cref{ex:eid} for citation \\cite{Ne03}."
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 1023,
+   "token": "@cite(clawpack)",
+   "wrapper": "?",
+   "context": "SIAM encourages software citations, both related technical publications as well as the software itself. A citation to a software package may look something like"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 1032,
+   "token": "@id(sec:changes)",
+   "wrapper": "?",
+   "context": "\\label{sec:changes}"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 1108,
+   "token": "@cite(siam)",
+   "wrapper": "?",
+   "context": "The SIAM style manual \\cite{siam} allows for an appendix that is"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 1115,
+   "token": "@id(sec:chang-font-algor)",
+   "wrapper": "?",
+   "context": "\\label{sec:chang-font-algor}"
+  },
+  {
+   "file": "docsiamart.tex",
+   "line": 1141,
+   "token": "@id(sec:spec-instr-pdf)",
+   "wrapper": "?",
+   "context": "\\label{sec:spec-instr-pdf}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.000309,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "the document declares no bibliography"
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,89 @@
+{
+ "coverage": 0.027558,
+ "bibliography": {
+  "state": "complete",
+  "entries": 58
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "EJS1402-Accepted.xtex",
+    "offset": 89234,
+    "length": 14,
+    "line": 704,
+    "column": 33
+   },
+   "message": "`@ref(theorem4)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "EJS1402-Accepted.xtex",
+    "offset": 94843,
+    "length": 14,
+    "line": 750,
+    "column": 33
+   },
+   "message": "`@ref(theorem6)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "EJS1402-Accepted.xtex",
+    "offset": 102671,
+    "length": 10,
+    "line": 814,
+    "column": 35
+   },
+   "message": "`@ref(cor1)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "EJS1402-Accepted.xtex",
+    "offset": 103291,
+    "length": 14,
+    "line": 824,
+    "column": 33
+   },
+   "message": "`@ref(theorem7)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "EJS1402-Accepted.xtex",
+    "offset": 106851,
+    "length": 10,
+    "line": 857,
+    "column": 31
+   },
+   "message": "`@ref(lem3)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

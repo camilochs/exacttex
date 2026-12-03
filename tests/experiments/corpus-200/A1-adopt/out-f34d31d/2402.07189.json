@@ -1,0 +1,35 @@
+{
+ "paper": "2402.07189",
+ "main": "writeup.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "writeup.tex",
+   "converted": true,
+   "citations": 46,
+   "citation_keys": 66,
+   "ids": 31,
+   "refs": 117,
+   "imports": 0,
+   "left": 7,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 7
+ },
+ "check_exit": 0,
+ "coverage": 0.028893,
+ "bibliography": {
+  "state": "complete",
+  "entries": 64
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "writeup.tex": "identical"
+ }
+}

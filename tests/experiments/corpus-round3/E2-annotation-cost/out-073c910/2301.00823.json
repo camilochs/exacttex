@@ -1,0 +1,203 @@
+{
+ "paper": "2301.00823",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 19217,
+   "chars_after": 19281,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 8
+  },
+  {
+   "file": "01-Introduction.tex",
+   "chars_before": 16732,
+   "chars_after": 16729,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "02-Background.tex",
+   "chars_before": 22019,
+   "chars_after": 22007,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "03-Related-Work.tex",
+   "chars_before": 23576,
+   "chars_after": 23573,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "04-Design-and-Implementation.tex",
+   "chars_before": 23016,
+   "chars_after": 22989,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "05-Evaluation.tex",
+   "chars_before": 11492,
+   "chars_after": 11477,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "06-Discussion.tex",
+   "chars_before": 40767,
+   "chars_after": 40752,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "07-Conclusion.tex",
+   "chars_before": 13140,
+   "chars_after": 13137,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "08-Appendix.tex",
+   "chars_before": 8373,
+   "chars_after": 8358,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 9,
+ "chars_before": 178332,
+ "chars_after": 178303,
+ "delta_pct": -0.016261803826570664,
+ "unrepaired": {
+  "chars_after": 178294,
+  "chars_before": 178332,
+  "converted_files": 9,
+  "check_exit": 1,
+  "coverage": 0.054573,
+  "bibliography": {
+   "state": "complete",
+   "entries": 805
+  },
+  "errors": 4,
+  "advisories": 4,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.02130857053136846
+ },
+ "stats": {
+  "cite_cmds_live": 256,
+  "cite_keys_live": 348,
+  "cite_with_optarg_or_star": 14,
+  "cite_keys_outside_grammar": 2,
+  "other_cite_cmds": 1,
+  "labels_live": 34,
+  "labels_outside_grammar": 0,
+  "refs_live": 52,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 14,
+  "cite_cmds_annotated": 240,
+  "cite_keys_annotated": 309,
+  "ids_annotated": 31,
+  "refs_annotated": 52,
+  "inputs_root": 8,
+  "inputs_imported": 8,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 1,
+  "defects_reverted": 4,
+  "leaks_reverted": 3,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "08-Appendix.tex",
+   "line": 29,
+   "token": "@id(fig:credential)",
+   "wrapper": "subcaption",
+   "context": "\\subcaption{\\label{fig:credential} Overall credential form.}"
+  },
+  {
+   "file": "08-Appendix.tex",
+   "line": 61,
+   "token": "@id(fig:meta_tree)",
+   "wrapper": "subcaption",
+   "context": "\\subcaption{\\label{fig:meta_tree} Metadata Merkle tree example.}"
+  },
+  {
+   "file": "08-Appendix.tex",
+   "line": 93,
+   "token": "@id(fig:content_tree)",
+   "wrapper": "subcaption",
+   "context": "\\subcaption{\\label{fig:content_tree} Content Merkle tree example.}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1020",
+   "name": "code:polygon",
+   "file": "06-Discussion.xtex",
+   "line": 79,
+   "message": "prose says `Appendix` but `code:polygon` is a figure",
+   "classification": "prose-word mismatch on a real document [target classed as figure]: `code:` prefix; the paper uses \\appendix",
+   "reverted": true
+  },
+  {
+   "code": "XT1020",
+   "name": "code:modulo",
+   "file": "05-Evaluation.xtex",
+   "line": 12,
+   "message": "prose says `Appendix` but `code:modulo` is a figure",
+   "classification": "prose-word mismatch on a real document [target classed as figure]: `code:` prefix; the paper uses \\appendix",
+   "reverted": true
+  },
+  {
+   "code": "XT1020",
+   "name": "code:extractKthBit",
+   "file": "05-Evaluation.xtex",
+   "line": 12,
+   "message": "prose says `Appendix` but `code:extractKthBit` is a figure",
+   "classification": "prose-word mismatch on a real document [target classed as figure]: `code:` prefix; the paper uses \\appendix",
+   "reverted": true
+  },
+  {
+   "code": "XT1020",
+   "name": "code:polygon",
+   "file": "03-Related-Work.xtex",
+   "line": 57,
+   "message": "prose says `Appendix` but `code:polygon` is a figure",
+   "classification": "prose-word mismatch on a real document [target classed as figure]: `code:` prefix; the paper uses \\appendix",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.054145,
+ "bibliography": {
+  "state": "complete",
+  "entries": 805
+ },
+ "diagnostics": [
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "eIDAS2023openletter",
+   "span": {
+    "file": "01-Introduction.xtex",
+    "offset": 10361,
+    "length": 19,
+    "line": 29,
+    "column": 1572
+   },
+   "message": "citation key `eIDAS2023openletter` is in no `.bib` this document declares, and `main.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

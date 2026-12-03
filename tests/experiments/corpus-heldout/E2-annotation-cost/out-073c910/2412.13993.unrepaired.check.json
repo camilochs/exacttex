@@ -1,0 +1,117 @@
+{
+ "coverage": 0.034484,
+ "bibliography": {
+  "state": "complete",
+  "entries": 166
+ },
+ "diagnostics": [
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:vel_mse",
+   "span": {
+    "file": "main.xtex",
+    "offset": 38165,
+    "length": 16,
+    "line": 580,
+    "column": 5
+   },
+   "message": "identifier `fig:vel_mse` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "main.xtex",
+      "offset": 37743,
+      "length": 16,
+      "line": 570,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:vel_std",
+   "span": {
+    "file": "main.xtex",
+    "offset": 38377,
+    "length": 16,
+    "line": 585,
+    "column": 5
+   },
+   "message": "identifier `fig:vel_std` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "main.xtex",
+      "offset": 37959,
+      "length": 16,
+      "line": 575,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:second",
+   "span": {
+    "file": "main.xtex",
+    "offset": 39495,
+    "length": 15,
+    "line": 614,
+    "column": 5
+   },
+   "message": "identifier `fig:second` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "main.xtex",
+      "offset": 39075,
+      "length": 15,
+      "line": 604,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:third",
+   "span": {
+    "file": "main.xtex",
+    "offset": 39706,
+    "length": 14,
+    "line": 619,
+    "column": 5
+   },
+   "message": "identifier `fig:third` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "main.xtex",
+      "offset": 39289,
+      "length": 14,
+      "line": 609,
+      "column": 5
+     }
+    }
+   ]
+  }
+ ]
+}

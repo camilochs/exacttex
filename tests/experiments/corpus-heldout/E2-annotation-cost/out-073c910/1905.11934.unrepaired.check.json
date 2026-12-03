@@ -1,0 +1,121 @@
+{
+ "coverage": 0.036323,
+ "bibliography": {
+  "state": "complete",
+  "entries": 55
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:sys3D",
+   "span": {
+    "file": "MINOR_manuscript.xtex",
+    "offset": 20280,
+    "length": 9,
+    "line": 160,
+    "column": 809
+   },
+   "message": "identifier `fig:sys3D` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:sys2D",
+   "span": {
+    "file": "MINOR_manuscript.xtex",
+    "offset": 21118,
+    "length": 9,
+    "line": 160,
+    "column": 1647
+   },
+   "message": "identifier `fig:sys2D` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:sys2D",
+   "span": {
+    "file": "MINOR_manuscript.xtex",
+    "offset": 23665,
+    "length": 9,
+    "line": 173,
+    "column": 502
+   },
+   "message": "identifier `fig:sys2D` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:sys2D",
+   "span": {
+    "file": "MINOR_manuscript.xtex",
+    "offset": 23871,
+    "length": 9,
+    "line": 173,
+    "column": 708
+   },
+   "message": "identifier `fig:sys2D` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:sys3D",
+   "span": {
+    "file": "MINOR_manuscript.xtex",
+    "offset": 67311,
+    "length": 9,
+    "line": 755,
+    "column": 245
+   },
+   "message": "identifier `fig:sys3D` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "MINOR_manuscript.xtex",
+    "offset": 19114,
+    "length": 14,
+    "line": 148,
+    "column": 2
+   },
+   "message": "`@id(fig:sys3D)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "MINOR_manuscript.xtex",
+    "offset": 19348,
+    "length": 14,
+    "line": 153,
+    "column": 3
+   },
+   "message": "`@id(fig:sys2D)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

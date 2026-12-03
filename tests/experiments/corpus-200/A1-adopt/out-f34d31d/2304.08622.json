@@ -1,0 +1,46 @@
+{
+ "paper": "2304.08622",
+ "main": "multiscale.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "multiscale.tex",
+   "converted": true,
+   "citations": 73,
+   "citation_keys": 98,
+   "ids": 10,
+   "refs": 0,
+   "imports": 0,
+   "left": 11,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 11
+ },
+ "check_exit": 1,
+ "coverage": 0.027956,
+ "bibliography": {
+  "state": "complete",
+  "entries": 344
+ },
+ "errors": [
+  {
+   "code": "XT1005",
+   "name": "banigan2017",
+   "file": "multiscale.xtex",
+   "line": 353,
+   "message": "citation key `banigan2017` is not in the bibliography \u2014 did you mean `banigan17`?"
+  },
+  {
+   "code": "XT1005",
+   "name": "banigan2017",
+   "file": "multiscale.xtex",
+   "line": 357,
+   "message": "citation key `banigan2017` is not in the bibliography \u2014 did you mean `banigan17`?"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

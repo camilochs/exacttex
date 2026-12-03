@@ -1,0 +1,137 @@
+{
+ "coverage": 0.01856,
+ "bibliography": {
+  "state": "complete",
+  "entries": 32
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "221_v2.xtex",
+    "offset": 21745,
+    "length": 14,
+    "line": 135,
+    "column": 13
+   },
+   "message": "`@id(fig:Zr_FS)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "221_v2.xtex",
+    "offset": 21882,
+    "length": 14,
+    "line": 139,
+    "column": 13
+   },
+   "message": "`@id(fig:Hf_FS)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "221_v2.xtex",
+    "offset": 22220,
+    "length": 16,
+    "line": 152,
+    "column": 13
+   },
+   "message": "`@id(fig:Zr_spin)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "221_v2.xtex",
+    "offset": 22362,
+    "length": 14,
+    "line": 156,
+    "column": 13
+   },
+   "message": "`@id(fig:Zr_ls)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "221_v2.xtex",
+    "offset": 22504,
+    "length": 16,
+    "line": 161,
+    "column": 13
+   },
+   "message": "`@id(fig:Hf_spin)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "221_v2.xtex",
+    "offset": 22646,
+    "length": 14,
+    "line": 165,
+    "column": 13
+   },
+   "message": "`@id(fig:Hf_ls)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "221_v2.xtex",
+    "offset": 23104,
+    "length": 16,
+    "line": 178,
+    "column": 13
+   },
+   "message": "`@id(fig:Hf_spin)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "221_v2.xtex",
+    "offset": 23241,
+    "length": 14,
+    "line": 182,
+    "column": 13
+   },
+   "message": "`@id(fig:Hf_ls)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

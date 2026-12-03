@@ -1,0 +1,29 @@
+{
+ "paper": "1804.10922",
+ "main": "main.tex",
+ "exit": 12,
+ "secs": 3.2,
+ "pdf": true,
+ "log": true,
+ "shipped_bbl": true,
+ "latex_errors": 25,
+ "undefined_references": [],
+ "undefined_citations": [],
+ "labels_defined_twice": [
+  "fig:sub1",
+  "fig:sub2"
+ ],
+ "aux_labels": {
+  "fig:workflow": "figure.1",
+  "Tab:word2vec": "table.1",
+  "eq:02": "equation.1",
+  "eq:03": "equation.2",
+  "eq:04": "equation.3",
+  "fig:sub1": "figure.9",
+  "fig:sub2": "figure.10",
+  "fig:ppiprediction": "figure.4",
+  "fig:workflowppi": "figure.5",
+  "fig:properties": "figure.8",
+  "fig:genedisease": "figure.11"
+ }
+}

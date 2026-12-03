@@ -1,0 +1,78 @@
+{
+ "paper": "1804.11252",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 30531,
+   "chars_after": 30492,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 30531,
+ "chars_after": 30492,
+ "delta_pct": -0.12773901935737447,
+ "unrepaired": {
+  "chars_after": 30492,
+  "chars_before": 30531,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.009937,
+  "bibliography": {
+   "state": "complete",
+   "entries": 10
+  },
+  "errors": 0,
+  "advisories": 1,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.12773901935737447
+ },
+ "stats": {
+  "cite_cmds_live": 17,
+  "cite_keys_live": 20,
+  "cite_with_optarg_or_star": 12,
+  "cite_keys_outside_grammar": 1,
+  "other_cite_cmds": 0,
+  "labels_live": 21,
+  "labels_outside_grammar": 8,
+  "refs_live": 29,
+  "refs_outside_grammar": 11,
+  "other_ref_cmds": 0,
+  "float_envs": 0,
+  "cite_cmds_annotated": 4,
+  "cite_keys_annotated": 4,
+  "ids_annotated": 13,
+  "refs_annotated": 17,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 1,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 301,
+   "token": "@ref(cv1)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of the Theorem \\ref{cv1}]"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.009937,
+ "bibliography": {
+  "state": "complete",
+  "entries": 10
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

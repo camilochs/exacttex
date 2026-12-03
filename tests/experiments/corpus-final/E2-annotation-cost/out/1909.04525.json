@@ -1,0 +1,129 @@
+{
+ "paper": "1909.04525",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 2635,
+   "chars_after": 2660,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "src/abstract.tex",
+   "chars_before": 845,
+   "chars_after": 845,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "src/intro.tex",
+   "chars_before": 1303,
+   "chars_after": 1303,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "src/isic2019.tex",
+   "chars_before": 3416,
+   "chars_after": 3410,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "src/methods.tex",
+   "chars_before": 12351,
+   "chars_after": 12342,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "src/results.tex",
+   "chars_before": 4844,
+   "chars_after": 4832,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "src/final_words.tex",
+   "chars_before": 1133,
+   "chars_after": 1133,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "src/ack.tex",
+   "chars_before": 225,
+   "chars_after": 225,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 8,
+ "chars_before": 26752,
+ "chars_after": 26750,
+ "delta_pct": -0.007476076555023923,
+ "unrepaired": {
+  "chars_after": 26750,
+  "chars_before": 26752,
+  "converted_files": 8,
+  "check_exit": 1,
+  "coverage": 0.041938,
+  "bibliography": {
+   "state": "complete",
+   "entries": 24
+  },
+  "errors": 1,
+  "advisories": 0,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.007476076555023923
+ },
+ "stats": {
+  "cite_cmds_live": 23,
+  "cite_keys_live": 23,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 10,
+  "labels_outside_grammar": 0,
+  "refs_live": 11,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 8,
+  "cite_cmds_annotated": 23,
+  "cite_keys_annotated": 23,
+  "ids_annotated": 10,
+  "refs_annotated": 11,
+  "inputs_root": 7,
+  "inputs_imported": 7,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 1,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [
+  {
+   "code": "XT1020",
+   "name": "fig:train_samples",
+   "file": "src/methods.xtex",
+   "line": 8,
+   "message": "prose says `Table` but `fig:train_samples` is a figure",
+   "classification": "prose-word mismatch on a real document [target classed as figure]: `fig:` prefix",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.041078,
+ "bibliography": {
+  "state": "complete",
+  "entries": 24
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

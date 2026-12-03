@@ -1,0 +1,121 @@
+{
+ "paper": "2212.14834",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 7,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "macros.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "1-intro.tex",
+   "converted": true,
+   "citations": 18,
+   "citation_keys": 18,
+   "ids": 1,
+   "refs": 3,
+   "imports": 0,
+   "left": 8,
+   "reason": ""
+  },
+  {
+   "file": "2-background.tex",
+   "converted": true,
+   "citations": 26,
+   "citation_keys": 26,
+   "ids": 0,
+   "refs": 1,
+   "imports": 0,
+   "left": 13,
+   "reason": ""
+  },
+  {
+   "file": "3-approach.tex",
+   "converted": true,
+   "citations": 19,
+   "citation_keys": 24,
+   "ids": 11,
+   "refs": 28,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "4-expsetup.tex",
+   "converted": true,
+   "citations": 12,
+   "citation_keys": 18,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "5-result.tex",
+   "converted": true,
+   "citations": 4,
+   "citation_keys": 4,
+   "ids": 5,
+   "refs": 14,
+   "imports": 0,
+   "left": 9,
+   "reason": ""
+  },
+  {
+   "file": "6-conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 26,
+  "\\input is converted in the root file only": 7,
+  "the identifier is outside the grammar's ident": 3
+ },
+ "check_exit": 0,
+ "coverage": 0.038185,
+ "bibliography": {
+  "state": "complete",
+  "entries": 87
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "macros.tex": "identical",
+  "1-intro.tex": "identical",
+  "2-background.tex": "identical",
+  "3-approach.tex": "identical",
+  "4-expsetup.tex": "identical",
+  "5-result.tex": "identical",
+  "6-conclusion.tex": "identical"
+ }
+}

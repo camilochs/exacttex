@@ -1,0 +1,130 @@
+{
+ "paper": "2304.14984",
+ "main": "markovFisherStrutturato.tex",
+ "files": [
+  {
+   "file": "markovFisherStrutturato.tex",
+   "chars_before": 327466,
+   "chars_after": 327118,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 327466,
+ "chars_after": 327118,
+ "delta_pct": -0.10627057465507869,
+ "unrepaired": {
+  "chars_after": 327118,
+  "chars_before": 327466,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.035055,
+  "bibliography": {
+   "state": "complete",
+   "entries": 60
+  },
+  "errors": 1,
+  "advisories": 7,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.10627057465507869
+ },
+ "stats": {
+  "cite_cmds_live": 103,
+  "cite_keys_live": 126,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 3,
+  "other_cite_cmds": 0,
+  "labels_live": 116,
+  "labels_outside_grammar": 0,
+  "refs_live": 243,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 349,
+  "float_envs": 6,
+  "cite_cmds_annotated": 94,
+  "cite_keys_annotated": 114,
+  "ids_annotated": 116,
+  "refs_annotated": 242,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 1,
+  "leaks_reverted": 7,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "markovFisherStrutturato.tex",
+   "line": 449,
+   "token": "@cite(lesniewskiMonotoneRiemannianMetrics1999)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[Lesniewski, Ruskai~\\cite{lesniewskiMonotoneRiemannianMetrics1999}]\\label{cf:thm:Ruskai}"
+  },
+  {
+   "file": "markovFisherStrutturato.tex",
+   "line": 508,
+   "token": "@cite(petzMonotoneMetricsMatrix1996)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[Petz~\\cite{petzMonotoneMetricsMatrix1996}]\\label{cf:thm:Petz}"
+  },
+  {
+   "file": "markovFisherStrutturato.tex",
+   "line": 586,
+   "token": "@cite(hiaiIntroductionMatrixAnalysis2014)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}[Theorem 4.43 from~\\cite{hiaiIntroductionMatrixAnalysis2014}]\\label{cf:lemma:TF}"
+  },
+  {
+   "file": "markovFisherStrutturato.tex",
+   "line": 700,
+   "token": "@cite(scandi2023physicality)",
+   "wrapper": "ms",
+   "context": "It should be noticed that since the counterexample we find only comprises commutative observables, there is no need to specify which Fisher information we are a"
+  },
+  {
+   "file": "markovFisherStrutturato.tex",
+   "line": 700,
+   "token": "@ref(cf:it:1)",
+   "wrapper": "?",
+   "context": "It should be noticed that since the counterexample we find only comprises commutative observables, there is no need to specify which Fisher information we are a"
+  },
+  {
+   "file": "markovFisherStrutturato.tex",
+   "line": 700,
+   "token": "@cite(scandi2023physicality)",
+   "wrapper": "ms",
+   "context": "It should be noticed that since the counterexample we find only comprises commutative observables, there is no need to specify which Fisher information we are a"
+  },
+  {
+   "file": "markovFisherStrutturato.tex",
+   "line": 1298,
+   "token": "@cite(alicki1976detailed)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[Heisenberg picture~\\cite{alicki1976detailed}]\\label{cf:def:alicki}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1020",
+   "name": "cf:fig:figstandardmonotones",
+   "file": "markovFisherStrutturato.xtex",
+   "line": 1690,
+   "message": "prose says `Table` but `cf:fig:figstandardmonotones` is a figure",
+   "classification": "prose-word mismatch on a real document [target classed as figure]: `cf:` prefix; the paper uses \\appendix",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.034954,
+ "bibliography": {
+  "state": "complete",
+  "entries": 60
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,105 @@
+{
+ "coverage": 0.010886,
+ "bibliography": {
+  "state": "complete",
+  "entries": 11
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "PdkC.xtex",
+    "offset": 17429,
+    "length": 18,
+    "line": 159,
+    "column": 16
+   },
+   "message": "`@id(results:pdk13)` is inside an argument of `\\subcaptionbox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "PdkC.xtex",
+    "offset": 17498,
+    "length": 20,
+    "line": 160,
+    "column": 16
+   },
+   "message": "`@id(results:pdk13-r)` is inside an argument of `\\subcaptionbox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "PdkC.xtex",
+    "offset": 17601,
+    "length": 18,
+    "line": 163,
+    "column": 16
+   },
+   "message": "`@id(results:pdk14)` is inside an argument of `\\subcaptionbox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "PdkC.xtex",
+    "offset": 17670,
+    "length": 20,
+    "line": 164,
+    "column": 16
+   },
+   "message": "`@id(results:pdk14-r)` is inside an argument of `\\subcaptionbox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "PdkC.xtex",
+    "offset": 17773,
+    "length": 18,
+    "line": 167,
+    "column": 16
+   },
+   "message": "`@id(results:pdk15)` is inside an argument of `\\subcaptionbox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "PdkC.xtex",
+    "offset": 17842,
+    "length": 20,
+    "line": 168,
+    "column": 16
+   },
+   "message": "`@id(results:pdk15-r)` is inside an argument of `\\subcaptionbox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "paper": "2011.06718",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 113660,
+   "chars_after": 113567,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 113660,
+ "chars_after": 113567,
+ "delta_pct": -0.08182298081998944,
+ "unrepaired": {
+  "chars_after": 113543,
+  "chars_before": 113660,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.021093,
+  "bibliography": {
+   "state": "complete",
+   "entries": 41
+  },
+  "errors": 4,
+  "advisories": 10,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.10293858877353511
+ },
+ "stats": {
+  "cite_cmds_live": 44,
+  "cite_keys_live": 52,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 5,
+  "other_cite_cmds": 0,
+  "labels_live": 39,
+  "labels_outside_grammar": 0,
+  "refs_live": 59,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 21,
+  "cite_cmds_annotated": 39,
+  "cite_keys_annotated": 40,
+  "ids_annotated": 31,
+  "refs_annotated": 55,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 4,
+  "leaks_reverted": 8,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 662,
+   "token": "@id(lowEntropy)",
+   "wrapper": "?",
+   "context": "\\label{lowEntropy}}"
+  },
+  {
+   "file": "main.tex",
+   "line": 666,
+   "token": "@id(highEntropy)",
+   "wrapper": "?",
+   "context": "\\label{highEntropy}}"
+  },
+  {
+   "file": "main.tex",
+   "line": 954,
+   "token": "@id(accVal)",
+   "wrapper": "?",
+   "context": "\\label{accVal}}"
+  },
+  {
+   "file": "main.tex",
+   "line": 958,
+   "token": "@id(accTest)",
+   "wrapper": "?",
+   "context": "\\label{accTest}}"
+  },
+  {
+   "file": "main.tex",
+   "line": 1116,
+   "token": "@id(repPlotResNoSort)",
+   "wrapper": "?",
+   "context": "\\label{repPlotResNoSort}}"
+  },
+  {
+   "file": "main.tex",
+   "line": 1120,
+   "token": "@id(repPlotInfoNoSort)",
+   "wrapper": "?",
+   "context": "\\label{repPlotInfoNoSort}}"
+  },
+  {
+   "file": "main.tex",
+   "line": 1124,
+   "token": "@id(repPlotResSort)",
+   "wrapper": "?",
+   "context": "\\label{repPlotResSort}}"
+  },
+  {
+   "file": "main.tex",
+   "line": 1128,
+   "token": "@id(repPlotInfoSort)",
+   "wrapper": "?",
+   "context": "\\label{repPlotInfoSort}}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "repPlotResNoSort",
+   "file": "main.xtex",
+   "line": 1145,
+   "message": "identifier `repPlotResNoSort` is not declared",
+   "classification": "compiler-unreachable: \\label{repPlotResNoSort} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "repPlotInfoNoSort",
+   "file": "main.xtex",
+   "line": 1145,
+   "message": "identifier `repPlotInfoNoSort` is not declared",
+   "classification": "compiler-unreachable: \\label{repPlotInfoNoSort} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "repPlotResSort",
+   "file": "main.xtex",
+   "line": 1145,
+   "message": "identifier `repPlotResSort` is not declared",
+   "classification": "compiler-unreachable: \\label{repPlotResSort} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "repPlotInfoSort",
+   "file": "main.xtex",
+   "line": 1145,
+   "message": "identifier `repPlotInfoSort` is not declared",
+   "classification": "compiler-unreachable: \\label{repPlotInfoSort} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.020331,
+ "bibliography": {
+  "state": "complete",
+  "entries": 41
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

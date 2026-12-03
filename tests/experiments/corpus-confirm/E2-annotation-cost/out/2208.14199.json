@@ -1,0 +1,155 @@
+{
+ "paper": "2208.14199",
+ "main": "main-jsen.tex",
+ "files": [
+  {
+   "file": "main-jsen.tex",
+   "chars_before": 79227,
+   "chars_after": 79071,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 79227,
+ "chars_after": 79071,
+ "delta_pct": -0.19690257109318793,
+ "unrepaired": {
+  "chars_after": 79035,
+  "chars_before": 79227,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.024356,
+  "bibliography": {
+   "state": "complete",
+   "entries": 85
+  },
+  "errors": 0,
+  "advisories": 12,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.24234162596084668
+ },
+ "stats": {
+  "cite_cmds_live": 47,
+  "cite_keys_live": 65,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 11,
+  "other_cite_cmds": 0,
+  "labels_live": 64,
+  "labels_outside_grammar": 0,
+  "refs_live": 4,
+  "refs_outside_grammar": 4,
+  "other_ref_cmds": 1,
+  "float_envs": 13,
+  "cite_cmds_annotated": 36,
+  "cite_keys_annotated": 37,
+  "ids_annotated": 52,
+  "refs_annotated": 0,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 12,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main-jsen.tex",
+   "line": 427,
+   "token": "@id(fig:setup0-1)",
+   "wrapper": "?",
+   "context": "\\subfloat[][in-line\\label{fig:setup0-1}]"
+  },
+  {
+   "file": "main-jsen.tex",
+   "line": 429,
+   "token": "@id(fig:setup0-2)",
+   "wrapper": "?",
+   "context": "\\subfloat[][parallel\\label{fig:setup0-2}]"
+  },
+  {
+   "file": "main-jsen.tex",
+   "line": 431,
+   "token": "@id(fig:setup0-3)",
+   "wrapper": "?",
+   "context": "\\subfloat[][circular\\label{fig:setup0-3}]{\\includegraphics[width=.13\\textwidth]{figures/setup/setup-0/setup0__3_.pdf}} \\,"
+  },
+  {
+   "file": "main-jsen.tex",
+   "line": 432,
+   "token": "@id(fig:setup0-4)",
+   "wrapper": "?",
+   "context": "\\subfloat[][free\\label{fig:setup0-4}]{\\includegraphics[width=.13\\textwidth]{figures/setup/setup-0/setup0__4_.pdf}} \\,"
+  },
+  {
+   "file": "main-jsen.tex",
+   "line": 433,
+   "token": "@id(fig:setup0-5)",
+   "wrapper": "?",
+   "context": "\\subfloat[][in-line\\label{fig:setup0-5}]"
+  },
+  {
+   "file": "main-jsen.tex",
+   "line": 435,
+   "token": "@id(fig:setup0-6)",
+   "wrapper": "?",
+   "context": "\\subfloat[][parallel\\label{fig:setup0-6}]{\\includegraphics[width=.13\\textwidth]{figures/setup/setup-0/setup0__6_.pdf}} \\,"
+  },
+  {
+   "file": "main-jsen.tex",
+   "line": 436,
+   "token": "@id(fig:setup0-7)",
+   "wrapper": "?",
+   "context": "\\subfloat[][free\\label{fig:setup0-7}]{\\includegraphics[width=.13\\textwidth]{figures/setup/setup-0/setup0__7_.pdf}} \\\\"
+  },
+  {
+   "file": "main-jsen.tex",
+   "line": 439,
+   "token": "@id(fig:setup1-1)",
+   "wrapper": "?",
+   "context": "\\subfloat[][parallel\\label{fig:setup1-1}]"
+  },
+  {
+   "file": "main-jsen.tex",
+   "line": 441,
+   "token": "@id(fig:setup1-2)",
+   "wrapper": "?",
+   "context": "\\subfloat[][paral-diag\\label{fig:setup1-2}]"
+  },
+  {
+   "file": "main-jsen.tex",
+   "line": 443,
+   "token": "@id(fig:setup1-3)",
+   "wrapper": "?",
+   "context": "\\subfloat[][free\\label{fig:setup1-3}]"
+  },
+  {
+   "file": "main-jsen.tex",
+   "line": 445,
+   "token": "@id(fig:setup1-4)",
+   "wrapper": "?",
+   "context": "\\subfloat[][circular\\label{fig:setup1-4}]"
+  },
+  {
+   "file": "main-jsen.tex",
+   "line": 447,
+   "token": "@id(fig:setup1-5)",
+   "wrapper": "?",
+   "context": "\\subfloat[][vs-in-line\\label{fig:setup1-5}]"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.024345,
+ "bibliography": {
+  "state": "complete",
+  "entries": 85
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

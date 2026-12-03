@@ -1,0 +1,41 @@
+{
+ "coverage": 0.009106,
+ "bibliography": {
+  "state": "complete",
+  "entries": 12
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 16510,
+    "length": 11,
+    "line": 279,
+    "column": 36
+   },
+   "message": "`@ref(Prop1)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 21663,
+    "length": 11,
+    "line": 358,
+    "column": 36
+   },
+   "message": "`@ref(Prop2)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

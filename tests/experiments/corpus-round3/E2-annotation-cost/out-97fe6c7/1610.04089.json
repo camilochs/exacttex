@@ -1,0 +1,176 @@
+{
+ "paper": "1610.04089",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 172443,
+   "chars_after": 172434,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 172443,
+ "chars_after": 172434,
+ "delta_pct": -0.0052191158817696285,
+ "unrepaired": {
+  "chars_after": 172389,
+  "chars_before": 172443,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.000203,
+  "bibliography": {
+   "state": "complete",
+   "entries": 59
+  },
+  "errors": 0,
+  "advisories": 15,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.03131469529061777
+ },
+ "stats": {
+  "cite_cmds_live": 0,
+  "cite_keys_live": 0,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 18,
+  "labels_outside_grammar": 0,
+  "refs_live": 0,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 17,
+  "cite_cmds_annotated": 0,
+  "cite_keys_annotated": 0,
+  "ids_annotated": 3,
+  "refs_annotated": 0,
+  "inputs_root": 1,
+  "inputs_imported": 0,
+  "inputs_left": 1,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 15,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 157,
+   "token": "@id(fig:Model)",
+   "wrapper": "?",
+   "context": "\\label{fig:Model}"
+  },
+  {
+   "file": "main.tex",
+   "line": 204,
+   "token": "@id(fig:experiment)",
+   "wrapper": "?",
+   "context": "\\label{fig:experiment}"
+  },
+  {
+   "file": "main.tex",
+   "line": 234,
+   "token": "@id(fig:fix_SC)",
+   "wrapper": "?",
+   "context": "\\label{fig:fix_SC}"
+  },
+  {
+   "file": "main.tex",
+   "line": 244,
+   "token": "@id(fig:fix_SC_addmig)",
+   "wrapper": "?",
+   "context": "\\label{fig:fix_SC_addmig}"
+  },
+  {
+   "file": "main.tex",
+   "line": 267,
+   "token": "@id(fig:fixSb_alpha)",
+   "wrapper": "?",
+   "context": "\\label{fig:fixSb_alpha}"
+  },
+  {
+   "file": "main.tex",
+   "line": 288,
+   "token": "@id(fig:fix_FD_TA)",
+   "wrapper": "?",
+   "context": "\\label{fig:fix_FD_TA}"
+  },
+  {
+   "file": "main.tex",
+   "line": 307,
+   "token": "@id(fig:wash)",
+   "wrapper": "?",
+   "context": "\\label{fig:wash}"
+  },
+  {
+   "file": "main.tex",
+   "line": 323,
+   "token": "@id(fig:immortal)",
+   "wrapper": "?",
+   "context": "\\label{fig:immortal}"
+  },
+  {
+   "file": "main.tex",
+   "line": 336,
+   "token": "@id(fig:1Stem)",
+   "wrapper": "?",
+   "context": "\\label{fig:1Stem}"
+  },
+  {
+   "file": "main.tex",
+   "line": 801,
+   "token": "@id(fig4)",
+   "wrapper": "?",
+   "context": "\\label{fig4}"
+  },
+  {
+   "file": "main.tex",
+   "line": 817,
+   "token": "@id(fig5)",
+   "wrapper": "?",
+   "context": "\\label{fig5}"
+  },
+  {
+   "file": "main.tex",
+   "line": 826,
+   "token": "@id(fig6)",
+   "wrapper": "?",
+   "context": "\\label{fig6}"
+  },
+  {
+   "file": "main.tex",
+   "line": 1287,
+   "token": "@id(CaseB)",
+   "wrapper": "?",
+   "context": "\\label{CaseB}"
+  },
+  {
+   "file": "main.tex",
+   "line": 1597,
+   "token": "@id(CaseI)",
+   "wrapper": "?",
+   "context": "{\\bf  Fixation mechanism in CeSC compartment  as a consequence of mutation in SC group.}  Assuming $\\gamma=0.8, \\delta=0.5, S_c=4, S_b=7$ and starting from a ne"
+  },
+  {
+   "file": "main.tex",
+   "line": 1676,
+   "token": "@id(fig:fix_1Sb_in_FD)",
+   "wrapper": "?",
+   "context": "\\label{fig:fix_1Sb_in_FD}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.000203,
+ "bibliography": {
+  "state": "complete",
+  "entries": 59
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

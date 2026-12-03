@@ -1,0 +1,92 @@
+{
+ "paper": "2411.17838",
+ "main": "sn-article.tex",
+ "files": [
+  {
+   "file": "sn-article.tex",
+   "chars_before": 107080,
+   "chars_after": 106924,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 107080,
+ "chars_after": 106924,
+ "delta_pct": -0.14568546880836758,
+ "unrepaired": {
+  "chars_after": 106924,
+  "chars_before": 107080,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.056976,
+  "bibliography": {
+   "state": "complete",
+   "entries": 343
+  },
+  "errors": 0,
+  "advisories": 3,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.14568546880836758
+ },
+ "stats": {
+  "cite_cmds_live": 130,
+  "cite_keys_live": 140,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 2,
+  "other_cite_cmds": 0,
+  "labels_live": 53,
+  "labels_outside_grammar": 1,
+  "refs_live": 95,
+  "refs_outside_grammar": 1,
+  "other_ref_cmds": 0,
+  "float_envs": 24,
+  "cite_cmds_annotated": 128,
+  "cite_keys_annotated": 133,
+  "ids_annotated": 52,
+  "refs_annotated": 91,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 3,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "sn-article.tex",
+   "line": 449,
+   "token": "@ref(algo:recalc)",
+   "wrapper": "?",
+   "context": "${\\bf C', p'} \\leftarrow \\text{recalculate\\_centroids}({\\bf X, C},{\\bf l, p}, d, k)$ \\hspace{0.1cm} (Algorithm~\\ref{algo:recalc})"
+  },
+  {
+   "file": "sn-article.tex",
+   "line": 454,
+   "token": "@ref(algo:fast_label)",
+   "wrapper": "?",
+   "context": "${\\bf l', p'} \\leftarrow \\text{fast\\_assign}({\\bf X, C'},{\\bf l, p'},d,k)$ \\hspace{0.73cm}(Algorithm~\\ref{algo:fast_label})"
+  },
+  {
+   "file": "sn-article.tex",
+   "line": 634,
+   "token": "@ref(algo:ssg_update)",
+   "wrapper": "?",
+   "context": "${\\bf c'} \\leftarrow$ kasba\\_update\\_centroid(${\\bf X'}, {\\bf c}, d,\\eta)$ (Algorithm ~\\ref{algo:ssg_update})"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.056976,
+ "bibliography": {
+  "state": "complete",
+  "entries": 343
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coverage": 0.022215,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "the document declares no bibliography"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "spatial_networks_v4_arxiv.xtex",
+    "offset": 4307,
+    "length": 11,
+    "line": 80,
+    "column": 410
+   },
+   "message": "citation checking unavailable: the document declares no bibliography",
+   "related": []
+  }
+ ]
+}

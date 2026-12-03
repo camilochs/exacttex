@@ -1,0 +1,426 @@
+{
+ "coverage": 0.039737,
+ "bibliography": {
+  "state": "complete",
+  "entries": 274
+ },
+ "diagnostics": [
+  {
+   "code": "XT1004",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:perfacc",
+   "span": {
+    "file": "main.xtex",
+    "offset": 82539,
+    "length": 11,
+    "line": 1476,
+    "column": 16
+   },
+   "message": "reference `fig:perfacc` requires figure, but its target is table",
+   "related": [
+    {
+     "message": "table declared here",
+     "span": {
+      "file": "main.xtex",
+      "offset": 90331,
+      "length": 11,
+      "line": 1619,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1004",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:perfacc",
+   "span": {
+    "file": "main.xtex",
+    "offset": 87166,
+    "length": 11,
+    "line": 1564,
+    "column": 13
+   },
+   "message": "reference `fig:perfacc` requires figure, but its target is table",
+   "related": [
+    {
+     "message": "table declared here",
+     "span": {
+      "file": "main.xtex",
+      "offset": 90331,
+      "length": 11,
+      "line": 1619,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1020",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:perfacc",
+   "span": {
+    "file": "main.xtex",
+    "offset": 87154,
+    "length": 6,
+    "line": 1564,
+    "column": 1
+   },
+   "message": "prose says `Figure` but `fig:perfacc` is a table",
+   "related": [
+    {
+     "message": "table declared here",
+     "span": {
+      "file": "main.xtex",
+      "offset": 90331,
+      "length": 11,
+      "line": 1619,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 15039,
+    "length": 47,
+    "line": 212,
+    "column": 57
+   },
+   "message": "`@cite(epstein1903theorieI,epstein1903theorieII)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 24058,
+    "length": 14,
+    "line": 398,
+    "column": 234
+   },
+   "message": "`@cite(riemann)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 24201,
+    "length": 47,
+    "line": 398,
+    "column": 377
+   },
+   "message": "`@cite(epstein1903theorieI,epstein1903theorieII)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 24373,
+    "length": 26,
+    "line": 398,
+    "column": 549
+   },
+   "message": "`@cite(ewald1921berechnung)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 38222,
+    "length": 77,
+    "line": 629,
+    "column": 648
+   },
+   "message": "`@cite(buchheitEpsteinZetaMethod2025,robles-navarroExactLatticeSummations2025)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 38490,
+    "length": 41,
+    "line": 629,
+    "column": 916
+   },
+   "message": "`@cite(buchheitZetaExpansionLongrange2025)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 47373,
+    "length": 57,
+    "line": 750,
+    "column": 429
+   },
+   "message": "`@cite(denlinger2017fast,wood1902xlii,bruno2020evaluation)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 71210,
+    "length": 26,
+    "line": 1276,
+    "column": 366
+   },
+   "message": "`@cite(SpecialFunctions_jl)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 75471,
+    "length": 17,
+    "line": 1352,
+    "column": 98
+   },
+   "message": "`@ref(fig:gammatm)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 76147,
+    "length": 10,
+    "line": 1358,
+    "column": 143
+   },
+   "message": "`@cite(arb)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 77179,
+    "length": 29,
+    "line": 1364,
+    "column": 125
+   },
+   "message": "`@cite(greengard2019algorithm)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 78081,
+    "length": 18,
+    "line": 1376,
+    "column": 431
+   },
+   "message": "`@ref(fig:gammareg)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 83984,
+    "length": 25,
+    "line": 1525,
+    "column": 151
+   },
+   "message": "`@ref(tab:defanalyticsums)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 84116,
+    "length": 25,
+    "line": 1526,
+    "column": 106
+   },
+   "message": "`@ref(tab:defanalyticsums)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 84216,
+    "length": 22,
+    "line": 1526,
+    "column": 206
+   },
+   "message": "`@ref(fig:epsteinerror)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 91321,
+    "length": 19,
+    "line": 1627,
+    "column": 395
+   },
+   "message": "`@ref(tab:stability)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 91446,
+    "length": 19,
+    "line": 1627,
+    "column": 520
+   },
+   "message": "`@ref(sec:ogammaalg)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 91584,
+    "length": 21,
+    "line": 1629,
+    "column": 21
+   },
+   "message": "`@ref(tab:percentages)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 91803,
+    "length": 25,
+    "line": 1629,
+    "column": 240
+   },
+   "message": "`@ref(tab:defanalyticsums)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 106477,
+    "length": 41,
+    "line": 1815,
+    "column": 645
+   },
+   "message": "`@cite(buchheitZetaExpansionLongrange2025)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 113461,
+    "length": 19,
+    "line": 1963,
+    "column": 32
+   },
+   "message": "`@ref(theorem:trunc)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

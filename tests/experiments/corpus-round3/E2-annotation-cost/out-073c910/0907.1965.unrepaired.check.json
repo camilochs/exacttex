@@ -1,0 +1,121 @@
+{
+ "coverage": 0.036202,
+ "bibliography": {
+  "state": "complete",
+  "entries": 91
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "LiebigParadoxesRevisFinal.xtex",
+    "offset": 22137,
+    "length": 12,
+    "line": 439,
+    "column": 9
+   },
+   "message": "`@id(Liebig-)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "LiebigParadoxesRevisFinal.xtex",
+    "offset": 22251,
+    "length": 14,
+    "line": 440,
+    "column": 51
+   },
+   "message": "`@id(GenLiebig)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "LiebigParadoxesRevisFinal.xtex",
+    "offset": 22357,
+    "length": 15,
+    "line": 442,
+    "column": 36
+   },
+   "message": "`@id(AntiLiebig)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "LiebigParadoxesRevisFinal.xtex",
+    "offset": 22464,
+    "length": 11,
+    "line": 444,
+    "column": 32
+   },
+   "message": "`@id(Synerg)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "LiebigParadoxesRevisFinal.xtex",
+    "offset": 24142,
+    "length": 19,
+    "line": 483,
+    "column": 9
+   },
+   "message": "`@id(Liebig-Optimal)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "LiebigParadoxesRevisFinal.xtex",
+    "offset": 24392,
+    "length": 22,
+    "line": 487,
+    "column": 36
+   },
+   "message": "`@id(AntiLiebigOptimal)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "LiebigParadoxesRevisFinal.xtex",
+    "offset": 24514,
+    "length": 18,
+    "line": 489,
+    "column": 32
+   },
+   "message": "`@id(SynergOPtimal)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

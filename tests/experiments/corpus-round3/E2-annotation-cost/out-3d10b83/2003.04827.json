@@ -1,0 +1,78 @@
+{
+ "paper": "2003.04827",
+ "main": "DirBndPolyShv.tex",
+ "files": [
+  {
+   "file": "DirBndPolyShv.tex",
+   "chars_before": 48900,
+   "chars_after": 48825,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 48900,
+ "chars_after": 48825,
+ "delta_pct": -0.15337423312883436,
+ "unrepaired": {
+  "chars_after": 48825,
+  "chars_before": 48900,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.012821,
+  "bibliography": {
+   "state": "complete",
+   "entries": 7
+  },
+  "errors": 0,
+  "advisories": 1,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.15337423312883436
+ },
+ "stats": {
+  "cite_cmds_live": 7,
+  "cite_keys_live": 7,
+  "cite_with_optarg_or_star": 1,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 1,
+  "labels_live": 25,
+  "labels_outside_grammar": 0,
+  "refs_live": 0,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 40,
+  "float_envs": 1,
+  "cite_cmds_annotated": 5,
+  "cite_keys_annotated": 5,
+  "ids_annotated": 25,
+  "refs_annotated": 0,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 1,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "DirBndPolyShv.tex",
+   "line": 295,
+   "token": "@cite(kock2012polynomial)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}{\\cite{kock2012polynomial}}\\label{thm.poly_equiv}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.012821,
+ "bibliography": {
+  "state": "complete",
+  "entries": 7
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

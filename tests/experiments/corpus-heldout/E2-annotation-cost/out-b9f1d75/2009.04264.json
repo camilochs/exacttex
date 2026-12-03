@@ -1,0 +1,108 @@
+{
+ "paper": "2009.04264",
+ "main": "ms.tex",
+ "files": [
+  {
+   "file": "ms.tex",
+   "chars_before": 701,
+   "chars_after": 717,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "tex_files/preamble.tex",
+   "chars_before": 931,
+   "chars_after": 931,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "tex_files/commands.tex",
+   "chars_before": 1634,
+   "chars_after": 1634,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "tex_files/paper.tex",
+   "chars_before": 48483,
+   "chars_after": 48435,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "tex_files/appendix.tex",
+   "chars_before": 31357,
+   "chars_after": 31315,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 5,
+ "chars_before": 83106,
+ "chars_after": 83032,
+ "delta_pct": -0.0890429090559045,
+ "unrepaired": {
+  "chars_after": 83029,
+  "chars_before": 83106,
+  "converted_files": 5,
+  "check_exit": 1,
+  "coverage": 0.055161,
+  "bibliography": {
+   "state": "complete",
+   "entries": 76
+  },
+  "errors": 1,
+  "advisories": 0,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.09265275672033307
+ },
+ "stats": {
+  "cite_cmds_live": 123,
+  "cite_keys_live": 151,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 5,
+  "other_cite_cmds": 0,
+  "labels_live": 31,
+  "labels_outside_grammar": 0,
+  "refs_live": 3,
+  "refs_outside_grammar": 3,
+  "other_ref_cmds": 2,
+  "float_envs": 30,
+  "cite_cmds_annotated": 118,
+  "cite_keys_annotated": 138,
+  "ids_annotated": 30,
+  "refs_annotated": 0,
+  "inputs_root": 4,
+  "inputs_imported": 4,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 3,
+  "defects_reverted": 1,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [
+  {
+   "code": "XT1001",
+   "name": "fig:methodappearanceinvariancsb",
+   "file": "tex_files/paper.xtex",
+   "line": 83,
+   "message": "identifier `fig:methodappearanceinvariancsb` is already declared",
+   "classification": "real: \\label{fig:methodappearanceinvariancsb} appears 2x in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.054726,
+ "bibliography": {
+  "state": "complete",
+  "entries": 76
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

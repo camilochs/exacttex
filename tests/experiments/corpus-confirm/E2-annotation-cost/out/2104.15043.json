@@ -1,0 +1,140 @@
+{
+ "paper": "2104.15043",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 127940,
+   "chars_after": 127742,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 127940,
+ "chars_after": 127742,
+ "delta_pct": -0.15476004377051744,
+ "unrepaired": {
+  "chars_after": 127736,
+  "chars_before": 127940,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.03853,
+  "bibliography": {
+   "state": "complete",
+   "entries": 64
+  },
+  "errors": 7,
+  "advisories": 2,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.1594497420665937
+ },
+ "stats": {
+  "cite_cmds_live": 71,
+  "cite_keys_live": 95,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 5,
+  "other_cite_cmds": 0,
+  "labels_live": 68,
+  "labels_outside_grammar": 0,
+  "refs_live": 108,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 12,
+  "cite_cmds_annotated": 66,
+  "cite_keys_annotated": 83,
+  "ids_annotated": 66,
+  "refs_annotated": 102,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 6,
+  "leaks_reverted": 2,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 312,
+   "token": "@id(tab:perakis_tetra)",
+   "wrapper": "?",
+   "context": "\\label{tab:perakis_tetra}"
+  },
+  {
+   "file": "main.tex",
+   "line": 827,
+   "token": "@id(tab:perakis)",
+   "wrapper": "?",
+   "context": "\\label{tab:perakis}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "tab:perakis_tetra",
+   "file": "main.xtex",
+   "line": 301,
+   "message": "identifier `tab:perakis_tetra` is not declared",
+   "classification": "compiler-unreachable: \\label{tab:perakis_tetra} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "tab:perakis_tetra",
+   "file": "main.xtex",
+   "line": 349,
+   "message": "identifier `tab:perakis_tetra` is not declared",
+   "classification": "compiler-unreachable: \\label{tab:perakis_tetra} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "tab:perakis_tetra",
+   "file": "main.xtex",
+   "line": 350,
+   "message": "identifier `tab:perakis_tetra` is not declared",
+   "classification": "compiler-unreachable: \\label{tab:perakis_tetra} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "tab:perakis",
+   "file": "main.xtex",
+   "line": 424,
+   "message": "identifier `tab:perakis` is not declared",
+   "classification": "compiler-unreachable: \\label{tab:perakis} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "tab:perakis",
+   "file": "main.xtex",
+   "line": 426,
+   "message": "identifier `tab:perakis` is not declared",
+   "classification": "compiler-unreachable: \\label{tab:perakis} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "tab:perakis",
+   "file": "main.xtex",
+   "line": 432,
+   "message": "identifier `tab:perakis` is not declared",
+   "classification": "compiler-unreachable: \\label{tab:perakis} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.037455,
+ "bibliography": {
+  "state": "complete",
+  "entries": 64
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

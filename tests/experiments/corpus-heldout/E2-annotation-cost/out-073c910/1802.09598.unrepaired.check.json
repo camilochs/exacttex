@@ -1,0 +1,89 @@
+{
+ "coverage": 0.026892,
+ "bibliography": {
+  "state": "complete",
+  "entries": 33
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "icalp18_arxiv.xtex",
+    "offset": 3500,
+    "length": 24,
+    "line": 71,
+    "column": 61
+   },
+   "message": "`@cite(Staton-BB18-short)` is inside an argument of `\\relatedversion`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "icalp18_arxiv.xtex",
+    "offset": 51498,
+    "length": 14,
+    "line": 745,
+    "column": 31
+   },
+   "message": "`@cite(neumann)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "appendix.xtex",
+    "offset": 2700,
+    "length": 29,
+    "line": 66,
+    "column": 1
+   },
+   "message": "`@id(app:picture-distribution)` is inside an argument of `\\hide`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "appendix.xtex",
+    "offset": 3009,
+    "length": 18,
+    "line": 67,
+    "column": 280
+   },
+   "message": "`@ref(prop:chainli)` is inside an argument of `\\hide`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "appendix.xtex",
+    "offset": 4868,
+    "length": 17,
+    "line": 109,
+    "column": 1
+   },
+   "message": "`@id(app:betazero)` is inside an argument of `\\hide`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

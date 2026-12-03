@@ -1,0 +1,306 @@
+{
+ "paper": "1912.04231",
+ "main": "TinPal_archive.tex",
+ "files": [
+  {
+   "file": "TinPal_archive.tex",
+   "chars_before": 118250,
+   "chars_after": 117974,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 118250,
+ "chars_after": 117974,
+ "delta_pct": -0.23340380549682876,
+ "unrepaired": {
+  "chars_after": 117944,
+  "chars_before": 118250,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.044691,
+  "bibliography": {
+   "state": "complete",
+   "entries": 41
+  },
+  "errors": 5,
+  "advisories": 9,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.2587737843551797
+ },
+ "stats": {
+  "cite_cmds_live": 96,
+  "cite_keys_live": 155,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 22,
+  "other_cite_cmds": 0,
+  "labels_live": 102,
+  "labels_outside_grammar": 0,
+  "refs_live": 100,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 97,
+  "cite_cmds_annotated": 74,
+  "cite_keys_annotated": 79,
+  "ids_annotated": 92,
+  "refs_annotated": 100,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 10,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [
+  {
+   "code": "XT1001",
+   "name": "fig:existing_end",
+   "file": "TinPal_archive.xtex",
+   "line": 1068,
+   "message": "identifier `fig:existing_end` is already declared",
+   "classification": "real: \\label{fig:existing_end} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:enhanced_end",
+   "file": "TinPal_archive.xtex",
+   "line": 1074,
+   "message": "identifier `fig:enhanced_end` is already declared",
+   "classification": "real: \\label{fig:enhanced_end} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:syspal1_end",
+   "file": "TinPal_archive.xtex",
+   "line": 1080,
+   "message": "identifier `fig:syspal1_end` is already declared",
+   "classification": "real: \\label{fig:syspal1_end} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:syspal2_end",
+   "file": "TinPal_archive.xtex",
+   "line": 1086,
+   "message": "identifier `fig:syspal2_end` is already declared",
+   "classification": "real: \\label{fig:syspal2_end} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:syspal3_end",
+   "file": "TinPal_archive.xtex",
+   "line": 1092,
+   "message": "identifier `fig:syspal3_end` is already declared",
+   "classification": "real: \\label{fig:syspal3_end} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:enhanced_end",
+   "file": "TinPal_archive.xtex",
+   "line": 1039,
+   "message": "identifier `fig:enhanced_end` is already declared by a `\\label{fig:enhanced_end}` in the source",
+   "classification": "real: \\label{fig:enhanced_end} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:existing_end",
+   "file": "TinPal_archive.xtex",
+   "line": 1033,
+   "message": "identifier `fig:existing_end` is already declared by a `\\label{fig:existing_end}` in the source",
+   "classification": "real: \\label{fig:existing_end} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:syspal1_end",
+   "file": "TinPal_archive.xtex",
+   "line": 1045,
+   "message": "identifier `fig:syspal1_end` is already declared by a `\\label{fig:syspal1_end}` in the source",
+   "classification": "real: \\label{fig:syspal1_end} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:syspal2_end",
+   "file": "TinPal_archive.xtex",
+   "line": 1051,
+   "message": "identifier `fig:syspal2_end` is already declared by a `\\label{fig:syspal2_end}` in the source",
+   "classification": "real: \\label{fig:syspal2_end} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:syspal3_end",
+   "file": "TinPal_archive.xtex",
+   "line": 1057,
+   "message": "identifier `fig:syspal3_end` is already declared by a `\\label{fig:syspal3_end}` in the source",
+   "classification": "real: \\label{fig:syspal3_end} appears 2x in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.04295,
+ "bibliography": {
+  "state": "complete",
+  "entries": 41
+ },
+ "diagnostics": [
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "TinPal",
+   "span": {
+    "file": "TinPal_archive.xtex",
+    "offset": 1934,
+    "length": 6,
+    "line": 74,
+    "column": 355
+   },
+   "message": "citation key `TinPal` is in no `.bib` this document declares, and `TinPal_archive.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "TinPal",
+   "span": {
+    "file": "TinPal_archive.xtex",
+    "offset": 2724,
+    "length": 6,
+    "line": 76,
+    "column": 260
+   },
+   "message": "citation key `TinPal` is in no `.bib` this document declares, and `TinPal_archive.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "biometric",
+   "span": {
+    "file": "TinPal_archive.xtex",
+    "offset": 5438,
+    "length": 9,
+    "line": 116,
+    "column": 925
+   },
+   "message": "citation key `biometric` is in no `.bib` this document declares, and `TinPal_archive.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "TinPal",
+   "span": {
+    "file": "TinPal_archive.xtex",
+    "offset": 8002,
+    "length": 6,
+    "line": 120,
+    "column": 27
+   },
+   "message": "citation key `TinPal` is in no `.bib` this document declares, and `TinPal_archive.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "TinPal",
+   "span": {
+    "file": "TinPal_archive.xtex",
+    "offset": 9302,
+    "length": 6,
+    "line": 128,
+    "column": 29
+   },
+   "message": "citation key `TinPal` is in no `.bib` this document declares, and `TinPal_archive.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "TinPal",
+   "span": {
+    "file": "TinPal_archive.xtex",
+    "offset": 10077,
+    "length": 6,
+    "line": 145,
+    "column": 77
+   },
+   "message": "citation key `TinPal` is in no `.bib` this document declares, and `TinPal_archive.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "TinPal",
+   "span": {
+    "file": "TinPal_archive.xtex",
+    "offset": 12151,
+    "length": 6,
+    "line": 148,
+    "column": 1949
+   },
+   "message": "citation key `TinPal` is in no `.bib` this document declares, and `TinPal_archive.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "TinPal",
+   "span": {
+    "file": "TinPal_archive.xtex",
+    "offset": 12924,
+    "length": 6,
+    "line": 152,
+    "column": 284
+   },
+   "message": "citation key `TinPal` is in no `.bib` this document declares, and `TinPal_archive.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "TinPal",
+   "span": {
+    "file": "TinPal_archive.xtex",
+    "offset": 40283,
+    "length": 6,
+    "line": 420,
+    "column": 90
+   },
+   "message": "citation key `TinPal` is in no `.bib` this document declares, and `TinPal_archive.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

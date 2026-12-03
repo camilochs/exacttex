@@ -1,0 +1,177 @@
+{
+ "paper": "2207.03384",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 3413,
+   "chars_after": 3493,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 10
+  },
+  {
+   "file": "commands.tex",
+   "chars_before": 3543,
+   "chars_after": 3543,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "00_abstract.tex",
+   "chars_before": 1665,
+   "chars_after": 1665,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "01_introduction.tex",
+   "chars_before": 5795,
+   "chars_after": 5792,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "02_related_work.tex",
+   "chars_before": 4387,
+   "chars_after": 4384,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "03_background.tex",
+   "chars_before": 12346,
+   "chars_after": 12334,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "04_framework.tex",
+   "chars_before": 19623,
+   "chars_after": 19605,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "05_experimental.tex",
+   "chars_before": 4575,
+   "chars_after": 4566,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "06_evaluation.tex",
+   "chars_before": 20768,
+   "chars_after": 20738,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "08_conclusion.tex",
+   "chars_before": 2686,
+   "chars_after": 2683,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "09_appendix.tex",
+   "chars_before": 27795,
+   "chars_after": 27777,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 11,
+ "chars_before": 106596,
+ "chars_after": 106580,
+ "delta_pct": -0.015009944087958272,
+ "unrepaired": {
+  "chars_after": 106580,
+  "chars_before": 106596,
+  "converted_files": 11,
+  "check_exit": 0,
+  "coverage": 0.025555,
+  "bibliography": {
+   "state": "complete",
+   "entries": 68
+  },
+  "errors": 0,
+  "advisories": 5,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.015009944087958272
+ },
+ "stats": {
+  "cite_cmds_live": 65,
+  "cite_keys_live": 69,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 1,
+  "other_cite_cmds": 0,
+  "labels_live": 32,
+  "labels_outside_grammar": 0,
+  "refs_live": 47,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 13,
+  "cite_cmds_annotated": 59,
+  "cite_keys_annotated": 62,
+  "ids_annotated": 32,
+  "refs_annotated": 47,
+  "inputs_root": 10,
+  "inputs_imported": 10,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 3,
+  "defects_reverted": 0,
+  "leaks_reverted": 5,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "09_appendix.tex",
+   "line": 304,
+   "token": "@cite(gottemukkula2019polynomial)",
+   "wrapper": "?",
+   "context": "AE-Compressor    & 2\\textsuperscript{nd} degree tanh~\\cite{gottemukkula2019polynomial}                                                            & \\begin{tabul"
+  },
+  {
+   "file": "09_appendix.tex",
+   "line": 305,
+   "token": "@cite(gottemukkula2019polynomial)",
+   "wrapper": "?",
+   "context": "AE-Denoiser      & 2\\textsuperscript{nd} degree tanh~\\cite{gottemukkula2019polynomial}                                                            & \\begin{tabul"
+  },
+  {
+   "file": "09_appendix.tex",
+   "line": 306,
+   "token": "@cite(gottemukkula2019polynomial)",
+   "wrapper": "?",
+   "context": "MLP-Classifier   & 2\\textsuperscript{nd} degree tanh~\\cite{gottemukkula2019polynomial}                                                            & \\begin{tabul"
+  },
+  {
+   "file": "09_appendix.tex",
+   "line": 307,
+   "token": "@cite(baruch2022methodology)",
+   "wrapper": "?",
+   "context": "CNN-Classifier   & \\begin{tabular}[c]{@{}c@{}}Square\\\\ (MNIST, SVHN, CIFAR-10)\\\\ Trained polynomials~\\cite{baruch2022methodology}\\\\ (COVIDx CT-2A)\\end{tabular} "
+  },
+  {
+   "file": "09_appendix.tex",
+   "line": 307,
+   "token": "@cite(baruch2022methodology)",
+   "wrapper": "?",
+   "context": "CNN-Classifier   & \\begin{tabular}[c]{@{}c@{}}Square\\\\ (MNIST, SVHN, CIFAR-10)\\\\ Trained polynomials~\\cite{baruch2022methodology}\\\\ (COVIDx CT-2A)\\end{tabular} "
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.025555,
+ "bibliography": {
+  "state": "complete",
+  "entries": 68
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

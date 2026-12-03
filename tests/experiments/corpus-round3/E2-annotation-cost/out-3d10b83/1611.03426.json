@@ -1,0 +1,198 @@
+{
+ "paper": "1611.03426",
+ "main": "2016_tmis_meco.tex",
+ "files": [
+  {
+   "file": "2016_tmis_meco.tex",
+   "chars_before": 10941,
+   "chars_after": 11005,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 8
+  },
+  {
+   "file": "ccs.tex",
+   "chars_before": 1954,
+   "chars_after": 1954,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "introduction.tex",
+   "chars_before": 13432,
+   "chars_after": 13429,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "overview.tex",
+   "chars_before": 23809,
+   "chars_after": 23803,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "stage1.tex",
+   "chars_before": 38606,
+   "chars_after": 38585,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "stage2.tex",
+   "chars_before": 34946,
+   "chars_after": 34922,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "stage3.tex",
+   "chars_before": 13694,
+   "chars_after": 13688,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "related.tex",
+   "chars_before": 7243,
+   "chars_after": 7240,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "conclusion.tex",
+   "chars_before": 12000,
+   "chars_after": 11997,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 9,
+ "chars_before": 156625,
+ "chars_after": 156623,
+ "delta_pct": -0.0012769353551476455,
+ "unrepaired": {
+  "chars_after": 156593,
+  "chars_before": 156625,
+  "converted_files": 9,
+  "check_exit": 0,
+  "coverage": 0.014898,
+  "bibliography": {
+   "state": "complete",
+   "entries": 44
+  },
+  "errors": 0,
+  "advisories": 10,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.02043096568236233
+ },
+ "stats": {
+  "cite_cmds_live": 46,
+  "cite_keys_live": 59,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 32,
+  "labels_outside_grammar": 0,
+  "refs_live": 22,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 8,
+  "cite_cmds_annotated": 46,
+  "cite_keys_annotated": 59,
+  "ids_annotated": 22,
+  "refs_annotated": 22,
+  "inputs_root": 8,
+  "inputs_imported": 8,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 10,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "overview.tex",
+   "line": 24,
+   "token": "@id(fig:pipeline)",
+   "wrapper": "subfloat",
+   "context": "\\subfloat[]{\\label{fig:pipeline}\\fbox{\\includegraphics[width=0.55\\columnwidth]{images/pipelinev3.pdf}}}"
+  },
+  {
+   "file": "overview.tex",
+   "line": 26,
+   "token": "@id(fig:GUI)",
+   "wrapper": "subfloat",
+   "context": "\\subfloat[]{\\label{fig:GUI}\\includegraphics[height=0.215\\textheight]{images/gui_gs.pdf}}"
+  },
+  {
+   "file": "stage1.tex",
+   "line": 445,
+   "token": "@id(fig:oscHigh)",
+   "wrapper": "?",
+   "context": "\\label{fig:oscHigh}%"
+  },
+  {
+   "file": "stage1.tex",
+   "line": 483,
+   "token": "@id(fig:oscHigh1)",
+   "wrapper": "?",
+   "context": "\\label{fig:oscHigh1}%"
+  },
+  {
+   "file": "stage1.tex",
+   "line": 520,
+   "token": "@id(fig:oscHigh2)",
+   "wrapper": "?",
+   "context": "\\label{fig:oscHigh2}%"
+  },
+  {
+   "file": "stage2.tex",
+   "line": 204,
+   "token": "@id(fig:ResultsLO:anthrax_bangladesh)",
+   "wrapper": "subfloat",
+   "context": "\\subfloat[Anthrax in Bangladesh]{\\label{fig:ResultsLO:anthrax_bangladesh}\\includegraphics[width=0.49\\textwidth]{images/anthrax_bangladesh.pdf}}"
+  },
+  {
+   "file": "stage2.tex",
+   "line": 206,
+   "token": "@id(fig:ResultsLO:ecoli_germany)",
+   "wrapper": "subfloat",
+   "context": "\\subfloat[E. Choli in Germany]{\\label{fig:ResultsLO:ecoli_germany}\\includegraphics[width=0.49\\textwidth]{images/ecoli_germany.pdf}}"
+  },
+  {
+   "file": "stage2.tex",
+   "line": 213,
+   "token": "@id(fig:ResultsHO:botulism_france)",
+   "wrapper": "subfloat",
+   "context": "\\subfloat[Botulism in France]{\\label{fig:ResultsHO:botulism_france}\\includegraphics[width=0.49\\textwidth]{images/botulism_france.pdf}}"
+  },
+  {
+   "file": "stage2.tex",
+   "line": 215,
+   "token": "@id(fig:ResultsHO:cholera_kenya)",
+   "wrapper": "subfloat",
+   "context": "\\subfloat[Cholera in Kenya]{\\label{fig:ResultsHO:cholera_kenya}\\includegraphics[width=0.49\\textwidth]{images/cholera_kenya.pdf}}"
+  },
+  {
+   "file": "stage2.tex",
+   "line": 217,
+   "token": "@id(fig:ResultsHO:mumps_canada)",
+   "wrapper": "subfloat",
+   "context": "\\subfloat[Mumps in Canada]{\\label{fig:ResultsHO:mumps_canada}\\includegraphics[width=0.49\\textwidth]{images/mumps_canada.pdf}}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.014895,
+ "bibliography": {
+  "state": "complete",
+  "entries": 44
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

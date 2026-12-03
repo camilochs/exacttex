@@ -1,0 +1,170 @@
+{
+ "paper": "1912.10986",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 2485,
+   "chars_after": 2538,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 7
+  },
+  {
+   "file": "sections/other/author.tex",
+   "chars_before": 1084,
+   "chars_after": 1084,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/other/abstract.tex",
+   "chars_before": 1107,
+   "chars_after": 1107,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/other/topic.tex",
+   "chars_before": 733,
+   "chars_after": 733,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/other/intro.tex",
+   "chars_before": 5410,
+   "chars_after": 5410,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/other/problem.tex",
+   "chars_before": 4082,
+   "chars_after": 4082,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/other/related.tex",
+   "chars_before": 2671,
+   "chars_after": 2671,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/propose/index.tex",
+   "chars_before": 1045,
+   "chars_after": 1045,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/result/index.tex",
+   "chars_before": 334,
+   "chars_after": 334,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/other/conclusion.tex",
+   "chars_before": 457,
+   "chars_after": 457,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/other/acknowledgement.tex",
+   "chars_before": 50,
+   "chars_after": 50,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 11,
+ "chars_before": 19458,
+ "chars_after": 19511,
+ "delta_pct": 0.2723815397265906,
+ "unrepaired": {
+  "chars_after": 34867,
+  "chars_before": 34794,
+  "converted_files": 15,
+  "check_exit": 0,
+  "coverage": 0.053313,
+  "bibliography": {
+   "state": "complete",
+   "entries": 26
+  },
+  "errors": 0,
+  "advisories": 0,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": 0.20980628844053573
+ },
+ "stats": {
+  "cite_cmds_live": 21,
+  "cite_keys_live": 28,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 3,
+  "other_cite_cmds": 2,
+  "labels_live": 5,
+  "labels_outside_grammar": 0,
+  "refs_live": 4,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 0,
+  "cite_cmds_annotated": 18,
+  "cite_keys_annotated": 22,
+  "ids_annotated": 5,
+  "refs_annotated": 4,
+  "inputs_root": 14,
+  "inputs_imported": 13,
+  "inputs_left": 1,
+  "inputs_nested_or_include_left": 9,
+  "defects_reverted": 0,
+  "leaks_reverted": 4,
+  "revert_rounds": 1,
+  "import_leaks": 4
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 69,
+   "token": "@import(\"Results/Type34.xtex\")",
+   "wrapper": "?",
+   "context": "\\input{Results/Type34}\\unskip\\unpenalty\\unpenalty"
+  },
+  {
+   "file": "main.tex",
+   "line": 74,
+   "token": "@import(\"Results/Type5.xtex\")",
+   "wrapper": "?",
+   "context": "\\input{Results/Type5}\\unskip\\unpenalty\\unpenalty"
+  },
+  {
+   "file": "main.tex",
+   "line": 80,
+   "token": "@import(\"Results/Type6.xtex\")",
+   "wrapper": "?",
+   "context": "\\input{Results/Type6}\\unskip\\unpenalty\\unpenalty"
+  },
+  {
+   "file": "main.tex",
+   "line": 84,
+   "token": "@import(\"Results/Type1.xtex\")",
+   "wrapper": "?",
+   "context": "\\input{Results/Type1}\\unskip\\unpenalty\\unpenalty"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.0534,
+ "bibliography": {
+  "state": "complete",
+  "entries": 26
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

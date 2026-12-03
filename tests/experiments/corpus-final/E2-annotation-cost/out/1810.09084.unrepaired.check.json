@@ -1,0 +1,121 @@
+{
+ "coverage": 0.054318,
+ "bibliography": {
+  "state": "complete",
+  "entries": 161
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "table",
+   "name": "tab:general-reinforcement",
+   "span": {
+    "file": "section/neuromodulation.xtex",
+    "offset": 16182,
+    "length": 25,
+    "line": 75,
+    "column": 320
+   },
+   "message": "identifier `tab:general-reinforcement` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "table",
+   "name": "tab:neuromodulator-roles",
+   "span": {
+    "file": "section/neuromodulation.xtex",
+    "offset": 18111,
+    "length": 24,
+    "line": 101,
+    "column": 264
+   },
+   "message": "identifier `tab:neuromodulator-roles` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "table",
+   "name": "tab:general-reinforcement",
+   "span": {
+    "file": "section/neuromodulation.xtex",
+    "offset": 18985,
+    "length": 25,
+    "line": 101,
+    "column": 1138
+   },
+   "message": "identifier `tab:general-reinforcement` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "table",
+   "name": "tab:neuromodulator-roles",
+   "span": {
+    "file": "section/neuromodulation.xtex",
+    "offset": 19042,
+    "length": 24,
+    "line": 101,
+    "column": 1195
+   },
+   "message": "identifier `tab:neuromodulator-roles` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "table",
+   "name": "tab:neuromodulator-roles",
+   "span": {
+    "file": "section/neuromodulation.xtex",
+    "offset": 19211,
+    "length": 24,
+    "line": 101,
+    "column": 1364
+   },
+   "message": "identifier `tab:neuromodulator-roles` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "section/neuromodulation.xtex",
+    "offset": 9988,
+    "length": 30,
+    "line": 41,
+    "column": 67
+   },
+   "message": "`@id(tab:general-reinforcement)` is inside an argument of `\\linespread`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "section/neuromodulation.xtex",
+    "offset": 17517,
+    "length": 29,
+    "line": 85,
+    "column": 50
+   },
+   "message": "`@id(tab:neuromodulator-roles)` is inside an argument of `\\linespread`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

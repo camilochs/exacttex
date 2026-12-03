@@ -1,0 +1,439 @@
+{
+ "paper": "2312.09825",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 32352,
+   "chars_after": 32401,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 11
+  },
+  {
+   "file": "Sections/Introduction.tex",
+   "chars_before": 8687,
+   "chars_after": 8687,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Sections/BackgroundEVA.tex",
+   "chars_before": 6879,
+   "chars_after": 6867,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Sections/C1C2/Section3_update.tex",
+   "chars_before": 30685,
+   "chars_after": 30637,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Sections/C3/c3_eda.tex",
+   "chars_before": 11208,
+   "chars_after": 11205,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Sections/C3/depmeasuresAI.tex",
+   "chars_before": 14071,
+   "chars_after": 14068,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Sections/C3/GAM_wt_model.tex",
+   "chars_before": 29797,
+   "chars_after": 29776,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Sections/C3/c3_results.tex",
+   "chars_before": 3411,
+   "chars_after": 3411,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Sections/C4/eda.tex",
+   "chars_before": 6054,
+   "chars_after": 6054,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Sections/C4/cond_extremes_matt.tex",
+   "chars_before": 4300,
+   "chars_after": 4297,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Sections/C4/c4_results.tex",
+   "chars_before": 1379,
+   "chars_after": 1379,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Sections/discussion.tex",
+   "chars_before": 14980,
+   "chars_after": 14980,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 12,
+ "chars_before": 163803,
+ "chars_after": 163762,
+ "delta_pct": -0.025030066604396745,
+ "unrepaired": {
+  "chars_after": 163702,
+  "chars_before": 163803,
+  "converted_files": 12,
+  "check_exit": 0,
+  "coverage": 0.021525,
+  "bibliography": {
+   "state": "complete",
+   "entries": 335
+  },
+  "errors": 0,
+  "advisories": 1,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.061659432366928564
+ },
+ "stats": {
+  "cite_cmds_live": 66,
+  "cite_keys_live": 68,
+  "cite_with_optarg_or_star": 5,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 66,
+  "labels_outside_grammar": 3,
+  "refs_live": 66,
+  "refs_outside_grammar": 5,
+  "other_ref_cmds": 23,
+  "float_envs": 26,
+  "cite_cmds_annotated": 57,
+  "cite_keys_annotated": 58,
+  "ids_annotated": 43,
+  "refs_annotated": 46,
+  "inputs_root": 11,
+  "inputs_imported": 11,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 39,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 331,
+   "token": "@id(appendix_S3)",
+   "wrapper": "?",
+   "context": "\\section{Additional figures for Section 3}\\label{appendix_S3}"
+  },
+  {
+   "file": "main.tex",
+   "line": 332,
+   "token": "@ref(fig:EA_mnth)",
+   "wrapper": "?",
+   "context": "In this section, we present additional figures for Section 3 of the main paper, concerned with challenges C1 and C2. Figures~\\ref{fig:EA_mnth}-\\ref{fig:acf_allc"
+  },
+  {
+   "file": "main.tex",
+   "line": 332,
+   "token": "@ref(fig:acf_allcov)",
+   "wrapper": "?",
+   "context": "In this section, we present additional figures for Section 3 of the main paper, concerned with challenges C1 and C2. Figures~\\ref{fig:EA_mnth}-\\ref{fig:acf_allc"
+  },
+  {
+   "file": "main.tex",
+   "line": 332,
+   "token": "@ref(fig:EA_mnth)",
+   "wrapper": "?",
+   "context": "In this section, we present additional figures for Section 3 of the main paper, concerned with challenges C1 and C2. Figures~\\ref{fig:EA_mnth}-\\ref{fig:acf_allc"
+  },
+  {
+   "file": "main.tex",
+   "line": 338,
+   "token": "@id(fig:EA_mnth)",
+   "wrapper": "?",
+   "context": "\\label{fig:EA_mnth}"
+  },
+  {
+   "file": "main.tex",
+   "line": 341,
+   "token": "@ref(fig:scatter_allcov)",
+   "wrapper": "?",
+   "context": "Figure~\\ref{fig:scatter_allcov} shows a scatter plot of $Y$ against each covariate $V_1,\\ldots,V_8$, excluding $V_6$ which corresponds to season. Covariates $V_"
+  },
+  {
+   "file": "main.tex",
+   "line": 353,
+   "token": "@id(fig:scatter_allcov)",
+   "wrapper": "?",
+   "context": "\\label{fig:scatter_allcov}"
+  },
+  {
+   "file": "main.tex",
+   "line": 370,
+   "token": "@ref(fig:acf_allcov)",
+   "wrapper": "?",
+   "context": "We also explore temporal dependence in Figure~\\ref{fig:acf_allcov} that details the auto-correlation function (acf) values for the response $Y$ and explanatory "
+  },
+  {
+   "file": "main.tex",
+   "line": 386,
+   "token": "@id(fig:acf_allcov)",
+   "wrapper": "?",
+   "context": "\\label{fig:acf_allcov}"
+  },
+  {
+   "file": "main.tex",
+   "line": 400,
+   "token": "@ref(fig:231106_Missing_Data_Summary)",
+   "wrapper": "?",
+   "context": "Figure \\ref{fig:231106_Missing_Data_Summary} shows a detailed summary of the pattern of missing data in the data and can be produced using the \\verb|missing_pat"
+  },
+  {
+   "file": "main.tex",
+   "line": 400,
+   "token": "@citep(Finalfit2023)",
+   "wrapper": "?",
+   "context": "Figure \\ref{fig:231106_Missing_Data_Summary} shows a detailed summary of the pattern of missing data in the data and can be produced using the \\verb|missing_pat"
+  },
+  {
+   "file": "main.tex",
+   "line": 406,
+   "token": "@id(fig:231106_Missing_Data_Summary)",
+   "wrapper": "?",
+   "context": "\\label{fig:231106_Missing_Data_Summary}"
+  },
+  {
+   "file": "main.tex",
+   "line": 411,
+   "token": "@id(appendix_S4)",
+   "wrapper": "?",
+   "context": "\\section{Additional figures for Section 4}\\label{appendix_S4}"
+  },
+  {
+   "file": "main.tex",
+   "line": 412,
+   "token": "@ref(fig:c3_data_illustration)",
+   "wrapper": "?",
+   "context": "In this section, we present additional plots related to Section 4 of the main article. Figure~\\ref{fig:c3_data_illustration} illustrates the time series of both"
+  },
+  {
+   "file": "main.tex",
+   "line": 418,
+   "token": "@id(fig:c3_data_illustration)",
+   "wrapper": "?",
+   "context": "\\label{fig:c3_data_illustration}"
+  },
+  {
+   "file": "main.tex",
+   "line": 422,
+   "token": "@ref(fig:c3_chi_estimates_group1)",
+   "wrapper": "?",
+   "context": "Bootstrapped $\\chi$ estimates for the groups $G^A_{I,k}, k\\in \\{1,\\hdots,10\\}$, $I \\in \\mathcal{I}\\setminus \\{1,2,3\\}$ and $G^S_{I,k}, k\\in \\{1,2\\}$, $I \\in \\ma"
+  },
+  {
+   "file": "main.tex",
+   "line": 422,
+   "token": "@ref(fig:chi_seasons)",
+   "wrapper": "?",
+   "context": "Bootstrapped $\\chi$ estimates for the groups $G^A_{I,k}, k\\in \\{1,\\hdots,10\\}$, $I \\in \\mathcal{I}\\setminus \\{1,2,3\\}$ and $G^S_{I,k}, k\\in \\{1,2\\}$, $I \\in \\ma"
+  },
+  {
+   "file": "main.tex",
+   "line": 428,
+   "token": "@id(fig:c3_chi_estimates_group1)",
+   "wrapper": "?",
+   "context": "\\label{fig:c3_chi_estimates_group1}"
+  },
+  {
+   "file": "main.tex",
+   "line": 435,
+   "token": "@id(fig:c3_chi_estimates_group2)",
+   "wrapper": "?",
+   "context": "\\label{fig:c3_chi_estimates_group2}"
+  },
+  {
+   "file": "main.tex",
+   "line": 442,
+   "token": "@id(fig:c3_chi_estimates_group3)",
+   "wrapper": "?",
+   "context": "\\label{fig:c3_chi_estimates_group3}"
+  },
+  {
+   "file": "main.tex",
+   "line": 449,
+   "token": "@id(fig:chi_seasons)",
+   "wrapper": "?",
+   "context": "\\label{fig:chi_seasons}"
+  },
+  {
+   "file": "main.tex",
+   "line": 454,
+   "token": "@citep(Ledford1996)",
+   "wrapper": "?",
+   "context": "For a $3$-dimensional random vector, the angular dependence function, denoted $\\lambda$, is defined on the unit-simplex $\\boldsymbol{S}^2$ and describes extrema"
+  },
+  {
+   "file": "main.tex",
+   "line": 456,
+   "token": "@citep(Hill1975)",
+   "wrapper": "?",
+   "context": "Estimation of $\\lambda$ for each simplex point and subset was achieved using the Hill estimator \\citep{Hill1975} at the $90\\%$ level, with uncertainty subsequen"
+  },
+  {
+   "file": "main.tex",
+   "line": 456,
+   "token": "@ref(fig:c3_atmos_lam_i)",
+   "wrapper": "?",
+   "context": "Estimation of $\\lambda$ for each simplex point and subset was achieved using the Hill estimator \\citep{Hill1975} at the $90\\%$ level, with uncertainty subsequen"
+  },
+  {
+   "file": "main.tex",
+   "line": 456,
+   "token": "@ref(fig:c3_season_lam_ii)",
+   "wrapper": "?",
+   "context": "Estimation of $\\lambda$ for each simplex point and subset was achieved using the Hill estimator \\citep{Hill1975} at the $90\\%$ level, with uncertainty subsequen"
+  },
+  {
+   "file": "main.tex",
+   "line": 464,
+   "token": "@id(fig:c3_atmos_lam_i)",
+   "wrapper": "?",
+   "context": "\\label{fig:c3_atmos_lam_i}"
+  },
+  {
+   "file": "main.tex",
+   "line": 471,
+   "token": "@id(fig:c3_season_lam_i)",
+   "wrapper": "?",
+   "context": "\\label{fig:c3_season_lam_i}"
+  },
+  {
+   "file": "main.tex",
+   "line": 480,
+   "token": "@id(fig:c3_atmos_lam_ii)",
+   "wrapper": "?",
+   "context": "\\label{fig:c3_atmos_lam_ii}"
+  },
+  {
+   "file": "main.tex",
+   "line": 488,
+   "token": "@id(fig:c3_season_lam_ii)",
+   "wrapper": "?",
+   "context": "\\label{fig:c3_season_lam_ii}"
+  },
+  {
+   "file": "main.tex",
+   "line": 491,
+   "token": "@ref(fig:c3_sigma_estimates)",
+   "wrapper": "?",
+   "context": "To illustrate the estimated trend in dependence, Figure \\ref{fig:c3_sigma_estimates} shows the estimated scale functions, $\\sigma\\left(\\boldsymbol{\\omega} \\mid "
+  },
+  {
+   "file": "main.tex",
+   "line": 491,
+   "token": "@citet(Wood2017)",
+   "wrapper": "?",
+   "context": "To illustrate the estimated trend in dependence, Figure \\ref{fig:c3_sigma_estimates} shows the estimated scale functions, $\\sigma\\left(\\boldsymbol{\\omega} \\mid "
+  },
+  {
+   "file": "main.tex",
+   "line": 499,
+   "token": "@id(fig:c3_sigma_estimates)",
+   "wrapper": "?",
+   "context": "\\label{fig:c3_sigma_estimates}"
+  },
+  {
+   "file": "main.tex",
+   "line": 504,
+   "token": "@id(appendix_S5)",
+   "wrapper": "?",
+   "context": "\\section{Additional figures for Section 5}\\label{appendix_S5}"
+  },
+  {
+   "file": "main.tex",
+   "line": 506,
+   "token": "@ref(fig:eta_heat.pdf)",
+   "wrapper": "?",
+   "context": "In this section, we present additional plots related to Section 5 of the main article an we refer to $p_1$ and $p_2$ as parts 1 and 2 of C4, respectively. Figur"
+  },
+  {
+   "file": "main.tex",
+   "line": 512,
+   "token": "@id(fig:eta_heat.pdf)",
+   "wrapper": "?",
+   "context": "\\label{fig:eta_heat.pdf}"
+  },
+  {
+   "file": "main.tex",
+   "line": 517,
+   "token": "@ref(fig:c4partiresults)",
+   "wrapper": "?",
+   "context": "\\noindent Figure \\ref{fig:c4partiresults} shows the bootstrapped estimated individual group and overall probabilities with respect to conditioning threshold qua"
+  },
+  {
+   "file": "main.tex",
+   "line": 517,
+   "token": "@ref(fig:c4partiilogprob)",
+   "wrapper": "?",
+   "context": "\\noindent Figure \\ref{fig:c4partiresults} shows the bootstrapped estimated individual group and overall probabilities with respect to conditioning threshold qua"
+  },
+  {
+   "file": "main.tex",
+   "line": 522,
+   "token": "@id(fig:c4partiresults)",
+   "wrapper": "?",
+   "context": "\\label{fig:c4partiresults}"
+  },
+  {
+   "file": "main.tex",
+   "line": 530,
+   "token": "@id(fig:c4partiilogprob)",
+   "wrapper": "?",
+   "context": "\\label{fig:c4partiilogprob}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.021517,
+ "bibliography": {
+  "state": "complete",
+  "entries": 335
+ },
+ "diagnostics": [
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "DArcy2023",
+   "span": {
+    "file": "Sections/C1C2/Section3_update.xtex",
+    "offset": 26653,
+    "length": 9,
+    "line": 165,
+    "column": 906
+   },
+   "message": "citation key `DArcy2023` is in no `.bib` this document declares, and `main.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

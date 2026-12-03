@@ -1,0 +1,169 @@
+{
+ "paper": "2104.14241",
+ "main": "microIFAC.tex",
+ "files": [
+  {
+   "file": "microIFAC.tex",
+   "chars_before": 84927,
+   "chars_after": 84660,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 84927,
+ "chars_after": 84660,
+ "delta_pct": -0.31438765057048995,
+ "unrepaired": {
+  "chars_after": 84660,
+  "chars_before": 84927,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.043432,
+  "bibliography": {
+   "state": "complete",
+   "entries": 250
+  },
+  "errors": 0,
+  "advisories": 13,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.31438765057048995
+ },
+ "stats": {
+  "cite_cmds_live": 72,
+  "cite_keys_live": 101,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 2,
+  "other_cite_cmds": 0,
+  "labels_live": 89,
+  "labels_outside_grammar": 0,
+  "refs_live": 37,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 116,
+  "float_envs": 18,
+  "cite_cmds_annotated": 59,
+  "cite_keys_annotated": 75,
+  "ids_annotated": 89,
+  "refs_annotated": 34,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 14,
+  "revert_rounds": 2,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "microIFAC.tex",
+   "line": 145,
+   "token": "@cite(xu2015planar,oulmas2016closed,wu20193,oulmas20183d)",
+   "wrapper": "?",
+   "context": "magnetic microswimmers~\\cite{xu2015planar,oulmas2016closed,wu20193,oulmas20183d}. \\textcolor{black}{The core of the underlying idea in~\\cite{xu2015planar,oulmas"
+  },
+  {
+   "file": "microIFAC.tex",
+   "line": 145,
+   "token": "@cite(samson1995control)",
+   "wrapper": "?",
+   "context": "magnetic microswimmers~\\cite{xu2015planar,oulmas2016closed,wu20193,oulmas20183d}. \\textcolor{black}{The core of the underlying idea in~\\cite{xu2015planar,oulmas"
+  },
+  {
+   "file": "microIFAC.tex",
+   "line": 146,
+   "token": "@cite(oulmas2016closed)",
+   "wrapper": "?",
+   "context": "to make the microrobot to converge to the target path with a desired velocity profile. In~\\cite{oulmas2016closed}, the authors generalized the approach in~\\cite"
+  },
+  {
+   "file": "microIFAC.tex",
+   "line": 146,
+   "token": "@cite(xu2015planar)",
+   "wrapper": "?",
+   "context": "to make the microrobot to converge to the target path with a desired velocity profile. In~\\cite{oulmas2016closed}, the authors generalized the approach in~\\cite"
+  },
+  {
+   "file": "microIFAC.tex",
+   "line": 146,
+   "token": "@cite(oulmas20183d)",
+   "wrapper": "?",
+   "context": "to make the microrobot to converge to the target path with a desired velocity profile. In~\\cite{oulmas2016closed}, the authors generalized the approach in~\\cite"
+  },
+  {
+   "file": "microIFAC.tex",
+   "line": 147,
+   "token": "@cite(wu20193)",
+   "wrapper": "?",
+   "context": "the compensation inclination and direction angles has been employed. In~\\cite{wu20193}, orientation-compensation model of the microrobot dynamics in the global "
+  },
+  {
+   "file": "microIFAC.tex",
+   "line": 303,
+   "token": "@ref(fig:micro)",
+   "wrapper": "?",
+   "context": "is parallel to the $\\vx{x}\\hfs$ axis. \\textcolor{black}{In Figure~\\ref{fig:micro}(b), the magnetic field"
+  },
+  {
+   "file": "microIFAC.tex",
+   "line": 307,
+   "token": "@ref(fig:micro)",
+   "wrapper": "?",
+   "context": "$\\boldsymbol{\\omega}$ shown in Figure~\\ref{fig:micro}(b).} Figures~\\ref{fig:micro}(a) and \\ref{fig:micro}(b) depict the configuration of a"
+  },
+  {
+   "file": "microIFAC.tex",
+   "line": 445,
+   "token": "@cite(mahoney2011velocity)",
+   "wrapper": "?",
+   "context": "for the magnetic microswimmer\\footnote{\\textcolor{black}{The authors in~\\cite{mahoney2011velocity} provide their computational arguments in a Section entitled `"
+  },
+  {
+   "file": "microIFAC.tex",
+   "line": 445,
+   "token": "@cite(mahoney2011velocity)",
+   "wrapper": "?",
+   "context": "for the magnetic microswimmer\\footnote{\\textcolor{black}{The authors in~\\cite{mahoney2011velocity} provide their computational arguments in a Section entitled `"
+  },
+  {
+   "file": "microIFAC.tex",
+   "line": 445,
+   "token": "@ref(prop:mahoney)",
+   "wrapper": "?",
+   "context": "for the magnetic microswimmer\\footnote{\\textcolor{black}{The authors in~\\cite{mahoney2011velocity} provide their computational arguments in a Section entitled `"
+  },
+  {
+   "file": "microIFAC.tex",
+   "line": 449,
+   "token": "@cite(mahoney2011velocity)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}[\\cite{mahoney2011velocity}]\\label{prop:mahoney}"
+  },
+  {
+   "file": "microIFAC.tex",
+   "line": 1362,
+   "token": "@cite(mahoney2012non)",
+   "wrapper": "?",
+   "context": "trust region subproblem (TRS) arising from the ODS framework for microrobot path following control.  \\textcolor{black}{We can think of at least two limitations "
+  },
+  {
+   "file": "microIFAC.tex",
+   "line": 145,
+   "token": "@cite(xu2015planar,oulmas2016closed,wu20193,oulmas20183d)",
+   "wrapper": "?",
+   "context": "magnetic microswimmers~\\cite{xu2015planar,oulmas2016closed,wu20193,oulmas20183d}. \\textcolor{black}{The core of the underlying idea in~\\cite{xu2015planar,oulmas"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.042758,
+ "bibliography": {
+  "state": "complete",
+  "entries": 250
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

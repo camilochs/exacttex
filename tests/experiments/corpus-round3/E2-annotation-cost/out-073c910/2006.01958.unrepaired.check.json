@@ -1,0 +1,857 @@
+{
+ "coverage": 0.021595,
+ "bibliography": {
+  "state": "complete",
+  "entries": 188
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "taskdrivenex1a",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 184325,
+    "length": 14,
+    "line": 3098,
+    "column": 130
+   },
+   "message": "identifier `taskdrivenex1a` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "taskdrivenex2",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 188047,
+    "length": 13,
+    "line": 3138,
+    "column": 13
+   },
+   "message": "identifier `taskdrivenex2` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Genome",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 7737,
+    "length": 6,
+    "line": 184,
+    "column": 67
+   },
+   "message": "citation key `Genome` is in no `.bib` this document declares, and `ICDE_FullVersion.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 43823,
+    "length": 15,
+    "line": 678,
+    "column": 53
+   },
+   "message": "`@ref(hardness2)` is inside an argument of `\\nop`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 44452,
+    "length": 28,
+    "line": 689,
+    "column": 29
+   },
+   "message": "`@cite(valiant1979complexity)` is inside an argument of `\\nop`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 44878,
+    "length": 28,
+    "line": 694,
+    "column": 37
+   },
+   "message": "`@cite(valiant1979complexity)` is inside an argument of `\\nop`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 45586,
+    "length": 24,
+    "line": 707,
+    "column": 13
+   },
+   "message": "`@id(decisionreliability)` is inside an argument of `\\nop`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 46133,
+    "length": 9,
+    "line": 721,
+    "column": 16
+   },
+   "message": "`@id(thm1)` is inside an argument of `\\nop`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 46369,
+    "length": 64,
+    "line": 725,
+    "column": 68
+   },
+   "message": "`@cite(sariyuce2015finding,sariyuce2017nucleus,sariyuce2018local)` is inside an argument of `\\nop`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 48192,
+    "length": 25,
+    "line": 745,
+    "column": 17
+   },
+   "message": "`@ref(decisionreliability)` is inside an argument of `\\nop`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 48222,
+    "length": 10,
+    "line": 745,
+    "column": 47
+   },
+   "message": "`@ref(thm1)` is inside an argument of `\\nop`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 48268,
+    "length": 14,
+    "line": 747,
+    "column": 13
+   },
+   "message": "`@id(hardness2)` is inside an argument of `\\nop`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 65773,
+    "length": 19,
+    "line": 988,
+    "column": 71
+   },
+   "message": "`@ref(peelingnuclei)` is inside an argument of `\\nop`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 66085,
+    "length": 19,
+    "line": 988,
+    "column": 383
+   },
+   "message": "`@ref(peelingnuclei)` is inside an argument of `\\nop`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 84564,
+    "length": 26,
+    "line": 1233,
+    "column": 138
+   },
+   "message": "`@cite(press1993incomplete)` is inside an argument of `\\nop`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 84608,
+    "length": 12,
+    "line": 1234,
+    "column": 17
+   },
+   "message": "`@id(regbeta)` is inside an argument of `\\nop`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 84837,
+    "length": 12,
+    "line": 1239,
+    "column": 12
+   },
+   "message": "`@id(corbeta)` is inside an argument of `\\nop`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 85067,
+    "length": 16,
+    "line": 1244,
+    "column": 17
+   },
+   "message": "`@id(corebetaequ)` is inside an argument of `\\nop`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 85265,
+    "length": 17,
+    "line": 1248,
+    "column": 54
+   },
+   "message": "`@ref(corebetaequ)` is inside an argument of `\\nop`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 85296,
+    "length": 13,
+    "line": 1248,
+    "column": 85
+   },
+   "message": "`@ref(regbeta)` is inside an argument of `\\nop`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 85343,
+    "length": 17,
+    "line": 1248,
+    "column": 132
+   },
+   "message": "`@ref(corebetaequ)` is inside an argument of `\\nop`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 85487,
+    "length": 24,
+    "line": 1252,
+    "column": 46
+   },
+   "message": "`@cite(pearson1934tables)` is inside an argument of `\\nop`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 87735,
+    "length": 34,
+    "line": 1283,
+    "column": 222
+   },
+   "message": "`@cite(mukhopadhyay2000probability)` is inside an argument of `\\color`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 88058,
+    "length": 26,
+    "line": 1284,
+    "column": 183
+   },
+   "message": "`@cite(le1960approximation)` is inside an argument of `\\color`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 97059,
+    "length": 19,
+    "line": 1368,
+    "column": 89
+   },
+   "message": "`@ref(peelingnuclei)` is inside an argument of `\\State`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 108730,
+    "length": 15,
+    "line": 1531,
+    "column": 492
+   },
+   "message": "`@ref(casestudy)` is inside an argument of `\\color`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 120414,
+    "length": 10,
+    "line": 1951,
+    "column": 258
+   },
+   "message": "`@ref(Mont)` is inside an argument of `\\color`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 124916,
+    "length": 26,
+    "line": 2015,
+    "column": 101
+   },
+   "message": "`@cite(sariyuce2017nucleus)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 125014,
+    "length": 26,
+    "line": 2015,
+    "column": 199
+   },
+   "message": "`@cite(sariyuce2017nucleus)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 125364,
+    "length": 26,
+    "line": 2016,
+    "column": 138
+   },
+   "message": "`@cite(sariyuce2017nucleus)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 125773,
+    "length": 26,
+    "line": 2019,
+    "column": 178
+   },
+   "message": "`@cite(sariyuce2017nucleus)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 127198,
+    "length": 13,
+    "line": 2038,
+    "column": 362
+   },
+   "message": "`@ref(global1)` is inside an argument of `\\color`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 127217,
+    "length": 13,
+    "line": 2038,
+    "column": 381
+   },
+   "message": "`@ref(global2)` is inside an argument of `\\color`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 137982,
+    "length": 15,
+    "line": 2260,
+    "column": 24
+   },
+   "message": "`@id(figapprox1)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 140475,
+    "length": 15,
+    "line": 2343,
+    "column": 25
+   },
+   "message": "`@id(figapprox2)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 142691,
+    "length": 15,
+    "line": 2408,
+    "column": 25
+   },
+   "message": "`@id(figapprox3)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 145049,
+    "length": 28,
+    "line": 2468,
+    "column": 5
+   },
+   "message": "`@id(figapproximationresults)` is inside an argument of `\\nop`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 147340,
+    "length": 25,
+    "line": 2507,
+    "column": 7
+   },
+   "message": "`@ref(diversedistribution)` is inside an argument of `\\color`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 149488,
+    "length": 24,
+    "line": 2536,
+    "column": 5
+   },
+   "message": "`@id(diversedistribution)` is inside an argument of `\\nop`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 181622,
+    "length": 17,
+    "line": 3072,
+    "column": 3
+   },
+   "message": "`@id(epsilondelta)` is inside an argument of `\\nop`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 181756,
+    "length": 14,
+    "line": 3080,
+    "column": 39
+   },
+   "message": "`@id(casestudy)` is inside an argument of `\\color`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 182084,
+    "length": 21,
+    "line": 3081,
+    "column": 313
+   },
+   "message": "`@cite(bonchi2014core)` is inside an argument of `\\color`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 182320,
+    "length": 21,
+    "line": 3081,
+    "column": 549
+   },
+   "message": "`@cite(bonchi2014core)` is inside an argument of `\\color`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 182882,
+    "length": 21,
+    "line": 3085,
+    "column": 94
+   },
+   "message": "`@cite(bonchi2014core)` is inside an argument of `\\color`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 183424,
+    "length": 21,
+    "line": 3089,
+    "column": 75
+   },
+   "message": "`@cite(bonchi2014core)` is inside an argument of `\\color`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 183756,
+    "length": 36,
+    "line": 3090,
+    "column": 224
+   },
+   "message": "`@cite(blei2003latent,bonchi2014core)` is inside an argument of `\\color`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 184074,
+    "length": 36,
+    "line": 3091,
+    "column": 225
+   },
+   "message": "`@cite(bonchi2014core,huang2016truss)` is inside an argument of `\\color`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 186934,
+    "length": 19,
+    "line": 3121,
+    "column": 17
+   },
+   "message": "`@id(taskdrivenex1a)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 187038,
+    "length": 18,
+    "line": 3125,
+    "column": 17
+   },
+   "message": "`@id(taskdrivenex2)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 189632,
+    "length": 21,
+    "line": 3148,
+    "column": 116
+   },
+   "message": "`@cite(huang2016truss)` is inside an argument of `\\color`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 189785,
+    "length": 21,
+    "line": 3149,
+    "column": 33
+   },
+   "message": "`@cite(huang2016truss)` is inside an argument of `\\color`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 190334,
+    "length": 21,
+    "line": 3155,
+    "column": 112
+   },
+   "message": "`@cite(huang2016truss)` is inside an argument of `\\color`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 190944,
+    "length": 10,
+    "line": 3167,
+    "column": 18
+   },
+   "message": "`@id(ppi_1)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

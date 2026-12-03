@@ -1,0 +1,96 @@
+{
+ "paper": "2206.06774",
+ "main": "SDL5.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "SDL5.tex",
+   "converted": true,
+   "citations": 66,
+   "citation_keys": 68,
+   "ids": 170,
+   "refs": 302,
+   "imports": 0,
+   "left": 39,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 27,
+  "a star or an optional argument keeps the citation as written": 10,
+  "the identifier is outside the grammar's ident": 2
+ },
+ "check_exit": 1,
+ "coverage": 0.04267,
+ "bibliography": {
+  "state": "complete",
+  "entries": 84
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "eq:PSGD_linear_conv2",
+   "file": "SDL5.xtex",
+   "line": 1001,
+   "message": "identifier `eq:PSGD_linear_conv2` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:PSGD_linear_conv2",
+   "file": "SDL5.xtex",
+   "line": 1040,
+   "message": "identifier `eq:PSGD_linear_conv2` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:SDL_conv_feat_MLE_estimate",
+   "file": "SDL5.xtex",
+   "line": 1275,
+   "message": "identifier `eq:SDL_conv_feat_MLE_estimate` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:def_L_bar_STAT",
+   "file": "SDL5.xtex",
+   "line": 2153,
+   "message": "identifier `eq:def_L_bar_STAT` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "lem:SDL_filt_BCD_STAT_derivatives",
+   "file": "SDL5.xtex",
+   "line": 2206,
+   "message": "identifier `lem:SDL_filt_BCD_STAT_derivatives` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "lem:BCD_STAT_hypothesis",
+   "file": "SDL5.xtex",
+   "line": 2246,
+   "message": "identifier `lem:BCD_STAT_hypothesis` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:pf_sup_T_union_bd",
+   "file": "SDL5.xtex",
+   "line": 2618,
+   "message": "identifier `eq:pf_sup_T_union_bd` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:SDL_likelihood_BCD_filter_full",
+   "file": "SDL5.xtex",
+   "line": 2653,
+   "message": "identifier `eq:SDL_likelihood_BCD_filter_full` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:MNL_evals_bounds",
+   "file": "SDL5.xtex",
+   "line": 2786,
+   "message": "identifier `eq:MNL_evals_bounds` is already declared"
+  }
+ ],
+ "advisories": {}
+}

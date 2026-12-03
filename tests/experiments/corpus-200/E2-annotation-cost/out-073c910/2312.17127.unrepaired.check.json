@@ -1,0 +1,137 @@
+{
+ "coverage": 0.054597,
+ "bibliography": {
+  "state": "complete",
+  "entries": 125
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "rado_nominal_sets.xtex",
+    "offset": 4615,
+    "length": 21,
+    "line": 58,
+    "column": 33
+   },
+   "message": "`@cite(pitts-nom-book)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "equations_to_graphons.xtex",
+    "offset": 3191,
+    "length": 16,
+    "line": 53,
+    "column": 26
+   },
+   "message": "`@cite(MR3012035)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "equations_to_graphons.xtex",
+    "offset": 4103,
+    "length": 18,
+    "line": 71,
+    "column": 33
+   },
+   "message": "`@cite(lovasz-2006)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "programming_with_graphs.xtex",
+    "offset": 12358,
+    "length": 19,
+    "line": 235,
+    "column": 26
+   },
+   "message": "`@cite(dario-thesis)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "programming_with_graphs.xtex",
+    "offset": 16172,
+    "length": 48,
+    "line": 306,
+    "column": 32
+   },
+   "message": "`@cite(kock-comm,jacobs-weakening,lindner-affine)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "programming_with_graphs.xtex",
+    "offset": 18509,
+    "length": 23,
+    "line": 347,
+    "column": 25
+   },
+   "message": "`@cite(jacobs-coalgebra)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "programming_with_graphs.xtex",
+    "offset": 27469,
+    "length": 11,
+    "line": 469,
+    "column": 32
+   },
+   "message": "`@cite(giry)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "introduction.xtex",
+    "offset": 18211,
+    "length": 21,
+    "line": 303,
+    "column": 30
+   },
+   "message": "`@ref(sec:relatedwork)` is inside an argument of `\\hide`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

@@ -1,0 +1,660 @@
+{
+ "coverage": 0.035091,
+ "bibliography": {
+  "state": "complete",
+  "entries": 52
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:calibration",
+   "span": {
+    "file": "main.xtex",
+    "offset": 11701,
+    "length": 15,
+    "line": 115,
+    "column": 513
+   },
+   "message": "identifier `fig:calibration` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:calibration",
+   "span": {
+    "file": "main.xtex",
+    "offset": 14189,
+    "length": 15,
+    "line": 134,
+    "column": 469
+   },
+   "message": "identifier `fig:calibration` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:calibration",
+   "span": {
+    "file": "main.xtex",
+    "offset": 18076,
+    "length": 15,
+    "line": 179,
+    "column": 257
+   },
+   "message": "identifier `fig:calibration` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:validity",
+   "span": {
+    "file": "main.xtex",
+    "offset": 18178,
+    "length": 12,
+    "line": 179,
+    "column": 359
+   },
+   "message": "identifier `fig:validity` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:calibration",
+   "span": {
+    "file": "main.xtex",
+    "offset": 25855,
+    "length": 15,
+    "line": 257,
+    "column": 277
+   },
+   "message": "identifier `fig:calibration` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:calibration",
+   "span": {
+    "file": "main.xtex",
+    "offset": 26099,
+    "length": 15,
+    "line": 261,
+    "column": 194
+   },
+   "message": "identifier `fig:calibration` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:bh",
+   "span": {
+    "file": "main.xtex",
+    "offset": 26306,
+    "length": 6,
+    "line": 261,
+    "column": 401
+   },
+   "message": "identifier `fig:bh` is not declared \u2014 did you mean `fig:gv`?",
+   "related": [
+    {
+     "message": "`fig:gv` is declared here",
+     "span": {
+      "file": "main.xtex",
+      "offset": 49198,
+      "length": 6,
+      "line": 403,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:fdr-power",
+   "span": {
+    "file": "main.xtex",
+    "offset": 26507,
+    "length": 13,
+    "line": 261,
+    "column": 602
+   },
+   "message": "identifier `fig:fdr-power` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:calibration",
+   "span": {
+    "file": "main.xtex",
+    "offset": 33330,
+    "length": 15,
+    "line": 302,
+    "column": 65
+   },
+   "message": "identifier `fig:calibration` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:asym-fpr",
+   "span": {
+    "file": "main.xtex",
+    "offset": 54603,
+    "length": 12,
+    "line": 429,
+    "column": 11
+   },
+   "message": "identifier `fig:asym-fpr` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:asym-pvals",
+   "span": {
+    "file": "main.xtex",
+    "offset": 55115,
+    "length": 14,
+    "line": 429,
+    "column": 523
+   },
+   "message": "identifier `fig:asym-pvals` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:asym-selfdiag",
+   "span": {
+    "file": "main.xtex",
+    "offset": 55394,
+    "length": 17,
+    "line": 429,
+    "column": 802
+   },
+   "message": "identifier `fig:asym-selfdiag` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:lhco_validity-score",
+   "span": {
+    "file": "main.xtex",
+    "offset": 64726,
+    "length": 23,
+    "line": 475,
+    "column": 89
+   },
+   "message": "identifier `fig:lhco_validity-score` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:lhco_validity-exchange",
+   "span": {
+    "file": "main.xtex",
+    "offset": 65085,
+    "length": 26,
+    "line": 475,
+    "column": 448
+   },
+   "message": "identifier `fig:lhco_validity-exchange` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:lhco_validity-weighted",
+   "span": {
+    "file": "main.xtex",
+    "offset": 68677,
+    "length": 26,
+    "line": 494,
+    "column": 491
+   },
+   "message": "identifier `fig:lhco_validity-weighted` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:power-sig",
+   "span": {
+    "file": "main.xtex",
+    "offset": 69499,
+    "length": 13,
+    "line": 504,
+    "column": 262
+   },
+   "message": "identifier `fig:power-sig` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:power-sig",
+   "span": {
+    "file": "main.xtex",
+    "offset": 70279,
+    "length": 13,
+    "line": 504,
+    "column": 1042
+   },
+   "message": "identifier `fig:power-sig` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:power-bkg",
+   "span": {
+    "file": "main.xtex",
+    "offset": 72686,
+    "length": 13,
+    "line": 517,
+    "column": 241
+   },
+   "message": "identifier `fig:power-bkg` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:asym-fpr",
+   "span": {
+    "file": "main.xtex",
+    "offset": 75262,
+    "length": 12,
+    "line": 531,
+    "column": 325
+   },
+   "message": "identifier `fig:asym-fpr` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 12569,
+    "length": 20,
+    "line": 119,
+    "column": 296
+   },
+   "message": "`@id(fig:calibration)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 12724,
+    "length": 15,
+    "line": 120,
+    "column": 38
+   },
+   "message": "`@ref(prop:unif)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 12971,
+    "length": 17,
+    "line": 120,
+    "column": 285
+   },
+   "message": "`@id(fig:validity)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 19918,
+    "length": 20,
+    "line": 203,
+    "column": 55
+   },
+   "message": "`@cite(Benjamini1995)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 24947,
+    "length": 11,
+    "line": 253,
+    "column": 281
+   },
+   "message": "`@id(fig:bh)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 25267,
+    "length": 12,
+    "line": 255,
+    "column": 237
+   },
+   "message": "`@ref(thm:bh)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 25281,
+    "length": 12,
+    "line": 255,
+    "column": 251
+   },
+   "message": "`@ref(thm:by)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 25481,
+    "length": 18,
+    "line": 255,
+    "column": 451
+   },
+   "message": "`@id(fig:fdr-power)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 30024,
+    "length": 21,
+    "line": 283,
+    "column": 49
+   },
+   "message": "`@cite(Tibshirani2019)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 35828,
+    "length": 23,
+    "line": 314,
+    "column": 47
+   },
+   "message": "`@cite(Vovk2013mondrian)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 39680,
+    "length": 18,
+    "line": 341,
+    "column": 60
+   },
+   "message": "`@cite(Bashari2025)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 53682,
+    "length": 17,
+    "line": 422,
+    "column": 202
+   },
+   "message": "`@id(fig:asym-fpr)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 53898,
+    "length": 19,
+    "line": 423,
+    "column": 127
+   },
+   "message": "`@id(fig:asym-pvals)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 54172,
+    "length": 22,
+    "line": 424,
+    "column": 178
+   },
+   "message": "`@id(fig:asym-selfdiag)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 66750,
+    "length": 28,
+    "line": 483,
+    "column": 161
+   },
+   "message": "`@id(fig:lhco_validity-score)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 67150,
+    "length": 31,
+    "line": 485,
+    "column": 296
+   },
+   "message": "`@id(fig:lhco_validity-exchange)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 67329,
+    "length": 18,
+    "line": 487,
+    "column": 59
+   },
+   "message": "`@ref(sec:weighted)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 67540,
+    "length": 19,
+    "line": 487,
+    "column": 270
+   },
+   "message": "`@ref(sec:lhco_size)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 67561,
+    "length": 31,
+    "line": 487,
+    "column": 291
+   },
+   "message": "`@id(fig:lhco_validity-weighted)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 71668,
+    "length": 18,
+    "line": 509,
+    "column": 241
+   },
+   "message": "`@id(fig:power-sig)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 72197,
+    "length": 18,
+    "line": 511,
+    "column": 430
+   },
+   "message": "`@id(fig:power-bkg)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

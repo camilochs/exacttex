@@ -1,0 +1,41 @@
+{
+ "coverage": 0.035885,
+ "bibliography": {
+  "state": "complete",
+  "entries": 13
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "report.arxiv.v4.xtex",
+    "offset": 22527,
+    "length": 28,
+    "line": 272,
+    "column": 116
+   },
+   "message": "`@id(fig:2679_gt_pcr_overlay)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "report.arxiv.v4.xtex",
+    "offset": 22839,
+    "length": 28,
+    "line": 279,
+    "column": 114
+   },
+   "message": "`@id(fig:2845_gt_pcr_overlay)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

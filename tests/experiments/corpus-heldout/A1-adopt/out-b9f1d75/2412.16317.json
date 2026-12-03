@@ -1,0 +1,52 @@
+{
+ "paper": "2412.16317",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 76,
+   "citation_keys": 95,
+   "ids": 46,
+   "refs": 65,
+   "imports": 0,
+   "left": 14,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a star or an optional argument keeps the citation as written": 14
+ },
+ "check_exit": 1,
+ "coverage": 0.039737,
+ "bibliography": {
+  "state": "complete",
+  "entries": 274
+ },
+ "errors": [
+  {
+   "code": "XT1004",
+   "name": "fig:perfacc",
+   "file": "main.xtex",
+   "line": 1476,
+   "message": "reference `fig:perfacc` requires figure, but its target is table"
+  },
+  {
+   "code": "XT1004",
+   "name": "fig:perfacc",
+   "file": "main.xtex",
+   "line": 1564,
+   "message": "reference `fig:perfacc` requires figure, but its target is table"
+  },
+  {
+   "code": "XT1020",
+   "name": "fig:perfacc",
+   "file": "main.xtex",
+   "line": 1564,
+   "message": "prose says `Figure` but `fig:perfacc` is a table"
+  }
+ ],
+ "advisories": {}
+}

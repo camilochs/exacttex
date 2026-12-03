@@ -1,0 +1,409 @@
+{
+ "coverage": 0.021083,
+ "bibliography": {
+  "state": "complete",
+  "entries": 60
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Preprint_Bonciolini_RSOS.xtex",
+    "offset": 4015,
+    "length": 21,
+    "line": 80,
+    "column": 207
+   },
+   "message": "`@cite(may2008complex)` is inside an argument of `\\txb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Preprint_Bonciolini_RSOS.xtex",
+    "offset": 4639,
+    "length": 71,
+    "line": 81,
+    "column": 438
+   },
+   "message": "`@cite(scheffer2009early,kuehn2011mathematical,scheffer2012anticipating)` is inside an argument of `\\txb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Preprint_Bonciolini_RSOS.xtex",
+    "offset": 5121,
+    "length": 96,
+    "line": 83,
+    "column": 272
+   },
+   "message": "`@cite(nazarimehr2017can,dakos2008slowing,dakos2015resilience,lenton2012early,meisel2015critical)` is inside an argument of `\\txb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Preprint_Bonciolini_RSOS.xtex",
+    "offset": 5273,
+    "length": 44,
+    "line": 83,
+    "column": 424
+   },
+   "message": "`@cite(karnatak2017early,jiang2018predicting)` is inside an argument of `\\txb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Preprint_Bonciolini_RSOS.xtex",
+    "offset": 5431,
+    "length": 80,
+    "line": 84,
+    "column": 110
+   },
+   "message": "`@cite(sutera1981stochastic,sura2002noise,semenov2017noise,nikolaou2015detection)` is inside an argument of `\\txb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Preprint_Bonciolini_RSOS.xtex",
+    "offset": 5626,
+    "length": 41,
+    "line": 84,
+    "column": 305
+   },
+   "message": "`@cite(carpenter2006rising,chen2018rising)` is inside an argument of `\\txb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Preprint_Bonciolini_RSOS.xtex",
+    "offset": 6097,
+    "length": 91,
+    "line": 85,
+    "column": 426
+   },
+   "message": "`@cite(ashwin2017parameter,siteur2016ecosystems,chen2015patterned,wieczorek2011excitability)` is inside an argument of `\\txb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Preprint_Bonciolini_RSOS.xtex",
+    "offset": 6369,
+    "length": 27,
+    "line": 85,
+    "column": 698
+   },
+   "message": "`@cite(tony2017experimental)` is inside an argument of `\\txb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Preprint_Bonciolini_RSOS.xtex",
+    "offset": 6580,
+    "length": 19,
+    "line": 86,
+    "column": 180
+   },
+   "message": "`@cite(baer2008slow)` is inside an argument of `\\txb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Preprint_Bonciolini_RSOS.xtex",
+    "offset": 7899,
+    "length": 21,
+    "line": 98,
+    "column": 267
+   },
+   "message": "`@cite(ashwin2017fast)` is inside an argument of `\\txb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Preprint_Bonciolini_RSOS.xtex",
+    "offset": 8073,
+    "length": 19,
+    "line": 98,
+    "column": 441
+   },
+   "message": "`@cite(sun2015delay)` is inside an argument of `\\txb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Preprint_Bonciolini_RSOS.xtex",
+    "offset": 8311,
+    "length": 23,
+    "line": 98,
+    "column": 679
+   },
+   "message": "`@cite(clements2016rate)` is inside an argument of `\\txb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Preprint_Bonciolini_RSOS.xtex",
+    "offset": 8552,
+    "length": 27,
+    "line": 99,
+    "column": 25
+   },
+   "message": "`@cite(berglund2002pathwise)` is inside an argument of `\\txb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Preprint_Bonciolini_RSOS.xtex",
+    "offset": 8769,
+    "length": 23,
+    "line": 99,
+    "column": 242
+   },
+   "message": "`@cite(ritchie2016early)` is inside an argument of `\\txb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Preprint_Bonciolini_RSOS.xtex",
+    "offset": 9158,
+    "length": 30,
+    "line": 101,
+    "column": 15
+   },
+   "message": "`@cite(kwasniok2015forecasting)` is inside an argument of `\\txb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Preprint_Bonciolini_RSOS.xtex",
+    "offset": 9278,
+    "length": 27,
+    "line": 101,
+    "column": 135
+   },
+   "message": "`@cite(kuehn2017uncertainty)` is inside an argument of `\\txb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "Preprint_Bonciolini_RSOS.xtex",
+    "offset": 23388,
+    "length": 13,
+    "line": 177,
+    "column": 158
+   },
+   "message": "`@ref(eq:wave)` is inside an argument of `\\txb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Preprint_Bonciolini_RSOS.xtex",
+    "offset": 23605,
+    "length": 14,
+    "line": 179,
+    "column": 1
+   },
+   "message": "`@id(helmholtz)` is inside an argument of `\\txb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Preprint_Bonciolini_RSOS.xtex",
+    "offset": 23793,
+    "length": 17,
+    "line": 183,
+    "column": 1
+   },
+   "message": "`@id(helmholtz_BC)` is inside an argument of `\\txb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Preprint_Bonciolini_RSOS.xtex",
+    "offset": 24774,
+    "length": 48,
+    "line": 187,
+    "column": 425
+   },
+   "message": "`@cite(lieuwen2003statistical,culick2006unsteady)` is inside an argument of `\\txb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Preprint_Bonciolini_RSOS.xtex",
+    "offset": 24967,
+    "length": 12,
+    "line": 190,
+    "column": 1
+   },
+   "message": "`@id(eq:mode)` is inside an argument of `\\txb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Preprint_Bonciolini_RSOS.xtex",
+    "offset": 25352,
+    "length": 16,
+    "line": 197,
+    "column": 1
+   },
+   "message": "`@id(eq:mode_osc)` is inside an argument of `\\txb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Preprint_Bonciolini_RSOS.xtex",
+    "offset": 25457,
+    "length": 18,
+    "line": 202,
+    "column": 1
+   },
+   "message": "`@id(eq:mode_alpha)` is inside an argument of `\\txb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Preprint_Bonciolini_RSOS.xtex",
+    "offset": 25623,
+    "length": 14,
+    "line": 207,
+    "column": 1
+   },
+   "message": "`@id(eq:mode_q)` is inside an argument of `\\txb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Preprint_Bonciolini_RSOS.xtex",
+    "offset": 26866,
+    "length": 48,
+    "line": 211,
+    "column": 1114
+   },
+   "message": "`@cite(lieuwen2003statistical,culick2006unsteady)` is inside an argument of `\\txb`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

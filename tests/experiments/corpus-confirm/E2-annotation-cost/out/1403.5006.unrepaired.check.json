@@ -1,0 +1,105 @@
+{
+ "coverage": 0.045239,
+ "bibliography": {
+  "state": "complete",
+  "entries": 22
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "line:enum",
+   "span": {
+    "file": "mod946-yan.xtex",
+    "offset": 52852,
+    "length": 9,
+    "line": 635,
+    "column": 270
+   },
+   "message": "identifier `line:enum` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "line:checkdistance",
+   "span": {
+    "file": "mod946-yan.xtex",
+    "offset": 67115,
+    "length": 18,
+    "line": 827,
+    "column": 233
+   },
+   "message": "identifier `line:checkdistance` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "named",
+   "span": {
+    "file": "mod946-yan.xtex",
+    "offset": 80454,
+    "length": 5,
+    "line": 960,
+    "column": 6
+   },
+   "message": "identifier `named` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "named2",
+   "span": {
+    "file": "mod946-yan.xtex",
+    "offset": 82177,
+    "length": 6,
+    "line": 1056,
+    "column": 6
+   },
+   "message": "identifier `named2` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mod946-yan.xtex",
+    "offset": 51382,
+    "length": 14,
+    "line": 602,
+    "column": 58
+   },
+   "message": "`@id(line:enum)` is inside an argument of `\\ForEach`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mod946-yan.xtex",
+    "offset": 63224,
+    "length": 23,
+    "line": 789,
+    "column": 50
+   },
+   "message": "`@id(line:checkdistance)` is inside an argument of `\\If`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

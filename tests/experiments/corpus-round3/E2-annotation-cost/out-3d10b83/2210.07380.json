@@ -1,0 +1,99 @@
+{
+ "paper": "2210.07380",
+ "main": "lmcs_2024.tex",
+ "files": [
+  {
+   "file": "lmcs_2024.tex",
+   "chars_before": 94731,
+   "chars_after": 94603,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "macros.tex",
+   "chars_before": 2521,
+   "chars_after": 2521,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 2,
+ "chars_before": 97252,
+ "chars_after": 97124,
+ "delta_pct": -0.13161683050220047,
+ "unrepaired": {
+  "chars_after": 97124,
+  "chars_before": 97252,
+  "converted_files": 2,
+  "check_exit": 0,
+  "coverage": 0.034358,
+  "bibliography": {
+   "state": "complete",
+   "entries": 22
+  },
+  "errors": 0,
+  "advisories": 3,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.13161683050220047
+ },
+ "stats": {
+  "cite_cmds_live": 44,
+  "cite_keys_live": 46,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 44,
+  "labels_outside_grammar": 0,
+  "refs_live": 66,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 1,
+  "float_envs": 2,
+  "cite_cmds_annotated": 42,
+  "cite_keys_annotated": 44,
+  "ids_annotated": 44,
+  "refs_annotated": 65,
+  "inputs_root": 1,
+  "inputs_imported": 1,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 3,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "lmcs_2024.tex",
+   "line": 253,
+   "token": "@cite(HennessyMilner)",
+   "wrapper": "?",
+   "context": "\\begin{thmC}[\\cite{HennessyMilner}]"
+  },
+  {
+   "file": "lmcs_2024.tex",
+   "line": 685,
+   "token": "@cite(NicolaVaandrager)",
+   "wrapper": "?",
+   "context": "\\begin{thmC}[\\cite{NicolaVaandrager}] \\label{thm.dNV}"
+  },
+  {
+   "file": "lmcs_2024.tex",
+   "line": 1712,
+   "token": "@ref(thm.branching_theory_equiv)",
+   "wrapper": "?",
+   "context": "\\begin{thm}[Restatement of Theorem~\\ref{thm.branching_theory_equiv}]"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.034358,
+ "bibliography": {
+  "state": "complete",
+  "entries": 22
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

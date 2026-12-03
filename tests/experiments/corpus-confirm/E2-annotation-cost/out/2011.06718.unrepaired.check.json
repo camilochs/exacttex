@@ -1,0 +1,255 @@
+{
+ "coverage": 0.021093,
+ "bibliography": {
+  "state": "complete",
+  "entries": 41
+ },
+ "diagnostics": [
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "accVal",
+   "span": {
+    "file": "main.xtex",
+    "offset": 93312,
+    "length": 6,
+    "line": 982,
+    "column": 463
+   },
+   "message": "identifier `accVal` is declared by no `\\label`; `\\includegraphics{accVal}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`accVal` is an argument of `\\includegraphics` here",
+     "span": {
+      "file": "main.xtex",
+      "offset": 89631,
+      "length": 8,
+      "line": 953,
+      "column": 98
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "accTest",
+   "span": {
+    "file": "main.xtex",
+    "offset": 94555,
+    "length": 7,
+    "line": 986,
+    "column": 369
+   },
+   "message": "identifier `accTest` is declared by no `\\label`; `\\includegraphics{accTest}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`accTest` is an argument of `\\includegraphics` here",
+     "span": {
+      "file": "main.xtex",
+      "offset": 89779,
+      "length": 9,
+      "line": 957,
+      "column": 97
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "repPlotResNoSort",
+   "span": {
+    "file": "main.xtex",
+    "offset": 108658,
+    "length": 16,
+    "line": 1145,
+    "column": 151
+   },
+   "message": "identifier `repPlotResNoSort` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "repPlotInfoNoSort",
+   "span": {
+    "file": "main.xtex",
+    "offset": 108685,
+    "length": 17,
+    "line": 1145,
+    "column": 178
+   },
+   "message": "identifier `repPlotInfoNoSort` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "repPlotResSort",
+   "span": {
+    "file": "main.xtex",
+    "offset": 108719,
+    "length": 14,
+    "line": 1145,
+    "column": 212
+   },
+   "message": "identifier `repPlotResSort` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "repPlotInfoSort",
+   "span": {
+    "file": "main.xtex",
+    "offset": 108744,
+    "length": 15,
+    "line": 1145,
+    "column": 237
+   },
+   "message": "identifier `repPlotInfoSort` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 55513,
+    "length": 15,
+    "line": 662,
+    "column": 5
+   },
+   "message": "`@id(lowEntropy)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 55646,
+    "length": 16,
+    "line": 666,
+    "column": 5
+   },
+   "message": "`@id(highEntropy)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 89645,
+    "length": 11,
+    "line": 954,
+    "column": 5
+   },
+   "message": "`@id(accVal)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 89794,
+    "length": 12,
+    "line": 958,
+    "column": 5
+   },
+   "message": "`@id(accTest)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 105440,
+    "length": 21,
+    "line": 1116,
+    "column": 5
+   },
+   "message": "`@id(repPlotResNoSort)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 105600,
+    "length": 22,
+    "line": 1120,
+    "column": 5
+   },
+   "message": "`@id(repPlotInfoNoSort)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 105757,
+    "length": 19,
+    "line": 1124,
+    "column": 5
+   },
+   "message": "`@id(repPlotResSort)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 105917,
+    "length": 20,
+    "line": 1128,
+    "column": 5
+   },
+   "message": "`@id(repPlotInfoSort)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

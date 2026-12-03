@@ -1,0 +1,38 @@
+{
+ "paper": "1809.02989",
+ "main": "simultaneous_localization_and_mapping_using_rtabmap.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "simultaneous_localization_and_mapping_using_rtabmap.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 5,
+   "ids": 10,
+   "refs": 0,
+   "imports": 0,
+   "left": 6,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "the identifier is outside the grammar's ident": 6
+ },
+ "check_exit": 1,
+ "coverage": 0.012786,
+ "bibliography": {
+  "state": "complete",
+  "entries": 5
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "fig:2d_world_udacity_world",
+   "file": "simultaneous_localization_and_mapping_using_rtabmap.xtex",
+   "line": 293,
+   "message": "identifier `fig:2d_world_udacity_world` is already declared"
+  }
+ ],
+ "advisories": {}
+}

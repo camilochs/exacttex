@@ -1,0 +1,140 @@
+{
+ "paper": "1911.01157",
+ "main": "remi.tex",
+ "files": [
+  {
+   "file": "remi.tex",
+   "chars_before": 8621,
+   "chars_after": 8651,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 6
+  },
+  {
+   "file": "introduction.tex",
+   "chars_before": 8602,
+   "chars_after": 8602,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "preliminaries.tex",
+   "chars_before": 11379,
+   "chars_after": 11370,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "algorithm.tex",
+   "chars_before": 32503,
+   "chars_after": 32467,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "evaluation.tex",
+   "chars_before": 27984,
+   "chars_after": 27969,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "relatedwork.tex",
+   "chars_before": 4753,
+   "chars_after": 4753,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "conclusion.tex",
+   "chars_before": 1665,
+   "chars_after": 1665,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 7,
+ "chars_before": 95507,
+ "chars_after": 95477,
+ "delta_pct": -0.03141131016574701,
+ "unrepaired": {
+  "chars_after": 95477,
+  "chars_before": 95507,
+  "converted_files": 7,
+  "check_exit": 1,
+  "coverage": 0.017154,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "`references2.bib` could not be read"
+  },
+  "errors": 1,
+  "advisories": 1,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.03141131016574701
+ },
+ "stats": {
+  "cite_cmds_live": 26,
+  "cite_keys_live": 30,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 26,
+  "labels_outside_grammar": 0,
+  "refs_live": 25,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 5,
+  "cite_cmds_annotated": 26,
+  "cite_keys_annotated": 30,
+  "ids_annotated": 26,
+  "refs_annotated": 25,
+  "inputs_root": 6,
+  "inputs_imported": 6,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 1,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [
+  {
+   "code": "XT1020",
+   "name": "tab:language",
+   "file": "algorithm.xtex",
+   "line": 235,
+   "message": "prose says `Figure` but `tab:language` is a table",
+   "classification": "prose-word mismatch on a real document [target classed as table]: `tab:` prefix",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.016965,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`references2.bib` could not be read"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "relatedwork.xtex",
+    "offset": 276,
+    "length": 7,
+    "line": 5,
+    "column": 31
+   },
+   "message": "citation checking unavailable: `references2.bib` could not be read",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,33 @@
+{
+ "paper": "2211.01645",
+ "main": "main.tex",
+ "exit": 0,
+ "secs": 2.0,
+ "pdf": true,
+ "log": true,
+ "shipped_bbl": false,
+ "latex_errors": 0,
+ "undefined_references": [],
+ "undefined_citations": [],
+ "labels_defined_twice": [],
+ "aux_labels": {
+  "fig:unfolding": "figure.1",
+  "eq:T2_calculation": "equation.6",
+  "eq:Q_calculation": "equation.7",
+  "fig:arch": "figure.2",
+  "fig:fedpca_unfolding": "figure.3",
+  "alg:fedpca_training": "algocf.1",
+  "alg:fedpca_inference": "algocf.2",
+  "alg:fedmpca_incomplete_batch": "algocf.3",
+  "general_settings": "subsection.3.1",
+  "table:general_settings_data_split": "table.1",
+  "table:secom_variable_split": "table.2",
+  "table:secom_train_test_split": "table.3",
+  "table:secom_model_performance": "table.4",
+  "fig:secom_contribution_plot_sample_1": "figure.4",
+  "fig:secom_contribution_plot_sample_2": "figure.5",
+  "fig:secom_contribution_plot_sample_3": "figure.6",
+  "table:st_train_test_split": "table.5",
+  "table:st_model_performance": "table.6"
+ }
+}

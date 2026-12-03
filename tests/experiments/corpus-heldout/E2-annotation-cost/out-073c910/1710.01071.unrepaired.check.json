@@ -1,0 +1,25 @@
+{
+ "coverage": 0.017546,
+ "bibliography": {
+  "state": "complete",
+  "entries": 25
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sigma18-060.xtex",
+    "offset": 24526,
+    "length": 17,
+    "line": 280,
+    "column": 37
+   },
+   "message": "`@ref(cosetdecomp)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

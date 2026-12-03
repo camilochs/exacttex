@@ -1,0 +1,53 @@
+{
+ "paper": "2210.13327",
+ "main": "DKN_main_supp.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "DKN_main_supp.tex",
+   "converted": true,
+   "citations": 28,
+   "citation_keys": 28,
+   "ids": 68,
+   "refs": 109,
+   "imports": 1,
+   "left": 30,
+   "reason": ""
+  },
+  {
+   "file": "shortcuts.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a star or an optional argument keeps the citation as written": 3,
+  "a key is outside the grammar's bibkey, or the list carries spaces": 3,
+  "the identifier is outside the grammar's ident": 24
+ },
+ "check_exit": 1,
+ "coverage": 0.018507,
+ "bibliography": {
+  "state": "complete",
+  "entries": 196
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "sec:real",
+   "file": "DKN_main_supp.xtex",
+   "line": 708,
+   "message": "identifier `sec:real` is already declared"
+  }
+ ],
+ "advisories": {
+  "XT2004": 14
+ }
+}

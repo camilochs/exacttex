@@ -1,0 +1,25 @@
+{
+ "coverage": 0.030853,
+ "bibliography": {
+  "state": "complete",
+  "entries": 92
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "ms.xtex",
+    "offset": 80294,
+    "length": 16,
+    "line": 651,
+    "column": 164
+   },
+   "message": "`@ref(error:flux)` is inside an argument of `\\tablefoottext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

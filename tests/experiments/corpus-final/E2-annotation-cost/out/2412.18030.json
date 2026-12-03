@@ -1,0 +1,512 @@
+{
+ "paper": "2412.18030",
+ "main": "JJH_24.tex",
+ "files": [
+  {
+   "file": "JJH_24.tex",
+   "chars_before": 76403,
+   "chars_after": 76388,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 76403,
+ "chars_after": 76388,
+ "delta_pct": -0.01963273693441357,
+ "unrepaired": {
+  "chars_after": 76388,
+  "chars_before": 76403,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.030433,
+  "bibliography": {
+   "state": "complete",
+   "entries": 37
+  },
+  "errors": 49,
+  "advisories": 0,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.01963273693441357
+ },
+ "stats": {
+  "cite_cmds_live": 85,
+  "cite_keys_live": 102,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 5,
+  "labels_outside_grammar": 0,
+  "refs_live": 13,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 3,
+  "cite_cmds_annotated": 43,
+  "cite_keys_annotated": 102,
+  "ids_annotated": 5,
+  "refs_annotated": 13,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 42,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [
+  {
+   "code": "XT1005",
+   "name": "hopfield+tank_1986",
+   "file": "JJH_24.xtex",
+   "line": 91,
+   "message": "citation key `hopfield+tank_1986` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "hopfield+tank_1985",
+   "file": "JJH_24.xtex",
+   "line": 125,
+   "message": "citation key `hopfield+tank_1985` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "hopfield+tank_1986",
+   "file": "JJH_24.xtex",
+   "line": 125,
+   "message": "citation key `hopfield+tank_1986` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "tank+hopfield_1987",
+   "file": "JJH_24.xtex",
+   "line": 125,
+   "message": "citation key `tank+hopfield_1987` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": false
+  },
+  {
+   "code": "XT1005",
+   "name": "hopfield+tank_1985",
+   "file": "JJH_24.xtex",
+   "line": 132,
+   "message": "citation key `hopfield+tank_1985` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "hopfield+tank_1986",
+   "file": "JJH_24.xtex",
+   "line": 132,
+   "message": "citation key `hopfield+tank_1986` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": false
+  },
+  {
+   "code": "XT1005",
+   "name": "kirkpatrick+al_1983",
+   "file": "JJH_24.xtex",
+   "line": 136,
+   "message": "citation key `kirkpatrick+al_1983` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "fu+anderson_1986",
+   "file": "JJH_24.xtex",
+   "line": 136,
+   "message": "citation key `fu+anderson_1986` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "monasson+al_1999",
+   "file": "JJH_24.xtex",
+   "line": 136,
+   "message": "citation key `monasson+al_1999` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "gardner_1988",
+   "file": "JJH_24.xtex",
+   "line": 138,
+   "message": "citation key `gardner_1988` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "levin+al_1990",
+   "file": "JJH_24.xtex",
+   "line": 138,
+   "message": "citation key `levin+al_1990` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": false
+  },
+  {
+   "code": "XT1005",
+   "name": "watkin+al_1993",
+   "file": "JJH_24.xtex",
+   "line": 138,
+   "message": "citation key `watkin+al_1993` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": false
+  },
+  {
+   "code": "XT1005",
+   "name": "haussler+al_1996",
+   "file": "JJH_24.xtex",
+   "line": 138,
+   "message": "citation key `haussler+al_1996` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "seung+al_1992",
+   "file": "JJH_24.xtex",
+   "line": 138,
+   "message": "citation key `seung+al_1992` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "mead_1990",
+   "file": "JJH_24.xtex",
+   "line": 142,
+   "message": "citation key `mead_1990` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "treves+al_1992",
+   "file": "JJH_24.xtex",
+   "line": 144,
+   "message": "citation key `treves+al_1992` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "seung_1996",
+   "file": "JJH_24.xtex",
+   "line": 144,
+   "message": "citation key `seung_1996` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "major+al_2004a",
+   "file": "JJH_24.xtex",
+   "line": 144,
+   "message": "citation key `major+al_2004a` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "major+al_2004b",
+   "file": "JJH_24.xtex",
+   "line": 144,
+   "message": "citation key `major+al_2004b` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": false
+  },
+  {
+   "code": "XT1005",
+   "name": "yoon+al_2013",
+   "file": "JJH_24.xtex",
+   "line": 144,
+   "message": "citation key `yoon+al_2013` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "seelig+jayaraman_2015",
+   "file": "JJH_24.xtex",
+   "line": 144,
+   "message": "citation key `seelig+jayaraman_2015` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "hopfield_1995",
+   "file": "JJH_24.xtex",
+   "line": 146,
+   "message": "citation key `hopfield_1995` is not in the bibliography \u2014 did you mean `hopfield_1958`?",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "hopfield_1991",
+   "file": "JJH_24.xtex",
+   "line": 146,
+   "message": "citation key `hopfield_1991` is not in the bibliography \u2014 did you mean `hopfield_1958`?",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "hopfield_1999",
+   "file": "JJH_24.xtex",
+   "line": 146,
+   "message": "citation key `hopfield_1999` is not in the bibliography \u2014 did you mean `hopfield_1958`?",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": false
+  },
+  {
+   "code": "XT1005",
+   "name": "hopfield+brody_2001",
+   "file": "JJH_24.xtex",
+   "line": 146,
+   "message": "citation key `hopfield+brody_2001` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "hopfield+herz_1995",
+   "file": "JJH_24.xtex",
+   "line": 146,
+   "message": "citation key `hopfield+herz_1995` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "herz+hopfield_1995",
+   "file": "JJH_24.xtex",
+   "line": 146,
+   "message": "citation key `herz+hopfield_1995` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": false
+  },
+  {
+   "code": "XT1005",
+   "name": "geman+geman_1984",
+   "file": "JJH_24.xtex",
+   "line": 152,
+   "message": "citation key `geman+geman_1984` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "meshulam+bialek_2024",
+   "file": "JJH_24.xtex",
+   "line": 154,
+   "message": "citation key `meshulam+bialek_2024` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "schneidman+al_2006",
+   "file": "JJH_24.xtex",
+   "line": 154,
+   "message": "citation key `schneidman+al_2006` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "lecun+al_2015",
+   "file": "JJH_24.xtex",
+   "line": 164,
+   "message": "citation key `lecun+al_2015` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "rumelhardt+al_1986",
+   "file": "JJH_24.xtex",
+   "line": 167,
+   "message": "citation key `rumelhardt+al_1986` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "denker+al_1987",
+   "file": "JJH_24.xtex",
+   "line": 167,
+   "message": "citation key `denker+al_1987` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "lecun+al_1989",
+   "file": "JJH_24.xtex",
+   "line": 169,
+   "message": "citation key `lecun+al_1989` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "lecun+al_1998",
+   "file": "JJH_24.xtex",
+   "line": 169,
+   "message": "citation key `lecun+al_1998` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "smolensky_1986",
+   "file": "JJH_24.xtex",
+   "line": 171,
+   "message": "citation key `smolensky_1986` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "hinton_2002",
+   "file": "JJH_24.xtex",
+   "line": 171,
+   "message": "citation key `hinton_2002` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "hinton+al_2006",
+   "file": "JJH_24.xtex",
+   "line": 171,
+   "message": "citation key `hinton+al_2006` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "lecun+al_2015",
+   "file": "JJH_24.xtex",
+   "line": 171,
+   "message": "citation key `lecun+al_2015` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "hinton_2024",
+   "file": "JJH_24.xtex",
+   "line": 174,
+   "message": "citation key `hinton_2024` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "vaswani+al_2017",
+   "file": "JJH_24.xtex",
+   "line": 176,
+   "message": "citation key `vaswani+al_2017` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "krotov+hopfield_2016",
+   "file": "JJH_24.xtex",
+   "line": 178,
+   "message": "citation key `krotov+hopfield_2016` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "ramsauer+al_2020",
+   "file": "JJH_24.xtex",
+   "line": 186,
+   "message": "citation key `ramsauer+al_2020` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "kozachkov+al_2023",
+   "file": "JJH_24.xtex",
+   "line": 186,
+   "message": "citation key `kozachkov+al_2023` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "krotov+hopfield_2021",
+   "file": "JJH_24.xtex",
+   "line": 186,
+   "message": "citation key `krotov+hopfield_2021` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "hinton_youtube",
+   "file": "JJH_24.xtex",
+   "line": 193,
+   "message": "citation key `hinton_youtube` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "jumper+al_2021",
+   "file": "JJH_24.xtex",
+   "line": 219,
+   "message": "citation key `jumper+al_2021` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "bialek_2012",
+   "file": "JJH_24.xtex",
+   "line": 223,
+   "message": "citation key `bialek_2012` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "hopfield_2014",
+   "file": "JJH_24.xtex",
+   "line": 223,
+   "message": "citation key `hopfield_2014` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.016205,
+ "bibliography": {
+  "state": "complete",
+  "entries": 37
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

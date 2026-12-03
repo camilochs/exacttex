@@ -1,0 +1,98 @@
+{
+ "paper": "1607.07914",
+ "main": "ecp29.tex",
+ "files": [
+  {
+   "file": "ecp29.tex",
+   "chars_before": 61213,
+   "chars_after": 61153,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 61213,
+ "chars_after": 61153,
+ "delta_pct": -0.0980183947854214,
+ "unrepaired": {
+  "chars_after": 61153,
+  "chars_before": 61213,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.014554,
+  "bibliography": {
+   "state": "complete",
+   "entries": 16
+  },
+  "errors": 0,
+  "advisories": 1,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.0980183947854214
+ },
+ "stats": {
+  "cite_cmds_live": 43,
+  "cite_keys_live": 53,
+  "cite_with_optarg_or_star": 19,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 20,
+  "labels_outside_grammar": 0,
+  "refs_live": 15,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 20,
+  "float_envs": 1,
+  "cite_cmds_annotated": 24,
+  "cite_keys_annotated": 34,
+  "ids_annotated": 20,
+  "refs_annotated": 15,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.014554,
+ "bibliography": {
+  "state": "complete",
+  "entries": 16
+ },
+ "diagnostics": [
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "lem:concavity",
+   "span": {
+    "file": "ecp29.xtex",
+    "offset": 19652,
+    "length": 13,
+    "line": 412,
+    "column": 17
+   },
+   "message": "identifier `lem:concavity` is declared by no `\\label`; `\\thlabel{lem:concavity}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`lem:concavity` is an argument of `\\thlabel` here",
+     "span": {
+      "file": "ecp29.xtex",
+      "offset": 18060,
+      "length": 15,
+      "line": 371,
+      "column": 50
+     }
+    }
+   ]
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

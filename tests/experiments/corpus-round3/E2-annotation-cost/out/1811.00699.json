@@ -1,0 +1,379 @@
+{
+ "paper": "1811.00699",
+ "main": "sofsem19_crv.tex",
+ "files": [
+  {
+   "file": "sofsem19_crv.tex",
+   "chars_before": 12084,
+   "chars_after": 12094,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "macros.tex",
+   "chars_before": 5507,
+   "chars_after": 5507,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "intro.tex",
+   "chars_before": 15725,
+   "chars_after": 15725,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "section2.tex",
+   "chars_before": 13418,
+   "chars_after": 13415,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "SL-prel.tex",
+   "chars_before": 25024,
+   "chars_after": 25024,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Sat-SL.tex",
+   "chars_before": 9639,
+   "chars_after": 9639,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "TranClos.tex",
+   "chars_before": 56930,
+   "chars_after": 56930,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sat-ps-qgdbs.tex",
+   "chars_before": 13915,
+   "chars_after": 13915,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 8,
+ "chars_before": 152242,
+ "chars_after": 152249,
+ "delta_pct": 0.004597942749044285,
+ "unrepaired": {
+  "chars_after": 152228,
+  "chars_before": 152242,
+  "converted_files": 8,
+  "check_exit": 0,
+  "coverage": 0.003575,
+  "bibliography": {
+   "state": "complete",
+   "entries": 34
+  },
+  "errors": 0,
+  "advisories": 1,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.00919588549808857
+ },
+ "stats": {
+  "cite_cmds_live": 25,
+  "cite_keys_live": 30,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 14,
+  "labels_outside_grammar": 0,
+  "refs_live": 26,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 1,
+  "cite_cmds_annotated": 14,
+  "cite_keys_annotated": 18,
+  "ids_annotated": 7,
+  "refs_annotated": 7,
+  "inputs_root": 7,
+  "inputs_imported": 7,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 2,
+  "defects_reverted": 0,
+  "leaks_reverted": 37,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "section2.tex",
+   "line": 117,
+   "token": "@ref(def:qgdbs)",
+   "wrapper": "?",
+   "context": "where $\\Phi$ is a $\\qgdbs$ formula defined in Definition~\\ref{def:qgdbs}."
+  },
+  {
+   "file": "SL-prel.tex",
+   "line": 180,
+   "token": "@ref(app:slsemantics)",
+   "wrapper": "?",
+   "context": "The details can be found in \\iftoggle{fullver}{Appendix~\\ref{app:slsemantics}}{\\cite{GCW18}}.  %. %$(s,h)$ such that $(s,h) \\vDash \\phi$."
+  },
+  {
+   "file": "SL-prel.tex",
+   "line": 180,
+   "token": "@cite(GCW18)",
+   "wrapper": "?",
+   "context": "The details can be found in \\iftoggle{fullver}{Appendix~\\ref{app:slsemantics}}{\\cite{GCW18}}.  %. %$(s,h)$ such that $(s,h) \\vDash \\phi$."
+  },
+  {
+   "file": "SL-prel.tex",
+   "line": 235,
+   "token": "@id(ex:datastructures)",
+   "wrapper": "?",
+   "context": "\\begin{example}\\label{ex:datastructures}"
+  },
+  {
+   "file": "Sat-SL.tex",
+   "line": 48,
+   "token": "@ref(app-sec-sat)",
+   "wrapper": "?",
+   "context": "The details of $\\boolabs(\\phi)$ can be found in \\iftoggle{fullver}{Appendix~\\ref{app-sec-sat}}{\\cite{GCW18}}."
+  },
+  {
+   "file": "Sat-SL.tex",
+   "line": 48,
+   "token": "@cite(GCW18)",
+   "wrapper": "?",
+   "context": "The details of $\\boolabs(\\phi)$ can be found in \\iftoggle{fullver}{Appendix~\\ref{app-sec-sat}}{\\cite{GCW18}}."
+  },
+  {
+   "file": "Sat-SL.tex",
+   "line": 151,
+   "token": "@ref(sec:tc)",
+   "wrapper": "?",
+   "context": "\\noindent Here, $\\TC[\\varphi_P](\\dt(\\vec{\\alpha}), \\dt(\\vec{\\beta}))$ denotes the transitive closure of $\\varphi_P$. In Section~\\ref{sec:tc}, it will be shown t"
+  },
+  {
+   "file": "Sat-SL.tex",
+   "line": 151,
+   "token": "@ref(sec:sat-qgdbs)",
+   "wrapper": "?",
+   "context": "\\noindent Here, $\\TC[\\varphi_P](\\dt(\\vec{\\alpha}), \\dt(\\vec{\\beta}))$ denotes the transitive closure of $\\varphi_P$. In Section~\\ref{sec:tc}, it will be shown t"
+  },
+  {
+   "file": "TranClos.tex",
+   "line": 10,
+   "token": "@ref(app:tcsimple)",
+   "wrapper": "?",
+   "context": "We shall only sketch part of a simple case,  i.e., in $\\varphi_R(S, S')$ only one source and destination set parameter are present. The details are however give"
+  },
+  {
+   "file": "TranClos.tex",
+   "line": 10,
+   "token": "@cite(GCW18)",
+   "wrapper": "?",
+   "context": "We shall only sketch part of a simple case,  i.e., in $\\varphi_R(S, S')$ only one source and destination set parameter are present. The details are however give"
+  },
+  {
+   "file": "TranClos.tex",
+   "line": 32,
+   "token": "@cite(Mine01)",
+   "wrapper": "?",
+   "context": "The weight of a path in $\\Gg(\\varphi_{R,2})$ is the sum of the weights of the edges along the path. A \\emph{negative cycle} in $\\Gg(\\varphi_{R,2})$ is a cycle w"
+  },
+  {
+   "file": "TranClos.tex",
+   "line": 51,
+   "token": "@id(def-saturate)",
+   "wrapper": "?",
+   "context": "\\label{def-saturate}"
+  },
+  {
+   "file": "TranClos.tex",
+   "line": 91,
+   "token": "@id(prop-saturate)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}\\label{prop-saturate}"
+  },
+  {
+   "file": "TranClos.tex",
+   "line": 175,
+   "token": "@ref(app:tcsimple)",
+   "wrapper": "?",
+   "context": "We shall only give a ``sample\" treatment of these cases, i.e., part of arguments for Case (II); the full account of Case (II) and (IV) are given in \\iftoggle{fu"
+  },
+  {
+   "file": "TranClos.tex",
+   "line": 175,
+   "token": "@cite(GCW18)",
+   "wrapper": "?",
+   "context": "We shall only give a ``sample\" treatment of these cases, i.e., part of arguments for Case (II); the full account of Case (II) and (IV) are given in \\iftoggle{fu"
+  },
+  {
+   "file": "TranClos.tex",
+   "line": 180,
+   "token": "@ref(def-saturate)",
+   "wrapper": "?",
+   "context": "We then distinguish two subcases depending on whether $S'$ is possibly empty or surely nonempty in $\\varphi_R$. Here we give the details of the latter subcase b"
+  },
+  {
+   "file": "TranClos.tex",
+   "line": 203,
+   "token": "@ref(app:tcsimple)",
+   "wrapper": "?",
+   "context": "For the sketch we only present \\emph{the case that $\\lfloor \\varphi_{R,2} \\rfloor_{\\min(S),\\min(S')}$ is strict}; the other cases are similar and can be found i"
+  },
+  {
+   "file": "TranClos.tex",
+   "line": 203,
+   "token": "@cite(GCW18)",
+   "wrapper": "?",
+   "context": "For the sketch we only present \\emph{the case that $\\lfloor \\varphi_{R,2} \\rfloor_{\\min(S),\\min(S')}$ is strict}; the other cases are similar and can be found i"
+  },
+  {
+   "file": "TranClos.tex",
+   "line": 339,
+   "token": "@ref(app:tcsimple)",
+   "wrapper": "?",
+   "context": "\\noindent   Note that  $|\\cdot|$ denotes the set cardinality which can be easily encoded into $\\qgdbs$. (\\iftoggle{fullver}{Appendix~\\ref{app:tcsimple}}{\\cite{G"
+  },
+  {
+   "file": "TranClos.tex",
+   "line": 339,
+   "token": "@cite(GCW18)",
+   "wrapper": "?",
+   "context": "\\noindent   Note that  $|\\cdot|$ denotes the set cardinality which can be easily encoded into $\\qgdbs$. (\\iftoggle{fullver}{Appendix~\\ref{app:tcsimple}}{\\cite{G"
+  },
+  {
+   "file": "TranClos.tex",
+   "line": 874,
+   "token": "@id(sec-tc-general)",
+   "wrapper": "?",
+   "context": "\\subsection{The general case} \\label{sec-tc-general}"
+  },
+  {
+   "file": "TranClos.tex",
+   "line": 884,
+   "token": "@ref(sec-prelm)",
+   "wrapper": "?",
+   "context": "Recall two conditions {\\bf C3} and {\\bf C4} in Section~\\ref{sec-prelm}. It follows that, for a predicate $P$, the data formula $\\varphi_P(\\vec{S}; \\vec{S'})$ ex"
+  },
+  {
+   "file": "TranClos.tex",
+   "line": 889,
+   "token": "@ref(exmp-subcase-II-ii)",
+   "wrapper": "?",
+   "context": "To compute $\\TC[\\varphi_R](\\vec{S}, \\vec{S'})$ for $\\varphi_R(\\vec{S}, \\vec{S'}) = \\bigwedge \\limits_{i \\in [k]} \\varphi^{[i]}_{R}(S_i, S'_i)$,  we compute $\\TC"
+  },
+  {
+   "file": "TranClos.tex",
+   "line": 917,
+   "token": "@ref(app:exgen)",
+   "wrapper": "?",
+   "context": "\\noindent where $(\\lfloor \\varphi^{[i]}_{R,2} \\rfloor_{\\min(S_i), \\min(S'_i)})'$ is obtained from $\\lfloor \\varphi^{[i]}_{R} \\rfloor_{\\min(S_i), \\min(S'_i)}$ by"
+  },
+  {
+   "file": "TranClos.tex",
+   "line": 923,
+   "token": "@id(exmp-general-case)",
+   "wrapper": "?",
+   "context": "\\begin{example}\\label{exmp-general-case}"
+  },
+  {
+   "file": "TranClos.tex",
+   "line": 924,
+   "token": "@ref(exmp-sat)",
+   "wrapper": "?",
+   "context": "Let $\\varphi_R(S_1, S_2, S'_1, S'_2) \\equiv \\varphi^{(1)}_{R}(S_1, S'_1) \\wedge \\varphi^{(2)}_{R}(S_2, S'_2)$, where for $i =1,2$, $\\varphi^{(i)}_{R}(S_i, S'_i)"
+  },
+  {
+   "file": "sat-ps-qgdbs.tex",
+   "line": 22,
+   "token": "@ref(app-sat-qgdbs)",
+   "wrapper": "?",
+   "context": "These steps are technically involved. In particular, the third step requires exploiting Presburger automata \\cite{SSM08}. The details can be found in \\iftoggle{"
+  },
+  {
+   "file": "sat-ps-qgdbs.tex",
+   "line": 22,
+   "token": "@cite(GCW18)",
+   "wrapper": "?",
+   "context": "These steps are technically involved. In particular, the third step requires exploiting Presburger automata \\cite{SSM08}. The details can be found in \\iftoggle{"
+  },
+  {
+   "file": "sat-ps-qgdbs.tex",
+   "line": 27,
+   "token": "@ref(app-sat-qgdbs)",
+   "wrapper": "?",
+   "context": "Although \\textbf{Step I} and \\textbf{Step II} are technically involved as well, the most interesting part is \\textbf{Step III} which we will elaborate below. (T"
+  },
+  {
+   "file": "sat-ps-qgdbs.tex",
+   "line": 27,
+   "token": "@cite(GCW18)",
+   "wrapper": "?",
+   "context": "Although \\textbf{Step I} and \\textbf{Step II} are technically involved as well, the most interesting part is \\textbf{Step III} which we will elaborate below. (T"
+  },
+  {
+   "file": "sat-ps-qgdbs.tex",
+   "line": 50,
+   "token": "@cite(SSM08)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[\\cite{SSM08}]"
+  },
+  {
+   "file": "sat-ps-qgdbs.tex",
+   "line": 78,
+   "token": "@cite(Bu60,Elg61)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[\\cite{Bu60,Elg61}]\\label{thm-msow-nfa}"
+  },
+  {
+   "file": "sat-ps-qgdbs.tex",
+   "line": 78,
+   "token": "@id(thm-msow-nfa)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[\\cite{Bu60,Elg61}]\\label{thm-msow-nfa}"
+  },
+  {
+   "file": "sat-ps-qgdbs.tex",
+   "line": 84,
+   "token": "@ref(thm-msow-nfa)",
+   "wrapper": "?",
+   "context": "It follows from Theorem~\\ref{thm-msow-nfa} that an NFA $\\Aa_\\Phi=(Q, AP, \\delta, q_0, F)$ can be constructed from a $\\qgdbs^-_\\natnum$ formula $\\Phi(\\vec{x}, \\v"
+  },
+  {
+   "file": "sat-ps-qgdbs.tex",
+   "line": 86,
+   "token": "@ref(fig-auto-b)",
+   "wrapper": "?",
+   "context": "As the next step we construct a \\emph{quantifier-free Presburger arithmetic} formula $\\Psi$ for the sought PA out of $\\Phi_{\\mathrm{count}}$. We first construct"
+  },
+  {
+   "file": "sat-ps-qgdbs.tex",
+   "line": 86,
+   "token": "@ref(fig-auto-b)",
+   "wrapper": "?",
+   "context": "As the next step we construct a \\emph{quantifier-free Presburger arithmetic} formula $\\Psi$ for the sought PA out of $\\Phi_{\\mathrm{count}}$. We first construct"
+  },
+  {
+   "file": "sat-ps-qgdbs.tex",
+   "line": 102,
+   "token": "@id(fig-auto-b)",
+   "wrapper": "?",
+   "context": "\\label{fig-auto-b}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.003574,
+ "bibliography": {
+  "state": "complete",
+  "entries": 34
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

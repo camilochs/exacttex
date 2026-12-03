@@ -1,0 +1,191 @@
+{
+ "paper": "1810.09084",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 911,
+   "chars_after": 999,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 11
+  },
+  {
+   "file": "section/abstract.tex",
+   "chars_before": 1981,
+   "chars_after": 1978,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "section/introduction.tex",
+   "chars_before": 2977,
+   "chars_after": 2974,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "section/novelty-representation.tex",
+   "chars_before": 13124,
+   "chars_after": 13112,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "section/percept-integration.tex",
+   "chars_before": 7982,
+   "chars_after": 7973,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "section/episodic-memory.tex",
+   "chars_before": 3463,
+   "chars_after": 3457,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "section/neuromodulation.tex",
+   "chars_before": 19259,
+   "chars_after": 19244,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "section/learning.tex",
+   "chars_before": 3841,
+   "chars_after": 3835,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "section/reasoning.tex",
+   "chars_before": 3887,
+   "chars_after": 3884,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "section/evidence.tex",
+   "chars_before": 2819,
+   "chars_after": 2816,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "section/back-propagation.tex",
+   "chars_before": 5053,
+   "chars_after": 5050,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "section/conclusion.tex",
+   "chars_before": 1847,
+   "chars_after": 1844,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 12,
+ "chars_before": 67144,
+ "chars_after": 67166,
+ "delta_pct": 0.0327653997378768,
+ "unrepaired": {
+  "chars_after": 67160,
+  "chars_before": 67144,
+  "converted_files": 12,
+  "check_exit": 1,
+  "coverage": 0.054318,
+  "bibliography": {
+   "state": "complete",
+   "entries": 161
+  },
+  "errors": 5,
+  "advisories": 2,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": 0.023829381627546765
+ },
+ "stats": {
+  "cite_cmds_live": 145,
+  "cite_keys_live": 195,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 38,
+  "other_cite_cmds": 0,
+  "labels_live": 24,
+  "labels_outside_grammar": 0,
+  "refs_live": 30,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 8,
+  "cite_cmds_annotated": 107,
+  "cite_keys_annotated": 107,
+  "ids_annotated": 22,
+  "refs_annotated": 27,
+  "inputs_root": 11,
+  "inputs_imported": 11,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 3,
+  "leaks_reverted": 2,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "section/neuromodulation.tex",
+   "line": 41,
+   "token": "@id(tab:general-reinforcement)",
+   "wrapper": "?",
+   "context": "\\caption{Reinforcement learning rules under different scenarios}\\label{tab:general-reinforcement}"
+  },
+  {
+   "file": "section/neuromodulation.tex",
+   "line": 85,
+   "token": "@id(tab:neuromodulator-roles)",
+   "wrapper": "?",
+   "context": "\\caption{Differential roles of neuromodulators}\\label{tab:neuromodulator-roles}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "tab:general-reinforcement",
+   "file": "section/neuromodulation.xtex",
+   "line": 75,
+   "message": "identifier `tab:general-reinforcement` is not declared",
+   "classification": "compiler-unreachable: \\label{tab:general-reinforcement} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "tab:neuromodulator-roles",
+   "file": "section/neuromodulation.xtex",
+   "line": 101,
+   "message": "identifier `tab:neuromodulator-roles` is not declared",
+   "classification": "compiler-unreachable: \\label{tab:neuromodulator-roles} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "tab:general-reinforcement",
+   "file": "section/neuromodulation.xtex",
+   "line": 101,
+   "message": "identifier `tab:general-reinforcement` is not declared",
+   "classification": "compiler-unreachable: \\label{tab:general-reinforcement} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.05205,
+ "bibliography": {
+  "state": "complete",
+  "entries": 161
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coverage": 0.011214,
+ "bibliography": {
+  "state": "complete",
+  "entries": 29
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Manuscript_20160509_wcmc.xtex",
+    "offset": 1065,
+    "length": 13,
+    "line": 22,
+    "column": 51
+   },
+   "message": "`@cite(Wang15)` is inside an argument of `\\corraddr`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

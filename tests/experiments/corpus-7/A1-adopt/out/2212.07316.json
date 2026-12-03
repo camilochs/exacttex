@@ -1,0 +1,142 @@
+{
+ "paper": "2212.07316",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 8,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "01-intro.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 1,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "02-related_work.tex",
+   "converted": true,
+   "citations": 15,
+   "citation_keys": 15,
+   "ids": 5,
+   "refs": 2,
+   "imports": 0,
+   "left": 6,
+   "reason": ""
+  },
+  {
+   "file": "03-background.tex",
+   "converted": true,
+   "citations": 13,
+   "citation_keys": 14,
+   "ids": 6,
+   "refs": 9,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "04-method.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 4,
+   "refs": 4,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "05-results.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 7,
+   "refs": 11,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "06-discussion.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 5,
+   "ids": 1,
+   "refs": 10,
+   "imports": 0,
+   "left": 7,
+   "reason": ""
+  },
+  {
+   "file": "07-conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "93-appendix.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 4,
+   "refs": 0,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 17,
+  "\\input is converted in the root file only": 2
+ },
+ "check_exit": 0,
+ "coverage": 0.021598,
+ "bibliography": {
+  "state": "complete",
+  "entries": 103
+ },
+ "errors": [],
+ "advisories": {
+  "XT2004": 1
+ },
+ "advisory_items": [
+  {
+   "code": "XT2004",
+   "name": "app:part2:panas",
+   "file": "05-results.xtex",
+   "line": 103,
+   "message": "identifier `app:part2:panas` is declared by no `\\label`; `\\mylabel{app:part2:panas}` may declare it, and the check cannot tell"
+  }
+ ],
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "01-intro.tex": "identical",
+  "02-related_work.tex": "identical",
+  "03-background.tex": "identical",
+  "04-method.tex": "identical",
+  "05-results.tex": "identical",
+  "06-discussion.tex": "identical",
+  "07-conclusion.tex": "identical",
+  "93-appendix.tex": "identical"
+ }
+}

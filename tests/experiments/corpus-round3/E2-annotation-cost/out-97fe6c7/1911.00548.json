@@ -1,0 +1,198 @@
+{
+ "paper": "1911.00548",
+ "main": "cal19a.tex",
+ "files": [
+  {
+   "file": "cal19a.tex",
+   "chars_before": 33436,
+   "chars_after": 33441,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/introduction.tex",
+   "chars_before": 3208,
+   "chars_after": 3208,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/background.tex",
+   "chars_before": 6856,
+   "chars_after": 6847,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/reliability.tex",
+   "chars_before": 6933,
+   "chars_after": 6918,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/evaluation.tex",
+   "chars_before": 6605,
+   "chars_after": 6599,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/conclusions.tex",
+   "chars_before": 3515,
+   "chars_after": 3515,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 6,
+ "chars_before": 60553,
+ "chars_after": 60528,
+ "delta_pct": -0.04128614602084125,
+ "unrepaired": {
+  "chars_after": 62184,
+  "chars_before": 62211,
+  "converted_files": 7,
+  "check_exit": 1,
+  "coverage": 0.01999,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "`neuromorphic_computing.bib` did not parse \u2014 an entry delimiter `{` opened at line 6587 is never closed"
+  },
+  "errors": 1,
+  "advisories": 9,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.043400684766359644
+ },
+ "stats": {
+  "cite_cmds_live": 22,
+  "cite_keys_live": 25,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 17,
+  "labels_outside_grammar": 0,
+  "refs_live": 16,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 5,
+  "float_envs": 6,
+  "cite_cmds_annotated": 17,
+  "cite_keys_annotated": 20,
+  "ids_annotated": 17,
+  "refs_annotated": 14,
+  "inputs_root": 6,
+  "inputs_imported": 5,
+  "inputs_left": 1,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 2,
+  "leaks_reverted": 8,
+  "revert_rounds": 1,
+  "import_leaks": 1
+ },
+ "leaks": [
+  {
+   "file": "cal19a.tex",
+   "line": 516,
+   "token": "@import(\"sections/abstract.xtex\")",
+   "wrapper": "?",
+   "context": "\\input{sections/abstract.tex}"
+  },
+  {
+   "file": "sections/background.tex",
+   "line": 10,
+   "token": "@cite(grun2010analysis)",
+   "wrapper": "?",
+   "context": "\\mr{Performance of supervised machine learning is measured in terms of \\textit{accuracy}, which is assessed from inter-spike intervals (ISIs) \\cite{grun2010anal"
+  },
+  {
+   "file": "sections/background.tex",
+   "line": 35,
+   "token": "@ref(fig:overview_pcm)",
+   "wrapper": "?",
+   "context": "\\subfloat[Example spike train from N1 of Figure \\ref{fig:overview_pcm}(b).]{{\\includegraphics[width=9cm]{images/motivation3.pdf} }}%"
+  },
+  {
+   "file": "sections/reliability.tex",
+   "line": 2,
+   "token": "@cite(gao2017nbti)",
+   "wrapper": "?",
+   "context": "We first review NBTI, which is a dominant reliability issue in scaled technology nodes, and then present our proposed framework for PCM-based crossbars. We use "
+  },
+  {
+   "file": "sections/evaluation.tex",
+   "line": 40,
+   "token": "@cite(lee2019system)",
+   "wrapper": "?",
+   "context": "We use our framework to evaluate two state-of-the-art SNN mapping strategies -- SCO \\cite{lee2019system} and SpiNeMap \\cite{balaji2019mapping}, in terms of perf"
+  },
+  {
+   "file": "sections/evaluation.tex",
+   "line": 40,
+   "token": "@cite(balaji2019mapping)",
+   "wrapper": "?",
+   "context": "We use our framework to evaluate two state-of-the-art SNN mapping strategies -- SCO \\cite{lee2019system} and SpiNeMap \\cite{balaji2019mapping}, in terms of perf"
+  },
+  {
+   "file": "sections/evaluation.tex",
+   "line": 40,
+   "token": "@ref(fig:tradeoff)",
+   "wrapper": "?",
+   "context": "We use our framework to evaluate two state-of-the-art SNN mapping strategies -- SCO \\cite{lee2019system} and SpiNeMap \\cite{balaji2019mapping}, in terms of perf"
+  },
+  {
+   "file": "sections/conclusions.tex",
+   "line": 6,
+   "token": "@cite(song2018high)",
+   "wrapper": "?",
+   "context": "In recent prototypes, e.g. \\cite{song2018high}, PCM endurance is in the order of \\ineq{10^{7}} cycles (\\ineq{\\approx} 4-5 years lifetime). A charge pump's lifet"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1001",
+   "name": "eq:placement",
+   "file": "sections/reliability.xtex",
+   "line": 62,
+   "message": "identifier `eq:placement` is already declared",
+   "classification": "real: \\label{eq:placement} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:placement",
+   "file": "sections/reliability.xtex",
+   "line": 54,
+   "message": "identifier `eq:placement` is already declared by a `\\label{eq:placement}` in the source",
+   "classification": "real: \\label{eq:placement} appears 2x in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.019428,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`neuromorphic_computing.bib` did not parse \u2014 an entry delimiter `{` opened at line 6587 is never closed"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "sections/conclusions.xtex",
+    "offset": 2065,
+    "length": 16,
+    "line": 19,
+    "column": 90
+   },
+   "message": "citation checking unavailable: `neuromorphic_computing.bib` did not parse \u2014 an entry delimiter `{` opened at line 6587 is never closed",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

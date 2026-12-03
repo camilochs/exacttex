@@ -1,0 +1,41 @@
+{
+ "coverage": 0.026141,
+ "bibliography": {
+  "state": "complete",
+  "entries": 43
+ },
+ "diagnostics": [
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "SP3",
+   "span": {
+    "file": "main.xtex",
+    "offset": 8619,
+    "length": 3,
+    "line": 65,
+    "column": 497
+   },
+   "message": "citation key `SP3` is in no `.bib` this document declares, and `main.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 9591,
+    "length": 10,
+    "line": 73,
+    "column": 37
+   },
+   "message": "`@cite(e2e)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

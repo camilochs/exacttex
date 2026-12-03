@@ -1,0 +1,105 @@
+{
+ "coverage": 0.013726,
+ "bibliography": {
+  "state": "complete",
+  "entries": 36
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "special.xtex",
+    "offset": 2057,
+    "length": 14,
+    "line": 62,
+    "column": 45
+   },
+   "message": "`@cite(dubut23)` is inside an argument of `\\titlecomment`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "special.xtex",
+    "offset": 128498,
+    "length": 28,
+    "line": 3331,
+    "column": 30
+   },
+   "message": "`@ref(lem:pow-mon-naturality)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "special.xtex",
+    "offset": 133756,
+    "length": 25,
+    "line": 3459,
+    "column": 36
+   },
+   "message": "`@ref(prop:pseudo-inverse)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "special.xtex",
+    "offset": 157872,
+    "length": 16,
+    "line": 4076,
+    "column": 34
+   },
+   "message": "`@ref(coro:distr)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "special.xtex",
+    "offset": 159180,
+    "length": 14,
+    "line": 4112,
+    "column": 32
+   },
+   "message": "`@ref(ex:distr)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "special.xtex",
+    "offset": 209740,
+    "length": 20,
+    "line": 5435,
+    "column": 36
+   },
+   "message": "`@ref(prop:losi-tosi)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

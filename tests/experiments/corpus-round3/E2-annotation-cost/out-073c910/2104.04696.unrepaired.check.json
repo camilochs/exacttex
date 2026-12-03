@@ -1,0 +1,873 @@
+{
+ "coverage": 0.02299,
+ "bibliography": {
+  "state": "complete",
+  "entries": 61
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "discussion.xtex",
+    "offset": 1376,
+    "length": 19,
+    "line": 6,
+    "column": 27
+   },
+   "message": "`@cite(saha2003ICRA)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "discussion.xtex",
+    "offset": 1531,
+    "length": 67,
+    "line": 6,
+    "column": 182
+   },
+   "message": "`@cite(saha2003ICRA,imeson2014ICRA,alatartsev2015JIRS,imeson2019TRO)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "discussion.xtex",
+    "offset": 1645,
+    "length": 24,
+    "line": 6,
+    "column": 296
+   },
+   "message": "`@cite(applegate2006book)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "discussion.xtex",
+    "offset": 2069,
+    "length": 21,
+    "line": 6,
+    "column": 720
+   },
+   "message": "`@ref(sec:nav_domain1)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "discussion.xtex",
+    "offset": 2501,
+    "length": 21,
+    "line": 6,
+    "column": 1152
+   },
+   "message": "`@ref(sec:nav_domain2)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "results.xtex",
+    "offset": 7687,
+    "length": 18,
+    "line": 100,
+    "column": 624
+   },
+   "message": "`@cite(lo2018AAMAS)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "results.xtex",
+    "offset": 8860,
+    "length": 16,
+    "line": 110,
+    "column": 181
+   },
+   "message": "`@ref(fig:gazebo)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "results.xtex",
+    "offset": 9368,
+    "length": 18,
+    "line": 115,
+    "column": 108
+   },
+   "message": "`@ref(sec:approach)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "results.xtex",
+    "offset": 11769,
+    "length": 22,
+    "line": 125,
+    "column": 1542
+   },
+   "message": "`@cite(wong2018optimal)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "results.xtex",
+    "offset": 16325,
+    "length": 10,
+    "line": 180,
+    "column": 56
+   },
+   "message": "`@id(fig:1)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "results.xtex",
+    "offset": 16406,
+    "length": 10,
+    "line": 182,
+    "column": 53
+   },
+   "message": "`@id(fig:2)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "results.xtex",
+    "offset": 16492,
+    "length": 10,
+    "line": 184,
+    "column": 59
+   },
+   "message": "`@id(fig:3)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "results.xtex",
+    "offset": 22062,
+    "length": 18,
+    "line": 252,
+    "column": 464
+   },
+   "message": "`@cite(lo2018AAMAS)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "results.xtex",
+    "offset": 22564,
+    "length": 19,
+    "line": 252,
+    "column": 966
+   },
+   "message": "`@ref(table:result1)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "results.xtex",
+    "offset": 22822,
+    "length": 15,
+    "line": 252,
+    "column": 1224
+   },
+   "message": "`@ref(fig:scale)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "results.xtex",
+    "offset": 23450,
+    "length": 18,
+    "line": 252,
+    "column": 1852
+   },
+   "message": "`@cite(lo2018AAMAS)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "results.xtex",
+    "offset": 25148,
+    "length": 17,
+    "line": 254,
+    "column": 747
+   },
+   "message": "`@ref(fig:anytime)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "results.xtex",
+    "offset": 26053,
+    "length": 15,
+    "line": 265,
+    "column": 484
+   },
+   "message": "`@ref(fig:april)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "results.xtex",
+    "offset": 26478,
+    "length": 30,
+    "line": 265,
+    "column": 909
+   },
+   "message": "`@cite(park2018IEEE,zhu2019RAL)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "results.xtex",
+    "offset": 26601,
+    "length": 19,
+    "line": 265,
+    "column": 1032
+   },
+   "message": "`@ref(fig:execution)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "results.xtex",
+    "offset": 26795,
+    "length": 24,
+    "line": 265,
+    "column": 1226
+   },
+   "message": "`@ref(subsec:scalability)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "results.xtex",
+    "offset": 28353,
+    "length": 21,
+    "line": 289,
+    "column": 52
+   },
+   "message": "`@ref(sec:nav_domain2)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "results.xtex",
+    "offset": 28450,
+    "length": 21,
+    "line": 289,
+    "column": 149
+   },
+   "message": "`@cite(jiang2019FITEE)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "results.xtex",
+    "offset": 29441,
+    "length": 21,
+    "line": 289,
+    "column": 1140
+   },
+   "message": "`@ref(sec:nav_domain2)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "results.xtex",
+    "offset": 30270,
+    "length": 10,
+    "line": 313,
+    "column": 56
+   },
+   "message": "`@id(fig:1)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "results.xtex",
+    "offset": 30351,
+    "length": 10,
+    "line": 315,
+    "column": 53
+   },
+   "message": "`@id(fig:2)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "results.xtex",
+    "offset": 30439,
+    "length": 10,
+    "line": 317,
+    "column": 61
+   },
+   "message": "`@id(fig:3)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "results.xtex",
+    "offset": 30526,
+    "length": 10,
+    "line": 319,
+    "column": 60
+   },
+   "message": "`@id(fig:3)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "results.xtex",
+    "offset": 32382,
+    "length": 21,
+    "line": 325,
+    "column": 767
+   },
+   "message": "`@cite(jiang2019FITEE)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "results.xtex",
+    "offset": 32467,
+    "length": 23,
+    "line": 325,
+    "column": 852
+   },
+   "message": "`@ref(fig:planning_time)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "results.xtex",
+    "offset": 32536,
+    "length": 21,
+    "line": 325,
+    "column": 921
+   },
+   "message": "`@cite(jiang2019FITEE)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "results.xtex",
+    "offset": 32681,
+    "length": 21,
+    "line": 325,
+    "column": 1066
+   },
+   "message": "`@cite(jiang2019FITEE)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "methodology.xtex",
+    "offset": 5660,
+    "length": 16,
+    "line": 74,
+    "column": 168
+   },
+   "message": "`@ref(fig:office)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "methodology.xtex",
+    "offset": 5726,
+    "length": 16,
+    "line": 74,
+    "column": 234
+   },
+   "message": "`@ref(fig:gazebo)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "methodology.xtex",
+    "offset": 7879,
+    "length": 23,
+    "line": 77,
+    "column": 568
+   },
+   "message": "`@ref(sec:preliminaries)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "methodology.xtex",
+    "offset": 17857,
+    "length": 23,
+    "line": 144,
+    "column": 2282
+   },
+   "message": "`@cite(prentice2009IJRR)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "methodology.xtex",
+    "offset": 18671,
+    "length": 20,
+    "line": 146,
+    "column": 650
+   },
+   "message": "`@cite(olson2011ICRA)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "methodology.xtex",
+    "offset": 21743,
+    "length": 16,
+    "line": 220,
+    "column": 30
+   },
+   "message": "`@ref(eq:predict)` is inside an argument of `\\State`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "methodology.xtex",
+    "offset": 21830,
+    "length": 15,
+    "line": 222,
+    "column": 34
+   },
+   "message": "`@ref(eq:update)` is inside an argument of `\\State`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "methodology.xtex",
+    "offset": 25512,
+    "length": 14,
+    "line": 240,
+    "column": 2251
+   },
+   "message": "`@ref(algo:bsp)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "preliminaries.xtex",
+    "offset": 11105,
+    "length": 21,
+    "line": 151,
+    "column": 164
+   },
+   "message": "`@cite(kalman1960ASME)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "related_work.xtex",
+    "offset": 1838,
+    "length": 20,
+    "line": 5,
+    "column": 1403
+   },
+   "message": "`@cite(erdem2011ICRA)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "related_work.xtex",
+    "offset": 2908,
+    "length": 35,
+    "line": 8,
+    "column": 912
+   },
+   "message": "`@cite(pandey2012BIOROB,de2013RSSws)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "related_work.xtex",
+    "offset": 3085,
+    "length": 25,
+    "line": 8,
+    "column": 1089
+   },
+   "message": "`@cite(lagriffoul2014IJRR)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "related_work.xtex",
+    "offset": 4439,
+    "length": 24,
+    "line": 14,
+    "column": 476
+   },
+   "message": "`@cite(toussaint2017ICRA)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "related_work.xtex",
+    "offset": 6207,
+    "length": 22,
+    "line": 18,
+    "column": 93
+   },
+   "message": "`@cite(stilman2008IJRR)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "related_work.xtex",
+    "offset": 6324,
+    "length": 18,
+    "line": 18,
+    "column": 210
+   },
+   "message": "`@cite(van2009WAFR)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "related_work.xtex",
+    "offset": 6600,
+    "length": 39,
+    "line": 18,
+    "column": 486
+   },
+   "message": "`@cite(hauser2009ICAPSws,hauser2010IJRR)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "related_work.xtex",
+    "offset": 6831,
+    "length": 25,
+    "line": 18,
+    "column": 717
+   },
+   "message": "`@cite(khandelwal2017IJRR)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "related_work.xtex",
+    "offset": 7145,
+    "length": 22,
+    "line": 18,
+    "column": 1031
+   },
+   "message": "`@cite(lifschitz2002AI)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "related_work.xtex",
+    "offset": 7191,
+    "length": 21,
+    "line": 18,
+    "column": 1077
+   },
+   "message": "`@cite(jiang2019FITEE)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "related_work.xtex",
+    "offset": 9288,
+    "length": 20,
+    "line": 21,
+    "column": 32
+   },
+   "message": "`@cite(jiang2019IROS)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "related_work.xtex",
+    "offset": 9688,
+    "length": 18,
+    "line": 21,
+    "column": 432
+   },
+   "message": "`@cite(lo2018AAMAS)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "related_work.xtex",
+    "offset": 9854,
+    "length": 20,
+    "line": 21,
+    "column": 598
+   },
+   "message": "`@cite(jiang2019IROS)` is inside an argument of `\\revtext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

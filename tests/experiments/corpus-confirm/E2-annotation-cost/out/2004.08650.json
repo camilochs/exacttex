@@ -1,0 +1,260 @@
+{
+ "paper": "2004.08650",
+ "main": "arb_free_interpolation.tex",
+ "files": [
+  {
+   "file": "arb_free_interpolation.tex",
+   "chars_before": 68211,
+   "chars_after": 68154,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 68211,
+ "chars_after": 68154,
+ "delta_pct": -0.08356423450763073,
+ "unrepaired": {
+  "chars_after": 68127,
+  "chars_before": 68211,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.039925,
+  "bibliography": {
+   "state": "complete",
+   "entries": 25
+  },
+  "errors": 10,
+  "advisories": 14,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.12314729295861371
+ },
+ "stats": {
+  "cite_cmds_live": 40,
+  "cite_keys_live": 43,
+  "cite_with_optarg_or_star": 1,
+  "cite_keys_outside_grammar": 1,
+  "other_cite_cmds": 0,
+  "labels_live": 28,
+  "labels_outside_grammar": 0,
+  "refs_live": 55,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 12,
+  "cite_cmds_annotated": 37,
+  "cite_keys_annotated": 39,
+  "ids_annotated": 19,
+  "refs_annotated": 41,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 10,
+  "leaks_reverted": 14,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "arb_free_interpolation.tex",
+   "line": 341,
+   "token": "@id(fig:jaeckel_decf_vol)",
+   "wrapper": "?",
+   "context": "\\subfigure[\\label{fig:jaeckel_decf_vol}Volatility smile for log-moneyness $\\log\\frac{x}{X(0)}$ larger than zero.]{"
+  },
+  {
+   "file": "arb_free_interpolation.tex",
+   "line": 343,
+   "token": "@id(fig:jaeckel_decf_dens)",
+   "wrapper": "?",
+   "context": "\\subfigure[\\label{fig:jaeckel_decf_dens}Probability density.]{"
+  },
+  {
+   "file": "arb_free_interpolation.tex",
+   "line": 345,
+   "token": "@ref(tbl:jackel_clamping_1)",
+   "wrapper": "caption",
+   "context": "\\caption{Implied volatility and probability density for Case I (Table \\ref{tbl:jackel_clamping_1} in appendix \\ref{sec:market_data_jackel}).}}"
+  },
+  {
+   "file": "arb_free_interpolation.tex",
+   "line": 345,
+   "token": "@ref(sec:market_data_jackel)",
+   "wrapper": "?",
+   "context": "\\caption{Implied volatility and probability density for Case I (Table \\ref{tbl:jackel_clamping_1} in appendix \\ref{sec:market_data_jackel}).}}"
+  },
+  {
+   "file": "arb_free_interpolation.tex",
+   "line": 375,
+   "token": "@id(fig:jaeckel_inc_vol)",
+   "wrapper": "?",
+   "context": "\\subfigure[\\label{fig:jaeckel_inc_vol}Volatility smile for the LLVG model.]{"
+  },
+  {
+   "file": "arb_free_interpolation.tex",
+   "line": 377,
+   "token": "@id(fig:jaeckel_inc_dens)",
+   "wrapper": "?",
+   "context": "\\subfigure[\\label{fig:jaeckel_inc_dens}Probability density in log-scale.]{"
+  },
+  {
+   "file": "arb_free_interpolation.tex",
+   "line": 379,
+   "token": "@ref(tbl:jackel_clamping_1)",
+   "wrapper": "caption",
+   "context": "\\caption{Implied volatility and probability density for Case II (Table \\ref{tbl:jackel_clamping_1} in appendix \\ref{sec:market_data_jackel}).}}"
+  },
+  {
+   "file": "arb_free_interpolation.tex",
+   "line": 379,
+   "token": "@ref(sec:market_data_jackel)",
+   "wrapper": "?",
+   "context": "\\caption{Implied volatility and probability density for Case II (Table \\ref{tbl:jackel_clamping_1} in appendix \\ref{sec:market_data_jackel}).}}"
+  },
+  {
+   "file": "arb_free_interpolation.tex",
+   "line": 404,
+   "token": "@id(fig:vol_spx_mar18_2020_1_lvg)",
+   "wrapper": "?",
+   "context": "\\subfigure[\\label{fig:vol_spx_mar18_2020_1_lvg}Volatility smile for the LLVG model.]{"
+  },
+  {
+   "file": "arb_free_interpolation.tex",
+   "line": 406,
+   "token": "@id(fig:density_spx_mar18_2020_1_lvg)",
+   "wrapper": "?",
+   "context": "\\subfigure[\\label{fig:density_spx_mar18_2020_1_lvg}Probability density.]{"
+  },
+  {
+   "file": "arb_free_interpolation.tex",
+   "line": 474,
+   "token": "@id(fig:variance_kahale_lvg1)",
+   "wrapper": "?",
+   "context": "\\subfigure[\\label{fig:variance_kahale_lvg1}Independent calibration.]{"
+  },
+  {
+   "file": "arb_free_interpolation.tex",
+   "line": 476,
+   "token": "@id(fig:variance_kahale_lvgm)",
+   "wrapper": "?",
+   "context": "\\subfigure[\\label{fig:variance_kahale_lvgm}Bootstrap calibration.]{"
+  },
+  {
+   "file": "arb_free_interpolation.tex",
+   "line": 639,
+   "token": "@cite(jackel2014clamping)",
+   "wrapper": "?",
+   "context": "\\caption{Black-Scholes implied volatilities against moneyness $\\frac{x}{X(0)}$ for an option of maturity $T=5.0722$, examples 1 and 2 of \\cite{jackel2014clampin"
+  },
+  {
+   "file": "arb_free_interpolation.tex",
+   "line": 664,
+   "token": "@id(tbl:jackel_clamping_1)",
+   "wrapper": "?",
+   "context": "\\label{tbl:jackel_clamping_1}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "tbl:jackel_clamping_1",
+   "file": "arb_free_interpolation.xtex",
+   "line": 328,
+   "message": "identifier `tbl:jackel_clamping_1` is not declared",
+   "classification": "compiler-unreachable: \\label{tbl:jackel_clamping_1} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:jaeckel_decf_dens",
+   "file": "arb_free_interpolation.xtex",
+   "line": 338,
+   "message": "identifier `fig:jaeckel_decf_dens` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:jaeckel_decf_dens} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "tbl:jackel_clamping_1",
+   "file": "arb_free_interpolation.xtex",
+   "line": 354,
+   "message": "identifier `tbl:jackel_clamping_1` is not declared",
+   "classification": "compiler-unreachable: \\label{tbl:jackel_clamping_1} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "tbl:jackel_clamping_1",
+   "file": "arb_free_interpolation.xtex",
+   "line": 381,
+   "message": "identifier `tbl:jackel_clamping_1` is not declared",
+   "classification": "compiler-unreachable: \\label{tbl:jackel_clamping_1} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:jaeckel_inc_vol",
+   "file": "arb_free_interpolation.xtex",
+   "line": 381,
+   "message": "identifier `fig:jaeckel_inc_vol` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:jaeckel_inc_vol} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "tbl:jackel_clamping_1",
+   "file": "arb_free_interpolation.xtex",
+   "line": 391,
+   "message": "identifier `tbl:jackel_clamping_1` is not declared",
+   "classification": "compiler-unreachable: \\label{tbl:jackel_clamping_1} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:density_spx_mar18_2020_1_lvg",
+   "file": "arb_free_interpolation.xtex",
+   "line": 401,
+   "message": "identifier `fig:density_spx_mar18_2020_1_lvg` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:density_spx_mar18_2020_1_lvg} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "tbl:jackel_clamping_1",
+   "file": "arb_free_interpolation.xtex",
+   "line": 418,
+   "message": "identifier `tbl:jackel_clamping_1` is not declared",
+   "classification": "compiler-unreachable: \\label{tbl:jackel_clamping_1} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:variance_kahale_lvg1",
+   "file": "arb_free_interpolation.xtex",
+   "line": 471,
+   "message": "identifier `fig:variance_kahale_lvg1` is not declared \u2014 did you mean `fig:variance_kahale_lvg1m`?",
+   "classification": "compiler-unreachable: \\label{fig:variance_kahale_lvg1} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:variance_kahale_lvgm",
+   "file": "arb_free_interpolation.xtex",
+   "line": 481,
+   "message": "identifier `fig:variance_kahale_lvgm` is not declared \u2014 did you mean `fig:variance_kahale_lvg1m`?",
+   "classification": "compiler-unreachable: \\label{fig:variance_kahale_lvgm} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.035728,
+ "bibliography": {
+  "state": "complete",
+  "entries": 25
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

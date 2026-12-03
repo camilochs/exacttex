@@ -1,0 +1,407 @@
+{
+ "paper": "2204.12409",
+ "main": "m.tex",
+ "files": [
+  {
+   "file": "m.tex",
+   "chars_before": 3638,
+   "chars_after": 3718,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 10
+  },
+  {
+   "file": "kl.tex",
+   "chars_before": 4970,
+   "chars_after": 4970,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "preamble.tex",
+   "chars_before": 7597,
+   "chars_after": 7597,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "declarations.tex",
+   "chars_before": 7521,
+   "chars_after": 7521,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "intro.tex",
+   "chars_before": 15417,
+   "chars_after": 15417,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "prelims.tex",
+   "chars_before": 13247,
+   "chars_after": 13208,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "two.tex",
+   "chars_before": 66974,
+   "chars_after": 66878,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "exclusive.tex",
+   "chars_before": 16171,
+   "chars_after": 16150,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "nested.tex",
+   "chars_before": 18310,
+   "chars_after": 18292,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "four-locks-no-init.tex",
+   "chars_before": 16095,
+   "chars_after": 16077,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "conclusion.tex",
+   "chars_before": 2713,
+   "chars_after": 2713,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 11,
+ "chars_before": 172653,
+ "chars_after": 172541,
+ "delta_pct": -0.06486999936288393,
+ "unrepaired": {
+  "chars_after": 172541,
+  "chars_before": 172653,
+  "converted_files": 11,
+  "check_exit": 1,
+  "coverage": 0.026464,
+  "bibliography": {
+   "state": "complete",
+   "entries": 66
+  },
+  "errors": 27,
+  "advisories": 3,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.06486999936288393
+ },
+ "stats": {
+  "cite_cmds_live": 44,
+  "cite_keys_live": 59,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 65,
+  "labels_outside_grammar": 1,
+  "refs_live": 166,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 32,
+  "float_envs": 0,
+  "cite_cmds_annotated": 44,
+  "cite_keys_annotated": 59,
+  "ids_annotated": 64,
+  "refs_annotated": 136,
+  "inputs_root": 10,
+  "inputs_imported": 10,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 11,
+  "defects_reverted": 27,
+  "leaks_reverted": 3,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "two.tex",
+   "line": 1344,
+   "token": "@ref(H1)",
+   "wrapper": "Comment",
+   "context": "\\Repeat \\Comment{from now on $H$ satisfies properties \\ref{H1}, \\ref{H2} and \\ref{H3}}"
+  },
+  {
+   "file": "two.tex",
+   "line": 1344,
+   "token": "@ref(H2)",
+   "wrapper": "?",
+   "context": "\\Repeat \\Comment{from now on $H$ satisfies properties \\ref{H1}, \\ref{H2} and \\ref{H3}}"
+  },
+  {
+   "file": "two.tex",
+   "line": 1344,
+   "token": "@ref(H3)",
+   "wrapper": "?",
+   "context": "\\Repeat \\Comment{from now on $H$ satisfies properties \\ref{H1}, \\ref{H2} and \\ref{H3}}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "H1",
+   "file": "two.xtex",
+   "line": 1062,
+   "message": "identifier `H1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "H2",
+   "file": "two.xtex",
+   "line": 1072,
+   "message": "identifier `H2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "H3",
+   "file": "two.xtex",
+   "line": 1074,
+   "message": "identifier `H3` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "H1",
+   "file": "two.xtex",
+   "line": 1099,
+   "message": "identifier `H1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "H1",
+   "file": "two.xtex",
+   "line": 1106,
+   "message": "identifier `H1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "H1",
+   "file": "two.xtex",
+   "line": 1112,
+   "message": "identifier `H1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "H2",
+   "file": "two.xtex",
+   "line": 1112,
+   "message": "identifier `H2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "H2",
+   "file": "two.xtex",
+   "line": 1120,
+   "message": "identifier `H2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "H2",
+   "file": "two.xtex",
+   "line": 1132,
+   "message": "identifier `H2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "H1",
+   "file": "two.xtex",
+   "line": 1153,
+   "message": "identifier `H1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "H2",
+   "file": "two.xtex",
+   "line": 1153,
+   "message": "identifier `H2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "H3",
+   "file": "two.xtex",
+   "line": 1153,
+   "message": "identifier `H3` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "H1",
+   "file": "two.xtex",
+   "line": 1160,
+   "message": "identifier `H1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "H3",
+   "file": "two.xtex",
+   "line": 1160,
+   "message": "identifier `H3` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "H2",
+   "file": "two.xtex",
+   "line": 1161,
+   "message": "identifier `H2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "H2",
+   "file": "two.xtex",
+   "line": 1214,
+   "message": "identifier `H2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "H1",
+   "file": "two.xtex",
+   "line": 1242,
+   "message": "identifier `H1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "H2",
+   "file": "two.xtex",
+   "line": 1242,
+   "message": "identifier `H2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "H3",
+   "file": "two.xtex",
+   "line": 1242,
+   "message": "identifier `H3` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "H1",
+   "file": "two.xtex",
+   "line": 1245,
+   "message": "identifier `H1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "H2",
+   "file": "two.xtex",
+   "line": 1245,
+   "message": "identifier `H2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "H3",
+   "file": "two.xtex",
+   "line": 1245,
+   "message": "identifier `H3` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "H1",
+   "file": "two.xtex",
+   "line": 1251,
+   "message": "identifier `H1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "H3",
+   "file": "two.xtex",
+   "line": 1251,
+   "message": "identifier `H3` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "H2",
+   "file": "two.xtex",
+   "line": 1252,
+   "message": "identifier `H2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "H2",
+   "file": "two.xtex",
+   "line": 1300,
+   "message": "identifier `H2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "H3",
+   "file": "two.xtex",
+   "line": 1306,
+   "message": "identifier `H3` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.025399,
+ "bibliography": {
+  "state": "complete",
+  "entries": 66
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

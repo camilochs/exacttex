@@ -1,0 +1,41 @@
+{
+ "coverage": 0.032631,
+ "bibliography": {
+  "state": "complete",
+  "entries": 25
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "07experiments.xtex",
+    "offset": 2605,
+    "length": 14,
+    "line": 29,
+    "column": 5
+   },
+   "message": "`@id(fig:rse-A)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "07experiments.xtex",
+    "offset": 2762,
+    "length": 18,
+    "line": 34,
+    "column": 5
+   },
+   "message": "`@id(fig:rse-theta)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

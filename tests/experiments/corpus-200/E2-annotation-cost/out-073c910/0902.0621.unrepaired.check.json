@@ -1,0 +1,41 @@
+{
+ "coverage": 0.015647,
+ "bibliography": {
+  "state": "complete",
+  "entries": 18
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sigma09-059.xtex",
+    "offset": 66840,
+    "length": 20,
+    "line": 1258,
+    "column": 32
+   },
+   "message": "`@ref(thmlimitsexist)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sigma09-059.xtex",
+    "offset": 74076,
+    "length": 23,
+    "line": 1395,
+    "column": 32
+   },
+   "message": "`@ref(thmiteratedlimits)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

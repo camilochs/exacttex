@@ -1,0 +1,36 @@
+{
+ "paper": "1812.11560",
+ "main": "montecarloMIL.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "montecarloMIL.tex",
+   "converted": true,
+   "citations": 18,
+   "citation_keys": 18,
+   "ids": 12,
+   "refs": 8,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 1,
+ "coverage": 0.031041,
+ "bibliography": {
+  "state": "complete",
+  "entries": 11
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "fig:mnist_comparison",
+   "file": "montecarloMIL.xtex",
+   "line": 167,
+   "message": "identifier `fig:mnist_comparison` is already declared"
+  }
+ ],
+ "advisories": {}
+}

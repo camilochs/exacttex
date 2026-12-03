@@ -1,0 +1,175 @@
+{
+ "paper": "1811.01526",
+ "main": "0007.tex",
+ "files": [
+  {
+   "file": "0007.tex",
+   "chars_before": 37852,
+   "chars_after": 37801,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 37852,
+ "chars_after": 37801,
+ "delta_pct": -0.1347352847934059,
+ "unrepaired": {
+  "chars_after": 37795,
+  "chars_before": 37852,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.047334,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "`mybib.bib` could not be read"
+  },
+  "errors": 13,
+  "advisories": 3,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.15058649476910071
+ },
+ "stats": {
+  "cite_cmds_live": 45,
+  "cite_keys_live": 50,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 4,
+  "other_cite_cmds": 0,
+  "labels_live": 19,
+  "labels_outside_grammar": 0,
+  "refs_live": 40,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 3,
+  "float_envs": 5,
+  "cite_cmds_annotated": 41,
+  "cite_keys_annotated": 41,
+  "ids_annotated": 17,
+  "refs_annotated": 32,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 8,
+  "leaks_reverted": 2,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "0007.tex",
+   "line": 174,
+   "token": "@id(f_table_rgbd)",
+   "wrapper": "?",
+   "context": "\\label{f_table_rgbd}"
+  },
+  {
+   "file": "0007.tex",
+   "line": 193,
+   "token": "@id(f_table)",
+   "wrapper": "?",
+   "context": "\\label{f_table}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "f_table",
+   "file": "0007.xtex",
+   "line": 211,
+   "message": "identifier `f_table` is not declared",
+   "classification": "compiler-unreachable: \\label{f_table} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "f_table_rgbd",
+   "file": "0007.xtex",
+   "line": 211,
+   "message": "identifier `f_table_rgbd` is not declared",
+   "classification": "compiler-unreachable: \\label{f_table_rgbd} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "f_table",
+   "file": "0007.xtex",
+   "line": 213,
+   "message": "identifier `f_table` is not declared",
+   "classification": "compiler-unreachable: \\label{f_table} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "f_table",
+   "file": "0007.xtex",
+   "line": 221,
+   "message": "identifier `f_table` is not declared",
+   "classification": "compiler-unreachable: \\label{f_table} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "f_table",
+   "file": "0007.xtex",
+   "line": 222,
+   "message": "identifier `f_table` is not declared",
+   "classification": "compiler-unreachable: \\label{f_table} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "f_table",
+   "file": "0007.xtex",
+   "line": 223,
+   "message": "identifier `f_table` is not declared",
+   "classification": "compiler-unreachable: \\label{f_table} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "f_table",
+   "file": "0007.xtex",
+   "line": 224,
+   "message": "identifier `f_table` is not declared",
+   "classification": "compiler-unreachable: \\label{f_table} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "f_table",
+   "file": "0007.xtex",
+   "line": 225,
+   "message": "identifier `f_table` is not declared",
+   "classification": "compiler-unreachable: \\label{f_table} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.042459,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`mybib.bib` could not be read"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "0007.xtex",
+    "offset": 3862,
+    "length": 12,
+    "line": 62,
+    "column": 374
+   },
+   "message": "citation checking unavailable: `mybib.bib` could not be read",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

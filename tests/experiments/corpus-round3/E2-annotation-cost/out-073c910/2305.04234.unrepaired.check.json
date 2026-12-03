@@ -1,0 +1,73 @@
+{
+ "coverage": 0.034319,
+ "bibliography": {
+  "state": "complete",
+  "entries": 22
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "lmcs2023.xtex",
+    "offset": 24747,
+    "length": 15,
+    "line": 426,
+    "column": 14
+   },
+   "message": "`@cite(federV03)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "lmcs2023.xtex",
+    "offset": 34558,
+    "length": 32,
+    "line": 573,
+    "column": 25
+   },
+   "message": "`@ref(th:gmmsnpineq_embeds_mmsnp)` is inside an argument of `\\proof`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "lmcs2023.xtex",
+    "offset": 55692,
+    "length": 14,
+    "line": 819,
+    "column": 25
+   },
+   "message": "`@ref(th:gmsnp)` is inside an argument of `\\proof`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "lmcs2023.xtex",
+    "offset": 61968,
+    "length": 21,
+    "line": 975,
+    "column": 14
+   },
+   "message": "`@cite(federvardi1998)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

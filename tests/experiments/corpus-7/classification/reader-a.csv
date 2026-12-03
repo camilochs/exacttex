@@ -1,0 +1,62 @@
+item,verdict,reason
+1,not a defect,"Defined at final-theoretics.tex:2550 by \plabel (macro at final-theoretics.tex:229 expands to \label{#1}), inside the compiled body."
+2,defect,"gestalt_arxiv_clean.tex:486 puts the label on a subfigure inside a figure environment (lines 466-497), but line 460 writes 'Table~\ref', so the PDF prints 'Table' for a figure panel."
+3,not a defect,Defined at final-theoretics.tex:1150 by \plabel (macro at final-theoretics.tex:229 expands to \label{#1}).
+4,defect,Article_file.tex:133 and :140 both contain \label{sec:level3} in the compiled body of the main document (begin/end document at lines 19/1246).
+5,not a defect,Defined at final-theoretics.tex:2562 by \plabel (macro at final-theoretics.tex:229 expands to \label{#1}).
+6,not a defect,Defined at final-theoretics.tex:3174 by \plabel (macro at final-theoretics.tex:229 expands to \label{#1}).
+7,defect,"main.tex:374, :380 and :388 each define \label{eq:state_const} on three different align environments in the compiled body."
+8,defect,"main.tex:246 attaches \label{fig:res-reward} to a table environment (lines 236-247), so the fig prefix contradicts the object."
+9,not a defect,"The main document manuscript.tex (only top-level file with \documentclass, no \input) has no \ref{outline}; the dangling refs are only in old drafts under save/ that nothing includes."
+10,defect,main.tex:250 and :314 both define \label{sec:Model} on two different \section commands in the compiled body.
+11,defect,"main.tex:199 cites cl1, but the thebibliography at main.tex:289-358 has no \bibitem{cl1} (only cs1/cs2; \bibitem{cl} is commented out) and no .bib/.bbl exists."
+12,defect,tex/03_Background.tex:79 attaches \label{fig:iob} to a table* environment (lines 66-80); the file is \input at main.tex:254.
+13,defect,"Resource_Preservability...tex:1039 uses \cite{App:Well-defined}, which is only a footnote \label (line 361); the thebibliography at lines 1892-2066 has no such \bibitem, so it prints [?]."
+14,defect,jimaging-1588447.tex:924 and :965 (the \ContinuedFloat part) both define \label{tab:incremental_MNIST_all} in compiled text; both resolve to the same table number but LaTeX reports a multiply-defined label.
+15,defect,"author.tex:107, :181, :196 and :214 define \label{fig:gull2} in four different figures, all in the compiled body (lines 41-409)."
+16,defect,"GRB171010A.tex:955, :1044, :1118, :1204 and :1281 each define \label{tab:specfitting} in separate table* environments in the compiled body."
+17,not a defect,Defined at final-theoretics.tex:2980 by \alabel (macro at final-theoretics.tex:222-224 expands to \label{#1}).
+18,not a defect,Defined at final-theoretics.tex:3189 by \plabel (macro at final-theoretics.tex:229 expands to \label{#1}).
+19,defect,"Article_file.tex:117, :131, :231 and :245 all define \label{sec:level2} in the compiled body of the main document."
+20,defect,word2bits.tex:317 and :405 both define \label{intrinsic-table} on two different tables in the compiled body.
+21,defect,"Article_file.tex:58, :115, :291 and :422 all define \label{sec:level1} on four sections in the compiled body."
+22,not a defect,Defined at final-theoretics.tex:2915 by \alabel (macro at final-theoretics.tex:222-224 expands to \label{#1}).
+23,not a defect,Defined at final-theoretics.tex:3005 by \alabel (macro at final-theoretics.tex:222-224 expands to \label{#1}) (\alabel{...induction_aux}{IH2}).
+24,defect,preliminary_ancestral_graph.tex:132 and :140 both define \label{def:o-markov_equiv}; the file is \input at main_kdd.tex:96 and has no disabled region.
+25,not a defect,"95-survey-instrument-experiment.tex:254 defines it via \mylabel (main.tex:91-95 wraps \label{#1}); the file is \input by 93-appendix.tex:3, which main.tex:200 inputs."
+26,defect,"Polarity_TPAMI_arXiv.tex:549 attaches \label{tab:overall} to the caption of a figure* environment (lines 512-551), so the tab prefix contradicts the object."
+27,defect,main.tex:1136 and :1141 both define \label{eq:safeset1} on two equation environments in the compiled body.
+28,defect,"paper.tex:100, :116, :174 and :249 all define \label{sect:data} on four different sections in the compiled body."
+29,defect,"delaCruz_Kreft_geometricmeanextension.tex:137 cites el_setouhy_randomized_2004, absent from the only bibliography (thebibliography, lines 217-321); no .bib or .bbl is shipped."
+30,defect,lv.tex:272 and :865 both define \label{sec:lv_l122_time}; lv.tex is \input at main.tex:239 and its only comment block is lines 10-32.
+31,defect,"delaCruz_Kreft_geometricmeanextension.tex:137 cites williams_time_1935, absent from the thebibliography at lines 217-321."
+32,defect,"paper.tex:111, :141, :197, :207, :217 and :227 define \label{fig1} in six different figures in the compiled body."
+33,defect,"author.tex:102, :176, :191 and :209 define \label{fig:gull} in four different figures in the compiled body."
+34,defect,"delaCruz_Kreft_geometricmeanextension.tex:137 cites williams_use_1937, absent from the thebibliography at lines 217-321."
+35,defect,"main.tex:169 attaches \label{fig:firstwin} to a table environment (lines 158-170), so the fig prefix contradicts the object."
+36,defect,predelays1812.tex:336 and :807 both define \label{StagHuntGranica} on two equations in the compiled body (lines 62-935).
+37,not a defect,"sections/methodology.tex:58 follows \captionof{table} (line 56), so the label numbers a table and 'Table~\ref' at line 31 matches."
+38,not a defect,Defined at final-theoretics.tex:2574 by \plabel (macro at final-theoretics.tex:229 expands to \label{#1}).
+39,not a defect,Defined at final-theoretics.tex:1466 by \plabel (macro at final-theoretics.tex:229 expands to \label{#1}).
+40,not a defect,Defined at final-theoretics.tex:1455 by \plabel (macro at final-theoretics.tex:229 expands to \label{#1}).
+41,not a defect,Defined at final-theoretics.tex:2562 by \plabel (macro at final-theoretics.tex:229 expands to \label{#1}).
+42,defect,"f.tex:1605 and :1789 both define \label{alg:f_curt_algorithm_optimal_samples} on two algorithm floats; f.tex is \input at main.tex:233 and its comment blocks (12-25, 397-409, 1119-1130) do not cover them."
+43,not a defect,Defined at final-theoretics.tex:1137 by \plabel (macro at final-theoretics.tex:229 expands to \label{#1}).
+44,defect,IOP.Mytemplate.tex:228 and :237 (root main document; the subfolder file is an identical copy) both define \label{PhaseD} on two equations.
+45,not a defect,Defined at final-theoretics.tex:645 by \plabel (macro at final-theoretics.tex:229 expands to \label{#1}).
+46,defect,"gestalt_arxiv_clean.tex:424 puts the label on a subfigure inside a figure (lines 409-441); line 444 writes 'Table~\ref', so the PDF prints 'Table' for a figure panel."
+47,defect,"main.tex:199 cites cl2, but the thebibliography at main.tex:289-358 has no \bibitem{cl2} and no .bib/.bbl exists."
+48,defect,"arxiv.tex:443 attaches \label{fig:cat_dist} to a \subcaption inside a table environment (lines 411-447), so it numbers a sub-table and the fig prefix contradicts the object."
+49,defect,"cvpr.tex:506 and :629 both define \label{tab:hyper_mu_gamma} on two different tables, both before \end{document} at line 640."
+50,defect,"main.tex:1277, :1284, :1293 and :1300 define \label{fig:corner_pred_had} in four different figures in the compiled body."
+51,not a defect,Defined at final-theoretics.tex:3164 by \plabel (macro at final-theoretics.tex:229 expands to \label{#1}).
+52,not a defect,Defined at final-theoretics.tex:3005 by \alabel (macro at final-theoretics.tex:222-224 expands to \label{#1}) (\alabel{...induction_lemma}{IH1}).
+53,defect,arxiv.tex:249 writes 'Figure \ref{fig:cat_dist}' but the label (line 443) numbers a sub-table of a table environment; line 741 correctly says 'Table'.
+54,defect,"delaCruz_Kreft_geometricmeanextension.tex:181 cites kirkwood_geometric_1979, absent from the thebibliography at lines 217-321."
+55,defect,tex/03_Background.tex:53 and :83 write 'Fig.~\ref{fig:iob}' but the label (line 79) is attached to a table* environment.
+56,defect,IOP.Mytemplate.tex:195 and :215 (root main document) both define \label{HamiltonianT} on two equations.
+57,not a defect,Defined at final-theoretics.tex:2249 by \plabel (macro at final-theoretics.tex:229 expands to \label{#1}).
+58,defect,"lattice-gas.tex:724 references fig:top17A, but the only label is \label{fig:top17} at line 716, so the PDF prints ??."
+59,defect,"paper.tex:149 (inside the \caption) and :150 both define \label{tab1} in the same table; compiled text, so LaTeX reports a multiply-defined label."
+60,defect,"mismatch.tex:339 and :359 both define \label{overallfidelity}, both inside the main document (lines 17-885)."
+61,defect,"IOP.Mytemplate.tex:259, :283 and :288 (root main document) each define \label{PF} on three equations."
