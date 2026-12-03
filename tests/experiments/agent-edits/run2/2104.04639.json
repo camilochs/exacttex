@@ -1,0 +1,81 @@
+{
+ "paper": "2104.04639",
+ "corpus": "corpus-7",
+ "model": "openai/gpt-oss-120b",
+ "request_kind": "rename",
+ "request": "Rename the label `fig:fig3` to a clearer name, and update every place that refers to it.",
+ "usage": {
+  "prompt_tokens": 9197,
+  "completion_tokens": 3273,
+  "total_tokens": 12470,
+  "prompt_tokens_details": {
+   "cached_tokens": 66,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3158,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "edits": 2,
+ "placed": 1,
+ "refused": 1,
+ "refused_items": [
+  {
+   "kind": "sub",
+   "old": "Figure @ref(fig:fig3)",
+   "new": "Figure @ref(optimalAllocation)",
+   "why": "Update all references to the renamed figure label."
+  }
+ ],
+ "proposals": 1,
+ "records": 1,
+ "kinds": [
+  "sub"
+ ],
+ "pending_exit": 1,
+ "pending_errors": [
+  [
+   "XT1003",
+   "fig:fig3"
+  ],
+  [
+   "XT1003",
+   "fig:fig3"
+  ],
+  [
+   "XT1003",
+   "fig:fig3"
+  ],
+  [
+   "XT1003",
+   "fig:fig3"
+  ]
+ ],
+ "reject_all_restores": true,
+ "sidecar": "version = 1\ndocument = \"main.xtex\"\n\n[[revision]]\nid = \"c1\"\nkind = \"sub\"\nauthor = \"assistant:openai/gpt-oss-120b\"\nat = \"2026-12-03T15:00:00Z\"\nmessage = \"Rename the figure label to a clearer, more descriptive name.\"\n",
+ "accept_exit": 0,
+ "final_latex_errors": false,
+ "introduced": {
+  "ref": [
+   "fig:fig3"
+  ],
+  "cite": [],
+  "dup": [],
+  "word": []
+ },
+ "caught": {
+  "ref": [
+   "fig:fig3"
+  ],
+  "cite": [],
+  "dup": [],
+  "word": []
+ },
+ "werror_baseline_fails": false,
+ "werror_signals": true,
+ "false_alarms": [],
+ "other_errors": []
+}

@@ -1,0 +1,34 @@
+{
+ "paper": "1806.06020",
+ "corpus": "corpus-7",
+ "model": "openai/gpt-oss-120b",
+ "request_kind": "pointer",
+ "request": "Add one sentence at the end of the introduction that points the reader to the paper's main table of results and to its most important figure, by reference.",
+ "usage": {
+  "prompt_tokens": 8599,
+  "completion_tokens": 414,
+  "total_tokens": 9013,
+  "prompt_tokens_details": {
+   "cached_tokens": 333,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 276,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "edits": 1,
+ "placed": 0,
+ "refused": 1,
+ "refused_items": [
+  {
+   "kind": "add",
+   "after": "The optimal randomization ratio for the number of events required for survival data in a non-inferiority trial before moving on to use the Cardiovascular Patient Outcomes Research Team (CPORT) study of percutaneous revascularization as an example.",
+   "new": "The key results are summarized in Table @ref(tab:a) and illustrated in Figure @ref(Fig:eff).",
+   "why": "Adds a guiding sentence at the end of the introduction that points readers to the main table of results and the most important figure."
+  }
+ ],
+ "skipped": "no edit could be placed"
+}

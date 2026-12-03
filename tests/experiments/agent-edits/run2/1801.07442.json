@@ -1,0 +1,68 @@
+{
+ "paper": "1801.07442",
+ "corpus": "corpus-6",
+ "model": "openai/gpt-oss-120b",
+ "request_kind": "merge",
+ "request": "Merge the section titled \"MUSCAT Design\" and the section after it, \"The Continuous Sorption Coolers\", into one section titled \"MUSCAT Design\".",
+ "usage": {
+  "prompt_tokens": 6710,
+  "completion_tokens": 1560,
+  "total_tokens": 8270,
+  "prompt_tokens_details": {
+   "cached_tokens": 6709,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1220,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "edits": 2,
+ "placed": 2,
+ "refused": 0,
+ "refused_items": [],
+ "proposals": 2,
+ "records": 2,
+ "kinds": [
+  "sub",
+  "del"
+ ],
+ "pending_exit": 0,
+ "pending_errors": [],
+ "reject_all_restores": false,
+ "sidecar": "version = 1\ndocument = \"main.xtex\"\n\n[[revision]]\nid = \"c1\"\nkind = \"sub\"\nauthor = \"assistant:openai/gpt-oss-120b\"\nat = \"2026-12-03T15:00:00Z\"\nmessage = \"Uncomment the previously commented MUSCAT Design section and keep its heading, so it becomes an active section that will be merged with the following Continuous Sorption Coolers content.\"\n\n[[revision]]\nid = \"c2\"\nkind = \"del\"\nauthor = \"assistant:openai/gpt-oss-120b\"\nat = \"2026-12-03T15:00:00Z\"\nmessage = \"Remove the separate section heading; its content will now follow the MUSCAT Design heading, merging the two sections into a single MUSCAT Design section.\"\n",
+ "reject_diff": [
+  "--- ",
+  "+++ ",
+  "@@ -78 +78 @@",
+  "-%\\section{MUSCAT Design}",
+  "+@sub(c1) {%\\section{MUSCAT Design}",
+  "@@ -80,2 +80,4 @@",
+  "-%",
+  "-\\section{The Continuous Sorption Coolers}",
+  "+% -> \\section{MUSCAT Design}",
+  "+In simplistic terms, the MUSCAT cryostat consists of an outer vacuum can (OVC) followed by three further radiation shields, all of which fit together in a manner similar to a set of Russian dolls. Each radiation shield is mounted off a thermal stage, which decrease in temperature towards the centre of the cryostat. In addition to the three stages from which the radiation shields are mounted, there are two further temperature stages which do not incorporate radiation shields. ",
+  "+%}",
+  "+@del(c2) {\\section{The Continuous Sorption Coolers}}"
+ ],
+ "accept_exit": 1,
+ "final_latex_errors": false,
+ "introduced": {
+  "ref": [],
+  "cite": [],
+  "dup": [],
+  "word": []
+ },
+ "caught": {
+  "ref": [],
+  "cite": [],
+  "dup": [],
+  "word": []
+ },
+ "werror_baseline_fails": false,
+ "werror_signals": false,
+ "false_alarms": [],
+ "other_errors": []
+}

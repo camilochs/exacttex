@@ -1,0 +1,75 @@
+{
+ "paper": "1902.09237",
+ "corpus": "corpus-6",
+ "model": "openai/gpt-oss-120b",
+ "request_kind": "rename",
+ "request": "Rename the label `tabb` to a clearer name, and update every place that refers to it.",
+ "usage": {
+  "prompt_tokens": 13998,
+  "completion_tokens": 947,
+  "total_tokens": 14945,
+  "prompt_tokens_details": {
+   "cached_tokens": 333,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 637,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "edits": 3,
+ "placed": 1,
+ "refused": 2,
+ "refused_items": [
+  {
+   "kind": "sub",
+   "old": "\\caption{Orbits, total mass, and quality controls published for the GJ\\\\,9830 system, compared with the orbital solution calculated in this work.} @id(tabb)",
+   "new": "\\caption{Orbits, total mass, and quality controls published for the GJ\\\\,9830 system, compared with the orbital solution calculated in this work.} @id(tab:orbit)",
+   "why": "Rename label 'tabb' to a clearer, descriptive name 'tab:orbit'."
+  },
+  {
+   "kind": "sub",
+   "old": "...the orbital parameters are listed in Table~@ref(tabb).",
+   "new": "...the orbital parameters are listed in Table~@ref(tab:orbit).",
+   "why": "Update reference to the renamed label."
+  }
+ ],
+ "proposals": 1,
+ "records": 1,
+ "kinds": [
+  "sub"
+ ],
+ "pending_exit": 1,
+ "pending_errors": [
+  [
+   "XT1003",
+   "tab:orbit"
+  ]
+ ],
+ "reject_all_restores": true,
+ "sidecar": "version = 1\ndocument = \"RAA-2019-0024.xtex\"\n\n[[revision]]\nid = \"c1\"\nkind = \"sub\"\nauthor = \"assistant:openai/gpt-oss-120b\"\nat = \"2026-12-03T15:00:00Z\"\nmessage = \"Update reference to the renamed label.\"\n",
+ "accept_exit": 0,
+ "final_latex_errors": false,
+ "introduced": {
+  "ref": [
+   "tab:orbit"
+  ],
+  "cite": [],
+  "dup": [],
+  "word": []
+ },
+ "caught": {
+  "ref": [
+   "tab:orbit"
+  ],
+  "cite": [],
+  "dup": [],
+  "word": []
+ },
+ "werror_baseline_fails": false,
+ "werror_signals": true,
+ "false_alarms": [],
+ "other_errors": []
+}

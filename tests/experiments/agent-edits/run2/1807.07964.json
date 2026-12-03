@@ -1,0 +1,39 @@
+{
+ "paper": "1807.07964",
+ "corpus": "corpus-6",
+ "model": "openai/gpt-oss-120b",
+ "request_kind": "remove",
+ "request": "Shorten the paper by removing the section titled \"QA Model with Sentence Gate\" entirely; keep the rest of the paper consistent.",
+ "usage": {
+  "prompt_tokens": 10749,
+  "completion_tokens": 3546,
+  "total_tokens": 14295,
+  "prompt_tokens_details": {
+   "cached_tokens": 333,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1518,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "edits": 2,
+ "placed": 0,
+ "refused": 2,
+ "refused_items": [
+  {
+   "kind": "sub",
+   "old": "This proposed algorithm is widely applicable to the passage and the question encoding processes in various existing QA models by replacing the word-level encoding module output with our sentence-gated word representations $\\left\\{ u_{t}^{P}\\right\\} _{t=1}^{M}$, as will be discussed in Section~\\ref{sec: baselines}.",
+   "new": "This proposed algorithm is widely applicable to the passage and the question encoding processes in various existing QA models by replacing the word-level encoding module output with our sentence-gated word representations $\\left\\{ u_{t}^{P}\\right\\} _{t=1}^{M}$, as will be discussed later.",
+   "why": "The referenced section \"QA Model with Sentence Gate\" is being removed, so the citation to it must be eliminated to avoid a dangling reference."
+  },
+  {
+   "kind": "del",
+   "old": "\\section{QA Model with Sentence Gate}\n\\label{sec: baselines}\nThis section discusses how we extend existing QA models using our proposed sentence gating networks. Specifically, we select two QA models: Match-LSTM with Answer Pointer~@cite(wang2017machine) and Gated-Attention Reader~@cite(dhingra2017gated). ~\\footnote{All the implemented codes will be released upon acceptance.}\n%All the program codes will be released upon acceptance and we will also upload some selected trained models in the spirit of reproducible research.\n\n\\subsection{Match-LSTM with Answer Pointer}\n\n\\paragraph{Model Description}\nTo extend Match-LSTM with Answer Pointer (Match-LSTM), we first generate  gated word representations ${\\left\\{u^{P}_{t}\\right\\}_{t=1}^{M}}$ (Eq.~@ref(eq:u_ij)) and encode question word representations ${\\left\\{h_{t}^{Q}\\right\\}_{t=1}^{N}}$ using our approach. Next, a bi-directional match-LSTM~@cite(wang2016machine) layer computes attention weights over the entire encoded question word vectors for each encoded passage word, which produces hidden word representations that reflects its relevance to the question. From these vectors, an answer pointer layer selects the final answer span. \n\nOn the other model originally uses BiGRU to encode the passage and the question words, and the outputs are then fed to the match-LSTM layer. As illustrated in Section~\\ref{sec: experiment}, we compare our extended model with the original model. \n\n\\subsection{Gated-Attention Reader}\n@id(sec:GA_Reader)\n\\paragraph{Model Description} Gated-Attention Reader (GA Reader) is based on a multi-hop architecture and an attention mechanism. We impose our question-aware sentence gating networks across the hops in this model. Specifically, in the $k$-th hop out of $K$ hops, our algorithm first generates gated word vectors $\\left(\\left\\{u_{t}^{P}\\right\\} _{t=1}^{M}\\right)^{(k)}$ and encoded question word vectors $\\left(\\left\\{ h_{t}^{Q}\\right\\} _{t=1}^{N}\\right)^{(k)}$. They are fed to the Gated-Attention module where each word vector in the passage incorporates the matching information from the entire question words. In the last hop, an attention-sum module ~@cite(kadlec2016text) selects the answer based on a probability distribution over the given candidates. \n\nSimilar to Match-LSTM, this model originally uses BiGRU to encode words in the passage and those in the question, and then the gated-attention module takes these outputs as inputs. This model will also be compared with its extension with our proposed module in Section ~\\ref{sec: experiment}.\n\n\\begin{table}[t]\n\\begin{center}\n\\begin{tabular}{cccc}\n\\toprule\n \\textbf{Model}    & \\textbf{EM} & \\textbf{F1} \\\\\n\\midrule\n\\begin{tabular}{c}{}Match-LSTM\\\\~@cite(wang2017machine)\\end{tabular} & $ 0.6474$ & $ 0.7374$\\\\\n\\\\[-0.9em]\n\\begin{tabular}{c}{}Match-LSTM\\\\(Our implementation)\\end{tabular} & $0.6661$ & $0.7606$\\\\\n\\\\[-0.9em]\n\\begin{tabular}{c}{}\\textbf{Match-LSTM}\\\\\\textbf{+ Sentence gate}\\end{tabular} & \\textbf{0.6814} & \\textbf{0.7736} \\\\\n\\\\[-0.9em]\n\\bottomrule\n\\end{tabular*}\n\\caption{@id(table:squad_performance)Performance comparisons of the question-aware sentence gate over the baseline Match-LSTM on SQuAD dataset.}\n\\end{center}\n\\end{table}\n\n\\begin{table*}[t]\n\\begin{center}\n\\begin{tabular}{ccccc}\n\\toprule\n\\textbf{Model }& \\textbf{WDW dev} & \\textbf{WDW test} & \\textbf{WDW-R dev} & \\textbf{WDW-R test} \\\\\n\\midrule\nGA Reader~@cite(dhingra2017gated)& 0.716& \\textbf{0.712} &  0.726&0.726\\\\\n\\\\[-0.9em]\nGA Reader (Our implementation)&0.717 &0.710& 0.722& 0.712\\\\\n\\\\[-0.9em]\n\\begin{tabular}[c]{@{}c@{}}\\textbf{GA Reader}\\\\ \\textbf{+ Sentence gate}\\end{tabular} &\\textbf{0.722} & \\textbf{0.712} & \\textbf{0.733}& \\textbf{0.727}\\\\\n\\\\[-0.9em]\n\\bottomrule\n\\end{tabular}\n\\caption{@id(table:cloze_performance)Performance comparisons of our question-aware sentence gate over the baseline GA Reader on WDW and WDW-R datasets.}\n\\end{center}\n\\end{table*}\n\n\\begin{table}[t]\n\\begin{center}\n\\begin{tabular}{ccc}  \n\\toprule\n \\textbf{Match-LSTM}    & \\textbf{EM} & \\textbf{F1} \\\\\n\\midrule\nBiGRU-last & $ 0.6720$ & $ 0.7620$\\\\\nMax pooling  & $ 0.6762$ & $ 0.7698$\\\\\nInner attention & $ 0.6764$ & $ 0.7697$\\\\\n\\textbf{Average pooling}  & \\textbf{0.6814} & \\textbf{0.7736}\\\\\n\\bottomrule\n\\end{tabular}\n\\caption{@id(table:sent_encoding_methods)Performance comparisons on different sentence encoding methods.}\n\\end{center}\n\\end{table}\n\n\\begin{table}[t]\n\\begin{center}\n\\begin{tabular}{ccc}  \n\\toprule\n \\textbf{Match-LSTM}    & \\textbf{EM} & \\textbf{F1} \\\\\n\\midrule\nConcatenation  & $ 0.6484$ & $ 0.7446$\\\\\nScalar gate  & $ 0.6738$ & $ 0.7655$\\\\\nVector gate & $ 0.6724$ & $ 0.7675$\\\\\nConcatenation + Matching & $ 0.6129$ & $ 0.7105$\\\\\nScalar gate + Matching & $ 0.6747$ & $ 0.7686$\\\\\n\\textbf{Vector gate + Matching} & \\textbf{0.6814} & \\textbf{0.7736}\\\\\n\\bottomrule\n\\end{tabular}\n\\caption{@id(table:ablations)Performance comparisons over sentence matching and gating methods. \\textit{Matching} refers to the sentence matching module illustrated in section~@ref(sec:sent_match).}\n\\end{center}\n\\end{table}\n\n\\begin{figure*}[t]\n@id(sent_length_analysis)\n\\centering \n\\includegraphics[width=0.95\\textwidth]{sent_length_analysis}\n\\vspace*{-3mm}\\caption{Performance comparisons depending on various sentence lengths in SQuAD for (a) and (b) and WDW datasets for (c).} @id(fig:sentence_length)\n\\end{figure*}",
+   "why": "The entire \"QA Model with Sentence Gate\" section (including its subsections, tables, and figures) is removed to shorten the paper as requested."
+  }
+ ],
+ "skipped": "no edit could be placed"
+}

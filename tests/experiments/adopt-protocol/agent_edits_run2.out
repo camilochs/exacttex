@@ -1,0 +1,23 @@
+model: openai/gpt-oss-120b
+papers: 40
+edited: 33
+edits returned: 57
+proposals placed: 51
+edits refused: 6
+defects introduced: 25
+papers with a defect introduced: 7
+defects caught while pending: 24
+false alarms: 0
+other errors: 0
+rejecting every proposal restores the paper: 32
+latexmk -Werror signals the edit: 7
+introduced ref: 5
+introduced cite: 0
+introduced dup: 20
+introduced word: 0
+skipped: no edit could be placed: 6
+skipped: no request fits: 1
+request merge: 13
+request pointer: 5
+request rename: 8
+request remove: 7

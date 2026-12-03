@@ -1,0 +1,55 @@
+{
+ "paper": "2103.09297",
+ "corpus": "corpus-7",
+ "model": "openai/gpt-oss-120b",
+ "request_kind": "merge",
+ "request": "Merge the section titled \"Transforming spherical images\" and the section after it, \"Interpolation\", into one section titled \"Transforming spherical images\".",
+ "usage": {
+  "prompt_tokens": 7191,
+  "completion_tokens": 701,
+  "total_tokens": 7892,
+  "prompt_tokens_details": {
+   "cached_tokens": 333,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 509,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "edits": 3,
+ "placed": 3,
+ "refused": 0,
+ "refused_items": [],
+ "proposals": 3,
+ "records": 3,
+ "kinds": [
+  "sub",
+  "del",
+  "del"
+ ],
+ "pending_exit": 0,
+ "pending_errors": [],
+ "reject_all_restores": true,
+ "sidecar": "version = 1\ndocument = \"spherical.xtex\"\n\n[[revision]]\nid = \"c1\"\nkind = \"sub\"\nauthor = \"assistant:openai/gpt-oss-120b\"\nat = \"2026-12-03T15:00:00Z\"\nmessage = \"The Interpolation section is merged into the Transforming spherical images section, so references should point to the remaining section label.\"\n\n[[revision]]\nid = \"c2\"\nkind = \"del\"\nauthor = \"assistant:openai/gpt-oss-120b\"\nat = \"2026-12-03T15:00:00Z\"\nmessage = \"The Interpolation section header is removed to merge its content into the Transforming spherical images section.\"\n\n[[revision]]\nid = \"c3\"\nkind = \"del\"\nauthor = \"assistant:openai/gpt-oss-120b\"\nat = \"2026-12-03T15:00:00Z\"\nmessage = \"The label for the now\u2011removed Interpolation section is no longer needed after merging.\"\n",
+ "accept_exit": 0,
+ "final_latex_errors": false,
+ "introduced": {
+  "ref": [],
+  "cite": [],
+  "dup": [],
+  "word": []
+ },
+ "caught": {
+  "ref": [],
+  "cite": [],
+  "dup": [],
+  "word": []
+ },
+ "werror_baseline_fails": false,
+ "werror_signals": false,
+ "false_alarms": [],
+ "other_errors": []
+}

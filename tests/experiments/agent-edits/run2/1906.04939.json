@@ -1,0 +1,53 @@
+{
+ "paper": "1906.04939",
+ "corpus": "corpus-7",
+ "model": "openai/gpt-oss-120b",
+ "request_kind": "remove",
+ "request": "Shorten the paper by removing the section titled \"Quantum theory: states and observables\" entirely; keep the rest of the paper consistent.",
+ "usage": {
+  "prompt_tokens": 3749,
+  "completion_tokens": 1137,
+  "total_tokens": 4886,
+  "prompt_tokens_details": {
+   "cached_tokens": 333,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 177,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "edits": 1,
+ "placed": 1,
+ "refused": 0,
+ "refused_items": [],
+ "proposals": 1,
+ "records": 1,
+ "kinds": [
+  "del"
+ ],
+ "pending_exit": 0,
+ "pending_errors": [],
+ "reject_all_restores": true,
+ "sidecar": "version = 1\ndocument = \"sigma20-020.xtex\"\n\n[[revision]]\nid = \"c1\"\nkind = \"del\"\nauthor = \"assistant:openai/gpt-oss-120b\"\nat = \"2026-12-03T15:00:00Z\"\nmessage = \"The request is to shorten the paper by removing the entire section titled 'Quantum theory: states and observables' while keeping the rest of the paper consistent.\"\n",
+ "accept_exit": 0,
+ "final_latex_errors": false,
+ "introduced": {
+  "ref": [],
+  "cite": [],
+  "dup": [],
+  "word": []
+ },
+ "caught": {
+  "ref": [],
+  "cite": [],
+  "dup": [],
+  "word": []
+ },
+ "werror_baseline_fails": false,
+ "werror_signals": false,
+ "false_alarms": [],
+ "other_errors": []
+}

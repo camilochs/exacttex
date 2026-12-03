@@ -1,13 +1,13 @@
-papers compared (LaTeX builds a PDF without errors): 338
+papers compared (LaTeX builds a PDF without errors, within the time limit): 336
 1. class of every declaration the converted papers hold, against LaTeX's .aux
    agree: 6433
    differ: 109
    unknown type: 2065
-   no anchor in the .aux: 503
+   no anchor in the .aux: 473
    differ: ('1607.08116', 'PCM', 'equation', 'table.5')
    differ: ('1606.07268', 'ineq:assumption3_l2_risk', 'equation', 'Item.3')
-   differ: ('1807.07964', 'sent_length_analysis', 'figure', 'table.5')
    differ: ('1807.08142', 'Architecture', 'figure', 'Item.14')
+   differ: ('1807.07964', 'sent_length_analysis', 'figure', 'table.5')
    differ: ('1807.10380', 'tab:continued', 'table', 'subsection.8.2')
    differ: ('1901.05116', 'fig:rf_schematic', 'figure', 'subsection.4.2')
    differ: ('1901.05116', 'fig:roc_schematic', 'figure', 'subsection.4.4')
@@ -114,57 +114,32 @@ papers compared (LaTeX builds a PDF without errors): 338
    differ: ('2404.03275', 'alg:for_end', 'algorithm', 'AlgoLine.1.9')
    differ: ('2404.03275', 'alg:init', 'algorithm', 'AlgoLine.1.1')
 2. problems LaTeX's log reports, and what the check does
-   citation|silent: annotated, not reported: 71 in 2 papers
-   citation|silent: bibliography unavailable: 36 in 1 papers
-   citation|silent: left as LaTeX by the converter: 24 in 4 papers
+   citation|silent: annotated, not reported: 3 in 1 papers
+   citation|silent: left as LaTeX by the converter: 4 in 3 papers
    citation|stopped: 9 in 4 papers
    duplicate|silent: annotated, not reported: 4 in 4 papers
    duplicate|silent: left as LaTeX by the converter: 17 in 8 papers
    duplicate|stopped: 37 in 24 papers
    reference|advisory: 1 in 1 papers
-   reference|silent: annotated, not reported: 11 in 3 papers
-   reference|silent: left as LaTeX by the converter: 10 in 5 papers
+   reference|silent: annotated, not reported: 9 in 2 papers
+   reference|silent: left as LaTeX by the converter: 7 in 4 papers
    reference|stopped: 1 in 1 papers
-   annotated, not reported: ('1907.08906', 'reference', 'constr:atmost-k1', 'silent: annotated, not reported')
-   annotated, not reported: ('1907.08906', 'reference', 'constr:fractional', 'silent: annotated, not reported')
    annotated, not reported: ('1907.08906', 'reference', 'constr:cover-ej', 'silent: annotated, not reported')
+   annotated, not reported: ('1907.08906', 'reference', 'constr:atmost-k1', 'silent: annotated, not reported')
    annotated, not reported: ('1907.08906', 'reference', 'constr:blue-cover1', 'silent: annotated, not reported')
-   annotated, not reported: ('2108.06686', 'citation', 'abeles_1982', 'silent: annotated, not reported')
-   annotated, not reported: ('2108.06686', 'citation', 'amit1985spin', 'silent: annotated, not reported')
-   annotated, not reported: ('2108.06686', 'citation', 'amit1992modeling', 'silent: annotated, not reported')
-   annotated, not reported: ('2108.06686', 'citation', 'azouz:2000', 'silent: annotated, not reported')
-   annotated, not reported: ('2108.06686', 'citation', 'azouz:99', 'silent: annotated, not reported')
-   annotated, not reported: ('2108.06686', 'citation', 'berg:alpha', 'silent: annotated, not reported')
-   annotated, not reported: ('2108.06686', 'citation', 'berthouze10', 'silent: annotated, not reported')
-   annotated, not reported: ('2108.06686', 'citation', 'borgers2005ei', 'silent: annotated, not reported')
-   annotated, not reported: ('2108.06686', 'citation', 'buendia_2021_prr', 'silent: annotated, not reported')
-   annotated, not reported: ('2108.06686', 'citation', 'buz:osc', 'silent: annotated, not reported')
-   annotated, not reported: ('2108.06686', 'citation', 'buz_2012_gamma', 'silent: annotated, not reported')
-   annotated, not reported: ('2108.06686', 'citation', 'buz_syntax', 'silent: annotated, not reported')
-   annotated, not reported: ('2108.06686', 'citation', 'cabral_2017_neuroim', 'silent: annotated, not reported')
-   annotated, not reported: ('2108.06686', 'citation', 'chow1998sync', 'silent: annotated, not reported')
-   annotated, not reported: ('2108.06686', 'citation', 'clayton_2017_alpha', 'silent: annotated, not reported')
-   annotated, not reported: ('2108.06686', 'citation', 'corticonics', 'silent: annotated, not reported')
-   annotated, not reported: ('2108.06686', 'citation', 'ddemartino_jphys_2019', 'silent: annotated, not reported')
-   annotated, not reported: ('2108.06686', 'citation', 'deco_2017_scirep', 'silent: annotated, not reported')
-   annotated, not reported: ('2108.06686', 'citation', 'disanto_2018_pnas', 'silent: annotated, not reported')
-   annotated, not reported: ('2108.06686', 'citation', 'ellis1978curie', 'silent: annotated, not reported')
-   annotated, not reported: ('2108.06686', 'citation', 'fakete2021scirep', 'silent: annotated, not reported')
-   annotated, not reported: ('2108.06686', 'citation', 'fl2012', 'silent: annotated, not reported')
-   annotated, not reported: ('2108.06686', 'citation', 'fl2013', 'silent: annotated, not reported')
-   annotated, not reported: ('2108.06686', 'citation', 'fl2014_epjst', 'silent: annotated, not reported')
-   annotated, not reported: ('2108.06686', 'citation', 'fl2020_lrtc', 'silent: annotated, not reported')
-   annotated, not reported: ('2108.06686', 'citation', 'fl2020jneurosci', 'silent: annotated, not reported')
-   annotated, not reported: ('2108.06686', 'citation', 'fl_book_19', 'silent: annotated, not reported')
-   annotated, not reported: ('2108.06686', 'citation', 'fontanele_2019_prl', 'silent: annotated, not reported')
-   annotated, not reported: ('2108.06686', 'citation', 'fraiman12', 'silent: annotated, not reported')
-   annotated, not reported: ('2108.06686', 'citation', 'freyer_2009', 'silent: annotated, not reported')
-   annotated, not reported: ('2108.06686', 'citation', 'freyer_2012_jneuro', 'silent: annotated, not reported')
-   annotated, not reported: ('2108.06686', 'citation', 'frontiers', 'silent: annotated, not reported')
-   annotated, not reported: ('2108.06686', 'citation', 'gardiner:stoch', 'silent: annotated, not reported')
-   annotated, not reported: ('2108.06686', 'citation', 'henze2001_spikeths', 'silent: annotated, not reported')
-   annotated, not reported: ('2108.06686', 'citation', 'hopfield1982neural', 'silent: annotated, not reported')
-   annotated, not reported: ('2108.06686', 'citation', 'iit:ava', 'silent: annotated, not reported')
+   annotated, not reported: ('1907.08906', 'reference', 'constr:fractional', 'silent: annotated, not reported')
+   annotated, not reported: ('2107.13894', 'duplicate', 'var-1', 'silent: annotated, not reported')
+   annotated, not reported: ('2406.15667', 'citation', 'armstrong/kolesar:2021', 'silent: annotated, not reported')
+   annotated, not reported: ('2406.15667', 'citation', 'bandi/nguyen:2003', 'silent: annotated, not reported')
+   annotated, not reported: ('2406.15667', 'citation', 'lewis:2020', 'silent: annotated, not reported')
+   annotated, not reported: ('1604.01426', 'duplicate', 'f-rt', 'silent: annotated, not reported')
+   annotated, not reported: ('2004.00379', 'duplicate', 'sunstein2009conspiracy', 'silent: annotated, not reported')
+   annotated, not reported: ('2203.15263', 'duplicate', 'source', 'silent: annotated, not reported')
+   annotated, not reported: ('2412.01114', 'reference', 'eq:demo_reward', 'silent: annotated, not reported')
+   annotated, not reported: ('2412.01114', 'reference', 'eq:goals', 'silent: annotated, not reported')
+   annotated, not reported: ('2412.01114', 'reference', 'eq:demo_pot', 'silent: annotated, not reported')
+   annotated, not reported: ('2412.01114', 'reference', 'eq:sinle_pot', 'silent: annotated, not reported')
+   annotated, not reported: ('2412.01114', 'reference', 'eq:reshaped_reward', 'silent: annotated, not reported')
 3. latexmk -Werror on the planted-defect sample, clean papers where it already fails
    1401.8008: none of the three (LaTeX errors in the log run)
    1510.06480: none of the three (LaTeX errors in the log run)

@@ -91,7 +91,8 @@ def main():
             pid = p.stem; lp = C / "L1-latex-log" / "out" / f"{pid}.json"
             if not lp.exists(): continue
             log = json.load(open(lp))
-            if log["pdf"] and not log["latex_errors"] and json.load(open(p)).get("main"): jobs.append((corpus, pid))
+            # a run that timed out left the log of an early pass, which reports what a full build resolves
+            if log["pdf"] and not log["latex_errors"] and log.get("exit") != "timeout" and json.load(open(p)).get("main"): jobs.append((corpus, pid))
     WORK.mkdir(exist_ok=True)
     cls = collections.Counter(); cov = collections.Counter(); mism = []; silent = []; per_paper = collections.defaultdict(set)
     with multiprocessing.Pool(8) as pool:
@@ -101,7 +102,7 @@ def main():
                 cov[k] += v
                 if v: per_paper[k].add(r["paper"])
     shutil.rmtree(WORK, ignore_errors=True)
-    print(f"papers compared (LaTeX builds a PDF without errors): {len(jobs)}")
+    print(f"papers compared (LaTeX builds a PDF without errors, within the time limit): {len(jobs)}")
     print("1. class of every declaration the converted papers hold, against LaTeX's .aux")
     for k in ("agree", "differ", "unknown type", "no anchor in the .aux"): print(f"   {k}: {cls[k]}")
     for m in mism: print(f"   differ: {m}")

@@ -1,0 +1,53 @@
+{
+ "paper": "1804.01590",
+ "corpus": "corpus-7",
+ "model": "openai/gpt-oss-120b",
+ "request_kind": "pointer",
+ "request": "Add one sentence at the end of the introduction that points the reader to the paper's main table of results and to its most important figure, by reference.",
+ "usage": {
+  "prompt_tokens": 11569,
+  "completion_tokens": 542,
+  "total_tokens": 12111,
+  "prompt_tokens_details": {
+   "cached_tokens": 333,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 395,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "edits": 1,
+ "placed": 1,
+ "refused": 0,
+ "refused_items": [],
+ "proposals": 1,
+ "records": 1,
+ "kinds": [
+  "add"
+ ],
+ "pending_exit": 0,
+ "pending_errors": [],
+ "reject_all_restores": true,
+ "sidecar": "version = 1\ndocument = \"manuscript.xtex\"\n\n[[revision]]\nid = \"c1\"\nkind = \"add\"\nauthor = \"assistant:openai/gpt-oss-120b\"\nat = \"2026-12-03T15:00:00Z\"\nmessage = \"Provides the reader with a direct pointer to the primary results table and key figure at the end of the introduction.\"\n",
+ "accept_exit": 0,
+ "final_latex_errors": false,
+ "introduced": {
+  "ref": [],
+  "cite": [],
+  "dup": [],
+  "word": []
+ },
+ "caught": {
+  "ref": [],
+  "cite": [],
+  "dup": [],
+  "word": []
+ },
+ "werror_baseline_fails": false,
+ "werror_signals": false,
+ "false_alarms": [],
+ "other_errors": []
+}
