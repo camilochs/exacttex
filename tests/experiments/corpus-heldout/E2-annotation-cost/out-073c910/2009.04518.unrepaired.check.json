@@ -1,0 +1,25 @@
+{
+ "coverage": 0.02293,
+ "bibliography": {
+  "state": "complete",
+  "entries": 39
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 9014,
+    "length": 19,
+    "line": 92,
+    "column": 290
+   },
+   "message": "`@ref(fig1tortoises)` is inside an argument of `\\cite`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

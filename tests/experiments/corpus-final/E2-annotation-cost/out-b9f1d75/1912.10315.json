@@ -1,0 +1,105 @@
+{
+ "paper": "1912.10315",
+ "main": "main_FTN_PDA_Letters.tex",
+ "files": [
+  {
+   "file": "main_FTN_PDA_Letters.tex",
+   "chars_before": 22520,
+   "chars_after": 22540,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "intro.tex",
+   "chars_before": 8207,
+   "chars_after": 8207,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "model.tex",
+   "chars_before": 10436,
+   "chars_after": 10409,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "proposed.tex",
+   "chars_before": 23378,
+   "chars_after": 23333,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sim.tex",
+   "chars_before": 4571,
+   "chars_after": 4556,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "conclusion.tex",
+   "chars_before": 1071,
+   "chars_after": 1068,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 6,
+ "chars_before": 70183,
+ "chars_after": 70113,
+ "delta_pct": -0.09973925309547896,
+ "unrepaired": {
+  "chars_after": 70113,
+  "chars_before": 70183,
+  "converted_files": 6,
+  "check_exit": 0,
+  "coverage": 0.026871,
+  "bibliography": {
+   "state": "complete",
+   "entries": 382
+  },
+  "errors": 0,
+  "advisories": 0,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.09973925309547896
+ },
+ "stats": {
+  "cite_cmds_live": 48,
+  "cite_keys_live": 51,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 3,
+  "other_cite_cmds": 0,
+  "labels_live": 30,
+  "labels_outside_grammar": 0,
+  "refs_live": 22,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 8,
+  "float_envs": 8,
+  "cite_cmds_annotated": 45,
+  "cite_keys_annotated": 45,
+  "ids_annotated": 30,
+  "refs_annotated": 22,
+  "inputs_root": 5,
+  "inputs_imported": 5,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.026871,
+ "bibliography": {
+  "state": "complete",
+  "entries": 382
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

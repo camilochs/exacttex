@@ -1,0 +1,104 @@
+{
+ "paper": "2011.10616",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 6,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/Introduction.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 4,
+   "reason": ""
+  },
+  {
+   "file": "sections/Related.tex",
+   "converted": true,
+   "citations": 8,
+   "citation_keys": 8,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 6,
+   "reason": ""
+  },
+  {
+   "file": "sections/Method.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 5,
+   "refs": 2,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "sections/Covid.tex",
+   "converted": true,
+   "citations": 4,
+   "citation_keys": 4,
+   "ids": 3,
+   "refs": 2,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/Generalization.tex",
+   "converted": true,
+   "citations": 4,
+   "citation_keys": 4,
+   "ids": 12,
+   "refs": 7,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/Conclusions.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 13
+ },
+ "check_exit": 1,
+ "coverage": 0.02204,
+ "bibliography": {
+  "state": "complete",
+  "entries": 75
+ },
+ "errors": [
+  {
+   "code": "XT1020",
+   "name": "sine_inter_extra",
+   "file": "sections/Generalization.xtex",
+   "line": 51,
+   "message": "prose says `Table` but `sine_inter_extra` is a figure"
+  }
+ ],
+ "advisories": {}
+}

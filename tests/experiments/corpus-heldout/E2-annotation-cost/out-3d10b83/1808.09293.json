@@ -1,0 +1,88 @@
+{
+ "paper": "1808.09293",
+ "main": "SummaryA2RDv1.tex",
+ "files": [
+  {
+   "file": "SummaryA2RDv1.tex",
+   "chars_before": 17025,
+   "chars_after": 17010,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 17025,
+ "chars_after": 17010,
+ "delta_pct": -0.0881057268722467,
+ "unrepaired": {
+  "chars_after": 17007,
+  "chars_before": 17025,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.028036,
+  "bibliography": {
+   "state": "complete",
+   "entries": 19
+  },
+  "errors": 1,
+  "advisories": 1,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.10572687224669604
+ },
+ "stats": {
+  "cite_cmds_live": 16,
+  "cite_keys_live": 21,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 5,
+  "other_cite_cmds": 0,
+  "labels_live": 6,
+  "labels_outside_grammar": 0,
+  "refs_live": 6,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 6,
+  "cite_cmds_annotated": 11,
+  "cite_keys_annotated": 11,
+  "ids_annotated": 5,
+  "refs_annotated": 5,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 1,
+  "leaks_reverted": 1,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "SummaryA2RDv1.tex",
+   "line": 99,
+   "token": "@id(fig:InternetEcosystem)",
+   "wrapper": "?",
+   "context": "\\label{fig:InternetEcosystem}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "fig:InternetEcosystem",
+   "file": "SummaryA2RDv1.xtex",
+   "line": 92,
+   "message": "identifier `fig:InternetEcosystem` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:InternetEcosystem} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.026444,
+ "bibliography": {
+  "state": "complete",
+  "entries": 19
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

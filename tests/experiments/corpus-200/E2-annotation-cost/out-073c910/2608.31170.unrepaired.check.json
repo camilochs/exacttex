@@ -1,0 +1,25 @@
+{
+ "coverage": 0.018788,
+ "bibliography": {
+  "state": "complete",
+  "entries": 15
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 21514,
+    "length": 18,
+    "line": 269,
+    "column": 41
+   },
+   "message": "`@cite(radford2022)` is inside an argument of `\\multirow`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

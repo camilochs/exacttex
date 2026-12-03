@@ -1,0 +1,500 @@
+{
+ "coverage": 0.045556,
+ "bibliography": {
+  "state": "complete",
+  "entries": 56
+ },
+ "diagnostics": [
+  {
+   "code": "XT1020",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "F1Eval",
+   "span": {
+    "file": "Pancreas_Segmentation_arXiv2016.xtex",
+    "offset": 63092,
+    "length": 4,
+    "line": 394,
+    "column": 970
+   },
+   "message": "prose says `Fig.` but `F1Eval` is a table",
+   "related": [
+    {
+     "message": "table declared here",
+     "span": {
+      "file": "Pancreas_Segmentation_arXiv2016.xtex",
+      "offset": 68668,
+      "length": 6,
+      "line": 427,
+      "column": 316
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Pancreas_Segmentation_arXiv2016.xtex",
+    "offset": 12214,
+    "length": 25,
+    "line": 158,
+    "column": 1754
+   },
+   "message": "`@cite(Modat2010,Wang2012)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Pancreas_Segmentation_arXiv2016.xtex",
+    "offset": 12449,
+    "length": 19,
+    "line": 158,
+    "column": 1989
+   },
+   "message": "`@cite(Zografos2015)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "Pancreas_Segmentation_arXiv2016.xtex",
+    "offset": 43385,
+    "length": 16,
+    "line": 303,
+    "column": 427
+   },
+   "message": "`@ref(subsec:Seg)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Pancreas_Segmentation_arXiv2016.xtex",
+    "offset": 43863,
+    "length": 15,
+    "line": 303,
+    "column": 905
+   },
+   "message": "`@cite(Roth2015)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Pancreas_Segmentation_arXiv2016.xtex",
+    "offset": 43944,
+    "length": 17,
+    "line": 303,
+    "column": 986
+   },
+   "message": "`@cite(Girshick14)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "Pancreas_Segmentation_arXiv2016.xtex",
+    "offset": 45374,
+    "length": 18,
+    "line": 312,
+    "column": 1019
+   },
+   "message": "`@ref(fig:ROCPatch)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "Pancreas_Segmentation_arXiv2016.xtex",
+    "offset": 51138,
+    "length": 18,
+    "line": 326,
+    "column": 1227
+   },
+   "message": "`@ref(sec:Results2)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Pancreas_Segmentation_arXiv2016.xtex",
+    "offset": 51325,
+    "length": 15,
+    "line": 326,
+    "column": 1414
+   },
+   "message": "`@cite(Roth2015)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Pancreas_Segmentation_arXiv2016.xtex",
+    "offset": 51623,
+    "length": 30,
+    "line": 326,
+    "column": 1712
+   },
+   "message": "`@cite(van2015off,barchest2015)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "Pancreas_Segmentation_arXiv2016.xtex",
+    "offset": 51840,
+    "length": 18,
+    "line": 326,
+    "column": 1929
+   },
+   "message": "`@ref(sec:Results2)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Pancreas_Segmentation_arXiv2016.xtex",
+    "offset": 52054,
+    "length": 27,
+    "line": 326,
+    "column": 2143
+   },
+   "message": "`@cite(Paisitkriangkrai2015)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Pancreas_Segmentation_arXiv2016.xtex",
+    "offset": 52111,
+    "length": 14,
+    "line": 326,
+    "column": 2200
+   },
+   "message": "`@cite(Lan2015)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "Pancreas_Segmentation_arXiv2016.xtex",
+    "offset": 55501,
+    "length": 16,
+    "line": 336,
+    "column": 1406
+   },
+   "message": "`@ref(subsec:CNN)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "Pancreas_Segmentation_arXiv2016.xtex",
+    "offset": 55560,
+    "length": 18,
+    "line": 336,
+    "column": 1465
+   },
+   "message": "`@ref(subsec:patch)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "Pancreas_Segmentation_arXiv2016.xtex",
+    "offset": 55590,
+    "length": 18,
+    "line": 336,
+    "column": 1495
+   },
+   "message": "`@ref(fig:ROCPatch)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Pancreas_Segmentation_arXiv2016.xtex",
+    "offset": 55780,
+    "length": 15,
+    "line": 336,
+    "column": 1685
+   },
+   "message": "`@cite(Roth2015)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "Pancreas_Segmentation_arXiv2016.xtex",
+    "offset": 56089,
+    "length": 12,
+    "line": 336,
+    "column": 1994
+   },
+   "message": "`@ref(F1Eval)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Pancreas_Segmentation_arXiv2016.xtex",
+    "offset": 56126,
+    "length": 30,
+    "line": 336,
+    "column": 2031
+   },
+   "message": "`@cite(van2015off,barchest2015)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "Pancreas_Segmentation_arXiv2016.xtex",
+    "offset": 63633,
+    "length": 24,
+    "line": 394,
+    "column": 1511
+   },
+   "message": "`@ref(fig:ComparisonF1F2)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Pancreas_Segmentation_arXiv2016.xtex",
+    "offset": 66064,
+    "length": 41,
+    "line": 399,
+    "column": 95
+   },
+   "message": "`@cite(Wang,Wolz,Chu,Wolz12,Shimizu,Okada)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Pancreas_Segmentation_arXiv2016.xtex",
+    "offset": 66339,
+    "length": 25,
+    "line": 399,
+    "column": 370
+   },
+   "message": "`@cite(Modat2010,Wang2012)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Pancreas_Segmentation_arXiv2016.xtex",
+    "offset": 75814,
+    "length": 14,
+    "line": 460,
+    "column": 3
+   },
+   "message": "`@cite(Shimizu)` is inside an argument of `\\centerline`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Pancreas_Segmentation_arXiv2016.xtex",
+    "offset": 75867,
+    "length": 12,
+    "line": 461,
+    "column": 2
+   },
+   "message": "`@cite(Okada)` is inside an argument of `\\centerline`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Pancreas_Segmentation_arXiv2016.xtex",
+    "offset": 75916,
+    "length": 11,
+    "line": 462,
+    "column": 3
+   },
+   "message": "`@cite(Wolz)` is inside an argument of `\\centerline`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Pancreas_Segmentation_arXiv2016.xtex",
+    "offset": 76021,
+    "length": 11,
+    "line": 463,
+    "column": 2
+   },
+   "message": "`@cite(Wolz)` is inside an argument of `\\centerline`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Pancreas_Segmentation_arXiv2016.xtex",
+    "offset": 76101,
+    "length": 13,
+    "line": 464,
+    "column": 2
+   },
+   "message": "`@cite(Wolz12)` is inside an argument of `\\centerline`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Pancreas_Segmentation_arXiv2016.xtex",
+    "offset": 76171,
+    "length": 11,
+    "line": 465,
+    "column": 3
+   },
+   "message": "`@cite(Wang)` is inside an argument of `\\centerline`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Pancreas_Segmentation_arXiv2016.xtex",
+    "offset": 76234,
+    "length": 10,
+    "line": 466,
+    "column": 2
+   },
+   "message": "`@cite(Chu)` is inside an argument of `\\centerline`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Pancreas_Segmentation_arXiv2016.xtex",
+    "offset": 77030,
+    "length": 25,
+    "line": 473,
+    "column": 288
+   },
+   "message": "`@cite(Modat2010,Wang2012)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

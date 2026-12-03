@@ -1,0 +1,39 @@
+{
+ "paper": "1809.02620",
+ "main": "D.wt2018.SPB.CDD.v3.accept.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "D.wt2018.SPB.CDD.v3.accept.tex",
+   "converted": true,
+   "citations": 8,
+   "citation_keys": 8,
+   "ids": 29,
+   "refs": 91,
+   "imports": 0,
+   "left": 83,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a star or an optional argument keeps the citation as written": 83
+ },
+ "check_exit": 1,
+ "coverage": 0.021046,
+ "bibliography": {
+  "state": "complete",
+  "entries": 42
+ },
+ "errors": [
+  {
+   "code": "XT1020",
+   "name": "eq:fit",
+   "file": "D.wt2018.SPB.CDD.v3.accept.xtex",
+   "line": 342,
+   "message": "prose says `Figure` but `eq:fit` is an equation"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

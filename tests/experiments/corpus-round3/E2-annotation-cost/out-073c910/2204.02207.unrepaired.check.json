@@ -1,0 +1,25 @@
+{
+ "coverage": 0.032215,
+ "bibliography": {
+  "state": "complete",
+  "entries": 84
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "D3DTv4.xtex",
+    "offset": 98656,
+    "length": 23,
+    "line": 2170,
+    "column": 17
+   },
+   "message": "`@cite(Bouchard:2018pem)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "paper": "1911.07831",
+ "main": "suezen19pse.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "suezen19pse.tex",
+   "converted": true,
+   "citations": 17,
+   "citation_keys": 17,
+   "ids": 11,
+   "refs": 9,
+   "imports": 0,
+   "left": 4,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 4
+ },
+ "check_exit": 0,
+ "coverage": 0.023142,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`pse.bib` did not parse \u2014 an entry delimiter `(` opened at line 109 is never closed"
+ },
+ "errors": [],
+ "advisories": {
+  "XT2001": 1
+ },
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "suezen19pse.tex": "identical"
+ }
+}

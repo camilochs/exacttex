@@ -1,0 +1,139 @@
+{
+ "paper": "2410.14383",
+ "main": "root.tex",
+ "files": [
+  {
+   "file": "root.tex",
+   "chars_before": 37864,
+   "chars_after": 37837,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 37864,
+ "chars_after": 37837,
+ "delta_pct": -0.0713078385801817,
+ "unrepaired": {
+  "chars_after": 37816,
+  "chars_before": 37864,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.047827,
+  "bibliography": {
+   "state": "complete",
+   "entries": 93
+  },
+  "errors": 2,
+  "advisories": 7,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.1267694908092119
+ },
+ "stats": {
+  "cite_cmds_live": 31,
+  "cite_keys_live": 32,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 16,
+  "labels_outside_grammar": 0,
+  "refs_live": 19,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 8,
+  "cite_cmds_annotated": 30,
+  "cite_keys_annotated": 32,
+  "ids_annotated": 9,
+  "refs_annotated": 18,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 2,
+  "leaks_reverted": 7,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "root.tex",
+   "line": 150,
+   "token": "@id(fig-asymmetrical-env)",
+   "wrapper": "?",
+   "context": "\\subfigure[]{\\includegraphics[angle=90, width=0.18\\linewidth]{res/envs/asym_env.pdf}\\label{fig-asymmetrical-env}}\\hspace{0.25em}"
+  },
+  {
+   "file": "root.tex",
+   "line": 151,
+   "token": "@id(fig-maze-env)",
+   "wrapper": "?",
+   "context": "\\subfigure[]{\\includegraphics[angle=90, width=0.18\\linewidth]{res/envs/maze_env.pdf}\\label{fig-maze-env}}\\hspace{0.25em}"
+  },
+  {
+   "file": "root.tex",
+   "line": 152,
+   "token": "@id(fig-single-env)",
+   "wrapper": "?",
+   "context": "\\subfigure[]{\\includegraphics[angle=90, width=0.18\\linewidth]{res/envs/single_env.pdf}\\label{fig-single-env}}\\hspace{0.25em}"
+  },
+  {
+   "file": "root.tex",
+   "line": 153,
+   "token": "@id(fig-symmetrical-env)",
+   "wrapper": "?",
+   "context": "\\subfigure[]{\\includegraphics[angle=90, width=0.18\\linewidth]{res/envs/sym_env.pdf}\\label{fig-symmetrical-env}}\\hspace{0.25em}"
+  },
+  {
+   "file": "root.tex",
+   "line": 154,
+   "token": "@id(fig-two-env)",
+   "wrapper": "?",
+   "context": "\\subfigure[]{\\includegraphics[angle=90, width=0.18\\linewidth]{res/envs/two_env.pdf}\\label{fig-two-env}}"
+  },
+  {
+   "file": "root.tex",
+   "line": 248,
+   "token": "@id(fig-real-env)",
+   "wrapper": "?",
+   "context": "\\subfigure[]{\\usebox{\\envfig}\\label{fig-real-env}}\\hspace{0.5em}"
+  },
+  {
+   "file": "root.tex",
+   "line": 249,
+   "token": "@id(fig-turtlebot)",
+   "wrapper": "?",
+   "context": "\\subfigure[]{\\includegraphics[height=\\ht\\envfig]{res/tb.jpg}\\label{fig-turtlebot}}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "fig-symmetrical-env",
+   "file": "root.xtex",
+   "line": 168,
+   "message": "identifier `fig-symmetrical-env` is not declared",
+   "classification": "compiler-unreachable: \\label{fig-symmetrical-env} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1005",
+   "name": "bettiniHeterogeneousMultiRobotReinforcement2023",
+   "file": "root.xtex",
+   "line": 168,
+   "message": "citation key `bettiniHeterogeneousMultiRobotReinforcement2023` is not in the bibliography \u2014 did you mean `bettiniHeterogeneousMultirobotReinforcement2023`?",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.045713,
+ "bibliography": {
+  "state": "complete",
+  "entries": 93
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

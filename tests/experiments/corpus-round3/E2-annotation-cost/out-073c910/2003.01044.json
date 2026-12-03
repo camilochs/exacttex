@@ -1,0 +1,564 @@
+{
+ "paper": "2003.01044",
+ "main": "mdpg_ice.tex",
+ "files": [
+  {
+   "file": "mdpg_ice.tex",
+   "chars_before": 137066,
+   "chars_after": 136940,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 137066,
+ "chars_after": 136940,
+ "delta_pct": -0.09192651715232078,
+ "unrepaired": {
+  "chars_after": 136814,
+  "chars_before": 137066,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.058135,
+  "bibliography": {
+   "state": "complete",
+   "entries": 58
+  },
+  "errors": 15,
+  "advisories": 51,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.18385303430464156
+ },
+ "stats": {
+  "cite_cmds_live": 110,
+  "cite_keys_live": 160,
+  "cite_with_optarg_or_star": 16,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 84,
+  "labels_outside_grammar": 0,
+  "refs_live": 122,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 21,
+  "cite_cmds_annotated": 93,
+  "cite_keys_annotated": 143,
+  "ids_annotated": 42,
+  "refs_annotated": 99,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 15,
+  "leaks_reverted": 51,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "mdpg_ice.tex",
+   "line": 481,
+   "token": "@id(fig:mdg-ice-convergence-linear-advection-p-minus-one)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:mdg-ice-convergence-linear-advection-p-minus-one}Convergence"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 484,
+   "token": "@ref(eq:advection-1d-weak-form-p-test-space-MESH-DEPENDENT)",
+   "wrapper": "?",
+   "context": "test space given by weak formulation~(\\ref{eq:advection-1d-weak-form-p-test-space-MESH-DEPENDENT})"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 486,
+   "token": "@ref(eq:advection-1d-weak-form-pm1-test-space-MESH-DEPENDENT)",
+   "wrapper": "?",
+   "context": "test space given by weak formulation~(\\ref{eq:advection-1d-weak-form-pm1-test-space-MESH-DEPENDENT}).]{\\begin{centering}"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 491,
+   "token": "@id(fig:mdg-ice-convergence-linear-advection-dpg)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:mdg-ice-convergence-linear-advection-dpg}Convergence of"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 494,
+   "token": "@ref(eq:advection-1d-weak-form-p-test-space-MESH-DEPENDENT)",
+   "wrapper": "?",
+   "context": "test space given by weak formulation~(\\ref{eq:advection-1d-weak-form-p-test-space-MESH-DEPENDENT})"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 496,
+   "token": "@ref(eq:advection-1d-weak-form-trial-to-test-MESH-DEPENDENT)",
+   "wrapper": "?",
+   "context": "formulation~(\\ref{eq:advection-1d-weak-form-trial-to-test-MESH-DEPENDENT}).]{\\begin{centering}"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1359,
+   "token": "@id(fig:steady-boundary-layer-convergence-static-mesh)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:steady-boundary-layer-convergence-static-mesh}Grid convergence"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1365,
+   "token": "@id(fig:steady-boundary-layer-convergence-dynamic-mesh)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:steady-boundary-layer-convergence-dynamic-mesh}Grid convergence"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1382,
+   "token": "@id(fig:steady-boundary-layer-convergence-p2)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:steady-boundary-layer-convergence-p2}LS-MDG-ICE($\\mathcal{P}_{2}$)"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1388,
+   "token": "@id(fig:steady-boundary-layer-convergence-p3)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:steady-boundary-layer-convergence-p3}LS-MDG-ICE($\\mathcal{P}_{3}$)"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1478,
+   "token": "@id(fig:burgers-steady-viscous-shock-p2-Re-0100)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:burgers-steady-viscous-shock-p2-Re-0100}LS-MDG-ICE$\\left(\\mathcal{P}_{2}\\right)$ ]{\\begin{centering}"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1483,
+   "token": "@id(fig:burgers-steady-viscous-shock-p4-Re-0100)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:burgers-steady-viscous-shock-p4-Re-0100}LS-MDG-ICE$\\left(\\mathcal{P}_{4}\\right)$ ]{\\begin{centering}"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1498,
+   "token": "@id(fig:burgers-steady-viscous-shock-p2-Re-1000)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:burgers-steady-viscous-shock-p2-Re-1000}LS-MDG-ICE$\\left(\\mathcal{P}_{2}\\right)$ ]{\\begin{centering}"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1503,
+   "token": "@id(fig:burgers-steady-viscous-shock-p4-Re-1000)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:burgers-steady-viscous-shock-p4-Re-1000}LS-MDG-ICE$\\left(\\mathcal{P}_{4}\\right)$ ]{\\begin{centering}"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1617,
+   "token": "@id(fig:entropy-waves-convergence-velocity-weighted-0_1)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:entropy-waves-convergence-velocity-weighted-0_1}Spatial"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1620,
+   "token": "@citep(Cor18)",
+   "wrapper": "?",
+   "context": "solver with an equal-order test space~\\citep{Cor18} ]{\\centering{}\\includegraphics[width=0.48\\linewidth]{entropy_waves_velocity_0_1_weighted_convergence}}\\subfl"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1620,
+   "token": "@id(fig:entropy-waves-convergence-velocity-least-squares-0_1)",
+   "wrapper": "?",
+   "context": "solver with an equal-order test space~\\citep{Cor18} ]{\\centering{}\\includegraphics[width=0.48\\linewidth]{entropy_waves_velocity_0_1_weighted_convergence}}\\subfl"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1687,
+   "token": "@id(fig:Inviscid-Bow-Shock-Mesh)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:Inviscid-Bow-Shock-Mesh}392 isoparametric $\\mathcal{P}_{2}$"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1694,
+   "token": "@id(fig:Inviscid-Bow-Shock-Mach)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:Inviscid-Bow-Shock-Mach}392 isoparametric $\\mathcal{P}_{2}$"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1701,
+   "token": "@id(fig:Inviscid-Bow-Shock-Pressure)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:Inviscid-Bow-Shock-Pressure}392 isoparametric $\\mathcal{P}_{2}$"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1708,
+   "token": "@id(fig:Inviscid-Bow-Shock-EnthalpyStagnation)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:Inviscid-Bow-Shock-EnthalpyStagnation}392 isoparametric"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1724,
+   "token": "@id(fig:Inviscid-Bow-Shock-1D-Pressure)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:Inviscid-Bow-Shock-1D-Pressure}The pressure sampled along"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1730,
+   "token": "@id(fig:Inviscid-Bow-Shock-1D-Mach)",
+   "wrapper": "?",
+   "context": "}\\hfill{}\\subfloat[\\label{fig:Inviscid-Bow-Shock-1D-Mach}The Mach number sampled along"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1828,
+   "token": "@id(fig:Viscous-Bow-Shock-DG-Mesh)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:Viscous-Bow-Shock-DG-Mesh}392 $\\mathcal{P}_{1}$-shape"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1835,
+   "token": "@id(fig:Viscous-Bow-Shock-DG-Temperature)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:Viscous-Bow-Shock-DG-Temperature}392 linear $\\mathcal{P}_{2}$"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1847,
+   "token": "@id(fig:Viscous-Bow-Shock-Mesh)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:Viscous-Bow-Shock-Mesh}502 sub-parametric $\\mathcal{P}_{4}/\\mathcal{P}_{3}$"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1854,
+   "token": "@id(fig:Viscous-Bow-Shock-Temperature)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:Viscous-Bow-Shock-Temperature}502 sub-parametric $\\mathcal{P}_{4}/\\mathcal{P}_{3}$"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1861,
+   "token": "@id(fig:Viscous-Bow-Shock-Mach)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:Viscous-Bow-Shock-Mach}502 sub-parametric $\\mathcal{P}_{4}/\\mathcal{P}_{3}$"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1868,
+   "token": "@id(fig:Viscous-Bow-Shock-Pressure)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:Viscous-Bow-Shock-Pressure}502 sub-parametric $\\mathcal{P}_{4}/\\mathcal{P}_{3}$"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1887,
+   "token": "@id(fig:Bow-Shock-1D-Temperature)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:Bow-Shock-1D-Temperature}The exact temperature at the"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1891,
+   "token": "@id(fig:Bow-Shock-1D-VelocityX)",
+   "wrapper": "?",
+   "context": "}\\hfill{}\\subfloat[\\label{fig:Bow-Shock-1D-VelocityX}The exact normal velocity at the"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1895,
+   "token": "@id(fig:Bow-Shock-1D-Pressure)",
+   "wrapper": "?",
+   "context": "}\\hfill{}\\subfloat[\\label{fig:Bow-Shock-1D-Pressure}The exact pressure at the stagnation"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1902,
+   "token": "@id(fig:Bow-Shock-1D-Density)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:Bow-Shock-1D-Density}The density at the stagnation point,"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1908,
+   "token": "@id(fig:Bow-Shock-1D-FluxXMomentumX)",
+   "wrapper": "?",
+   "context": "}\\hfill{}\\subfloat[\\label{fig:Bow-Shock-1D-FluxXMomentumX}The normal component of the"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1912,
+   "token": "@id(fig:Bow-Shock-1D-FluxXEnergyStagnationDensity)",
+   "wrapper": "?",
+   "context": "}\\hfill{}\\subfloat[\\label{fig:Bow-Shock-1D-FluxXEnergyStagnationDensity}The normal thermal"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1929,
+   "token": "@id(fig:Viscous-Bow-Shock-Re-10000-Mesh)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:Viscous-Bow-Shock-Re-10000-Mesh}508 sub-parametric $\\mathcal{P}_{4}/\\mathcal{P}_{3}$"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1936,
+   "token": "@id(fig:Viscous-Bow-Shock-Re-10000-Temperature)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:Viscous-Bow-Shock-Re-10000-Temperature}508 sub-parametric"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1943,
+   "token": "@id(fig:Viscous-Bow-Shock-Re-10000-Mach)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:Viscous-Bow-Shock-Re-10000-Mach}508 sub-parametric $\\mathcal{P}_{4}/\\mathcal{P}_{3}$"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1950,
+   "token": "@id(fig:Viscous-Bow-Shock-Re-10000-Pressure)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:Viscous-Bow-Shock-Re-10000-Pressure}508 sub-parametric"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1965,
+   "token": "@id(fig:Bow-Shock-1D-Re-10000-Temperature)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:Bow-Shock-1D-Re-10000-Temperature}The temperature sampled"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1970,
+   "token": "@id(fig:Bow-Shock-1D-Re-10000-VelocityX)",
+   "wrapper": "?",
+   "context": "}\\hfill{}\\subfloat[\\label{fig:Bow-Shock-1D-Re-10000-VelocityX}The normal velocity, $v_{n}=0$,"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1975,
+   "token": "@id(fig:Bow-Shock-1D-Re-10000-Pressure)",
+   "wrapper": "?",
+   "context": "}\\hfill{}\\subfloat[\\label{fig:Bow-Shock-1D-Re-10000-Pressure}The pressure, $p$, sampled"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1982,
+   "token": "@id(fig:Bow-Shock-1D-Re-10000-Density)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:Bow-Shock-1D-Re-10000-Density}The density, $\\rho$, sampled"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1988,
+   "token": "@id(fig:Bow-Shock-1D-Re-10000-FluxXMomentumX)",
+   "wrapper": "?",
+   "context": "}\\hfill{}\\subfloat[\\label{fig:Bow-Shock-1D-Re-10000-FluxXMomentumX}The normal component"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 1993,
+   "token": "@id(fig:Bow-Shock-1D-Re-10000-FluxXEnergyStagnationDensity)",
+   "wrapper": "?",
+   "context": "}\\hfill{}\\subfloat[\\label{fig:Bow-Shock-1D-Re-10000-FluxXEnergyStagnationDensity}The"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 2012,
+   "token": "@id(fig:Viscous-Bow-Shock-Temperature-Re-00001000-zoom)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:Viscous-Bow-Shock-Temperature-Re-00001000-zoom}The final"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 2016,
+   "token": "@ref(fig:Viscous-Bow-Shock-Mesh)",
+   "wrapper": "?",
+   "context": "shown in Figure~\\ref{fig:Viscous-Bow-Shock-Mesh} and Figure~\\ref{fig:Viscous-Bow-Shock-Temperature}"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 2016,
+   "token": "@ref(fig:Viscous-Bow-Shock-Temperature)",
+   "wrapper": "?",
+   "context": "shown in Figure~\\ref{fig:Viscous-Bow-Shock-Mesh} and Figure~\\ref{fig:Viscous-Bow-Shock-Temperature}"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 2026,
+   "token": "@id(fig:Viscous-Bow-Shock-Temperature-Re-00010000-zoom)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:Viscous-Bow-Shock-Temperature-Re-00010000-zoom}The final"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 2030,
+   "token": "@ref(fig:Viscous-Bow-Shock-Re-10000-Mesh)",
+   "wrapper": "?",
+   "context": "shown in Figure~\\ref{fig:Viscous-Bow-Shock-Re-10000-Mesh} and Figure~\\ref{fig:Viscous-Bow-Shock-Re-10000-Temperature}.]{\\begin{centering}"
+  },
+  {
+   "file": "mdpg_ice.tex",
+   "line": 2030,
+   "token": "@ref(fig:Viscous-Bow-Shock-Re-10000-Temperature)",
+   "wrapper": "?",
+   "context": "shown in Figure~\\ref{fig:Viscous-Bow-Shock-Re-10000-Mesh} and Figure~\\ref{fig:Viscous-Bow-Shock-Re-10000-Temperature}.]{\\begin{centering}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "fig:mdg-ice-convergence-linear-advection-p-minus-one",
+   "file": "mdpg_ice.xtex",
+   "line": 560,
+   "message": "identifier `fig:mdg-ice-convergence-linear-advection-p-minus-one` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:mdg-ice-convergence-linear-advection-p-minus-one} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:mdg-ice-convergence-linear-advection-dpg",
+   "file": "mdpg_ice.xtex",
+   "line": 563,
+   "message": "identifier `fig:mdg-ice-convergence-linear-advection-dpg` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:mdg-ice-convergence-linear-advection-dpg} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:burgers-steady-viscous-shock-p4-Re-0100",
+   "file": "mdpg_ice.xtex",
+   "line": 1528,
+   "message": "identifier `fig:burgers-steady-viscous-shock-p4-Re-0100` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:burgers-steady-viscous-shock-p4-Re-0100} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:burgers-steady-viscous-shock-p4-Re-1000",
+   "file": "mdpg_ice.xtex",
+   "line": 1529,
+   "message": "identifier `fig:burgers-steady-viscous-shock-p4-Re-1000` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:burgers-steady-viscous-shock-p4-Re-1000} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:burgers-steady-viscous-shock-p4-Re-0100",
+   "file": "mdpg_ice.xtex",
+   "line": 1534,
+   "message": "identifier `fig:burgers-steady-viscous-shock-p4-Re-0100` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:burgers-steady-viscous-shock-p4-Re-0100} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:burgers-steady-viscous-shock-p4-Re-1000",
+   "file": "mdpg_ice.xtex",
+   "line": 1535,
+   "message": "identifier `fig:burgers-steady-viscous-shock-p4-Re-1000` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:burgers-steady-viscous-shock-p4-Re-1000} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:entropy-waves-convergence-velocity-weighted-0_1",
+   "file": "mdpg_ice.xtex",
+   "line": 1655,
+   "message": "identifier `fig:entropy-waves-convergence-velocity-weighted-0_1` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:entropy-waves-convergence-velocity-weighted-0_1} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:entropy-waves-convergence-velocity-weighted-0_1",
+   "file": "mdpg_ice.xtex",
+   "line": 1671,
+   "message": "identifier `fig:entropy-waves-convergence-velocity-weighted-0_1` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:entropy-waves-convergence-velocity-weighted-0_1} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:entropy-waves-convergence-velocity-least-squares-0_1",
+   "file": "mdpg_ice.xtex",
+   "line": 1676,
+   "message": "identifier `fig:entropy-waves-convergence-velocity-least-squares-0_1` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:entropy-waves-convergence-velocity-least-squares-0_1} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:Inviscid-Bow-Shock-1D-Pressure",
+   "file": "mdpg_ice.xtex",
+   "line": 1766,
+   "message": "identifier `fig:Inviscid-Bow-Shock-1D-Pressure` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:Inviscid-Bow-Shock-1D-Pressure} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:Inviscid-Bow-Shock-1D-Pressure",
+   "file": "mdpg_ice.xtex",
+   "line": 1769,
+   "message": "identifier `fig:Inviscid-Bow-Shock-1D-Pressure` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:Inviscid-Bow-Shock-1D-Pressure} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:Viscous-Bow-Shock-DG-Mesh",
+   "file": "mdpg_ice.xtex",
+   "line": 1878,
+   "message": "identifier `fig:Viscous-Bow-Shock-DG-Mesh` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:Viscous-Bow-Shock-DG-Mesh} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:Viscous-Bow-Shock-DG-Temperature",
+   "file": "mdpg_ice.xtex",
+   "line": 1880,
+   "message": "identifier `fig:Viscous-Bow-Shock-DG-Temperature` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:Viscous-Bow-Shock-DG-Temperature} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:Viscous-Bow-Shock-DG-Mesh",
+   "file": "mdpg_ice.xtex",
+   "line": 1960,
+   "message": "identifier `fig:Viscous-Bow-Shock-DG-Mesh` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:Viscous-Bow-Shock-DG-Mesh} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:Bow-Shock-1D-Density",
+   "file": "mdpg_ice.xtex",
+   "line": 2072,
+   "message": "identifier `fig:Bow-Shock-1D-Density` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:Bow-Shock-1D-Density} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.052955,
+ "bibliography": {
+  "state": "complete",
+  "entries": 58
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

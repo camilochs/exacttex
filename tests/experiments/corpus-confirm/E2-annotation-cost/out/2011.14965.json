@@ -1,0 +1,124 @@
+{
+ "paper": "2011.14965",
+ "main": "access.tex",
+ "files": [
+  {
+   "file": "access.tex",
+   "chars_before": 5572,
+   "chars_after": 5612,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 5
+  },
+  {
+   "file": "introduction.tex",
+   "chars_before": 7103,
+   "chars_after": 7100,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "backgroud.tex",
+   "chars_before": 9797,
+   "chars_after": 9797,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "approach.tex",
+   "chars_before": 12886,
+   "chars_after": 12880,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "experiments.tex",
+   "chars_before": 14797,
+   "chars_after": 14773,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "conclusion.tex",
+   "chars_before": 1970,
+   "chars_after": 1970,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 6,
+ "chars_before": 52125,
+ "chars_after": 52132,
+ "delta_pct": 0.01342925659472422,
+ "unrepaired": {
+  "chars_after": 52132,
+  "chars_before": 52125,
+  "converted_files": 6,
+  "check_exit": 1,
+  "coverage": 0.034058,
+  "bibliography": {
+   "state": "complete",
+   "entries": 38
+  },
+  "errors": 1,
+  "advisories": 1,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": 0.01342925659472422
+ },
+ "stats": {
+  "cite_cmds_live": 22,
+  "cite_keys_live": 45,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 10,
+  "other_cite_cmds": 0,
+  "labels_live": 12,
+  "labels_outside_grammar": 1,
+  "refs_live": 58,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 9,
+  "cite_cmds_annotated": 12,
+  "cite_keys_annotated": 13,
+  "ids_annotated": 11,
+  "refs_annotated": 57,
+  "inputs_root": 5,
+  "inputs_imported": 5,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 1,
+  "leaks_reverted": 1,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "approach.tex",
+   "line": 91,
+   "token": "@ref(eqn:nonlinear_objective_p)",
+   "wrapper": "?",
+   "context": "Update $\\theta, \\vartheta, \\sigma$ in the gradient descent direction of the objective (\\ref{eqn:nonlinear_objective_p})"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1020",
+   "name": "algo:training",
+   "file": "approach.xtex",
+   "line": 61,
+   "message": "prose says `Algorithm` but `algo:training` is a figure",
+   "classification": "prose-word mismatch on a real document [target classed as figure]: `algo:` prefix",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.033694,
+ "bibliography": {
+  "state": "complete",
+  "entries": 38
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

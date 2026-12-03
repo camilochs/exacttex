@@ -1,0 +1,95 @@
+{
+ "coverage": 0.034113,
+ "bibliography": {
+  "state": "complete",
+  "entries": 70
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:absolute-relative-comparison1",
+   "span": {
+    "file": "features.xtex",
+    "offset": 7767,
+    "length": 33,
+    "line": 110,
+    "column": 110
+   },
+   "message": "identifier `fig:absolute-relative-comparison1` is not declared \u2014 did you mean `fig:absolute-relative-comparison`?",
+   "related": [
+    {
+     "message": "`fig:absolute-relative-comparison` is declared here",
+     "span": {
+      "file": "features.xtex",
+      "offset": 9044,
+      "length": 32,
+      "line": 123,
+      "column": 9
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:absolute-relative-comparison3",
+   "span": {
+    "file": "features.xtex",
+    "offset": 8074,
+    "length": 33,
+    "line": 112,
+    "column": 134
+   },
+   "message": "identifier `fig:absolute-relative-comparison3` is not declared \u2014 did you mean `fig:absolute-relative-comparison`?",
+   "related": [
+    {
+     "message": "`fig:absolute-relative-comparison` is declared here",
+     "span": {
+      "file": "features.xtex",
+      "offset": 9044,
+      "length": 32,
+      "line": 123,
+      "column": 9
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "features.xtex",
+    "offset": 8423,
+    "length": 38,
+    "line": 117,
+    "column": 72
+   },
+   "message": "`@id(fig:absolute-relative-comparison1)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "features.xtex",
+    "offset": 8707,
+    "length": 38,
+    "line": 119,
+    "column": 69
+   },
+   "message": "`@id(fig:absolute-relative-comparison3)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

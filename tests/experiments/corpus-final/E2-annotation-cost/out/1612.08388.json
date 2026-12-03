@@ -1,0 +1,276 @@
+{
+ "paper": "1612.08388",
+ "main": "Experimentos.tex",
+ "files": [
+  {
+   "file": "Experimentos.tex",
+   "chars_before": 92180,
+   "chars_after": 92117,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 92180,
+ "chars_after": 92117,
+ "delta_pct": -0.06834454328487741,
+ "unrepaired": {
+  "chars_after": 92045,
+  "chars_before": 92180,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.034167,
+  "bibliography": {
+   "state": "complete",
+   "entries": 93
+  },
+  "errors": 4,
+  "advisories": 24,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.14645259275330874
+ },
+ "stats": {
+  "cite_cmds_live": 88,
+  "cite_keys_live": 134,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 10,
+  "other_cite_cmds": 0,
+  "labels_live": 45,
+  "labels_outside_grammar": 0,
+  "refs_live": 32,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 42,
+  "cite_cmds_annotated": 78,
+  "cite_keys_annotated": 95,
+  "ids_annotated": 21,
+  "refs_annotated": 28,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 4,
+  "leaks_reverted": 24,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "Experimentos.tex",
+   "line": 265,
+   "token": "@id(fig:IndexARI_Feature)",
+   "wrapper": "?",
+   "context": "{\\includegraphics[width=0.45\\columnwidth]{fig9IndexARI.pdf}}\\label{fig:IndexARI_Feature}}"
+  },
+  {
+   "file": "Experimentos.tex",
+   "line": 268,
+   "token": "@id(fig:IndexJaccard_Feature)",
+   "wrapper": "?",
+   "context": "{\\includegraphics[width=0.45\\columnwidth]{fig9IndexJaccard.pdf}}\\label{fig:IndexJaccard_Feature}}"
+  },
+  {
+   "file": "Experimentos.tex",
+   "line": 271,
+   "token": "@id(fig:NMI_Feature)",
+   "wrapper": "?",
+   "context": "{\\includegraphics[width=0.45\\columnwidth]{fig9IndexNMI.pdf}}\\label{fig:NMI_Feature}}"
+  },
+  {
+   "file": "Experimentos.tex",
+   "line": 274,
+   "token": "@id(fig:IndexFM_Feature)",
+   "wrapper": "?",
+   "context": "{\\includegraphics[width=0.45\\columnwidth]{fig9IndexFM.pdf}}\\label{fig:IndexFM_Feature}}"
+  },
+  {
+   "file": "Experimentos.tex",
+   "line": 291,
+   "token": "@id(fig:IndexARI_Ne)",
+   "wrapper": "?",
+   "context": "{\\includegraphics[width=0.45\\columnwidth]{fig10IndexARI.pdf}}\\label{fig:IndexARI_Ne}}"
+  },
+  {
+   "file": "Experimentos.tex",
+   "line": 294,
+   "token": "@id(fig:IndexJaccard_Ne)",
+   "wrapper": "?",
+   "context": "{\\includegraphics[width=0.45\\columnwidth]{fig10IndexJaccard.pdf}}\\label{fig:IndexJaccard_Ne}}"
+  },
+  {
+   "file": "Experimentos.tex",
+   "line": 297,
+   "token": "@id(fig:NMI_Ne)",
+   "wrapper": "?",
+   "context": "{\\includegraphics[width=0.45\\columnwidth]{fig10IndexNMI.pdf}}\\label{fig:NMI_Ne}}"
+  },
+  {
+   "file": "Experimentos.tex",
+   "line": 300,
+   "token": "@id(fig:IndexFM_Ne)",
+   "wrapper": "?",
+   "context": "{\\includegraphics[width=0.45\\columnwidth]{fig10IndexFM.pdf}}\\label{fig:IndexFM_Ne}}"
+  },
+  {
+   "file": "Experimentos.tex",
+   "line": 314,
+   "token": "@id(fig:clusteringKa)",
+   "wrapper": "?",
+   "context": "{\\includegraphics[width=0.45\\columnwidth]{output_k2_ARIC10F10.pdf}}\\label{fig:clusteringKa}}"
+  },
+  {
+   "file": "Experimentos.tex",
+   "line": 317,
+   "token": "@id(fig:clusteringKb)",
+   "wrapper": "?",
+   "context": "{\\includegraphics[width=0.45\\columnwidth]{output_k2_JaccardC10F10.pdf}}\\label{fig:clusteringKb}}"
+  },
+  {
+   "file": "Experimentos.tex",
+   "line": 320,
+   "token": "@id(fig:clusteringKc)",
+   "wrapper": "?",
+   "context": "{\\includegraphics[width=0.45\\columnwidth]{output_k2_ARI.pdf}}\\label{fig:clusteringKc}}"
+  },
+  {
+   "file": "Experimentos.tex",
+   "line": 323,
+   "token": "@id(fig:clusteringKd)",
+   "wrapper": "?",
+   "context": "{\\includegraphics[width=0.45\\columnwidth]{output_k2_Jaccard.pdf}}\\label{fig:clusteringKd}}"
+  },
+  {
+   "file": "Experimentos.tex",
+   "line": 808,
+   "token": "@id(fig:Original_clusters)",
+   "wrapper": "?",
+   "context": "{\\includegraphics[width=0.45\\columnwidth]{C10F10histhcmodel_ARI.pdf}}\\label{fig:Original_clusters}}"
+  },
+  {
+   "file": "Experimentos.tex",
+   "line": 811,
+   "token": "@id(fig:Subspace_clusters)",
+   "wrapper": "?",
+   "context": "{\\includegraphics[width=0.45\\columnwidth]{C10F10histkmedoids_ARI.pdf}}\\label{fig:Subspace_clusters}}"
+  },
+  {
+   "file": "Experimentos.tex",
+   "line": 814,
+   "token": "@id(fig:Original_clusters)",
+   "wrapper": "?",
+   "context": "{\\includegraphics[width=0.45\\columnwidth]{C10F10histHierarchical_ARI.pdf}}\\label{fig:Original_clusters}}"
+  },
+  {
+   "file": "Experimentos.tex",
+   "line": 817,
+   "token": "@id(fig:Subspace_clusters)",
+   "wrapper": "?",
+   "context": "{\\includegraphics[width=0.45\\columnwidth]{C10F10histSpectral_ARI.pdf}}\\label{fig:Subspace_clusters}}"
+  },
+  {
+   "file": "Experimentos.tex",
+   "line": 820,
+   "token": "@id(fig:Subspace_clusters)",
+   "wrapper": "?",
+   "context": "{\\includegraphics[width=0.45\\columnwidth]{C10F10histSubspace_ARI.pdf}}\\label{fig:Subspace_clusters}}"
+  },
+  {
+   "file": "Experimentos.tex",
+   "line": 823,
+   "token": "@id(fig:Subspace_clusters)",
+   "wrapper": "?",
+   "context": "{\\includegraphics[width=0.45\\columnwidth]{C10F10histEM_ARI.pdf}}\\label{fig:Subspace_clusters}}"
+  },
+  {
+   "file": "Experimentos.tex",
+   "line": 836,
+   "token": "@id(fig:Original_clusters)",
+   "wrapper": "?",
+   "context": "{\\includegraphics[width=0.45\\columnwidth]{C2F10histhcmodel_ARI.pdf}}\\label{fig:Original_clusters}}"
+  },
+  {
+   "file": "Experimentos.tex",
+   "line": 839,
+   "token": "@id(fig:Subspace_clusters)",
+   "wrapper": "?",
+   "context": "{\\includegraphics[width=0.45\\columnwidth]{C2F10histkmedoids_ARI.pdf}}\\label{fig:Subspace_clusters}}"
+  },
+  {
+   "file": "Experimentos.tex",
+   "line": 842,
+   "token": "@id(fig:Original_clusters)",
+   "wrapper": "?",
+   "context": "{\\includegraphics[width=0.45\\columnwidth]{C2F10histHierarchical_ARI.pdf}}\\label{fig:Original_clusters}}"
+  },
+  {
+   "file": "Experimentos.tex",
+   "line": 845,
+   "token": "@id(fig:Subspace_clusters)",
+   "wrapper": "?",
+   "context": "{\\includegraphics[width=0.45\\columnwidth]{C2F10histSpectral_ARI.pdf}}\\label{fig:Subspace_clusters}}"
+  },
+  {
+   "file": "Experimentos.tex",
+   "line": 848,
+   "token": "@id(fig:Subspace_clusters)",
+   "wrapper": "?",
+   "context": "{\\includegraphics[width=0.45\\columnwidth]{C2F10histSubspace_ARI.pdf}}\\label{fig:Subspace_clusters}}"
+  },
+  {
+   "file": "Experimentos.tex",
+   "line": 851,
+   "token": "@id(fig:Subspace_clusters)",
+   "wrapper": "?",
+   "context": "{\\includegraphics[width=0.45\\columnwidth]{C2F10histEM_ARI.pdf}}\\label{fig:Subspace_clusters}}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "fig:clusteringKa",
+   "file": "Experimentos.xtex",
+   "line": 307,
+   "message": "identifier `fig:clusteringKa` is not declared \u2014 did you mean `fig:clusteringK`?",
+   "classification": "compiler-unreachable: \\label{fig:clusteringKa} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:clusteringKb",
+   "file": "Experimentos.xtex",
+   "line": 307,
+   "message": "identifier `fig:clusteringKb` is not declared \u2014 did you mean `fig:clusteringK`?",
+   "classification": "compiler-unreachable: \\label{fig:clusteringKb} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:clusteringKc",
+   "file": "Experimentos.xtex",
+   "line": 307,
+   "message": "identifier `fig:clusteringKc` is not declared \u2014 did you mean `fig:clusteringK`?",
+   "classification": "compiler-unreachable: \\label{fig:clusteringKc} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:clusteringKd",
+   "file": "Experimentos.xtex",
+   "line": 307,
+   "message": "identifier `fig:clusteringKd` is not declared \u2014 did you mean `fig:clusteringK`?",
+   "classification": "compiler-unreachable: \\label{fig:clusteringKd} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.033185,
+ "bibliography": {
+  "state": "complete",
+  "entries": 93
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

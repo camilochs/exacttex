@@ -1,0 +1,1135 @@
+{
+ "coverage": 0.050145,
+ "bibliography": {
+  "state": "complete",
+  "entries": 75
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "algorithm",
+   "name": "alg:prob_via_alw_kc:kc_qe",
+   "span": {
+    "file": "files_appendix2/transformation_proofs.xtex",
+    "offset": 19167,
+    "length": 25,
+    "line": 305,
+    "column": 139
+   },
+   "message": "identifier `alg:prob_via_alw_kc:kc_qe` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "algorithm",
+   "name": "alg:prob_via_alw_kc:kc_e",
+   "span": {
+    "file": "files_appendix2/transformation_proofs.xtex",
+    "offset": 19203,
+    "length": 24,
+    "line": 305,
+    "column": 175
+   },
+   "message": "identifier `alg:prob_via_alw_kc:kc_e` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "algorithm",
+   "name": "alg:prob_via_alw_kc:alw_qe",
+   "span": {
+    "file": "files_appendix2/transformation_proofs.xtex",
+    "offset": 19248,
+    "length": 26,
+    "line": 306,
+    "column": 19
+   },
+   "message": "identifier `alg:prob_via_alw_kc:alw_qe` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "algorithm",
+   "name": "alg:prob_via_alw_kc:alw_e",
+   "span": {
+    "file": "files_appendix2/transformation_proofs.xtex",
+    "offset": 19285,
+    "length": 25,
+    "line": 306,
+    "column": 56
+   },
+   "message": "identifier `alg:prob_via_alw_kc:alw_e` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "algorithm",
+   "name": "alg:prob_via_alw_kc:conditional",
+   "span": {
+    "file": "files_appendix2/transformation_proofs.xtex",
+    "offset": 20406,
+    "length": 31,
+    "line": 306,
+    "column": 1177
+   },
+   "message": "identifier `alg:prob_via_alw_kc:conditional` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "prop:omegaf",
+   "span": {
+    "file": "files_appendix2/semantics_proofs.xtex",
+    "offset": 1346,
+    "length": 11,
+    "line": 19,
+    "column": 39
+   },
+   "message": "identifier `prop:omegaf` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "prop:pfsigma",
+   "span": {
+    "file": "files_appendix2/semantics_proofs.xtex",
+    "offset": 2330,
+    "length": 12,
+    "line": 45,
+    "column": 39
+   },
+   "message": "identifier `prop:pfsigma` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "prop:pf",
+   "span": {
+    "file": "files_appendix2/semantics_proofs.xtex",
+    "offset": 5861,
+    "length": 7,
+    "line": 119,
+    "column": 39
+   },
+   "message": "identifier `prop:pf` is not declared \u2014 did you mean `prop:pp`?",
+   "related": [
+    {
+     "message": "`prop:pp` is declared here",
+     "span": {
+      "file": "files_main/semantics.xtex",
+      "offset": 14735,
+      "length": 7,
+      "line": 264,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "def:well-distdb",
+   "span": {
+    "file": "files_appendix2/app_table.xtex",
+    "offset": 978,
+    "length": 15,
+    "line": 16,
+    "column": 139
+   },
+   "message": "identifier `def:well-distdb` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "prop:omegaf",
+   "span": {
+    "file": "files_appendix2/app_table.xtex",
+    "offset": 1336,
+    "length": 11,
+    "line": 20,
+    "column": 99
+   },
+   "message": "identifier `prop:omegaf` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "prop:pfsigma",
+   "span": {
+    "file": "files_appendix2/app_table.xtex",
+    "offset": 1451,
+    "length": 12,
+    "line": 21,
+    "column": 101
+   },
+   "message": "identifier `prop:pfsigma` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "prop:pf",
+   "span": {
+    "file": "files_appendix2/app_table.xtex",
+    "offset": 1579,
+    "length": 7,
+    "line": 22,
+    "column": 113
+   },
+   "message": "identifier `prop:pf` is not declared \u2014 did you mean `prop:pp`?",
+   "related": [
+    {
+     "message": "`prop:pp` is declared here",
+     "span": {
+      "file": "files_main/semantics.xtex",
+      "offset": 14735,
+      "length": 7,
+      "line": 264,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "def:well-distdb",
+   "span": {
+    "file": "files_main/semantics.xtex",
+    "offset": 11186,
+    "length": 15,
+    "line": 219,
+    "column": 141
+   },
+   "message": "identifier `def:well-distdb` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "files_appendix2/semantics_proofs.xtex",
+    "offset": 14227,
+    "length": 28,
+    "line": 267,
+    "column": 139
+   },
+   "message": "`@ref(def:consistent-fact-db)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "files_appendix2/semantics_proofs.xtex",
+    "offset": 15663,
+    "length": 29,
+    "line": 306,
+    "column": 32
+   },
+   "message": "`@ref(eq:proof:prop:semantics)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "files_main/related_work.xtex",
+    "offset": 3461,
+    "length": 28,
+    "line": 59,
+    "column": 32
+   },
+   "message": "`@citep(kersting2000bayesian)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "files_main/related_work.xtex",
+    "offset": 13684,
+    "length": 45,
+    "line": 121,
+    "column": 85
+   },
+   "message": "`@citep(garcez2019neural,marra2024statistical)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "files_main/related_work.xtex",
+    "offset": 13932,
+    "length": 24,
+    "line": 122,
+    "column": 38
+   },
+   "message": "`@citet(desmet2023neural)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "files_main/related_work.xtex",
+    "offset": 14373,
+    "length": 27,
+    "line": 124,
+    "column": 227
+   },
+   "message": "`@citep(badreddine2022logic)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "files_main/evaluating.xtex",
+    "offset": 25817,
+    "length": 30,
+    "line": 407,
+    "column": 76
+   },
+   "message": "`@ref(eq:prop:alwapproximation)` is inside an argument of `\\fixed`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "files_main/evaluating.xtex",
+    "offset": 26343,
+    "length": 30,
+    "line": 421,
+    "column": 6
+   },
+   "message": "`@id(alg:prob_via_alw_kc:kc_qe)` is inside an argument of `\\Fn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "files_main/evaluating.xtex",
+    "offset": 26419,
+    "length": 29,
+    "line": 423,
+    "column": 5
+   },
+   "message": "`@id(alg:prob_via_alw_kc:kc_e)` is inside an argument of `\\Fn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "files_main/evaluating.xtex",
+    "offset": 26511,
+    "length": 31,
+    "line": 424,
+    "column": 63
+   },
+   "message": "`@id(alg:prob_via_alw_kc:alw_qe)` is inside an argument of `\\Fn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "files_main/evaluating.xtex",
+    "offset": 26570,
+    "length": 24,
+    "line": 425,
+    "column": 28
+   },
+   "message": "`@ref(alg:unormalize_alw)` is inside an argument of `\\Fn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "files_main/evaluating.xtex",
+    "offset": 26653,
+    "length": 30,
+    "line": 426,
+    "column": 57
+   },
+   "message": "`@id(alg:prob_via_alw_kc:alw_e)` is inside an argument of `\\Fn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "files_main/evaluating.xtex",
+    "offset": 26712,
+    "length": 24,
+    "line": 427,
+    "column": 28
+   },
+   "message": "`@ref(alg:unormalize_alw)` is inside an argument of `\\Fn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "files_main/evaluating.xtex",
+    "offset": 26805,
+    "length": 36,
+    "line": 429,
+    "column": 17
+   },
+   "message": "`@id(alg:prob_via_alw_kc:conditional)` is inside an argument of `\\Fn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "files_main/evaluating.xtex",
+    "offset": 27308,
+    "length": 14,
+    "line": 445,
+    "column": 32
+   },
+   "message": "`@ref(alg:eval)` is inside an argument of `\\For`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "files_main/evaluating.xtex",
+    "offset": 47161,
+    "length": 26,
+    "line": 898,
+    "column": 134
+   },
+   "message": "`@ref(line:ex:faulty:temp1)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "files_main/evaluating.xtex",
+    "offset": 47192,
+    "length": 26,
+    "line": 898,
+    "column": 165
+   },
+   "message": "`@ref(line:ex:faulty:temp2)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "files_main/evaluating.xtex",
+    "offset": 47314,
+    "length": 26,
+    "line": 899,
+    "column": 94
+   },
+   "message": "`@ref(line:ex:faulty:temp3)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "files_main/evaluating.xtex",
+    "offset": 47965,
+    "length": 46,
+    "line": 915,
+    "column": 72
+   },
+   "message": "`@ref(def:sample_probability_labeling_function)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "files_main/evaluating.xtex",
+    "offset": 48050,
+    "length": 30,
+    "line": 915,
+    "column": 157
+   },
+   "message": "`@citep(nitti2016probabilistic)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "files_main/evaluating.xtex",
+    "offset": 48407,
+    "length": 39,
+    "line": 918,
+    "column": 11
+   },
+   "message": "`@ref(fig:experiment:faultVScorrectness)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "files_main/evaluating.xtex",
+    "offset": 50555,
+    "length": 38,
+    "line": 938,
+    "column": 5
+   },
+   "message": "`@id(fig:experiment:faultVScorrectness)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "files_main/dc2smt.xtex",
+    "offset": 17381,
+    "length": 28,
+    "line": 213,
+    "column": 35
+   },
+   "message": "`@citep(fierens2015inference)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "files_main/dcproblog.xtex",
+    "offset": 403,
+    "length": 27,
+    "line": 6,
+    "column": 94
+   },
+   "message": "`@ref(sec:detaileddcproblog)` is inside an argument of `\\fixed`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "files_main/dcproblog.xtex",
+    "offset": 582,
+    "length": 35,
+    "line": 7,
+    "column": 151
+   },
+   "message": "`@ref(sec:semantics_syntactic_sugar)` is inside an argument of `\\fixed`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "files_main/dcproblog.xtex",
+    "offset": 622,
+    "length": 20,
+    "line": 7,
+    "column": 191
+   },
+   "message": "`@ref(sec:dcvalidity)` is inside an argument of `\\fixed`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "files_main/dcproblog.xtex",
+    "offset": 657,
+    "length": 34,
+    "line": 8,
+    "column": 13
+   },
+   "message": "`@ref(sec:Additionalsyntacticsugar)` is inside an argument of `\\fixed`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "files_main/dcproblog.xtex",
+    "offset": 822,
+    "length": 24,
+    "line": 8,
+    "column": 178
+   },
+   "message": "`@ref(sec:beyondmixtures)` is inside an argument of `\\fixed`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "files_main/semantics.xtex",
+    "offset": 849,
+    "length": 24,
+    "line": 7,
+    "column": 40
+   },
+   "message": "`@citet(gutmann2011magic)` is inside an argument of `\\fixed`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "files_main/semantics.xtex",
+    "offset": 878,
+    "length": 30,
+    "line": 7,
+    "column": 69
+   },
+   "message": "`@citet(nitti2016probabilistic)` is inside an argument of `\\fixed`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "files_main/semantics.xtex",
+    "offset": 1005,
+    "length": 17,
+    "line": 7,
+    "column": 196
+   },
+   "message": "`@ref(sec:related)` is inside an argument of `\\fixed`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "files_main/semantics.xtex",
+    "offset": 1039,
+    "length": 22,
+    "line": 7,
+    "column": 230
+   },
+   "message": "`@ref(sec:dcproblog-dc)` is inside an argument of `\\fixed`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "files_main/semantics.xtex",
+    "offset": 6418,
+    "length": 20,
+    "line": 77,
+    "column": 5
+   },
+   "message": "`@id(def:well-distdb)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "files_main/semantics.xtex",
+    "offset": 6959,
+    "length": 16,
+    "line": 83,
+    "column": 25
+   },
+   "message": "`@ref(def:distDB)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "files_main/semantics.xtex",
+    "offset": 7273,
+    "length": 22,
+    "line": 83,
+    "column": 339
+   },
+   "message": "`@ref(sec:fintiedistdb)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "files_main/semantics.xtex",
+    "offset": 8936,
+    "length": 16,
+    "line": 135,
+    "column": 5
+   },
+   "message": "`@id(prop:omegaf)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "files_main/semantics.xtex",
+    "offset": 9113,
+    "length": 22,
+    "line": 140,
+    "column": 18
+   },
+   "message": "`@ref(app:proof:omegaf)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "files_main/semantics.xtex",
+    "offset": 9210,
+    "length": 17,
+    "line": 149,
+    "column": 5
+   },
+   "message": "`@id(prop:pfsigma)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "files_main/semantics.xtex",
+    "offset": 9419,
+    "length": 23,
+    "line": 155,
+    "column": 18
+   },
+   "message": "`@ref(app:proof:pfsigma)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "files_main/semantics.xtex",
+    "offset": 9511,
+    "length": 12,
+    "line": 163,
+    "column": 5
+   },
+   "message": "`@id(prop:pf)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "files_main/semantics.xtex",
+    "offset": 9999,
+    "length": 18,
+    "line": 179,
+    "column": 18
+   },
+   "message": "`@ref(app:proof:pf)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "files_main/semantics.xtex",
+    "offset": 10341,
+    "length": 17,
+    "line": 207,
+    "column": 48
+   },
+   "message": "`@ref(prop:omegaf)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "files_main/semantics.xtex",
+    "offset": 10360,
+    "length": 18,
+    "line": 207,
+    "column": 67
+   },
+   "message": "`@ref(prop:pfsigma)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "files_main/semantics.xtex",
+    "offset": 10384,
+    "length": 13,
+    "line": 207,
+    "column": 91
+   },
+   "message": "`@ref(prop:pf)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "files_main/semantics.xtex",
+    "offset": 16200,
+    "length": 49,
+    "line": 288,
+    "column": 74
+   },
+   "message": "`@citep(kersting2000bayesian,fierens2015inference)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "files_main/semantics.xtex",
+    "offset": 19907,
+    "length": 28,
+    "line": 353,
+    "column": 43
+   },
+   "message": "`@citep(kersting2000bayesian)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "files_main/semantics.xtex",
+    "offset": 19952,
+    "length": 22,
+    "line": 354,
+    "column": 16
+   },
+   "message": "`@citet(wu2018discrete)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "files_main/panorama.xtex",
+    "offset": 18068,
+    "length": 13,
+    "line": 274,
+    "column": 248
+   },
+   "message": "`@ref(sec:alw)` is inside an argument of `\\captionof`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "files_main/introduction.xtex",
+    "offset": 2251,
+    "length": 28,
+    "line": 30,
+    "column": 81
+   },
+   "message": "`@citep(fierens2015inference)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "files_main/introduction.xtex",
+    "offset": 2376,
+    "length": 20,
+    "line": 30,
+    "column": 206
+   },
+   "message": "`@ref(line:exintro:1)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "files_main/introduction.xtex",
+    "offset": 2484,
+    "length": 23,
+    "line": 30,
+    "column": 314
+   },
+   "message": "`@ref(line:exintro:temp)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "files_main/introduction.xtex",
+    "offset": 2607,
+    "length": 24,
+    "line": 30,
+    "column": 437
+   },
+   "message": "`@ref(line:exintro:cool1)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "files_main/introduction.xtex",
+    "offset": 2636,
+    "length": 24,
+    "line": 30,
+    "column": 466
+   },
+   "message": "`@ref(line:exintro:cool2)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "files_main/introduction.xtex",
+    "offset": 2811,
+    "length": 24,
+    "line": 30,
+    "column": 641
+   },
+   "message": "`@ref(line:exintro:work1)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "files_main/introduction.xtex",
+    "offset": 2872,
+    "length": 24,
+    "line": 30,
+    "column": 702
+   },
+   "message": "`@ref(line:exintro:work2)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "files_main/introduction.xtex",
+    "offset": 3558,
+    "length": 46,
+    "line": 47,
+    "column": 70
+   },
+   "message": "`@citep(fierens2015inference,dries2015problog2)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

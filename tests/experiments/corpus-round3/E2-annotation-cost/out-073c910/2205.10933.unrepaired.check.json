@@ -1,0 +1,137 @@
+{
+ "coverage": 0.032133,
+ "bibliography": {
+  "state": "complete",
+  "entries": 63
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sections/appendix.xtex",
+    "offset": 565,
+    "length": 20,
+    "line": 14,
+    "column": 61
+   },
+   "message": "`@cite(chen2017sully)` is inside an argument of `\\small`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sections/appendix.xtex",
+    "offset": 3874,
+    "length": 22,
+    "line": 43,
+    "column": 83
+   },
+   "message": "`@ref(sec:perturbation)` is inside an argument of `\\small`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sections/appendix.xtex",
+    "offset": 3947,
+    "length": 32,
+    "line": 43,
+    "column": 156
+   },
+   "message": "`@cite(hendrycks2019benchmarking)` is inside an argument of `\\small`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sections/appendix.xtex",
+    "offset": 13005,
+    "length": 28,
+    "line": 135,
+    "column": 179
+   },
+   "message": "`@ref(loss_function_feedback)` is inside an argument of `\\small`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sections/appendix.xtex",
+    "offset": 59329,
+    "length": 31,
+    "line": 579,
+    "column": 375
+   },
+   "message": "`@cite(goodfellow2014explaining)` is inside an argument of `\\small`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sections/appendix.xtex",
+    "offset": 59369,
+    "length": 23,
+    "line": 579,
+    "column": 415
+   },
+   "message": "`@cite(madry2017towards)` is inside an argument of `\\small`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sections/experiments.xtex",
+    "offset": 3971,
+    "length": 22,
+    "line": 53,
+    "column": 75
+   },
+   "message": "`@ref(sec:perturbation)` is inside an argument of `\\small`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sections/experiments.xtex",
+    "offset": 4038,
+    "length": 32,
+    "line": 53,
+    "column": 142
+   },
+   "message": "`@cite(hendrycks2019benchmarking)` is inside an argument of `\\small`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

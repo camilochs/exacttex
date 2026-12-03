@@ -1,0 +1,74 @@
+{
+ "paper": "1611.02007",
+ "main": "attic/acl2016.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "acl2016.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 3,
+   "left": 4,
+   "reason": ""
+  },
+  {
+   "file": "input/introduction.tex",
+   "converted": true,
+   "citations": 6,
+   "citation_keys": 6,
+   "ids": 0,
+   "refs": 5,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "input/related_work.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 3,
+   "ids": 3,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "input/conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "no .tex file exists at that path beside the root": 4,
+  "the identifier is outside the grammar's ident": 1
+ },
+ "check_exit": 0,
+ "coverage": 0.028846,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`biblio.bib` could not be read"
+ },
+ "errors": [],
+ "advisories": {
+  "XT2001": 1
+ },
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "acl2016.tex": "identical",
+  "input/introduction.tex": "identical",
+  "input/related_work.tex": "identical",
+  "input/conclusion.tex": "identical"
+ }
+}

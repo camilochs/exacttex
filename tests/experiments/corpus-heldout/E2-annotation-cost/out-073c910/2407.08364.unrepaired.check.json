@@ -1,0 +1,41 @@
+{
+ "coverage": 0.035389,
+ "bibliography": {
+  "state": "complete",
+  "entries": 43
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 72502,
+    "length": 21,
+    "line": 1256,
+    "column": 34
+   },
+   "message": "`@cite(funke2018large)` is inside an argument of `\\multicolumn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 72791,
+    "length": 32,
+    "line": 1259,
+    "column": 34
+   },
+   "message": "`@cite(carpenter2006cellprofiler)` is inside an argument of `\\multicolumn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

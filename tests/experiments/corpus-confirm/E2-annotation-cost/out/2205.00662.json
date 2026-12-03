@@ -1,0 +1,282 @@
+{
+ "paper": "2205.00662",
+ "main": "ML_BR_optimal.tex",
+ "files": [
+  {
+   "file": "ML_BR_optimal.tex",
+   "chars_before": 114729,
+   "chars_after": 114610,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 2
+  },
+  {
+   "file": "Notations.tex",
+   "chars_before": 5857,
+   "chars_after": 5857,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "eg_precise_tree.tex",
+   "chars_before": 2246,
+   "chars_after": 2246,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "eg_prob_loss_tree.tex",
+   "chars_before": 3103,
+   "chars_after": 3103,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "eg_Iprob_loss_tree.tex",
+   "chars_before": 3227,
+   "chars_after": 3227,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "eg_infimum_expectation.tex",
+   "chars_before": 3442,
+   "chars_after": 3442,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "images/images_resampling_ncc.tex",
+   "chars_before": 2715,
+   "chars_after": 2712,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "images/images_resampling_igda.tex",
+   "chars_before": 3435,
+   "chars_after": 3432,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "images/images_resampling_cspn_idm.tex",
+   "chars_before": 2985,
+   "chars_after": 2982,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "images/images_resampling_cspn_econt.tex",
+   "chars_before": 3153,
+   "chars_after": 3150,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "appendix_classifier.tex",
+   "chars_before": 18130,
+   "chars_after": 18109,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "appendix_proofs.tex",
+   "chars_before": 21816,
+   "chars_after": 21777,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "supplementary_results.tex",
+   "chars_before": 2797,
+   "chars_after": 2776,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "supplementary_reject.tex",
+   "chars_before": 1690,
+   "chars_after": 1687,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "supplementary_resampling.tex",
+   "chars_before": 7020,
+   "chars_after": 7017,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 15,
+ "chars_before": 196345,
+ "chars_after": 196127,
+ "delta_pct": -0.11102905599837022,
+ "unrepaired": {
+  "chars_after": 201300,
+  "chars_before": 201519,
+  "converted_files": 16,
+  "check_exit": 1,
+  "coverage": 0.034053,
+  "bibliography": {
+   "state": "complete",
+   "entries": 452
+  },
+  "errors": 3,
+  "advisories": 12,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.10867461628928289
+ },
+ "stats": {
+  "cite_cmds_live": 67,
+  "cite_keys_live": 72,
+  "cite_with_optarg_or_star": 6,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 97,
+  "labels_outside_grammar": 0,
+  "refs_live": 120,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 49,
+  "float_envs": 41,
+  "cite_cmds_annotated": 61,
+  "cite_keys_annotated": 66,
+  "ids_annotated": 94,
+  "refs_annotated": 112,
+  "inputs_root": 15,
+  "inputs_imported": 14,
+  "inputs_left": 1,
+  "inputs_nested_or_include_left": 10,
+  "defects_reverted": 3,
+  "leaks_reverted": 12,
+  "revert_rounds": 1,
+  "import_leaks": 1
+ },
+ "leaks": [
+  {
+   "file": "ML_BR_optimal.tex",
+   "line": 387,
+   "token": "@id(fig:compaalgonaive)",
+   "wrapper": "?",
+   "context": "\\label{fig:compaalgonaive}"
+  },
+  {
+   "file": "ML_BR_optimal.tex",
+   "line": 446,
+   "token": "@id(fig:compaalgonaivepractical)",
+   "wrapper": "?",
+   "context": "\\label{fig:compaalgonaivepractical}"
+  },
+  {
+   "file": "ML_BR_optimal.tex",
+   "line": 877,
+   "token": "@import(\"images/reject/legends_reject.xtex\")",
+   "wrapper": "?",
+   "context": "\\input{images/reject/legends_reject}"
+  },
+  {
+   "file": "images/images_resampling_igda.tex",
+   "line": 56,
+   "token": "@id(fig:iqdasamplingresults)",
+   "wrapper": "?",
+   "context": "\\hspace{-3mm}\\label{fig:iqdasamplingresults}"
+  },
+  {
+   "file": "appendix_proofs.tex",
+   "line": 93,
+   "token": "@ref(prop:expcond)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[\\bf Proof of Lemma~\\ref{prop:expcond}]\\label{proof:hamming}"
+  },
+  {
+   "file": "appendix_proofs.tex",
+   "line": 152,
+   "token": "@ref(prop:newdecision)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[\\bf Proof of Proposition~\\ref{prop:newdecision}] Using Equation~\\eqref{eq:hamsimpl}, one can readily see that"
+  },
+  {
+   "file": "appendix_proofs.tex",
+   "line": 163,
+   "token": "@ref(prop:Ham_partial_loss)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[\\bf Proof of Proposition~\\ref{prop:Ham_partial_loss}] First, let us simply notice that $P(Y_i=a_i)=\\sum_{\\vect{y} \\in \\mathcal{Y}} \\mathbbm{1}_{y_"
+  },
+  {
+   "file": "appendix_proofs.tex",
+   "line": 190,
+   "token": "@ref(prop:algcomplexity)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[\\bf Proof of Proposition~\\ref{prop:algcomplexity}]"
+  },
+  {
+   "file": "appendix_proofs.tex",
+   "line": 213,
+   "token": "@ref(lem:partialbincond)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[\\bf Proof of Lemma~\\ref{lem:partialbincond}]"
+  },
+  {
+   "file": "appendix_proofs.tex",
+   "line": 227,
+   "token": "@ref(prop:HammingPartialBR)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[\\bf Proof of Proposition~\\ref{prop:HammingPartialBR}]"
+  },
+  {
+   "file": "appendix_proofs.tex",
+   "line": 244,
+   "token": "@ref(prop:EadmEqualMax)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[\\bf Proof of Proposition~\\ref{prop:EadmEqualMax}] As Proposition~\\ref{prop:HammingPartialBR} shows, the E-admissible set is given by the partial v"
+  },
+  {
+   "file": "appendix_proofs.tex",
+   "line": 255,
+   "token": "@ref(prop:gammaminmax)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[\\bf Proof of Proposition~\\ref{prop:gammaminmax}]"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "fig:compaalgonaive",
+   "file": "ML_BR_optimal.xtex",
+   "line": 382,
+   "message": "identifier `fig:compaalgonaive` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:compaalgonaive} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:compaalgonaivepractical",
+   "file": "ML_BR_optimal.xtex",
+   "line": 382,
+   "message": "identifier `fig:compaalgonaivepractical` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:compaalgonaivepractical} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:iqdasamplingresults",
+   "file": "ML_BR_optimal.xtex",
+   "line": 1061,
+   "message": "identifier `fig:iqdasamplingresults` is not declared \u2014 did you mean `fig:igdasamplingresults`?",
+   "classification": "compiler-unreachable: \\label{fig:iqdasamplingresults} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.033615,
+ "bibliography": {
+  "state": "complete",
+  "entries": 452
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,249 @@
+{
+ "coverage": 0.047334,
+ "bibliography": {
+  "state": "complete",
+  "entries": 31
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "f_table",
+   "span": {
+    "file": "0007.xtex",
+    "offset": 28728,
+    "length": 7,
+    "line": 211,
+    "column": 145
+   },
+   "message": "identifier `f_table` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "f_table_rgbd",
+   "span": {
+    "file": "0007.xtex",
+    "offset": 29170,
+    "length": 12,
+    "line": 211,
+    "column": 587
+   },
+   "message": "identifier `f_table_rgbd` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "f_table",
+   "span": {
+    "file": "0007.xtex",
+    "offset": 29193,
+    "length": 7,
+    "line": 211,
+    "column": 610
+   },
+   "message": "identifier `f_table` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "f_table_rgbd",
+   "span": {
+    "file": "0007.xtex",
+    "offset": 29232,
+    "length": 12,
+    "line": 211,
+    "column": 649
+   },
+   "message": "identifier `f_table_rgbd` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "f_table_rgbd",
+   "span": {
+    "file": "0007.xtex",
+    "offset": 30147,
+    "length": 12,
+    "line": 211,
+    "column": 1564
+   },
+   "message": "identifier `f_table_rgbd` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "f_table",
+   "span": {
+    "file": "0007.xtex",
+    "offset": 30487,
+    "length": 7,
+    "line": 213,
+    "column": 198
+   },
+   "message": "identifier `f_table` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "f_table",
+   "span": {
+    "file": "0007.xtex",
+    "offset": 30526,
+    "length": 7,
+    "line": 213,
+    "column": 237
+   },
+   "message": "identifier `f_table` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "f_table",
+   "span": {
+    "file": "0007.xtex",
+    "offset": 30858,
+    "length": 7,
+    "line": 213,
+    "column": 569
+   },
+   "message": "identifier `f_table` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "f_table",
+   "span": {
+    "file": "0007.xtex",
+    "offset": 32357,
+    "length": 7,
+    "line": 221,
+    "column": 275
+   },
+   "message": "identifier `f_table` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "f_table",
+   "span": {
+    "file": "0007.xtex",
+    "offset": 33211,
+    "length": 7,
+    "line": 222,
+    "column": 197
+   },
+   "message": "identifier `f_table` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "f_table",
+   "span": {
+    "file": "0007.xtex",
+    "offset": 33965,
+    "length": 7,
+    "line": 223,
+    "column": 198
+   },
+   "message": "identifier `f_table` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "f_table",
+   "span": {
+    "file": "0007.xtex",
+    "offset": 34845,
+    "length": 7,
+    "line": 224,
+    "column": 419
+   },
+   "message": "identifier `f_table` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "f_table",
+   "span": {
+    "file": "0007.xtex",
+    "offset": 35218,
+    "length": 7,
+    "line": 225,
+    "column": 175
+   },
+   "message": "identifier `f_table` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "0007.xtex",
+    "offset": 26658,
+    "length": 17,
+    "line": 174,
+    "column": 1
+   },
+   "message": "`@id(f_table_rgbd)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "0007.xtex",
+    "offset": 27545,
+    "length": 12,
+    "line": 193,
+    "column": 1
+   },
+   "message": "`@id(f_table)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

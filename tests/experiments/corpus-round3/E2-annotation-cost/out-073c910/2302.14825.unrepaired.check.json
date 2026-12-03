@@ -1,0 +1,25 @@
+{
+ "coverage": 0.02895,
+ "bibliography": {
+  "state": "complete",
+  "entries": 45
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "app-heyting-peano-double-negation.xtex",
+    "offset": 6327,
+    "length": 29,
+    "line": 84,
+    "column": 36
+   },
+   "message": "`@ref(thm:muPA-pi02-cons-muHA)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

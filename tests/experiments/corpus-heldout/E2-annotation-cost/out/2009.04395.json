@@ -1,0 +1,179 @@
+{
+ "paper": "2009.04395",
+ "main": "kdd_workshop_tsad.tex",
+ "files": [
+  {
+   "file": "kdd_workshop_tsad.tex",
+   "chars_before": 9207,
+   "chars_after": 9255,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 6
+  },
+  {
+   "file": "tex/Introduction.tex",
+   "chars_before": 4677,
+   "chars_after": 4674,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "tex/Methodology.tex",
+   "chars_before": 17522,
+   "chars_after": 17504,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "tex/Experiments.tex",
+   "chars_before": 6749,
+   "chars_after": 6740,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "tex/Online_Serving.tex",
+   "chars_before": 4088,
+   "chars_after": 4076,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "tex/Related_work.tex",
+   "chars_before": 4412,
+   "chars_after": 4409,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "tex/Conclusion.tex",
+   "chars_before": 805,
+   "chars_after": 805,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 7,
+ "chars_before": 47460,
+ "chars_after": 47463,
+ "delta_pct": 0.006321112515802781,
+ "unrepaired": {
+  "chars_after": 47451,
+  "chars_before": 47460,
+  "converted_files": 7,
+  "check_exit": 1,
+  "coverage": 0.031886,
+  "bibliography": {
+   "state": "complete",
+   "entries": 21
+  },
+  "errors": 4,
+  "advisories": 4,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.018963337547408345
+ },
+ "stats": {
+  "cite_cmds_live": 29,
+  "cite_keys_live": 29,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 21,
+  "labels_outside_grammar": 2,
+  "refs_live": 23,
+  "refs_outside_grammar": 4,
+  "other_ref_cmds": 0,
+  "float_envs": 8,
+  "cite_cmds_annotated": 29,
+  "cite_keys_annotated": 29,
+  "ids_annotated": 15,
+  "refs_annotated": 15,
+  "inputs_root": 6,
+  "inputs_imported": 6,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 4,
+  "leaks_reverted": 4,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "tex/Online_Serving.tex",
+   "line": 18,
+   "token": "@id(case1-a)",
+   "wrapper": "?",
+   "context": "\\label{case1-a}}"
+  },
+  {
+   "file": "tex/Online_Serving.tex",
+   "line": 21,
+   "token": "@id(case1-b)",
+   "wrapper": "?",
+   "context": "\\label{case1-b}}"
+  },
+  {
+   "file": "tex/Online_Serving.tex",
+   "line": 24,
+   "token": "@id(case2-a)",
+   "wrapper": "?",
+   "context": "\\label{case2-a}}"
+  },
+  {
+   "file": "tex/Online_Serving.tex",
+   "line": 27,
+   "token": "@id(case2-b)",
+   "wrapper": "?",
+   "context": "\\label{case2-b}}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "case1-a",
+   "file": "tex/Online_Serving.xtex",
+   "line": 31,
+   "message": "identifier `case1-a` is not declared",
+   "classification": "compiler-unreachable: \\label{case1-a} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "case2-a",
+   "file": "tex/Online_Serving.xtex",
+   "line": 31,
+   "message": "identifier `case2-a` is not declared",
+   "classification": "compiler-unreachable: \\label{case2-a} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "case1-b",
+   "file": "tex/Online_Serving.xtex",
+   "line": 31,
+   "message": "identifier `case1-b` is not declared",
+   "classification": "compiler-unreachable: \\label{case1-b} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "case2-b",
+   "file": "tex/Online_Serving.xtex",
+   "line": 31,
+   "message": "identifier `case2-b` is not declared",
+   "classification": "compiler-unreachable: \\label{case2-b} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.030782,
+ "bibliography": {
+  "state": "complete",
+  "entries": 21
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

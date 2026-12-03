@@ -1,0 +1,99 @@
+{
+ "paper": "1702.08060",
+ "main": "sigma18-132.tex",
+ "files": [
+  {
+   "file": "sigma18-132.tex",
+   "chars_before": 147045,
+   "chars_after": 146736,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 147045,
+ "chars_after": 146736,
+ "delta_pct": -0.21013975313679487,
+ "unrepaired": {
+  "chars_after": 146736,
+  "chars_before": 147045,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.02219,
+  "bibliography": {
+   "state": "complete",
+   "entries": 20
+  },
+  "errors": 0,
+  "advisories": 4,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.21013975313679487
+ },
+ "stats": {
+  "cite_cmds_live": 47,
+  "cite_keys_live": 62,
+  "cite_with_optarg_or_star": 11,
+  "cite_keys_outside_grammar": 2,
+  "other_cite_cmds": 0,
+  "labels_live": 105,
+  "labels_outside_grammar": 2,
+  "refs_live": 123,
+  "refs_outside_grammar": 1,
+  "other_ref_cmds": 23,
+  "float_envs": 0,
+  "cite_cmds_annotated": 31,
+  "cite_keys_annotated": 39,
+  "ids_annotated": 103,
+  "refs_annotated": 121,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 4,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "sigma18-132.tex",
+   "line": 95,
+   "token": "@cite(Felder)",
+   "wrapper": "?",
+   "context": "\\begin{Example}[\\cite{Felder}]\\label{example-1} Let $\\mathfrak h\\simeq\\mathbb C^N$ be the Cartan subalgebra of diagonal matrices in $\\mathfrak{gl}_N(\\mathbb C)$"
+  },
+  {
+   "file": "sigma18-132.tex",
+   "line": 558,
+   "token": "@cite(RTV,RTV2,RV2)",
+   "wrapper": "?",
+   "context": "\\begin{Proposition}[cf.~\\cite{RTV,RTV2,RV2}]\\label{p-ortho} Let $I,J\\subset[n]$, $|I|=|J|=k$. The normalized weight functions obey the orthogonality relations"
+  },
+  {
+   "file": "sigma18-132.tex",
+   "line": 628,
+   "token": "@cite(GRTV,RTV2,RV2)",
+   "wrapper": "?",
+   "context": "\\begin{Proposition}[{cf.~\\cite{GRTV,RTV2,RV2}}]\\label{prop-5} The vectors $\\xi_I$, $I\\subset[n]$, $|I|=k$ form a basis of eigenvectors of the operators of the G"
+  },
+  {
+   "file": "sigma18-132.tex",
+   "line": 748,
+   "token": "@ref(prop-6)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Proposition \\ref{prop-6}(ii)] We give the proof for $\\bar\\Theta^-_k(z,y,\\lambda)$. The proof for $\\bar\\Theta^+_k(z,y,\\lambda)$ is similar"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.02219,
+ "bibliography": {
+  "state": "complete",
+  "entries": 20
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

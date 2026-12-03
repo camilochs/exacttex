@@ -1,0 +1,89 @@
+{
+ "coverage": 0.027725,
+ "bibliography": {
+  "state": "complete",
+  "entries": 15
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "kneser-amc.xtex",
+    "offset": 19613,
+    "length": 18,
+    "line": 342,
+    "column": 8
+   },
+   "message": "`@ref(fig:kneser73)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "kneser-amc.xtex",
+    "offset": 19733,
+    "length": 24,
+    "line": 342,
+    "column": 128
+   },
+   "message": "`@cite(VALENCIAPABON2005)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "kneser-amc.xtex",
+    "offset": 19835,
+    "length": 13,
+    "line": 342,
+    "column": 230
+   },
+   "message": "`@ref(boundsS)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "kneser-amc.xtex",
+    "offset": 19855,
+    "length": 10,
+    "line": 342,
+    "column": 250
+   },
+   "message": "`@ref(FunH)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "kneser-amc.xtex",
+    "offset": 20114,
+    "length": 13,
+    "line": 342,
+    "column": 509
+   },
+   "message": "`@ref(intProp)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

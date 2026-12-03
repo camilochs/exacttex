@@ -1,0 +1,25 @@
+{
+ "coverage": 0.011016,
+ "bibliography": {
+  "state": "complete",
+  "entries": 54
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "quantum-template.xtex",
+    "offset": 55124,
+    "length": 16,
+    "line": 645,
+    "column": 15
+   },
+   "message": "`@cite(Sania2014)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

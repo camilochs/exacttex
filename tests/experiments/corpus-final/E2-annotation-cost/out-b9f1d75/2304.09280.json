@@ -1,0 +1,1968 @@
+{
+ "paper": "2304.09280",
+ "main": "PRX_manuscript2.tex",
+ "files": [
+  {
+   "file": "PRX_manuscript2.tex",
+   "chars_before": 261664,
+   "chars_after": 261664,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 261664,
+ "chars_after": 261664,
+ "delta_pct": 0.0,
+ "unrepaired": {
+  "chars_after": 261385,
+  "chars_before": 261664,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.0,
+  "bibliography": {
+   "state": "complete",
+   "entries": 123
+  },
+  "errors": 0,
+  "advisories": 0,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.10662529044881985
+ },
+ "stats": {
+  "cite_cmds_live": 138,
+  "cite_keys_live": 280,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 9,
+  "other_cite_cmds": 0,
+  "labels_live": 93,
+  "labels_outside_grammar": 0,
+  "refs_live": 50,
+  "refs_outside_grammar": 1,
+  "other_ref_cmds": 6,
+  "float_envs": 13,
+  "cite_cmds_annotated": 0,
+  "cite_keys_annotated": 0,
+  "ids_annotated": 0,
+  "refs_annotated": 0,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 271,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 247,
+   "token": "@cite(churchland:2010aa)",
+   "wrapper": "?",
+   "context": "A common and striking feature of cortical activity is the high degree of neuronal spiking variability~\\cite{churchland:2010aa}."
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 248,
+   "token": "@cite(tolhurst:1981,tolhurst:1983,churchland:2006,rickert:2009)",
+   "wrapper": "?",
+   "context": "This high variability is notably present in sensory cortex and motor cortex, as well as in regions with intermediate representations~\\cite{tolhurst:1981,tolhurs"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 251,
+   "token": "@cite(stevens1998input,lampl:1999,ecker2014state)",
+   "wrapper": "?",
+   "context": "In asleep or anesthetized state, neurons tend to fire synchronously with strong correlations between the firing of distinct neurons~\\cite{stevens1998input,lampl"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 252,
+   "token": "@cite(poulet2008internal,churchland:2010aa,ecker2014state)",
+   "wrapper": "?",
+   "context": "In the awake state, although synchrony has been reported as well, stimulus drive, arousal, or attention tend to promote an irregular firing regime whereby neuro"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 253,
+   "token": "@cite(renart:2010aa,ecker:2010,cohen2011measuring)",
+   "wrapper": "?",
+   "context": "This has lead to the hypothesis that cortex primarily operates asynchronously~\\cite{renart:2010aa,ecker:2010,cohen2011measuring}."
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 256,
+   "token": "@cite(braitenberg2013cortex)",
+   "wrapper": "?",
+   "context": "Cortical neurons are thought to receive a large number of synaptic inputs ($\\simeq 10^4$)~\\cite{braitenberg2013cortex}."
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 258,
+   "token": "@cite(koch:1992)",
+   "wrapper": "?",
+   "context": "In principle, this would lead to clock-like spiking responses, contrary to experimental observations~\\cite{koch:1992}."
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 261,
+   "token": "@cite(bell:1995)",
+   "wrapper": "?",
+   "context": "A number of mechanisms have been proposed to explain how high spiking variability emerges in cortical networks~\\cite{bell:1995}."
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 264,
+   "token": "@cite(amit:1997,brunel:2000)",
+   "wrapper": "?",
+   "context": "Such balanced models result in spiking statistics that match those found in the neocortex~\\cite{amit:1997,brunel:2000}."
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 265,
+   "token": "@cite(ahmadian2021dynamical)",
+   "wrapper": "?",
+   "context": "However, these statistics can emerge in distinct dynamical regimes depending on whether the balance between excitation and inhibition is tight or loose~\\cite{ah"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 266,
+   "token": "@cite(sompolinski:1988,vreeswijk:1996,vreeswijk:1998aa)",
+   "wrapper": "?",
+   "context": "In tightly balanced networks, whereby the net neuronal drive is negligible  compared to the antagonizing components, activity correlation is effectively zero, l"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 267,
+   "token": "@cite(ahmadian2013analysis,rubin2015stabilized,hennequin2018dynamical)",
+   "wrapper": "?",
+   "context": "By contrast, in loosely-balanced networks, the net neuronal drive remains of the same order as the antagonizing components, which allows for strong neuronal cor"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 270,
+   "token": "@ref(fig:expVar)",
+   "wrapper": "?",
+   "context": "We now have access to the subthreshold membrane voltage fluctuations that underlie spikes in awake, behaving animals (see Fig.~\\ref{fig:expVar})."
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 272,
+   "token": "@cite(Haider:2013aa,tan:2013aa,tan:2014aa,okun2015diverse)",
+   "wrapper": "?",
+   "context": "first, membrane voltage does not hover near spiking threshold and is modulated by the synaptic drive; second, it exhibits state- or stimulus dependent non-Gauss"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 273,
+   "token": "@cite(hansel:2012,pattadkal:2018)",
+   "wrapper": "?",
+   "context": "In this work, we further argue that membrane voltage recordings reveal much larger voltage fluctuations than predicted by balanced cortical models~\\cite{hansel:"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 281,
+   "token": "@id(fig:expVar)",
+   "wrapper": "caption",
+   "context": "\\caption{\\label{fig:expVar}\\textbf{Large trial-by-trial membrane voltage fluctuations.} Membrane voltage responses are shown using whole cell recordings in awak"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 281,
+   "token": "@cite(tan:2014aa)",
+   "wrapper": "?",
+   "context": "\\caption{\\label{fig:expVar}\\textbf{Large trial-by-trial membrane voltage fluctuations.} Membrane voltage responses are shown using whole cell recordings in awak"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 291,
+   "token": "@cite(shadlen:1998)",
+   "wrapper": "?",
+   "context": "One way that fluctuations could emerge, even for large numbers of input, is if there is synchrony in the driving inputs~\\cite{shadlen:1998}."
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 293,
+   "token": "@cite(renart:2010aa,ecker:2010,cohen2011measuring)",
+   "wrapper": "?",
+   "context": "Measurements of spiking correlations between pairs of neurons vary across reports, but have generally been shown to be weak~\\cite{renart:2010aa,ecker:2010,cohen"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 294,
+   "token": "@cite(chen:2006,polk:2012)",
+   "wrapper": "?",
+   "context": "That said, even weak correlations can have a large impact when the population of correlated  inputs is large~\\cite{chen:2006,polk:2012}."
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 296,
+   "token": "@cite(lampl:1999,yu:2010,arroyo:2018)",
+   "wrapper": "?",
+   "context": "First, intracellular recordings from pairs of neurons in both anesthetized and awake animals reveal a high degree of membrane voltage correlations~\\cite{lampl:1"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 297,
+   "token": "@cite(okun:2008,arroyo:2018)",
+   "wrapper": "?",
+   "context": "Second, excitatory and inhibitory conductance inputs are highly correlated with each other within the same neuron~\\cite{okun:2008,arroyo:2018}."
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 305,
+   "token": "@cite(zerlaut:2019)",
+   "wrapper": "?",
+   "context": "In that respect, Zerlaut {\\it et al.}~\\cite{zerlaut:2019} showed that asynchronous networks can exhibit a spectrum of realistic regimes of activity if they have"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 305,
+   "token": "@cite(brunel:2000)",
+   "wrapper": "?",
+   "context": "In that respect, Zerlaut {\\it et al.}~\\cite{zerlaut:2019} showed that asynchronous networks can exhibit a spectrum of realistic regimes of activity if they have"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 307,
+   "token": "@cite(sanzeni:2022)",
+   "wrapper": "?",
+   "context": "Recently, Sanzeni {\\it et al.}~\\cite{sanzeni:2022} proposed that a realistic asynchronous regime is achieved for a particular large-coupling rule, whereby synap"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 309,
+   "token": "@cite(vreeswijk:1996,amit:1997,vreeswijk:1998aa,brunel:2000)",
+   "wrapper": "?",
+   "context": "The asynchronous state hypothesis is theoretically attractive because it represents a naturally stable regime of activity in infinite-size, balanced networks of"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 314,
+   "token": "@cite(stein:1965,tuckwell:1988)",
+   "wrapper": "?",
+   "context": "To answer this question, we derive exact analytical expressions for the stationary voltage variance of a single conductance-based neuron in response to synchron"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 326,
+   "token": "@cite(destexhe:2001,meffin:2004,zerlaut:2019,sanzeni:2022)",
+   "wrapper": "?",
+   "context": "This is in contrast with analytical treatments which elaborate on the diffusion and effective-time-constant approximations~\\cite{destexhe:2001,meffin:2004,zerla"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 332,
+   "token": "@cite(doiron:2016,ocker:2017)",
+   "wrapper": "?",
+   "context": "The network structural features responsible for the magnitude of such correlations remains unclear, and we do not address this question here (see~\\cite{doiron:2"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 350,
+   "token": "@ref(tab:notations)",
+   "wrapper": "?",
+   "context": "For reference, we list in Table \\ref{tab:notations} the main notations used in this work."
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 361,
+   "token": "@id(sec:model)",
+   "wrapper": "?",
+   "context": "\\section{Stochastic modeling and analysis}\\label{sec:model}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 375,
+   "token": "@id(sec:AONCB)",
+   "wrapper": "?",
+   "context": "\\subsection{All-or-none-conductance-based neurons}\\label{sec:AONCB}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 379,
+   "token": "@id(tab:notations)",
+   "wrapper": "caption",
+   "context": "\\caption{\\label{tab:notations}Main notations.}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 423,
+   "token": "@id(eq:Vdyn)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:Vdyn}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 428,
+   "token": "@cite(rall:1969)",
+   "wrapper": "?",
+   "context": "In the absence of synaptic inputs, i.e., when $g_{\\mathrm{e}}=g_\\ii=0$, and of external current $I$, the voltage exponentially relaxes toward its leak reversal "
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 438,
+   "token": "@id(fig:AONCB)",
+   "wrapper": "caption",
+   "context": "\\caption{\\label{fig:AONCB}{\\bf All-or-none-conductance-based models.}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 450,
+   "token": "@cite(stein:1965,tuckwell:1988)",
+   "wrapper": "?",
+   "context": "We model the spiking activity of the $K_\\ee+K_\\ii$ upstream neurons as shot noise~\\cite{stein:1965,tuckwell:1988}, which can be generically modeled as a $(K_\\ee"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 450,
+   "token": "@cite(daley2003introduction,daley2007introduction)",
+   "wrapper": "?",
+   "context": "We model the spiking activity of the $K_\\ee+K_\\ii$ upstream neurons as shot noise~\\cite{stein:1965,tuckwell:1988}, which can be generically modeled as a $(K_\\ee"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 458,
+   "token": "@id(eq:synDyn)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:synDyn}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 468,
+   "token": "@cite(Knight:1972,Knight:1972il)",
+   "wrapper": "?",
+   "context": "A customary choice is the integrate-and-fire mechanism~\\cite{Knight:1972,Knight:1972il}: a neuron emits a spike whenever its voltage $V$ exceeds a threshold val"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 491,
+   "token": "@id(sec:DM)",
+   "wrapper": "?",
+   "context": "\\subsection{Quantifying the synchrony of exchangeable synaptic inputs}\\label{sec:DM}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 499,
+   "token": "@id(fig:CorrDeFinetti)",
+   "wrapper": "caption",
+   "context": "\\caption{\\label{fig:CorrDeFinetti}{\\bf Parametrizing correlations via exchangeability.}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 524,
+   "token": "@cite(kingman:1978,aldous1985exchangeability)",
+   "wrapper": "?",
+   "context": "In other words, for all permutations $\\sigma_\\ee$ of $\\{ 1, \\ldots, N_\\ee\\}$ and $\\sigma_\\ii$ of $\\{ 1, \\ldots, N_\\ii\\}$,  the joint distribution of $\\{ X_{\\sig"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 539,
+   "token": "@cite(definetti:1929)",
+   "wrapper": "?",
+   "context": "This follows from de Finetti's theorem~\\cite{definetti:1929}, which states that the probability of observing a given input configuration for $K_\\ee$ excitatory "
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 543,
+   "token": "@id(eq:deFinetti)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:deFinetti}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 553,
+   "token": "@ref(fig:CorrDeFinetti)",
+   "wrapper": "?",
+   "context": "Independent spiking corresponds to choosing $F_{\\ee\\ii}$ as a point-mass measure concentrated on some probabilities $\\pi_\\eeii=r_\\eeii \\Delta t$, where $r_{\\eei"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 554,
+   "token": "@ref(fig:CorrDeFinetti)",
+   "wrapper": "?",
+   "context": "By contrast, a dispersed directing measure $F_{\\ee\\ii}$ corresponds to the existence of correlations among the inputs (see Fig~\\ref{fig:CorrDeFinetti}b)."
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 555,
+   "token": "@ref(app:CorrDisc)",
+   "wrapper": "?",
+   "context": "Accordingly, we show in Appendix \\ref{app:CorrDisc} that the spiking pairwise correlation $\\rho_\\eeii$ take the explicit form"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 556,
+   "token": "@id(eq:corr)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:corr}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 560,
+   "token": "@id(eq:corrEI)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:corrEI}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 569,
+   "token": "@cite(gupta2004handbook)",
+   "wrapper": "?",
+   "context": "In this exchangeable setting, a reasonable parametric choice for the marginals $F_\\ee$ and $F_\\ii$ is given by beta distributions $\\mathrm{Beta}(\\alpha,\\beta)$,"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 570,
+   "token": "@cite(macke:2009)",
+   "wrapper": "?",
+   "context": "Practically, this choice is motivated by the ability of beta distributions to efficiently fit correlated spiking data generated by existing algorithms~\\cite{mac"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 571,
+   "token": "@cite(hjort:1990,thibaux:2007,broderick2012beta)",
+   "wrapper": "?",
+   "context": "Formally, this choice is motivated by the fact that beta distributions are conjugate priors for the binomial likelihood functions, so that the resulting probabi"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 573,
+   "token": "@id(eq:PkDef)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:PkDef}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 581,
+   "token": "@cite(daley2003introduction,daley2007introduction)",
+   "wrapper": "?",
+   "context": "In the following, we will exploit the above analytical results to illustrate that taking the continuous-time limit $\\Delta t \\to 0^+$ specifies synchronous inpu"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 585,
+   "token": "@cite(berkes:2008,balakrishnan2009continuous)",
+   "wrapper": "?",
+   "context": "To address this point, at least numerically, one can resort to a variety of methods including copulas~\\cite{berkes:2008,balakrishnan2009continuous}."
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 593,
+   "token": "@id(sec:CPPE)",
+   "wrapper": "?",
+   "context": "\\subsection{Synchronous synaptic drives as compound Poisson processes}\\label{sec:CPPE}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 602,
+   "token": "@ref(app:CorrProc1)",
+   "wrapper": "?",
+   "context": "When $\\Delta t \\to 0^+$, we show in Appendix \\ref{app:CorrProc1} that the overall synaptic drive specifies  a compound Poisson process $Z$ with bivariate jumps "
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 604,
+   "token": "@id(def:biPoiss)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{def:biPoiss}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 623,
+   "token": "@id(fig:ContLim2)",
+   "wrapper": "caption",
+   "context": "\\caption{\\label{fig:ContLim2}{\\bf Limit compound Poisson process with excitation and inhibition.}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 647,
+   "token": "@ref(app:CorrProc1)",
+   "wrapper": "?",
+   "context": "For beta distributed marginals $F_\\ee$, we show in Appendix \\ref{app:CorrProc1} that considering $\\Delta t \\to 0^+$ yields the jump distribution"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 648,
+   "token": "@id(eq:betaParam)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:betaParam}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 655,
+   "token": "@ref(app:CorrCont)",
+   "wrapper": "?",
+   "context": "More generally, we show in Appendix \\ref{app:CorrCont} that the limit correlation $\\rho_\\ee$ only depends on the  count distribution $p_{\\ee, k}$  via"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 656,
+   "token": "@id(eq:CorrRhoe)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:CorrRhoe}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 672,
+   "token": "@id(eq:bDef)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:bDef}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 689,
+   "token": "@ref(app:CorrProc2)",
+   "wrapper": "?",
+   "context": "Accordingly, we show in Appendix \\ref{app:CorrProc2} that"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 690,
+   "token": "@id(eq:peiDefInd)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:peiDefInd}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 700,
+   "token": "@ref(app:CorrProc2)",
+   "wrapper": "?",
+   "context": "By contrast, for the maximally correlated case with $r_\\ee=r_\\ii=r$ $(ii)$, we show in Appendix \\ref{app:CorrProc2} that the jumps are given as $(W_\\ee,W_\\ii) ="
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 701,
+   "token": "@id(eq:peiDef)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:peiDef}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 706,
+   "token": "@id(eq:bDef2)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:bDef2}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 723,
+   "token": "@ref(app:CorrCont)",
+   "wrapper": "?",
+   "context": "In that respect, we show in Appendix \\ref{app:CorrCont} that the coefficient $\\rho_{\\ee\\ii}$ can always be deduced from the knowledge of a discrete count distri"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 742,
+   "token": "@id(sec:Marcus)",
+   "wrapper": "?",
+   "context": "\\subsection{Instantaneous synapses and Marcus integrals}\\label{sec:Marcus}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 749,
+   "token": "@id(eq:modMath)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:modMath}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 768,
+   "token": "@ref(fig:InstSyn)",
+   "wrapper": "?",
+   "context": "Such a scaling ensures that the voltage response of AONCB neurons has finite, nonzero variability for small or vanishing synaptic time constant, i.e., for $\\eps"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 785,
+   "token": "@id(fig:InstSyn)",
+   "wrapper": "caption",
+   "context": "\\caption{\\label{fig:InstSyn}{\\bf Limit of instantaneous synapses.}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 801,
+   "token": "@cite(stratonovich:1966)",
+   "wrapper": "?",
+   "context": "This would involve interpreting  the stochastic integral representations of solutions in terms of Stratonovich representations~\\cite{stratonovich:1966}."
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 802,
+   "token": "@cite(chechkin:2014)",
+   "wrapper": "?",
+   "context": "However, Stratonovich calculus is not well-defined for shot-noise drives~\\cite{chechkin:2014}."
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 813,
+   "token": "@cite(richardson:2004)",
+   "wrapper": "?",
+   "context": "Marcus interpretation of stochastic integration has practical implications for numerical simulations with shot noise~\\cite{richardson:2004}."
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 817,
+   "token": "@ref(app:Marcus)",
+   "wrapper": "?",
+   "context": "We derive such a limit scheme in Appendix \\ref{app:Marcus}."
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 819,
+   "token": "@ref(app:Marcus)",
+   "wrapper": "?",
+   "context": "At these times, the voltage $V$ updates discontinuously according to $V(T_n)=V(T_n^-)+J_n$, where the jumps are given in Appendix \\ref{app:Marcus} via the Marcu"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 820,
+   "token": "@id(eq:MarcusJump)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:MarcusJump}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 825,
+   "token": "@cite(Mathes:1964)",
+   "wrapper": "?",
+   "context": "Moreover, note that this rule specifies an exact even-driven simulation scheme given knowledge of the synaptic activation times and sizes $\\{T_n,W_{\\ee,n},W_{\\i"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 834,
+   "token": "@id(sec:moment)",
+   "wrapper": "?",
+   "context": "\\subsection{Moment calculations}\\label{sec:moment}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 841,
+   "token": "@id(fig:SimTheory)",
+   "wrapper": "caption",
+   "context": "\\caption{\\label{fig:SimTheory}{\\bf Comparison of simulation and theory.}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 861,
+   "token": "@ref(app:mean)",
+   "wrapper": "?",
+   "context": "Specifically, we derive the stationary mean voltage \\eref{eq:statmean}  in Appendix \\ref{app:mean} and  the stationary voltage variance \\eref{eq:statvar} in App"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 861,
+   "token": "@ref(app:var)",
+   "wrapper": "?",
+   "context": "Specifically, we derive the stationary mean voltage \\eref{eq:statmean}  in Appendix \\ref{app:mean} and  the stationary voltage variance \\eref{eq:statvar} in App"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 864,
+   "token": "@ref(app:mean)",
+   "wrapper": "?",
+   "context": "Readers who are interested in the method of derivation for these results are encouraged to go over the calculations presented in Appendices \\ref{app:mean}, \\ref"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 864,
+   "token": "@ref(app:var)",
+   "wrapper": "?",
+   "context": "Readers who are interested in the method of derivation for these results are encouraged to go over the calculations presented in Appendices \\ref{app:mean}, \\ref"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 864,
+   "token": "@ref(app:QE)",
+   "wrapper": "?",
+   "context": "Readers who are interested in the method of derivation for these results are encouraged to go over the calculations presented in Appendices \\ref{app:mean}, \\ref"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 864,
+   "token": "@ref(app:RO)",
+   "wrapper": "?",
+   "context": "Readers who are interested in the method of derivation for these results are encouraged to go over the calculations presented in Appendices \\ref{app:mean}, \\ref"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 864,
+   "token": "@ref(app:ID)",
+   "wrapper": "?",
+   "context": "Readers who are interested in the method of derivation for these results are encouraged to go over the calculations presented in Appendices \\ref{app:mean}, \\ref"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 864,
+   "token": "@ref(app:VE1)",
+   "wrapper": "?",
+   "context": "Readers who are interested in the method of derivation for these results are encouraged to go over the calculations presented in Appendices \\ref{app:mean}, \\ref"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 864,
+   "token": "@ref(app:VE2)",
+   "wrapper": "?",
+   "context": "Readers who are interested in the method of derivation for these results are encouraged to go over the calculations presented in Appendices \\ref{app:mean}, \\ref"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 867,
+   "token": "@id(eq:statmean)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:statmean}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 894,
+   "token": "@id(eq:statvar)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:statvar}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 909,
+   "token": "@id(eq:ae12)",
+   "wrapper": "?",
+   "context": "\\label{eq:ae12}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 918,
+   "token": "@id(eq:cei)",
+   "wrapper": "?",
+   "context": "\\label{eq:cei}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 925,
+   "token": "@cite(zerlaut:2019,sanzeni:2022)",
+   "wrapper": "?",
+   "context": "In particular, we neither resort to any diffusion approximations~\\cite{zerlaut:2019,sanzeni:2022} nor invoke the effective-time-constant approximation~\\cite{ric"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 925,
+   "token": "@cite(richardson:2004,richardson:2005,richardson:2006)",
+   "wrapper": "?",
+   "context": "In particular, we neither resort to any diffusion approximations~\\cite{zerlaut:2019,sanzeni:2022} nor invoke the effective-time-constant approximation~\\cite{ric"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 926,
+   "token": "@ref(app:VE2)",
+   "wrapper": "?",
+   "context": "We give in Appendix \\ref{app:VE2} an alternative factorized form for $\\Var{V}$ to justify the nonnegativity of  expression \\eqref{eq:statvar}."
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 927,
+   "token": "@ref(fig:SimTheory)",
+   "wrapper": "?",
+   "context": "In Fig.~\\ref{fig:SimTheory}, we illustrate the excellent agreement of the analytically derived expressions \\eqref{eq:statmean} and \\eqref{eq:statvar} with numer"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 935,
+   "token": "@id(sec:result)",
+   "wrapper": "?",
+   "context": "\\section{Comparison with experimental data}\\label{sec:result}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 945,
+   "token": "@id(sec:expData)",
+   "wrapper": "?",
+   "context": "\\subsection{Experimental measurements and parameter estimations}\\label{sec:expData}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 948,
+   "token": "@cite(arieli:1996aa,mainen:1995)",
+   "wrapper": "?",
+   "context": "Cortical activity typically exhibits a high degree of variability in response to identical stimuli~\\cite{arieli:1996aa,mainen:1995}, with individual neuronal sp"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 949,
+   "token": "@cite(braitenberg2013cortex)",
+   "wrapper": "?",
+   "context": "Such variability is striking because neurons are thought to typically receive a large number ($\\simeq 10^4$) of synaptic contacts~\\cite{braitenberg2013cortex}."
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 950,
+   "token": "@cite(softky:1993)",
+   "wrapper": "?",
+   "context": "As a result, in the absence of correlations, neuronal variability should average out, leading to quasi-deterministic neuronal voltage dynamics~\\cite{softky:1993"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 951,
+   "token": "@cite(sompolinski:1988,vreeswijk:1996,amit:1997,vreeswijk:1998aa,brunel:2000)",
+   "wrapper": "?",
+   "context": "To explain how variability seemingly defeats averaging in large neural networks, it has been proposed that neurons operate in a special regime, whereby inhibito"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 952,
+   "token": "@cite(sompolinski:1988,vreeswijk:1996,amit:1997,vreeswijk:1998aa,brunel:2000)",
+   "wrapper": "?",
+   "context": "In such balanced networks, the voltage fluctuations become the main determinant of the dynamics, yielding a Poisson-like spiking activity~\\cite{sompolinski:1988"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 953,
+   "token": "@cite(ahmadian2021dynamical)",
+   "wrapper": "?",
+   "context": "However, depending upon the tightness of this balance, networks can exhibit distinct dynamical regimes with varying degree of synchrony \\cite{ahmadian2021dynami"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 955,
+   "token": "@cite(churchland:2010aa,tan:2013aa,tan:2014aa,okun2015diverse)",
+   "wrapper": "?",
+   "context": "In the following, we will exploit the analytical framework of AONCB neurons to argue that the asynchronous picture predicts voltage fluctuations are an order of"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 958,
+   "token": "@cite(renart:2010aa,ecker:2010,cohen2011measuring)",
+   "wrapper": "?",
+   "context": "Experimental estimates of the spiking correlations are typically thought as weak with coefficients ranging from $0.01$ to $0.04$~\\cite{renart:2010aa,ecker:2010,"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 960,
+   "token": "@cite(chen:2006,polk:2012)",
+   "wrapper": "?",
+   "context": "Actually, if $K$ denotes the number of  inputs, all assumed to play exchangeable roles, an empirical criterion to decide whether a correlation coefficient $\\rho"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 968,
+   "token": "@cite(bruno2006cortex)",
+   "wrapper": "?",
+   "context": "Such fluctuations correspond to typically large \\emph{in-vivo} synaptic activations of thalamo-cortical projections in rats~\\cite{bruno2006cortex}."
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 969,
+   "token": "@cite(jouhanneau2015vivo,pala:2015vivo)",
+   "wrapper": "?",
+   "context": "Although activations of similar amplitude have been reported for cortico-cortical connections~\\cite{jouhanneau2015vivo,pala:2015vivo}, recent large-scale \\emph{"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 969,
+   "token": "@cite(seeman:2018sparse,campagnola2022local)",
+   "wrapper": "?",
+   "context": "Although activations of similar amplitude have been reported for cortico-cortical connections~\\cite{jouhanneau2015vivo,pala:2015vivo}, recent large-scale \\emph{"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 975,
+   "token": "@cite(seeman:2018sparse,campagnola2022local)",
+   "wrapper": "?",
+   "context": "Following on~\\cite{seeman:2018sparse,campagnola2022local}, we consider that the comparatively moderate cortico-cortical recurrent connections are an order of ma"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 976,
+   "token": "@cite(sanzeni:2022)",
+   "wrapper": "?",
+   "context": "Such a range is in keeping with estimates used in~\\cite{sanzeni:2022}."
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 991,
+   "token": "@id(fig:Corr0)",
+   "wrapper": "caption",
+   "context": "\\caption{\\label{fig:Corr0}{\\bf Voltage mean and variance in the absence of input correlations.}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1006,
+   "token": "@id(sec:EffectTime)",
+   "wrapper": "?",
+   "context": "\\subsection{The effective-time constant approximation holds in the asynchronous regime}\\label{sec:EffectTime}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1011,
+   "token": "@id(eq:indProb)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:indProb}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1034,
+   "token": "@id(eq:indVar)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:indVar}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1039,
+   "token": "@cite(destexhe:2001,meffin:2004)",
+   "wrapper": "?",
+   "context": "which is exactly the same expression as that derived via the diffusion and effective-time-constant approximations in \\cite{destexhe:2001,meffin:2004}."
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1047,
+   "token": "@id(sec:async)",
+   "wrapper": "?",
+   "context": "\\subsection{Asynchronous inputs yield exceedingly small neural variability}\\label{sec:async}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1050,
+   "token": "@cite(seeman:2018sparse,campagnola2022local)",
+   "wrapper": "?",
+   "context": "In \\fref{fig:Corr0}a, we consider  synaptic weights as large as biophysically admissible based on recent {\\it in-vivo} studies~\\cite{seeman:2018sparse,campagnol"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1058,
+   "token": "@cite(destexhe:2003)",
+   "wrapper": "?",
+   "context": "This implies that the AONCB neurons under consideration do not reach the high-conductance regime for which the passive conductance can be neglected, i.e.,  $K_\\"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1078,
+   "token": "@id(fig:Kw)",
+   "wrapper": "caption",
+   "context": "\\caption{\\label{fig:Kw}{\\bf Dependence on the number of inputs and the synaptic weights in the absence of correlations.}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1104,
+   "token": "@id(sec:syncForm1)",
+   "wrapper": "?",
+   "context": "\\subsection{Including input correlations yields realistic subthreshold variability}\\label{sec:syncForm1}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1106,
+   "token": "@cite(sanzeni:2022)",
+   "wrapper": "?",
+   "context": "Without synchrony, achieving the experimentally observed variability necessitates an excitatory drive mediated via synaptic weights $w_\\ee \\simeq 0.01$, which c"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1108,
+   "token": "@cite(seeman:2018sparse,campagnola2022local)",
+   "wrapper": "?",
+   "context": "Albeit possible, this is unrealistic given the wide distribution of amplitudes observed experimentally, whereby the vast majority of synaptic events are small t"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1111,
+   "token": "@ref(sec:model)",
+   "wrapper": "?",
+   "context": "This exactly amounts to model the input drive via a jump process as presented in Section \\ref{sec:model}, with a jump distribution  $p_\\ee$ that probabilistical"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1119,
+   "token": "@id(fig:Corr1)",
+   "wrapper": "caption",
+   "context": "\\caption{\\label{fig:Corr1}{\\bf Voltage mean and variance in the presence of  excitatory and inhibitory input correlations but without correlation across excitat"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1143,
+   "token": "@ref(app:smallApprox1)",
+   "wrapper": "?",
+   "context": "This is because we show in Appendix \\ref{app:smallApprox1} that in the small-weight approximation"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1162,
+   "token": "@id(eq:statvar2)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:statvar2}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1170,
+   "token": "@ref(app:smallApprox2)",
+   "wrapper": "?",
+   "context": "To inspect the relevance of exponential corrections, we estimate in Appendix \\ref{app:smallApprox2} the error incurred by neglecting exponential corrections."
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1178,
+   "token": "@id(sec:sync)",
+   "wrapper": "?",
+   "context": "\\subsection{Including correlations between excitation and inhibition reduces subthreshold variability}\\label{sec:sync}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1190,
+   "token": "@ref(app:smallApprox1)",
+   "wrapper": "?",
+   "context": "In this approximation, we show in Appendix \\ref{app:smallApprox1} that the efficacy $c_{\\ee\\ii}$ capturing the impact of crosscorrelations simplifies to"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1199,
+   "token": "@id(eq:statvar3)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:statvar3}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1211,
+   "token": "@ref(app:smallApprox1)",
+   "wrapper": "?",
+   "context": "Despite the above reduction in variance, we also show in Appendix \\ref{app:smallApprox1} that positive input correlations always cause an overall increase of ne"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1226,
+   "token": "@id(fig:Corr2)",
+   "wrapper": "caption",
+   "context": "\\caption{\\label{fig:Corr2}{\\bf Voltage mean and variance in the presence of  excitatory and inhibitory input correlations and with correlation across excitation"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1240,
+   "token": "@id(sec:asyncLim)",
+   "wrapper": "?",
+   "context": "\\subsection{Asynchronous scaling limits require fixed-size synaptic weights}\\label{sec:asyncLim}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1244,
+   "token": "@cite(braitenberg2013cortex)",
+   "wrapper": "?",
+   "context": "Therefore, synchrony must shape the response of neurons that are driven by more than $100$ active inputs, which is presumably allowed by the typically high numb"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1297,
+   "token": "@id(sec:syncLim)",
+   "wrapper": "?",
+   "context": "\\subsection{Synchrony allows for variability-preserving scaling limits with vanishing weights}\\label{sec:syncLim}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1306,
+   "token": "@ref(app:InfSize)",
+   "wrapper": "?",
+   "context": "Indeed, under the classical scaling assumption, we show in Appendix \\ref{app:InfSize} that the discrete jump distribution $p_{\\ee,k}$ weakly converges to the co"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1307,
+   "token": "@id(eq:Levy)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:Levy}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1316,
+   "token": "@cite(thibaux:2007,broderick2012beta)",
+   "wrapper": "?",
+   "context": "In spite of its degenerate nature, it is known that densities of the above form define well-posed processes, the so-called beta processes, which have been studi"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1321,
+   "token": "@cite(khintchine:1934,levy:1954)",
+   "wrapper": "?",
+   "context": "Such generalizations are obtained as limits of compound Poisson processes and are specified via their L\\'evy-Khintchine measures, which formalize the role of $\\"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1331,
+   "token": "@ref(app:InfSize)",
+   "wrapper": "?",
+   "context": "Furthermore, we show in Appendix \\ref{app:InfSize} that $\\Var{V}=O(\\rho_\\ee)$ so that voltage variability consistently vanishes in the absence of spiking correl"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1336,
+   "token": "@id(sec:discussion)",
+   "wrapper": "?",
+   "context": "\\section{Discussion}\\label{sec:discussion}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1345,
+   "token": "@cite(qaqish:2003,niebur:2007,macke:2009,macke:2011)",
+   "wrapper": "?",
+   "context": "Several parametric statistical models have been proposed for generating correlated spiking activities in a discrete setting~\\cite{qaqish:2003,niebur:2007,macke:"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1346,
+   "token": "@cite(pillow:2008,park:2013,theis:2013)",
+   "wrapper": "?",
+   "context": "Such models have been used to analyze the activity of neural populations via Bayesian inference methods~\\cite{pillow:2008,park:2013,theis:2013}, as well as maxi"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1346,
+   "token": "@cite(schneidman:2006weak,granot:2013)",
+   "wrapper": "?",
+   "context": "Such models have been used to analyze the activity of neural populations via Bayesian inference methods~\\cite{pillow:2008,park:2013,theis:2013}, as well as maxi"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1348,
+   "token": "@cite(macke:2009)",
+   "wrapper": "?",
+   "context": "This approach primarily relies on extending the definition of discrete-time correlated spiking models akin to \\cite{macke:2009} to the continuous-time setting."
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1353,
+   "token": "@cite(definetti:1929)",
+   "wrapper": "?",
+   "context": "Then, de Finetti theorem~\\cite{definetti:1929} states that the probability of observing a given input configuration can be represented in the discrete setting u"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1356,
+   "token": "@cite(bohte:2000,amari:2003)",
+   "wrapper": "?",
+   "context": "The more dispersed the distribution $F$, the more synchronous the inputs, as previously noted in~\\cite{bohte:2000,amari:2003}."
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1361,
+   "token": "@cite(hjort:1990)",
+   "wrapper": "?",
+   "context": "For this specific choice of distribution, we are able to construct statistical models of the correlated spiking activity as generalized beta-binomial processes~"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1361,
+   "token": "@cite(thibaux:2007,broderick2012beta)",
+   "wrapper": "?",
+   "context": "For this specific choice of distribution, we are able to construct statistical models of the correlated spiking activity as generalized beta-binomial processes~"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1364,
+   "token": "@cite(kuhn:2003,staude:2010,staude:2010b)",
+   "wrapper": "?",
+   "context": "The idea to utilize compound Poisson processes to model input synchrony was originally proposed in~\\cite{kuhn:2003,staude:2010,staude:2010b}, but without constr"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1365,
+   "token": "@cite(bauerle2005multivariate,trousdale2013generative)",
+   "wrapper": "?",
+   "context": "More generally, our synchrony modeling can be interpreted as a limit case of the formalism proposed in~\\cite{bauerle2005multivariate,trousdale2013generative} to"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1376,
+   "token": "@cite(destexhe:2001,shelley:2002,rudolph:2003,meffin:2004,kumar:2008)",
+   "wrapper": "?",
+   "context": "The analytical characterization of a neuron's voltage fluctuations has been the focus of intense research~\\cite{destexhe:2001,shelley:2002,rudolph:2003,meffin:2"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1377,
+   "token": "@cite(vanKampen:1992,risken:1996)",
+   "wrapper": "?",
+   "context": "These attempts have considered neuronal models that already incorporate some diffusion scaling hypotheses~\\cite{vanKampen:1992,risken:1996}, formally obtained b"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1378,
+   "token": "@cite(zerlaut:2019,sanzeni:2022)",
+   "wrapper": "?",
+   "context": "The primary benefit of these diffusion approximations is that one can treat the corresponding Fokker-Planck equations to quantify neuronal variability in conduc"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1379,
+   "token": "@cite(destexhe:2001,shelley:2002,rudolph:2003)",
+   "wrapper": "?",
+   "context": "In practice, subthreshold variability is often estimated in the effective-time-constant approximation, while neglecting the multiplicative noise contributions d"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1379,
+   "token": "@cite(sanzeni:2022)",
+   "wrapper": "?",
+   "context": "In practice, subthreshold variability is often estimated in the effective-time-constant approximation, while neglecting the multiplicative noise contributions d"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1382,
+   "token": "@cite(ito:1944,stratonovich:1966)",
+   "wrapper": "?",
+   "context": "The exact treatment of shot-noise-driven neuronal dynamics is primarily hindered by the limitations of the Ito/Stratonovich integrals~\\cite{ito:1944,stratonovic"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1383,
+   "token": "@cite(marcus:1978,marcus:1981)",
+   "wrapper": "?",
+   "context": "These limitations were originally identified by Marcus, who proposed to approach the problem via a new type of stochastic equation~\\cite{marcus:1978,marcus:1981"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1384,
+   "token": "@cite(chechkin:2014)",
+   "wrapper": "?",
+   "context": "The key to Marcus equation is to define shot noise as limits of regularized, well-behaved approximations of that shot noise, for which classical calculus applie"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1393,
+   "token": "@cite(destexhe:2001,meffin:2004)",
+   "wrapper": "?",
+   "context": "These resulting formulas mirror those obtained in the diffusion and effective-time-constant approximations~\\cite{destexhe:2001,meffin:2004}, except that they in"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1396,
+   "token": "@cite(baccelli:2019,baccelli:2021,yu:2022,yu:2022)",
+   "wrapper": "?",
+   "context": "Such saturation is a general characteristic of shot-noise-driven, continuously-relaxing systems~\\cite{baccelli:2019,baccelli:2021,yu:2022,yu:2022}."
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1397,
+   "token": "@ref(app:CorrProc1)",
+   "wrapper": "?",
+   "context": "Second, these efficacies are defined as expectations with respect to the jump distribution $p_{\\ee\\ii}$ of the driving compound Poisson process (see \\eref{eq:pe"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1398,
+   "token": "@cite(staude:2010,staude:2010b)",
+   "wrapper": "?",
+   "context": "A nonzero dispersion of $p_{\\ee\\ii}$, indicating that synaptic activation is truly modeled via random variables $W_\\ee$ and $W_\\ii$, is the hallmark of input sy"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1400,
+   "token": "@cite(baccelli2003palm)",
+   "wrapper": "?",
+   "context": "Such dependence can be naturally understood  within the framework of Palm calculus~\\cite{baccelli2003palm}, a form of calculus specially developed for stationar"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1413,
+   "token": "@id(fig:diff)",
+   "wrapper": "caption",
+   "context": "\\caption{\\label{fig:diff}{\\bf Diffusion approximations in the presence of synchrony.}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1432,
+   "token": "@cite(bruno2006cortex,seeman:2018sparse,campagnola2022local)",
+   "wrapper": "?",
+   "context": "This approach requires that we infer synaptic weights from the typical peak time and peak amplitude of the somatic membrane fluctuations caused by post-synaptic"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1439,
+   "token": "@cite(renart:2010aa,ecker:2010,cohen2011measuring)",
+   "wrapper": "?",
+   "context": "Spike-count correlations have been experimentally shown to be weak in cortical circuits~\\cite{renart:2010aa,ecker:2010,cohen2011measuring} and for this reason, "
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1440,
+   "token": "@cite(averbeck:2006aa,ecker:2011,shea:2014)",
+   "wrapper": "?",
+   "context": "A putative role for synchrony in neural computations remains a matter of debate~\\cite{averbeck:2006aa,ecker:2011,shea:2014}."
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1441,
+   "token": "@cite(sompolinski:1988,vreeswijk:1996,vreeswijk:1998aa)",
+   "wrapper": "?",
+   "context": "In modeled networks, although the tight balance regime implies asynchronous activity,~\\cite{sompolinski:1988,vreeswijk:1996,vreeswijk:1998aa}, the loosely balan"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1441,
+   "token": "@cite(ahmadian2013analysis,rubin2015stabilized,hennequin2018dynamical)",
+   "wrapper": "?",
+   "context": "In modeled networks, although the tight balance regime implies asynchronous activity,~\\cite{sompolinski:1988,vreeswijk:1996,vreeswijk:1998aa}, the loosely balan"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1442,
+   "token": "@cite(chen:2006,polk:2012)",
+   "wrapper": "?",
+   "context": "When distributed over large networks, weak correlations can still give rise to precise synchrony, once information is pooled from a large enough number of synap"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1444,
+   "token": "@cite(churchland:2010aa,tan:2013aa,tan:2014aa,okun2015diverse)",
+   "wrapper": "?",
+   "context": "Our analysis shows that considering  synchrony in amounts consistent with the  levels of observed spiking correlation is enough to account for the surprisingly "
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1447,
+   "token": "@cite(zerlaut:2019,sanzeni:2022)",
+   "wrapper": "?",
+   "context": "Recent theoretical works~\\cite{zerlaut:2019,sanzeni:2022} have also noted that the asynchronous state hypothesis seems at odds with certain features of the cort"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1452,
+   "token": "@cite(bruno2006cortex,seeman:2018sparse,campagnola2022local)",
+   "wrapper": "?",
+   "context": "These inferred conductances appear large in light of recent {\\it in-vivo} measurements~\\cite{bruno2006cortex,seeman:2018sparse,campagnola2022local}, and the cor"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1455,
+   "token": "@cite(zerlaut:2019)",
+   "wrapper": "?",
+   "context": "Thus, results from~\\cite{zerlaut:2019} appear consistent with our observation that realistic subthreshold variability can only be achieved asynchronously for a "
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1456,
+   "token": "@cite(zerlaut:2019)",
+   "wrapper": "?",
+   "context": "Our findings, however, predict that these results follow from connectivity sparseness and will not hold in denser networks, for which the pairwise spiking corre"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1457,
+   "token": "@cite(destexhe:2003)",
+   "wrapper": "?",
+   "context": "Sanzeni {\\it et al.} have pointed out that implementing the effective-time-constant approximation in conductance-based models suppresses subthreshold variabilit"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1467,
+   "token": "@cite(vanKampen:1992,risken:1996)",
+   "wrapper": "?",
+   "context": "Diffusive behaviors only rigorously emerge under some scaling limit with vanishing weights~\\cite{vanKampen:1992,risken:1996}."
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1471,
+   "token": "@ref(fig:diff)",
+   "wrapper": "?",
+   "context": "For instance, we show in Fig.~\\ref{fig:diff} that the mean spiking response of an a shot-noise driven AONCB neuron  with an integrate-and-fire mechanism can be "
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1488,
+   "token": "@id(fig:TimeDep)",
+   "wrapper": "caption",
+   "context": "\\caption{\\label{fig:TimeDep}{\\bf Impact of jittering synchronous inputs.}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1512,
+   "token": "@cite(destexhe:2001,shelley:2002,zerlaut:2019,sanzeni:2022,rudolph:2003,meffin:2004,kumar:2008)",
+   "wrapper": "?",
+   "context": "Most diffusion-based approaches model spike generation via the integrate-and-fire mechanism, whereby the membrane voltages reset to fixed value upon reaching a "
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1516,
+   "token": "@cite(churchland:2010aa)",
+   "wrapper": "?",
+   "context": "Such a scenario will still produce exceedingly low variability due to variability quenching in the high-conductance regime, consistent with~\\cite{churchland:201"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1519,
+   "token": "@cite(softky:1993)",
+   "wrapper": "?",
+   "context": "This possibility also seems unlikely as dominant yet stereotypical resets would imply a quasi-deterministic neural response~\\cite{softky:1993}."
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1520,
+   "token": "@cite(baccelli2003palm)",
+   "wrapper": "?",
+   "context": "Addressing the above limitations quantitatively requires extending our exact analysis to include the integrate-and-fire mechanism using technique from queueing "
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1522,
+   "token": "@cite(tan:2013aa,tan:2014aa,okun2015diverse)",
+   "wrapper": "?",
+   "context": "We note, however, that implementing a post-spiking reset to a fixed voltage level yields simulated trajectories that markedly differ from physiological ones (se"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1530,
+   "token": "@cite(buzsaki2014log)",
+   "wrapper": "?",
+   "context": "This is certainly an oversimplification as synapses exhibit heterogeneity~\\cite{buzsaki2014log}, which likely plays a role in shaping neural variability~\\cite{I"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1530,
+   "token": "@cite(Iyer:2013)",
+   "wrapper": "?",
+   "context": "This is certainly an oversimplification as synapses exhibit heterogeneity~\\cite{buzsaki2014log}, which likely plays a role in shaping neural variability~\\cite{I"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1531,
+   "token": "@cite(amarasingham:2015)",
+   "wrapper": "?",
+   "context": "Distinguishing between heterogeneity and correlation contributions, however, is a fundamentally ambiguous task~\\cite{amarasingham:2015}."
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1540,
+   "token": "@cite(scholl:2021)",
+   "wrapper": "?",
+   "context": "The interpretation of our results in term of synchrony rather than heterogeneity is supported by recent experimental evidence that cortical response selectivity"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1546,
+   "token": "@cite(smith2008spatial,smith2013spatial)",
+   "wrapper": "?",
+   "context": "This is a potential problem because spiking correlations have been measured to vanish on small timescales in experimental recordings~\\cite{smith2008spatial,smit"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1549,
+   "token": "@cite(smith2008spatial,smith2013spatial)",
+   "wrapper": "?",
+   "context": "Analysis of the temporal structure of spiking correlation in~\\cite{smith2008spatial,smith2013spatial} suggests that correlations $\\rho_{\\mathrm{emp}}(\\Delta t)$"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1553,
+   "token": "@cite(smith2008spatial,smith2013spatial)",
+   "wrapper": "?",
+   "context": "Note that for very long timescales $\\Delta t \\to \\infty$, this also implies that the empirical spiking correlation saturates at $\\rho_\\infty \\simeq 0.2-0.3$, as"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1560,
+   "token": "@cite(bauerle2005multivariate,trousdale2013generative)",
+   "wrapper": "?",
+   "context": "Extending our analytic results to include jittering will require modeling spiking correlations via multidimensional Poisson processes rather than via compound P"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1568,
+   "token": "@cite(litwin2012slow)",
+   "wrapper": "?",
+   "context": "This is a limitation because a leading hypothesis for the emergence of variability is that neurons generate spikes as if through a doubly stochastic process, i."
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1569,
+   "token": "@cite(daley2003introduction,daley2007introduction)",
+   "wrapper": "?",
+   "context": "To better understand this limitation, let us interpret our exchangeability-based modeling approach within the framework of  doubly stochastic processes~\\cite{da"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1573,
+   "token": "@cite(macke:2011)",
+   "wrapper": "?",
+   "context": "This zero correlation time is potentially a serious limitation as it has been argued that shared variability is best modeled by a low-dimensional latent process"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1574,
+   "token": "@cite(aldous1985exchangeability)",
+   "wrapper": "?",
+   "context": "Addressing this limitation will require developing limit spiking model with nonzero correlation time using probabilistic techniques that are beyond the scope of"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1583,
+   "token": "@cite(rocha:2007aa)",
+   "wrapper": "?",
+   "context": "Still, one would have to check wether achieving a given degree of synchrony requires the tuning of certain network features, such as the degree of shared input "
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1583,
+   "token": "@cite(rosenbaum:2017)",
+   "wrapper": "?",
+   "context": "Still, one would have to check wether achieving a given degree of synchrony requires the tuning of certain network features, such as the degree of shared input "
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1585,
+   "token": "@cite(sznitman:1989)",
+   "wrapper": "?",
+   "context": "One can justify this assumption in idealized mathematical models by demonstrating the so-called ``propagation-of-chaos'' property~\\cite{sznitman:1989}, which ri"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1586,
+   "token": "@cite(erny:2021)",
+   "wrapper": "?",
+   "context": "In this light, the main theoretical challenge posed by our analysis is extending the latter exchangeability-based property to include nonzero correlations~\\cite"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1624,
+   "token": "@id(app:CorrDisc)",
+   "wrapper": "?",
+   "context": "\\section{Discrete-time spiking correlation}\\label{app:CorrDisc}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1660,
+   "token": "@id(eq:spCorr1)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:spCorr1}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1666,
+   "token": "@id(eq:partExch)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:partExch}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1673,
+   "token": "@id(eq:spCorr2)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:spCorr2}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1683,
+   "token": "@id(app:CorrProc1)",
+   "wrapper": "?",
+   "context": "\\section{Compound Poisson processes as continuous-time limits}\\label{app:CorrProc1}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1697,
+   "token": "@cite(thibaux:2007,broderick2012beta)",
+   "wrapper": "?",
+   "context": "Such a choice yields a class of probabilistic models referred to as beta-binomial models, which have been studied extensively~\\cite{thibaux:2007,broderick2012be"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1779,
+   "token": "@ref(app:CorrProc2)",
+   "wrapper": "?",
+   "context": "For intermediary regime of correlations, a nonzero fraction of times will be shared resulting in a driving Poisson process $N$ with overall rate $b$ satisfying "
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1789,
+   "token": "@id(eq:bApp1)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:bApp1}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1798,
+   "token": "@id(eq:beApp1)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:beApp1}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1838,
+   "token": "@id(app:CorrCont)",
+   "wrapper": "?",
+   "context": "\\section{Continuous-time spiking correlation}\\label{app:CorrCont}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1844,
+   "token": "@id(eq:spCorr3)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:spCorr3}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1851,
+   "token": "@cite(baccelli2003palm)",
+   "wrapper": "?",
+   "context": "All the stationary expectations appearing above can be computed via the jump distribution of the limit point process emerging in the limit $\\Delta t \\to 0^+$~\\c"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1856,
+   "token": "@id(eq:spCorr3a)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:spCorr3a}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1868,
+   "token": "@id(eq:spCorr3b)",
+   "wrapper": "?",
+   "context": "\\label{eq:spCorr3b}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1894,
+   "token": "@id(app:CorrProc2)",
+   "wrapper": "?",
+   "context": "\\section{Two examples of limit compound Poisson processes}\\label{app:CorrProc2}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1898,
+   "token": "@ref(app:CorrProc1)",
+   "wrapper": "?",
+   "context": "The probability $P_{\\ee\\ii,00}$ that plays a central role in Appendix \\ref{app:CorrProc1} can be easily computed for zero correlation, i.e., $\\rho_{\\ee\\ii}=0$, "
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1971,
+   "token": "@id(eq:beiDef)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:beiDef}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 1982,
+   "token": "@id(eq:bebiDef)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:bebiDef}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2041,
+   "token": "@id(app:Marcus)",
+   "wrapper": "?",
+   "context": "\\section{Marcus jump rule}\\label{app:Marcus}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2087,
+   "token": "@id(app:mean)",
+   "wrapper": "?",
+   "context": "\\section{Stationary voltage mean}\\label{app:mean}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2111,
+   "token": "@id(eq:stat)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:stat}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2116,
+   "token": "@id(eq:expmean)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:expmean}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2130,
+   "token": "@id(eq:keyQuant)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:keyQuant}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2152,
+   "token": "@cite(daley2003introduction)",
+   "wrapper": "?",
+   "context": "Indeed, utilizing the standard form for the moment-generating function for compound Poisson processes~\\cite{daley2003introduction}, we find that"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2159,
+   "token": "@id(eq:aei1)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:aei1}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2182,
+   "token": "@ref(app:QE)",
+   "wrapper": "?",
+   "context": "The analytical expression of $Q_\\epsilon(t,s)$ can be obtained via careful manipulation of the processes $H_\\ee$ and $H_\\ii$ featured in the exponent of \\eref{e"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2219,
+   "token": "@id(app:var)",
+   "wrapper": "?",
+   "context": "\\section{Stationary voltage variance}\\label{app:var}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2226,
+   "token": "@id(eq:expvar1)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:expvar1}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2238,
+   "token": "@id(eq:quad)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:quad}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2269,
+   "token": "@ref(app:RO)",
+   "wrapper": "?",
+   "context": "For the sake of completeness, we give the two expressions of $R_\\epsilon(t,u,s,v)$ on the regions $\\mathcal{O}_\\epsilon$ and $\\mathcal{D}_\\epsilon$ in Appendix "
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2270,
+   "token": "@ref(app:QE)",
+   "wrapper": "?",
+   "context": "Owing to their tediousness, we do not give the detailed calculations leading to these expressions, which are lengthy but straightforward elaborations on those u"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2284,
+   "token": "@ref(app:RO)",
+   "wrapper": "?",
+   "context": "However, having a general analytical expression for $R_\\epsilon(t,u,s,v)$ on $\\mathcal{O}_\\epsilon$ (see Appendix \\ref{app:RO}), we can directly evaluate for al"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2285,
+   "token": "@id(eq:Rts)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:Rts}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2320,
+   "token": "@ref(app:RO)",
+   "wrapper": "?",
+   "context": "Thus for any $(t, s)$ in the off-diagonal region $O_\\epsilon$, the analytical knowledge of $R_\\epsilon(t,u,s,v)$  (see Appendix \\ref{app:RO})"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2322,
+   "token": "@id(eq:kernel)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray} \\label{eq:kernel}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2341,
+   "token": "@id(eq:a2)",
+   "wrapper": "?",
+   "context": "\\label{eq:a2}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2391,
+   "token": "@ref(app:RO)",
+   "wrapper": "?",
+   "context": "As before,  the analytical knowledge of $R_\\epsilon(t,u,s,v)$ on the $O_\\epsilon$ region  (see Appendix \\ref{app:RO})"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2408,
+   "token": "@ref(app:RO)",
+   "wrapper": "?",
+   "context": "To confirm this point, one can show from the analytical expression of $R_\\epsilon(t,u,s,v)$ on $\\mathcal{D}_\\epsilon$ (see Appendix \\ref{app:RO}), that all rele"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2410,
+   "token": "@ref(app:ID)",
+   "wrapper": "?",
+   "context": "Actually, we find that these contributions also admit  well-defined limit values $A_{\\ee}'' =\\lim_{\\epsilon \\to 0^+} A_{\\ee,\\epsilon}''$ and $B_{\\ee\\ii}'' =\\lim"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2411,
+   "token": "@id(eq:Ae2)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:Ae2}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2423,
+   "token": "@id(eq:a12)",
+   "wrapper": "?",
+   "context": "\\label{eq:a12}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2431,
+   "token": "@id(eq:cei)",
+   "wrapper": "?",
+   "context": "\\label{eq:cei}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2441,
+   "token": "@ref(app:VE1)",
+   "wrapper": "?",
+   "context": "We show in Appendix \\ref{app:VE1} that lengthy but straightforward algebraic manipulations lead to the simplified form given in \\eref{eq:statvar}:"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2458,
+   "token": "@id(app:QE)",
+   "wrapper": "?",
+   "context": "\\section{Evaluation of $Q_\\epsilon(t,s)$ for $\\epsilon>0$} \\label{app:QE}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2540,
+   "token": "@cite(daley2003introduction)",
+   "wrapper": "?",
+   "context": "where all expectation terms can be computed via standard manipulation of the moment-generating function of Poisson processes~\\cite{daley2003introduction}."
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2553,
+   "token": "@cite(daley2003introduction)",
+   "wrapper": "?",
+   "context": "From the knowledge of the moment-generating function of Poisson random variables~\\cite{daley2003introduction}, one can evaluate"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2606,
+   "token": "@id(app:RO)",
+   "wrapper": "?",
+   "context": "\\section{Expression of $R_\\epsilon(t,u,s,v)$ on $\\mathcal{O}_\\epsilon$ and $\\mathcal{D}_\\epsilon$}\\label{app:RO}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2608,
+   "token": "@ref(app:QE)",
+   "wrapper": "?",
+   "context": "Using the similar calculations as in Appendix \\ref{app:QE}, we can evaluate the quadrivariate expectation $R_\\epsilon(t,u,s,v)$ on the region $\\mathcal{O}_\\epsi"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2673,
+   "token": "@ref(app:QE)",
+   "wrapper": "?",
+   "context": "Using the similar calculations as in Appendix \\ref{app:QE}, we can evaluate the quadrivariate expectation $R_\\epsilon(t,u,s,v)$ on the region $\\mathcal{D}_\\epsi"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2676,
+   "token": "@id(eq:RD)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:RD}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2738,
+   "token": "@id(app:ID)",
+   "wrapper": "?",
+   "context": "\\section{Integrals of the quadratic terms on  $\\mathcal{D}_\\epsilon$}\\label{app:ID}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2810,
+   "token": "@id(app:VE1)",
+   "wrapper": "?",
+   "context": "\\section{Compact variance expression}\\label{app:VE1}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2813,
+   "token": "@id(eq:quadApp)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:quadApp}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2847,
+   "token": "@id(eq:meanApp)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{eq:meanApp}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2881,
+   "token": "@id(eq:statvarapp)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray} \\label{eq:statvarapp}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2896,
+   "token": "@id(app:VE2)",
+   "wrapper": "?",
+   "context": "\\section{Factorized variance expression}\\label{app:VE2}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2899,
+   "token": "@ref(app:ID)",
+   "wrapper": "?",
+   "context": "To this end, let us first remark that the calculation in Appendix \\ref{app:ID} shows that"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 2961,
+   "token": "@id(app:smallApprox1)",
+   "wrapper": "?",
+   "context": "\\section{Variance in the small-weight approximation}\\label{app:smallApprox1}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 3106,
+   "token": "@id(app:smallApprox2)",
+   "wrapper": "?",
+   "context": "\\section{Validity of the small-weight approximation}\\label{app:smallApprox2}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 3137,
+   "token": "@ref(app:smallApprox2)",
+   "wrapper": "?",
+   "context": "By the calculations carried out in Appendix \\ref{app:smallApprox2}, we have"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 3197,
+   "token": "@id(app:InfSize)",
+   "wrapper": "?",
+   "context": "\\section{Infinite-size limit with spiking correlations}\\label{app:InfSize}"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 3202,
+   "token": "@cite(khintchine:1934,levy:1954)",
+   "wrapper": "?",
+   "context": "Just as for the L\\'evy-Khintchine decomposition of stable jump processes~\\cite{khintchine:1934,levy:1954}, this observation allows one to generalize our results"
+  },
+  {
+   "file": "PRX_manuscript2.tex",
+   "line": 3246,
+   "token": "@cite(khintchine:1934,levy:1954)",
+   "wrapper": "?",
+   "context": "Generic stationary jump processes with independent increments, as is the case here, are entirely specified by their  L\\'evy-Khintchine measure $\\nu_\\ee$~\\cite{k"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.0,
+ "bibliography": {
+  "state": "complete",
+  "entries": 123
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

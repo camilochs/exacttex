@@ -1,0 +1,192 @@
+{
+ "paper": "1808.04296",
+ "main": "Nowhere_to_Hide_Catalog.tex",
+ "files": [
+  {
+   "file": "Nowhere_to_Hide_Catalog.tex",
+   "chars_before": 101750,
+   "chars_after": 101699,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 101750,
+ "chars_after": 101699,
+ "delta_pct": -0.05012285012285012,
+ "unrepaired": {
+  "chars_after": 101693,
+  "chars_before": 101750,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.026754,
+  "bibliography": {
+   "state": "complete",
+   "entries": 72
+  },
+  "errors": 4,
+  "advisories": 12,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.05601965601965602
+ },
+ "stats": {
+  "cite_cmds_live": 106,
+  "cite_keys_live": 140,
+  "cite_with_optarg_or_star": 17,
+  "cite_keys_outside_grammar": 2,
+  "other_cite_cmds": 0,
+  "labels_live": 30,
+  "labels_outside_grammar": 11,
+  "refs_live": 33,
+  "refs_outside_grammar": 9,
+  "other_ref_cmds": 0,
+  "float_envs": 11,
+  "cite_cmds_annotated": 77,
+  "cite_keys_annotated": 87,
+  "ids_annotated": 17,
+  "refs_annotated": 20,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 4,
+  "leaks_reverted": 12,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "Nowhere_to_Hide_Catalog.tex",
+   "line": 470,
+   "token": "@id(Table:Source_catalog)",
+   "wrapper": "?",
+   "context": "\\caption{1.6\\,GHz VLBI and 1.5\\,GHz VLA properties of the VLBI detected sources}\\label{Table:Source_catalog} \\\\"
+  },
+  {
+   "file": "Nowhere_to_Hide_Catalog.tex",
+   "line": 513,
+   "token": "@citet(Barger_specz_2008)",
+   "wrapper": "?",
+   "context": "\\tablefoottext{c}{S: spectroscopic redshift, P: photometric redshift.} Redshift references: \\tablefoottext{d}{\\citet{Barger_specz_2008}}, \\tablefoottext{e}{\\cit"
+  },
+  {
+   "file": "Nowhere_to_Hide_Catalog.tex",
+   "line": 513,
+   "token": "@citet(Smail2004:sz)",
+   "wrapper": "?",
+   "context": "\\tablefoottext{c}{S: spectroscopic redshift, P: photometric redshift.} Redshift references: \\tablefoottext{d}{\\citet{Barger_specz_2008}}, \\tablefoottext{e}{\\cit"
+  },
+  {
+   "file": "Nowhere_to_Hide_Catalog.tex",
+   "line": 513,
+   "token": "@citet(Chapman:2005wh)",
+   "wrapper": "?",
+   "context": "\\tablefoottext{c}{S: spectroscopic redshift, P: photometric redshift.} Redshift references: \\tablefoottext{d}{\\citet{Barger_specz_2008}}, \\tablefoottext{e}{\\cit"
+  },
+  {
+   "file": "Nowhere_to_Hide_Catalog.tex",
+   "line": 513,
+   "token": "@citet(Skelton_HST3D_2014)",
+   "wrapper": "?",
+   "context": "\\tablefoottext{c}{S: spectroscopic redshift, P: photometric redshift.} Redshift references: \\tablefoottext{d}{\\citet{Barger_specz_2008}}, \\tablefoottext{e}{\\cit"
+  },
+  {
+   "file": "Nowhere_to_Hide_Catalog.tex",
+   "line": 513,
+   "token": "@citet(Murphy:2017ja)",
+   "wrapper": "?",
+   "context": "\\tablefoottext{c}{S: spectroscopic redshift, P: photometric redshift.} Redshift references: \\tablefoottext{d}{\\citet{Barger_specz_2008}}, \\tablefoottext{e}{\\cit"
+  },
+  {
+   "file": "Nowhere_to_Hide_Catalog.tex",
+   "line": 513,
+   "token": "@citet(Cowie2017z)",
+   "wrapper": "?",
+   "context": "\\tablefoottext{c}{S: spectroscopic redshift, P: photometric redshift.} Redshift references: \\tablefoottext{d}{\\citet{Barger_specz_2008}}, \\tablefoottext{e}{\\cit"
+  },
+  {
+   "file": "Nowhere_to_Hide_Catalog.tex",
+   "line": 513,
+   "token": "@citet(Yang_photz_2014)",
+   "wrapper": "?",
+   "context": "\\tablefoottext{c}{S: spectroscopic redshift, P: photometric redshift.} Redshift references: \\tablefoottext{d}{\\citet{Barger_specz_2008}}, \\tablefoottext{e}{\\cit"
+  },
+  {
+   "file": "Nowhere_to_Hide_Catalog.tex",
+   "line": 513,
+   "token": "@citet(Cowie2004z)",
+   "wrapper": "?",
+   "context": "\\tablefoottext{c}{S: spectroscopic redshift, P: photometric redshift.} Redshift references: \\tablefoottext{d}{\\citet{Barger_specz_2008}}, \\tablefoottext{e}{\\cit"
+  },
+  {
+   "file": "Nowhere_to_Hide_Catalog.tex",
+   "line": 519,
+   "token": "@id(Table:Derived_properties)",
+   "wrapper": "?",
+   "context": "\\caption{Derived VLA \\& VLBI radio properties of the 31 GOODS-N AGN.}\\label{Table:Derived_properties}  \\\\"
+  },
+  {
+   "file": "Nowhere_to_Hide_Catalog.tex",
+   "line": 614,
+   "token": "@citep(Fey:2015jc)",
+   "wrapper": "?",
+   "context": "\\tablefoot{Phase calibrators and their associated astrometric uncertainties. Positions acquired from VLBA calibrator list\\footnote{\\url{http://www.vlba.nrao.edu"
+  },
+  {
+   "file": "Nowhere_to_Hide_Catalog.tex",
+   "line": 639,
+   "token": "@citet(chi2013deep)",
+   "wrapper": "?",
+   "context": "\\tablefoot{{\\it Top Panel:} Positions of J1234+619 from \\citet{chi2013deep} (C13), this paper (EVN), and eMERLIN 5GHz (eM5). {\\it Bottom Panel:} Angular offsets"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "Table:Source_catalog",
+   "file": "Nowhere_to_Hide_Catalog.xtex",
+   "line": 253,
+   "message": "identifier `Table:Source_catalog` is not declared",
+   "classification": "compiler-unreachable: \\label{Table:Source_catalog} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "Table:Source_catalog",
+   "file": "Nowhere_to_Hide_Catalog.xtex",
+   "line": 301,
+   "message": "identifier `Table:Source_catalog` is not declared",
+   "classification": "compiler-unreachable: \\label{Table:Source_catalog} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "Table:Derived_properties",
+   "file": "Nowhere_to_Hide_Catalog.xtex",
+   "line": 301,
+   "message": "identifier `Table:Derived_properties` is not declared",
+   "classification": "compiler-unreachable: \\label{Table:Derived_properties} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "Table:Derived_properties",
+   "file": "Nowhere_to_Hide_Catalog.xtex",
+   "line": 330,
+   "message": "identifier `Table:Derived_properties` is not declared",
+   "classification": "compiler-unreachable: \\label{Table:Derived_properties} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.025651,
+ "bibliography": {
+  "state": "complete",
+  "entries": 72
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

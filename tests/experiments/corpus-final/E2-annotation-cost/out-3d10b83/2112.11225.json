@@ -1,0 +1,85 @@
+{
+ "paper": "2112.11225",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 102970,
+   "chars_after": 102901,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 102970,
+ "chars_after": 102901,
+ "delta_pct": -0.06700980868214043,
+ "unrepaired": {
+  "chars_after": 102901,
+  "chars_before": 102970,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.029145,
+  "bibliography": {
+   "state": "complete",
+   "entries": 43
+  },
+  "errors": 0,
+  "advisories": 2,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.06700980868214043
+ },
+ "stats": {
+  "cite_cmds_live": 83,
+  "cite_keys_live": 114,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 16,
+  "other_cite_cmds": 0,
+  "labels_live": 23,
+  "labels_outside_grammar": 0,
+  "refs_live": 36,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 11,
+  "cite_cmds_annotated": 67,
+  "cite_keys_annotated": 67,
+  "ids_annotated": 23,
+  "refs_annotated": 34,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 2,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 664,
+   "token": "@ref(eq:pssm_loss)",
+   "wrapper": "?",
+   "context": "\\multirow{6}{*} { Without} &  \\multirow{3}{*}{Equation (\\ref{eq:pssm_loss})} & Ours & {\\textbf{54.5}} %MDPI: Please add an explanation for bold in the table foo"
+  },
+  {
+   "file": "main.tex",
+   "line": 673,
+   "token": "@ref(eq:pssm_loss)",
+   "wrapper": "?",
+   "context": "\\multirow{6}{*} { With} &  \\multirow{3}{*}{Equation (\\ref{eq:pssm_loss})} & Ours  & \\textbf{65.9} & 85.8 & 89.5 & 91.5  \\\\"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.029145,
+ "bibliography": {
+  "state": "complete",
+  "entries": 43
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

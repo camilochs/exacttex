@@ -1,0 +1,862 @@
+{
+ "paper": "1912.12210",
+ "main": "sFilths.tex",
+ "files": [
+  {
+   "file": "sFilths.tex",
+   "chars_before": 343996,
+   "chars_after": 343996,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 343996,
+ "chars_after": 343996,
+ "delta_pct": 0.0,
+ "unrepaired": {
+  "chars_after": 343840,
+  "chars_before": 343996,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.0,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "the document declares no bibliography"
+  },
+  "errors": 0,
+  "advisories": 0,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.0453493645274945
+ },
+ "stats": {
+  "cite_cmds_live": 0,
+  "cite_keys_live": 0,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 52,
+  "labels_outside_grammar": 0,
+  "refs_live": 61,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 0,
+  "cite_cmds_annotated": 0,
+  "cite_keys_annotated": 0,
+  "ids_annotated": 0,
+  "refs_annotated": 0,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 113,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "sFilths.tex",
+   "line": 628,
+   "token": "@ref(sec:1)",
+   "wrapper": "?",
+   "context": "In \\S\\ref{sec:1} we define the category $\\sFilth$ and give a number of reformulations."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 633,
+   "token": "@ref(sec:2)",
+   "wrapper": "?",
+   "context": "In \\S\\ref{sec:2} we discuss the intuition behind the new notion of space."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 634,
+   "token": "@ref(sec:2.1)",
+   "wrapper": "?",
+   "context": "In \\S\\ref{sec:2.1} in a verbose manner we argue that the description by \\href{http://mishap.sdf.org/tmp/Bourbaki_General_Topology.djvu#page=15}{[Bourbaki, Intro"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 636,
+   "token": "@ref(sec:2.2)",
+   "wrapper": "?",
+   "context": "In \\S\\ref{sec:2.2} we offer several vague speculations about intuition of algebraic topology."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 637,
+   "token": "@ref(sec:2.3)",
+   "wrapper": "?",
+   "context": "In \\S\\ref{sec:2.3} we say that $\\sFilth$ has objects originating in Ramsey theory and model theory."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 639,
+   "token": "@ref(sec:3)",
+   "wrapper": "?",
+   "context": "In \\S\\ref{sec:3} we mostly repeat \\S\\ref{sec:1} somewhat more formally and with more details."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 639,
+   "token": "@ref(sec:1)",
+   "wrapper": "?",
+   "context": "In \\S\\ref{sec:3} we mostly repeat \\S\\ref{sec:1} somewhat more formally and with more details."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 644,
+   "token": "@ref(sec:4)",
+   "wrapper": "?",
+   "context": "We end in \\S\\ref{sec:4} by a discussion of Ramsey theory and indiscernibles in model theory."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 649,
+   "token": "@id(sec:1)",
+   "wrapper": "?",
+   "context": "\\section{A sample of definitions and reformulations}\\label{sec:1}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 654,
+   "token": "@id(filth:def)",
+   "wrapper": "?",
+   "context": "\\subsubsection{The definition of the category of simplicial sets with a notion of smallness}\\label{filth:def}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 655,
+   "token": "@ref(notations)",
+   "wrapper": "?",
+   "context": "Here we state the key definition of the paper. In this section we introduce notation as we go; see \\S\\ref{notations} for explanation"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 670,
+   "token": "@ref(def:filt)",
+   "wrapper": "?",
+   "context": "which is given more formally later in Definition~\\ref{def:filt}."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 710,
+   "token": "@id(metr-sf-samples)",
+   "wrapper": "?",
+   "context": "\\subsubsection{Neighbourhood structures associated with a metric space}\\label{metr-sf-samples}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 711,
+   "token": "@ref(top-metr-defs)",
+   "wrapper": "?",
+   "context": "See~\\ref{top-metr-defs} for a precise definition."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 728,
+   "token": "@id(limits-samples)",
+   "wrapper": "?",
+   "context": "\\subsubsection{Limits and $[+1]==>\\id:\\Dop\\lra \\Dop$. Uniform convergence.}\\label{limits-samples}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 756,
+   "token": "@ref(ascoli)",
+   "wrapper": "?",
+   "context": "A {\\em uniformly continuous function} $f:L\\lra M$ is a morphism $L_\\mU\\lra M$, cf.~\\S\\ref{ascoli}."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 802,
+   "token": "@id(complete_as_negation)",
+   "wrapper": "?",
+   "context": "\\subsubsection{Complete metric spaces as a lifting property}\\label{complete_as_negation}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 834,
+   "token": "@ref(Compactness-as-lrl)",
+   "wrapper": "?",
+   "context": "Compactness can also be reformulated as a lifting property, see \\S\\ref{Compactness-as-lrl}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 840,
+   "token": "@id(unit-interval-sample)",
+   "wrapper": "?",
+   "context": "\\subsubsection{The unit interval}\\label{unit-interval-sample} With the unit interval $[0,1]$ associate the simplicial set"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 845,
+   "token": "@ref(unit:sF)",
+   "wrapper": "?",
+   "context": "entirely in terms of the simplicial set itself, cf.~\\S\\ref{unit:sF} for details:"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 858,
+   "token": "@id(disc-homotopies-sample)",
+   "wrapper": "?",
+   "context": "\\subsubsection{Simplicies as $\\varepsilon$-discretised homotopies.}\\label{disc-homotopies-sample}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 896,
+   "token": "@ref(discr_homotpies)",
+   "wrapper": "?",
+   "context": "For explanation see the footnote in \\S\\ref{discr_homotpies}.}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 927,
+   "token": "@id(top-sf-samples)",
+   "wrapper": "?",
+   "context": "\\subsubsection{Topological spaces as simplicial filters}\\label{top-sf-samples}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 928,
+   "token": "@ref(top-sf-intuit)",
+   "wrapper": "?",
+   "context": "See \\S\\ref{top-sf-intuit} for the intuition and \\S\\ref{top-metr-defs} for a precise definition."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 928,
+   "token": "@ref(top-metr-defs)",
+   "wrapper": "?",
+   "context": "See \\S\\ref{top-sf-intuit} for the intuition and \\S\\ref{top-metr-defs} for a precise definition."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 967,
+   "token": "@id(sFtoTop)",
+   "wrapper": "?",
+   "context": "\\subsubsection{A forgetful functor to topological spaces}\\label{sFtoTop}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 987,
+   "token": "@id(def-bundle-sample)",
+   "wrapper": "?",
+   "context": "\\subsubsection{Locally trivial bundles}\\label{def-bundle-sample} Let $X,B,F$ be %metrisable"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 1073,
+   "token": "@id(Skorokhod-Grayson)",
+   "wrapper": "?",
+   "context": "Skorokhod metric}\\label{Skorokhod-Grayson}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 1134,
+   "token": "@id(skorokhod-filter-def)",
+   "wrapper": "?",
+   "context": "\\subsubsection{The Skorokhod filter on a Hom-set}\\label{skorokhod-filter-def}\\label{Skorokhod-mapping-spaces-sample}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 1134,
+   "token": "@id(Skorokhod-mapping-spaces-sample)",
+   "wrapper": "?",
+   "context": "\\subsubsection{The Skorokhod filter on a Hom-set}\\label{skorokhod-filter-def}\\label{Skorokhod-mapping-spaces-sample}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 1172,
+   "token": "@id(Skorokhod-paths-space)",
+   "wrapper": "?",
+   "context": "\\subsubsection{The geometric realisation of a simplex and its Skorokhod space of paths}\\label{Skorokhod-paths-space}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 1195,
+   "token": "@ref(Skorokhod-Grayson)",
+   "wrapper": "?",
+   "context": "where Skorokhod distance  $\\dist(f,g)$ is defined in \\S\\ref{Skorokhod-Grayson}."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 1247,
+   "token": "@id(sec:2)",
+   "wrapper": "?",
+   "context": "\\section{A convenient category for topology}\\label{sec:2}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 1252,
+   "token": "@id(top-sf-intuit)",
+   "wrapper": "?",
+   "context": "\\subsection{The intuition of general topology}\\label{top-sf-intuit}\\label{sec:2.1}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 1252,
+   "token": "@id(sec:2.1)",
+   "wrapper": "?",
+   "context": "\\subsection{The intuition of general topology}\\label{top-sf-intuit}\\label{sec:2.1}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 1254,
+   "token": "@ref(filth:def)",
+   "wrapper": "?",
+   "context": "Here we argue that the category $\\sFilth$ of simplicial filters (see \\S\\ref{filth:def} and \\S\\ref{def:filt} for a definition)"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 1254,
+   "token": "@ref(def:filt)",
+   "wrapper": "?",
+   "context": "Here we argue that the category $\\sFilth$ of simplicial filters (see \\S\\ref{filth:def} and \\S\\ref{def:filt} for a definition)"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 1433,
+   "token": "@ref(nei-simplicial)",
+   "wrapper": "?",
+   "context": "(namely, form a simplicial object  $\\Dop\\lra \\Filth$ in the category of filters; see \\S\\ref{nei-simplicial}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 1560,
+   "token": "@ref(def-bundle-sample)",
+   "wrapper": "?",
+   "context": "namely the definition of a locally trivial bundle, cf.~\\S\\ref{def-bundle-sample} and \\S\\ref{def-bundle}."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 1560,
+   "token": "@ref(def-bundle)",
+   "wrapper": "?",
+   "context": "namely the definition of a locally trivial bundle, cf.~\\S\\ref{def-bundle-sample} and \\S\\ref{def-bundle}."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 1620,
+   "token": "@ref(limits-samples)",
+   "wrapper": "?",
+   "context": "See details at \\S\\ref{limits-samples} and \\S\\ref{limits-defs}."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 1620,
+   "token": "@ref(limits-defs)",
+   "wrapper": "?",
+   "context": "See details at \\S\\ref{limits-samples} and \\S\\ref{limits-defs}."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 1652,
+   "token": "@id(nei-simplicial)",
+   "wrapper": "?",
+   "context": "\\subsubsection{Axioms of topology as being simplicial}\\label{nei-simplicial}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 1711,
+   "token": "@ref(uniform_simplicial)",
+   "wrapper": "?",
+   "context": "cf.~Exercise~\\ref{uniform_simplicial}."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 1734,
+   "token": "@ref(limits-samples)",
+   "wrapper": "?",
+   "context": "the filter of cofinite subsets of $\\NN$. See~\\S\\ref{limits-samples} and \\S\\ref{ascoli} for a discussion."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 1734,
+   "token": "@ref(ascoli)",
+   "wrapper": "?",
+   "context": "the filter of cofinite subsets of $\\NN$. See~\\S\\ref{limits-samples} and \\S\\ref{ascoli} for a discussion."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 1744,
+   "token": "@ref(def-bundle-sample)",
+   "wrapper": "?",
+   "context": "cf.~\\S\\ref{def-bundle-sample} and \\S\\ref{def-bundle} for explanation."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 1744,
+   "token": "@ref(def-bundle)",
+   "wrapper": "?",
+   "context": "cf.~\\S\\ref{def-bundle-sample} and \\S\\ref{def-bundle} for explanation."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 1747,
+   "token": "@id(sec:2.2)",
+   "wrapper": "?",
+   "context": "\\subsection{Algebraic topology}\\label{sec:2.2}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 1783,
+   "token": "@ref(skorokhod-filter-def)",
+   "wrapper": "?",
+   "context": "This definition generalises to $\\sFilth$ as follows (see \\S\\ref{skorokhod-filter-def} details):"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 1800,
+   "token": "@ref(Skorokhod-mapping-spaces-sample)",
+   "wrapper": "?",
+   "context": "The Skorokhod spaces have the desirable property (cf.~\\S\\ref{Skorokhod-mapping-spaces-sample} and \\S\\ref{Skorokhod-mapping-spaces-defs})"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 1800,
+   "token": "@ref(Skorokhod-mapping-spaces-defs)",
+   "wrapper": "?",
+   "context": "The Skorokhod spaces have the desirable property (cf.~\\S\\ref{Skorokhod-mapping-spaces-sample} and \\S\\ref{Skorokhod-mapping-spaces-defs})"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 1810,
+   "token": "@ref(Skorokhod-Grayson)",
+   "wrapper": "?",
+   "context": "In \\S\\ref{Skorokhod-Grayson} and \\S\\ref{Skorokhod-paths-space} we show a construction of"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 1810,
+   "token": "@ref(Skorokhod-paths-space)",
+   "wrapper": "?",
+   "context": "In \\S\\ref{Skorokhod-Grayson} and \\S\\ref{Skorokhod-paths-space} we show a construction of"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 1819,
+   "token": "@id(sec:2.3)",
+   "wrapper": "?",
+   "context": "\\subsection{Ramsey theory and model theory}\\label{sec:2.3}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 1832,
+   "token": "@ref(ramsey)",
+   "wrapper": "?",
+   "context": "indiscernible with respect to finitely many formulae. See \\S\\ref{ramsey}-\\ref{model} for details."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 1832,
+   "token": "@ref(model)",
+   "wrapper": "?",
+   "context": "indiscernible with respect to finitely many formulae. See \\S\\ref{ramsey}-\\ref{model} for details."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 2340,
+   "token": "@id(sec:3)",
+   "wrapper": "?",
+   "context": "\\section{Definitions and constructions}\\label{sec:3}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 2343,
+   "token": "@id(def:filt)",
+   "wrapper": "?",
+   "context": "}\\label{def:filt}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 2442,
+   "token": "@id(notations)",
+   "wrapper": "?",
+   "context": "\\subsubsection{Simplicial sets: notations and first definitions}\\label{notations}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 2522,
+   "token": "@id(metric-filth)",
+   "wrapper": "?",
+   "context": "}\\label{metric-filth} \\label{top-metr-defs} See \\S\\ref{top-sf-samples} and \\S\\ref{top-sf-intuit} for examples and intuition."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 2522,
+   "token": "@id(top-metr-defs)",
+   "wrapper": "?",
+   "context": "}\\label{metric-filth} \\label{top-metr-defs} See \\S\\ref{top-sf-samples} and \\S\\ref{top-sf-intuit} for examples and intuition."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 2522,
+   "token": "@ref(top-sf-samples)",
+   "wrapper": "?",
+   "context": "}\\label{metric-filth} \\label{top-metr-defs} See \\S\\ref{top-sf-samples} and \\S\\ref{top-sf-intuit} for examples and intuition."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 2522,
+   "token": "@ref(top-sf-intuit)",
+   "wrapper": "?",
+   "context": "}\\label{metric-filth} \\label{top-metr-defs} See \\S\\ref{top-sf-samples} and \\S\\ref{top-sf-intuit} for examples and intuition."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 2526,
+   "token": "@id(defi:topoic_and_e-neighbs)",
+   "wrapper": "?",
+   "context": "\\label{defi:topoic_and_e-neighbs}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 2563,
+   "token": "@ref(sFtoTop)",
+   "wrapper": "?",
+   "context": "defined as follows. See~\\S\\ref{sFtoTop} for another brief exposition, and note the similarity"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 2641,
+   "token": "@ref(defi:topoic_and_e-neighbs)",
+   "wrapper": "?",
+   "context": "satisfying the ``2-dimensionality'' Condition of Def.~\\ref{defi:topoic_and_e-neighbs}(3)."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 2645,
+   "token": "@id(uniform_simplicial)",
+   "wrapper": "?",
+   "context": "\\begin{exer}\\label{uniform_simplicial} Show that  the definition of a uniform structure \\href{http://mishap.sdf.org/tmp/Bourbaki_General_Topology.djvu#page=174}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 2646,
+   "token": "@ref(defi:topoic_and_e-neighbs)",
+   "wrapper": "?",
+   "context": "in fact describes a 2-dimensional (i.e.~satisfying Def.~\\ref{defi:topoic_and_e-neighbs}(3))"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 2695,
+   "token": "@ref(connected)",
+   "wrapper": "?",
+   "context": "(see Exercise~\\ref{connected} for notation and explanations):"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 2702,
+   "token": "@ref(Skorokhod-Grayson)",
+   "wrapper": "?",
+   "context": "\\begin{exertodo} In \\S\\ref{Skorokhod-Grayson}%{grayson}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 2711,
+   "token": "@id(subdivision-def)",
+   "wrapper": "?",
+   "context": "\\subsection{The subdivision neighbourhood structure on a simplicial set}\\label{subdivision-def}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 2840,
+   "token": "@id(unit:sF)",
+   "wrapper": "?",
+   "context": "The real line interval $[0,1]$}\\label{unit:sF}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 2909,
+   "token": "@ref(homotopy-mapping)",
+   "wrapper": "?",
+   "context": "\\begin{exertodo} Compare this to the notion of homotopy defined in \\S\\ref{homotopy-mapping}."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 2917,
+   "token": "@id(discr_homotpies)",
+   "wrapper": "?",
+   "context": "\\subsubsection{Discretised homotopies as Archimedean simplices}\\label{discr_homotpies}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 2963,
+   "token": "@id(e-chain-of-functions)",
+   "wrapper": "?",
+   "context": "\\begin{exer}\\label{e-chain-of-functions}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 3177,
+   "token": "@id(mapping_def)",
+   "wrapper": "?",
+   "context": "\\subsubsection{Skorokhod mapping spaces: the definition}\\label{mapping_def}\\label{Skorokhod-mapping-spaces-defs}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 3177,
+   "token": "@id(Skorokhod-mapping-spaces-defs)",
+   "wrapper": "?",
+   "context": "\\subsubsection{Skorokhod mapping spaces: the definition}\\label{mapping_def}\\label{Skorokhod-mapping-spaces-defs}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 3178,
+   "token": "@ref(skorokhod-filter-def)",
+   "wrapper": "?",
+   "context": "We now repeat somewhat more formally the definition of the Skorokhod filters given in \\S\\ref{skorokhod-filter-def}."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 3206,
+   "token": "@id(mapping_space)",
+   "wrapper": "?",
+   "context": "\\begin{defi}[Mapping space]\\label{mapping_space}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 3220,
+   "token": "@id(rema:mapping)",
+   "wrapper": "?",
+   "context": "\\begin{rema}\\label{rema:mapping}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 3246,
+   "token": "@id(mapping_top)",
+   "wrapper": "?",
+   "context": "\\begin{exertodo}\\label{mapping_top}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 3327,
+   "token": "@id(homotopy-mapping)",
+   "wrapper": "?",
+   "context": "\\subsubsection{A notion of homotopy based on the mapping space}\\label{homotopy-mapping}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 3343,
+   "token": "@ref(e-chain-of-functions)",
+   "wrapper": "?",
+   "context": "Compare~Exercise~\\ref{e-chain-of-functions} and Exercise~\\ref{mapping_top}."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 3343,
+   "token": "@ref(mapping_top)",
+   "wrapper": "?",
+   "context": "Compare~Exercise~\\ref{e-chain-of-functions} and Exercise~\\ref{mapping_top}."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 3346,
+   "token": "@id(grayson)",
+   "wrapper": "?",
+   "context": "\\subsubsection{The geometric realisation via the approach of Grayson}\\label{grayson} % and Besser and Drinfeld}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 3348,
+   "token": "@ref(Skorokhod-paths-space)",
+   "wrapper": "?",
+   "context": "sketched in \\S\\ref{Skorokhod-paths-space}."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 3404,
+   "token": "@ref(Skorokhod-paths-space)",
+   "wrapper": "?",
+   "context": "\\begin{exertodo} Verify details of the argument in  \\S\\ref{Skorokhod-paths-space} and prove the following."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 3406,
+   "token": "@ref(Skorokhod-paths-space)",
+   "wrapper": "?",
+   "context": "\\item Verify \\S\\ref{Skorokhod-paths-space} gives a well-defined map of ssets"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 3518,
+   "token": "@id(connected)",
+   "wrapper": "?",
+   "context": "\\begin{exer}\\label{connected} Check the following."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 3856,
+   "token": "@id(def-bundle)",
+   "wrapper": "?",
+   "context": "\\subsection{Locally trivial bundles}\\label{def-bundle} Here we repeat somewhat more formally \\S\\ref{def-bundle-sample}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 3856,
+   "token": "@ref(def-bundle-sample)",
+   "wrapper": "?",
+   "context": "\\subsection{Locally trivial bundles}\\label{def-bundle} Here we repeat somewhat more formally \\S\\ref{def-bundle-sample}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 3886,
+   "token": "@ref(def-bundle-sample)",
+   "wrapper": "?",
+   "context": "Verify the argument in \\S\\ref{def-bundle-sample} using the following steps."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 3968,
+   "token": "@id(limits)",
+   "wrapper": "?",
+   "context": "\\subsection{Taking limits of sequences and filters.}\\label{limits}\\label{limits-defs} %, compactness and completeness in terms of orthogonality}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 3968,
+   "token": "@id(limits-defs)",
+   "wrapper": "?",
+   "context": "\\subsection{Taking limits of sequences and filters.}\\label{limits}\\label{limits-defs} %, compactness and completeness in terms of orthogonality}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 3975,
+   "token": "@id(embeddings)",
+   "wrapper": "?",
+   "context": "\\label{embeddings}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 4015,
+   "token": "@id(shift)",
+   "wrapper": "?",
+   "context": "\\label{shift}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 4086,
+   "token": "@id(Compactness-as-lrl)",
+   "wrapper": "?",
+   "context": "}\\label{Compactness-as-lrl}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 4090,
+   "token": "@ref(complete_as_negation)",
+   "wrapper": "?",
+   "context": "See the footnote in \\S\\ref{complete_as_negation} for the definition of the Quillen negation/orthogonals."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 4316,
+   "token": "@id(non-fork-extns)",
+   "wrapper": "?",
+   "context": "\\begin{exertodo}\\label{non-fork-extns}%_Exercise_.._"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 4332,
+   "token": "@ref(mapping_space)",
+   "wrapper": "?",
+   "context": "indiscernible sequences [Tent-Ziegler, 7.1.5] and to Definition~\\ref{mapping_space} of neighbourhood structure of the mapping space."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 4339,
+   "token": "@ref(arz-asc-spaces)",
+   "wrapper": "?",
+   "context": "(i) function spaces in \\S\\ref{arz-asc-spaces} coming from the Arzela-Ascoli theorems"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 4340,
+   "token": "@ref(stone)",
+   "wrapper": "?",
+   "context": "(ii) Stone spaces of indiscernible sequences in a  model in \\S\\ref{stone}."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 4344,
+   "token": "@id(ascoli)",
+   "wrapper": "?",
+   "context": "\\subsubsection{Convergence of sequences of functions}\\label{ascoli}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 4541,
+   "token": "@id(arz-asc-spaces)",
+   "wrapper": "?",
+   "context": "\\subsubsection{Arzela-Ascoli theorems; compactness of function spaces}\\label{arz-asc-spaces}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 4706,
+   "token": "@id(sec:4)",
+   "wrapper": "?",
+   "context": "\\section{Model theory}\\label{sec:4}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 4709,
+   "token": "@id(ramsey)",
+   "wrapper": "?",
+   "context": "\\subsection{Ramsey theory}\\label{ramsey}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 4731,
+   "token": "@id(model)",
+   "wrapper": "?",
+   "context": "\\subsection{Indiscernible sequences in model theory}\\label{model} Ramsey theory provides a basic tool in model theory known as the {\\em indiscernible sequences}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 4757,
+   "token": "@id(stone)",
+   "wrapper": "?",
+   "context": "\\begin{defi}[The Stone space of a model.]\\label{stone}"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 4765,
+   "token": "@ref(non-fork-extns)",
+   "wrapper": "?",
+   "context": "of indiscernible sequences  [Tent-Ziegler, Lemma 7.1.5], the reformulation Exercise~\\ref{non-fork-extns} of 'being a closed map' in terms of neighbourhoods,"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 4766,
+   "token": "@ref(mapping_space)",
+   "wrapper": "?",
+   "context": "and of  Definition~\\ref{mapping_space} of neighbourhood structure of the mapping space."
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 4776,
+   "token": "@ref(non-fork-extns)",
+   "wrapper": "?",
+   "context": "\\item Is the map $\\Stone^M_n(B)\\lra \\Stone^M_n(A)$ proper, cf.~Exercise~\\ref{non-fork-extns} ?"
+  },
+  {
+   "file": "sFilths.tex",
+   "line": 4780,
+   "token": "@ref(non-fork-extns)",
+   "wrapper": "?",
+   "context": "as a property of neighbourhoods of Stone spaces, e.g.~that a projection of a certain subset is closed, cf.~Exercise~\\ref{non-fork-extns}."
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.0,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "the document declares no bibliography"
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

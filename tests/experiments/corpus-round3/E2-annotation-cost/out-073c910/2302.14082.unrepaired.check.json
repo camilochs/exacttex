@@ -1,0 +1,153 @@
+{
+ "coverage": 0.037074,
+ "bibliography": {
+  "state": "complete",
+  "entries": 230
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main_final.xtex",
+    "offset": 38269,
+    "length": 19,
+    "line": 399,
+    "column": 82
+   },
+   "message": "`@id(fig:foliation1)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main_final.xtex",
+    "offset": 38371,
+    "length": 19,
+    "line": 400,
+    "column": 79
+   },
+   "message": "`@id(fig:foliation2)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main_final.xtex",
+    "offset": 61792,
+    "length": 22,
+    "line": 553,
+    "column": 46
+   },
+   "message": "`@id(alg:startsampling)` is inside an argument of `\\For`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main_final.xtex",
+    "offset": 61942,
+    "length": 16,
+    "line": 554,
+    "column": 126
+   },
+   "message": "`@id(alg:line1.2)` is inside an argument of `\\For`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main_final.xtex",
+    "offset": 62059,
+    "length": 20,
+    "line": 556,
+    "column": 2
+   },
+   "message": "`@id(alg:endsampling)` is inside an argument of `\\Begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main_final.xtex",
+    "offset": 62395,
+    "length": 16,
+    "line": 560,
+    "column": 143
+   },
+   "message": "`@id(alg:line3.2)` is inside an argument of `\\For`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main_final.xtex",
+    "offset": 62496,
+    "length": 16,
+    "line": 561,
+    "column": 83
+   },
+   "message": "`@id(alg:line4.2)` is inside an argument of `\\For`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main_final.xtex",
+    "offset": 62600,
+    "length": 16,
+    "line": 562,
+    "column": 86
+   },
+   "message": "`@id(alg:line5.2)` is inside an argument of `\\For`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main_final.xtex",
+    "offset": 62696,
+    "length": 16,
+    "line": 563,
+    "column": 78
+   },
+   "message": "`@id(alg:line6.2)` is inside an argument of `\\For`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "paper": "2012.12410",
+ "main": "root.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "root.tex",
+   "converted": true,
+   "citations": 21,
+   "citation_keys": 28,
+   "ids": 6,
+   "refs": 0,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 1
+ },
+ "check_exit": 1,
+ "coverage": 0.025766,
+ "bibliography": {
+  "state": "complete",
+  "entries": 19
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "figurelabel",
+   "file": "root.xtex",
+   "line": 127,
+   "message": "identifier `figurelabel` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "figurelabel",
+   "file": "root.xtex",
+   "line": 192,
+   "message": "identifier `figurelabel` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "figurelabel",
+   "file": "root.xtex",
+   "line": 219,
+   "message": "identifier `figurelabel` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "figurelabel",
+   "file": "root.xtex",
+   "line": 230,
+   "message": "identifier `figurelabel` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

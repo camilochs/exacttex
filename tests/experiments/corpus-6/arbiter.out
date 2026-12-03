@@ -1,0 +1,36 @@
+    7  LaTeX only: a label defined twice
+   95  LaTeX only: an undefined citation
+    9  LaTeX only: an undefined reference
+    7  advisory XT2004: LaTeX has the name defined
+    1  advisory XT2006: LaTeX has the name undefined
+    7  advisory XT2007: LaTeX's counter agrees with the kind the check gave
+   14  error XT1001: LaTeX reports it too
+    3  error XT1005: LaTeX reports it too
+    3  error XT1020: LaTeX's counter agrees with the kind the check gave
+    1  error XT1020: LaTeX's counter differs from the kind the check gave
+  200  papers
+   29  papers LaTeX builds with errors (not compared)
+    4  papers LaTeX does not build
+  167  papers compared
+
+LaTeX only: a label defined twice: 7 in 3 papers
+    1907.08820: 4  e.g. ['lemma:full_stability', 'refinement_substitution_inverse__case_lambda_sequential_types', 'refinement_substitution_inverse__case_lambda_strong_sequentiality', 'subject_reduction__case_base_empty_context']
+    2107.13894: 2  e.g. ['powerlaw', 'var-1']
+    1601.07236: 1  e.g. ['eq:como W']
+
+LaTeX only: an undefined citation: 95 in 4 papers
+    2108.06686: 88  e.g. ['abeles_1982', 'aitchison2016zipf', 'amit1985spin', 'amit1992modeling']
+    2406.15667: 5  e.g. ['armstrong/kolesar:2021', 'bandi/nguyen:2003', 'kanzig:2021', 'kanzig:2021_Carbon']
+    2301.03714: 1  e.g. ['levine202a1initial']
+    2306.11232: 1  e.g. ['Huang-2022']
+
+LaTeX only: an undefined reference: 9 in 3 papers
+    1907.08906: 7  e.g. ['constr:atmost-k', 'constr:atmost-k1', 'constr:blue-cover1', 'constr:cover-ej']
+    2106.00385: 1  e.g. ['LastBibItem']
+    2301.03714: 1  e.g. ['LastPage']
+
+advisory XT2006: LaTeX has the name undefined: 1 in 1 papers
+    2207.10772: 1  e.g. ['Info-BackGroud-EstMethod']
+
+error XT1020: LaTeX's counter differs from the kind the check gave: 1 in 1 papers
+    1607.08116: 1  e.g. ['PCM (check: equation; LaTeX: table.5)']

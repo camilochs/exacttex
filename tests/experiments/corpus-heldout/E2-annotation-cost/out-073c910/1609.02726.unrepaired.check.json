@@ -1,0 +1,41 @@
+{
+ "coverage": 0.023531,
+ "bibliography": {
+  "state": "complete",
+  "entries": 30
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "import",
+   "span": {
+    "file": "damPrincipal.xtex",
+    "offset": 10419,
+    "length": 21,
+    "line": 139,
+    "column": 17
+   },
+   "message": "`@import(\"graph.xtex\")` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "import",
+   "span": {
+    "file": "damPrincipal.xtex",
+    "offset": 11407,
+    "length": 23,
+    "line": 154,
+    "column": 17
+   },
+   "message": "`@import(\"optimum.xtex\")` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

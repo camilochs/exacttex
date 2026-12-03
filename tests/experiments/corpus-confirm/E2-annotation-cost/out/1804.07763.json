@@ -1,0 +1,211 @@
+{
+ "paper": "1804.07763",
+ "main": "chen_xmmservs_xmmlss_arxiv.tex",
+ "files": [
+  {
+   "file": "chen_xmmservs_xmmlss_arxiv.tex",
+   "chars_before": 186313,
+   "chars_after": 186145,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 186313,
+ "chars_after": 186145,
+ "delta_pct": -0.09017084154084792,
+ "unrepaired": {
+  "chars_after": 186124,
+  "chars_before": 186313,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.030129,
+  "bibliography": {
+   "state": "complete",
+   "entries": 88
+  },
+  "errors": 0,
+  "advisories": 0,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.10144219673345392
+ },
+ "stats": {
+  "cite_cmds_live": 145,
+  "cite_keys_live": 181,
+  "cite_with_optarg_or_star": 38,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 40,
+  "labels_live": 63,
+  "labels_outside_grammar": 0,
+  "refs_live": 172,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 2,
+  "float_envs": 33,
+  "cite_cmds_annotated": 104,
+  "cite_keys_annotated": 107,
+  "ids_annotated": 56,
+  "refs_annotated": 162,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 20,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "chen_xmmservs_xmmlss_arxiv.tex",
+   "line": 2416,
+   "token": "@ref(subsec:lrmatching)",
+   "wrapper": "S",
+   "context": "instrumental artifacts (see \\S{\\ref{subsec:lrmatching})."
+  },
+  {
+   "file": "chen_xmmservs_xmmlss_arxiv.tex",
+   "line": 2429,
+   "token": "@id(sec:nwaycols)",
+   "wrapper": "?",
+   "context": "\\section{Supplementary catalog from {\\sc NWAY}}\\label{sec:nwaycols}"
+  },
+  {
+   "file": "chen_xmmservs_xmmlss_arxiv.tex",
+   "line": 2432,
+   "token": "@ref(subsec:nwaymatching)",
+   "wrapper": "?",
+   "context": "(see \\S\\ref{subsec:nwaymatching})."
+  },
+  {
+   "file": "chen_xmmservs_xmmlss_arxiv.tex",
+   "line": 2463,
+   "token": "@id(sec:pzapp)",
+   "wrapper": "?",
+   "context": "\\section{Photometric redshifts for galaxies in the 4.5 deg$^2$ SERVS region}\\label{sec:pzapp}"
+  },
+  {
+   "file": "chen_xmmservs_xmmlss_arxiv.tex",
+   "line": 2470,
+   "token": "@ref(subsec:zphot)",
+   "wrapper": "?",
+   "context": "described in \\S\\ref{subsec:zphot}, except we do not include the Seyfert 2"
+  },
+  {
+   "file": "chen_xmmservs_xmmlss_arxiv.tex",
+   "line": 2473,
+   "token": "@ref(subsec:zphot)",
+   "wrapper": "?",
+   "context": "Here we report the \\nallgpz\\ high-quality photo-zs (with $Q_z \\leq 1.0$, see \\S\\ref{subsec:zphot} and \\citealt{yang14photoz}),"
+  },
+  {
+   "file": "chen_xmmservs_xmmlss_arxiv.tex",
+   "line": 2474,
+   "token": "@ref(sec:mw)",
+   "wrapper": "?",
+   "context": "which accounts for $\\approx 74\\%$ of the sources in the {\\it Ks}-band selected VIDEO catalog (see \\S\\ref{sec:mw})."
+  },
+  {
+   "file": "chen_xmmservs_xmmlss_arxiv.tex",
+   "line": 2475,
+   "token": "@ref(subsec:zspec)",
+   "wrapper": "?",
+   "context": "To assess the quality of these photo-zs, we make use of the \\nallpzsz\\ spec-zs culled from the same redshift catalogs reported in \\S\\ref{subsec:zspec}."
+  },
+  {
+   "file": "chen_xmmservs_xmmlss_arxiv.tex",
+   "line": 2489,
+   "token": "@ref(fig:appphotoz)",
+   "wrapper": "?",
+   "context": "Fig.~\\ref{fig:appphotoz} compares the photometric and spectroscopic redshifts for"
+  },
+  {
+   "file": "chen_xmmservs_xmmlss_arxiv.tex",
+   "line": 2492,
+   "token": "@citet(tana17photoz)",
+   "wrapper": "?",
+   "context": "For comparison, photo-zs for HSC-detected sources in our survey region were also reported in \\citet{tana17photoz}. As part of HSC-SSP PDR1, these photo-zs were "
+  },
+  {
+   "file": "chen_xmmservs_xmmlss_arxiv.tex",
+   "line": 2492,
+   "token": "@citep(tana17photoz)",
+   "wrapper": "?",
+   "context": "For comparison, photo-zs for HSC-detected sources in our survey region were also reported in \\citet{tana17photoz}. As part of HSC-SSP PDR1, these photo-zs were "
+  },
+  {
+   "file": "chen_xmmservs_xmmlss_arxiv.tex",
+   "line": 2503,
+   "token": "@ref(subsec:zspec)",
+   "wrapper": "?",
+   "context": "covered by the N18 forced-photometry catalog (sources identified as a broad-line AGN were excluded, see \\S\\ref{subsec:zspec})."
+  },
+  {
+   "file": "chen_xmmservs_xmmlss_arxiv.tex",
+   "line": 2510,
+   "token": "@id(fig:appphotoz)",
+   "wrapper": "?",
+   "context": "\\label{fig:appphotoz}"
+  },
+  {
+   "file": "chen_xmmservs_xmmlss_arxiv.tex",
+   "line": 2521,
+   "token": "@id(tab:mainxtab)",
+   "wrapper": "caption",
+   "context": "\\caption{\\label{tab:mainxtab}"
+  },
+  {
+   "file": "chen_xmmservs_xmmlss_arxiv.tex",
+   "line": 2524,
+   "token": "@ref(sec:catcols)",
+   "wrapper": "?",
+   "context": "See Appendix~\\ref{sec:catcols} for a detailed description of each column. This table is available in its entirety in machine-readable form online."
+  },
+  {
+   "file": "chen_xmmservs_xmmlss_arxiv.tex",
+   "line": 2552,
+   "token": "@id(tab:nwaytab)",
+   "wrapper": "caption",
+   "context": "\\caption{\\label{tab:nwaytab}"
+  },
+  {
+   "file": "chen_xmmservs_xmmlss_arxiv.tex",
+   "line": 2582,
+   "token": "@id(tab:allphotoz)",
+   "wrapper": "caption",
+   "context": "\\caption{\\label{tab:allphotoz}"
+  },
+  {
+   "file": "chen_xmmservs_xmmlss_arxiv.tex",
+   "line": 2591,
+   "token": "@cite(yang14photoz)",
+   "wrapper": "?",
+   "context": "See Eq. (12) and \\S7.6 of \\protect\\cite{yang14photoz} for details."
+  },
+  {
+   "file": "chen_xmmservs_xmmlss_arxiv.tex",
+   "line": 2592,
+   "token": "@ref(subsec:zphot)",
+   "wrapper": "?",
+   "context": "Column 10: photometric redshift quality parameter; see \\S\\ref{subsec:zphot} for details."
+  },
+  {
+   "file": "chen_xmmservs_xmmlss_arxiv.tex",
+   "line": 2631,
+   "token": "@id(lastpage)",
+   "wrapper": "?",
+   "context": "\\label{lastpage}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.030126,
+ "bibliography": {
+  "state": "complete",
+  "entries": 88
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

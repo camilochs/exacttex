@@ -1,0 +1,191 @@
+{
+ "paper": "2208.02905",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 13,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "preamble.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "src/algorithms.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "abstract.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "src/introduction.tex",
+   "converted": true,
+   "citations": 20,
+   "citation_keys": 43,
+   "ids": 2,
+   "refs": 12,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "src/legal.tex",
+   "converted": true,
+   "citations": 25,
+   "citation_keys": 31,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "src/definition.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 8,
+   "refs": 6,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "src/entailment.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 4,
+   "refs": 10,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "src/crypto-primitives.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 9,
+   "refs": 25,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "src/app-compare.tex",
+   "converted": true,
+   "citations": 15,
+   "citation_keys": 25,
+   "ids": 2,
+   "refs": 1,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "src/discussion.tex",
+   "converted": true,
+   "citations": 4,
+   "citation_keys": 4,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "src/acks.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "src/crypto-primitives-appendix.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "src/proofs-appendix.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 3,
+  "a star or an optional argument keeps the citation as written": 4
+ },
+ "check_exit": 0,
+ "coverage": 0.034154,
+ "bibliography": {
+  "state": "complete",
+  "entries": 52
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "preamble.tex": "identical",
+  "src/algorithms.tex": "identical",
+  "abstract.tex": "identical",
+  "src/introduction.tex": "identical",
+  "src/legal.tex": "identical",
+  "src/definition.tex": "identical",
+  "src/entailment.tex": "identical",
+  "src/crypto-primitives.tex": "identical",
+  "src/app-compare.tex": "identical",
+  "src/discussion.tex": "identical",
+  "src/acks.tex": "identical",
+  "src/crypto-primitives-appendix.tex": "identical",
+  "src/proofs-appendix.tex": "identical"
+ }
+}

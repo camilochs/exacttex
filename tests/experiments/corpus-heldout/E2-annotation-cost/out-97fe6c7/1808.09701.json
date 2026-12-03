@@ -1,0 +1,70 @@
+{
+ "paper": "1808.09701",
+ "main": "cs-seminar.tex",
+ "files": [
+  {
+   "file": "cs-seminar.tex",
+   "chars_before": 64675,
+   "chars_after": 64621,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 64675,
+ "chars_after": 64621,
+ "delta_pct": -0.08349439505218399,
+ "unrepaired": {
+  "chars_after": 64621,
+  "chars_before": 64675,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.028703,
+  "bibliography": {
+   "state": "complete",
+   "entries": 27
+  },
+  "errors": 0,
+  "advisories": 0,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.08349439505218399
+ },
+ "stats": {
+  "cite_cmds_live": 33,
+  "cite_keys_live": 33,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 18,
+  "labels_outside_grammar": 0,
+  "refs_live": 39,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 21,
+  "float_envs": 0,
+  "cite_cmds_annotated": 33,
+  "cite_keys_annotated": 33,
+  "ids_annotated": 18,
+  "refs_annotated": 39,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.028703,
+ "bibliography": {
+  "state": "complete",
+  "entries": 27
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

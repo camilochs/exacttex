@@ -1,0 +1,409 @@
+{
+ "coverage": 0.006342,
+ "bibliography": {
+  "state": "complete",
+  "entries": 98
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sample-sigconf.xtex",
+    "offset": 39299,
+    "length": 24,
+    "line": 371,
+    "column": 417
+   },
+   "message": "`@cite(dependabot_update)` is inside an argument of `\\chengwei`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sample-sigconf.xtex",
+    "offset": 39337,
+    "length": 42,
+    "line": 371,
+    "column": 455
+   },
+   "message": "`@cite(dependab41:online,dependab81:online)` is inside an argument of `\\chengwei`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sample-sigconf.xtex",
+    "offset": 55490,
+    "length": 20,
+    "line": 469,
+    "column": 509
+   },
+   "message": "`@ref(algorithm:Lags)` is inside an argument of `\\chengwei`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sample-sigconf.xtex",
+    "offset": 58672,
+    "length": 23,
+    "line": 482,
+    "column": 146
+   },
+   "message": "`@cite(Quartile6:online)` is inside an argument of `\\chengwei`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sample-sigconf.xtex",
+    "offset": 63868,
+    "length": 20,
+    "line": 528,
+    "column": 231
+   },
+   "message": "`@ref(algorithm:Lags)` is inside an argument of `\\jc`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sample-sigconf.xtex",
+    "offset": 64693,
+    "length": 20,
+    "line": 529,
+    "column": 154
+   },
+   "message": "`@ref(algorithm:Lags)` is inside an argument of `\\jc`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sample-sigconf.xtex",
+    "offset": 101360,
+    "length": 10,
+    "line": 921,
+    "column": 136
+   },
+   "message": "`@cite(osv)` is inside an argument of `\\chengwei`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sample-sigconf.xtex",
+    "offset": 101399,
+    "length": 21,
+    "line": 921,
+    "column": 175
+   },
+   "message": "`@cite(githubadvisory)` is inside an argument of `\\chengwei`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sample-sigconf.xtex",
+    "offset": 101749,
+    "length": 20,
+    "line": 923,
+    "column": 74
+   },
+   "message": "`@cite(osinsightdata)` is inside an argument of `\\chengwei`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sample-sigconf.xtex",
+    "offset": 102368,
+    "length": 18,
+    "line": 925,
+    "column": 260
+   },
+   "message": "`@cite(librariesio)` is inside an argument of `\\chengwei`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sample-sigconf.xtex",
+    "offset": 108814,
+    "length": 19,
+    "line": 966,
+    "column": 131
+   },
+   "message": "`@ref(fig:exist_vul)` is inside an argument of `\\chengwei`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sample-sigconf.xtex",
+    "offset": 111215,
+    "length": 18,
+    "line": 994,
+    "column": 140
+   },
+   "message": "`@ref(fig:2019_vul)` is inside an argument of `\\chengwei`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sample-sigconf.xtex",
+    "offset": 117698,
+    "length": 17,
+    "line": 1038,
+    "column": 93
+   },
+   "message": "`@ref(fig:lag_ver)` is inside an argument of `\\chengwei`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sample-sigconf.xtex",
+    "offset": 122648,
+    "length": 17,
+    "line": 1073,
+    "column": 567
+   },
+   "message": "`@ref(fig:lag_ver)` is inside an argument of `\\chengwei`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sample-sigconf.xtex",
+    "offset": 149207,
+    "length": 18,
+    "line": 1268,
+    "column": 228
+   },
+   "message": "`@ref(fig:rq3-fig2)` is inside an argument of `\\jc`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sample-sigconf.xtex",
+    "offset": 160877,
+    "length": 14,
+    "line": 1335,
+    "column": 60
+   },
+   "message": "`@cite(dataset)` is inside an argument of `\\chengwei`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sample-sigconf.xtex",
+    "offset": 175922,
+    "length": 14,
+    "line": 1399,
+    "column": 164
+   },
+   "message": "`@cite(dataset)` is inside an argument of `\\chengwei`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sample-sigconf.xtex",
+    "offset": 186343,
+    "length": 23,
+    "line": 1477,
+    "column": 267
+   },
+   "message": "`@cite(GoModule7:online)` is inside an argument of `\\chengwei`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sample-sigconf.xtex",
+    "offset": 198804,
+    "length": 18,
+    "line": 1557,
+    "column": 218
+   },
+   "message": "`@cite(godepmanage)` is inside an argument of `\\chengwei`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sample-sigconf.xtex",
+    "offset": 198954,
+    "length": 17,
+    "line": 1557,
+    "column": 368
+   },
+   "message": "`@cite(Semanticgo)` is inside an argument of `\\chengwei`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sample-sigconf.xtex",
+    "offset": 214591,
+    "length": 20,
+    "line": 1621,
+    "column": 259
+   },
+   "message": "`@cite(osinsightdata)` is inside an argument of `\\chengwei`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sample-sigconf.xtex",
+    "offset": 220043,
+    "length": 22,
+    "line": 1653,
+    "column": 14
+   },
+   "message": "`@cite(decan2018impact)` is inside an argument of `\\chengwei`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sample-sigconf.xtex",
+    "offset": 220665,
+    "length": 26,
+    "line": 1657,
+    "column": 11
+   },
+   "message": "`@cite(wu2023understanding)` is inside an argument of `\\chengwei`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sample-sigconf.xtex",
+    "offset": 220837,
+    "length": 21,
+    "line": 1658,
+    "column": 13
+   },
+   "message": "`@cite(reid2022extent)` is inside an argument of `\\chengwei`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sample-sigconf.xtex",
+    "offset": 221060,
+    "length": 28,
+    "line": 1659,
+    "column": 19
+   },
+   "message": "`@cite(fitzgerald2019towards)` is inside an argument of `\\chengwei`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

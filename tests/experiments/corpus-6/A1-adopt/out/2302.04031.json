@@ -1,0 +1,40 @@
+{
+ "paper": "2302.04031",
+ "main": "root.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "root.tex",
+   "converted": true,
+   "citations": 27,
+   "citation_keys": 27,
+   "ids": 12,
+   "refs": 13,
+   "imports": 0,
+   "left": 24,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 3,
+  "the identifier is outside the grammar's ident": 21
+ },
+ "check_exit": 1,
+ "coverage": 0.014455,
+ "bibliography": {
+  "state": "complete",
+  "entries": 24
+ },
+ "errors": [
+  {
+   "code": "XT1005",
+   "name": "he2023point",
+   "file": "root.xtex",
+   "line": 348,
+   "message": "citation key `he2023point` is not in the bibliography"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

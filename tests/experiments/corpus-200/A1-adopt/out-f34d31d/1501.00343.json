@@ -1,0 +1,93 @@
+{
+ "paper": "1501.00343",
+ "main": "BicoloringCover_journal_19.02.15.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "BicoloringCover_journal_19.02.15.tex",
+   "converted": true,
+   "citations": 22,
+   "citation_keys": 24,
+   "ids": 51,
+   "refs": 111,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 1,
+ "coverage": 0.020335,
+ "bibliography": {
+  "state": "complete",
+  "entries": 13
+ },
+ "errors": [
+  {
+   "code": "XT1003",
+   "name": "cor:kncover",
+   "file": "BicoloringCover_journal_19.02.15.xtex",
+   "line": 1047,
+   "message": "identifier `cor:kncover` is not declared"
+  },
+  {
+   "code": "XT1003",
+   "name": "thm:complete",
+   "file": "BicoloringCover_journal_19.02.15.xtex",
+   "line": 1205,
+   "message": "identifier `thm:complete` is not declared"
+  },
+  {
+   "code": "XT1003",
+   "name": "thm:complete",
+   "file": "BicoloringCover_journal_19.02.15.xtex",
+   "line": 1294,
+   "message": "identifier `thm:complete` is not declared"
+  },
+  {
+   "code": "XT1003",
+   "name": "cor:cgraph",
+   "file": "BicoloringCover_journal_19.02.15.xtex",
+   "line": 1710,
+   "message": "identifier `cor:cgraph` is not declared"
+  },
+  {
+   "code": "XT1003",
+   "name": "thm:complete",
+   "file": "BicoloringCover_journal_19.02.15.xtex",
+   "line": 1879,
+   "message": "identifier `thm:complete` is not declared"
+  },
+  {
+   "code": "XT1003",
+   "name": "thm:complete",
+   "file": "BicoloringCover_journal_19.02.15.xtex",
+   "line": 2183,
+   "message": "identifier `thm:complete` is not declared"
+  },
+  {
+   "code": "XT1003",
+   "name": "thm:complete",
+   "file": "BicoloringCover_journal_19.02.15.xtex",
+   "line": 2455,
+   "message": "identifier `thm:complete` is not declared"
+  },
+  {
+   "code": "XT1003",
+   "name": "thm:complete",
+   "file": "BicoloringCover_journal_19.02.15.xtex",
+   "line": 2719,
+   "message": "identifier `thm:complete` is not declared"
+  },
+  {
+   "code": "XT1003",
+   "name": "thm:complete",
+   "file": "BicoloringCover_journal_19.02.15.xtex",
+   "line": 3089,
+   "message": "identifier `thm:complete` is not declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

@@ -1,0 +1,205 @@
+{
+ "paper": "2012.01353",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 3762,
+   "chars_after": 3842,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 10
+  },
+  {
+   "file": "macros.tex",
+   "chars_before": 1225,
+   "chars_after": 1225,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "abst.tex",
+   "chars_before": 2138,
+   "chars_after": 2138,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "intro.tex",
+   "chars_before": 16134,
+   "chars_after": 16131,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "background.tex",
+   "chars_before": 4014,
+   "chars_after": 4005,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "motivation.tex",
+   "chars_before": 16733,
+   "chars_after": 16712,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "algo.tex",
+   "chars_before": 22470,
+   "chars_after": 22419,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "fe.tex",
+   "chars_before": 24609,
+   "chars_after": 24591,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "be.tex",
+   "chars_before": 13007,
+   "chars_after": 12977,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "eval.tex",
+   "chars_before": 23543,
+   "chars_after": 23477,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "conc.tex",
+   "chars_before": 4968,
+   "chars_after": 4965,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 11,
+ "chars_before": 132603,
+ "chars_after": 132482,
+ "delta_pct": -0.09124982089394659,
+ "unrepaired": {
+  "chars_after": 132464,
+  "chars_before": 132603,
+  "converted_files": 11,
+  "check_exit": 0,
+  "coverage": 0.017295,
+  "bibliography": {
+   "state": "complete",
+   "entries": 185
+  },
+  "errors": 0,
+  "advisories": 9,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.10482417441536014
+ },
+ "stats": {
+  "cite_cmds_live": 81,
+  "cite_keys_live": 139,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 33,
+  "other_cite_cmds": 0,
+  "labels_live": 73,
+  "labels_outside_grammar": 0,
+  "refs_live": 6,
+  "refs_outside_grammar": 6,
+  "other_ref_cmds": 0,
+  "float_envs": 18,
+  "cite_cmds_annotated": 45,
+  "cite_keys_annotated": 47,
+  "ids_annotated": 67,
+  "refs_annotated": 0,
+  "inputs_root": 10,
+  "inputs_imported": 10,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 9,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "algo.tex",
+   "line": 100,
+   "token": "@cite(friedman2001elements)",
+   "wrapper": "no",
+   "context": "\\no{We identify algorithmic blocks that contribute significantly to the average latency and/or demonstrate high latency variation. These blocks are ideal accele"
+  },
+  {
+   "file": "fe.tex",
+   "line": 30,
+   "token": "@cite(qadeer2013convolution)",
+   "wrapper": "?",
+   "context": "\\no{The key design principle of our frontend architecture is to exploit the data reuse patterns and parallelisms \\textit{across tasks}. While much of the prior "
+  },
+  {
+   "file": "fe.tex",
+   "line": 72,
+   "token": "@id(fig:tlp)",
+   "wrapper": "?",
+   "context": "\\label{fig:tlp}"
+  },
+  {
+   "file": "fe.tex",
+   "line": 129,
+   "token": "@id(sec:fe:flex)",
+   "wrapper": "?",
+   "context": "\\label{sec:fe:flex}"
+  },
+  {
+   "file": "fe.tex",
+   "line": 133,
+   "token": "@cite(kung1982systolic)",
+   "wrapper": "mbox",
+   "context": "Traditional stencil accelerators (e.g., systolic array~\\mbox{\\cite{kung1982systolic}}) are generic to arbitrary stencil sizes. Our frontend architecture can be "
+  },
+  {
+   "file": "eval.tex",
+   "line": 210,
+   "token": "@id(fig:cpu_proj)",
+   "wrapper": "?",
+   "context": "\\label{fig:cpu_proj}"
+  },
+  {
+   "file": "eval.tex",
+   "line": 216,
+   "token": "@id(fig:cpu_vio)",
+   "wrapper": "?",
+   "context": "\\label{fig:cpu_vio}"
+  },
+  {
+   "file": "eval.tex",
+   "line": 221,
+   "token": "@id(fig:cpu_slam)",
+   "wrapper": "?",
+   "context": "\\label{fig:cpu_slam}"
+  },
+  {
+   "file": "eval.tex",
+   "line": 225,
+   "token": "@id(fig:besched)",
+   "wrapper": "?",
+   "context": "\\label{fig:besched}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.017293,
+ "bibliography": {
+  "state": "complete",
+  "entries": 185
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

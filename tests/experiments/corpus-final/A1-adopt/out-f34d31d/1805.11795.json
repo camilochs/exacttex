@@ -1,0 +1,53 @@
+{
+ "paper": "1805.11795",
+ "main": "st-ssvs.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "st-ssvs.tex",
+   "converted": true,
+   "citations": 29,
+   "citation_keys": 41,
+   "ids": 8,
+   "refs": 0,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 3
+ },
+ "check_exit": 1,
+ "coverage": 0.00782,
+ "bibliography": {
+  "state": "complete",
+  "entries": 29
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "fig:subfigures",
+   "file": "st-ssvs.xtex",
+   "line": 423,
+   "message": "identifier `fig:subfigures` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:subfigures",
+   "file": "st-ssvs.xtex",
+   "line": 461,
+   "message": "identifier `fig:subfigures` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:subfigures",
+   "file": "st-ssvs.xtex",
+   "line": 527,
+   "message": "identifier `fig:subfigures` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

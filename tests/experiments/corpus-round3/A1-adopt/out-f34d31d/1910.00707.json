@@ -1,0 +1,47 @@
+{
+ "paper": "1910.00707",
+ "main": "Kavak_HF_23Sept2019.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "Kavak_HF_23Sept2019.tex",
+   "converted": true,
+   "citations": 70,
+   "citation_keys": 71,
+   "ids": 24,
+   "refs": 40,
+   "imports": 0,
+   "left": 15,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 12,
+  "a star or an optional argument keeps the citation as written": 3
+ },
+ "check_exit": 1,
+ "coverage": 0.043642,
+ "bibliography": {
+  "state": "complete",
+  "entries": 63
+ },
+ "errors": [
+  {
+   "code": "XT1020",
+   "name": "table:3gauss",
+   "file": "Kavak_HF_23Sept2019.xtex",
+   "line": 164,
+   "message": "prose says `Fig.` but `table:3gauss` is a table"
+  },
+  {
+   "code": "XT1020",
+   "name": "fig:HFSEDs",
+   "file": "Kavak_HF_23Sept2019.xtex",
+   "line": 208,
+   "message": "prose says `Appendix` but `fig:HFSEDs` is a figure"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

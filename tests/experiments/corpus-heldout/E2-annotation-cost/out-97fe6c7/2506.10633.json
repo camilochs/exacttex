@@ -1,0 +1,78 @@
+{
+ "paper": "2506.10633",
+ "main": "midl26_245.tex",
+ "files": [
+  {
+   "file": "midl26_245.tex",
+   "chars_before": 83557,
+   "chars_after": 83437,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 83557,
+ "chars_after": 83437,
+ "delta_pct": -0.14361453857845544,
+ "unrepaired": {
+  "chars_after": 83437,
+  "chars_before": 83557,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.029321,
+  "bibliography": {
+   "state": "complete",
+   "entries": 47
+  },
+  "errors": 0,
+  "advisories": 1,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.14361453857845544
+ },
+ "stats": {
+  "cite_cmds_live": 50,
+  "cite_keys_live": 56,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 14,
+  "labels_live": 40,
+  "labels_outside_grammar": 0,
+  "refs_live": 18,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 15,
+  "cite_cmds_annotated": 49,
+  "cite_keys_annotated": 55,
+  "ids_annotated": 40,
+  "refs_annotated": 18,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 1,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "midl26_245.tex",
+   "line": 673,
+   "token": "@citep(li2023diffusionmodelsecretlyzeroshot)",
+   "wrapper": "?",
+   "context": "\\captionof{table}{Detailed grounding classification results. 95\\%~CIs were estimated with bootstrapping~(10k resamples). Note that the baseline zero-shot diffus"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.029321,
+ "bibliography": {
+  "state": "complete",
+  "entries": 47
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

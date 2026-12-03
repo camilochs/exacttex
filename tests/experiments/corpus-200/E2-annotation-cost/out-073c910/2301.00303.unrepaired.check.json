@@ -1,0 +1,41 @@
+{
+ "coverage": 0.058068,
+ "bibliography": {
+  "state": "complete",
+  "entries": 73
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "05-analysis.xtex",
+    "offset": 5744,
+    "length": 35,
+    "line": 80,
+    "column": 4
+   },
+   "message": "`@id(fig:answer-accuracy-model-size)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "05-analysis.xtex",
+    "offset": 5949,
+    "length": 37,
+    "line": 85,
+    "column": 4
+   },
+   "message": "`@id(fig:reason-factuality-model-size)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

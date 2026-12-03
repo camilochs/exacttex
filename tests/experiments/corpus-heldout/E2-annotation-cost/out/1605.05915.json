@@ -1,0 +1,179 @@
+{
+ "paper": "1605.05915",
+ "main": "arxiv.tex",
+ "files": [
+  {
+   "file": "arxiv.tex",
+   "chars_before": 47016,
+   "chars_after": 46977,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 47016,
+ "chars_after": 46977,
+ "delta_pct": -0.08295048494129657,
+ "unrepaired": {
+  "chars_after": 46941,
+  "chars_before": 47016,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.037855,
+  "bibliography": {
+   "state": "complete",
+   "entries": 40
+  },
+  "errors": 4,
+  "advisories": 5,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.15952016334864727
+ },
+ "stats": {
+  "cite_cmds_live": 38,
+  "cite_keys_live": 59,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 25,
+  "labels_outside_grammar": 0,
+  "refs_live": 38,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 10,
+  "cite_cmds_annotated": 37,
+  "cite_keys_annotated": 58,
+  "ids_annotated": 13,
+  "refs_annotated": 38,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 8,
+  "leaks_reverted": 5,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "arxiv.tex",
+   "line": 727,
+   "token": "@id(subfig:thick)",
+   "wrapper": "?",
+   "context": "\\subfloat[Base]{\\includegraphics[width=4.0cm]{base.jpg}\\label{subfig:thick}} \\hspace{1cm}"
+  },
+  {
+   "file": "arxiv.tex",
+   "line": 728,
+   "token": "@id(subfig:thick)",
+   "wrapper": "?",
+   "context": "\\subfloat[Middle]{\\includegraphics[width=4.0cm]{middle.jpg}\\label{subfig:thick}} \\hspace{1cm}"
+  },
+  {
+   "file": "arxiv.tex",
+   "line": 729,
+   "token": "@id(subfig:thick)",
+   "wrapper": "?",
+   "context": "\\subfloat[Top]{\\includegraphics[width=4.0cm]{top.jpg}\\label{subfig:thick}} \\hspace{1cm}"
+  },
+  {
+   "file": "arxiv.tex",
+   "line": 730,
+   "token": "@id(subfig:thick)",
+   "wrapper": "?",
+   "context": "\\subfloat[Near the contact line]{\\includegraphics[width=4.0cm]{contact.jpg}\\label{subfig:thick}} \\hspace{1cm}"
+  },
+  {
+   "file": "arxiv.tex",
+   "line": 756,
+   "token": "@cite(Davidovitch2011)",
+   "wrapper": "?",
+   "context": "\\textcolor{black}{In our experiments, we measure the final length of the wrinkles $L_f$. Then, from models derived by Davidovitch \\textit{et al.} \\cite{Davidovi"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1001",
+   "name": "eq:gammav",
+   "file": "arxiv.xtex",
+   "line": 676,
+   "message": "identifier `eq:gammav` is already declared",
+   "classification": "real: \\label{eq:gammav} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:gamman",
+   "file": "arxiv.xtex",
+   "line": 680,
+   "message": "identifier `eq:gamman` is already declared",
+   "classification": "real: \\label{eq:gamman} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:NT",
+   "file": "arxiv.xtex",
+   "line": 761,
+   "message": "identifier `eq:NT` is already declared",
+   "classification": "real: \\label{eq:NT} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:FFT",
+   "file": "arxiv.xtex",
+   "line": 766,
+   "message": "identifier `eq:FFT` is already declared",
+   "classification": "real: \\label{eq:FFT} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:FFT",
+   "file": "arxiv.xtex",
+   "line": 182,
+   "message": "identifier `eq:FFT` is already declared by a `\\label{eq:FFT}` in the source",
+   "classification": "real: \\label{eq:FFT} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:NT",
+   "file": "arxiv.xtex",
+   "line": 174,
+   "message": "identifier `eq:NT` is already declared by a `\\label{eq:NT}` in the source",
+   "classification": "real: \\label{eq:NT} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:gamman",
+   "file": "arxiv.xtex",
+   "line": 222,
+   "message": "identifier `eq:gamman` is already declared by a `\\label{eq:gamman}` in the source",
+   "classification": "real: \\label{eq:gamman} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:gammav",
+   "file": "arxiv.xtex",
+   "line": 217,
+   "message": "identifier `eq:gammav` is already declared by a `\\label{eq:gammav}` in the source",
+   "classification": "real: \\label{eq:gammav} appears 2x in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.03574,
+ "bibliography": {
+  "state": "complete",
+  "entries": 40
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

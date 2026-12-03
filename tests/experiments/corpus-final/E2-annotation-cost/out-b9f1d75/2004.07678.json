@@ -1,0 +1,129 @@
+{
+ "paper": "2004.07678",
+ "main": "sd.tex",
+ "files": [
+  {
+   "file": "sd.tex",
+   "chars_before": 150325,
+   "chars_after": 150178,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 150325,
+ "chars_after": 150178,
+ "delta_pct": -0.09778812572759023,
+ "unrepaired": {
+  "chars_after": 150169,
+  "chars_before": 150325,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.04411,
+  "bibliography": {
+   "state": "complete",
+   "entries": 325
+  },
+  "errors": 4,
+  "advisories": 3,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.10377515383336106
+ },
+ "stats": {
+  "cite_cmds_live": 221,
+  "cite_keys_live": 317,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 32,
+  "other_cite_cmds": 0,
+  "labels_live": 54,
+  "labels_outside_grammar": 2,
+  "refs_live": 33,
+  "refs_outside_grammar": 1,
+  "other_ref_cmds": 0,
+  "float_envs": 9,
+  "cite_cmds_annotated": 189,
+  "cite_keys_annotated": 190,
+  "ids_annotated": 49,
+  "refs_annotated": 28,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 4,
+  "leaks_reverted": 3,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "sd.tex",
+   "line": 642,
+   "token": "@id(subfig:sir)",
+   "wrapper": "?",
+   "context": "\\subfloat[SIR Model\\label{subfig:sir}]{\\includegraphics[height=1.2in]{figs/SIR}}"
+  },
+  {
+   "file": "sd.tex",
+   "line": 643,
+   "token": "@id(subfig:sihr)",
+   "wrapper": "?",
+   "context": "\\subfloat[SIHR Model\\label{subfig:sihr}]{\\includegraphics[height=1.22in]{figs/SIHR}}"
+  },
+  {
+   "file": "sd.tex",
+   "line": 644,
+   "token": "@id(subfig:seiz)",
+   "wrapper": "?",
+   "context": "\\subfloat[SEIZ Model\\label{subfig:seiz}]{\\includegraphics[height=1.2in]{figs/SEIZ}}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "subfig:sir",
+   "file": "sd.xtex",
+   "line": 620,
+   "message": "identifier `subfig:sir` is not declared",
+   "classification": "compiler-unreachable: \\label{subfig:sir} exists (2x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "subfig:sir",
+   "file": "sd.xtex",
+   "line": 626,
+   "message": "identifier `subfig:sir` is not declared",
+   "classification": "compiler-unreachable: \\label{subfig:sir} exists (2x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "subfig:sihr",
+   "file": "sd.xtex",
+   "line": 626,
+   "message": "identifier `subfig:sihr` is not declared",
+   "classification": "compiler-unreachable: \\label{subfig:sihr} exists (2x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "subfig:seiz",
+   "file": "sd.xtex",
+   "line": 636,
+   "message": "identifier `subfig:seiz` is not declared",
+   "classification": "compiler-unreachable: \\label{subfig:seiz} exists (2x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.043668,
+ "bibliography": {
+  "state": "complete",
+  "entries": 325
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

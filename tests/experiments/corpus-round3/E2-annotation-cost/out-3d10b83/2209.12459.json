@@ -1,0 +1,134 @@
+{
+ "paper": "2209.12459",
+ "main": "ablationPathSaliency.tex",
+ "files": [
+  {
+   "file": "ablationPathSaliency.tex",
+   "chars_before": 80319,
+   "chars_after": 80203,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "math_commands.tex",
+   "chars_before": 12286,
+   "chars_after": 12286,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "tables/pointing-game/literature_comparison.tex",
+   "chars_before": 229,
+   "chars_after": 229,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "tables/pointing-game/Fong2019.tex",
+   "chars_before": 232,
+   "chars_after": 232,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "tables/pointing-game/varieties_comparison.tex",
+   "chars_before": 1060,
+   "chars_after": 1060,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 5,
+ "chars_before": 94126,
+ "chars_after": 94010,
+ "delta_pct": -0.12323906253320017,
+ "unrepaired": {
+  "chars_after": 93995,
+  "chars_before": 94126,
+  "converted_files": 5,
+  "check_exit": 0,
+  "coverage": 0.029393,
+  "bibliography": {
+   "state": "complete",
+   "entries": 25
+  },
+  "errors": 0,
+  "advisories": 5,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.13917514820559676
+ },
+ "stats": {
+  "cite_cmds_live": 40,
+  "cite_keys_live": 40,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 49,
+  "labels_outside_grammar": 0,
+  "refs_live": 31,
+  "refs_outside_grammar": 31,
+  "other_ref_cmds": 57,
+  "float_envs": 15,
+  "cite_cmds_annotated": 40,
+  "cite_keys_annotated": 40,
+  "ids_annotated": 44,
+  "refs_annotated": 0,
+  "inputs_root": 5,
+  "inputs_imported": 4,
+  "inputs_left": 1,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 5,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "ablationPathSaliency.tex",
+   "line": 948,
+   "token": "@id(monAlgEx-original)",
+   "wrapper": "?",
+   "context": "\\label{monAlgEx-original}"
+  },
+  {
+   "file": "ablationPathSaliency.tex",
+   "line": 956,
+   "token": "@id(monAlgEx-result)",
+   "wrapper": "?",
+   "context": "\\label{monAlgEx-result}"
+  },
+  {
+   "file": "ablationPathSaliency.tex",
+   "line": 965,
+   "token": "@id(monAlgEx-decrIvs)",
+   "wrapper": "?",
+   "context": "\\label{monAlgEx-decrIvs}"
+  },
+  {
+   "file": "ablationPathSaliency.tex",
+   "line": 971,
+   "token": "@id(monAlgEx-grownIvs)",
+   "wrapper": "?",
+   "context": "\\label{monAlgEx-grownIvs}"
+  },
+  {
+   "file": "ablationPathSaliency.tex",
+   "line": 977,
+   "token": "@id(monAlgEx-mergedIvs)",
+   "wrapper": "?",
+   "context": "\\label{monAlgEx-mergedIvs}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.029388,
+ "bibliography": {
+  "state": "complete",
+  "entries": 25
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

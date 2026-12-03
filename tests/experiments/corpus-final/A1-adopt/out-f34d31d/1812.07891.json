@@ -1,0 +1,40 @@
+{
+ "paper": "1812.07891",
+ "main": "dimer.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "dimer.tex",
+   "converted": true,
+   "citations": 23,
+   "citation_keys": 37,
+   "ids": 25,
+   "refs": 28,
+   "imports": 0,
+   "left": 17,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 9,
+  "the identifier is outside the grammar's ident": 8
+ },
+ "check_exit": 1,
+ "coverage": 0.017757,
+ "bibliography": {
+  "state": "complete",
+  "entries": 47
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "pot1",
+   "file": "dimer.xtex",
+   "line": 72,
+   "message": "identifier `pot1` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

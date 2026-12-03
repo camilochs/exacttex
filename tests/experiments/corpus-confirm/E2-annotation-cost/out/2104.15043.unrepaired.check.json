@@ -1,0 +1,153 @@
+{
+ "coverage": 0.03853,
+ "bibliography": {
+  "state": "complete",
+  "entries": 64
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "table",
+   "name": "tab:perakis_tetra",
+   "span": {
+    "file": "main.xtex",
+    "offset": 33767,
+    "length": 17,
+    "line": 301,
+    "column": 307
+   },
+   "message": "identifier `tab:perakis_tetra` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "table",
+   "name": "tab:perakis_tetra",
+   "span": {
+    "file": "main.xtex",
+    "offset": 38034,
+    "length": 17,
+    "line": 349,
+    "column": 605
+   },
+   "message": "identifier `tab:perakis_tetra` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "table",
+   "name": "tab:perakis_tetra",
+   "span": {
+    "file": "main.xtex",
+    "offset": 38550,
+    "length": 17,
+    "line": 350,
+    "column": 483
+   },
+   "message": "identifier `tab:perakis_tetra` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "table",
+   "name": "tab:perakis",
+   "span": {
+    "file": "main.xtex",
+    "offset": 49015,
+    "length": 11,
+    "line": 424,
+    "column": 730
+   },
+   "message": "identifier `tab:perakis` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "table",
+   "name": "tab:perakis",
+   "span": {
+    "file": "main.xtex",
+    "offset": 49432,
+    "length": 11,
+    "line": 426,
+    "column": 403
+   },
+   "message": "identifier `tab:perakis` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "table",
+   "name": "tab:perakis",
+   "span": {
+    "file": "main.xtex",
+    "offset": 49653,
+    "length": 11,
+    "line": 426,
+    "column": 624
+   },
+   "message": "identifier `tab:perakis` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "table",
+   "name": "tab:perakis",
+   "span": {
+    "file": "main.xtex",
+    "offset": 52499,
+    "length": 11,
+    "line": 432,
+    "column": 174
+   },
+   "message": "identifier `tab:perakis` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 34071,
+    "length": 22,
+    "line": 312,
+    "column": 1
+   },
+   "message": "`@id(tab:perakis_tetra)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 96129,
+    "length": 16,
+    "line": 827,
+    "column": 1
+   },
+   "message": "`@id(tab:perakis)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "paper": "2210.05873",
+ "main": "arxiv.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "arxiv.tex",
+   "converted": true,
+   "citations": 30,
+   "citation_keys": 31,
+   "ids": 37,
+   "refs": 35,
+   "imports": 1,
+   "left": 16,
+   "reason": ""
+  },
+  {
+   "file": "mathsymbol.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 16
+ },
+ "check_exit": 1,
+ "coverage": 0.028153,
+ "bibliography": {
+  "state": "complete",
+  "entries": 47
+ },
+ "errors": [
+  {
+   "code": "XT1003",
+   "name": "remark:z",
+   "file": "arxiv.xtex",
+   "line": 366,
+   "message": "identifier `remark:z` is not declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

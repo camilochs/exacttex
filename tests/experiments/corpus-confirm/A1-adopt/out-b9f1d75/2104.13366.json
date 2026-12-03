@@ -1,0 +1,227 @@
+{
+ "paper": "2104.13366",
+ "main": "arxiv.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "arxiv.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 16,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/0_abstract.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/1_intro.tex",
+   "converted": true,
+   "citations": 4,
+   "citation_keys": 5,
+   "ids": 2,
+   "refs": 1,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "sections/2_related_work.tex",
+   "converted": true,
+   "citations": 15,
+   "citation_keys": 27,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "sections/3_method.tex",
+   "converted": true,
+   "citations": 9,
+   "citation_keys": 13,
+   "ids": 13,
+   "refs": 7,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "sections/4_exp.tex",
+   "converted": true,
+   "citations": 18,
+   "citation_keys": 20,
+   "ids": 11,
+   "refs": 25,
+   "imports": 0,
+   "left": 5,
+   "reason": ""
+  },
+  {
+   "file": "sections/5_conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "supp_sections/sm_metrics.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 6,
+   "ids": 2,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "supp_sections/sm_datasets.tex",
+   "converted": true,
+   "citations": 8,
+   "citation_keys": 8,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "supp_sections/sm_implementation.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 0,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "supp_sections/sm_figs.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 6,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "supp_sections/fig_rgan.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "supp_sections/fig_realscan.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "supp_sections/fig_benchmark.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "supp_sections/fig_crossdata.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "supp_sections/fig_jit.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "supp_sections/fig_morph.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 6,
+  "\\input is converted in the root file only": 5
+ },
+ "check_exit": 0,
+ "coverage": 0.074279,
+ "bibliography": {
+  "state": "complete",
+  "entries": 49
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "arxiv.tex": "identical but for the extension an import writes",
+  "sections/0_abstract.tex": "identical",
+  "sections/1_intro.tex": "identical",
+  "sections/2_related_work.tex": "identical",
+  "sections/3_method.tex": "identical",
+  "sections/4_exp.tex": "identical",
+  "sections/5_conclusion.tex": "identical",
+  "supp_sections/sm_metrics.tex": "identical",
+  "supp_sections/sm_datasets.tex": "identical",
+  "supp_sections/sm_implementation.tex": "identical",
+  "supp_sections/sm_figs.tex": "identical",
+  "supp_sections/fig_rgan.tex": "identical",
+  "supp_sections/fig_realscan.tex": "identical",
+  "supp_sections/fig_benchmark.tex": "identical",
+  "supp_sections/fig_crossdata.tex": "identical",
+  "supp_sections/fig_jit.tex": "identical",
+  "supp_sections/fig_morph.tex": "identical"
+ }
+}

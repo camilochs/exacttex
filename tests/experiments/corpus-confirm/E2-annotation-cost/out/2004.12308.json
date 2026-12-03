@@ -1,0 +1,107 @@
+{
+ "paper": "2004.12308",
+ "main": "ND_luzhenzhen-submitted_version.tex",
+ "files": [
+  {
+   "file": "ND_luzhenzhen-submitted_version.tex",
+   "chars_before": 38699,
+   "chars_after": 38696,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 38699,
+ "chars_after": 38696,
+ "delta_pct": -0.007752138298147239,
+ "unrepaired": {
+  "chars_after": 38684,
+  "chars_before": 38699,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.01657,
+  "bibliography": {
+   "state": "complete",
+   "entries": 30
+  },
+  "errors": 2,
+  "advisories": 0,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.038760691490736195
+ },
+ "stats": {
+  "cite_cmds_live": 26,
+  "cite_keys_live": 34,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 15,
+  "labels_outside_grammar": 10,
+  "refs_live": 12,
+  "refs_outside_grammar": 12,
+  "other_ref_cmds": 0,
+  "float_envs": 11,
+  "cite_cmds_annotated": 26,
+  "cite_keys_annotated": 34,
+  "ids_annotated": 1,
+  "refs_annotated": 0,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 4,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [
+  {
+   "code": "XT1001",
+   "name": "sec:1",
+   "file": "ND_luzhenzhen-submitted_version.xtex",
+   "line": 204,
+   "message": "identifier `sec:1` is already declared",
+   "classification": "real: \\label{sec:1} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "sec:2",
+   "file": "ND_luzhenzhen-submitted_version.xtex",
+   "line": 248,
+   "message": "identifier `sec:2` is already declared",
+   "classification": "real: \\label{sec:2} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "sec:1",
+   "file": "ND_luzhenzhen-submitted_version.xtex",
+   "line": 145,
+   "message": "identifier `sec:1` is already declared by a `\\label{sec:1}` in the source",
+   "classification": "real: \\label{sec:1} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "sec:2",
+   "file": "ND_luzhenzhen-submitted_version.xtex",
+   "line": 175,
+   "message": "identifier `sec:2` is already declared by a `\\label{sec:2}` in the source",
+   "classification": "real: \\label{sec:2} appears 2x in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.015531,
+ "bibliography": {
+  "state": "complete",
+  "entries": 30
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

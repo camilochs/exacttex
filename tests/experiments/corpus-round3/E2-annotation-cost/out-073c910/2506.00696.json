@@ -1,0 +1,204 @@
+{
+ "paper": "2506.00696",
+ "main": "frontiers_1_.tex",
+ "files": [
+  {
+   "file": "frontiers_1_.tex",
+   "chars_before": 102449,
+   "chars_after": 102308,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 102449,
+ "chars_after": 102308,
+ "delta_pct": -0.13762945465548712,
+ "unrepaired": {
+  "chars_after": 102308,
+  "chars_before": 102449,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.048382,
+  "bibliography": {
+   "state": "complete",
+   "entries": 52
+  },
+  "errors": 0,
+  "advisories": 19,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.13762945465548712
+ },
+ "stats": {
+  "cite_cmds_live": 54,
+  "cite_keys_live": 100,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 2,
+  "other_cite_cmds": 0,
+  "labels_live": 47,
+  "labels_outside_grammar": 0,
+  "refs_live": 119,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 14,
+  "cite_cmds_annotated": 33,
+  "cite_keys_annotated": 56,
+  "ids_annotated": 47,
+  "refs_annotated": 119,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 19,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "frontiers_1_.tex",
+   "line": 109,
+   "token": "@cite(gruber:1995:00,Guizzardi:2005:00)",
+   "wrapper": "?",
+   "context": "\\vspace{0.5em} \\begin{defn}[Ontology~\\cite{gruber:1995:00,Guizzardi:2005:00}]\\label{defn:ontology}"
+  },
+  {
+   "file": "frontiers_1_.tex",
+   "line": 119,
+   "token": "@cite(Farid:2022:ISC-J49,Farid:2025:ISC-JR06)",
+   "wrapper": "?",
+   "context": "\\vspace{0.5em} \\begin{defn}[Hetero-functional Graph Theory (HFGT)~\\cite{Farid:2022:ISC-J49,Farid:2025:ISC-JR06}]\\label{defn:hfgt}"
+  },
+  {
+   "file": "frontiers_1_.tex",
+   "line": 199,
+   "token": "@cite(ISO-IEC-IEEE:2019:00,gruber:1995:00,mohammad:2008:00)",
+   "wrapper": "?",
+   "context": "\\vspace{0.5em} \\begin{defn}[Meta-Architecture~\\cite{ISO-IEC-IEEE:2019:00,gruber:1995:00,mohammad:2008:00}]"
+  },
+  {
+   "file": "frontiers_1_.tex",
+   "line": 205,
+   "token": "@cite(cloutier:2010:00,ISO-IEC-IEEE:2019:00)",
+   "wrapper": "?",
+   "context": "\\vspace{0.5em} \\begin{defn}[Reference Architecture~\\cite{cloutier:2010:00,ISO-IEC-IEEE:2019:00}]"
+  },
+  {
+   "file": "frontiers_1_.tex",
+   "line": 210,
+   "token": "@cite(Thompson:2022:00)",
+   "wrapper": "?",
+   "context": "\\begin{defn}[Instantiated Architecture~\\cite{Thompson:2022:00}]"
+  },
+  {
+   "file": "frontiers_1_.tex",
+   "line": 223,
+   "token": "@cite(Schoonenberg:2019:00)",
+   "wrapper": "protect",
+   "context": "\\caption{A SysML Block Definition Diagram of the System Form of the System Meta-Architecture. Adapted from \\protect{\\cite{Schoonenberg:2019:00}}.}"
+  },
+  {
+   "file": "frontiers_1_.tex",
+   "line": 230,
+   "token": "@cite(Schoonenberg:2019:00)",
+   "wrapper": "protect",
+   "context": "\\caption{A SysML Activity Diagram of the System Function of the System Meta-Architecture. Adapted from \\protect{\\cite{Schoonenberg:2019:00}}.}"
+  },
+  {
+   "file": "frontiers_1_.tex",
+   "line": 250,
+   "token": "@cite(De-Weck:2011:00)",
+   "wrapper": "?",
+   "context": "\\vspace{0.5em} \\begin{defn}[Engineering System~\\cite{De-Weck:2011:00}]\\label{Defn:EngineeringSystem} 1) A class of systems characterized by a high degree of tec"
+  },
+  {
+   "file": "frontiers_1_.tex",
+   "line": 259,
+   "token": "@cite(Walden:2015:00)",
+   "wrapper": "?",
+   "context": "\\vspace{0.5em} \\begin{defn}[System Operand~\\cite{Walden:2015:00}]\\label{def:operand}"
+  },
+  {
+   "file": "frontiers_1_.tex",
+   "line": 268,
+   "token": "@cite(Hoyle:1998:00,Walden:2015:00)",
+   "wrapper": "?",
+   "context": "\\vspace{0.5em} \\begin{defn}[System Process~\\cite{Hoyle:1998:00,Walden:2015:00}]\\label{def:process}"
+  },
+  {
+   "file": "frontiers_1_.tex",
+   "line": 293,
+   "token": "@cite(Walden:2015:00)",
+   "wrapper": "?",
+   "context": "\\vspace{0.5em} \\begin{defn}[System Resource~\\cite{Walden:2015:00}]\\label{def:resource}"
+  },
+  {
+   "file": "frontiers_1_.tex",
+   "line": 301,
+   "token": "@cite(Schoonenberg:2019:00,Farid:2022:ISC-J49)",
+   "wrapper": "?",
+   "context": "\\vspace{0.5em} \\begin{defn}[Buffer~\\cite{Schoonenberg:2019:00,Farid:2022:ISC-J49}]\\label{def:buffer}"
+  },
+  {
+   "file": "frontiers_1_.tex",
+   "line": 327,
+   "token": "@cite(Schoonenberg:2019:00,Farid:2022:ISC-J49,Farid:2016:ISC-BC06)",
+   "wrapper": "?",
+   "context": "\\vspace{0.5em} \\begin{defn}[Capability~\\cite{Schoonenberg:2019:00,Farid:2022:ISC-J49,Farid:2016:ISC-BC06}]\\label{def:capability}"
+  },
+  {
+   "file": "frontiers_1_.tex",
+   "line": 364,
+   "token": "@cite(Farid:2022:ISC-J49)",
+   "wrapper": "?",
+   "context": "\\vspace{0.5em} \\begin{defn}[The Negative 3$^{rd}$ Order Hetero-functional Incidence Tensor (HFIT) $\\widetilde{\\mathcal M}_\\rho^-$~\\cite{Farid:2022:ISC-J49}]\\lab"
+  },
+  {
+   "file": "frontiers_1_.tex",
+   "line": 368,
+   "token": "@cite(Farid:2022:ISC-J49)",
+   "wrapper": "?",
+   "context": "\\vspace{0.5em} \\begin{defn}[The Positive  3$^{rd}$ Order Hetero-functional Incidence Tensor (HFIT)$\\widetilde{\\mathcal M}_\\rho^+$~\\cite{Farid:2022:ISC-J49}]"
+  },
+  {
+   "file": "frontiers_1_.tex",
+   "line": 455,
+   "token": "@cite(Schoonenberg:2022:00)",
+   "wrapper": "?",
+   "context": "\\begin{defn}[Engineering System Net~\\cite{Schoonenberg:2022:00}]\\label{Defn:ESN}"
+  },
+  {
+   "file": "frontiers_1_.tex",
+   "line": 469,
+   "token": "@cite(Schoonenberg:2022:00)",
+   "wrapper": "?",
+   "context": "\\vspace{0.5em} \\begin{defn}[Engineering System Net State Transition Function~\\cite{Schoonenberg:2022:00}]\\label{Defn:ESN-STF}"
+  },
+  {
+   "file": "frontiers_1_.tex",
+   "line": 510,
+   "token": "@cite(Farid:2008:IEM-J04,Schoonenberg:2019:00,Khayal:2018:00,Schoonenberg:2017:01)",
+   "wrapper": "?",
+   "context": "\\vspace{0.5em} \\begin{defn}[Operand Net~\\cite{Farid:2008:IEM-J04,Schoonenberg:2019:00,Khayal:2018:00,Schoonenberg:2017:01}]\\label{Defn:OperandNet} Given operand"
+  },
+  {
+   "file": "frontiers_1_.tex",
+   "line": 522,
+   "token": "@cite(Farid:2008:IEM-J04,Schoonenberg:2019:00,Khayal:2018:00,Schoonenberg:2017:01)",
+   "wrapper": "?",
+   "context": "\\begin{defn}[Operand Net State Transition Function~\\cite{Farid:2008:IEM-J04,Schoonenberg:2019:00,Khayal:2018:00,Schoonenberg:2017:01}]\\label{Defn:OperandNet-STF"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.048382,
+ "bibliography": {
+  "state": "complete",
+  "entries": 52
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

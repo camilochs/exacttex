@@ -1,0 +1,73 @@
+{
+ "coverage": 0.030945,
+ "bibliography": {
+  "state": "complete",
+  "entries": 35
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "DICTA19-ensamble.xtex",
+    "offset": 45744,
+    "length": 34,
+    "line": 651,
+    "column": 52
+   },
+   "message": "`@cite(2018:Krakovna:interpretable)` is inside an argument of `\\multicolumn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "DICTA19-ensamble.xtex",
+    "offset": 45809,
+    "length": 15,
+    "line": 651,
+    "column": 117
+   },
+   "message": "`@cite(LaGrassa)` is inside an argument of `\\multicolumn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "DICTA19-ensamble.xtex",
+    "offset": 47358,
+    "length": 20,
+    "line": 669,
+    "column": 53
+   },
+   "message": "`@cite(2019:Abpeykar)` is inside an argument of `\\multicolumn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "DICTA19-ensamble.xtex",
+    "offset": 47409,
+    "length": 15,
+    "line": 669,
+    "column": 104
+   },
+   "message": "`@cite(LaGrassa)` is inside an argument of `\\multicolumn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

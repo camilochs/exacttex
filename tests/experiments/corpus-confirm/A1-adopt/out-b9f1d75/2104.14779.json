@@ -1,0 +1,38 @@
+{
+ "paper": "2104.14779",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 16,
+   "citation_keys": 18,
+   "ids": 5,
+   "refs": 0,
+   "imports": 0,
+   "left": 8,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 8
+ },
+ "check_exit": 1,
+ "coverage": 0.014032,
+ "bibliography": {
+  "state": "complete",
+  "entries": 207
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "fig:Fig4",
+   "file": "main.xtex",
+   "line": 287,
+   "message": "identifier `fig:Fig4` is already declared"
+  }
+ ],
+ "advisories": {}
+}

@@ -1,0 +1,78 @@
+{
+ "paper": "1605.00281",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 29049,
+   "chars_after": 29013,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 29049,
+ "chars_after": 29013,
+ "delta_pct": -0.123928534545079,
+ "unrepaired": {
+  "chars_after": 29013,
+  "chars_before": 29049,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.017954,
+  "bibliography": {
+   "state": "complete",
+   "entries": 19
+  },
+  "errors": 0,
+  "advisories": 1,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.123928534545079
+ },
+ "stats": {
+  "cite_cmds_live": 19,
+  "cite_keys_live": 25,
+  "cite_with_optarg_or_star": 7,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 12,
+  "labels_outside_grammar": 0,
+  "refs_live": 4,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 11,
+  "float_envs": 0,
+  "cite_cmds_annotated": 12,
+  "cite_keys_annotated": 18,
+  "ids_annotated": 12,
+  "refs_annotated": 3,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 1,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 326,
+   "token": "@ref(Thm:CauchyZ)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorem \\ref{Thm:CauchyZ}]"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.017954,
+ "bibliography": {
+  "state": "complete",
+  "entries": 19
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

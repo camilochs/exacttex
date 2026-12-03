@@ -1,0 +1,60 @@
+{
+ "paper": "1803.04530",
+ "main": "IOP.Mytemplate.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "IOP.Mytemplate.tex",
+   "converted": true,
+   "citations": 26,
+   "citation_keys": 60,
+   "ids": 31,
+   "refs": 28,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "the identifier is outside the grammar's ident": 1
+ },
+ "check_exit": 1,
+ "coverage": 0.024896,
+ "bibliography": {
+  "state": "complete",
+  "entries": 47
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "HamiltonianT",
+   "file": "IOP.Mytemplate.xtex",
+   "line": 215,
+   "message": "identifier `HamiltonianT` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "PhaseD",
+   "file": "IOP.Mytemplate.xtex",
+   "line": 237,
+   "message": "identifier `PhaseD` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "PF",
+   "file": "IOP.Mytemplate.xtex",
+   "line": 283,
+   "message": "identifier `PF` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "PF",
+   "file": "IOP.Mytemplate.xtex",
+   "line": 288,
+   "message": "identifier `PF` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

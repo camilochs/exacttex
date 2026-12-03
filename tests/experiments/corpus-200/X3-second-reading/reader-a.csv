@@ -1,0 +1,162 @@
+item,verdict,reason
+1,not a defect,"Main_SI_combined.tex:345-347 the label sits in \EQ...\EE, which line 24 defines as \begin{equation}, so eq: matches an equation."
+2,not a defect,"main.tex:287 defines \label{algostep:linearprogram} on a numbered line of the algorithm2e function environment, which is compiled."
+3,not a defect,"05_application.tex:1 attaches sec:05_application to a \section, and every live reference (02_researchmethod.tex:23, _appendix.tex:11) is preceded by ""Section""."
+4,not a defect,"tang.tex:284 defines figure:dlm_caption inside a figure environment, and tang.tex is \input by RJwrapper.tex:24."
+5,not a defect,"main.bbl (the shipped bbl the document reads via \bibliography at main.tex:1788) has a \bibitem for this key, with the key on the line after \bibitem[...]%."
+6,defect,"openwork.tex:222, 229, 236 and more (equation environments) all define eq:placeholder_label in compiled text."
+7,not a defect,"VersionIPSE.tex:595 defines fig:trace2 inside the optional caption of a \subfloat (subfig package, line 7), which is compiled."
+8,not a defect,"main_text.tex:45 is inside \begin{comment}...\end{comment} (lines 44-53, comment package loaded at decay_quasi_new.tex:5); only main_text.tex:54 is compiled."
+9,not a defect,"RunRoaringBitmap.tex:1116 defines tab:su inside the optional caption of a \subfloat within a table (subfig loaded at line 38), which is compiled."
+10,not a defect,"04-experiments.tex:1-2 attaches sec:experiments to \section{Experiments}, so the sec: prefix matches."
+11,not a defect,"the-pile.bbl:346 (the shipped bbl) has \bibitem[{Presser(2020)}]{bibliotik}, so the citation at the-pile.tex:93 resolves."
+12,not a defect,paper.tex:1159 defines lst:record-coverage-goal inside the caption= option of a compiled lstlisting (listings loaded at line 42); only the duplicate %\label lines are commented.
+13,defect,"thesis_arxiv.tex:784 puts \label{fig:Amino acids plots D without regression loss} after the \caption of a table environment (begins line 772), so a fig: label numbers a Table."
+14,defect,"BicoloringCover_journal_19.02.15.tex:462, the only \label{thm:complete}, is commented out, while live references (e.g. :1205, :1294) remain, so they print ??."
+15,defect,"pate_appendix.tex:160 (compiled via arxiv_main.tex:211) references lem:determinant, and no file in the arxiv_main.tex include tree defines it."
+16,not a defect,"the-pile.tex:1031-1032 attaches apdx:perplexity to a \subsection inside \begin{appendices} (line 680), so ""Appendix~\ref"" at :264 names an appendix part."
+17,not a defect,"RunRoaringBitmap.tex:917 defines tab:iustat inside the optional caption of a \subfloat within a table (subfig loaded at line 38), which is compiled."
+18,not a defect,"07-appendix.tex:45 writes ""Section \ref{sec:experiments}"" and the label is on \section{Experiments} (04-experiments.tex:1-2)."
+19,not a defect,"body.tex:231-232 attaches sec:primer-effects to a \subsection and the reference at body.tex:1148 says ""Section""."
+20,not a defect,"ms.tex:342-343, the only \cite{Takaki2017}, lie inside \begin{comment}...\end{comment} (lines 324-358, verbatim package at line 7), so the citation is never typeset."
+21,not a defect,"RunRoaringBitmap.tex:1209 defines tab:inmemmaprand inside the optional caption of a \subfloat within a table (subfig loaded at line 38), which is compiled."
+22,defect,"main.tex:409 and :629 both define eq.LASSO.beta.j in align environments outside any \iffalse block, so both are compiled."
+23,defect,"wiki16v1.tex:731 puts \label{tab:comparison} twice inside the same compiled \caption, so the label is defined twice (same value, still a multiply-defined label)."
+24,defect,main.tex:455 (inside equation*) and :470 (inside equation) both define eq:middle_naish1 in compiled text.
+25,not a defect,"sample-sigconf.tex:565-566 puts algorithm:Lags after the \caption of an algorithm2e environment, and the live references (:383, :529, :1264) say ""algorithm""/""Algorithm""."
+26,not a defect,"main.tex:1847 attaches app:tab:questionnaire_answers to a longtable in the appendix; app:tab: is a location-plus-kind namespace whose tab part matches the table, and main.tex:394 calls it ""Table""."
+27,defect,"QCC_arxiv.tex:358 cites {Lounesto} but the only entry is \bibitem{lounesto} at :862; citation keys are case-sensitive, so the PDF prints [?]."
+28,not a defect,"main.bbl:339 (shipped bbl for \bibliography{ref}, main.tex:1070) defines DBLP:journals/jfp/JungKJBBD18 as a \bibitem key on the line after \bibitem[...]%."
+29,not a defect,"entprod.tex:1947 attaches sec:l2uncertproof to a \section after \appendix (line 1864); an appendix is a sectional unit, so sec: does not contradict it, and :1262 calls it ""Appendix""."
+30,not a defect,eye-ghost-imaging.tex:125 defines decomp after the \caption of a compiled figure (inside its \centering{...} group).
+31,defect,"main.tex:208 writes ""Figure \ref{tab:matched_set}"" but the label sits in a table environment (begins line 215, label at :243), so the PDF says ""Figure N"" for a table."
+32,defect,main.tex:230 (eqnarray) and :253 (equation) both define 2.20 in compiled text.
+33,not a defect,"main.bbl (the shipped bbl the document reads via \bibliography at main.tex:1788) has a \bibitem for this key, with the key on the line after \bibitem[...]%."
+34,defect,Main_SI_combined.tex:157 (eqnarray in main text) and :402 (equation in Appendix) both define rho_dynamics; both are compiled.
+35,defect,"thesis_arxiv.tex:898 puts \label{fig:Amino acids plots D without regression loss minibatch} after the \caption of a table environment, so a fig: label numbers a Table."
+36,not a defect,"Main_SI_combined.tex:205 the label sits in \EQA...\EEA (eqnarray, line 26), an equation environment."
+37,not a defect,"Overton_ApproximatingEvolutionaryDynamics.tex:541 defines Table:Results2 inside the \resizebox of a compiled table, after its \caption."
+38,not a defect,"form/fsmooth-opt.tex:188 defines fig:fsmooth_opt_fission after a \subcaption inside a figure; the file is \input by efficient.tex:18, which main.tex:214 inputs."
+39,not a defect,"main.bbl:233 (shipped bbl for \bibliography{ref}, main.tex:1070) defines DBLP:journals/toplas/HerlihyW90 as a \bibitem key on the line after \bibitem[...]%."
+40,defect,"BicoloringCover_journal_19.02.15.tex:646 and :695, the only definitions of cor:cgraph, are commented out, while :1710 references it live."
+41,not a defect,"05-analysis.tex:101 writes ""Section \ref{subsec:commonsense}"" and the label is on a \subsection (04-experiments.tex:17-18); the other mention at 04-experiments.tex:5 is commented out."
+42,not a defect,"Main_SI_combined.tex:158 the label sits in \EQA...\EEA (eqnarray), an equation environment."
+43,defect,"pate_appendix.tex:227 (compiled via arxiv_main.tex:211) references lem:tailbound2DP, and no file in the arxiv_main.tex include tree defines it."
+44,not a defect,paper.tex:649 defines lst:test-example-program inside the caption= option of a compiled lstlisting (listings loaded at line 42); only the duplicate %\label lines are commented.
+45,not a defect,"main.bbl (the shipped bbl the document reads via \bibliography at main.tex:1788) has a \bibitem for this key, with the key on the line after \bibitem[...]%."
+46,not a defect,tftex/operation_table.tex:17 defines que:momentum through \newtag (line 3: \newcommand\newtag[2]{...\label{#2}}); the file is \input by src/design.tex:27.
+47,not a defect,"RunRoaringBitmap.tex:1130 defines tab:eu inside the optional caption of a \subfloat within a table (subfig loaded at line 38), which is compiled."
+48,defect,"templateArxiv.tex:235 writes ""Figure \ref{tab:Carbon}"" but the label sits in a table environment (lines 237-247), so the PDF says ""Figure N"" for a table."
+49,defect,"new_manuscript.tex:886, 903, 914 and 930 all define fig_second_case in compiled \subfloat blocks of four different figures."
+50,defect,VersionIPSE.tex:71 (Introduction) and :123 (Problem statement) both define sec:intro in compiled text.
+51,not a defect,"hardcaml.bbl:303 (shipped bbl for \bibliography{bibliography}, hardcaml.tex:1241) defines hlsrecursion as a \bibitem key."
+52,not a defect,"Overton_ApproximatingEvolutionaryDynamics.tex:512 defines Table:Results1 inside the \resizebox of a compiled table, after its \caption."
+53,not a defect,"arxiv-main-with-supplement.tex:532 attaches app:sampling to a subsection of the supplementary appendix, whose sections are lettered by \renewcommand{\thesection}{\Alph{section}} at :401, so ""Appendix \ref"" (:284, :353) is right."
+54,not a defect,"main.tex:302 defines Letac:2016 with \harvarditem in the compiled thebibliography (lines 276-320); natbib (loaded line 4) maps \harvarditem to \bibitem, so the \cite at :102 resolves."
+55,not a defect,"sections/ts_results.tex:111 defines fig:cerber-attacks after the caption of a live figure*; the file is \input by sections/evaluation.tex:193, which main.tex:55 inputs."
+56,not a defect,"algos/GAGeneration.tex:50 defines lst:line:eval on an algorithm line; the file is \input by 3-approach.tex:63, which main.tex:66 inputs."
+57,not a defect,"paper.bbl:143-144 (shipped bbl for \bibliography{bibfile}, paper.tex:612) defines LexRank as a \bibitem key."
+58,not a defect,paper.tex:756 defines lst:goal-mapping inside the caption= option of a compiled lstlisting (listings loaded at line 42); only the duplicate %\label lines are commented.
+59,not a defect,"RunRoaringBitmap.tex:1087 defines tab:rand inside the optional caption of a \subfloat within a table (subfig loaded at line 38), which is compiled."
+60,not a defect,"03_challenges.tex:1-2 attaches sec:03_challenges to a \section, so the sec: prefix matches."
+61,not a defect,"main.bbl (the shipped bbl the document reads via \bibliography at main.tex:1788) has a \bibitem for this key, with the key on the line after \bibitem[...]%."
+62,not a defect,"acl_latex.bbl:67 (shipped bbl for \bibliography{custom}, acl_latex.tex:396) has \bibitem[...]{paperno2016Lambada} with the exact case cited at acl_latex.tex:118."
+63,not a defect,"luca171228-pt_and_qt.tex:1510-1511 attaches sec:transformations to a \section after \appendix (line 1506); an appendix is a sectional unit, so sec: does not contradict it, and :893 calls it ""appendix""."
+64,defect,"hetero-tangencial.tex:170, 279, 382, 458 and 502 all define geometry in compiled figure/picture blocks (only :905 is commented)."
+65,not a defect,"VersionIPSE.tex:596 defines fig:hyperpar2 inside the optional caption of a \subfloat (subfig package, line 7), which is compiled."
+66,not a defect,eye-ghost-imaging.tex:93 defines einstein after the \caption of a compiled figure (inside its \centering{...} group).
+67,not a defect,"intro_background.tex:9 defines prop:main1intro; that file is \input by main_text.tex:1, itself \input by decay_quasi_new.tex:133."
+68,not a defect,"tables/comp-codex-incoder.tex:3 defines tab:codex_incoder after a table caption; the file is \input by 5-result.tex:129, which main.tex:68 inputs."
+69,not a defect,"entprod.tex:1474 defines thm:boundpsucc inside the optional note of a thm environment (amsthm, \newtheorem{thm} at line 49), which is compiled after the counter is stepped."
+70,defect,"appendix.tex:120 and pate_appendix.tex:294 both define stability, and both files are \input by arxiv_main.tex:210-211."
+71,not a defect,"appendix.tex:62 defines fig:gap inside a \subfigure (subfigure package, arxiv_main.tex:31); appendix.tex is \input at arxiv_main.tex:210."
+72,not a defect,writeup.tex:311 defines tab:e2lsh inside the compiled table that starts at :283 (only the copy at :357 is commented).
+73,not a defect,main.tex:585 lies inside \iffalse...\fi (lines 569-592); only main.tex:596 defines sparsity in compiled text.
+74,not a defect,"intro_background.tex:34 defines thm:zvscmlsiintro; that file is \input by main_text.tex:1, itself \input by decay_quasi_new.tex:133."
+75,not a defect,"tables/bug.tex:2 defines ""tab:bug "" with the same trailing space used in the \ref at 5-result.tex:132, so the names match; the file is \input by 5-result.tex:135."
+76,not a defect,"main.bbl (the shipped bbl the document reads via \bibliography at main.tex:1788) has a \bibitem for this key, with the key on the line after \bibitem[...]%."
+77,not a defect,eye-ghost-imaging.tex:56 defines layout after the \caption of a compiled figure (inside its \centering{...} group).
+78,not a defect,"main.bbl:107 (shipped bbl for \bibliography{ref}, main.tex:1070) defines DBLP:journals/cacm/DershowitzM79 as a \bibitem key on the line after \bibitem[...]%."
+79,not a defect,"Tables/03_tab_CS_hyperparameters.tex:3 defines Tab:EVM_hyperparameter; the file is \input by 03_Model_description.tex:129, which 00_main.tex:12 inputs."
+80,defect,"Pancreas_Segmentation_arXiv2016.tex:394 (live) writes ""From Fig. \ref{F1Eval}"", but F1Eval is attached to a table* (lines 402-428, label at :427), so the PDF says ""Fig. N"" for a table."
+81,defect,"propose.tex:164 writes ""Figure \ref{Eq_bayesLamdas}"" but the label sits in an equation environment (lines 166-169), so the PDF says ""Figure N"" for an equation number."
+82,defect,Ph.D._Thesis_of_G._Tephnadze.tex:4664 and :6807 both define theorem4.7fejer2 on two compiled theorem environments.
+83,not a defect,paper.tex:1030 defines lst:additional-test-case inside the caption= option of a compiled lstlisting (listings loaded at line 42); only the duplicate %\label lines are commented.
+84,not a defect,"test_construction.tex:6 defines exp: upperbound on a theorem; the file is \input by genPTR.tex:133, which arxiv_main.tex:187 inputs."
+85,not a defect,"hardcaml.bbl:332 (shipped bbl for \bibliography{bibliography}, hardcaml.tex:1241) defines scalehls as a \bibitem key."
+86,not a defect,"hardcaml.bbl:53 (shipped bbl for \bibliography{bibliography}, hardcaml.tex:1241) defines clash as a \bibitem key."
+87,not a defect,appendix.tex:63 defines fig:comp inside a \subfigure; appendix.tex is \input at arxiv_main.tex:210.
+88,not a defect,"luca171228-pt_and_qt.tex:1034-1035 attaches sec:lattice to \section{Lattice structure of measurements}, so the sec: prefix matches."
+89,defect,"Main_SI_combined.tex:225 (eqnarray) and :619 (equation, Appendix E) both define eq.work; both compiled."
+90,not a defect,"MT_kinetochore_dynamics.bbl:270 (shipped bbl for \bibliography at MT_kinetochore_dynamics.tex:3307) has \bibitem{Deluca2018}, the exact key cited at :3045."
+91,not a defect,sec/02_compilation.tex:3 defines lst:minimal through the label= option of a compiled lstlisting; the file is \input at main_en.tex:88.
+92,not a defect,"apo.tex:422 defines APO:tab:avgRMS_1 inside a compiled \subfigure of a table, and no \ref names it, so nothing prints ??."
+93,not a defect,paper.tex:483 defines lst:math-abs inside the caption= option of a compiled lstlisting (listings loaded at line 42); only the duplicate %\label lines are commented.
+94,not a defect,"private_linear_regression.tex:30 defines examp:ops; the file is \input by applications.tex:21, which arxiv_main.tex:192 inputs."
+95,not a defect,"math_commands.tex:25: ""#4"" is the fourth parameter of the \quadfigref macro definition, not a label name."
+96,defect,"04_framework.tex:32 writes ""Section~\ref{tab:03_challenges}"" but the label sits in a table environment (03_challenges.tex:144-146), so the PDF says ""Section N"" for a table."
+97,not a defect,"body.tex:415-416 attaches sec:sandbox to a \section and the reference at body.tex:78 says ""Section""."
+98,defect,"new_manuscript.tex:891, 905, 920 and 933 all define fig_sim after the captions of four different compiled figures."
+99,not a defect,"VersionIPSE.tex:585 defines fig:hyperpar1 inside the optional caption of a \subfloat (subfig package, line 7), which is compiled."
+100,not a defect,"paper20160222.tex:595 defines Tsummary inside the tabular of a compiled table* (caption at :583), so the reference at :609 resolves."
+101,defect,"appendix.example.tex:157 (compiled after \appendix, main.tex:371-372) writes ""Appendix~\ref{sec:primer}"", but sec:primer is the main-text \section at body.tex:103-104, so the PDF says ""Appendix 2"" for a body section."
+102,defect,"openwork.tex:118, 132, 147 and many more figure blocks all define fig:1 in compiled text."
+103,defect,"multiscale.tex:353 and :357 cite banigan2017, but neither multiscale.bbl (which has banigan17 at :272) nor multiscale.bib defines that key."
+104,defect,"main.tex:79 and :368 both define Sec:Intro (the two papers bundled in one compiled document), so the label is multiply defined."
+105,not a defect,"body.tex:624-625 attaches sec:sandbox/shadow to a \subsection and every reference (body.tex:207, 440; appendix.example.tex:191) says ""Section""."
+106,not a defect,tftex/operation_table.tex:18 defines que:end through \newtag (line 3: \newcommand\newtag[2]{...\label{#2}}); the file is \input by src/design.tex:27.
+107,not a defect,"form/fsmooth-opt.tex:60 defines fig:fsmooth_opt_ring after a \subcaption inside a figure; the file is \input by efficient.tex:18, which main.tex:214 inputs."
+108,not a defect,writeup.tex:397 defines tab:srp inside the compiled table that starts at :370.
+109,not a defect,"luca171228-pt_and_qt.tex:1428, the only \citep with linusson2007, lies inside \iffalse...\fi (lines 1416-1430), so it is never typeset."
+110,not a defect,main.tex:577 lies inside \iffalse...\fi (lines 569-592); only main.tex:616 defines ass.fac in compiled text.
+111,defect,main.tex:252 and :583 both define table:hardware in two compiled table environments.
+112,defect,"BicoloringCover_journal_19.02.15.tex:626, the only \label{cor:kncover}, is commented out, while :1047 references it live."
+113,not a defect,eye-ghost-imaging.tex:111 defines diagram after the \caption of a compiled figure (inside its \centering{...} group).
+114,not a defect,"body.tex:1381-1382 attaches sec:conclusion to \section{Conclusion}, so the sec: prefix matches."
+115,defect,"appendix.tex:111 and pate_appendix.tex:285 both define lem:selfconcordant-hessian, and both files are compiled (arxiv_main.tex:210-211)."
+116,not a defect,overview.tex:47 defines fig:fsmooth_core_syntax after the \caption of a figure; overview.tex is \input at main.tex:212.
+117,not a defect,"main.bbl:480 (shipped bbl for \bibliography{ref}, main.tex:1070) defines DBLP:journals/pacmpl/MulderK23 as a \bibitem key on the line after \bibitem[...]%."
+118,not a defect,"body.tex:1186-1187 attaches sec:limitations to \section{Discussion} and the reference at body.tex:80 says ""Section""."
+119,not a defect,"VersionIPSE.tex:512 defines tab:pars after the caption of a table environment, which is compiled."
+120,not a defect,paper.tex:506 defines lst:math-max inside the caption= option of a compiled lstlisting (listings loaded at line 42); only the duplicate %\label lines are commented.
+121,not a defect,"body.tex:733-734 attaches sec:sandbox/scope to a \subsection and every reference says ""Section""."
+122,not a defect,"body.tex:1321-1322 attaches sec:evaluation to \section{Evaluation}, so the sec: prefix matches."
+123,not a defect,"VersionIPSE.tex:597 defines fig:estimators2 inside the optional caption of a \subfloat (subfig package, line 7), which is compiled."
+124,defect,main.tex:164 and :234 both define eq4 in two compiled equation environments.
+125,not a defect,paper.tex:1211 defines lst:inmem-db-to-disk inside the caption= option of a compiled lstlisting (listings loaded at line 42); only the duplicate %\label lines are commented.
+126,not a defect,"Main_SI_combined.tex:106 the label sits in \EQA...\EEA (eqnarray), an equation environment."
+127,not a defect,"RunRoaringBitmap.tex:1102 defines tab:si inside the optional caption of a \subfloat within a table (subfig loaded at line 38), which is compiled."
+128,not a defect,"main.tex:283-284 defines Lev:1991 with \harvarditem in the compiled thebibliography; natbib (line 4) maps \harvarditem to \bibitem, so the \cite at :102 resolves."
+129,not a defect,"diversity_final3.tex:2412, the only \ref{eq:logi-setup}, comes after \end{document} at :2325, so LaTeX never reads it."
+130,not a defect,main.tex:570 lies inside \iffalse...\fi (lines 569-592); only main.tex:607 defines ass.moments in compiled text.
+131,not a defect,"luca171228-pt_and_qt.tex:371-373: ""#2"" is the parameter of the \citein/\citebi macro definitions (\textcite[#1]{#2}), not a cited key."
+132,not a defect,"RunRoaringBitmap.tex:935 defines tab:comp inside the optional caption of a \subfloat within a table (subfig loaded at line 38), which is compiled."
+133,not a defect,"04_framework.tex:10 attaches subsec:03_Archiviews to a \subsection, so the subsec: prefix matches."
+134,not a defect,"RunRoaringBitmap.tex:1252 defines tab:inmemmapeu inside the optional caption of a \subfloat within a table (subfig loaded at line 38), which is compiled."
+135,not a defect,paper.tex:626 defines lst:example-program inside the caption= option of a compiled lstlisting (listings loaded at line 42); only the duplicate %\label lines are commented.
+136,not a defect,"VersionIPSE.tex:586 defines fig:estimators1 inside the optional caption of a \subfloat (subfig package, line 7), which is compiled."
+137,defect,"appendix.tex:276 and pate_appendix.tex:256 both define prop:generalnorm, and both files are compiled (arxiv_main.tex:210-211)."
+138,defect,main.tex:115 and :157 both define fig:darts_norm in two compiled figure environments.
+139,not a defect,eye-ghost-imaging.tex:138 defines letters after the \caption of a compiled figure (inside its \centering{...} group).
+140,not a defect,"RunRoaringBitmap.tex:1266 defines tab:inmemmapeupq inside the optional caption of a \subfloat within a table (subfig loaded at line 38), which is compiled."
+141,not a defect,"arxiv-main-with-supplement.tex:801-802 attaches app:numerical_details to a \section of the lettered supplementary appendix (numbering switched to \Alph at :400-401), so the app: prefix matches."
+142,not a defect,"arxiv-main-with-supplement.tex:673 attaches app:vi to a subsection of the lettered supplementary appendix (\Alph numbering from :401), so ""Appendix \ref"" (:358, :360) is right."
+143,defect,"new_manuscript.tex:883, 897, 900, 911 and 927 all define fig_first_case in compiled \subfloat blocks."
+144,defect,221_v2.tex:165 and :182 both define fig:Hf_ls in \subfigure blocks of two compiled figure* environments.
+145,not a defect,"RunRoaringBitmap.tex:1144 defines tab:eupq inside the optional caption of a \subfloat within a table (subfig loaded at line 38), which is compiled."
+146,defect,openwork.tex:638 and :669 define tab:train_query in two different compiled table environments.
+147,defect,ms.tex:344 (Scheme I equation) and :355 (Scheme II equation) both define eq:injection_spectra_1 in compiled text.
+148,defect,"CASE_ver2.tex:80 (equation), :117 and :153 (subequations) all define eq4 in compiled text."
+149,defect,"BicoloringCover_journal_19.02.15.tex:1713 attaches eq:ind to a lemma environment, not an equation, so the eq: prefix contradicts the object."
+150,defect,"the-pile.tex:262 writes ""Figure~\ref{table:pile_perplexity_utf8}"" but the label sits in a table* environment (lines ~285-327, label at :326), so the PDF says ""Figure N"" for a table."
+151,not a defect,"BicoloringCover_journal_19.02.15.tex:3833-3834 attaches app:clique to a \section inside \begin{appendix} (line 3707), so ""Appendix \ref"" at :2549 names an appendix."
+152,defect,"appendix.tex:156 and pate_appendix.tex:111 both define ""thm: glm"", and both files are compiled (arxiv_main.tex:210-211)."
+153,not a defect,"VersionIPSE.tex:584 defines fig:trace1 inside the optional caption of a \subfloat (subfig package, line 7), which is compiled."
+154,not a defect,ManuscriptSpinSR_Feb16Arxiv.tex:440 has \bibitem {Forster} in the compiled thebibliography (lines 234-534); the space before the brace does not change the key.
+155,not a defect,sec/03_fundamental_defects.tex:95 defines lst:conditional-structure through the label= option of a compiled lstlisting; the file is \input at main_en.tex:90.
+156,defect,Main_SI_combined.tex:123 and :353 both define eq:Omega inside \EQ...\EE; both compiled.
+157,not a defect,paper.tex:1105 defines lst:bytecode-instrumentation inside the caption= option of a compiled lstlisting (listings loaded at line 42); only the duplicate %\label lines are commented.
+158,defect,MaterialsandMethods.tex:227 and ResultsandDiscussion.tex:94 both define t3 in compiled tables; both files are \input by main.tex:37-38.
+159,not a defect,"06_demonstration.tex:1 attaches sec:06_demonstration to a \section and the live references (02_researchmethod.tex:23, 05_application.tex:337, 07_discussion.tex:8,194) say ""Section"" or nothing."
+160,not a defect,"main.bbl (the shipped bbl the document reads via \bibliography at main.tex:1788) has a \bibitem for this key, with the key on the line after \bibitem[...]%."
+161,not a defect,"body.tex:1010-1011 attaches sec:sandbox/decompile to a \subsection and the references (body.tex:442, 714) say ""Section""."

@@ -1,0 +1,89 @@
+{
+ "coverage": 0.01594,
+ "bibliography": {
+  "state": "complete",
+  "entries": 40
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "online_appendix.xtex",
+    "offset": 4466,
+    "length": 18,
+    "line": 104,
+    "column": 30
+   },
+   "message": "`@ref(theo:identif)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "online_appendix.xtex",
+    "offset": 11272,
+    "length": 22,
+    "line": 221,
+    "column": 40
+   },
+   "message": "`@ref(theo:consistency)` is inside an argument of `\\textsc`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "online_appendix.xtex",
+    "offset": 19258,
+    "length": 23,
+    "line": 307,
+    "column": 40
+   },
+   "message": "`@ref(theo:consistency2)` is inside an argument of `\\textsc`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "online_appendix.xtex",
+    "offset": 66942,
+    "length": 31,
+    "line": 969,
+    "column": 40
+   },
+   "message": "`@ref(theo:asymptotic_normality)` is inside an argument of `\\textsc`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "online_appendix.xtex",
+    "offset": 72898,
+    "length": 32,
+    "line": 1052,
+    "column": 40
+   },
+   "message": "`@ref(theo:asymptotic_normality2)` is inside an argument of `\\textsc`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

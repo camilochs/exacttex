@@ -1,0 +1,25 @@
+{
+ "coverage": 0.028561,
+ "bibliography": {
+  "state": "complete",
+  "entries": 15
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "trainyard.xtex",
+    "offset": 31897,
+    "length": 23,
+    "line": 367,
+    "column": 46
+   },
+   "message": "`@ref(thm:ty_is_np_hard)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

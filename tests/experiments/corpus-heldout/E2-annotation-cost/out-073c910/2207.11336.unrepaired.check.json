@@ -1,0 +1,121 @@
+{
+ "coverage": 0.027941,
+ "bibliography": {
+  "state": "complete",
+  "entries": 57
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "table",
+   "name": "tab:agn",
+   "span": {
+    "file": "AI4RI.xtex",
+    "offset": 33428,
+    "length": 7,
+    "line": 367,
+    "column": 171
+   },
+   "message": "identifier `tab:agn` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "table",
+   "name": "tab:compute-cost",
+   "span": {
+    "file": "AI4RI.xtex",
+    "offset": 39196,
+    "length": 16,
+    "line": 397,
+    "column": 13
+   },
+   "message": "identifier `tab:compute-cost` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "MeerKAThi",
+   "span": {
+    "file": "AI4RI.xtex",
+    "offset": 25776,
+    "length": 24,
+    "line": 343,
+    "column": 199
+   },
+   "message": "citation key `MeerKAThi` is in no `.bib` this document declares, and `AI4RI.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "AI4RI.xtex",
+    "offset": 34131,
+    "length": 12,
+    "line": 370,
+    "column": 142
+   },
+   "message": "`@id(tab:agn)` is inside an argument of `\\tablecaption`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "AI4RI.xtex",
+    "offset": 40258,
+    "length": 21,
+    "line": 402,
+    "column": 149
+   },
+   "message": "`@id(tab:compute-cost)` is inside an argument of `\\tablecaption`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "AI4RI.xtex",
+    "offset": 67505,
+    "length": 14,
+    "line": 575,
+    "column": 131
+   },
+   "message": "`@ref(fig:sara)` is inside an argument of `\\footnotesize`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "AI4RI.xtex",
+    "offset": 67539,
+    "length": 14,
+    "line": 575,
+    "column": 165
+   },
+   "message": "`@ref(fig:airi)` is inside an argument of `\\footnotesize`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "coverage": 0.023346,
+ "bibliography": {
+  "state": "complete",
+  "entries": 37
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "elsarticle-template-harv.xtex",
+    "offset": 47576,
+    "length": 44,
+    "line": 570,
+    "column": 53
+   },
+   "message": "`@cite(kovachki2023neural,shang2022lipschitz)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "elsarticle-template-harv.xtex",
+    "offset": 57155,
+    "length": 18,
+    "line": 723,
+    "column": 107
+   },
+   "message": "`@ref(th_stability)` is inside an argument of `\\hyperref`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

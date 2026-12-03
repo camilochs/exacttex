@@ -1,0 +1,122 @@
+{
+ "paper": "1905.11934",
+ "main": "MINOR_manuscript.tex",
+ "files": [
+  {
+   "file": "MINOR_manuscript.tex",
+   "chars_before": 90700,
+   "chars_after": 90469,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 90700,
+ "chars_after": 90469,
+ "delta_pct": -0.25468577728776187,
+ "unrepaired": {
+  "chars_after": 90463,
+  "chars_before": 90700,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.036323,
+  "bibliography": {
+   "state": "complete",
+   "entries": 55
+  },
+  "errors": 5,
+  "advisories": 2,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.2613009922822492
+ },
+ "stats": {
+  "cite_cmds_live": 82,
+  "cite_keys_live": 103,
+  "cite_with_optarg_or_star": 10,
+  "cite_keys_outside_grammar": 3,
+  "other_cite_cmds": 0,
+  "labels_live": 79,
+  "labels_outside_grammar": 0,
+  "refs_live": 82,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 13,
+  "cite_cmds_annotated": 69,
+  "cite_keys_annotated": 83,
+  "ids_annotated": 77,
+  "refs_annotated": 78,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 4,
+  "leaks_reverted": 2,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "MINOR_manuscript.tex",
+   "line": 148,
+   "token": "@id(fig:sys3D)",
+   "wrapper": "?",
+   "context": "\\label{fig:sys3D}"
+  },
+  {
+   "file": "MINOR_manuscript.tex",
+   "line": 153,
+   "token": "@id(fig:sys2D)",
+   "wrapper": "?",
+   "context": "\\label{fig:sys2D}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "fig:sys3D",
+   "file": "MINOR_manuscript.xtex",
+   "line": 160,
+   "message": "identifier `fig:sys3D` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:sys3D} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:sys2D",
+   "file": "MINOR_manuscript.xtex",
+   "line": 160,
+   "message": "identifier `fig:sys2D` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:sys2D} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:sys2D",
+   "file": "MINOR_manuscript.xtex",
+   "line": 173,
+   "message": "identifier `fig:sys2D` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:sys2D} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:sys3D",
+   "file": "MINOR_manuscript.xtex",
+   "line": 755,
+   "message": "identifier `fig:sys3D` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:sys3D} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.035492,
+ "bibliography": {
+  "state": "complete",
+  "entries": 55
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

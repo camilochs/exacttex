@@ -1,0 +1,105 @@
+{
+ "coverage": 0.02253,
+ "bibliography": {
+  "state": "complete",
+  "entries": 191
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "mahlo_czf_final.xtex",
+    "offset": 13551,
+    "length": 28,
+    "line": 196,
+    "column": 82
+   },
+   "message": "`@cite(setzer2000,setzer2008)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "mahlo_czf_final.xtex",
+    "offset": 13645,
+    "length": 18,
+    "line": 197,
+    "column": 64
+   },
+   "message": "`@cite(rathjen2003)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "mahlo_czf_final.xtex",
+    "offset": 13756,
+    "length": 33,
+    "line": 198,
+    "column": 90
+   },
+   "message": "`@cite(RathjenGrifforPalmgren1998)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "mahlo_czf_final.xtex",
+    "offset": 13971,
+    "length": 36,
+    "line": 201,
+    "column": 63
+   },
+   "message": "`@cite(aczel1978,aczel1982,aczel1986)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "mahlo_czf_final.xtex",
+    "offset": 14085,
+    "length": 33,
+    "line": 202,
+    "column": 76
+   },
+   "message": "`@cite(RathjenGrifforPalmgren1998)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "mahlo_czf_final.xtex",
+    "offset": 14162,
+    "length": 18,
+    "line": 203,
+    "column": 41
+   },
+   "message": "`@cite(rathjen2003)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

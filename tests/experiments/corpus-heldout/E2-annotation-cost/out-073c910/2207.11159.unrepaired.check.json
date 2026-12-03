@@ -1,0 +1,665 @@
+{
+ "coverage": 0.051331,
+ "bibliography": {
+  "state": "complete",
+  "entries": 97
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 102684,
+    "length": 23,
+    "line": 1013,
+    "column": 407
+   },
+   "message": "`@ref(eq:relativeregret)` is inside an argument of `\\eq`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 110210,
+    "length": 11,
+    "line": 1100,
+    "column": 29
+   },
+   "message": "`@ref(prop1)` is inside an argument of `\\proof`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 112328,
+    "length": 15,
+    "line": 1146,
+    "column": 41
+   },
+   "message": "`@ref(eq:fluid3)` is inside an argument of `\\eq`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 115184,
+    "length": 13,
+    "line": 1188,
+    "column": 23
+   },
+   "message": "`@ref(le:ucb0)` is inside an argument of `\\proof`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 115687,
+    "length": 16,
+    "line": 1196,
+    "column": 8
+   },
+   "message": "`@ref(eq:leucb00)` is inside an argument of `\\eq`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 116475,
+    "length": 17,
+    "line": 1203,
+    "column": 132
+   },
+   "message": "`@ref(eq:leucb2.9)` is inside an argument of `\\eq`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 116908,
+    "length": 15,
+    "line": 1213,
+    "column": 8
+   },
+   "message": "`@ref(eq:leucb2)` is inside an argument of `\\eq`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 117797,
+    "length": 17,
+    "line": 1226,
+    "column": 15
+   },
+   "message": "`@ref(eq:leucb2.5)` is inside an argument of `\\eq`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 117824,
+    "length": 15,
+    "line": 1226,
+    "column": 42
+   },
+   "message": "`@ref(eq:leucb3)` is inside an argument of `\\eq`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 118468,
+    "length": 17,
+    "line": 1236,
+    "column": 15
+   },
+   "message": "`@ref(eq:leucb2.9)` is inside an argument of `\\eq`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 118495,
+    "length": 15,
+    "line": 1236,
+    "column": 42
+   },
+   "message": "`@ref(eq:leucb3)` is inside an argument of `\\eq`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 119782,
+    "length": 15,
+    "line": 1250,
+    "column": 15
+   },
+   "message": "`@ref(eq:deltar)` is inside an argument of `\\eq`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 119807,
+    "length": 16,
+    "line": 1250,
+    "column": 40
+   },
+   "message": "`@ref(eq:adeltad)` is inside an argument of `\\eq`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 120345,
+    "length": 27,
+    "line": 1260,
+    "column": 27
+   },
+   "message": "`@ref(cor:check-error-bound)` is inside an argument of `\\proof`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 123717,
+    "length": 14,
+    "line": 1290,
+    "column": 23
+   },
+   "message": "`@ref(le:ucb00)` is inside an argument of `\\proof`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 125998,
+    "length": 14,
+    "line": 1319,
+    "column": 22
+   },
+   "message": "`@ref(eq:lepo3)` is inside an argument of `\\eq`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 126823,
+    "length": 16,
+    "line": 1325,
+    "column": 16
+   },
+   "message": "`@ref(eq:minrphi)` is inside an argument of `\\eq`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 126849,
+    "length": 14,
+    "line": 1325,
+    "column": 42
+   },
+   "message": "`@ref(eq:lepo5)` is inside an argument of `\\eq`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 127757,
+    "length": 18,
+    "line": 1340,
+    "column": 23
+   },
+   "message": "`@ref(le:existence)` is inside an argument of `\\proof`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 128299,
+    "length": 16,
+    "line": 1345,
+    "column": 128
+   },
+   "message": "`@ref(eq:leucb00)` is inside an argument of `\\eq`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 130504,
+    "length": 19,
+    "line": 1374,
+    "column": 23
+   },
+   "message": "`@ref(le:robustness)` is inside an argument of `\\proof`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 131005,
+    "length": 12,
+    "line": 1380,
+    "column": 68
+   },
+   "message": "`@ref(eq:b-t)` is inside an argument of `\\eq`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 132807,
+    "length": 23,
+    "line": 1398,
+    "column": 12
+   },
+   "message": "`@ref(eq:leboundcheckB1)` is inside an argument of `\\eq`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 134413,
+    "length": 21,
+    "line": 1414,
+    "column": 151
+   },
+   "message": "`@ref(eq:lerobustness)` is inside an argument of `\\eq`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 134444,
+    "length": 21,
+    "line": 1414,
+    "column": 182
+   },
+   "message": "`@ref(eq:boundcheckD2)` is inside an argument of `\\eq`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 134552,
+    "length": 12,
+    "line": 1419,
+    "column": 23
+   },
+   "message": "`@ref(le:R_r)` is inside an argument of `\\proof`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 135489,
+    "length": 16,
+    "line": 1429,
+    "column": 29
+   },
+   "message": "`@ref(eq:leucb00)` is inside an argument of `\\eq`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 142455,
+    "length": 19,
+    "line": 1511,
+    "column": 114
+   },
+   "message": "`@ref(eq:def-tildeR)` is inside an argument of `\\eq`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 143618,
+    "length": 20,
+    "line": 1521,
+    "column": 140
+   },
+   "message": "`@ref(eq:thm1regret1)` is inside an argument of `\\eq`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 145410,
+    "length": 22,
+    "line": 1546,
+    "column": 121
+   },
+   "message": "`@ref(eq:thm1regret1.5)` is inside an argument of `\\eq`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 145783,
+    "length": 22,
+    "line": 1546,
+    "column": 494
+   },
+   "message": "`@ref(eq:thm1regret1.5)` is inside an argument of `\\eq`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 151853,
+    "length": 22,
+    "line": 1613,
+    "column": 23
+   },
+   "message": "`@ref(le:concentration)` is inside an argument of `\\proof`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 152833,
+    "length": 26,
+    "line": 1628,
+    "column": 23
+   },
+   "message": "`@ref(claim:rplushphi-pf-0)` is inside an argument of `\\proof`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 154685,
+    "length": 14,
+    "line": 1649,
+    "column": 23
+   },
+   "message": "`@ref(le:duala)` is inside an argument of `\\proof`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 161376,
+    "length": 23,
+    "line": 1738,
+    "column": 427
+   },
+   "message": "`@ref(eq:relativeregret)` is inside an argument of `\\eq`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 164179,
+    "length": 23,
+    "line": 1764,
+    "column": 412
+   },
+   "message": "`@ref(eq:relativeregret)` is inside an argument of `\\eq`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 165463,
+    "length": 23,
+    "line": 1779,
+    "column": 432
+   },
+   "message": "`@ref(eq:relativeregret)` is inside an argument of `\\eq`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 170064,
+    "length": 23,
+    "line": 1828,
+    "column": 441
+   },
+   "message": "`@ref(eq:relativeregret)` is inside an argument of `\\eq`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 171378,
+    "length": 23,
+    "line": 1843,
+    "column": 460
+   },
+   "message": "`@ref(eq:relativeregret)` is inside an argument of `\\eq`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 176744,
+    "length": 23,
+    "line": 1924,
+    "column": 471
+   },
+   "message": "`@ref(eq:relativeregret)` is inside an argument of `\\eq`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 178187,
+    "length": 23,
+    "line": 1939,
+    "column": 471
+   },
+   "message": "`@ref(eq:relativeregret)` is inside an argument of `\\eq`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "paper": "1902.04960",
+ "main": "databasemotifs.tex",
+ "files": [
+  {
+   "file": "databasemotifs.tex",
+   "chars_before": 218111,
+   "chars_after": 217823,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 218111,
+ "chars_after": 217823,
+ "delta_pct": -0.13204285891128828,
+ "unrepaired": {
+  "chars_after": 217823,
+  "chars_before": 218111,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.033442,
+  "bibliography": {
+   "state": "complete",
+   "entries": 43
+  },
+  "errors": 0,
+  "advisories": 10,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.13204285891128828
+ },
+ "stats": {
+  "cite_cmds_live": 110,
+  "cite_keys_live": 127,
+  "cite_with_optarg_or_star": 16,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 103,
+  "labels_outside_grammar": 7,
+  "refs_live": 172,
+  "refs_outside_grammar": 19,
+  "other_ref_cmds": 16,
+  "float_envs": 5,
+  "cite_cmds_annotated": 88,
+  "cite_keys_annotated": 104,
+  "ids_annotated": 96,
+  "refs_annotated": 149,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 10,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "databasemotifs.tex",
+   "line": 156,
+   "token": "@cite(routedminors)",
+   "wrapper": "acknowledgements",
+   "context": "\\acknowledgements{We thank Cornelius Brand, Karl Bringmann, Radu Curticapean, Reinhard Diestel, Joshua Erde, Stephan Kreutzer, Stefan Mengel, Daniel Wei\u00dfauer, a"
+  },
+  {
+   "file": "databasemotifs.tex",
+   "line": 1134,
+   "token": "@cite(DurandM15,ChenM15)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[\\cite{DurandM15,ChenM15}]\\label{thm:old_classification}"
+  },
+  {
+   "file": "databasemotifs.tex",
+   "line": 1464,
+   "token": "@ref(thm:ex_grids_intro)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[Theorem~\\ref{thm:ex_grids_intro} restated] \\label{thm:ex_grid_easy}"
+  },
+  {
+   "file": "databasemotifs.tex",
+   "line": 1658,
+   "token": "@cite(ChenM16)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}[Complexity Monotonicity, implicit in \\cite{ChenM16}]"
+  },
+  {
+   "file": "databasemotifs.tex",
+   "line": 1811,
+   "token": "@cite(ChenM16)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[\\cite{ChenM16}] \\label{thm:chen_mengel_ep}"
+  },
+  {
+   "file": "databasemotifs.tex",
+   "line": 1916,
+   "token": "@ref(thm:main2_int)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorem~\\ref{thm:main2_int}]"
+  },
+  {
+   "file": "databasemotifs.tex",
+   "line": 2013,
+   "token": "@cite(ChenM16)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}[\\cite{ChenM16}]\\label{lem:count_equiv_chen_mengel}"
+  },
+  {
+   "file": "databasemotifs.tex",
+   "line": 2025,
+   "token": "@cite(flumgrohe)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}[See e.g. Lemma~13.9 in \\cite{flumgrohe}] \\label{lem:hom_cores_iso}"
+  },
+  {
+   "file": "databasemotifs.tex",
+   "line": 2062,
+   "token": "@ref(thm:algo_graphs)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[Theorem~\\ref{thm:algo_graphs} for hypergraphs]\\label{thm:algo_structs}"
+  },
+  {
+   "file": "databasemotifs.tex",
+   "line": 2233,
+   "token": "@ref(lem:grates_are_hard)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}[Lemma~\\ref{lem:grates_are_hard} restated]\\label{lem:grate_reduction}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.033442,
+ "bibliography": {
+  "state": "complete",
+  "entries": 43
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

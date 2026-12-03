@@ -1,0 +1,37 @@
+{
+ "paper": "1712.07930",
+ "main": "sigma20-022.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "sigma20-022.tex",
+   "converted": true,
+   "citations": 26,
+   "citation_keys": 38,
+   "ids": 42,
+   "refs": 82,
+   "imports": 0,
+   "left": 79,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "the identifier is outside the grammar's ident": 57,
+  "a star or an optional argument keeps the citation as written": 20,
+  "a key is outside the grammar's bibkey, or the list carries spaces": 2
+ },
+ "check_exit": 0,
+ "coverage": 0.023735,
+ "bibliography": {
+  "state": "complete",
+  "entries": 44
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "sigma20-022.tex": "identical"
+ }
+}

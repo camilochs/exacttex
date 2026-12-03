@@ -1,0 +1,57 @@
+{
+ "paper": "1909.04438",
+ "main": "final.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "final.tex",
+   "converted": true,
+   "citations": 15,
+   "citation_keys": 29,
+   "ids": 32,
+   "refs": 26,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 0,
+ "coverage": 0.021575,
+ "bibliography": {
+  "state": "complete",
+  "entries": 32
+ },
+ "errors": [],
+ "advisories": {
+  "XT2004": 3
+ },
+ "advisory_items": [
+  {
+   "code": "XT2004",
+   "name": "section4",
+   "file": "final.xtex",
+   "line": 209,
+   "message": "identifier `section4` is declared by no `\\label`; `\\lab{section4}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "ass1",
+   "file": "final.xtex",
+   "line": 329,
+   "message": "identifier `ass1` is declared by no `\\label`; `\\lab{ass1}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "ass2",
+   "file": "final.xtex",
+   "line": 329,
+   "message": "identifier `ass2` is declared by no `\\label`; `\\lab{ass2}` may declare it, and the check cannot tell"
+  }
+ ],
+ "build_exit": 0,
+ "identity": {
+  "final.tex": "identical"
+ }
+}

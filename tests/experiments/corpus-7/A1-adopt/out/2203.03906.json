@@ -1,0 +1,42 @@
+{
+ "paper": "2203.03906",
+ "main": "save/ym-manuscript.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "ym-manuscript.tex",
+   "converted": true,
+   "citations": 54,
+   "citation_keys": 65,
+   "ids": 29,
+   "refs": 48,
+   "imports": 0,
+   "left": 33,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 16,
+  "the identifier is outside the grammar's ident": 17
+ },
+ "check_exit": 1,
+ "coverage": 0.018079,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`jianyubib.bib` could not be read"
+ },
+ "errors": [
+  {
+   "code": "XT1003",
+   "name": "outline",
+   "file": "ym-manuscript.xtex",
+   "line": 696,
+   "message": "identifier `outline` is not declared"
+  }
+ ],
+ "advisories": {
+  "XT2001": 1
+ },
+ "advisory_items": []
+}

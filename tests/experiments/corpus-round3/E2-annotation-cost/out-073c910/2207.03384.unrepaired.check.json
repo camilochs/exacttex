@@ -1,0 +1,89 @@
+{
+ "coverage": 0.025555,
+ "bibliography": {
+  "state": "complete",
+  "entries": 68
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "09_appendix.xtex",
+    "offset": 22978,
+    "length": 33,
+    "line": 304,
+    "column": 54
+   },
+   "message": "`@cite(gottemukkula2019polynomial)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "09_appendix.xtex",
+    "offset": 23600,
+    "length": 33,
+    "line": 305,
+    "column": 54
+   },
+   "message": "`@cite(gottemukkula2019polynomial)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "09_appendix.xtex",
+    "offset": 24222,
+    "length": 33,
+    "line": 306,
+    "column": 54
+   },
+   "message": "`@cite(gottemukkula2019polynomial)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "09_appendix.xtex",
+    "offset": 24892,
+    "length": 28,
+    "line": 307,
+    "column": 102
+   },
+   "message": "`@cite(baruch2022methodology)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "09_appendix.xtex",
+    "offset": 25064,
+    "length": 28,
+    "line": 307,
+    "column": 274
+   },
+   "message": "`@cite(baruch2022methodology)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "coverage": 0.024287,
+ "bibliography": {
+  "state": "complete",
+  "entries": 74
+ },
+ "diagnostics": [
+  {
+   "code": "XT1020",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "section",
+   "name": "tab:03_challenges",
+   "span": {
+    "file": "04_framework.xtex",
+    "offset": 3296,
+    "length": 7,
+    "line": 32,
+    "column": 18
+   },
+   "message": "prose says `Section` but `tab:03_challenges` is a table",
+   "related": [
+    {
+     "message": "table declared here",
+     "span": {
+      "file": "03_challenges.xtex",
+      "offset": 20290,
+      "length": 17,
+      "line": 146,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "07_discussion.xtex",
+    "offset": 25647,
+    "length": 23,
+    "line": 178,
+    "column": 370
+   },
+   "message": "`@ref(tab:03_challenges)` is inside an argument of `\\multicolumn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

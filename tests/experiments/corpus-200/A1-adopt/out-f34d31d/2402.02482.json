@@ -1,0 +1,41 @@
+{
+ "paper": "2402.02482",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 80,
+   "citation_keys": 81,
+   "ids": 39,
+   "refs": 56,
+   "imports": 0,
+   "left": 20,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 5,
+  "a star or an optional argument keeps the citation as written": 11,
+  "the identifier is outside the grammar's ident": 4
+ },
+ "check_exit": 1,
+ "coverage": 0.02062,
+ "bibliography": {
+  "state": "complete",
+  "entries": 62
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "eq.LASSO.beta.j",
+   "file": "main.xtex",
+   "line": 629,
+   "message": "identifier `eq.LASSO.beta.j` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

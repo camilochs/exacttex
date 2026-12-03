@@ -1,0 +1,109 @@
+{
+ "paper": "2410.10803",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 6,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "pre.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sec/1_intro.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 0,
+   "refs": 2,
+   "imports": 0,
+   "left": 6,
+   "reason": ""
+  },
+  {
+   "file": "sec/2_related.tex",
+   "converted": true,
+   "citations": 8,
+   "citation_keys": 13,
+   "ids": 0,
+   "refs": 1,
+   "imports": 0,
+   "left": 5,
+   "reason": ""
+  },
+  {
+   "file": "sec/3_method.tex",
+   "converted": true,
+   "citations": 16,
+   "citation_keys": 17,
+   "ids": 1,
+   "refs": 1,
+   "imports": 0,
+   "left": 8,
+   "reason": ""
+  },
+  {
+   "file": "sec/4_exp.tex",
+   "converted": true,
+   "citations": 7,
+   "citation_keys": 9,
+   "ids": 1,
+   "refs": 1,
+   "imports": 0,
+   "left": 21,
+   "reason": ""
+  },
+  {
+   "file": "sec/5_conclu.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "\\input is converted in the root file only": 4,
+  "a key is outside the grammar's bibkey, or the list carries spaces": 11,
+  "the identifier is outside the grammar's ident": 25
+ },
+ "check_exit": 0,
+ "coverage": 0.028378,
+ "bibliography": {
+  "state": "complete",
+  "entries": 84
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "pre.tex": "identical",
+  "sec/1_intro.tex": "identical",
+  "sec/2_related.tex": "identical",
+  "sec/3_method.tex": "identical",
+  "sec/4_exp.tex": "identical",
+  "sec/5_conclu.tex": "identical"
+ }
+}

@@ -1,0 +1,319 @@
+{
+ "coverage": 0.017583,
+ "bibliography": {
+  "state": "complete",
+  "entries": 41
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "comporig",
+   "span": {
+    "file": "rec_speedup_2024.xtex",
+    "offset": 76189,
+    "length": 8,
+    "line": 1472,
+    "column": 53
+   },
+   "message": "identifier `comporig` is not declared \u2014 did you mean `comorig`?",
+   "related": [
+    {
+     "message": "`comorig` is declared here",
+     "span": {
+      "file": "rec_speedup_2024.xtex",
+      "offset": 60225,
+      "length": 7,
+      "line": 1200,
+      "column": 67
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "comprrru",
+   "span": {
+    "file": "rec_speedup_2024.xtex",
+    "offset": 76214,
+    "length": 8,
+    "line": 1472,
+    "column": 78
+   },
+   "message": "identifier `comprrru` is not declared \u2014 did you mean `comrrru`?",
+   "related": [
+    {
+     "message": "`comrrru` is declared here",
+     "span": {
+      "file": "rec_speedup_2024.xtex",
+      "offset": 67957,
+      "length": 7,
+      "line": 1332,
+      "column": 88
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "speedup",
+   "span": {
+    "file": "rec_speedup_2024.xtex",
+    "offset": 79188,
+    "length": 7,
+    "line": 1516,
+    "column": 12
+   },
+   "message": "identifier `speedup` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "speedupnew",
+   "span": {
+    "file": "rec_speedup_2024.xtex",
+    "offset": 82843,
+    "length": 10,
+    "line": 1601,
+    "column": 15
+   },
+   "message": "identifier `speedupnew` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "benchsum",
+   "span": {
+    "file": "rec_speedup_2024.xtex",
+    "offset": 90629,
+    "length": 8,
+    "line": 1728,
+    "column": 12
+   },
+   "message": "identifier `benchsum` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "benchrev",
+   "span": {
+    "file": "rec_speedup_2024.xtex",
+    "offset": 103658,
+    "length": 8,
+    "line": 2007,
+    "column": 12
+   },
+   "message": "identifier `benchrev` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "benchsort",
+   "span": {
+    "file": "rec_speedup_2024.xtex",
+    "offset": 115543,
+    "length": 9,
+    "line": 2257,
+    "column": 12
+   },
+   "message": "identifier `benchsort` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "speedupexamples",
+   "span": {
+    "file": "rec_speedup_2024.xtex",
+    "offset": 134367,
+    "length": 15,
+    "line": 2495,
+    "column": 12
+   },
+   "message": "identifier `speedupexamples` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "rec_speedup_2024.xtex",
+    "offset": 15329,
+    "length": 50,
+    "line": 345,
+    "column": 1
+   },
+   "message": "`@cite(raiser_betz_fru_equivalence_revisited_chr09)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "rec_speedup_2024.xtex",
+    "offset": 21194,
+    "length": 30,
+    "line": 461,
+    "column": 47
+   },
+   "message": "`@cite(gabbrielli2015unfolding)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "rec_speedup_2024.xtex",
+    "offset": 75543,
+    "length": 13,
+    "line": 1451,
+    "column": 1
+   },
+   "message": "`@id(comporig)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "rec_speedup_2024.xtex",
+    "offset": 76096,
+    "length": 13,
+    "line": 1468,
+    "column": 1
+   },
+   "message": "`@id(comprrru)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "rec_speedup_2024.xtex",
+    "offset": 80195,
+    "length": 12,
+    "line": 1537,
+    "column": 1
+   },
+   "message": "`@id(speedup)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "rec_speedup_2024.xtex",
+    "offset": 82786,
+    "length": 15,
+    "line": 1597,
+    "column": 1
+   },
+   "message": "`@id(speedupnew)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "rec_speedup_2024.xtex",
+    "offset": 92036,
+    "length": 13,
+    "line": 1782,
+    "column": 1
+   },
+   "message": "`@id(benchsum)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "rec_speedup_2024.xtex",
+    "offset": 105085,
+    "length": 13,
+    "line": 2062,
+    "column": 1
+   },
+   "message": "`@id(benchrev)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "rec_speedup_2024.xtex",
+    "offset": 118159,
+    "length": 14,
+    "line": 2334,
+    "column": 1
+   },
+   "message": "`@id(benchsort)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "rec_speedup_2024.xtex",
+    "offset": 135566,
+    "length": 20,
+    "line": 2514,
+    "column": 1
+   },
+   "message": "`@id(speedupexamples)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

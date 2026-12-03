@@ -1,0 +1,841 @@
+{
+ "coverage": 0.071354,
+ "bibliography": {
+  "state": "complete",
+  "entries": 528
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "table",
+   "name": "tab:iot:application:taxonomy",
+   "span": {
+    "file": "template.xtex",
+    "offset": 69630,
+    "length": 28,
+    "line": 605,
+    "column": 221
+   },
+   "message": "identifier `tab:iot:application:taxonomy` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "table",
+   "name": "tab:iot:devices:tasks",
+   "span": {
+    "file": "template.xtex",
+    "offset": 89120,
+    "length": 21,
+    "line": 780,
+    "column": 93
+   },
+   "message": "identifier `tab:iot:devices:tasks` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "table",
+   "name": "tab:iot:generations",
+   "span": {
+    "file": "template.xtex",
+    "offset": 103791,
+    "length": 19,
+    "line": 892,
+    "column": 314
+   },
+   "message": "identifier `tab:iot:generations` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "table",
+   "name": "tab:phy:technologies",
+   "span": {
+    "file": "template.xtex",
+    "offset": 110581,
+    "length": 20,
+    "line": 958,
+    "column": 209
+   },
+   "message": "identifier `tab:phy:technologies` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "table",
+   "name": "tab:iot:reserach:ongoing",
+   "span": {
+    "file": "template.xtex",
+    "offset": 138512,
+    "length": 24,
+    "line": 1202,
+    "column": 131
+   },
+   "message": "identifier `tab:iot:reserach:ongoing` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "table",
+   "name": "tab:fused:twins:instances",
+   "span": {
+    "file": "template.xtex",
+    "offset": 143398,
+    "length": 25,
+    "line": 1252,
+    "column": 108
+   },
+   "message": "identifier `tab:fused:twins:instances` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "table",
+   "name": "tab:fused:twins:instances",
+   "span": {
+    "file": "template.xtex",
+    "offset": 147088,
+    "length": 25,
+    "line": 1297,
+    "column": 25
+   },
+   "message": "identifier `tab:fused:twins:instances` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "table",
+   "name": "tab:fused:twins:instances",
+   "span": {
+    "file": "template.xtex",
+    "offset": 147332,
+    "length": 25,
+    "line": 1297,
+    "column": 269
+   },
+   "message": "identifier `tab:fused:twins:instances` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "table",
+   "name": "tab:fused:twins:instances",
+   "span": {
+    "file": "template.xtex",
+    "offset": 147495,
+    "length": 25,
+    "line": 1297,
+    "column": 432
+   },
+   "message": "identifier `tab:fused:twins:instances` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "table",
+   "name": "tab:fused:twins:instances",
+   "span": {
+    "file": "template.xtex",
+    "offset": 168062,
+    "length": 25,
+    "line": 1531,
+    "column": 106
+   },
+   "message": "identifier `tab:fused:twins:instances` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "template.xtex",
+    "offset": 70214,
+    "length": 33,
+    "line": 621,
+    "column": 4
+   },
+   "message": "`@id(tab:iot:application:taxonomy)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "template.xtex",
+    "offset": 89818,
+    "length": 26,
+    "line": 795,
+    "column": 4
+   },
+   "message": "`@id(tab:iot:devices:tasks)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "template.xtex",
+    "offset": 104953,
+    "length": 49,
+    "line": 910,
+    "column": 12
+   },
+   "message": "`@cite(ashton2009internet,atzori2017understanding)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "template.xtex",
+    "offset": 105004,
+    "length": 52,
+    "line": 910,
+    "column": 63
+   },
+   "message": "`@cite(pfisterer2011spitfire,atzori2017understanding)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "template.xtex",
+    "offset": 105058,
+    "length": 48,
+    "line": 910,
+    "column": 117
+   },
+   "message": "`@cite(atzori2017understanding,gubbi2013internet)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "template.xtex",
+    "offset": 105125,
+    "length": 60,
+    "line": 910,
+    "column": 184
+   },
+   "message": "`@cite(bonomi2012fog,guo2013opportunistic,grieves2017digital)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "template.xtex",
+    "offset": 105206,
+    "length": 24,
+    "line": 912,
+    "column": 4
+   },
+   "message": "`@id(tab:iot:generations)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "template.xtex",
+    "offset": 110899,
+    "length": 101,
+    "line": 969,
+    "column": 38
+   },
+   "message": "`@cite(akyildiz2010internet,akyildiz2015internet,gravina2017multi,miraz2018internet,singh2021wireless)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "template.xtex",
+    "offset": 111054,
+    "length": 34,
+    "line": 970,
+    "column": 52
+   },
+   "message": "`@cite(arslan2006ultra,tozlu2012wi)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "template.xtex",
+    "offset": 111127,
+    "length": 38,
+    "line": 971,
+    "column": 37
+   },
+   "message": "`@cite(tozlu2012wi,ratasuk2016overview)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "template.xtex",
+    "offset": 111386,
+    "length": 25,
+    "line": 974,
+    "column": 7
+   },
+   "message": "`@id(tab:phy:technologies)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "template.xtex",
+    "offset": 138836,
+    "length": 142,
+    "line": 1212,
+    "column": 83
+   },
+   "message": "`@cite(song2010semantic,hachem2011ontologies,wang2012comprehensive,szilagyi2016ontologies,de2020context,knappmeyer2013survey,perera2014context)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "template.xtex",
+    "offset": 139077,
+    "length": 97,
+    "line": 1213,
+    "column": 92
+   },
+   "message": "`@cite(ngu2017iot,razzaque2016middleware,mineraud2016gap,fremantle2017survey,almusaylim2019review)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "template.xtex",
+    "offset": 139652,
+    "length": 89,
+    "line": 1216,
+    "column": 49
+   },
+   "message": "`@cite(kulkarni2011computational,alsheikh2014machine,al2020survey,atitallah2020leveraging)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "template.xtex",
+    "offset": 139819,
+    "length": 103,
+    "line": 1217,
+    "column": 71
+   },
+   "message": "`@cite(christidis2016blockchains,zheng2017overview,dorri2017blockchain,khan2018iot,mistry2020blockchain)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "template.xtex",
+    "offset": 139985,
+    "length": 126,
+    "line": 1218,
+    "column": 56
+   },
+   "message": "`@cite(kranz2010embedded,koreshoff2013approaching,atzori2011siot,atzori2014smart,chatain2020digiglo,genay2021being,pei2022hand)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "template.xtex",
+    "offset": 140157,
+    "length": 75,
+    "line": 1219,
+    "column": 39
+   },
+   "message": "`@cite(vinyals2011survey,wu2014cognitive,kataria2021towards,gath2020cogarch)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "template.xtex",
+    "offset": 140253,
+    "length": 29,
+    "line": 1221,
+    "column": 4
+   },
+   "message": "`@id(tab:iot:reserach:ongoing)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "template.xtex",
+    "offset": 144150,
+    "length": 25,
+    "line": 1266,
+    "column": 39
+   },
+   "message": "`@cite(schall2009handheld)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "template.xtex",
+    "offset": 144250,
+    "length": 24,
+    "line": 1267,
+    "column": 21
+   },
+   "message": "`@cite(white2009sitelens)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "template.xtex",
+    "offset": 144359,
+    "length": 28,
+    "line": 1268,
+    "column": 12
+   },
+   "message": "`@cite(madsen2013interactive)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "template.xtex",
+    "offset": 144487,
+    "length": 21,
+    "line": 1269,
+    "column": 31
+   },
+   "message": "`@cite(xu2014building)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "template.xtex",
+    "offset": 144560,
+    "length": 26,
+    "line": 1270,
+    "column": 13
+   },
+   "message": "`@cite(elsayed2015situated)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "template.xtex",
+    "offset": 144683,
+    "length": 18,
+    "line": 1271,
+    "column": 27
+   },
+   "message": "`@cite(jo2016ariot)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "template.xtex",
+    "offset": 144795,
+    "length": 25,
+    "line": 1272,
+    "column": 21
+   },
+   "message": "`@cite(zollmann2016visgis)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "template.xtex",
+    "offset": 144896,
+    "length": 21,
+    "line": 1273,
+    "column": 13
+   },
+   "message": "`@cite(abao2018design)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "template.xtex",
+    "offset": 145009,
+    "length": 24,
+    "line": 1274,
+    "column": 17
+   },
+   "message": "`@cite(dave2018framework)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "template.xtex",
+    "offset": 145142,
+    "length": 32,
+    "line": 1275,
+    "column": 15
+   },
+   "message": "`@cite(lochhead2018communicating)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "template.xtex",
+    "offset": 145240,
+    "length": 23,
+    "line": 1276,
+    "column": 13
+   },
+   "message": "`@cite(pratt2018through)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "template.xtex",
+    "offset": 145369,
+    "length": 28,
+    "line": 1277,
+    "column": 24
+   },
+   "message": "`@cite(stojanovic2018towards)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "template.xtex",
+    "offset": 145490,
+    "length": 19,
+    "line": 1278,
+    "column": 19
+   },
+   "message": "`@cite(lee2019novel)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "template.xtex",
+    "offset": 145618,
+    "length": 18,
+    "line": 1279,
+    "column": 29
+   },
+   "message": "`@cite(park2019iot)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "template.xtex",
+    "offset": 145717,
+    "length": 27,
+    "line": 1280,
+    "column": 19
+   },
+   "message": "`@cite(guarese2020augmented)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "template.xtex",
+    "offset": 145833,
+    "length": 23,
+    "line": 1281,
+    "column": 26
+   },
+   "message": "`@cite(mourtzis2020real)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "template.xtex",
+    "offset": 145942,
+    "length": 27,
+    "line": 1282,
+    "column": 26
+   },
+   "message": "`@cite(prouzeau2020corsican)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "template.xtex",
+    "offset": 146039,
+    "length": 24,
+    "line": 1283,
+    "column": 14
+   },
+   "message": "`@cite(vidal2020analysis)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "template.xtex",
+    "offset": 146179,
+    "length": 24,
+    "line": 1284,
+    "column": 27
+   },
+   "message": "`@cite(vidal2020creating)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "template.xtex",
+    "offset": 146269,
+    "length": 26,
+    "line": 1285,
+    "column": 17
+   },
+   "message": "`@cite(chen2021development)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "template.xtex",
+    "offset": 146373,
+    "length": 23,
+    "line": 1286,
+    "column": 12
+   },
+   "message": "`@cite(gruebel2021fused)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "template.xtex",
+    "offset": 146515,
+    "length": 20,
+    "line": 1287,
+    "column": 27
+   },
+   "message": "`@cite(hua2021arciot)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "template.xtex",
+    "offset": 146626,
+    "length": 22,
+    "line": 1288,
+    "column": 12
+   },
+   "message": "`@cite(fleck2022ragrug)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "template.xtex",
+    "offset": 146862,
+    "length": 30,
+    "line": 1291,
+    "column": 4
+   },
+   "message": "`@id(tab:fused:twins:instances)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

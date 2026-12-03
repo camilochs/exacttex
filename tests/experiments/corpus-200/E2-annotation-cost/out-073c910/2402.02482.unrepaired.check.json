@@ -1,0 +1,100 @@
+{
+ "coverage": 0.022838,
+ "bibliography": {
+  "state": "complete",
+  "entries": 62
+ },
+ "diagnostics": [
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "equation",
+   "name": "eq.LASSO.beta.j",
+   "span": {
+    "file": "main.xtex",
+    "offset": 102261,
+    "length": 20,
+    "line": 629,
+    "column": 5
+   },
+   "message": "identifier `eq.LASSO.beta.j` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "main.xtex",
+      "offset": 46845,
+      "length": 20,
+      "line": 409,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 58222,
+    "length": 17,
+    "line": 498,
+    "column": 217
+   },
+   "message": "`@ref(sec_techdet)` is inside an argument of `\\citep`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 155904,
+    "length": 35,
+    "line": 957,
+    "column": 30
+   },
+   "message": "`@ref(lemma.spectral.density.factor)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 159876,
+    "length": 27,
+    "line": 988,
+    "column": 30
+   },
+   "message": "`@ref(lem.rate.spectral.var)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 164811,
+    "length": 26,
+    "line": 1012,
+    "column": 32
+   },
+   "message": "`@ref(thm.spectral.density)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

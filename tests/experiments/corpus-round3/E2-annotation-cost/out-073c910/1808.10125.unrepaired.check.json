@@ -1,0 +1,121 @@
+{
+ "coverage": 0.023718,
+ "bibliography": {
+  "state": "complete",
+  "entries": 26
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sigma19-085.xtex",
+    "offset": 38136,
+    "length": 10,
+    "line": 795,
+    "column": 13
+   },
+   "message": "`@cite(nit)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sigma19-085.xtex",
+    "offset": 53181,
+    "length": 26,
+    "line": 1058,
+    "column": 33
+   },
+   "message": "`@ref(thm:OnePoleUntwisted)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sigma19-085.xtex",
+    "offset": 53212,
+    "length": 24,
+    "line": 1058,
+    "column": 64
+   },
+   "message": "`@ref(thm:OnePoleTwisted)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sigma19-085.xtex",
+    "offset": 54192,
+    "length": 20,
+    "line": 1078,
+    "column": 33
+   },
+   "message": "`@ref(thm:TwoPolesUT)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sigma19-085.xtex",
+    "offset": 54217,
+    "length": 20,
+    "line": 1078,
+    "column": 58
+   },
+   "message": "`@ref(thm:TwoPolesTT)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sigma19-085.xtex",
+    "offset": 54872,
+    "length": 20,
+    "line": 1092,
+    "column": 32
+   },
+   "message": "`@ref(thm:ThreePoles)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sigma19-085.xtex",
+    "offset": 55179,
+    "length": 19,
+    "line": 1099,
+    "column": 32
+   },
+   "message": "`@ref(thm:FourPoles)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

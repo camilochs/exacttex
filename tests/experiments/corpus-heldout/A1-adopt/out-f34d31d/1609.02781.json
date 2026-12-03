@@ -1,0 +1,35 @@
+{
+ "paper": "1609.02781",
+ "main": "bare_conf.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "bare_conf.tex",
+   "converted": true,
+   "citations": 25,
+   "citation_keys": 26,
+   "ids": 23,
+   "refs": 24,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 3
+ },
+ "check_exit": 0,
+ "coverage": 0.02879,
+ "bibliography": {
+  "state": "complete",
+  "entries": 19
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "bare_conf.tex": "identical"
+ }
+}

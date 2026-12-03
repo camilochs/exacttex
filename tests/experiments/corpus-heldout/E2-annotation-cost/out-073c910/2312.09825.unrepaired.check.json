@@ -1,0 +1,25 @@
+{
+ "coverage": 0.021525,
+ "bibliography": {
+  "state": "complete",
+  "entries": 335
+ },
+ "diagnostics": [
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "DArcy2023",
+   "span": {
+    "file": "Sections/C1C2/Section3_update.xtex",
+    "offset": 26653,
+    "length": 9,
+    "line": 165,
+    "column": 906
+   },
+   "message": "citation key `DArcy2023` is in no `.bib` this document declares, and `main.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  }
+ ]
+}

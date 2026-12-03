@@ -1,0 +1,393 @@
+{
+ "coverage": 0.025723,
+ "bibliography": {
+  "state": "complete",
+  "entries": 38
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "llncs.xtex",
+    "offset": 16050,
+    "length": 11,
+    "line": 104,
+    "column": 14
+   },
+   "message": "`@id(main:a)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "llncs.xtex",
+    "offset": 16196,
+    "length": 11,
+    "line": 107,
+    "column": 14
+   },
+   "message": "`@id(main:b)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "llncs.xtex",
+    "offset": 16336,
+    "length": 11,
+    "line": 110,
+    "column": 14
+   },
+   "message": "`@id(main:c)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "llncs.xtex",
+    "offset": 16482,
+    "length": 11,
+    "line": 113,
+    "column": 14
+   },
+   "message": "`@id(main:d)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "llncs.xtex",
+    "offset": 16622,
+    "length": 11,
+    "line": 116,
+    "column": 14
+   },
+   "message": "`@id(main:e)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "llncs.xtex",
+    "offset": 27503,
+    "length": 11,
+    "line": 205,
+    "column": 55
+   },
+   "message": "`@id(fig:f5)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "llncs.xtex",
+    "offset": 27589,
+    "length": 11,
+    "line": 207,
+    "column": 58
+   },
+   "message": "`@id(fig:f8)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "llncs.xtex",
+    "offset": 29579,
+    "length": 11,
+    "line": 222,
+    "column": 64
+   },
+   "message": "`@id(fig:f9)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "llncs.xtex",
+    "offset": 29672,
+    "length": 12,
+    "line": 224,
+    "column": 65
+   },
+   "message": "`@id(fig:f10)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "llncs.xtex",
+    "offset": 33504,
+    "length": 11,
+    "line": 251,
+    "column": 14
+   },
+   "message": "`@id(main:a)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "llncs.xtex",
+    "offset": 33639,
+    "length": 11,
+    "line": 255,
+    "column": 15
+   },
+   "message": "`@id(main:2)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "llncs.xtex",
+    "offset": 33777,
+    "length": 11,
+    "line": 259,
+    "column": 14
+   },
+   "message": "`@id(main:3)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "llncs.xtex",
+    "offset": 33901,
+    "length": 11,
+    "line": 262,
+    "column": 14
+   },
+   "message": "`@id(main:4)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "llncs.xtex",
+    "offset": 34024,
+    "length": 11,
+    "line": 265,
+    "column": 15
+   },
+   "message": "`@id(main:5)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "llncs.xtex",
+    "offset": 34144,
+    "length": 11,
+    "line": 268,
+    "column": 15
+   },
+   "message": "`@id(main:6)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "llncs.xtex",
+    "offset": 34282,
+    "length": 11,
+    "line": 272,
+    "column": 15
+   },
+   "message": "`@id(main:7)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "llncs.xtex",
+    "offset": 34420,
+    "length": 11,
+    "line": 276,
+    "column": 14
+   },
+   "message": "`@id(main:8)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "llncs.xtex",
+    "offset": 34544,
+    "length": 11,
+    "line": 279,
+    "column": 15
+   },
+   "message": "`@id(main:9)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "llncs.xtex",
+    "offset": 34669,
+    "length": 12,
+    "line": 282,
+    "column": 15
+   },
+   "message": "`@id(main:10)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "llncs.xtex",
+    "offset": 34816,
+    "length": 12,
+    "line": 286,
+    "column": 14
+   },
+   "message": "`@id(main:11)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "llncs.xtex",
+    "offset": 34966,
+    "length": 12,
+    "line": 290,
+    "column": 15
+   },
+   "message": "`@id(main:12)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "llncs.xtex",
+    "offset": 35117,
+    "length": 12,
+    "line": 294,
+    "column": 15
+   },
+   "message": "`@id(main:13)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "llncs.xtex",
+    "offset": 35260,
+    "length": 12,
+    "line": 298,
+    "column": 15
+   },
+   "message": "`@id(main:14)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "llncs.xtex",
+    "offset": 35403,
+    "length": 12,
+    "line": 302,
+    "column": 15
+   },
+   "message": "`@id(main:14)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

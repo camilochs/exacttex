@@ -1,0 +1,60 @@
+{
+ "paper": "1511.01486",
+ "main": "Joseph_helimagnet_PRB.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "Joseph_helimagnet_PRB.tex",
+   "converted": true,
+   "citations": 27,
+   "citation_keys": 50,
+   "ids": 39,
+   "refs": 62,
+   "imports": 0,
+   "left": 4,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 4
+ },
+ "check_exit": 1,
+ "coverage": 0.033872,
+ "bibliography": {
+  "state": "complete",
+  "entries": 42
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "cur_dnsy",
+   "file": "Joseph_helimagnet_PRB.xtex",
+   "line": 500,
+   "message": "identifier `cur_dnsy` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "cur_dnsy",
+   "file": "Joseph_helimagnet_PRB.xtex",
+   "line": 504,
+   "message": "identifier `cur_dnsy` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "cur_dnsy",
+   "file": "Joseph_helimagnet_PRB.xtex",
+   "line": 510,
+   "message": "identifier `cur_dnsy` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "cur_dnsy",
+   "file": "Joseph_helimagnet_PRB.xtex",
+   "line": 514,
+   "message": "identifier `cur_dnsy` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

@@ -1,0 +1,57 @@
+{
+ "coverage": 0.019243,
+ "bibliography": {
+  "state": "complete",
+  "entries": 61
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "article.xtex",
+    "offset": 12656,
+    "length": 19,
+    "line": 101,
+    "column": 34
+   },
+   "message": "`@ref(tab:phosample)` is inside an argument of `\\tablecomments`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "article.xtex",
+    "offset": 33823,
+    "length": 20,
+    "line": 249,
+    "column": 34
+   },
+   "message": "`@ref(tab:datasample)` is inside an argument of `\\tablecomments`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "article.xtex",
+    "offset": 38130,
+    "length": 17,
+    "line": 298,
+    "column": 34
+   },
+   "message": "`@ref(tab:example)` is inside an argument of `\\tablecomments`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

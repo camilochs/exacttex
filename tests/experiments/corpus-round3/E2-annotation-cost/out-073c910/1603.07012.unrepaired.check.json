@@ -1,0 +1,36 @@
+{
+ "coverage": 0.061327,
+ "bibliography": {
+  "state": "complete",
+  "entries": 39
+ },
+ "diagnostics": [
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:expander_exp",
+   "span": {
+    "file": "coling2016.xtex",
+    "offset": 17157,
+    "length": 21,
+    "line": 178,
+    "column": 5
+   },
+   "message": "identifier `fig:expander_exp` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "coling2016.xtex",
+      "offset": 16981,
+      "length": 21,
+      "line": 174,
+      "column": 9
+     }
+    }
+   ]
+  }
+ ]
+}

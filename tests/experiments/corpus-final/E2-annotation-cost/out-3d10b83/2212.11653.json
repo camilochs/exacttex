@@ -1,0 +1,99 @@
+{
+ "paper": "2212.11653",
+ "main": "PPP_final.tex",
+ "files": [
+  {
+   "file": "PPP_final.tex",
+   "chars_before": 174596,
+   "chars_after": 174419,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 174596,
+ "chars_after": 174419,
+ "delta_pct": -0.10137689294141905,
+ "unrepaired": {
+  "chars_after": 174419,
+  "chars_before": 174596,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.024819,
+  "bibliography": {
+   "state": "complete",
+   "entries": 79
+  },
+  "errors": 0,
+  "advisories": 4,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.10137689294141905
+ },
+ "stats": {
+  "cite_cmds_live": 130,
+  "cite_keys_live": 156,
+  "cite_with_optarg_or_star": 9,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 61,
+  "labels_outside_grammar": 2,
+  "refs_live": 4,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 103,
+  "float_envs": 10,
+  "cite_cmds_annotated": 117,
+  "cite_keys_annotated": 142,
+  "ids_annotated": 59,
+  "refs_annotated": 4,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 4,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "PPP_final.tex",
+   "line": 263,
+   "token": "@cite(pmanuelisometric)",
+   "wrapper": "text",
+   "context": "& \\text{\\NP-c.}\\,\\cite{GarJoh79}         & \\text{\\NP-c.\\,\\cite{pmanuelisometric} } & \\text{\\NP-c.}\\,\\cite{le2003splitting} \\\\ \\hline"
+  },
+  {
+   "file": "PPP_final.tex",
+   "line": 264,
+   "token": "@cite(krishnamoorthy1975np,le2003splitting)",
+   "wrapper": "text",
+   "context": "none (bipartite UG)      & \\text{\\NP-c. \\cite{krishnamoorthy1975np,le2003splitting}}   & \\textbf{\\NP-c.} & open                                                 "
+  },
+  {
+   "file": "PPP_final.tex",
+   "line": 577,
+   "token": "@cite(monnot2007path)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}[\\cite{monnot2007path}] \\label{induced}"
+  },
+  {
+   "file": "PPP_final.tex",
+   "line": 2144,
+   "token": "@cite(dumas2024graphs)",
+   "wrapper": "?",
+   "context": "\\begin{theorem} [\\cite{dumas2024graphs}] \\label{k-short}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.024819,
+ "bibliography": {
+  "state": "complete",
+  "entries": 79
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

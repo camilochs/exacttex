@@ -1,0 +1,87 @@
+{
+ "paper": "1807.05526",
+ "main": "APD_EnergyResponse.tex",
+ "files": [
+  {
+   "file": "APD_EnergyResponse.tex",
+   "chars_before": 28974,
+   "chars_after": 28932,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 28974,
+ "chars_after": 28932,
+ "delta_pct": -0.1449575481466142,
+ "unrepaired": {
+  "chars_after": 28932,
+  "chars_before": 28974,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.039887,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "`APD_EnergyResponse.bib` could not be read"
+  },
+  "errors": 0,
+  "advisories": 1,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.1449575481466142
+ },
+ "stats": {
+  "cite_cmds_live": 20,
+  "cite_keys_live": 35,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 14,
+  "labels_outside_grammar": 0,
+  "refs_live": 17,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 11,
+  "cite_cmds_annotated": 20,
+  "cite_keys_annotated": 35,
+  "ids_annotated": 14,
+  "refs_annotated": 17,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.039887,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`APD_EnergyResponse.bib` could not be read"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "APD_EnergyResponse.xtex",
+    "offset": 2448,
+    "length": 83,
+    "line": 64,
+    "column": 206
+   },
+   "message": "citation checking unavailable: `APD_EnergyResponse.bib` could not be read",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

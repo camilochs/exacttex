@@ -1,0 +1,170 @@
+{
+ "paper": "2205.10933",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 3380,
+   "chars_after": 3428,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 6
+  },
+  {
+   "file": "sections/intro.tex",
+   "chars_before": 17021,
+   "chars_after": 17021,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/related.tex",
+   "chars_before": 7494,
+   "chars_after": 7491,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/method.tex",
+   "chars_before": 14279,
+   "chars_after": 14270,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/experiments.tex",
+   "chars_before": 30174,
+   "chars_after": 30138,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/conclusion.tex",
+   "chars_before": 4281,
+   "chars_after": 4278,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/appendix.tex",
+   "chars_before": 61313,
+   "chars_after": 61238,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 7,
+ "chars_before": 137942,
+ "chars_after": 137864,
+ "delta_pct": -0.05654550463238173,
+ "unrepaired": {
+  "chars_after": 137864,
+  "chars_before": 137942,
+  "converted_files": 7,
+  "check_exit": 0,
+  "coverage": 0.032133,
+  "bibliography": {
+   "state": "complete",
+   "entries": 63
+  },
+  "errors": 0,
+  "advisories": 8,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.05654550463238173
+ },
+ "stats": {
+  "cite_cmds_live": 76,
+  "cite_keys_live": 85,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 2,
+  "other_cite_cmds": 0,
+  "labels_live": 42,
+  "labels_outside_grammar": 0,
+  "refs_live": 68,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 26,
+  "cite_cmds_annotated": 69,
+  "cite_keys_annotated": 75,
+  "ids_annotated": 42,
+  "refs_annotated": 65,
+  "inputs_root": 6,
+  "inputs_imported": 6,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 8,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "sections/experiments.tex",
+   "line": 53,
+   "token": "@ref(sec:perturbation)",
+   "wrapper": "?",
+   "context": "Single is perturbed by only one of the perturbations outlined in Sec.~\\ref{sec:perturbation} Unseen contains corruptions from ImageNet-C~\\cite{hendrycks2019benc"
+  },
+  {
+   "file": "sections/experiments.tex",
+   "line": 53,
+   "token": "@cite(hendrycks2019benchmarking)",
+   "wrapper": "?",
+   "context": "Single is perturbed by only one of the perturbations outlined in Sec.~\\ref{sec:perturbation} Unseen contains corruptions from ImageNet-C~\\cite{hendrycks2019benc"
+  },
+  {
+   "file": "sections/appendix.tex",
+   "line": 14,
+   "token": "@cite(chen2017sully)",
+   "wrapper": "?",
+   "context": "Sample images used during training within the SullyChen~\\cite{chen2017sully} dataset. The clean image and its perturbed variants using all base perturbations ar"
+  },
+  {
+   "file": "sections/appendix.tex",
+   "line": 43,
+   "token": "@ref(sec:perturbation)",
+   "wrapper": "?",
+   "context": "Single images are perturbed by only one of the perturbations outlined in Sec.~\\ref{sec:perturbation} Unseen images contain corruptions from ImageNet-C~\\cite{hen"
+  },
+  {
+   "file": "sections/appendix.tex",
+   "line": 43,
+   "token": "@cite(hendrycks2019benchmarking)",
+   "wrapper": "?",
+   "context": "Single images are perturbed by only one of the perturbations outlined in Sec.~\\ref{sec:perturbation} Unseen images contain corruptions from ImageNet-C~\\cite{hen"
+  },
+  {
+   "file": "sections/appendix.tex",
+   "line": 135,
+   "token": "@ref(loss_function_feedback)",
+   "wrapper": "small",
+   "context": "\\caption{\\small{Results on the SullyChen dataset with the Nvidia backbone and including the feedback loop. The weight coefficients are presented in the order of"
+  },
+  {
+   "file": "sections/appendix.tex",
+   "line": 579,
+   "token": "@cite(goodfellow2014explaining)",
+   "wrapper": "?",
+   "context": "\\caption{\\small{Results on gradient-based adversarial examples using the A2D2 dataset and the Nvidia backbone. Each column represents a dataset generated at a c"
+  },
+  {
+   "file": "sections/appendix.tex",
+   "line": 579,
+   "token": "@cite(madry2017towards)",
+   "wrapper": "?",
+   "context": "\\caption{\\small{Results on gradient-based adversarial examples using the A2D2 dataset and the Nvidia backbone. Each column represents a dataset generated at a c"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.032133,
+ "bibliography": {
+  "state": "complete",
+  "entries": 63
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

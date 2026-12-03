@@ -1,0 +1,127 @@
+{
+ "paper": "2302.07363",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 9270,
+   "chars_after": 9294,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "section1_introduction.tex",
+   "chars_before": 7474,
+   "chars_after": 7471,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "section2_related_work.tex",
+   "chars_before": 4402,
+   "chars_after": 4399,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "section3_problem.tex",
+   "chars_before": 5021,
+   "chars_after": 5006,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "section4_method.tex",
+   "chars_before": 13670,
+   "chars_after": 13649,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "section5_experiment.tex",
+   "chars_before": 21108,
+   "chars_after": 21081,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "section6_conlusion.tex",
+   "chars_before": 1858,
+   "chars_after": 1855,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 7,
+ "chars_before": 62803,
+ "chars_after": 62755,
+ "delta_pct": -0.07642946992978042,
+ "unrepaired": {
+  "chars_after": 62749,
+  "chars_before": 62803,
+  "converted_files": 7,
+  "check_exit": 0,
+  "coverage": 0.032319,
+  "bibliography": {
+   "state": "complete",
+   "entries": 182
+  },
+  "errors": 0,
+  "advisories": 2,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.08598315367100298
+ },
+ "stats": {
+  "cite_cmds_live": 58,
+  "cite_keys_live": 100,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 20,
+  "other_cite_cmds": 0,
+  "labels_live": 26,
+  "labels_outside_grammar": 0,
+  "refs_live": 29,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 22,
+  "cite_cmds_annotated": 38,
+  "cite_keys_annotated": 38,
+  "ids_annotated": 24,
+  "refs_annotated": 29,
+  "inputs_root": 6,
+  "inputs_imported": 6,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 2,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "section5_experiment.tex",
+   "line": 222,
+   "token": "@id(fig:pol_compare)",
+   "wrapper": "?",
+   "context": "\\label{fig:pol_compare}"
+  },
+  {
+   "file": "section5_experiment.tex",
+   "line": 228,
+   "token": "@id(fig:gos_compare)",
+   "wrapper": "?",
+   "context": "\\label{fig:gos_compare}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.032316,
+ "bibliography": {
+  "state": "complete",
+  "entries": 182
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

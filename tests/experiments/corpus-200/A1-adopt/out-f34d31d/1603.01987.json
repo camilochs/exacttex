@@ -1,0 +1,37 @@
+{
+ "paper": "1603.01987",
+ "main": "wiki16v1.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "wiki16v1.tex",
+   "converted": true,
+   "citations": 43,
+   "citation_keys": 43,
+   "ids": 18,
+   "refs": 31,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 1,
+ "coverage": 0.024285,
+ "bibliography": {
+  "state": "complete",
+  "entries": 30
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "tab:comparison",
+   "file": "wiki16v1.xtex",
+   "line": 731,
+   "message": "identifier `tab:comparison` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

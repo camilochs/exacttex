@@ -1,0 +1,251 @@
+{
+ "paper": "1603.03999",
+ "main": "quantum_journal.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "quantum_journal.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 18,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "Qcircuit.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/0_abstract.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/1_introduction.tex",
+   "converted": true,
+   "citations": 13,
+   "citation_keys": 13,
+   "ids": 0,
+   "refs": 14,
+   "imports": 0,
+   "left": 6,
+   "reason": ""
+  },
+  {
+   "file": "sections/2_stabilizer_formalism.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 2,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/3_gates.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 7,
+   "refs": 4,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "sections/4_tableaux.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 4,
+   "refs": 5,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/5_classes.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 1,
+   "refs": 9,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "sections/6_invariants.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 3,
+   "refs": 9,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "sections/7_equivalence.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 4,
+   "refs": 4,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/8_circuit_identities.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 8,
+   "refs": 10,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/9_universal_construction.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 7,
+   "refs": 9,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/10_completing.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 3,
+   "refs": 31,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/11_references.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 2,
+   "refs": 2,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/A0_enumeration.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 2,
+   "refs": 3,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/A1_classical_gates.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 3,
+   "refs": 3,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/A2_gta.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 1,
+   "refs": 3,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/A25_canonical.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 3,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/A3_canonical_form.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 3,
+   "refs": 2,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 10,
+  "\\input is converted in the root file only": 2
+ },
+ "check_exit": 0,
+ "coverage": 0.027618,
+ "bibliography": {
+  "state": "complete",
+  "entries": 32
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "quantum_journal.tex": "identical but for the extension an import writes",
+  "Qcircuit.tex": "identical",
+  "sections/0_abstract.tex": "identical",
+  "sections/1_introduction.tex": "identical",
+  "sections/2_stabilizer_formalism.tex": "identical",
+  "sections/3_gates.tex": "identical",
+  "sections/4_tableaux.tex": "identical",
+  "sections/5_classes.tex": "identical",
+  "sections/6_invariants.tex": "identical",
+  "sections/7_equivalence.tex": "identical",
+  "sections/8_circuit_identities.tex": "identical",
+  "sections/9_universal_construction.tex": "identical",
+  "sections/10_completing.tex": "identical",
+  "sections/11_references.tex": "identical",
+  "sections/A0_enumeration.tex": "identical",
+  "sections/A1_classical_gates.tex": "identical",
+  "sections/A2_gta.tex": "identical",
+  "sections/A25_canonical.tex": "identical",
+  "sections/A3_canonical_form.tex": "identical"
+ }
+}

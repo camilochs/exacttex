@@ -1,0 +1,113 @@
+{
+ "paper": "2402.15074",
+ "main": "mahlo_czf_final.tex",
+ "files": [
+  {
+   "file": "mahlo_czf_final.tex",
+   "chars_before": 137312,
+   "chars_after": 137195,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 137312,
+ "chars_after": 137195,
+ "delta_pct": -0.08520741085993941,
+ "unrepaired": {
+  "chars_after": 137195,
+  "chars_before": 137312,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.02253,
+  "bibliography": {
+   "state": "complete",
+   "entries": 191
+  },
+  "errors": 0,
+  "advisories": 6,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.08520741085993941
+ },
+ "stats": {
+  "cite_cmds_live": 87,
+  "cite_keys_live": 108,
+  "cite_with_optarg_or_star": 10,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 39,
+  "labels_outside_grammar": 0,
+  "refs_live": 52,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 4,
+  "float_envs": 2,
+  "cite_cmds_annotated": 71,
+  "cite_keys_annotated": 89,
+  "ids_annotated": 39,
+  "refs_annotated": 52,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 6,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "mahlo_czf_final.tex",
+   "line": 196,
+   "token": "@cite(setzer2000,setzer2008)",
+   "wrapper": "?",
+   "context": "$\\MLM$ & intensional Martin-L\\\"{o}f type theory with Setzer's Mahlo universe \\cite{setzer2000,setzer2008}\\\\"
+  },
+  {
+   "file": "mahlo_czf_final.tex",
+   "line": 197,
+   "token": "@cite(rathjen2003)",
+   "wrapper": "?",
+   "context": "$\\MLM^+$ & $\\MLM$ with a universe above its Mahlo universe \\cite{rathjen2003} \\\\"
+  },
+  {
+   "file": "mahlo_czf_final.tex",
+   "line": 198,
+   "token": "@cite(RathjenGrifforPalmgren1998)",
+   "wrapper": "?",
+   "context": "$\\MLQ$ & extensional Martin-L\\\"{o}f type theory with second-order universe operators \\cite{RathjenGrifforPalmgren1998} \\\\"
+  },
+  {
+   "file": "mahlo_czf_final.tex",
+   "line": 201,
+   "token": "@cite(aczel1978,aczel1982,aczel1986)",
+   "wrapper": "?",
+   "context": "$\\CZF$ & Aczel's constructive Zermelo-Fraenkel set theory \\cite{aczel1978,aczel1982,aczel1986}\\\\"
+  },
+  {
+   "file": "mahlo_czf_final.tex",
+   "line": 202,
+   "token": "@cite(RathjenGrifforPalmgren1998)",
+   "wrapper": "?",
+   "context": "$\\CZF_{\\pi}$ & $\\CZF$ with inaccessible sets of all transfinite orders \\cite{RathjenGrifforPalmgren1998} \\\\"
+  },
+  {
+   "file": "mahlo_czf_final.tex",
+   "line": 203,
+   "token": "@cite(rathjen2003)",
+   "wrapper": "?",
+   "context": "$\\CZFM$ & $\\CZF$ with one Mahlo set \\cite{rathjen2003} \\\\"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.02253,
+ "bibliography": {
+  "state": "complete",
+  "entries": 191
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

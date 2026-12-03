@@ -1,0 +1,50 @@
+{
+ "paper": "2210.03463",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 51,
+   "citation_keys": 60,
+   "ids": 14,
+   "refs": 31,
+   "imports": 1,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "supplemental.tex",
+   "converted": true,
+   "citations": 9,
+   "citation_keys": 9,
+   "ids": 30,
+   "refs": 33,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 2
+ },
+ "check_exit": 1,
+ "coverage": 0.047799,
+ "bibliography": {
+  "state": "complete",
+  "entries": 31
+ },
+ "errors": [
+  {
+   "code": "XT1005",
+   "name": "WilburnEddy_remote20",
+   "file": "main.xtex",
+   "line": 343,
+   "message": "citation key `WilburnEddy_remote20` is not in the bibliography"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

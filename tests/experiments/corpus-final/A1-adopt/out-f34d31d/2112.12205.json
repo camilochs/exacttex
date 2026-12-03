@@ -1,0 +1,39 @@
+{
+ "paper": "2112.12205",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 100,
+   "citation_keys": 121,
+   "ids": 22,
+   "refs": 21,
+   "imports": 0,
+   "left": 10,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 10
+ },
+ "check_exit": 1,
+ "coverage": 0.024359,
+ "bibliography": {
+  "state": "complete",
+  "entries": 70
+ },
+ "errors": [
+  {
+   "code": "XT1020",
+   "name": "fig:avg-results-exp3",
+   "file": "main.xtex",
+   "line": 554,
+   "message": "prose says `Table` but `fig:avg-results-exp3` is a figure"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

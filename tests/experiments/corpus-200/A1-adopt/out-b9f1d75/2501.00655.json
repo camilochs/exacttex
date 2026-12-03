@@ -1,0 +1,104 @@
+{
+ "paper": "2501.00655",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 6,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "abstract.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/introduction.tex",
+   "converted": true,
+   "citations": 11,
+   "citation_keys": 17,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/methodology.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 6,
+   "ids": 11,
+   "refs": 8,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/results.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 16,
+   "refs": 22,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/related-work.tex",
+   "converted": true,
+   "citations": 10,
+   "citation_keys": 14,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/conclusions.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 0,
+ "coverage": 0.039516,
+ "bibliography": {
+  "state": "complete",
+  "entries": 128
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "abstract.tex": "identical",
+  "sections/introduction.tex": "identical",
+  "sections/methodology.tex": "identical",
+  "sections/results.tex": "identical",
+  "sections/related-work.tex": "identical",
+  "sections/conclusions.tex": "identical"
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "paper": "2501.11760",
+ "main": "new.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "new.tex",
+   "converted": true,
+   "citations": 77,
+   "citation_keys": 105,
+   "ids": 65,
+   "refs": 108,
+   "imports": 0,
+   "left": 4,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 4
+ },
+ "check_exit": 1,
+ "coverage": 0.058507,
+ "bibliography": {
+  "state": "complete",
+  "entries": 117
+ },
+ "errors": [
+  {
+   "code": "XT1020",
+   "name": "fig:CoMem_HumanPancreas",
+   "file": "new.xtex",
+   "line": 562,
+   "message": "prose says `Table` but `fig:CoMem_HumanPancreas` is a figure"
+  }
+ ],
+ "advisories": {
+  "XT2005": 1
+ }
+}

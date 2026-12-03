@@ -1,0 +1,681 @@
+{
+ "coverage": 0.030763,
+ "bibliography": {
+  "state": "complete",
+  "entries": 59
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "rem:noise",
+   "span": {
+    "file": "body.xtex",
+    "offset": 25127,
+    "length": 9,
+    "line": 121,
+    "column": 489
+   },
+   "message": "identifier `rem:noise` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:lj_1",
+   "span": {
+    "file": "body.xtex",
+    "offset": 68922,
+    "length": 8,
+    "line": 456,
+    "column": 267
+   },
+   "message": "identifier `fig:lj_1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:lj_2",
+   "span": {
+    "file": "body.xtex",
+    "offset": 69412,
+    "length": 8,
+    "line": 456,
+    "column": 757
+   },
+   "message": "identifier `fig:lj_2` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:gj_1",
+   "span": {
+    "file": "body.xtex",
+    "offset": 69994,
+    "length": 8,
+    "line": 456,
+    "column": 1339
+   },
+   "message": "identifier `fig:gj_1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:gj_2",
+   "span": {
+    "file": "body.xtex",
+    "offset": 70542,
+    "length": 8,
+    "line": 457,
+    "column": 11
+   },
+   "message": "identifier `fig:gj_2` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:mj_1",
+   "span": {
+    "file": "body.xtex",
+    "offset": 71549,
+    "length": 8,
+    "line": 460,
+    "column": 356
+   },
+   "message": "identifier `fig:mj_1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:mj_2",
+   "span": {
+    "file": "body.xtex",
+    "offset": 72036,
+    "length": 8,
+    "line": 460,
+    "column": 843
+   },
+   "message": "identifier `fig:mj_2` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:gj_2",
+   "span": {
+    "file": "body.xtex",
+    "offset": 72291,
+    "length": 8,
+    "line": 460,
+    "column": 1098
+   },
+   "message": "identifier `fig:gj_2` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "appendices.xtex",
+    "offset": 599,
+    "length": 17,
+    "line": 9,
+    "column": 27
+   },
+   "message": "`@ref(theo:thresh)` is inside an argument of `\\revision`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "appendices.xtex",
+    "offset": 618,
+    "length": 11,
+    "line": 10,
+    "column": 1
+   },
+   "message": "`@id(app:1b)` is inside an argument of `\\revision`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "appendices.xtex",
+    "offset": 2475,
+    "length": 17,
+    "line": 26,
+    "column": 77
+   },
+   "message": "`@ref(theo:thresh)` is inside an argument of `\\revision`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "appendices.xtex",
+    "offset": 6408,
+    "length": 15,
+    "line": 58,
+    "column": 155
+   },
+   "message": "`@ref(eq:valfin)` is inside an argument of `\\revision`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "body.xtex",
+    "offset": 1798,
+    "length": 30,
+    "line": 8,
+    "column": 142
+   },
+   "message": "`@cite(gouissem2022accelerated)` is inside an argument of `\\revisionthree`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "body.xtex",
+    "offset": 5938,
+    "length": 30,
+    "line": 22,
+    "column": 287
+   },
+   "message": "`@cite(sutton2018reinforcement)` is inside an argument of `\\revision`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "body.xtex",
+    "offset": 12354,
+    "length": 19,
+    "line": 54,
+    "column": 19
+   },
+   "message": "`@cite(qin2025multi)` is inside an argument of `\\revisionthree`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "body.xtex",
+    "offset": 29256,
+    "length": 13,
+    "line": 133,
+    "column": 832
+   },
+   "message": "`@ref(theo:NE)` is inside an argument of `\\revision`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "body.xtex",
+    "offset": 34903,
+    "length": 12,
+    "line": 160,
+    "column": 39
+   },
+   "message": "`@ref(theo:1)` is inside an argument of `\\revision`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "body.xtex",
+    "offset": 34917,
+    "length": 16,
+    "line": 160,
+    "column": 53
+   },
+   "message": "`@ref(theo:NEgen)` is inside an argument of `\\revision`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "body.xtex",
+    "offset": 35097,
+    "length": 13,
+    "line": 161,
+    "column": 37
+   },
+   "message": "`@ref(theo:NE)` is inside an argument of `\\revision`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "body.xtex",
+    "offset": 35716,
+    "length": 16,
+    "line": 175,
+    "column": 1
+   },
+   "message": "`@id(theo:thresh)` is inside an argument of `\\revision`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "body.xtex",
+    "offset": 35893,
+    "length": 12,
+    "line": 179,
+    "column": 5
+   },
+   "message": "`@ref(app:1b)` is inside an argument of `\\revision`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "body.xtex",
+    "offset": 36815,
+    "length": 14,
+    "line": 201,
+    "column": 1
+   },
+   "message": "`@id(rem:noise)` is inside an argument of `\\revision`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "body.xtex",
+    "offset": 37086,
+    "length": 13,
+    "line": 203,
+    "column": 27
+   },
+   "message": "`@ref(theo:NE)` is inside an argument of `\\revision`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "body.xtex",
+    "offset": 38317,
+    "length": 16,
+    "line": 212,
+    "column": 293
+   },
+   "message": "`@ref(theo:NEgen)` is inside an argument of `\\revision`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "body.xtex",
+    "offset": 38492,
+    "length": 26,
+    "line": 212,
+    "column": 468
+   },
+   "message": "`@ref(fig:realistic_payoff)` is inside an argument of `\\revision`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "body.xtex",
+    "offset": 39012,
+    "length": 26,
+    "line": 222,
+    "column": 9
+   },
+   "message": "`@id(eq:j-optimal-position)` is inside an argument of `\\revision`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "body.xtex",
+    "offset": 39178,
+    "length": 26,
+    "line": 227,
+    "column": 9
+   },
+   "message": "`@id(eq:r-optimal-position)` is inside an argument of `\\revision`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "body.xtex",
+    "offset": 39593,
+    "length": 21,
+    "line": 238,
+    "column": 5
+   },
+   "message": "`@id(eq:game-g0-value)` is inside an argument of `\\revision`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "body.xtex",
+    "offset": 39814,
+    "length": 13,
+    "line": 249,
+    "column": 40
+   },
+   "message": "`@ref(theo:NE)` is inside an argument of `\\revision`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "body.xtex",
+    "offset": 48937,
+    "length": 14,
+    "line": 307,
+    "column": 445
+   },
+   "message": "`@cite(tadelis)` is inside an argument of `\\revision`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "body.xtex",
+    "offset": 49998,
+    "length": 14,
+    "line": 309,
+    "column": 219
+   },
+   "message": "`@cite(tadelis)` is inside an argument of `\\revision`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "body.xtex",
+    "offset": 50491,
+    "length": 13,
+    "line": 309,
+    "column": 712
+   },
+   "message": "`@ref(sec:mod)` is inside an argument of `\\revision`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "body.xtex",
+    "offset": 50617,
+    "length": 26,
+    "line": 309,
+    "column": 838
+   },
+   "message": "`@cite(hussain2020mobility)` is inside an argument of `\\revision`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "body.xtex",
+    "offset": 58869,
+    "length": 20,
+    "line": 369,
+    "column": 1053
+   },
+   "message": "`@ref(tab:parameters)` is inside an argument of `\\revision`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "body.xtex",
+    "offset": 59138,
+    "length": 18,
+    "line": 371,
+    "column": 5
+   },
+   "message": "`@id(eq:cosh-decay)` is inside an argument of `\\revision`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "body.xtex",
+    "offset": 67747,
+    "length": 13,
+    "line": 445,
+    "column": 15
+   },
+   "message": "`@id(fig:lj_1)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "body.xtex",
+    "offset": 67855,
+    "length": 13,
+    "line": 446,
+    "column": 15
+   },
+   "message": "`@id(fig:gj_1)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "body.xtex",
+    "offset": 67968,
+    "length": 13,
+    "line": 447,
+    "column": 15
+   },
+   "message": "`@id(fig:mj_1)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "body.xtex",
+    "offset": 68098,
+    "length": 13,
+    "line": 448,
+    "column": 15
+   },
+   "message": "`@id(fig:lj_2)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "body.xtex",
+    "offset": 68209,
+    "length": 13,
+    "line": 449,
+    "column": 15
+   },
+   "message": "`@id(fig:gj_2)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "body.xtex",
+    "offset": 68325,
+    "length": 13,
+    "line": 450,
+    "column": 15
+   },
+   "message": "`@id(fig:mj_2)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "body.xtex",
+    "offset": 75538,
+    "length": 19,
+    "line": 488,
+    "column": 158
+   },
+   "message": "`@ref(fig:strategic)` is inside an argument of `\\revision`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

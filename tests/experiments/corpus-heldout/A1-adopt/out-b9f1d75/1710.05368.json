@@ -1,0 +1,36 @@
+{
+ "paper": "1710.05368",
+ "main": "paper.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "paper.tex",
+   "converted": true,
+   "citations": 25,
+   "citation_keys": 31,
+   "ids": 52,
+   "refs": 82,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a star or an optional argument keeps the citation as written": 1
+ },
+ "check_exit": 0,
+ "coverage": 0.027163,
+ "bibliography": {
+  "state": "complete",
+  "entries": 20
+ },
+ "errors": [],
+ "advisories": {
+  "XT2004": 7
+ },
+ "build_exit": 0,
+ "identity": {
+  "paper.tex": "identical"
+ }
+}

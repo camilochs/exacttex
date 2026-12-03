@@ -1,0 +1,41 @@
+{
+ "coverage": 0.025726,
+ "bibliography": {
+  "state": "complete",
+  "entries": 126
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "luca171228-pt_and_qt.xtex",
+    "offset": 54828,
+    "length": 21,
+    "line": 1216,
+    "column": 3
+   },
+   "message": "`@cite(hewittetal1955)` is inside an argument of `\\parentext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "luca171228-pt_and_qt.xtex",
+    "offset": 55878,
+    "length": 20,
+    "line": 1234,
+    "column": 9
+   },
+   "message": "`@ref(sec:conclusion)` is inside an argument of `\\parentext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

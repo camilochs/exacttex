@@ -1,0 +1,144 @@
+{
+ "paper": "1804.01640",
+ "main": "ms.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "ms.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 9,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "headers_and_macros.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "title_and_authors.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "abstract.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "introduction_new6.tex",
+   "converted": true,
+   "citations": 10,
+   "citation_keys": 15,
+   "ids": 0,
+   "refs": 6,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "related_work.tex",
+   "converted": true,
+   "citations": 13,
+   "citation_keys": 21,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "overview_new3.tex",
+   "converted": true,
+   "citations": 8,
+   "citation_keys": 9,
+   "ids": 22,
+   "refs": 28,
+   "imports": 0,
+   "left": 5,
+   "reason": ""
+  },
+  {
+   "file": "experiments.tex",
+   "converted": true,
+   "citations": 12,
+   "citation_keys": 13,
+   "ids": 7,
+   "refs": 18,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "conclusion.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "supplementary.tex",
+   "converted": true,
+   "citations": 4,
+   "citation_keys": 5,
+   "ids": 5,
+   "refs": 6,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "\\input is converted in the root file only": 7,
+  "the identifier is outside the grammar's ident": 2
+ },
+ "check_exit": 0,
+ "coverage": 0.013516,
+ "bibliography": {
+  "state": "complete",
+  "entries": 35
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "ms.tex": "identical but for the extension an import writes",
+  "headers_and_macros.tex": "identical",
+  "title_and_authors.tex": "identical",
+  "abstract.tex": "identical",
+  "introduction_new6.tex": "identical",
+  "related_work.tex": "identical",
+  "overview_new3.tex": "identical",
+  "experiments.tex": "identical",
+  "conclusion.tex": "identical",
+  "supplementary.tex": "identical"
+ }
+}

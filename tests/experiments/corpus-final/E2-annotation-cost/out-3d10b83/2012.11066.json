@@ -1,0 +1,97 @@
+{
+ "paper": "2012.11066",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 104297,
+   "chars_after": 104189,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 104297,
+ "chars_after": 104189,
+ "delta_pct": -0.10355043769235932,
+ "unrepaired": {
+  "chars_after": 104183,
+  "chars_before": 104297,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.030446,
+  "bibliography": {
+   "state": "complete",
+   "entries": 60
+  },
+  "errors": 1,
+  "advisories": 1,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.10930323978637928
+ },
+ "stats": {
+  "cite_cmds_live": 71,
+  "cite_keys_live": 85,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 40,
+  "labels_outside_grammar": 2,
+  "refs_live": 15,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 62,
+  "float_envs": 9,
+  "cite_cmds_annotated": 70,
+  "cite_keys_annotated": 84,
+  "ids_annotated": 36,
+  "refs_annotated": 15,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 2,
+  "leaks_reverted": 1,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 1096,
+   "token": "@cite(dontchev2009implicit)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[Dini Classical Implicit Function Theorem (Thm. 1B.1 of \\cite{dontchev2009implicit}]"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1001",
+   "name": "eqn-population-market-share",
+   "file": "main.xtex",
+   "line": 508,
+   "message": "identifier `eqn-population-market-share` is already declared",
+   "classification": "real: \\label{eqn-population-market-share} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "eqn-population-market-share",
+   "file": "main.xtex",
+   "line": 502,
+   "message": "identifier `eqn-population-market-share` is already declared by a `\\label{eqn-population-market-share}` in the source",
+   "classification": "real: \\label{eqn-population-market-share} appears 2x in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.02983,
+ "bibliography": {
+  "state": "complete",
+  "entries": 60
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

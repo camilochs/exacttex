@@ -1,0 +1,201 @@
+{
+ "paper": "2104.13795",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 10049,
+   "chars_after": 10153,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 13
+  },
+  {
+   "file": "01-Introduction.tex",
+   "chars_before": 18127,
+   "chars_after": 18127,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "03-Preliminaries.tex",
+   "chars_before": 3468,
+   "chars_after": 3468,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "04-lambda-IAM.tex",
+   "chars_before": 20418,
+   "chars_after": 20403,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "05-Tree_Intersection_Types.tex",
+   "chars_before": 9766,
+   "chars_after": 9760,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "06-The_Tree_IAM.tex",
+   "chars_before": 11508,
+   "chars_after": 11499,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "07-The_lambda-IAM_and_TIAM_bisimulation.tex",
+   "chars_before": 5626,
+   "chars_after": 5620,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "08-The_Space_of_Interactions.tex",
+   "chars_before": 12207,
+   "chars_after": 12186,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "09-On_the_IAM_Space_In_Efficiency.tex",
+   "chars_before": 9309,
+   "chars_after": 9306,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "99-infinite.tex",
+   "chars_before": 2027,
+   "chars_after": 2027,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "99-types.tex",
+   "chars_before": 22339,
+   "chars_after": 22324,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "99-bisimulation.tex",
+   "chars_before": 24243,
+   "chars_after": 24219,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "99-space.tex",
+   "chars_before": 14883,
+   "chars_after": 14880,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "99-inefficiency.tex",
+   "chars_before": 8759,
+   "chars_after": 8756,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 14,
+ "chars_before": 172729,
+ "chars_after": 172728,
+ "delta_pct": -0.0005789415790052626,
+ "unrepaired": {
+  "chars_after": 172722,
+  "chars_before": 172729,
+  "converted_files": 14,
+  "check_exit": 1,
+  "coverage": 0.01379,
+  "bibliography": {
+   "state": "complete",
+   "entries": 36
+  },
+  "errors": 1,
+  "advisories": 4,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.004052591053036838
+ },
+ "stats": {
+  "cite_cmds_live": 46,
+  "cite_keys_live": 62,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 37,
+  "labels_outside_grammar": 0,
+  "refs_live": 14,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 9,
+  "cite_cmds_annotated": 43,
+  "cite_keys_annotated": 60,
+  "ids_annotated": 35,
+  "refs_annotated": 14,
+  "inputs_root": 16,
+  "inputs_imported": 13,
+  "inputs_left": 3,
+  "inputs_nested_or_include_left": 6,
+  "defects_reverted": 1,
+  "leaks_reverted": 4,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "04-lambda-IAM.tex",
+   "line": 412,
+   "token": "@cite(IamPPDPtoAppear)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[\\!\\!\\cite{IamPPDPtoAppear}]"
+  },
+  {
+   "file": "09-On_the_IAM_Space_In_Efficiency.tex",
+   "line": 99,
+   "token": "@id(fig:firstfigure)",
+   "wrapper": "?",
+   "context": "\\begin{subfigure}[b]{0.24\\textwidth}\\includegraphics{dense}\\caption{}\\label{fig:firstfigure}\\end{subfigure}"
+  },
+  {
+   "file": "09-On_the_IAM_Space_In_Efficiency.tex",
+   "line": 101,
+   "token": "@id(fig:secondfigure)",
+   "wrapper": "?",
+   "context": "\\begin{subfigure}[b]{0.24\\textwidth}\\includegraphics{sparse}\\caption{}\\label{fig:secondfigure}\\end{subfigure}"
+  },
+  {
+   "file": "99-bisimulation.tex",
+   "line": 465,
+   "token": "@cite(IamPPDPtoAppear)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}[\\cite{IamPPDPtoAppear}]"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1005",
+   "name": "TRPOPL2021",
+   "file": "07-The_lambda-IAM_and_TIAM_bisimulation.xtex",
+   "line": 80,
+   "message": "citation key `TRPOPL2021` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.013709,
+ "bibliography": {
+  "state": "complete",
+  "entries": 36
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

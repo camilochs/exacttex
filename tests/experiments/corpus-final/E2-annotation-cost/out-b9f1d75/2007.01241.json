@@ -1,0 +1,78 @@
+{
+ "paper": "2007.01241",
+ "main": "sigma20-143.tex",
+ "files": [
+  {
+   "file": "sigma20-143.tex",
+   "chars_before": 90377,
+   "chars_after": 90311,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 90377,
+ "chars_after": 90311,
+ "delta_pct": -0.07302742954512763,
+ "unrepaired": {
+  "chars_after": 90311,
+  "chars_before": 90377,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.012656,
+  "bibliography": {
+   "state": "complete",
+   "entries": 33
+  },
+  "errors": 0,
+  "advisories": 1,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.07302742954512763
+ },
+ "stats": {
+  "cite_cmds_live": 49,
+  "cite_keys_live": 68,
+  "cite_with_optarg_or_star": 11,
+  "cite_keys_outside_grammar": 3,
+  "other_cite_cmds": 0,
+  "labels_live": 22,
+  "labels_outside_grammar": 0,
+  "refs_live": 23,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 36,
+  "float_envs": 4,
+  "cite_cmds_annotated": 34,
+  "cite_keys_annotated": 46,
+  "ids_annotated": 22,
+  "refs_annotated": 23,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 1,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "sigma20-143.tex",
+   "line": 483,
+   "token": "@cite(BM14)",
+   "wrapper": "?",
+   "context": "\\begin{Definition}[{\\cite{BM14}, see also \\cite[Chapter 8]{BM_book}}]"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.012656,
+ "bibliography": {
+  "state": "complete",
+  "entries": 33
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

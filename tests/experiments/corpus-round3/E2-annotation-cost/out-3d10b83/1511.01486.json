@@ -1,0 +1,116 @@
+{
+ "paper": "1511.01486",
+ "main": "Joseph_helimagnet_PRB.tex",
+ "files": [
+  {
+   "file": "Joseph_helimagnet_PRB.tex",
+   "chars_before": 59750,
+   "chars_after": 59648,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 59750,
+ "chars_after": 59648,
+ "delta_pct": -0.1707112970711297,
+ "unrepaired": {
+  "chars_after": 59633,
+  "chars_before": 59750,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.033872,
+  "bibliography": {
+   "state": "complete",
+   "entries": 42
+  },
+  "errors": 4,
+  "advisories": 0,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.19581589958158996
+ },
+ "stats": {
+  "cite_cmds_live": 31,
+  "cite_keys_live": 65,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 4,
+  "other_cite_cmds": 0,
+  "labels_live": 39,
+  "labels_outside_grammar": 0,
+  "refs_live": 62,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 3,
+  "cite_cmds_annotated": 27,
+  "cite_keys_annotated": 50,
+  "ids_annotated": 34,
+  "refs_annotated": 62,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 5,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [
+  {
+   "code": "XT1001",
+   "name": "cur_dnsy",
+   "file": "Joseph_helimagnet_PRB.xtex",
+   "line": 500,
+   "message": "identifier `cur_dnsy` is already declared",
+   "classification": "real: \\label{cur_dnsy} appears 5x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "cur_dnsy",
+   "file": "Joseph_helimagnet_PRB.xtex",
+   "line": 504,
+   "message": "identifier `cur_dnsy` is already declared",
+   "classification": "real: \\label{cur_dnsy} appears 5x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "cur_dnsy",
+   "file": "Joseph_helimagnet_PRB.xtex",
+   "line": 510,
+   "message": "identifier `cur_dnsy` is already declared",
+   "classification": "real: \\label{cur_dnsy} appears 5x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "cur_dnsy",
+   "file": "Joseph_helimagnet_PRB.xtex",
+   "line": 514,
+   "message": "identifier `cur_dnsy` is already declared",
+   "classification": "real: \\label{cur_dnsy} appears 5x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "cur_dnsy",
+   "file": "Joseph_helimagnet_PRB.xtex",
+   "line": 225,
+   "message": "identifier `cur_dnsy` is already declared by a `\\label{cur_dnsy}` in the source",
+   "classification": "real: \\label{cur_dnsy} appears 5x in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.032773,
+ "bibliography": {
+  "state": "complete",
+  "entries": 42
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

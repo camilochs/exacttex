@@ -1,0 +1,57 @@
+{
+ "paper": "1605.05915",
+ "main": "arxiv.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "arxiv.tex",
+   "converted": true,
+   "citations": 37,
+   "citation_keys": 58,
+   "ids": 21,
+   "refs": 38,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 1,
+ "coverage": 0.037846,
+ "bibliography": {
+  "state": "complete",
+  "entries": 40
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "eq:gammav",
+   "file": "arxiv.xtex",
+   "line": 676,
+   "message": "identifier `eq:gammav` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:gamman",
+   "file": "arxiv.xtex",
+   "line": 680,
+   "message": "identifier `eq:gamman` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:NT",
+   "file": "arxiv.xtex",
+   "line": 761,
+   "message": "identifier `eq:NT` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:FFT",
+   "file": "arxiv.xtex",
+   "line": 766,
+   "message": "identifier `eq:FFT` is already declared"
+  }
+ ],
+ "advisories": {}
+}

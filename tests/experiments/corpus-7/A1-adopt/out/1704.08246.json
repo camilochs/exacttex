@@ -1,0 +1,224 @@
+{
+ "paper": "1704.08246",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 16,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "libtheorems.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "abstract.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "intro.tex",
+   "converted": true,
+   "citations": 89,
+   "citation_keys": 226,
+   "ids": 13,
+   "refs": 43,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "preli.tex",
+   "converted": true,
+   "citations": 15,
+   "citation_keys": 28,
+   "ids": 39,
+   "refs": 23,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "f.tex",
+   "converted": true,
+   "citations": 14,
+   "citation_keys": 18,
+   "ids": 104,
+   "refs": 190,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "l1.tex",
+   "converted": true,
+   "citations": 12,
+   "citation_keys": 12,
+   "ids": 47,
+   "refs": 51,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "lp.tex",
+   "converted": true,
+   "citations": 11,
+   "citation_keys": 17,
+   "ids": 26,
+   "refs": 40,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "lv.tex",
+   "converted": true,
+   "citations": 6,
+   "citation_keys": 7,
+   "ids": 55,
+   "refs": 46,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "w.tex",
+   "converted": true,
+   "citations": 17,
+   "citation_keys": 18,
+   "ids": 15,
+   "refs": 24,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "hardness.tex",
+   "converted": true,
+   "citations": 14,
+   "citation_keys": 14,
+   "ids": 33,
+   "refs": 42,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "hardinstance.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 4,
+   "ids": 8,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "distributed.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 23,
+   "ids": 10,
+   "refs": 24,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "streaming.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 8,
+   "ids": 7,
+   "refs": 17,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "tucker.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 5,
+   "ids": 8,
+   "refs": 22,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "train.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 4,
+   "ids": 7,
+   "refs": 18,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "ack.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "\\input is converted in the root file only": 1,
+  "a key is outside the grammar's bibkey, or the list carries spaces": 2,
+  "the identifier is outside the grammar's ident": 2
+ },
+ "check_exit": 1,
+ "coverage": 0.047936,
+ "bibliography": {
+  "state": "complete",
+  "entries": 227
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "sec:lv_l122_time",
+   "file": "lv.xtex",
+   "line": 865,
+   "message": "identifier `sec:lv_l122_time` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "alg:f_curt_algorithm_optimal_samples",
+   "file": "f.xtex",
+   "line": 1789,
+   "message": "identifier `alg:f_curt_algorithm_optimal_samples` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

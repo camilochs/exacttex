@@ -1,0 +1,80 @@
+{
+ "paper": "1812.08836",
+ "main": "report.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "report.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 5,
+   "refs": 0,
+   "imports": 4,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/summary.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 5,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/working_groups.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 8,
+   "refs": 5,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/teaching.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 7,
+   "refs": 4,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/panel_discussions.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 4,
+   "refs": 4,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 0,
+ "coverage": 0.011161,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "the document declares no bibliography"
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "report.tex": "identical but for the extension an import writes",
+  "sections/summary.tex": "identical",
+  "sections/working_groups.tex": "identical",
+  "sections/teaching.tex": "identical",
+  "sections/panel_discussions.tex": "identical"
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "paper": "2302.08099",
+ "main": "draft-active-learning.tex",
+ "files": [
+  {
+   "file": "draft-active-learning.tex",
+   "chars_before": 59569,
+   "chars_after": 59557,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 59569,
+ "chars_after": 59557,
+ "delta_pct": -0.020144706139099196,
+ "unrepaired": {
+  "chars_after": 59557,
+  "chars_before": 59569,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.020736,
+  "bibliography": {
+   "state": "complete",
+   "entries": 70
+  },
+  "errors": 10,
+  "advisories": 0,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.020144706139099196
+ },
+ "stats": {
+  "cite_cmds_live": 53,
+  "cite_keys_live": 73,
+  "cite_with_optarg_or_star": 7,
+  "cite_keys_outside_grammar": 5,
+  "other_cite_cmds": 0,
+  "labels_live": 6,
+  "labels_outside_grammar": 2,
+  "refs_live": 15,
+  "refs_outside_grammar": 2,
+  "other_ref_cmds": 0,
+  "float_envs": 14,
+  "cite_cmds_annotated": 41,
+  "cite_keys_annotated": 44,
+  "ids_annotated": 4,
+  "refs_annotated": 4,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 9,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "fig:nonstop",
+   "file": "draft-active-learning.xtex",
+   "line": 340,
+   "message": "identifier `fig:nonstop` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "tab:stopping1",
+   "file": "draft-active-learning.xtex",
+   "line": 403,
+   "message": "identifier `tab:stopping1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "tab:stopping2",
+   "file": "draft-active-learning.xtex",
+   "line": 403,
+   "message": "identifier `tab:stopping2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "tab:stopping2",
+   "file": "draft-active-learning.xtex",
+   "line": 404,
+   "message": "identifier `tab:stopping2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:jump",
+   "file": "draft-active-learning.xtex",
+   "line": 417,
+   "message": "identifier `fig:jump` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:phmrc1",
+   "file": "draft-active-learning.xtex",
+   "line": 441,
+   "message": "identifier `fig:phmrc1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:phmrc2",
+   "file": "draft-active-learning.xtex",
+   "line": 455,
+   "message": "identifier `fig:phmrc2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:phmrc-sup-1",
+   "file": "draft-active-learning.xtex",
+   "line": 637,
+   "message": "identifier `fig:phmrc-sup-1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:phmrc-sup-5",
+   "file": "draft-active-learning.xtex",
+   "line": 637,
+   "message": "identifier `fig:phmrc-sup-5` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.017748,
+ "bibliography": {
+  "state": "complete",
+  "entries": 70
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

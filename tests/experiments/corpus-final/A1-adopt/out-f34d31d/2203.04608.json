@@ -1,0 +1,193 @@
+{
+ "paper": "2203.04608",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 13,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "tex/packages.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tex/macros.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tex/lstsets.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sec/abstract.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sec/introduction.tex",
+   "converted": true,
+   "citations": 26,
+   "citation_keys": 26,
+   "ids": 3,
+   "refs": 0,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "sec/background.tex",
+   "converted": true,
+   "citations": 11,
+   "citation_keys": 11,
+   "ids": 7,
+   "refs": 0,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "sec/case-study.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 5,
+   "ids": 4,
+   "refs": 0,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "sec/embedding.tex",
+   "converted": true,
+   "citations": 8,
+   "citation_keys": 8,
+   "ids": 5,
+   "refs": 0,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "sec/core-handlers.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 6,
+   "refs": 0,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "sec/inference.tex",
+   "converted": true,
+   "citations": 6,
+   "citation_keys": 6,
+   "ids": 4,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sec/evaluation.tex",
+   "converted": true,
+   "citations": 10,
+   "citation_keys": 10,
+   "ids": 3,
+   "refs": 0,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "sec/related-work.tex",
+   "converted": true,
+   "citations": 26,
+   "citation_keys": 27,
+   "ids": 3,
+   "refs": 0,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "sec/appendix.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 3,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "no .tex file exists at that path beside the root": 1,
+  "a key is outside the grammar's bibkey, or the list carries spaces": 8,
+  "\\input is converted in the root file only": 4
+ },
+ "check_exit": 0,
+ "coverage": 0.019188,
+ "bibliography": {
+  "state": "complete",
+  "entries": 91
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "tex/packages.tex": "identical",
+  "tex/macros.tex": "identical",
+  "tex/lstsets.tex": "identical",
+  "sec/abstract.tex": "identical",
+  "sec/introduction.tex": "identical",
+  "sec/background.tex": "identical",
+  "sec/case-study.tex": "identical",
+  "sec/embedding.tex": "identical",
+  "sec/core-handlers.tex": "identical",
+  "sec/inference.tex": "identical",
+  "sec/evaluation.tex": "identical",
+  "sec/related-work.tex": "identical",
+  "sec/appendix.tex": "identical"
+ }
+}

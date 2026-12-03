@@ -1,0 +1,127 @@
+{
+ "paper": "1904.00935",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 8,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/introduction.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 1,
+   "refs": 6,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "sections/related-work.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/methodology.tex",
+   "converted": true,
+   "citations": 13,
+   "citation_keys": 13,
+   "ids": 14,
+   "refs": 7,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/implementation.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 4,
+   "refs": 3,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/evaluation.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 10,
+   "refs": 12,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/future-work.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 1,
+   "refs": 2,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/acknowledgment.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 1
+ },
+ "check_exit": 1,
+ "coverage": 0.033309,
+ "bibliography": {
+  "state": "complete",
+  "entries": 24
+ },
+ "errors": [
+  {
+   "code": "XT1020",
+   "name": "fig:classes",
+   "file": "sections/methodology.xtex",
+   "line": 31,
+   "message": "prose says `Table` but `fig:classes` is a figure"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

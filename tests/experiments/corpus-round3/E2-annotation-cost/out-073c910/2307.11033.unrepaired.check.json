@@ -1,0 +1,25 @@
+{
+ "coverage": 0.019898,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "the document declares no bibliography"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "Arxiv_main.xtex",
+    "offset": 4575,
+    "length": 23,
+    "line": 80,
+    "column": 123
+   },
+   "message": "citation checking unavailable: the document declares no bibliography",
+   "related": []
+  }
+ ]
+}

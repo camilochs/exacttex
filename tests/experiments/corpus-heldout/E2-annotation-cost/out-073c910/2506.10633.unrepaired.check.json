@@ -1,0 +1,25 @@
+{
+ "coverage": 0.029321,
+ "bibliography": {
+  "state": "complete",
+  "entries": 47
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "midl26_245.xtex",
+    "offset": 79183,
+    "length": 44,
+    "line": 673,
+    "column": 185
+   },
+   "message": "`@citep(li2023diffusionmodelsecretlyzeroshot)` is inside an argument of `\\captionof`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

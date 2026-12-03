@@ -1,0 +1,104 @@
+{
+ "paper": "1612.09219",
+ "main": "submission1/RJwrapper.tex",
+ "files": [
+  {
+   "file": "submission1/RJwrapper.tex",
+   "chars_before": 458,
+   "chars_after": 466,
+   "emitted": false,
+   "identity": "missing"
+  },
+  {
+   "file": "tang-li.tex",
+   "chars_before": 18940,
+   "chars_after": 18928,
+   "emitted": false,
+   "identity": "missing"
+  }
+ ],
+ "converted_files": 2,
+ "chars_before": 19398,
+ "chars_after": 19394,
+ "delta_pct": -0.020620682544592227,
+ "unrepaired": {
+  "chars_after": 19394,
+  "chars_before": 19398,
+  "converted_files": 2,
+  "check_exit": 1,
+  "coverage": 0.049356,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "the document declares no bibliography"
+  },
+  "errors": 1,
+  "advisories": 0,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.020620682544592227
+ },
+ "stats": {
+  "cite_cmds_live": 15,
+  "cite_keys_live": 15,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 4,
+  "labels_outside_grammar": 0,
+  "refs_live": 4,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 4,
+  "cite_cmds_annotated": 15,
+  "cite_keys_annotated": 15,
+  "ids_annotated": 4,
+  "refs_annotated": 4,
+  "inputs_root": 1,
+  "inputs_imported": 1,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [
+  {
+   "code": "XT1009",
+   "name": "tang-li.xtex",
+   "file": "submission1/RJwrapper.xtex",
+   "line": 22,
+   "message": "import path `tang-li.xtex` does not resolve",
+   "classification": "unexpected code, not reverted",
+   "reverted": false
+  }
+ ],
+ "check_exit": 1,
+ "build_exit": 1,
+ "coverage": 0.049356,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "the document declares no bibliography"
+ },
+ "diagnostics": [
+  {
+   "code": "XT1009",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "tang-li.xtex",
+   "span": {
+    "file": "submission1/RJwrapper.xtex",
+    "offset": 412,
+    "length": 23,
+    "line": 22,
+    "column": 3
+   },
+   "message": "import path `tang-li.xtex` does not resolve",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": "error: submission1/RJwrapper.xtex does not pass the check (1 error above); nothing was written\n"
+}

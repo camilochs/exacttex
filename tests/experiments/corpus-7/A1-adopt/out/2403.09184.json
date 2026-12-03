@@ -1,0 +1,214 @@
+{
+ "paper": "2403.09184",
+ "main": "final-theoretics.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "final-theoretics.tex",
+   "converted": true,
+   "citations": 139,
+   "citation_keys": 221,
+   "ids": 110,
+   "refs": 26,
+   "imports": 0,
+   "left": 31,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a star or an optional argument keeps the citation as written": 29,
+  "a star or an optional argument keeps the command as written": 2
+ },
+ "check_exit": 0,
+ "coverage": 0.034157,
+ "bibliography": {
+  "state": "complete",
+  "entries": 153
+ },
+ "errors": [],
+ "advisories": {
+  "XT2004": 25
+ },
+ "advisory_items": [
+  {
+   "code": "XT2004",
+   "name": "proof:pseudo",
+   "file": "final-theoretics.xtex",
+   "line": 645,
+   "message": "identifier `proof:pseudo` is declared by no `\\label`; `\\plabel{proof:pseudo}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "proof:brtdp_no_ec:termination:witness_action",
+   "file": "final-theoretics.xtex",
+   "line": 1161,
+   "message": "identifier `proof:brtdp_no_ec:termination:witness_action` is declared by no `\\label`; `\\plabel{proof:brtdp_no_ec:termination:witness_action}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "proof:brtdp_no_ec:termination:initial_state_infinitely_visited",
+   "file": "final-theoretics.xtex",
+   "line": 1172,
+   "message": "identifier `proof:brtdp_no_ec:termination:initial_state_infinitely_visited` is declared by no `\\label`; `\\plabel{proof:brtdp_no_ec:termination:initial_state_infinitely_visited}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "proof:collapse:ec_correspondence:B_not_subset",
+   "file": "final-theoretics.xtex",
+   "line": 1464,
+   "message": "identifier `proof:collapse:ec_correspondence:B_not_subset` is declared by no `\\label`; `\\plabel{proof:collapse:ec_correspondence:B_not_subset}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "proof:collapse:ec_correspondence:R_is_action_union",
+   "file": "final-theoretics.xtex",
+   "line": 1494,
+   "message": "identifier `proof:collapse:ec_correspondence:R_is_action_union` is declared by no `\\label`; `\\plabel{proof:collapse:ec_correspondence:R_is_action_union}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "proof:collapse:ec_correspondence:B_not_subset",
+   "file": "final-theoretics.xtex",
+   "line": 1498,
+   "message": "identifier `proof:collapse:ec_correspondence:B_not_subset` is declared by no `\\label`; `\\plabel{proof:collapse:ec_correspondence:B_not_subset}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "proof:collapse:ec_correspondence:R_is_action_union",
+   "file": "final-theoretics.xtex",
+   "line": 1499,
+   "message": "identifier `proof:collapse:ec_correspondence:R_is_action_union` is declared by no `\\label`; `\\plabel{proof:collapse:ec_correspondence:R_is_action_union}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "proof:dql_no_ec:converged_successful_update_probability:attempt",
+   "file": "final-theoretics.xtex",
+   "line": 2278,
+   "message": "identifier `proof:dql_no_ec:converged_successful_update_probability:attempt` is declared by no `\\label`; `\\plabel{proof:dql_no_ec:converged_successful_update_probability:attempt}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "proof:dql:appear_is_ec_probability:kappa_is_states",
+   "file": "final-theoretics.xtex",
+   "line": 2581,
+   "message": "identifier `proof:dql:appear_is_ec_probability:kappa_is_states` is declared by no `\\label`; `\\plabel{proof:dql:appear_is_ec_probability:kappa_is_states}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "proof:dql:appear_is_ec_probability:delta_min",
+   "file": "final-theoretics.xtex",
+   "line": 2581,
+   "message": "identifier `proof:dql:appear_is_ec_probability:delta_min` is declared by no `\\label`; `\\plabel{proof:dql:appear_is_ec_probability:delta_min}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "proof:dql:appear_is_ec_probability:absolute_bound",
+   "file": "final-theoretics.xtex",
+   "line": 2592,
+   "message": "identifier `proof:dql:appear_is_ec_probability:absolute_bound` is declared by no `\\label`; `\\plabel{proof:dql:appear_is_ec_probability:absolute_bound}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "proof:dql:appear_is_ec_probability:assumption",
+   "file": "final-theoretics.xtex",
+   "line": 2600,
+   "message": "identifier `proof:dql:appear_is_ec_probability:assumption` is declared by no `\\label`; `\\plabel{proof:dql:appear_is_ec_probability:assumption}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "proof:dql:appear_is_ec_probability:kappa_is_states",
+   "file": "final-theoretics.xtex",
+   "line": 2602,
+   "message": "identifier `proof:dql:appear_is_ec_probability:kappa_is_states` is declared by no `\\label`; `\\plabel{proof:dql:appear_is_ec_probability:kappa_is_states}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "proof:dql:appear_is_ec_probability:delta_min",
+   "file": "final-theoretics.xtex",
+   "line": 2602,
+   "message": "identifier `proof:dql:appear_is_ec_probability:delta_min` is declared by no `\\label`; `\\plabel{proof:dql:appear_is_ec_probability:delta_min}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "proof:dql:values_collapse:ih",
+   "file": "final-theoretics.xtex",
+   "line": 2923,
+   "message": "identifier `proof:dql:values_collapse:ih` is declared by no `\\label`; `\\alabel{proof:dql:values_collapse:ih}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "proof:dql:values_collapse:ih",
+   "file": "final-theoretics.xtex",
+   "line": 2928,
+   "message": "identifier `proof:dql:values_collapse:ih` is declared by no `\\label`; `\\alabel{proof:dql:values_collapse:ih}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "proof:dql:ec_bounds_one_or_zero:ih",
+   "file": "final-theoretics.xtex",
+   "line": 2984,
+   "message": "identifier `proof:dql:ec_bounds_one_or_zero:ih` is declared by no `\\label`; `\\alabel{proof:dql:ec_bounds_one_or_zero:ih}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "proof:dql:lower_bounds_monotone:induction_lemma",
+   "file": "final-theoretics.xtex",
+   "line": 3010,
+   "message": "identifier `proof:dql:lower_bounds_monotone:induction_lemma` is declared by no `\\label`; `\\alabel{proof:dql:lower_bounds_monotone:induction_lemma}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "proof:dql:lower_bounds_monotone:induction_aux",
+   "file": "final-theoretics.xtex",
+   "line": 3011,
+   "message": "identifier `proof:dql:lower_bounds_monotone:induction_aux` is declared by no `\\label`; `\\alabel{proof:dql:lower_bounds_monotone:induction_aux}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "proof:dql:lower_bounds_monotone:induction_aux",
+   "file": "final-theoretics.xtex",
+   "line": 3016,
+   "message": "identifier `proof:dql:lower_bounds_monotone:induction_aux` is declared by no `\\label`; `\\alabel{proof:dql:lower_bounds_monotone:induction_aux}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "proof:dql:upper_bound:expected_sum_special",
+   "file": "final-theoretics.xtex",
+   "line": 3198,
+   "message": "identifier `proof:dql:upper_bound:expected_sum_special` is declared by no `\\label`; `\\plabel{proof:dql:upper_bound:expected_sum_special}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "proof:dql:upper_bound:expected_sum_special",
+   "file": "final-theoretics.xtex",
+   "line": 3207,
+   "message": "identifier `proof:dql:upper_bound:expected_sum_special` is declared by no `\\label`; `\\plabel{proof:dql:upper_bound:expected_sum_special}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "proof:dql:upper_bound:expected_sum_states",
+   "file": "final-theoretics.xtex",
+   "line": 3211,
+   "message": "identifier `proof:dql:upper_bound:expected_sum_states` is declared by no `\\label`; `\\plabel{proof:dql:upper_bound:expected_sum_states}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "proof:dql:upper_bound:expected_sum_special",
+   "file": "final-theoretics.xtex",
+   "line": 3211,
+   "message": "identifier `proof:dql:upper_bound:expected_sum_special` is declared by no `\\label`; `\\plabel{proof:dql:upper_bound:expected_sum_special}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "proof:dql:upper_bound:reach_probability_correspondence",
+   "file": "final-theoretics.xtex",
+   "line": 3219,
+   "message": "identifier `proof:dql:upper_bound:reach_probability_correspondence` is declared by no `\\label`; `\\plabel{proof:dql:upper_bound:reach_probability_correspondence}` may declare it, and the check cannot tell"
+  }
+ ],
+ "build_exit": 0,
+ "identity": {
+  "final-theoretics.tex": "identical"
+ }
+}

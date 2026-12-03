@@ -1,0 +1,411 @@
+{
+ "coverage": 0.016936,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`hivctlNetwork_References.bib` did not parse \u2014 two fields at line 122 have no comma between them"
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "fig2a",
+   "span": {
+    "file": "VirusImmuneNetworkModel_sequel_Nov3.xtex",
+    "offset": 24504,
+    "length": 5,
+    "line": 215,
+    "column": 216
+   },
+   "message": "identifier `fig2a` is not declared \u2014 did you mean `fig2`?",
+   "related": [
+    {
+     "message": "`fig2` is declared here",
+     "span": {
+      "file": "VirusImmuneNetworkModel_sequel_Nov3.xtex",
+      "offset": 24267,
+      "length": 4,
+      "line": 212,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "fig2d",
+   "span": {
+    "file": "VirusImmuneNetworkModel_sequel_Nov3.xtex",
+    "offset": 24520,
+    "length": 5,
+    "line": 215,
+    "column": 232
+   },
+   "message": "identifier `fig2d` is not declared \u2014 did you mean `fig2`?",
+   "related": [
+    {
+     "message": "`fig2` is declared here",
+     "span": {
+      "file": "VirusImmuneNetworkModel_sequel_Nov3.xtex",
+      "offset": 24267,
+      "length": 4,
+      "line": 212,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "fig2b",
+   "span": {
+    "file": "VirusImmuneNetworkModel_sequel_Nov3.xtex",
+    "offset": 26129,
+    "length": 5,
+    "line": 225,
+    "column": 467
+   },
+   "message": "identifier `fig2b` is not declared \u2014 did you mean `fig2`?",
+   "related": [
+    {
+     "message": "`fig2` is declared here",
+     "span": {
+      "file": "VirusImmuneNetworkModel_sequel_Nov3.xtex",
+      "offset": 24267,
+      "length": 4,
+      "line": 212,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "fig2b",
+   "span": {
+    "file": "VirusImmuneNetworkModel_sequel_Nov3.xtex",
+    "offset": 26323,
+    "length": 5,
+    "line": 225,
+    "column": 661
+   },
+   "message": "identifier `fig2b` is not declared \u2014 did you mean `fig2`?",
+   "related": [
+    {
+     "message": "`fig2` is declared here",
+     "span": {
+      "file": "VirusImmuneNetworkModel_sequel_Nov3.xtex",
+      "offset": 24267,
+      "length": 4,
+      "line": 212,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "fig6a",
+   "span": {
+    "file": "VirusImmuneNetworkModel_sequel_Nov3.xtex",
+    "offset": 116920,
+    "length": 5,
+    "line": 634,
+    "column": 1338
+   },
+   "message": "identifier `fig6a` is not declared \u2014 did you mean `fig6`?",
+   "related": [
+    {
+     "message": "`fig6` is declared here",
+     "span": {
+      "file": "VirusImmuneNetworkModel_sequel_Nov3.xtex",
+      "offset": 115561,
+      "length": 4,
+      "line": 631,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "fig6b",
+   "span": {
+    "file": "VirusImmuneNetworkModel_sequel_Nov3.xtex",
+    "offset": 116936,
+    "length": 5,
+    "line": 634,
+    "column": 1354
+   },
+   "message": "identifier `fig6b` is not declared \u2014 did you mean `fig6`?",
+   "related": [
+    {
+     "message": "`fig6` is declared here",
+     "span": {
+      "file": "VirusImmuneNetworkModel_sequel_Nov3.xtex",
+      "offset": 115561,
+      "length": 4,
+      "line": 631,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "VirusImmuneNetworkModel_sequel_Nov3.xtex",
+    "offset": 3463,
+    "length": 18,
+    "line": 108,
+    "column": 502
+   },
+   "message": "citation checking unavailable: `hivctlNetwork_References.bib` did not parse \u2014 two fields at line 122 have no comma between them",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "VirusImmuneNetworkModel_sequel_Nov3.xtex",
+    "offset": 22357,
+    "length": 10,
+    "line": 207,
+    "column": 26
+   },
+   "message": "`@id(fig2a)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "VirusImmuneNetworkModel_sequel_Nov3.xtex",
+    "offset": 22472,
+    "length": 10,
+    "line": 208,
+    "column": 16
+   },
+   "message": "`@id(fig2b)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "VirusImmuneNetworkModel_sequel_Nov3.xtex",
+    "offset": 22578,
+    "length": 10,
+    "line": 209,
+    "column": 16
+   },
+   "message": "`@id(fig2c)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "VirusImmuneNetworkModel_sequel_Nov3.xtex",
+    "offset": 22686,
+    "length": 10,
+    "line": 210,
+    "column": 16
+   },
+   "message": "`@id(fig2d)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "VirusImmuneNetworkModel_sequel_Nov3.xtex",
+    "offset": 32185,
+    "length": 25,
+    "line": 271,
+    "column": 17
+   },
+   "message": "`@cite(browne2018dynamics)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "VirusImmuneNetworkModel_sequel_Nov3.xtex",
+    "offset": 114625,
+    "length": 10,
+    "line": 628,
+    "column": 16
+   },
+   "message": "`@id(fig6a)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "VirusImmuneNetworkModel_sequel_Nov3.xtex",
+    "offset": 114729,
+    "length": 10,
+    "line": 629,
+    "column": 16
+   },
+   "message": "`@id(fig6b)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "VirusImmuneNetworkModel_sequel_Nov3.xtex",
+    "offset": 135939,
+    "length": 14,
+    "line": 687,
+    "column": 36
+   },
+   "message": "`@ref(prop1new)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "VirusImmuneNetworkModel_sequel_Nov3.xtex",
+    "offset": 138354,
+    "length": 13,
+    "line": 700,
+    "column": 34
+   },
+   "message": "`@ref(newthm1)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "VirusImmuneNetworkModel_sequel_Nov3.xtex",
+    "offset": 141687,
+    "length": 13,
+    "line": 732,
+    "column": 35
+   },
+   "message": "`@ref(newthm1)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "VirusImmuneNetworkModel_sequel_Nov3.xtex",
+    "offset": 147922,
+    "length": 9,
+    "line": 785,
+    "column": 32
+   },
+   "message": "`@ref(ssF)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "VirusImmuneNetworkModel_sequel_Nov3.xtex",
+    "offset": 151282,
+    "length": 14,
+    "line": 810,
+    "column": 36
+   },
+   "message": "`@ref(propPair)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "VirusImmuneNetworkModel_sequel_Nov3.xtex",
+    "offset": 154584,
+    "length": 14,
+    "line": 836,
+    "column": 36
+   },
+   "message": "`@ref(propMult)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "VirusImmuneNetworkModel_sequel_Nov3.xtex",
+    "offset": 155755,
+    "length": 13,
+    "line": 847,
+    "column": 36
+   },
+   "message": "`@ref(genprop)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

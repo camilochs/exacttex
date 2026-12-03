@@ -1,0 +1,1394 @@
+{
+ "paper": "1804.06455",
+ "main": "paper.tex",
+ "files": [
+  {
+   "file": "paper.tex",
+   "chars_before": 80883,
+   "chars_after": 80637,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 80883,
+ "chars_after": 80637,
+ "delta_pct": -0.30414302140128335,
+ "unrepaired": {
+  "chars_after": 80607,
+  "chars_before": 80883,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.055529,
+  "bibliography": {
+   "state": "complete",
+   "entries": 209
+  },
+  "errors": 11,
+  "advisories": 82,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.3412336337672935
+ },
+ "stats": {
+  "cite_cmds_live": 58,
+  "cite_keys_live": 100,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 92,
+  "labels_outside_grammar": 0,
+  "refs_live": 63,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 69,
+  "float_envs": 13,
+  "cite_cmds_annotated": 58,
+  "cite_keys_annotated": 100,
+  "ids_annotated": 82,
+  "refs_annotated": 52,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 11,
+  "leaks_reverted": 10,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "paper.tex",
+   "line": 254,
+   "token": "@id(fig:three_domains_a)",
+   "wrapper": "subfloat",
+   "context": "\\subfloat[]{\\label{fig:three_domains_a}\\includegraphics[height=0.25\\linewidth]{domains.pdf}}\\qquad\\qquad\\qquad"
+  },
+  {
+   "file": "paper.tex",
+   "line": 255,
+   "token": "@id(fig:three_domains_b)",
+   "wrapper": "subfloat",
+   "context": "\\subfloat[]{\\label{fig:three_domains_b}\\includegraphics[height=0.25\\linewidth]{ordering.pdf}}\\\\"
+  },
+  {
+   "file": "paper.tex",
+   "line": 256,
+   "token": "@id(fig:three_domains_partition)",
+   "wrapper": "subfloat",
+   "context": "\\subfloat[]{\\label{fig:three_domains_partition}\\includegraphics[height=0.25\\linewidth]{partition_of_Omega.pdf}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 279,
+   "token": "@id(fig:two_interfaces_a)",
+   "wrapper": "subfloat",
+   "context": "\\subfloat[]{\\label{fig:two_interfaces_a}\\includegraphics[width=0.25\\linewidth]{interfaces.pdf}}\\qquad\\qquad\\qquad"
+  },
+  {
+   "file": "paper.tex",
+   "line": 280,
+   "token": "@id(fig:two_interfaces_b)",
+   "wrapper": "subfloat",
+   "context": "\\subfloat[]{\\label{fig:two_interfaces_b}\\includegraphics[width=0.25\\linewidth]{partition_of_Gamma.pdf}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 295,
+   "token": "@id(fig:three_meshes_a)",
+   "wrapper": "subfloat",
+   "context": "\\subfloat[]{\\label{fig:three_meshes_a}\\includegraphics[height=0.25\\linewidth]{meshes.pdf}}\\qquad\\qquad\\qquad"
+  },
+  {
+   "file": "paper.tex",
+   "line": 296,
+   "token": "@id(fig:three_meshes_b)",
+   "wrapper": "subfloat",
+   "context": "\\subfloat[]{\\label{fig:three_meshes_b}\\includegraphics[height=0.25\\linewidth]{active_meshes.pdf}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 303,
+   "token": "@id(fig:overlap)",
+   "wrapper": "subfloat",
+   "context": "\\subfloat[]{\\label{fig:overlap}\\includegraphics[height=0.25\\linewidth]{overlap.pdf}}\\qquad\\qquad"
+  },
+  {
+   "file": "paper.tex",
+   "line": 304,
+   "token": "@id(fig:multimesh)",
+   "wrapper": "subfloat",
+   "context": "\\subfloat[]{\\label{fig:multimesh}\\includegraphics[height=0.25\\linewidth]{multimesh.pdf}}\\qquad\\qquad"
+  },
+  {
+   "file": "paper.tex",
+   "line": 305,
+   "token": "@id(fig:NO)",
+   "wrapper": "subfloat",
+   "context": "\\subfloat[]{\\label{fig:NO}\\includegraphics[height=0.25\\linewidth]{NO.pdf}}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "fig:three_domains_partition",
+   "file": "paper.xtex",
+   "line": 243,
+   "message": "identifier `fig:three_domains_partition` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:three_domains_partition} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:two_interfaces_a",
+   "file": "paper.xtex",
+   "line": 273,
+   "message": "identifier `fig:two_interfaces_a` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:two_interfaces_a} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:two_interfaces_b",
+   "file": "paper.xtex",
+   "line": 274,
+   "message": "identifier `fig:two_interfaces_b` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:two_interfaces_b} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:three_meshes_a",
+   "file": "paper.xtex",
+   "line": 286,
+   "message": "identifier `fig:three_meshes_a` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:three_meshes_a} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:three_meshes_b",
+   "file": "paper.xtex",
+   "line": 288,
+   "message": "identifier `fig:three_meshes_b` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:three_meshes_b} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:multimesh",
+   "file": "paper.xtex",
+   "line": 289,
+   "message": "identifier `fig:multimesh` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:multimesh} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:three_domains_partition",
+   "file": "paper.xtex",
+   "line": 297,
+   "message": "identifier `fig:three_domains_partition` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:three_domains_partition} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:three_domains_b",
+   "file": "paper.xtex",
+   "line": 306,
+   "message": "identifier `fig:three_domains_b` is not declared \u2014 did you mean `fig:three_domains`?",
+   "classification": "compiler-unreachable: \\label{fig:three_domains_b} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:three_meshes_b",
+   "file": "paper.xtex",
+   "line": 306,
+   "message": "identifier `fig:three_meshes_b` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:three_meshes_b} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:overlap",
+   "file": "paper.xtex",
+   "line": 315,
+   "message": "identifier `fig:overlap` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:overlap} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:NO",
+   "file": "paper.xtex",
+   "line": 328,
+   "message": "identifier `fig:NO` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:NO} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.052246,
+ "bibliography": {
+  "state": "complete",
+  "entries": 209
+ },
+ "diagnostics": [
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Dokken:2017aa",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 8164,
+    "length": 22,
+    "line": 209,
+    "column": 563
+   },
+   "message": "citation key `Dokken:2017aa` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "DokkenNS",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 8164,
+    "length": 22,
+    "line": 209,
+    "column": 563
+   },
+   "message": "citation key `DokkenNS` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Nitsche:1971aa",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 8451,
+    "length": 14,
+    "line": 211,
+    "column": 83
+   },
+   "message": "citation key `Nitsche:1971aa` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Arnold:1982aa",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 8639,
+    "length": 13,
+    "line": 211,
+    "column": 271
+   },
+   "message": "citation key `Arnold:1982aa` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "NME:NME2631",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 8719,
+    "length": 84,
+    "line": 211,
+    "column": 351
+   },
+   "message": "citation key `NME:NME2631` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Johansson:2013:HOD:2716605.2716805",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 8719,
+    "length": 84,
+    "line": 211,
+    "column": 351
+   },
+   "message": "citation key `Johansson:2013:HOD:2716605.2716805` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "GURKAN2019466",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 8719,
+    "length": 84,
+    "line": 211,
+    "column": 351
+   },
+   "message": "citation key `GURKAN2019466` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "SAYE2017647",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 8719,
+    "length": 84,
+    "line": 211,
+    "column": 351
+   },
+   "message": "citation key `SAYE2017647` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "SAYE2017683",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 8719,
+    "length": 84,
+    "line": 211,
+    "column": 351
+   },
+   "message": "citation key `SAYE2017683` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Hansbo:2002aa",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 8933,
+    "length": 73,
+    "line": 211,
+    "column": 565
+   },
+   "message": "citation key `Hansbo:2002aa` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Hansbo:2003aa",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 8933,
+    "length": 73,
+    "line": 211,
+    "column": 565
+   },
+   "message": "citation key `Hansbo:2003aa` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Becker:2009aa",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 8933,
+    "length": 73,
+    "line": 211,
+    "column": 565
+   },
+   "message": "citation key `Becker:2009aa` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Burman2012",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 8933,
+    "length": 73,
+    "line": 211,
+    "column": 565
+   },
+   "message": "citation key `Burman2012` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Burman2017",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 8933,
+    "length": 73,
+    "line": 211,
+    "column": 565
+   },
+   "message": "citation key `Burman2017` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Bordas-et-al-2017",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 9017,
+    "length": 31,
+    "line": 211,
+    "column": 649
+   },
+   "message": "citation key `Bordas-et-al-2017` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Moes1999131",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 9218,
+    "length": 125,
+    "line": 213,
+    "column": 153
+   },
+   "message": "citation key `Moes1999131` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "NME:NME2914",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 9218,
+    "length": 125,
+    "line": 213,
+    "column": 153
+   },
+   "message": "citation key `NME:NME2914` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "NME:NME386",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 9218,
+    "length": 125,
+    "line": 213,
+    "column": 153
+   },
+   "message": "citation key `NME:NME386` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "LEHRENFELD2016716",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 9218,
+    "length": 125,
+    "line": 213,
+    "column": 153
+   },
+   "message": "citation key `LEHRENFELD2016716` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "FORMAGGIA2018893",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 9218,
+    "length": 125,
+    "line": 213,
+    "column": 153
+   },
+   "message": "citation key `FORMAGGIA2018893` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "ALAUZET2016300",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 9218,
+    "length": 125,
+    "line": 213,
+    "column": 153
+   },
+   "message": "citation key `ALAUZET2016300` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Zonca2018",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 9218,
+    "length": 125,
+    "line": 213,
+    "column": 153
+   },
+   "message": "citation key `Zonca2018` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Moumnassi2014",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 9218,
+    "length": 125,
+    "line": 213,
+    "column": 153
+   },
+   "message": "citation key `Moumnassi2014` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "MOUMNASSI2011774",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 9218,
+    "length": 125,
+    "line": 213,
+    "column": 153
+   },
+   "message": "citation key `MOUMNASSI2011774` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "RANK1992299",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 9373,
+    "length": 32,
+    "line": 213,
+    "column": 308
+   },
+   "message": "citation key `RANK1992299` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "BeckerHansboStenberg",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 9373,
+    "length": 32,
+    "line": 213,
+    "column": 308
+   },
+   "message": "citation key `BeckerHansboStenberg` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "APPELO20126012",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 9416,
+    "length": 47,
+    "line": 213,
+    "column": 351
+   },
+   "message": "citation key `APPELO20126012` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Henshaw:2008:PCT:1387360.1387531",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 9416,
+    "length": 47,
+    "line": 213,
+    "column": 351
+   },
+   "message": "citation key `Henshaw:2008:PCT:1387360.1387531` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Schillinger2015",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 9522,
+    "length": 77,
+    "line": 213,
+    "column": 457
+   },
+   "message": "citation key `Schillinger2015` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "DUSTER20083768",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 9522,
+    "length": 77,
+    "line": 213,
+    "column": 457
+   },
+   "message": "citation key `DUSTER20083768` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Parvizian2007",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 9522,
+    "length": 77,
+    "line": 213,
+    "column": 457
+   },
+   "message": "citation key `Parvizian2007` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Xu2016",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 9522,
+    "length": 77,
+    "line": 213,
+    "column": 457
+   },
+   "message": "citation key `Xu2016` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "DEPRENTER2017297",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 9522,
+    "length": 77,
+    "line": 213,
+    "column": 457
+   },
+   "message": "citation key `DEPRENTER2017297` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "LI1998253",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 9638,
+    "length": 24,
+    "line": 213,
+    "column": 573
+   },
+   "message": "citation key `LI1998253` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Peskin",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 9750,
+    "length": 69,
+    "line": 213,
+    "column": 685
+   },
+   "message": "citation key `Peskin` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Boffi2003491",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 9750,
+    "length": 69,
+    "line": 213,
+    "column": 685
+   },
+   "message": "citation key `Boffi2003491` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Boffi20152584",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 9750,
+    "length": 69,
+    "line": 213,
+    "column": 685
+   },
+   "message": "citation key `Boffi20152584` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "HELTAI2012110",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 9750,
+    "length": 69,
+    "line": 213,
+    "column": 685
+   },
+   "message": "citation key `HELTAI2012110` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Lui2007",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 9750,
+    "length": 69,
+    "line": 213,
+    "column": 685
+   },
+   "message": "citation key `Lui2007` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Zhang20042051",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 9750,
+    "length": 69,
+    "line": 213,
+    "column": 685
+   },
+   "message": "citation key `Zhang20042051` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "FISH1992539",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 9871,
+    "length": 23,
+    "line": 213,
+    "column": 806
+   },
+   "message": "citation key `FISH1992539` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "FISH1994135",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 9871,
+    "length": 23,
+    "line": 213,
+    "column": 806
+   },
+   "message": "citation key `FISH1994135` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "GLOWINSKI1994283",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 9932,
+    "length": 38,
+    "line": 213,
+    "column": 867
+   },
+   "message": "citation key `GLOWINSKI1994283` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "KADAPA20161",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 9932,
+    "length": 38,
+    "line": 213,
+    "column": 867
+   },
+   "message": "citation key `KADAPA20161` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Antonietti2016",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 10141,
+    "length": 27,
+    "line": 215,
+    "column": 153
+   },
+   "message": "citation key `Antonietti2016` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "DiPietroErn2015",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 10203,
+    "length": 38,
+    "line": 215,
+    "column": 215
+   },
+   "message": "citation key `DiPietroErn2015` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "DiPietroErnLemaire2016",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 10203,
+    "length": 38,
+    "line": 215,
+    "column": 215
+   },
+   "message": "citation key `DiPietroErnLemaire2016` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "BeiraoBrezziCangianiEtAl2013",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 10274,
+    "length": 62,
+    "line": 215,
+    "column": 286
+   },
+   "message": "citation key `BeiraoBrezziCangianiEtAl2013` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "BeiraodaVeigaBrezziMariniEtAl2014",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 10274,
+    "length": 62,
+    "line": 215,
+    "column": 286
+   },
+   "message": "citation key `BeiraodaVeigaBrezziMariniEtAl2014` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "BrezziLipnikovSimoncini2005",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 10365,
+    "length": 55,
+    "line": 215,
+    "column": 377
+   },
+   "message": "citation key `BrezziLipnikovSimoncini2005` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "LipnikovManziniShashkov2014",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 10365,
+    "length": 55,
+    "line": 215,
+    "column": 377
+   },
+   "message": "citation key `LipnikovManziniShashkov2014` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Massing:2014aa",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 11439,
+    "length": 51,
+    "line": 218,
+    "column": 754
+   },
+   "message": "citation key `Massing:2014aa` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Johansson:2015aa",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 11439,
+    "length": 51,
+    "line": 218,
+    "column": 754
+   },
+   "message": "citation key `Johansson:2015aa` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "BreSco08",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 17062,
+    "length": 8,
+    "line": 286,
+    "column": 52
+   },
+   "message": "citation key `BreSco08` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "BreSco08",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 20414,
+    "length": 17,
+    "line": 336,
+    "column": 324
+   },
+   "message": "citation key `BreSco08` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Brezis11",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 20414,
+    "length": 17,
+    "line": 336,
+    "column": 324
+   },
+   "message": "citation key `Brezis11` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "BreSco08",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 37696,
+    "length": 8,
+    "line": 699,
+    "column": 52
+   },
+   "message": "citation key `BreSco08` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Hansbo:2003aa",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 39140,
+    "length": 13,
+    "line": 734,
+    "column": 112
+   },
+   "message": "citation key `Hansbo:2003aa` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "BreSco08",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 44186,
+    "length": 8,
+    "line": 853,
+    "column": 188
+   },
+   "message": "citation key `BreSco08` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "BreSco08",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 44857,
+    "length": 8,
+    "line": 868,
+    "column": 87
+   },
+   "message": "citation key `BreSco08` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "BreSco08",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 52950,
+    "length": 8,
+    "line": 1059,
+    "column": 76
+   },
+   "message": "citation key `BreSco08` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "BreSco08",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 54784,
+    "length": 8,
+    "line": 1096,
+    "column": 94
+   },
+   "message": "citation key `BreSco08` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Hansbo:2003aa",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 60591,
+    "length": 13,
+    "line": 1244,
+    "column": 79
+   },
+   "message": "citation key `Hansbo:2003aa` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Brezis11",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 61153,
+    "length": 8,
+    "line": 1253,
+    "column": 208
+   },
+   "message": "citation key `Brezis11` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Brezis11",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 62075,
+    "length": 8,
+    "line": 1283,
+    "column": 122
+   },
+   "message": "citation key `Brezis11` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Brezis11",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 62297,
+    "length": 8,
+    "line": 1284,
+    "column": 32
+   },
+   "message": "citation key `Brezis11` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Brezis11",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 62651,
+    "length": 8,
+    "line": 1297,
+    "column": 11
+   },
+   "message": "citation key `Brezis11` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "BreSco08",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 62921,
+    "length": 8,
+    "line": 1297,
+    "column": 281
+   },
+   "message": "citation key `BreSco08` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "BreSco08",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 65324,
+    "length": 8,
+    "line": 1364,
+    "column": 18
+   },
+   "message": "citation key `BreSco08` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Dokken:2017aa",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 79238,
+    "length": 13,
+    "line": 1564,
+    "column": 394
+   },
+   "message": "citation key `Dokken:2017aa` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "DokkenNS",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 79316,
+    "length": 8,
+    "line": 1564,
+    "column": 472
+   },
+   "message": "citation key `DokkenNS` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Johansson:2015aa",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 79672,
+    "length": 16,
+    "line": 1566,
+    "column": 345
+   },
+   "message": "citation key `Johansson:2015aa` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

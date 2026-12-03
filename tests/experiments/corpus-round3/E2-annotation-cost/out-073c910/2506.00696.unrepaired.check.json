@@ -1,0 +1,313 @@
+{
+ "coverage": 0.048382,
+ "bibliography": {
+  "state": "complete",
+  "entries": 52
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "frontiers_1_.xtex",
+    "offset": 9113,
+    "length": 39,
+    "line": 109,
+    "column": 38
+   },
+   "message": "`@cite(gruber:1995:00,Guizzardi:2005:00)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "frontiers_1_.xtex",
+    "offset": 10249,
+    "length": 45,
+    "line": 119,
+    "column": 67
+   },
+   "message": "`@cite(Farid:2022:ISC-J49,Farid:2025:ISC-JR06)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "frontiers_1_.xtex",
+    "offset": 23239,
+    "length": 59,
+    "line": 199,
+    "column": 47
+   },
+   "message": "`@cite(ISO-IEC-IEEE:2019:00,gruber:1995:00,mohammad:2008:00)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "frontiers_1_.xtex",
+    "offset": 24031,
+    "length": 44,
+    "line": 205,
+    "column": 52
+   },
+   "message": "`@cite(cloutier:2010:00,ISO-IEC-IEEE:2019:00)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "frontiers_1_.xtex",
+    "offset": 24357,
+    "length": 23,
+    "line": 210,
+    "column": 40
+   },
+   "message": "`@cite(Thompson:2022:00)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "frontiers_1_.xtex",
+    "offset": 25456,
+    "length": 27,
+    "line": 223,
+    "column": 121
+   },
+   "message": "`@cite(Schoonenberg:2019:00)` is inside an argument of `\\protect`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "frontiers_1_.xtex",
+    "offset": 25758,
+    "length": 27,
+    "line": 230,
+    "column": 117
+   },
+   "message": "`@cite(Schoonenberg:2019:00)` is inside an argument of `\\protect`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "frontiers_1_.xtex",
+    "offset": 26770,
+    "length": 22,
+    "line": 250,
+    "column": 48
+   },
+   "message": "`@cite(De-Weck:2011:00)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "frontiers_1_.xtex",
+    "offset": 27775,
+    "length": 21,
+    "line": 259,
+    "column": 44
+   },
+   "message": "`@cite(Walden:2015:00)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "frontiers_1_.xtex",
+    "offset": 28578,
+    "length": 35,
+    "line": 268,
+    "column": 44
+   },
+   "message": "`@cite(Hoyle:1998:00,Walden:2015:00)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "frontiers_1_.xtex",
+    "offset": 30623,
+    "length": 21,
+    "line": 293,
+    "column": 45
+   },
+   "message": "`@cite(Walden:2015:00)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "frontiers_1_.xtex",
+    "offset": 31257,
+    "length": 46,
+    "line": 301,
+    "column": 36
+   },
+   "message": "`@cite(Schoonenberg:2019:00,Farid:2022:ISC-J49)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "frontiers_1_.xtex",
+    "offset": 33984,
+    "length": 66,
+    "line": 327,
+    "column": 40
+   },
+   "message": "`@cite(Schoonenberg:2019:00,Farid:2022:ISC-J49,Farid:2016:ISC-BC06)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "frontiers_1_.xtex",
+    "offset": 37577,
+    "length": 25,
+    "line": 364,
+    "column": 131
+   },
+   "message": "`@cite(Farid:2022:ISC-J49)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "frontiers_1_.xtex",
+    "offset": 38114,
+    "length": 25,
+    "line": 368,
+    "column": 131
+   },
+   "message": "`@cite(Farid:2022:ISC-J49)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "frontiers_1_.xtex",
+    "offset": 43298,
+    "length": 27,
+    "line": 455,
+    "column": 37
+   },
+   "message": "`@cite(Schoonenberg:2022:00)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "frontiers_1_.xtex",
+    "offset": 44318,
+    "length": 27,
+    "line": 469,
+    "column": 78
+   },
+   "message": "`@cite(Schoonenberg:2022:00)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "frontiers_1_.xtex",
+    "offset": 48046,
+    "length": 82,
+    "line": 510,
+    "column": 41
+   },
+   "message": "`@cite(Farid:2008:IEM-J04,Schoonenberg:2019:00,Khayal:2018:00,Schoonenberg:2017:01)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "frontiers_1_.xtex",
+    "offset": 49122,
+    "length": 82,
+    "line": 522,
+    "column": 52
+   },
+   "message": "`@cite(Farid:2008:IEM-J04,Schoonenberg:2019:00,Khayal:2018:00,Schoonenberg:2017:01)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

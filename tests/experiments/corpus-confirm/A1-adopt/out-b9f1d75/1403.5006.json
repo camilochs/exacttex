@@ -1,0 +1,45 @@
+{
+ "paper": "1403.5006",
+ "main": "mod946-yan.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "mod946-yan.tex",
+   "converted": true,
+   "citations": 48,
+   "citation_keys": 59,
+   "ids": 75,
+   "refs": 155,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 2
+ },
+ "check_exit": 1,
+ "coverage": 0.045237,
+ "bibliography": {
+  "state": "complete",
+  "entries": 22
+ },
+ "errors": [
+  {
+   "code": "XT1003",
+   "name": "named",
+   "file": "mod946-yan.xtex",
+   "line": 960,
+   "message": "identifier `named` is not declared"
+  },
+  {
+   "code": "XT1003",
+   "name": "named2",
+   "file": "mod946-yan.xtex",
+   "line": 1056,
+   "message": "identifier `named2` is not declared"
+  }
+ ],
+ "advisories": {}
+}

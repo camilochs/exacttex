@@ -1,0 +1,113 @@
+{
+ "paper": "2208.10108",
+ "main": "Clear.tex",
+ "files": [
+  {
+   "file": "Clear.tex",
+   "chars_before": 102027,
+   "chars_after": 101874,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 102027,
+ "chars_after": 101874,
+ "delta_pct": -0.14996030462524626,
+ "unrepaired": {
+  "chars_after": 101874,
+  "chars_before": 102027,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.020082,
+  "bibliography": {
+   "state": "complete",
+   "entries": 339
+  },
+  "errors": 0,
+  "advisories": 6,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.14996030462524626
+ },
+ "stats": {
+  "cite_cmds_live": 43,
+  "cite_keys_live": 100,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 4,
+  "other_cite_cmds": 0,
+  "labels_live": 51,
+  "labels_outside_grammar": 0,
+  "refs_live": 0,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 98,
+  "float_envs": 11,
+  "cite_cmds_annotated": 33,
+  "cite_keys_annotated": 68,
+  "ids_annotated": 51,
+  "refs_annotated": 0,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 6,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "Clear.tex",
+   "line": 1309,
+   "token": "@cite(letten2019mechanistic)",
+   "wrapper": "?",
+   "context": "\\par{\\color{black} To understand the maintenance of biodiversity observed in a realistic scenario, recently, an increasing trend has been observed to study ecol"
+  },
+  {
+   "file": "Clear.tex",
+   "line": 1309,
+   "token": "@cite(levine2017beyond)",
+   "wrapper": "?",
+   "context": "\\par{\\color{black} To understand the maintenance of biodiversity observed in a realistic scenario, recently, an increasing trend has been observed to study ecol"
+  },
+  {
+   "file": "Clear.tex",
+   "line": 1309,
+   "token": "@cite(grilli2017higher)",
+   "wrapper": "?",
+   "context": "\\par{\\color{black} To understand the maintenance of biodiversity observed in a realistic scenario, recently, an increasing trend has been observed to study ecol"
+  },
+  {
+   "file": "Clear.tex",
+   "line": 1309,
+   "token": "@cite(letten2019mechanistic)",
+   "wrapper": "?",
+   "context": "\\par{\\color{black} To understand the maintenance of biodiversity observed in a realistic scenario, recently, an increasing trend has been observed to study ecol"
+  },
+  {
+   "file": "Clear.tex",
+   "line": 1311,
+   "token": "@cite(grilli2017higher)",
+   "wrapper": "?",
+   "context": "\\par Furthermore, in the present article, HOIs are fully characterized by the pairwise interaction without adding new parameters and making this model empirical"
+  },
+  {
+   "file": "Clear.tex",
+   "line": 1311,
+   "token": "@cite(buss1979competitive,sinervo1996rock,paquin1983relative,kerr2002local,allesina2011competitive)",
+   "wrapper": "?",
+   "context": "\\par Furthermore, in the present article, HOIs are fully characterized by the pairwise interaction without adding new parameters and making this model empirical"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.020082,
+ "bibliography": {
+  "state": "complete",
+  "entries": 339
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

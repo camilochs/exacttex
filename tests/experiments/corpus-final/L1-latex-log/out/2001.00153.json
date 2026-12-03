@@ -1,0 +1,27 @@
+{
+ "paper": "2001.00153",
+ "main": "two_ecai.tex",
+ "exit": 0,
+ "secs": 1.6,
+ "pdf": true,
+ "log": true,
+ "shipped_bbl": true,
+ "latex_errors": 0,
+ "undefined_references": [],
+ "undefined_citations": [],
+ "labels_defined_twice": [
+  "fig:subfig:a",
+  "sub@fig:subfig:a"
+ ],
+ "aux_labels": {
+  "overall": "figure.1",
+  "network": "figure.2",
+  "fig:subfig:a": "subfigure.4.2",
+  "train": "figure.3",
+  "res_1": "table.1",
+  "res_2": "table.2",
+  "param": "table.3",
+  "Visualization": "figure.4",
+  "A-distance": "table.4"
+ }
+}

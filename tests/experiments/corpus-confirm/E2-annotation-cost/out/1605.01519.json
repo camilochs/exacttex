@@ -1,0 +1,85 @@
+{
+ "paper": "1605.01519",
+ "main": "EntropicConvergenceArXivFull.tex",
+ "files": [
+  {
+   "file": "EntropicConvergenceArXivFull.tex",
+   "chars_before": 69103,
+   "chars_after": 68998,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 69103,
+ "chars_after": 68998,
+ "delta_pct": -0.1519470934691692,
+ "unrepaired": {
+  "chars_after": 68998,
+  "chars_before": 69103,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.017682,
+  "bibliography": {
+   "state": "complete",
+   "entries": 2
+  },
+  "errors": 0,
+  "advisories": 2,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.1519470934691692
+ },
+ "stats": {
+  "cite_cmds_live": 2,
+  "cite_keys_live": 2,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 35,
+  "labels_outside_grammar": 0,
+  "refs_live": 56,
+  "refs_outside_grammar": 2,
+  "other_ref_cmds": 0,
+  "float_envs": 2,
+  "cite_cmds_annotated": 2,
+  "cite_keys_annotated": 2,
+  "ids_annotated": 35,
+  "refs_annotated": 52,
+  "inputs_root": 1,
+  "inputs_imported": 0,
+  "inputs_left": 1,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 2,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "EntropicConvergenceArXivFull.tex",
+   "line": 614,
+   "token": "@ref(exmpSumMod2)",
+   "wrapper": "NBF",
+   "context": "\\VStw{}\\NBF{Example~\\ref{exmpSumMod2}.  $\\GA(\\sib)$: sum over $\\F_2$. Convergence.}"
+  },
+  {
+   "file": "EntropicConvergenceArXivFull.tex",
+   "line": 646,
+   "token": "@ref(exmpMaxPS)",
+   "wrapper": "NBF",
+   "context": "\\VStw{}\\NBF{Example~\\ref{exmpMaxPS}. Maximal prefix-suffix ($\\maxPS$): $\\vphb$. Convergence.}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.017682,
+ "bibliography": {
+  "state": "complete",
+  "entries": 2
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

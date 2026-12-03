@@ -1,0 +1,407 @@
+{
+ "paper": "1909.02852",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 12,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "abstract.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "intoduction.tex",
+   "converted": true,
+   "citations": 11,
+   "citation_keys": 11,
+   "ids": 1,
+   "refs": 9,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "overview.tex",
+   "converted": true,
+   "citations": 7,
+   "citation_keys": 7,
+   "ids": 8,
+   "refs": 3,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "LinkFree.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 6,
+   "refs": 30,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "SOFT.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 7,
+   "refs": 23,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "mm.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "results.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 5,
+   "ids": 2,
+   "refs": 11,
+   "imports": 0,
+   "left": 5,
+   "reason": ""
+  },
+  {
+   "file": "related_work.tex",
+   "converted": true,
+   "citations": 11,
+   "citation_keys": 11,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "appendix_terminology.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 5,
+   "refs": 6,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "link_free_correctness_gali.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 2,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "soft_correctness_gali.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 3,
+   "imports": 0,
+   "left": 4,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 10,
+  "\\input is converted in the root file only": 10
+ },
+ "check_exit": 0,
+ "coverage": 0.0209,
+ "bibliography": {
+  "state": "complete",
+  "entries": 48
+ },
+ "errors": [],
+ "advisories": {
+  "XT2004": 32
+ },
+ "advisory_items": [
+  {
+   "code": "XT2004",
+   "name": "line:stateMethods",
+   "file": "SOFT.xtex",
+   "line": 78,
+   "message": "identifier `line:stateMethods` is declared by no `\\label` the check reads; a `\\label{line:stateMethods}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX"
+  },
+  {
+   "code": "XT2004",
+   "name": "code:last_psuedo",
+   "file": "SOFT.xtex",
+   "line": 78,
+   "message": "identifier `code:last_psuedo` is declared by no `\\label` the check reads; a `\\label{code:last_psuedo}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX"
+  },
+  {
+   "code": "XT2004",
+   "name": "code.soft_insert_find",
+   "file": "SOFT.xtex",
+   "line": 157,
+   "message": "identifier `code.soft_insert_find` is declared by no `\\label` the check reads; a `\\label{code.soft_insert_find}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX"
+  },
+  {
+   "code": "XT2004",
+   "name": "code.soft_link_node",
+   "file": "SOFT.xtex",
+   "line": 165,
+   "message": "identifier `code.soft_link_node` is declared by no `\\label` the check reads; a `\\label{code.soft_link_node}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX"
+  },
+  {
+   "code": "XT2004",
+   "name": "code.soft_init_pnode",
+   "file": "SOFT.xtex",
+   "line": 168,
+   "message": "identifier `code.soft_init_pnode` is declared by no `\\label` the check reads; a `\\label{code.soft_init_pnode}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX"
+  },
+  {
+   "code": "XT2004",
+   "name": "code.soft_complete_insert",
+   "file": "SOFT.xtex",
+   "line": 168,
+   "message": "identifier `code.soft_complete_insert` is declared by no `\\label` the check reads; a `\\label{code.soft_complete_insert}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX"
+  },
+  {
+   "code": "XT2004",
+   "name": "code.soft_init_pnode",
+   "file": "SOFT.xtex",
+   "line": 170,
+   "message": "identifier `code.soft_init_pnode` is declared by no `\\label` the check reads; a `\\label{code.soft_init_pnode}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX"
+  },
+  {
+   "code": "XT2004",
+   "name": "code.soft_complete_insert",
+   "file": "SOFT.xtex",
+   "line": 171,
+   "message": "identifier `code.soft_complete_insert` is declared by no `\\label` the check reads; a `\\label{code.soft_complete_insert}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX"
+  },
+  {
+   "code": "XT2004",
+   "name": "code.soft_mark_node",
+   "file": "SOFT.xtex",
+   "line": 224,
+   "message": "identifier `code.soft_mark_node` is declared by no `\\label` the check reads; a `\\label{code.soft_mark_node}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX"
+  },
+  {
+   "code": "XT2004",
+   "name": "code.trim_unlink_cas",
+   "file": "LinkFree.xtex",
+   "line": 30,
+   "message": "identifier `code.trim_unlink_cas` is declared by no `\\label` the check reads; a `\\label{code.trim_unlink_cas}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX"
+  },
+  {
+   "code": "XT2004",
+   "name": "code.trim_flush",
+   "file": "LinkFree.xtex",
+   "line": 30,
+   "message": "identifier `code.trim_flush` is declared by no `\\label` the check reads; a `\\label{code.trim_flush}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX"
+  },
+  {
+   "code": "XT2004",
+   "name": "code.call_trim",
+   "file": "LinkFree.xtex",
+   "line": 35,
+   "message": "identifier `code.call_trim` is declared by no `\\label` the check reads; a `\\label{code.call_trim}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX"
+  },
+  {
+   "code": "XT2004",
+   "name": "code.lf_start_loop",
+   "file": "LinkFree.xtex",
+   "line": 65,
+   "message": "identifier `code.lf_start_loop` is declared by no `\\label` the check reads; a `\\label{code.lf_start_loop}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX"
+  },
+  {
+   "code": "XT2004",
+   "name": "code.lf_end_loop",
+   "file": "LinkFree.xtex",
+   "line": 65,
+   "message": "identifier `code.lf_end_loop` is declared by no `\\label` the check reads; a `\\label{code.lf_end_loop}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX"
+  },
+  {
+   "code": "XT2004",
+   "name": "code.lf_key_not_found",
+   "file": "LinkFree.xtex",
+   "line": 66,
+   "message": "identifier `code.lf_key_not_found` is declared by no `\\label` the check reads; a `\\label{code.lf_key_not_found}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX"
+  },
+  {
+   "code": "XT2004",
+   "name": "code.lf_node_deleted",
+   "file": "LinkFree.xtex",
+   "line": 67,
+   "message": "identifier `code.lf_node_deleted` is declared by no `\\label` the check reads; a `\\label{code.lf_node_deleted}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX"
+  },
+  {
+   "code": "XT2004",
+   "name": "code.lf_node_exists",
+   "file": "LinkFree.xtex",
+   "line": 69,
+   "message": "identifier `code.lf_node_exists` is declared by no `\\label` the check reads; a `\\label{code.lf_node_exists}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX"
+  },
+  {
+   "code": "XT2004",
+   "name": "code.insert_find",
+   "file": "LinkFree.xtex",
+   "line": 92,
+   "message": "identifier `code.insert_find` is declared by no `\\label` the check reads; a `\\label{code.insert_find}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX"
+  },
+  {
+   "code": "XT2004",
+   "name": "code.make_node_invalid",
+   "file": "LinkFree.xtex",
+   "line": 95,
+   "message": "identifier `code.make_node_invalid` is declared by no `\\label` the check reads; a `\\label{code.make_node_invalid}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX"
+  },
+  {
+   "code": "XT2004",
+   "name": "code.init_next",
+   "file": "LinkFree.xtex",
+   "line": 98,
+   "message": "identifier `code.init_next` is declared by no `\\label` the check reads; a `\\label{code.init_next}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX"
+  },
+  {
+   "code": "XT2004",
+   "name": "code.insert_cas",
+   "file": "LinkFree.xtex",
+   "line": 98,
+   "message": "identifier `code.insert_cas` is declared by no `\\label` the check reads; a `\\label{code.insert_cas}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX"
+  },
+  {
+   "code": "XT2004",
+   "name": "code.insert_make_valid",
+   "file": "LinkFree.xtex",
+   "line": 100,
+   "message": "identifier `code.insert_make_valid` is declared by no `\\label` the check reads; a `\\label{code.insert_make_valid}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX"
+  },
+  {
+   "code": "XT2004",
+   "name": "code.lf_insert_node_exists",
+   "file": "LinkFree.xtex",
+   "line": 103,
+   "message": "identifier `code.lf_insert_node_exists` is declared by no `\\label` the check reads; a `\\label{code.lf_insert_node_exists}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX"
+  },
+  {
+   "code": "XT2004",
+   "name": "code.lf_insert_node_exists_returning_false",
+   "file": "LinkFree.xtex",
+   "line": 103,
+   "message": "identifier `code.lf_insert_node_exists_returning_false` is declared by no `\\label` the check reads; a `\\label{code.lf_insert_node_exists_returning_false}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX"
+  },
+  {
+   "code": "XT2004",
+   "name": "code.remove_find",
+   "file": "LinkFree.xtex",
+   "line": 145,
+   "message": "identifier `code.remove_find` is declared by no `\\label` the check reads; a `\\label{code.remove_find}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX"
+  },
+  {
+   "code": "XT2004",
+   "name": "code.logically_remove",
+   "file": "LinkFree.xtex",
+   "line": 147,
+   "message": "identifier `code.logically_remove` is declared by no `\\label` the check reads; a `\\label{code.logically_remove}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX"
+  },
+  {
+   "code": "XT2004",
+   "name": "code.remove_make_valid",
+   "file": "LinkFree.xtex",
+   "line": 151,
+   "message": "identifier `code.remove_make_valid` is declared by no `\\label` the check reads; a `\\label{code.remove_make_valid}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX"
+  },
+  {
+   "code": "XT2004",
+   "name": "code.logically_remove",
+   "file": "LinkFree.xtex",
+   "line": 151,
+   "message": "identifier `code.logically_remove` is declared by no `\\label` the check reads; a `\\label{code.logically_remove}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX"
+  },
+  {
+   "code": "XT2004",
+   "name": "code.remove_make_valid",
+   "file": "LinkFree.xtex",
+   "line": 153,
+   "message": "identifier `code.remove_make_valid` is declared by no `\\label` the check reads; a `\\label{code.remove_make_valid}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX"
+  },
+  {
+   "code": "XT2004",
+   "name": "code.remove_make_valid",
+   "file": "LinkFree.xtex",
+   "line": 153,
+   "message": "identifier `code.remove_make_valid` is declared by no `\\label` the check reads; a `\\label{code.remove_make_valid}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX"
+  },
+  {
+   "code": "XT2004",
+   "name": "code.logically_remove",
+   "file": "LinkFree.xtex",
+   "line": 153,
+   "message": "identifier `code.logically_remove` is declared by no `\\label` the check reads; a `\\label{code.logically_remove}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX"
+  },
+  {
+   "code": "XT2004",
+   "name": "code.logically_remove",
+   "file": "LinkFree.xtex",
+   "line": 153,
+   "message": "identifier `code.logically_remove` is declared by no `\\label` the check reads; a `\\label{code.logically_remove}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX"
+  }
+ ],
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "abstract.tex": "identical",
+  "intoduction.tex": "identical",
+  "overview.tex": "identical",
+  "LinkFree.tex": "identical",
+  "SOFT.tex": "identical",
+  "mm.tex": "identical",
+  "results.tex": "identical",
+  "related_work.tex": "identical",
+  "conclusion.tex": "identical",
+  "appendix_terminology.tex": "identical",
+  "link_free_correctness_gali.tex": "identical",
+  "soft_correctness_gali.tex": "identical"
+ }
+}

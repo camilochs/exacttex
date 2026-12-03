@@ -1,0 +1,89 @@
+{
+ "coverage": 0.036406,
+ "bibliography": {
+  "state": "complete",
+  "entries": 61
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "content/06_evaluation.xtex",
+    "offset": 10999,
+    "length": 31,
+    "line": 70,
+    "column": 1
+   },
+   "message": "`@id(fig:coverage_time_abstract)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "content/06_evaluation.xtex",
+    "offset": 11163,
+    "length": 31,
+    "line": 75,
+    "column": 1
+   },
+   "message": "`@id(fig:coverage_time_detailed)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "content/05_use_case.xtex",
+    "offset": 3895,
+    "length": 15,
+    "line": 27,
+    "column": 1
+   },
+   "message": "`@id(fig:fsm_l1)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "content/05_use_case.xtex",
+    "offset": 4029,
+    "length": 15,
+    "line": 31,
+    "column": 1
+   },
+   "message": "`@id(fig:fsm_l2)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "content/05_use_case.xtex",
+    "offset": 4121,
+    "length": 19,
+    "line": 35,
+    "column": 1
+   },
+   "message": "`@id(fig:fsm_legend)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

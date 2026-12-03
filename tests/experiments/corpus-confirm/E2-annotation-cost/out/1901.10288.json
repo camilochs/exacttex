@@ -1,0 +1,603 @@
+{
+ "paper": "1901.10288",
+ "main": "vizing_sdp.tex",
+ "files": [
+  {
+   "file": "vizing_sdp.tex",
+   "chars_before": 131571,
+   "chars_after": 131460,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 131571,
+ "chars_after": 131460,
+ "delta_pct": -0.08436509565177737,
+ "unrepaired": {
+  "chars_after": 131382,
+  "chars_before": 131571,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.018728,
+  "bibliography": {
+   "state": "complete",
+   "entries": 27
+  },
+  "errors": 0,
+  "advisories": 1,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.14364867638005335
+ },
+ "stats": {
+  "cite_cmds_live": 30,
+  "cite_keys_live": 32,
+  "cite_with_optarg_or_star": 2,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 63,
+  "labels_outside_grammar": 0,
+  "refs_live": 90,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 83,
+  "float_envs": 5,
+  "cite_cmds_annotated": 25,
+  "cite_keys_annotated": 27,
+  "ids_annotated": 37,
+  "refs_annotated": 43,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 76,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "vizing_sdp.tex",
+   "line": 217,
+   "token": "@cite(vizing)",
+   "wrapper": "?",
+   "context": "\\begin{conjecture}[Vizing \\cite{vizing}, 1968]\\label{conjecture:vizing}"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1347,
+   "token": "@ref(proposition:IG)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Proposition~\\ref{proposition:IG}]"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1361,
+   "token": "@ref(pro:domSetk_kCover_Gammak)",
+   "wrapper": "?",
+   "context": "holds in this case. By Proposition~\\ref{pro:domSetk_kCover_Gammak},"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1377,
+   "token": "@ref(pro:domSetk_kCover_Gammak)",
+   "wrapper": "?",
+   "context": "hence with Proposition~\\ref{pro:domSetk_kCover_Gammak} we see that"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1391,
+   "token": "@id(lem:eggPrimeZero_kGeqnG)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}\\label{lem:eggPrimeZero_kGeqnG}"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1392,
+   "token": "@id(eq:1MinuseG)",
+   "wrapper": "?",
+   "context": "\\label{eq:1MinuseG}"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1396,
+   "token": "@ref(lem:HilbertsNullstellensatz)",
+   "wrapper": "?",
+   "context": "We will use Hilbert's Nullstellensatz Theorem~\\ref{lem:HilbertsNullstellensatz} for $f(e_\\cG) = e_{gg'}$. Let $e^{\\ast}_\\cG$ be a common zero of \\eqref{eq:eij-f"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1396,
+   "token": "@ref(lem:HilbertsNullstellensatz)",
+   "wrapper": "?",
+   "context": "We will use Hilbert's Nullstellensatz Theorem~\\ref{lem:HilbertsNullstellensatz} for $f(e_\\cG) = e_{gg'}$. Let $e^{\\ast}_\\cG$ be a common zero of \\eqref{eq:eij-f"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1402,
+   "token": "@id(lem:eggPrimeZero_kGeqnGMinus1)",
+   "wrapper": "?",
+   "context": "\\begin{conjecture}\\label{lem:eggPrimeZero_kGeqnGMinus1}"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1405,
+   "token": "@ref(lem:eggPrimeZero_kGeqnGMinus1)",
+   "wrapper": "todo",
+   "context": "\\todo[inline]{Conjecture~\\ref{lem:eggPrimeZero_kGeqnGMinus1} is not needed at the moment, but the proof can be done analogously to the one of Lemma~\\ref{lem:egg"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1405,
+   "token": "@ref(lem:eggPrimeZero_kGeqnG)",
+   "wrapper": "?",
+   "context": "\\todo[inline]{Conjecture~\\ref{lem:eggPrimeZero_kGeqnGMinus1} is not needed at the moment, but the proof can be done analogously to the one of Lemma~\\ref{lem:egg"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1409,
+   "token": "@id(lem:prod1Minusxghj_kGeqnG_kHeqnHMinusi)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}\\label{lem:prod1Minusxghj_kGeqnG_kHeqnHMinusi}"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1417,
+   "token": "@ref(lem:HilbertsNullstellensatz)",
+   "wrapper": "?",
+   "context": "We use Hilbert's Nullstellensatz Theorem~\\ref{lem:HilbertsNullstellensatz} for $f(e_\\cG \\cup e_\\cH \\cup x_{\\cG\\Box\\cH}) = \\prod_{j=1}^{i+1} (1-x_{gh_{j}})$. Let"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1417,
+   "token": "@ref(lem:eggPrimeZero_kGeqnG)",
+   "wrapper": "?",
+   "context": "We use Hilbert's Nullstellensatz Theorem~\\ref{lem:HilbertsNullstellensatz} for $f(e_\\cG \\cup e_\\cH \\cup x_{\\cG\\Box\\cH}) = \\prod_{j=1}^{i+1} (1-x_{gh_{j}})$. Let"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1419,
+   "token": "@id(eq:IdealEquationSimplifiedProofProd1MinusxghIsZero)",
+   "wrapper": "?",
+   "context": "\\label{eq:IdealEquationSimplifiedProofProd1MinusxghIsZero}"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1436,
+   "token": "@ref(lem:HilbertsNullstellensatz)",
+   "wrapper": "?",
+   "context": "This is a contradiction because in each of the products the sum is at least one, because in the factor for $j$ the summand for $h=h'_{jg} \\not \\in S$ is $e^{\\as"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1436,
+   "token": "@ref(lem:IsosRadical)",
+   "wrapper": "?",
+   "context": "This is a contradiction because in each of the products the sum is at least one, because in the factor for $j$ the summand for $h=h'_{jg} \\not \\in S$ is $e^{\\as"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1439,
+   "token": "@id(lem:prodxghj_kGeqnG_kHeqnHMinusi)",
+   "wrapper": "?",
+   "context": "\\begin{corollary}\\label{lem:prodxghj_kGeqnG_kHeqnHMinusi}"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1448,
+   "token": "@ref(lem:prod1Minusxghj_kGeqnG_kHeqnHMinusi)",
+   "wrapper": "?",
+   "context": "This corollary easily follows from Lemma~\\ref{lem:prod1Minusxghj_kGeqnG_kHeqnHMinusi} and the fact that"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1458,
+   "token": "@ref(lem:prodxghj_kGeqnG_kHeqnHMinusi)",
+   "wrapper": "?",
+   "context": "In particular for $k_\\cG = n_\\cG \\geq 2$ and $k_\\cH = n_\\cH - 1$  Lemma~\\ref{lem:prodxghj_kGeqnG_kHeqnHMinusi} implies"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1462,
+   "token": "@ref(lem:prodxghj_kGeqnG_kHeqnHMinusi)",
+   "wrapper": "?",
+   "context": "for all  $g \\in V(\\cG)$ and all $\\{h, h'\\} \\subseteq V(\\cH)$ and for $k_\\cH = n_\\cH - 2$ Lemma~\\ref{lem:prodxghj_kGeqnG_kHeqnHMinusi} implies"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1503,
+   "token": "@id(lem:ProdOfSumsAsSumOfSums)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}\\label{lem:ProdOfSumsAsSumOfSums}"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1512,
+   "token": "@ref(lem:ProdOfSumsAsSumOfSums)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Lemma~\\ref{lem:ProdOfSumsAsSumOfSums}]"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1529,
+   "token": "@ref(lem:ProdOfSumsAsSumOfSums)",
+   "wrapper": "?",
+   "context": "From a high-level point of view Lemma~\\ref{lem:ProdOfSumsAsSumOfSums} allows us to replace products of sums by sums of sums. This will become very handy in proo"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1534,
+   "token": "@id(lem:reduceSigTooLarge)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}\\label{lem:reduceSigTooLarge}"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1542,
+   "token": "@ref(lem:reduceSigTooLarge)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Lemma~\\ref{lem:reduceSigTooLarge}]"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1547,
+   "token": "@ref(lem:prodxghj_kGeqnG_kHeqnHMinusi)",
+   "wrapper": "?",
+   "context": "and with Lemma~\\ref{lem:prodxghj_kGeqnG_kHeqnHMinusi} we can reformulate this to"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1576,
+   "token": "@ref(thm:sosCertificaten_kGeqnG_kHeqnHminus1_easy)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorem~\\ref{thm:sosCertificaten_kGeqnG_kHeqnHminus1_easy}]"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1577,
+   "token": "@ref(lem:reduceSigTooLarge)",
+   "wrapper": "?",
+   "context": "The polynomials $s_g$ can alternatively be represented as $s_g = \\SigSubset{1} - k_\\cH$. Because of Lemma~\\ref{lem:reduceSigTooLarge} and Lemma~\\ref{lem:ProdOfS"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1577,
+   "token": "@ref(lem:ProdOfSumsAsSumOfSums)",
+   "wrapper": "?",
+   "context": "The polynomials $s_g$ can alternatively be represented as $s_g = \\SigSubset{1} - k_\\cH$. Because of Lemma~\\ref{lem:reduceSigTooLarge} and Lemma~\\ref{lem:ProdOfS"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1596,
+   "token": "@ref(thm:sosCertificaten_kGeqnG_kHeqnHminus2_easy)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorem~\\ref{thm:sosCertificaten_kGeqnG_kHeqnHminus2_easy}]"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1597,
+   "token": "@ref(lem:reduceSigTooLarge)",
+   "wrapper": "?",
+   "context": "The polynomials $s_g$ can alternatively be represented as $s_g = \\alpha + \\beta\\SigSubset{1} +\\gamma\\SigSubset{2}$. Because of Lemma~\\ref{lem:reduceSigTooLarge}"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1597,
+   "token": "@ref(lem:ProdOfSumsAsSumOfSums)",
+   "wrapper": "?",
+   "context": "The polynomials $s_g$ can alternatively be represented as $s_g = \\alpha + \\beta\\SigSubset{1} +\\gamma\\SigSubset{2}$. Because of Lemma~\\ref{lem:reduceSigTooLarge}"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1722,
+   "token": "@ref(con:sosCertificaten_kGeqnG_kHeqnHminusi_easy)",
+   "wrapper": "?",
+   "context": "The proof of Conjecture~\\ref{con:sosCertificaten_kGeqnG_kHeqnHminusi_easy} could be very similar to the one of Theorem~\\ref{thm:sosCertificaten_kGeqnG_kHeqnHmin"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1722,
+   "token": "@ref(thm:sosCertificaten_kGeqnG_kHeqnHminus2_easy)",
+   "wrapper": "?",
+   "context": "The proof of Conjecture~\\ref{con:sosCertificaten_kGeqnG_kHeqnHminusi_easy} could be very similar to the one of Theorem~\\ref{thm:sosCertificaten_kGeqnG_kHeqnHmin"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1722,
+   "token": "@ref(lem:ProdOfSumsAsSumOfSums)",
+   "wrapper": "?",
+   "context": "The proof of Conjecture~\\ref{con:sosCertificaten_kGeqnG_kHeqnHminusi_easy} could be very similar to the one of Theorem~\\ref{thm:sosCertificaten_kGeqnG_kHeqnHmin"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1722,
+   "token": "@ref(lem:prodxghj_kGeqnG_kHeqnHMinusi)",
+   "wrapper": "?",
+   "context": "The proof of Conjecture~\\ref{con:sosCertificaten_kGeqnG_kHeqnHminusi_easy} could be very similar to the one of Theorem~\\ref{thm:sosCertificaten_kGeqnG_kHeqnHmin"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1742,
+   "token": "@id(thm:sosCertificaten_kGeqnG_kHeqnHminus1)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}\\label{thm:sosCertificaten_kGeqnG_kHeqnHminus1}"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1751,
+   "token": "@id(systemOfEquations_kEqualsn_kPrimeEqualsnPrimeMinusOne)",
+   "wrapper": "?",
+   "context": "\\label{systemOfEquations_kEqualsn_kPrimeEqualsnPrimeMinusOne}"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1761,
+   "token": "@ref(thm:sosCertificaten_kGeqnG_kHeqnHminus1_easy)",
+   "wrapper": "?",
+   "context": "In Theorem \\ref{thm:sosCertificaten_kGeqnG_kHeqnHminus1_easy} we have already determined a $1$-sos certificate of $f^{\\ast}$ with $s_g$, so we know that $\\sum_{"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1780,
+   "token": "@ref(thm:sosCertificaten_kGeqnG_kHeqnHminus1)",
+   "wrapper": "?",
+   "context": "Theorem \\ref{thm:sosCertificaten_kGeqnG_kHeqnHminus1} requires the solution to a system of equations. It is possible to obtain the solution in the following exp"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1802,
+   "token": "@id(thm:sosCertificaten_kGeqnG_kHeqnHminus2)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}\\label{thm:sosCertificaten_kGeqnG_kHeqnHminus2}"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1811,
+   "token": "@id(systemOfEquations_kEqualsn_kPrimeEqualsnPrimeMinusTwo)",
+   "wrapper": "?",
+   "context": "\\label{systemOfEquations_kEqualsn_kPrimeEqualsnPrimeMinusTwo}"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1826,
+   "token": "@ref(thm:sosCertificaten_kGeqnG_kHeqnHminus2)",
+   "wrapper": "?",
+   "context": "The proof is done analogously to the proof of Theorem~\\ref{thm:sosCertificaten_kGeqnG_kHeqnHminus2},"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1831,
+   "token": "@ref(thm:sosCertificaten_kGeqnG_kHeqnHminus2_easy)",
+   "wrapper": "?",
+   "context": "where the $s_i$ are those from Theorem~\\ref{thm:sosCertificaten_kGeqnG_kHeqnHminus2_easy}. Towards that end we first simplify notation and express the $s'_i$ in"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1831,
+   "token": "@ref(thm:sosCertificaten_kGeqnG_kHeqnHminus2_easy)",
+   "wrapper": "?",
+   "context": "where the $s_i$ are those from Theorem~\\ref{thm:sosCertificaten_kGeqnG_kHeqnHminus2_easy}. Towards that end we first simplify notation and express the $s'_i$ in"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1841,
+   "token": "@id(lem:ideal-square-sum-lift-gen)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}\\label{lem:ideal-square-sum-lift-gen}"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1910,
+   "token": "@cite(coxetal)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}{Hilbert's Nullstellensatz \\cite{coxetal}} A system of"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1925,
+   "token": "@cite(xx)",
+   "wrapper": "?",
+   "context": "computed via linear algebra \\cite{xx}). In this section, we will"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1947,
+   "token": "@ref(def:IGHsdp)",
+   "wrapper": "?",
+   "context": "$\\Iviz^{n_\\cG,k_\\cG,n_\\cH,k_\\cH}$ of Definition~\\ref{def:IGHsdp}."
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1949,
+   "token": "@id(proposition:IGHnulla)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}\\label{proposition:IGHnulla}"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 1970,
+   "token": "@ref(proposition:IG)",
+   "wrapper": "?",
+   "context": "Proposition~\\ref{proposition:IG}, we map the graphs $G$ and $H$, and dominating sets"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 2018,
+   "token": "@ref(pro:domSetk_kCover_Gammak)",
+   "wrapper": "?",
+   "context": "Proposition~\\ref{pro:domSetk_kCover_Gammak} we see that $\\gamma(G) = k_\\cG$"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 2030,
+   "token": "@id(cor:IGHnulla)",
+   "wrapper": "?",
+   "context": "\\begin{corollary}\\label{cor:IGHnulla} The variety associated with"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 2037,
+   "token": "@id(lem:nulla_sqr_free)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}\\label{lem:nulla_sqr_free} Let"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 2093,
+   "token": "@ref(lem:nulla_sqr_free)",
+   "wrapper": "?",
+   "context": "These results are atrocious, but Lemma \\ref{lem:nulla_sqr_free} allows us to reduce the size of the linear system by assuming that the coefficients are square-f"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 2274,
+   "token": "@id(def:kcvr)",
+   "wrapper": "?",
+   "context": "\\begin{definition}\\label{def:kcvr} A graph $C$ is a \\emph{$k$-cover} if"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 2318,
+   "token": "@id(pro:domSetk_kCover_Gammak)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}\\label{pro:domSetk_kCover_Gammak} Given a graph $G$"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 2373,
+   "token": "@ref(remark:fixed-xg)",
+   "wrapper": "?",
+   "context": "Remark~\\ref{remark:fixed-xg} below."
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 2387,
+   "token": "@id(def:IG)",
+   "wrapper": "?",
+   "context": "\\begin{definition}\\label{def:IG}"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 2390,
+   "token": "@ref(def:IG)",
+   "wrapper": "?",
+   "context": "in Defintion~\\ref{def:IG} not only $n_\\cG$ and $k_\\cG$ are fixed,"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 2403,
+   "token": "@id(eq:graphs-G-fix)",
+   "wrapper": "?",
+   "context": "\\label{eq:graphs-G-fix}"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 2420,
+   "token": "@ref(def:IG)",
+   "wrapper": "?",
+   "context": "Definition~\\ref{def:IG} will be also used for our graphs~$H$. To be"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 2429,
+   "token": "@id(remark:fixed-xg)",
+   "wrapper": "?",
+   "context": "\\begin{remark}\\label{remark:fixed-xg}"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 2430,
+   "token": "@ref(def:IG)",
+   "wrapper": "?",
+   "context": "In Definition~\\ref{def:IG} we have fixed the dominating set~$D_\\cG$"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 2439,
+   "token": "@ref(def:IG)",
+   "wrapper": "?",
+   "context": "With the notation of Definition~\\ref{def:IG} and with"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 2446,
+   "token": "@id(eq:graphs-G)",
+   "wrapper": "?",
+   "context": "\\label{eq:graphs-G}"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 2474,
+   "token": "@ref(def:IG)",
+   "wrapper": "?",
+   "context": "Definition~\\ref{def:IG} corresponds to fixing each of the variables"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 2478,
+   "token": "@ref(def:IG)",
+   "wrapper": "?",
+   "context": "Definition~\\ref{def:IG} simplifies to $\\K[e_\\cG]$."
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 2489,
+   "token": "@id(proposition:IG)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}\\label{proposition:IG}"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 2496,
+   "token": "@ref(proposition:IG)",
+   "wrapper": "?",
+   "context": "Proposition~\\ref{proposition:IG} expresses all of the graphs in $n_\\cG$ and $n_\\cH$"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 2511,
+   "token": "@id(def:IGHsdp)",
+   "wrapper": "?",
+   "context": "\\begin{definition}\\label{def:IGHsdp}"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 2524,
+   "token": "@id(eq:graphs-GH)",
+   "wrapper": "?",
+   "context": "\\label{eq:graphs-GH}"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 2559,
+   "token": "@ref(def:IGHsdp)",
+   "wrapper": "?",
+   "context": "Definition~\\ref{def:IGHsdp}) consists of product graphs that contain a"
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 2568,
+   "token": "@ref(proposition:IG)",
+   "wrapper": "?",
+   "context": "Proposition~\\ref{proposition:IG} and the proof of it."
+  },
+  {
+   "file": "vizing_sdp.tex",
+   "line": 2569,
+   "token": "@id(proposition:I-corresponding-GH)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}\\label{proposition:I-corresponding-GH}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.018717,
+ "bibliography": {
+  "state": "complete",
+  "entries": 27
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,116 @@
+{
+ "paper": "1605.00448",
+ "main": "cascaded-spam-detection.tex",
+ "files": [
+  {
+   "file": "cascaded-spam-detection.tex",
+   "chars_before": 83636,
+   "chars_after": 83534,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 83636,
+ "chars_after": 83534,
+ "delta_pct": -0.12195705198718255,
+ "unrepaired": {
+  "chars_after": 83522,
+  "chars_before": 83636,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.03034,
+  "bibliography": {
+   "state": "complete",
+   "entries": 45
+  },
+  "errors": 3,
+  "advisories": 0,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.13630494045626285
+ },
+ "stats": {
+  "cite_cmds_live": 65,
+  "cite_keys_live": 81,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 5,
+  "other_cite_cmds": 0,
+  "labels_live": 38,
+  "labels_outside_grammar": 0,
+  "refs_live": 33,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 12,
+  "float_envs": 25,
+  "cite_cmds_annotated": 60,
+  "cite_keys_annotated": 62,
+  "ids_annotated": 34,
+  "refs_annotated": 32,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 5,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [
+  {
+   "code": "XT1001",
+   "name": "fig:fig5",
+   "file": "cascaded-spam-detection.xtex",
+   "line": 356,
+   "message": "identifier `fig:fig5` is already declared",
+   "classification": "real: \\label{fig:fig5} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:eq8",
+   "file": "cascaded-spam-detection.xtex",
+   "line": 630,
+   "message": "identifier `eq:eq8` is already declared",
+   "classification": "real: \\label{eq:eq8} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "tab:tab15",
+   "file": "cascaded-spam-detection.xtex",
+   "line": 733,
+   "message": "identifier `tab:tab15` is not declared \u2014 did you mean `tab:tab1`?",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:eq8",
+   "file": "cascaded-spam-detection.xtex",
+   "line": 628,
+   "message": "identifier `eq:eq8` is already declared by a `\\label{eq:eq8}` in the source",
+   "classification": "real: \\label{eq:eq8} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:fig5",
+   "file": "cascaded-spam-detection.xtex",
+   "line": 351,
+   "message": "identifier `fig:fig5` is already declared by a `\\label{fig:fig5}` in the source",
+   "classification": "real: \\label{fig:fig5} appears 2x in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.029582,
+ "bibliography": {
+  "state": "complete",
+  "entries": 45
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

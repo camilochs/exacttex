@@ -1,0 +1,120 @@
+{
+ "paper": "1601.06179",
+ "main": "sigma16-110.tex",
+ "files": [
+  {
+   "file": "sigma16-110.tex",
+   "chars_before": 174154,
+   "chars_after": 173866,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 174154,
+ "chars_after": 173866,
+ "delta_pct": -0.1653708786476337,
+ "unrepaired": {
+  "chars_after": 173866,
+  "chars_before": 174154,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.020027,
+  "bibliography": {
+   "state": "complete",
+   "entries": 56
+  },
+  "errors": 0,
+  "advisories": 7,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.1653708786476337
+ },
+ "stats": {
+  "cite_cmds_live": 93,
+  "cite_keys_live": 111,
+  "cite_with_optarg_or_star": 2,
+  "cite_keys_outside_grammar": 15,
+  "other_cite_cmds": 0,
+  "labels_live": 96,
+  "labels_outside_grammar": 0,
+  "refs_live": 58,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 300,
+  "float_envs": 4,
+  "cite_cmds_annotated": 73,
+  "cite_keys_annotated": 74,
+  "ids_annotated": 96,
+  "refs_annotated": 54,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 7,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "sigma16-110.tex",
+   "line": 155,
+   "token": "@cite(Borodin:connection)",
+   "wrapper": "?",
+   "context": "\\begin{thm}[see \\cite{Borodin:connection}]\\label{thm:diffexistence}"
+  },
+  {
+   "file": "sigma16-110.tex",
+   "line": 197,
+   "token": "@cite(Birkhoff)",
+   "wrapper": "?",
+   "context": "\\begin{thm}[Birkhof\\/f~\\cite{Birkhoff}]"
+  },
+  {
+   "file": "sigma16-110.tex",
+   "line": 269,
+   "token": "@cite(Birkhoffallied)",
+   "wrapper": "?",
+   "context": "\\begin{lem}[Birkhof\\/f \\cite{Birkhoffallied}]\\label{lemq}"
+  },
+  {
+   "file": "sigma16-110.tex",
+   "line": 1272,
+   "token": "@ref(eh)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Propositions~\\ref{eh} and~\\ref{fh}]"
+  },
+  {
+   "file": "sigma16-110.tex",
+   "line": 1272,
+   "token": "@ref(fh)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Propositions~\\ref{eh} and~\\ref{fh}]"
+  },
+  {
+   "file": "sigma16-110.tex",
+   "line": 1418,
+   "token": "@ref(eq)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Propositions \\ref{eq} and \\ref{fq}]"
+  },
+  {
+   "file": "sigma16-110.tex",
+   "line": 1418,
+   "token": "@ref(fq)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Propositions \\ref{eq} and \\ref{fq}]"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.020027,
+ "bibliography": {
+  "state": "complete",
+  "entries": 56
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

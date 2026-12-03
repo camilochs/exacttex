@@ -1,0 +1,36 @@
+{
+ "coverage": 0.025478,
+ "bibliography": {
+  "state": "complete",
+  "entries": 61
+ },
+ "diagnostics": [
+  {
+   "code": "XT1020",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "S5",
+   "span": {
+    "file": "main.xtex",
+    "offset": 21829,
+    "length": 6,
+    "line": 113,
+    "column": 916
+   },
+   "message": "prose says `Figure` but `S5` is a section",
+   "related": [
+    {
+     "message": "section declared here",
+     "span": {
+      "file": "main.xtex",
+      "offset": 72541,
+      "length": 2,
+      "line": 370,
+      "column": 5
+     }
+    }
+   ]
+  }
+ ]
+}

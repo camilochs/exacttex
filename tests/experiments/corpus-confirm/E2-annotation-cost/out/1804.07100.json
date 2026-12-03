@@ -1,0 +1,106 @@
+{
+ "paper": "1804.07100",
+ "main": "sigma19-036.tex",
+ "files": [
+  {
+   "file": "sigma19-036.tex",
+   "chars_before": 391718,
+   "chars_after": 391484,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 391718,
+ "chars_after": 391484,
+ "delta_pct": -0.05973685151052543,
+ "unrepaired": {
+  "chars_after": 391484,
+  "chars_before": 391718,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.011206,
+  "bibliography": {
+   "state": "complete",
+   "entries": 51
+  },
+  "errors": 0,
+  "advisories": 5,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.05973685151052543
+ },
+ "stats": {
+  "cite_cmds_live": 83,
+  "cite_keys_live": 113,
+  "cite_with_optarg_or_star": 29,
+  "cite_keys_outside_grammar": 7,
+  "other_cite_cmds": 0,
+  "labels_live": 78,
+  "labels_outside_grammar": 0,
+  "refs_live": 184,
+  "refs_outside_grammar": 2,
+  "other_ref_cmds": 16,
+  "float_envs": 2,
+  "cite_cmds_annotated": 47,
+  "cite_keys_annotated": 60,
+  "ids_annotated": 78,
+  "refs_annotated": 177,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 5,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "sigma19-036.tex",
+   "line": 941,
+   "token": "@ref(projprop)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Proposition \\ref{projprop}]"
+  },
+  {
+   "file": "sigma19-036.tex",
+   "line": 3705,
+   "token": "@ref(lemma_suss)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Lemma \\ref{lemma_suss}]"
+  },
+  {
+   "file": "sigma19-036.tex",
+   "line": 3814,
+   "token": "@ref(exp_susp)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Proposition \\ref{exp_susp} ($\\boldsymbol{s=2r}$: even)]"
+  },
+  {
+   "file": "sigma19-036.tex",
+   "line": 3859,
+   "token": "@ref(exp_susp)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Proposition \\ref{exp_susp} ($\\boldsymbol{s=2r+1}$: odd)]"
+  },
+  {
+   "file": "sigma19-036.tex",
+   "line": 4638,
+   "token": "@ref(remaining_eq)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Lemma \\ref{remaining_eq}] For $i=0,1,\\ldots,l-1$, let $\\lambda=-2k-l+r-i-\\frac{1}{2}$, and consider the map"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.011206,
+ "bibliography": {
+  "state": "complete",
+  "entries": 51
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

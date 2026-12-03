@@ -1,0 +1,459 @@
+{
+ "coverage": 0.036761,
+ "bibliography": {
+  "state": "complete",
+  "entries": 51
+ },
+ "diagnostics": [
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "equation",
+   "name": "optimal_CF_n",
+   "span": {
+    "file": "manuscript_single.xtex",
+    "offset": 39766,
+    "length": 17,
+    "line": 394,
+    "column": 14
+   },
+   "message": "identifier `optimal_CF_n` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "manuscript_single.xtex",
+      "offset": 34139,
+      "length": 17,
+      "line": 333,
+      "column": 14
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "App:theo_1",
+   "span": {
+    "file": "manuscript_single.xtex",
+    "offset": 58991,
+    "length": 15,
+    "line": 619,
+    "column": 1
+   },
+   "message": "identifier `App:theo_1` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "manuscript_single.xtex",
+      "offset": 56506,
+      "length": 15,
+      "line": 586,
+      "column": 1
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "App:theo_1",
+   "span": {
+    "file": "manuscript_single.xtex",
+    "offset": 60668,
+    "length": 15,
+    "line": 636,
+    "column": 1
+   },
+   "message": "identifier `App:theo_1` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "manuscript_single.xtex",
+      "offset": 56506,
+      "length": 15,
+      "line": 586,
+      "column": 1
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "fig1b",
+   "span": {
+    "file": "manuscript_single.xtex",
+    "offset": 48412,
+    "length": 5,
+    "line": 511,
+    "column": 479
+   },
+   "message": "identifier `fig1b` is not declared \u2014 did you mean `fig_L`?",
+   "related": [
+    {
+     "message": "`fig_L` is declared here",
+     "span": {
+      "file": "manuscript_single.xtex",
+      "offset": 50827,
+      "length": 5,
+      "line": 536,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "fig2b",
+   "span": {
+    "file": "manuscript_single.xtex",
+    "offset": 49171,
+    "length": 5,
+    "line": 516,
+    "column": 395
+   },
+   "message": "identifier `fig2b` is not declared \u2014 did you mean `fig_L`?",
+   "related": [
+    {
+     "message": "`fig_L` is declared here",
+     "span": {
+      "file": "manuscript_single.xtex",
+      "offset": 50827,
+      "length": 5,
+      "line": 536,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "fig4b",
+   "span": {
+    "file": "manuscript_single.xtex",
+    "offset": 51200,
+    "length": 5,
+    "line": 539,
+    "column": 353
+   },
+   "message": "identifier `fig4b` is not declared \u2014 did you mean `fig_L`?",
+   "related": [
+    {
+     "message": "`fig_L` is declared here",
+     "span": {
+      "file": "manuscript_single.xtex",
+      "offset": 50827,
+      "length": 5,
+      "line": 536,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "fig_EE_bandwidth",
+   "span": {
+    "file": "manuscript_single.xtex",
+    "offset": 53032,
+    "length": 16,
+    "line": 575,
+    "column": 11
+   },
+   "message": "identifier `fig_EE_bandwidth` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "fig_EE_alpha",
+   "span": {
+    "file": "manuscript_single.xtex",
+    "offset": 53495,
+    "length": 12,
+    "line": 576,
+    "column": 11
+   },
+   "message": "identifier `fig_EE_alpha` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript_single.xtex",
+    "offset": 15299,
+    "length": 10,
+    "line": 161,
+    "column": 7
+   },
+   "message": "`@id(fig1a)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript_single.xtex",
+    "offset": 15443,
+    "length": 10,
+    "line": 166,
+    "column": 7
+   },
+   "message": "`@id(fig1b)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript_single.xtex",
+    "offset": 15590,
+    "length": 10,
+    "line": 172,
+    "column": 10
+   },
+   "message": "`@id(fig1c)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript_single.xtex",
+    "offset": 15738,
+    "length": 10,
+    "line": 177,
+    "column": 10
+   },
+   "message": "`@id(fig1d)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript_single.xtex",
+    "offset": 28447,
+    "length": 10,
+    "line": 266,
+    "column": 7
+   },
+   "message": "`@id(fig1a)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript_single.xtex",
+    "offset": 28597,
+    "length": 10,
+    "line": 271,
+    "column": 7
+   },
+   "message": "`@id(fig1b)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript_single.xtex",
+    "offset": 28745,
+    "length": 10,
+    "line": 277,
+    "column": 10
+   },
+   "message": "`@id(fig1c)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript_single.xtex",
+    "offset": 28894,
+    "length": 10,
+    "line": 282,
+    "column": 10
+   },
+   "message": "`@id(fig1d)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript_single.xtex",
+    "offset": 46392,
+    "length": 10,
+    "line": 460,
+    "column": 7
+   },
+   "message": "`@id(fig1a)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript_single.xtex",
+    "offset": 46570,
+    "length": 10,
+    "line": 465,
+    "column": 7
+   },
+   "message": "`@id(fig1b)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript_single.xtex",
+    "offset": 47551,
+    "length": 10,
+    "line": 497,
+    "column": 7
+   },
+   "message": "`@id(fig2a)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript_single.xtex",
+    "offset": 47728,
+    "length": 10,
+    "line": 502,
+    "column": 7
+   },
+   "message": "`@id(fig2b)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript_single.xtex",
+    "offset": 50438,
+    "length": 10,
+    "line": 527,
+    "column": 7
+   },
+   "message": "`@id(fig4a)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript_single.xtex",
+    "offset": 50608,
+    "length": 10,
+    "line": 532,
+    "column": 7
+   },
+   "message": "`@id(fig4b)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript_single.xtex",
+    "offset": 52681,
+    "length": 21,
+    "line": 563,
+    "column": 7
+   },
+   "message": "`@id(fig_EE_bandwidth)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript_single.xtex",
+    "offset": 52924,
+    "length": 17,
+    "line": 568,
+    "column": 7
+   },
+   "message": "`@id(fig_EE_alpha)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

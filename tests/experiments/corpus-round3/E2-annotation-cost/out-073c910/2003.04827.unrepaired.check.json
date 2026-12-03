@@ -1,0 +1,25 @@
+{
+ "coverage": 0.012821,
+ "bibliography": {
+  "state": "complete",
+  "entries": 7
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "DirBndPolyShv.xtex",
+    "offset": 10017,
+    "length": 25,
+    "line": 295,
+    "column": 17
+   },
+   "message": "`@cite(kock2012polynomial)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

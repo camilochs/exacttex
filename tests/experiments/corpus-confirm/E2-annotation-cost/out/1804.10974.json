@@ -1,0 +1,127 @@
+{
+ "paper": "1804.10974",
+ "main": "acl2018.tex",
+ "files": [
+  {
+   "file": "acl2018.tex",
+   "chars_before": 3621,
+   "chars_after": 3685,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 8
+  },
+  {
+   "file": "intro.tex",
+   "chars_before": 4782,
+   "chars_after": 4779,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "theory.tex",
+   "chars_before": 8154,
+   "chars_after": 8142,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "connection.tex",
+   "chars_before": 6409,
+   "chars_after": 6394,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "algo.tex",
+   "chars_before": 9526,
+   "chars_after": 9511,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "related.tex",
+   "chars_before": 2028,
+   "chars_after": 2028,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "exp.tex",
+   "chars_before": 11765,
+   "chars_after": 11744,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "conc.tex",
+   "chars_before": 771,
+   "chars_after": 771,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "appendix.tex",
+   "chars_before": 26981,
+   "chars_after": 26936,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 9,
+ "chars_before": 74037,
+ "chars_after": 73990,
+ "delta_pct": -0.06348177262719991,
+ "unrepaired": {
+  "chars_after": 73990,
+  "chars_before": 74037,
+  "converted_files": 9,
+  "check_exit": 0,
+  "coverage": 0.050858,
+  "bibliography": {
+   "state": "complete",
+   "entries": 36
+  },
+  "errors": 0,
+  "advisories": 0,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.06348177262719991
+ },
+ "stats": {
+  "cite_cmds_live": 73,
+  "cite_keys_live": 85,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 37,
+  "labels_outside_grammar": 0,
+  "refs_live": 47,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 49,
+  "float_envs": 10,
+  "cite_cmds_annotated": 73,
+  "cite_keys_annotated": 85,
+  "ids_annotated": 37,
+  "refs_annotated": 47,
+  "inputs_root": 8,
+  "inputs_imported": 8,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.050858,
+ "bibliography": {
+  "state": "complete",
+  "entries": 36
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

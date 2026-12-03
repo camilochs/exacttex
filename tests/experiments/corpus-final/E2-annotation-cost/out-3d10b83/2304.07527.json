@@ -1,0 +1,288 @@
+{
+ "paper": "2304.07527",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 73666,
+   "chars_after": 73624,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 73666,
+ "chars_after": 73624,
+ "delta_pct": -0.057014090625254525,
+ "unrepaired": {
+  "chars_after": 73624,
+  "chars_before": 73666,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.030122,
+  "bibliography": {
+   "state": "complete",
+   "entries": 87
+  },
+  "errors": 0,
+  "advisories": 31,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.057014090625254525
+ },
+ "stats": {
+  "cite_cmds_live": 125,
+  "cite_keys_live": 194,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 7,
+  "other_cite_cmds": 0,
+  "labels_live": 14,
+  "labels_outside_grammar": 0,
+  "refs_live": 13,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 7,
+  "cite_cmds_annotated": 87,
+  "cite_keys_annotated": 138,
+  "ids_annotated": 14,
+  "refs_annotated": 13,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 31,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 632,
+   "token": "@cite(smca)",
+   "wrapper": "?",
+   "context": "SMCA-DETR~\\cite{smca}   &  $50$ & R50 &  $43.7$ &  $63.6$ &  $47.2$ &  $24.2$ &  $47.0$ &  $60.4$\\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 633,
+   "token": "@cite(zhang2022accelerating)",
+   "wrapper": "?",
+   "context": "SAM-DETR~\\cite{zhang2022accelerating} & 50 & R50 & 45.0 & 65.4 &47.9 & 26.2 & 49.0 & 63.3 \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 634,
+   "token": "@cite(deformabledetr)",
+   "wrapper": "?",
+   "context": "Def.DETR~\\cite{deformabledetr}& $50$& R50 & $45.4$ & $64.7$ & $49.0$ & $26.8$ & $48.3$ & $61.7$\\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 635,
+   "token": "@cite(adamixer)",
+   "wrapper": "?",
+   "context": "AdaMixer\\cite{adamixer} & 36& R50 & 47.0 & 66.0 & 51.1 & 30.1 & 50.2 & 61.8\\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 636,
+   "token": "@cite(zhang2023decoupled)",
+   "wrapper": "?",
+   "context": "SD-DETR~\\cite{zhang2023decoupled} & 50 & R50 & 45.5 & 65.4 & 48.5 & 25.6 & 49.9 & 64.2\\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 637,
+   "token": "@cite(dabdetr)",
+   "wrapper": "?",
+   "context": "DAB-Def.DETR~\\cite{dabdetr} & $50$& R50 & $46.9$ & $66.0$ & $50.8$ & $30.1$ & $50.4$ & $62.5$\\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 638,
+   "token": "@cite(dndetr)",
+   "wrapper": "?",
+   "context": "DN-Def.DETR~\\cite{dndetr} & $12$ & R50&  $43.4$ & $61.9$ & $47.2$ & $24.8$ & $46.8$ & $59.4$\\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 639,
+   "token": "@cite(dndetr)",
+   "wrapper": "?",
+   "context": "DN-Def.DETR~\\cite{dndetr} & $50$& R50  & $48.6$ & $67.4$ & $52.7$ & $31.0$ & $52.0$ & $63.7$ \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 640,
+   "token": "@cite(dino)",
+   "wrapper": "?",
+   "context": "DINO~\\cite{dino} &  $12$& R50 & 49.0 & $66.6$ & $53.5$ & $32.0$ & $52.3$ & $63$\\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 641,
+   "token": "@cite(dino)",
+   "wrapper": "?",
+   "context": "DINO~\\cite{dino} &  $24$ & R50& 50.4 & $68.3$ & $54.8$ & $33.3$ & $53.7$ & $64.8$\\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 643,
+   "token": "@cite(zong2023detrs)",
+   "wrapper": "?",
+   "context": "Co-DETR~\\cite{zong2023detrs} & 12& R50 & 49.5  & 67.6 & 54.3 & 32.4 &  52.7 & 63.7\\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 644,
+   "token": "@cite(ye2023cascade)",
+   "wrapper": "?",
+   "context": "Cascade-DETR~\\cite{ye2023cascade} & 12 & R50 & 49.7 & 67.1 & 54.1 & 32.4 & 53.5 & 65.1 \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 645,
+   "token": "@cite(chen2023group)",
+   "wrapper": "?",
+   "context": "Group-DETR~\\cite{chen2023group}  & $12$ & R50 & $49.8$ &$--$& $--$ &$32.4$ & $53.0$ & $64.2$\\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 646,
+   "token": "@cite(hdetr)",
+   "wrapper": "?",
+   "context": "$\\mathcal{H}$-DETR~\\cite{hdetr} & $12$ & R50 &$48.7$ & $66.4$ & $52.9$ & $31.2$ & $51.5$ & $63.5$ \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 647,
+   "token": "@cite(hu2024dac)",
+   "wrapper": "?",
+   "context": "DAC-DETR~\\cite{hu2024dac} & $12$ & R50 &  $50.0$ & {67.6} & 54.7 & 32.9 & 53.1 & 64.2\\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 648,
+   "token": "@cite(hu2024dac)",
+   "wrapper": "?",
+   "context": "DAC-DETR~\\cite{hu2024dac} & $24$ & R50 &  $51.2$ & $68.9$ & 56.0 & 34.0 & 54.6 & 65.4\\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 649,
+   "token": "@cite(Hou_2024_CVPR)",
+   "wrapper": "?",
+   "context": "Salience-DETR~\\cite{Hou_2024_CVPR} & 12 & R50 & 50.0 & 67.7 & 54.2 & 33.3 & 54.4 &64.4\\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 650,
+   "token": "@cite(Hou_2024_CVPR)",
+   "wrapper": "?",
+   "context": "Salience-DETR~\\cite{Hou_2024_CVPR} & 24 & R50 & 51.2 & 68.9 & 55.7 & 33.9 & 55.5 &65.6\\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 651,
+   "token": "@cite(pu2023rank)",
+   "wrapper": "?",
+   "context": "Rank-DETR~\\cite{pu2023rank} & 12 & R50 &  50.2 & 67.7. & 55.0 & 34.1 & 53.6 & 64.0 \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 653,
+   "token": "@cite(zhao2024ms)",
+   "wrapper": "?",
+   "context": "MS-DETR~\\cite{zhao2024ms} & 12 &R50 & 50.0 & 67.3 & 54.4 & 31.6 & 53.2  & 64.0\\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 654,
+   "token": "@cite(zhao2024ms)",
+   "wrapper": "?",
+   "context": "MS-DETR~\\cite{zhao2024ms} & 24 & R50 & 50.9 & 68.4 & 56.1 & 34.7 &54.3 & 65.1\\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 656,
+   "token": "@cite(focusdetr)",
+   "wrapper": "?",
+   "context": "Focus-DETR~\\cite{focusdetr} & 36 & R50  & 50.4 & 68.5 & 55.0 &{34.0} & 53.5 & 64.4\\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 657,
+   "token": "@cite(liu2023stable)",
+   "wrapper": "?",
+   "context": "Stable-DINO~\\cite{liu2023stable} & 12 & R50 & {50.4}& 67.4& {55.0} & 32.9 & \\textbf{54.0} & \\textbf{65.5} \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 658,
+   "token": "@cite(liu2023stable)",
+   "wrapper": "?",
+   "context": "Stable-DINO~\\cite{liu2023stable} & 24& R50  &  51.5 & 68.5 & \\underline{56.3} & 35.2 & 54.7 & \\underline{66.5}\\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 686,
+   "token": "@cite(hdetr)",
+   "wrapper": "?",
+   "context": "$\\mathcal{H}$-DETR~\\cite{hdetr} & & 48.7 & 66.4 & 52.9 \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 709,
+   "token": "@cite(focalloss)",
+   "wrapper": "?",
+   "context": "Focal Loss~\\cite{focalloss} & 49.0 & 66.0 &53.5\\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 711,
+   "token": "@cite(iounet)",
+   "wrapper": "?",
+   "context": "IoU branch  ~\\cite{iounet}& 49.2 & 66.3 &53.5\\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 712,
+   "token": "@cite(gfl)",
+   "wrapper": "?",
+   "context": "QFL~\\cite{gfl} & 47.6&64.3 &51.8 & \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 713,
+   "token": "@cite(vfl)",
+   "wrapper": "?",
+   "context": "VFL~\\cite{vfl} & 48.7& 67.0&52.3 &\\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 714,
+   "token": "@cite(liu2023stable)",
+   "wrapper": "?",
+   "context": "PSL~\\cite{liu2023stable} & 49.8 & 66.7 & 54.5\\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 715,
+   "token": "@cite(liu2023stable)",
+   "wrapper": "?",
+   "context": "PSL + PMC~\\cite{liu2023stable} & 50.2 & 66.7 & 55.0\\\\"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.030122,
+ "bibliography": {
+  "state": "complete",
+  "entries": 87
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

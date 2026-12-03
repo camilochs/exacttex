@@ -1,0 +1,130 @@
+{
+ "paper": "1905.01051",
+ "main": "main-on-arXiv.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main-on-arXiv.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 8,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "commands.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "parts/0-abstract.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "parts/1-intro.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 4,
+   "refs": 6,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "parts/2-history.tex",
+   "converted": true,
+   "citations": 15,
+   "citation_keys": 15,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "parts/3-fingerprinting.tex",
+   "converted": true,
+   "citations": 60,
+   "citation_keys": 63,
+   "ids": 10,
+   "refs": 7,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "parts/5-defense.tex",
+   "converted": true,
+   "citations": 46,
+   "citation_keys": 47,
+   "ids": 6,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "parts/6-discussion.tex",
+   "converted": true,
+   "citations": 43,
+   "citation_keys": 44,
+   "ids": 7,
+   "refs": 8,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "parts/7-conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a star or an optional argument keeps the citation as written": 2
+ },
+ "check_exit": 0,
+ "coverage": 0.036728,
+ "bibliography": {
+  "state": "complete",
+  "entries": 130
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "main-on-arXiv.tex": "identical but for the extension an import writes",
+  "commands.tex": "identical",
+  "parts/0-abstract.tex": "identical",
+  "parts/1-intro.tex": "identical",
+  "parts/2-history.tex": "identical",
+  "parts/3-fingerprinting.tex": "identical",
+  "parts/5-defense.tex": "identical",
+  "parts/6-discussion.tex": "identical",
+  "parts/7-conclusion.tex": "identical"
+ }
+}

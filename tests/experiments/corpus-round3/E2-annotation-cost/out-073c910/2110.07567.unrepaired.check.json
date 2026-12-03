@@ -1,0 +1,148 @@
+{
+ "coverage": 0.033894,
+ "bibliography": {
+  "state": "complete",
+  "entries": 69
+ },
+ "diagnostics": [
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "equation",
+   "name": "eq-14",
+   "span": {
+    "file": "bare_jrnl.xtex",
+    "offset": 47866,
+    "length": 10,
+    "line": 480,
+    "column": 17
+   },
+   "message": "identifier `eq-14` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "bare_jrnl.xtex",
+      "offset": 44844,
+      "length": 10,
+      "line": 440,
+      "column": 17
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:fedova-para1",
+   "span": {
+    "file": "bare_jrnl.xtex",
+    "offset": 69130,
+    "length": 16,
+    "line": 735,
+    "column": 31
+   },
+   "message": "identifier `fig:fedova-para1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:fedova-para2",
+   "span": {
+    "file": "bare_jrnl.xtex",
+    "offset": 69711,
+    "length": 16,
+    "line": 739,
+    "column": 27
+   },
+   "message": "identifier `fig:fedova-para2` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "bare_jrnl.xtex",
+    "offset": 12650,
+    "length": 14,
+    "line": 134,
+    "column": 117
+   },
+   "message": "`@cite(9533409)` is inside an argument of `\\noindent`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "bare_jrnl.xtex",
+    "offset": 12675,
+    "length": 14,
+    "line": 134,
+    "column": 142
+   },
+   "message": "`@cite(9533409)` is inside an argument of `\\noindent`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "bare_jrnl.xtex",
+    "offset": 35827,
+    "length": 20,
+    "line": 333,
+    "column": 107
+   },
+   "message": "`@cite(chen2014large)` is inside an argument of `\\STATE`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "bare_jrnl.xtex",
+    "offset": 68259,
+    "length": 21,
+    "line": 722,
+    "column": 3
+   },
+   "message": "`@id(fig:fedova-para1)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "bare_jrnl.xtex",
+    "offset": 68397,
+    "length": 21,
+    "line": 724,
+    "column": 3
+   },
+   "message": "`@id(fig:fedova-para2)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

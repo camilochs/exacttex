@@ -1,0 +1,193 @@
+{
+ "paper": "1909.04438",
+ "main": "final.tex",
+ "files": [
+  {
+   "file": "final.tex",
+   "chars_before": 51916,
+   "chars_after": 51820,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 51916,
+ "chars_after": 51820,
+ "delta_pct": -0.18491409199476078,
+ "unrepaired": {
+  "chars_after": 51817,
+  "chars_before": 51916,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.021576,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "`CPBC_bib.bib` could not be read"
+  },
+  "errors": 3,
+  "advisories": 12,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.19069265736959704
+ },
+ "stats": {
+  "cite_cmds_live": 21,
+  "cite_keys_live": 38,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 33,
+  "labels_outside_grammar": 0,
+  "refs_live": 30,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 33,
+  "float_envs": 17,
+  "cite_cmds_annotated": 15,
+  "cite_keys_annotated": 29,
+  "ids_annotated": 32,
+  "refs_annotated": 23,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 3,
+  "leaks_reverted": 11,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "final.tex",
+   "line": 196,
+   "token": "@cite(He2018)",
+   "wrapper": "ro",
+   "context": "\\ro{The recent research presented in \\cite{He2018} proposes an adaptive PBC and provides a complete stability analysis for a buck--boost converter feeding a CPL"
+  },
+  {
+   "file": "final.tex",
+   "line": 196,
+   "token": "@cite(Ortega02)",
+   "wrapper": "?",
+   "context": "\\ro{The recent research presented in \\cite{He2018} proposes an adaptive PBC and provides a complete stability analysis for a buck--boost converter feeding a CPL"
+  },
+  {
+   "file": "final.tex",
+   "line": 196,
+   "token": "@cite(Ast08)",
+   "wrapper": "?",
+   "context": "\\ro{The recent research presented in \\cite{He2018} proposes an adaptive PBC and provides a complete stability analysis for a buck--boost converter feeding a CPL"
+  },
+  {
+   "file": "final.tex",
+   "line": 196,
+   "token": "@cite(He2018)",
+   "wrapper": "ro",
+   "context": "\\ro{The recent research presented in \\cite{He2018} proposes an adaptive PBC and provides a complete stability analysis for a buck--boost converter feeding a CPL"
+  },
+  {
+   "file": "final.tex",
+   "line": 196,
+   "token": "@cite(He2018CEP,ACC2018)",
+   "wrapper": "?",
+   "context": "\\ro{The recent research presented in \\cite{He2018} proposes an adaptive PBC and provides a complete stability analysis for a buck--boost converter feeding a CPL"
+  },
+  {
+   "file": "final.tex",
+   "line": 375,
+   "token": "@ref(tab:simpars)",
+   "wrapper": "ro",
+   "context": "This section validates the theoretical results of Section \\ref{section3} via computer simulations and experimental prototyping. Computer simulations are impleme"
+  },
+  {
+   "file": "final.tex",
+   "line": 501,
+   "token": "@ref(block)",
+   "wrapper": "ro",
+   "context": "\\ro{The realization of the buck--boost converter feeding a CPL (physical system) and its associated control scheme (control system) is illustrated in the schema"
+  },
+  {
+   "file": "final.tex",
+   "line": 507,
+   "token": "@id(block)",
+   "wrapper": "?",
+   "context": "\\caption{Schematic and control structure of a buck--boost converter feeding a CPL.}\\label{block}"
+  },
+  {
+   "file": "final.tex",
+   "line": 511,
+   "token": "@cite(Rah09,kwasinski07,arora16)",
+   "wrapper": "?",
+   "context": "The CPL is emulated via a tightly voltage--controlled buck converter (also utilizing a Vishay Dale board) and a resistor bank that can be switched in stages \\ci"
+  },
+  {
+   "file": "final.tex",
+   "line": 573,
+   "token": "@ref(fig:line_reg)",
+   "wrapper": "ro",
+   "context": "\\ro{It is readily observed from Fig. \\ref{fig:line_reg} and Fig. \\ref{fig:load_reg} that, despite small steady sate errors caused by the parasitic elements not "
+  },
+  {
+   "file": "final.tex",
+   "line": 573,
+   "token": "@ref(fig:load_reg)",
+   "wrapper": "?",
+   "context": "\\ro{It is readily observed from Fig. \\ref{fig:line_reg} and Fig. \\ref{fig:load_reg} that, despite small steady sate errors caused by the parasitic elements not "
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "section4",
+   "file": "final.xtex",
+   "line": 209,
+   "message": "identifier `section4` is not declared \u2014 did you mean `section2`?",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "ass1",
+   "file": "final.xtex",
+   "line": 329,
+   "message": "identifier `ass1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "ass2",
+   "file": "final.xtex",
+   "line": 329,
+   "message": "identifier `ass2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.020919,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`CPBC_bib.bib` could not be read"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "final.xtex",
+    "offset": 9441,
+    "length": 39,
+    "line": 188,
+    "column": 321
+   },
+   "message": "citation checking unavailable: `CPBC_bib.bib` could not be read",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

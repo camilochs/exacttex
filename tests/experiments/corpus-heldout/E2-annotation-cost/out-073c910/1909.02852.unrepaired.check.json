@@ -1,0 +1,889 @@
+{
+ "coverage": 0.0209,
+ "bibliography": {
+  "state": "complete",
+  "entries": 48
+ },
+ "diagnostics": [
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "line:stateMethods",
+   "span": {
+    "file": "SOFT.xtex",
+    "offset": 5233,
+    "length": 17,
+    "line": 78,
+    "column": 82
+   },
+   "message": "identifier `line:stateMethods` is declared by no `\\label` the check reads; a `\\label{line:stateMethods}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX",
+   "related": [
+    {
+     "message": "`\\label{line:stateMethods}` in a listing body here",
+     "span": {
+      "file": "SOFT.xtex",
+      "offset": 7491,
+      "length": 25,
+      "line": 127,
+      "column": 62
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "code:last_psuedo",
+   "span": {
+    "file": "SOFT.xtex",
+    "offset": 5260,
+    "length": 16,
+    "line": 78,
+    "column": 109
+   },
+   "message": "identifier `code:last_psuedo` is declared by no `\\label` the check reads; a `\\label{code:last_psuedo}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX",
+   "related": [
+    {
+     "message": "`\\label{code:last_psuedo}` in a listing body here",
+     "span": {
+      "file": "SOFT.xtex",
+      "offset": 7773,
+      "length": 24,
+      "line": 132,
+      "column": 38
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "code.soft_insert_find",
+   "span": {
+    "file": "SOFT.xtex",
+    "offset": 9057,
+    "length": 21,
+    "line": 157,
+    "column": 97
+   },
+   "message": "identifier `code.soft_insert_find` is declared by no `\\label` the check reads; a `\\label{code.soft_insert_find}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX",
+   "related": [
+    {
+     "message": "`\\label{code.soft_insert_find}` in a listing body here",
+     "span": {
+      "file": "SOFT.xtex",
+      "offset": 11058,
+      "length": 29,
+      "line": 180,
+      "column": 46
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "code.soft_link_node",
+   "span": {
+    "file": "SOFT.xtex",
+    "offset": 10010,
+    "length": 19,
+    "line": 165,
+    "column": 187
+   },
+   "message": "identifier `code.soft_link_node` is declared by no `\\label` the check reads; a `\\label{code.soft_link_node}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX",
+   "related": [
+    {
+     "message": "`\\label{code.soft_link_node}` in a listing body here",
+     "span": {
+      "file": "SOFT.xtex",
+      "offset": 11888,
+      "length": 27,
+      "line": 197,
+      "column": 50
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "code.soft_init_pnode",
+   "span": {
+    "file": "SOFT.xtex",
+    "offset": 10303,
+    "length": 20,
+    "line": 168,
+    "column": 61
+   },
+   "message": "identifier `code.soft_init_pnode` is declared by no `\\label` the check reads; a `\\label{code.soft_init_pnode}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX",
+   "related": [
+    {
+     "message": "`\\label{code.soft_init_pnode}` in a listing body here",
+     "span": {
+      "file": "SOFT.xtex",
+      "offset": 12188,
+      "length": 28,
+      "line": 204,
+      "column": 67
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "code.soft_complete_insert",
+   "span": {
+    "file": "SOFT.xtex",
+    "offset": 10333,
+    "length": 25,
+    "line": 168,
+    "column": 91
+   },
+   "message": "identifier `code.soft_complete_insert` is declared by no `\\label` the check reads; a `\\label{code.soft_complete_insert}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX",
+   "related": [
+    {
+     "message": "`\\label{code.soft_complete_insert}` in a listing body here",
+     "span": {
+      "file": "SOFT.xtex",
+      "offset": 12420,
+      "length": 33,
+      "line": 207,
+      "column": 67
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "code.soft_init_pnode",
+   "span": {
+    "file": "SOFT.xtex",
+    "offset": 10482,
+    "length": 20,
+    "line": 170,
+    "column": 86
+   },
+   "message": "identifier `code.soft_init_pnode` is declared by no `\\label` the check reads; a `\\label{code.soft_init_pnode}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX",
+   "related": [
+    {
+     "message": "`\\label{code.soft_init_pnode}` in a listing body here",
+     "span": {
+      "file": "SOFT.xtex",
+      "offset": 12188,
+      "length": 28,
+      "line": 204,
+      "column": 67
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "code.soft_complete_insert",
+   "span": {
+    "file": "SOFT.xtex",
+    "offset": 10649,
+    "length": 25,
+    "line": 171,
+    "column": 144
+   },
+   "message": "identifier `code.soft_complete_insert` is declared by no `\\label` the check reads; a `\\label{code.soft_complete_insert}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX",
+   "related": [
+    {
+     "message": "`\\label{code.soft_complete_insert}` in a listing body here",
+     "span": {
+      "file": "SOFT.xtex",
+      "offset": 12420,
+      "length": 33,
+      "line": 207,
+      "column": 67
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "code.soft_mark_node",
+   "span": {
+    "file": "SOFT.xtex",
+    "offset": 13515,
+    "length": 19,
+    "line": 224,
+    "column": 169
+   },
+   "message": "identifier `code.soft_mark_node` is declared by no `\\label` the check reads; a `\\label{code.soft_mark_node}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX",
+   "related": [
+    {
+     "message": "`\\label{code.soft_mark_node}` in a listing body here",
+     "span": {
+      "file": "SOFT.xtex",
+      "offset": 15186,
+      "length": 27,
+      "line": 246,
+      "column": 73
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "code.trim_unlink_cas",
+   "span": {
+    "file": "LinkFree.xtex",
+    "offset": 2441,
+    "length": 20,
+    "line": 30,
+    "column": 44
+   },
+   "message": "identifier `code.trim_unlink_cas` is declared by no `\\label` the check reads; a `\\label{code.trim_unlink_cas}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX",
+   "related": [
+    {
+     "message": "`\\label{code.trim_unlink_cas}` in a listing body here",
+     "span": {
+      "file": "LinkFree.xtex",
+      "offset": 3265,
+      "length": 28,
+      "line": 41,
+      "column": 58
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "code.trim_flush",
+   "span": {
+    "file": "LinkFree.xtex",
+    "offset": 2545,
+    "length": 15,
+    "line": 30,
+    "column": 148
+   },
+   "message": "identifier `code.trim_flush` is declared by no `\\label` the check reads; a `\\label{code.trim_flush}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX",
+   "related": [
+    {
+     "message": "`\\label{code.trim_flush}` in a listing body here",
+     "span": {
+      "file": "LinkFree.xtex",
+      "offset": 3142,
+      "length": 23,
+      "line": 39,
+      "column": 23
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "code.call_trim",
+   "span": {
+    "file": "LinkFree.xtex",
+    "offset": 2996,
+    "length": 14,
+    "line": 35,
+    "column": 114
+   },
+   "message": "identifier `code.call_trim` is declared by no `\\label` the check reads; a `\\label{code.call_trim}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX",
+   "related": [
+    {
+     "message": "`\\label{code.call_trim}` in a listing body here",
+     "span": {
+      "file": "LinkFree.xtex",
+      "offset": 3644,
+      "length": 22,
+      "line": 53,
+      "column": 32
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "code.lf_start_loop",
+   "span": {
+    "file": "LinkFree.xtex",
+    "offset": 4107,
+    "length": 18,
+    "line": 65,
+    "column": 15
+   },
+   "message": "identifier `code.lf_start_loop` is declared by no `\\label` the check reads; a `\\label{code.lf_start_loop}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX",
+   "related": [
+    {
+     "message": "`\\label{code.lf_start_loop}` in a listing body here",
+     "span": {
+      "file": "LinkFree.xtex",
+      "offset": 4896,
+      "length": 26,
+      "line": 74,
+      "column": 29
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "code.lf_end_loop",
+   "span": {
+    "file": "LinkFree.xtex",
+    "offset": 4135,
+    "length": 16,
+    "line": 65,
+    "column": 43
+   },
+   "message": "identifier `code.lf_end_loop` is declared by no `\\label` the check reads; a `\\label{code.lf_end_loop}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX",
+   "related": [
+    {
+     "message": "`\\label{code.lf_end_loop}` in a listing body here",
+     "span": {
+      "file": "LinkFree.xtex",
+      "offset": 4967,
+      "length": 24,
+      "line": 75,
+      "column": 44
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "code.lf_key_not_found",
+   "span": {
+    "file": "LinkFree.xtex",
+    "offset": 4339,
+    "length": 21,
+    "line": 66,
+    "column": 95
+   },
+   "message": "identifier `code.lf_key_not_found` is declared by no `\\label` the check reads; a `\\label{code.lf_key_not_found}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX",
+   "related": [
+    {
+     "message": "`\\label{code.lf_key_not_found}` in a listing body here",
+     "span": {
+      "file": "LinkFree.xtex",
+      "offset": 5019,
+      "length": 29,
+      "line": 76,
+      "column": 27
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "code.lf_node_deleted",
+   "span": {
+    "file": "LinkFree.xtex",
+    "offset": 4465,
+    "length": 20,
+    "line": 67,
+    "column": 102
+   },
+   "message": "identifier `code.lf_node_deleted` is declared by no `\\label` the check reads; a `\\label{code.lf_node_deleted}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX",
+   "related": [
+    {
+     "message": "`\\label{code.lf_node_deleted}` in a listing body here",
+     "span": {
+      "file": "LinkFree.xtex",
+      "offset": 5154,
+      "length": 28,
+      "line": 78,
+      "column": 38
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "code.lf_node_exists",
+   "span": {
+    "file": "LinkFree.xtex",
+    "offset": 4705,
+    "length": 19,
+    "line": 69,
+    "column": 134
+   },
+   "message": "identifier `code.lf_node_exists` is declared by no `\\label` the check reads; a `\\label{code.lf_node_exists}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX",
+   "related": [
+    {
+     "message": "`\\label{code.lf_node_exists}` in a listing body here",
+     "span": {
+      "file": "LinkFree.xtex",
+      "offset": 5350,
+      "length": 27,
+      "line": 82,
+      "column": 24
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "code.insert_find",
+   "span": {
+    "file": "LinkFree.xtex",
+    "offset": 5816,
+    "length": 16,
+    "line": 92,
+    "column": 103
+   },
+   "message": "identifier `code.insert_find` is declared by no `\\label` the check reads; a `\\label{code.insert_find}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX",
+   "related": [
+    {
+     "message": "`\\label{code.insert_find}` in a listing body here",
+     "span": {
+      "file": "LinkFree.xtex",
+      "offset": 8349,
+      "length": 24,
+      "line": 119,
+      "column": 34
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "code.make_node_invalid",
+   "span": {
+    "file": "LinkFree.xtex",
+    "offset": 6215,
+    "length": 22,
+    "line": 95,
+    "column": 96
+   },
+   "message": "identifier `code.make_node_invalid` is declared by no `\\label` the check reads; a `\\label{code.make_node_invalid}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX",
+   "related": [
+    {
+     "message": "`\\label{code.make_node_invalid}` in a listing body here",
+     "span": {
+      "file": "LinkFree.xtex",
+      "offset": 8750,
+      "length": 30,
+      "line": 127,
+      "column": 27
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "code.init_next",
+   "span": {
+    "file": "LinkFree.xtex",
+    "offset": 6596,
+    "length": 14,
+    "line": 98,
+    "column": 109
+   },
+   "message": "identifier `code.init_next` is declared by no `\\label` the check reads; a `\\label{code.init_next}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX",
+   "related": [
+    {
+     "message": "`\\label{code.init_next}` in a listing body here",
+     "span": {
+      "file": "LinkFree.xtex",
+      "offset": 8983,
+      "length": 22,
+      "line": 131,
+      "column": 59
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "code.insert_cas",
+   "span": {
+    "file": "LinkFree.xtex",
+    "offset": 6687,
+    "length": 15,
+    "line": 98,
+    "column": 200
+   },
+   "message": "identifier `code.insert_cas` is declared by no `\\label` the check reads; a `\\label{code.insert_cas}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX",
+   "related": [
+    {
+     "message": "`\\label{code.insert_cas}` in a listing body here",
+     "span": {
+      "file": "LinkFree.xtex",
+      "offset": 9071,
+      "length": 23,
+      "line": 132,
+      "column": 65
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "code.insert_make_valid",
+   "span": {
+    "file": "LinkFree.xtex",
+    "offset": 6917,
+    "length": 22,
+    "line": 100,
+    "column": 147
+   },
+   "message": "identifier `code.insert_make_valid` is declared by no `\\label` the check reads; a `\\label{code.insert_make_valid}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX",
+   "related": [
+    {
+     "message": "`\\label{code.insert_make_valid}` in a listing body here",
+     "span": {
+      "file": "LinkFree.xtex",
+      "offset": 9129,
+      "length": 30,
+      "line": 133,
+      "column": 34
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "code.lf_insert_node_exists",
+   "span": {
+    "file": "LinkFree.xtex",
+    "offset": 7145,
+    "length": 26,
+    "line": 103,
+    "column": 129
+   },
+   "message": "identifier `code.lf_insert_node_exists` is declared by no `\\label` the check reads; a `\\label{code.lf_insert_node_exists}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX",
+   "related": [
+    {
+     "message": "`\\label{code.lf_insert_node_exists}` in a listing body here",
+     "span": {
+      "file": "LinkFree.xtex",
+      "offset": 8435,
+      "length": 34,
+      "line": 121,
+      "column": 31
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "code.lf_insert_node_exists_returning_false",
+   "span": {
+    "file": "LinkFree.xtex",
+    "offset": 7181,
+    "length": 42,
+    "line": 103,
+    "column": 165
+   },
+   "message": "identifier `code.lf_insert_node_exists_returning_false` is declared by no `\\label` the check reads; a `\\label{code.lf_insert_node_exists_returning_false}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX",
+   "related": [
+    {
+     "message": "`\\label{code.lf_insert_node_exists_returning_false}` in a listing body here",
+     "span": {
+      "file": "LinkFree.xtex",
+      "offset": 8576,
+      "length": 50,
+      "line": 123,
+      "column": 28
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "code.remove_find",
+   "span": {
+    "file": "LinkFree.xtex",
+    "offset": 9684,
+    "length": 16,
+    "line": 145,
+    "column": 68
+   },
+   "message": "identifier `code.remove_find` is declared by no `\\label` the check reads; a `\\label{code.remove_find}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX",
+   "related": [
+    {
+     "message": "`\\label{code.remove_find}` in a listing body here",
+     "span": {
+      "file": "LinkFree.xtex",
+      "offset": 11055,
+      "length": 24,
+      "line": 161,
+      "column": 34
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "code.logically_remove",
+   "span": {
+    "file": "LinkFree.xtex",
+    "offset": 9916,
+    "length": 21,
+    "line": 147,
+    "column": 101
+   },
+   "message": "identifier `code.logically_remove` is declared by no `\\label` the check reads; a `\\label{code.logically_remove}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX",
+   "related": [
+    {
+     "message": "`\\label{code.logically_remove}` in a listing body here",
+     "span": {
+      "file": "LinkFree.xtex",
+      "offset": 11395,
+      "length": 29,
+      "line": 167,
+      "column": 73
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "code.remove_make_valid",
+   "span": {
+    "file": "LinkFree.xtex",
+    "offset": 10260,
+    "length": 22,
+    "line": 151,
+    "column": 91
+   },
+   "message": "identifier `code.remove_make_valid` is declared by no `\\label` the check reads; a `\\label{code.remove_make_valid}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX",
+   "related": [
+    {
+     "message": "`\\label{code.remove_make_valid}` in a listing body here",
+     "span": {
+      "file": "LinkFree.xtex",
+      "offset": 11291,
+      "length": 30,
+      "line": 166,
+      "column": 27
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "code.logically_remove",
+   "span": {
+    "file": "LinkFree.xtex",
+    "offset": 10320,
+    "length": 21,
+    "line": 151,
+    "column": 151
+   },
+   "message": "identifier `code.logically_remove` is declared by no `\\label` the check reads; a `\\label{code.logically_remove}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX",
+   "related": [
+    {
+     "message": "`\\label{code.logically_remove}` in a listing body here",
+     "span": {
+      "file": "LinkFree.xtex",
+      "offset": 11395,
+      "length": 29,
+      "line": 167,
+      "column": 73
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "code.remove_make_valid",
+   "span": {
+    "file": "LinkFree.xtex",
+    "offset": 10595,
+    "length": 22,
+    "line": 153,
+    "column": 83
+   },
+   "message": "identifier `code.remove_make_valid` is declared by no `\\label` the check reads; a `\\label{code.remove_make_valid}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX",
+   "related": [
+    {
+     "message": "`\\label{code.remove_make_valid}` in a listing body here",
+     "span": {
+      "file": "LinkFree.xtex",
+      "offset": 11291,
+      "length": 30,
+      "line": 166,
+      "column": 27
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "code.remove_make_valid",
+   "span": {
+    "file": "LinkFree.xtex",
+    "offset": 10662,
+    "length": 22,
+    "line": 153,
+    "column": 150
+   },
+   "message": "identifier `code.remove_make_valid` is declared by no `\\label` the check reads; a `\\label{code.remove_make_valid}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX",
+   "related": [
+    {
+     "message": "`\\label{code.remove_make_valid}` in a listing body here",
+     "span": {
+      "file": "LinkFree.xtex",
+      "offset": 11291,
+      "length": 30,
+      "line": 166,
+      "column": 27
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "code.logically_remove",
+   "span": {
+    "file": "LinkFree.xtex",
+    "offset": 10695,
+    "length": 21,
+    "line": 153,
+    "column": 183
+   },
+   "message": "identifier `code.logically_remove` is declared by no `\\label` the check reads; a `\\label{code.logically_remove}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX",
+   "related": [
+    {
+     "message": "`\\label{code.logically_remove}` in a listing body here",
+     "span": {
+      "file": "LinkFree.xtex",
+      "offset": 11395,
+      "length": 29,
+      "line": 167,
+      "column": 73
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "code.logically_remove",
+   "span": {
+    "file": "LinkFree.xtex",
+    "offset": 10757,
+    "length": 21,
+    "line": 153,
+    "column": 245
+   },
+   "message": "identifier `code.logically_remove` is declared by no `\\label` the check reads; a `\\label{code.logically_remove}` sits in a listing body, where it declares the name only if the listing escapes to LaTeX",
+   "related": [
+    {
+     "message": "`\\label{code.logically_remove}` in a listing body here",
+     "span": {
+      "file": "LinkFree.xtex",
+      "offset": 11395,
+      "length": 29,
+      "line": 167,
+      "column": 73
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "appendix_terminology.xtex",
+    "offset": 5198,
+    "length": 36,
+    "line": 51,
+    "column": 36
+   },
+   "message": "`@citep(Herlihy:1990:LCC:78969.78972)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

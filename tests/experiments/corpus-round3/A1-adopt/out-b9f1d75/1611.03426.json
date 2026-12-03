@@ -1,0 +1,128 @@
+{
+ "paper": "1611.03426",
+ "main": "2016_tmis_meco.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "2016_tmis_meco.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 8,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "ccs.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "introduction.tex",
+   "converted": true,
+   "citations": 10,
+   "citation_keys": 17,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "overview.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 2,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "stage1.tex",
+   "converted": true,
+   "citations": 10,
+   "citation_keys": 13,
+   "ids": 7,
+   "refs": 6,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "stage2.tex",
+   "converted": true,
+   "citations": 10,
+   "citation_keys": 12,
+   "ids": 8,
+   "refs": 13,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "stage3.tex",
+   "converted": true,
+   "citations": 10,
+   "citation_keys": 11,
+   "ids": 2,
+   "refs": 2,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "related.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 5,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 0,
+ "coverage": 0.014857,
+ "bibliography": {
+  "state": "complete",
+  "entries": 44
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "2016_tmis_meco.tex": "identical but for the extension an import writes",
+  "ccs.tex": "identical",
+  "introduction.tex": "identical",
+  "overview.tex": "identical",
+  "stage1.tex": "identical",
+  "stage2.tex": "identical",
+  "stage3.tex": "identical",
+  "related.tex": "identical",
+  "conclusion.tex": "identical"
+ }
+}

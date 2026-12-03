@@ -1,0 +1,508 @@
+{
+ "paper": "2011.02045",
+ "main": "MAD_Survey_Final_Version.tex",
+ "files": [
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "chars_before": 95585,
+   "chars_after": 95498,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 95585,
+ "chars_after": 95498,
+ "delta_pct": -0.09101846524036199,
+ "unrepaired": {
+  "chars_after": 95498,
+  "chars_before": 95585,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.051798,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "`FaceMorph.bib` did not parse \u2014 a value opened at line 1019 is never closed"
+  },
+  "errors": 0,
+  "advisories": 61,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.09101846524036199
+ },
+ "stats": {
+  "cite_cmds_live": 226,
+  "cite_keys_live": 274,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 21,
+  "other_cite_cmds": 0,
+  "labels_live": 29,
+  "labels_outside_grammar": 0,
+  "refs_live": 32,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 16,
+  "cite_cmds_annotated": 145,
+  "cite_keys_annotated": 145,
+  "ids_annotated": 29,
+  "refs_annotated": 32,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 60,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 196,
+   "token": "@cite(Ferrara2014)",
+   "wrapper": "?",
+   "context": "Ferrara et al \\cite{Ferrara2014} & Landmark based & GIMP GAP & Digital &   Morph: 14 & Private \\bigstrut\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 198,
+   "token": "@cite(Ferrara2016)",
+   "wrapper": "?",
+   "context": "Ferrara et al \\cite{Ferrara2016} & Landmark based &GIMP GAP & Digital  &   Morph: 80 & Private \\bigstrut\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 201,
+   "token": "@cite(Raghavendra2016)",
+   "wrapper": "?",
+   "context": "Raghavendra et al \\cite{Raghavendra2016} & Landmark based  & GIMP GAP & Digital  &   Morph: 450 & Private \\bigstrut\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 203,
+   "token": "@cite(visapp17_Morph)",
+   "wrapper": "?",
+   "context": "Makrushin et al \\cite{visapp17_Morph} &  Landmark based & Automatic generation (dlib landmark) & Digital &  Complete morph: 1326, \\newline{} Splicing morph: 261"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 205,
+   "token": "@cite(Scher2017)",
+   "wrapper": "?",
+   "context": "Scherhag et al \\cite{Scher2017} & Landmark based &GIMP GAP& Digital and Print-Scan & Bona fide: 462  \\newline{} Morph: 231 & Private \\bigstrut\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 207,
+   "token": "@cite(raghavendra2017face)",
+   "wrapper": "?",
+   "context": "Raghavendra et al \\cite{raghavendra2017face} & Landmark based &GIMP GAP &Digital and Print-Scan & Bona fide: 1000 \\newline{} Morph: 1423+1423 & Private \\bigstru"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 209,
+   "token": "@cite(raghavendra2017transferable)",
+   "wrapper": "?",
+   "context": "Raghavendra et al \\cite{raghavendra2017transferable} & Landmark based &GIMP GAP &Digital and Print-Scan &   Morph: 362 & Private\\bigstrut\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 211,
+   "token": "@cite(Gomez_2017)",
+   "wrapper": "?",
+   "context": "Gomez-Barrero et al \\cite{Gomez_2017} & - & -     & Digital &   Morph: 840 & Private\\bigstrut\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 213,
+   "token": "@cite(Biometix_MorphDatabase)",
+   "wrapper": "?",
+   "context": "Dunstone \\cite{Biometix_MorphDatabase} & - & -     & Digital & Morph: 1082 & Public\\bigstrut\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 215,
+   "token": "@cite(ferrara2018face)",
+   "wrapper": "?",
+   "context": "Ferrara et al \\cite{ferrara2018face}& Landmark based & Sqirlz morph & Digital and Print-Scan &   Morph: 100 & Private \\bigstrut\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 217,
+   "token": "@cite(MorGAN)",
+   "wrapper": "?",
+   "context": "Damer et al \\cite{MorGAN} & GAN based &GAN & Digital &  Morph: 1000 & Private \\bigstrut\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 219,
+   "token": "@cite(RagCVIP2018)",
+   "wrapper": "?",
+   "context": "Raghavendra et al \\cite{RagCVIP2018} & Landmark based &GIMP GAP & Digital and Print/Scan & Bona fide: 1272 \\newline{} Morph: 2518 & Private \\bigstrut\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 221,
+   "token": "@cite(PRNU_TBIOM2019)",
+   "wrapper": "?",
+   "context": "Scherhag et al \\cite{PRNU_TBIOM2019} & Landmark based & OpenCV, FaceFusion, Face Morpher & Digital and Print/Scan & Bona fide: 984+984+529 \\newline{} Morph: 964"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 225,
+   "token": "@cite(ferrara_decoupling_2019)",
+   "wrapper": "?",
+   "context": "Ferrara et al \\cite{ferrara_decoupling_2019} & Landmark based & Triangulation &Digital &   Morph: 560 & Private \\bigstrut\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 227,
+   "token": "@cite(scherhag2020deep)",
+   "wrapper": "?",
+   "context": "Scherhag et al \\cite{scherhag2020deep} & Landmark based  &OpenCV, FaceFusion, Face Morpher, UBO morpher &Digital and Print/Scan & Bona fide: 791+3298 \\newline{}"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 229,
+   "token": "@cite(Jag_ABC_gate_2019)",
+   "wrapper": "?",
+   "context": "Singh et al \\cite{Jag_ABC_gate_2019}  & Landmark based  &OpenCV &Digital and Print/Scan &   Morph: 588 & Private \\bigstrut\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 231,
+   "token": "@cite(Venkatesh_2020_IJCB)",
+   "wrapper": "?",
+   "context": "Venkatesh et al \\cite{Venkatesh_2020_IJCB}  & Landmark based  & UBO morpher &Digital &   Morph: 10538+3767 & Private \\bigstrut\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 233,
+   "token": "@cite(StyleGAN_morph_2020)",
+   "wrapper": "?",
+   "context": "Venkatesh et al \\cite{StyleGAN_morph_2020}& GAN based & StyleGAN & Digital & Bonafide: 1270 \\newline{} Morph: 2500 & Private \\bigstrut\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 235,
+   "token": "@cite(Raja2020MorphingAD)",
+   "wrapper": "?",
+   "context": "Raja et al \\cite{Raja2020MorphingAD}& Landmark based & UBO morpher  & Digital and Print/Scan & Bonafide: 300+1096 \\newline{} Morph: 2045+3073 & Sequestered \\big"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 237,
+   "token": "@cite(MeiNGAN-morph-FRVT-2020)",
+   "wrapper": "?",
+   "context": "NIST-FRVT-MORPH et al \\cite{MeiNGAN-morph-FRVT-2020}& Landmark based &  Automatic generation  & Digital and Print/Scan &  Low quality morph: 1183 \\newline{} Aut"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 322,
+   "token": "@cite(Raghavendra2016)",
+   "wrapper": "?",
+   "context": "\\multirow{3}[2]{*}{Raghavendra et al. \\cite{Raghavendra2016}} & \\multirow{3}[2]{*}{S-MAD} & \\multirow{3}[2]{*}{Texture based approach} & Local Binary Pattern (L"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 326,
+   "token": "@cite(visapp17_Morph)",
+   "wrapper": "?",
+   "context": "Makrushin et al. \\cite{visapp17_Morph} & S-MAD & Quantized DCT coefficients & Benford features & Digital \\bigstrut\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 328,
+   "token": "@cite(neubert2017Imagedegradation)",
+   "wrapper": "?",
+   "context": "\\multirow{2}[2]{*}{Neubert et al. \\cite{neubert2017Imagedegradation}} & \\multirow{2}[2]{*}{S-MAD} & \\multirow{2}[2]{*}{Image degradation approach} & \\multirow{2"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 331,
+   "token": "@cite(seibold2017ONLYVGGdetection)",
+   "wrapper": "?",
+   "context": "Seibold et al. \\cite{seibold2017ONLYVGGdetection} & S-MAD & Deep learning based approach & VGG19, Google Net, Alex Net & Digital \\bigstrut\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 333,
+   "token": "@cite(raghavendra2017face)",
+   "wrapper": "?",
+   "context": "Raghavendra et al. \\cite{raghavendra2017face} & S-MAD & Texture based approach & LBP, LPQ, BSIF, color textures & Print/Scan \\bigstrut\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 335,
+   "token": "@cite(asaad2017topological)",
+   "wrapper": "?",
+   "context": "Asaad et al. \\cite{asaad2017topological} & S-MAD & Texture  based approach & Topological data analysis approach & Digital \\bigstrut\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 337,
+   "token": "@cite(Scher2017)",
+   "wrapper": "?",
+   "context": "Scherhag et al. \\cite{Scher2017} & S-MAD & Texture and frequency based approach & LBP, LPQ, BSIF, 2DFFT with SVM classifier & Digital \\newline Print/Scan \\bigst"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 339,
+   "token": "@cite(Kraetzer:2017:MAP:3082031.3083244)",
+   "wrapper": "?",
+   "context": "Kraetzer et al. \\cite{Kraetzer:2017:MAP:3082031.3083244} & S-MAD & Texture based approach & Media forensics & Digital \\bigstrut\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 341,
+   "token": "@cite(raghavendra2017transferable)",
+   "wrapper": "?",
+   "context": "Raghavendra et al. \\cite{raghavendra2017transferable} & S-MAD & Deep CNN based approach & Feature fusion of fully connected layers of VGG19 and Alex Net & Digit"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 345,
+   "token": "@cite(StirTrace_2018)",
+   "wrapper": "?",
+   "context": "Hildebrandt et al. \\cite{ StirTrace_Hildebrandt_2017} \\cite{StirTrace_2018} & S-MAD & Stirtrace based approach & Multi-compression anomaly detection & Digital \\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 347,
+   "token": "@cite(PRNU)",
+   "wrapper": "?",
+   "context": "Debiasi et al. \\cite{PRNU} & S-MAD & Image degradation & Photo Response Non-Uniformity (PRNU) & Digital \\bigstrut\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 349,
+   "token": "@cite(RagCVIP2018)",
+   "wrapper": "?",
+   "context": "Raghavendra et al. \\cite{RagCVIP2018} & S-MAD & Steerable features & Luminance component extraction & Print/Scan \\bigstrut\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 351,
+   "token": "@cite(IWBF2017_StirTrace)",
+   "wrapper": "?",
+   "context": "Hildebrandt et al. \\cite{IWBF2017_StirTrace} & S-MAD & StirTrace & StirTrace face morph forgery detection & Print/Scan \\bigstrut\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 353,
+   "token": "@cite(seibold2018reflection)",
+   "wrapper": "?",
+   "context": "Seibold et al. \\cite{seibold2018reflection} & S-MAD & Image degradation & Specular reflection & Digital \\bigstrut\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 355,
+   "token": "@cite(BenfordLaw)",
+   "wrapper": "?",
+   "context": "Makrushin et al. \\cite{BenfordLaw} & S-MAD & Quantized DCT coefficients & Benford features extracted from quantized DCT co-efficients & Digital \\bigstrut\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 357,
+   "token": "@cite(Neubert2018ReducingTF)",
+   "wrapper": "?",
+   "context": "Neubert et al. \\cite{Neubert2018ReducingTF} & S-MAD & Morph pipeline footprint detector & Benford features extracted from quantized DCT co-efficients & Digital "
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 361,
+   "token": "@cite(FeatureDifference)",
+   "wrapper": "?",
+   "context": "Scherhag et al. \\cite{FeatureDifference} & S-MAD \\newline D-MAD & Feature difference based approach & Pre-processing and feature extraction using texture descri"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 363,
+   "token": "@cite(naser_fusion_2019)",
+   "wrapper": "?",
+   "context": "N Damer et al. \\cite{naser_fusion_2019} & S-MAD & Multi detector fusion & LBPH, Transferable deep-CNN & Digital \\bigstrut\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 365,
+   "token": "@cite(Matteo_PrintScan_2019)",
+   "wrapper": "?",
+   "context": "Ferrara et al. \\cite{Matteo_PrintScan_2019} & S-MAD & Deep learning & AlexNet, VGG19, VGG-Face16, VGG-Face2 & Print/Scan \\bigstrut\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 367,
+   "token": "@cite(Ulrich_fusion_2018)",
+   "wrapper": "?",
+   "context": "Scherhag et al. \\cite{Ulrich_fusion_2018} & S-MAD & Multi-algorithm fusion & Texture descriptors (LBP, BSIF), Keypoint extractors (SIFT, SURF), gradient estimat"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 369,
+   "token": "@cite(PRNU_Debiasi_2018)",
+   "wrapper": "?",
+   "context": "Debiasi et al \\cite{PRNU_Debiasi_2018} & S-MAD &  PRNU & PRNU DFT magnitude histogram and PRNU DFT\u2019s energy & Digital \\bigstrut\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 371,
+   "token": "@cite(seibold2018accurate)",
+   "wrapper": "?",
+   "context": "Seibold et al. \\cite{seibold2018accurate} & S-MAD & Complex multi-class pre-training & VGG-19 network & Digital \\bigstrut\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 373,
+   "token": "@cite(DeepResidualNoise_IPTA_2019)",
+   "wrapper": "?",
+   "context": "\\multirow{2}[2]{*}{Venkatesh et al. \\cite{DeepResidualNoise_IPTA_2019}} & \\multirow{2}[2]{*}{S-MAD} & \\multirow{2}[2]{*}{Color denoising based approach} & \\mult"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 376,
+   "token": "@cite(PRNU_TBIOM2019)",
+   "wrapper": "?",
+   "context": "Scherhag et al. \\cite{PRNU_TBIOM2019} & S-MAD & PRNU  & Spectral features and Spatial features & Print/Scan \\bigstrut\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 378,
+   "token": "@cite(Dempster_Shafer_2019)",
+   "wrapper": "?",
+   "context": "Makrushin et al. \\cite{Dempster_Shafer_2019} & S-MAD & Dempster-Shafer Theory & KeyPoints (SIFT,SUFT,FAST,ORB,AGAST, High Dim LBP, GoogleNet, VGG19 & Digital \\b"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 380,
+   "token": "@cite(RagISBA2019)",
+   "wrapper": "?",
+   "context": "Raghavendra et al. \\cite{RagISBA2019} & S-MAD & Scale space approach & Color scale space features & Print/Scan \\bigstrut\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 382,
+   "token": "@cite(eMRTD_MAD_Neubert_2019)",
+   "wrapper": "?",
+   "context": "Neubert et al. \\cite{eMRTD_MAD_Neubert_2019} & S-MAD & Frequency and Spatial domain feature space approach & Discrete Feature Transformation (DFT) , SURF, SIFT,"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 384,
+   "token": "@cite(StyleYourMorph_Ceibold_2019)",
+   "wrapper": "?",
+   "context": "Seibold et al et al. \\cite{StyleYourMorph_Ceibold_2019} & S-MAD & Style Transfer based approach & LBP, BSIF, Image degradation, Deep neural network (VGG19) & Di"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 386,
+   "token": "@cite(Venkatesh_2020_WACV)",
+   "wrapper": "?",
+   "context": "Venkatesh et al. \\cite{Venkatesh_2020_WACV} & S-MAD & Color denoising based approach & Context Aggregation Network & Digital \\bigstrut\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 388,
+   "token": "@cite(EnsembleFeatures_2020)",
+   "wrapper": "?",
+   "context": "Venkatesh et al. \\cite{EnsembleFeatures_2020} & S-MAD & Ensemble of features based approach & LBP, HoG, BSIF & Print/Scan \\bigstrut\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 450,
+   "token": "@cite(ferrara2018face)",
+   "wrapper": "?",
+   "context": "M Ferrara et al. \\cite{ferrara2018face} & D-MAD & Demorphing & Demorphing by image subtraction  & Print/Scan \\bigstrut\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 452,
+   "token": "@cite(ferrara2018face)",
+   "wrapper": "?",
+   "context": "M Ferrara et al. \\cite{ferrara2018face} & D-MAD & Demorphing approach & Face verification & Digital \\bigstrut\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 454,
+   "token": "@cite(Facial_LandMarks)",
+   "wrapper": "?",
+   "context": "U Scherhag et al. \\cite{Facial_LandMarks} & D-MAD & Landmark based approach & Distance based and Angle based feature extraction with Random Forest, SVM without "
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 457,
+   "token": "@cite(FeatureDifference)",
+   "wrapper": "?",
+   "context": "U Scherhag et al. \\cite{FeatureDifference}  &  S-MAD \\newline + D-MAD & Feature difference based approach & Pre-processing and feature extraction using texture "
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 462,
+   "token": "@cite(naser_fusion_2019)",
+   "wrapper": "?",
+   "context": "N Damer et al. \\cite{naser_fusion_2019} & D-MAD & Multi detector fusion & LBPH, Transferable deep-CNN & Digital \\bigstrut\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 467,
+   "token": "@cite(MAD_LandmarkShift_Naser_2019)",
+   "wrapper": "?",
+   "context": "N Damer et al. \\cite{MAD_LandmarkShift_Naser_2019} & D-MAD  & Landmark shift & Landmark detection, shift representation & Digital \\bigstrut\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 469,
+   "token": "@cite(Peng_2019)",
+   "wrapper": "?",
+   "context": "F Peng et al. \\cite{Peng_2019} & D-MAD & Face restoration by demorphing GAN & Symmetric dual network architecture & Digital \\bigstrut\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 471,
+   "token": "@cite(scherhag2020deep)",
+   "wrapper": "?",
+   "context": "U Scherhag et al. \\cite{scherhag2020deep} & D-MAD & Deep Face Representation & ArcFace Network, FaceNet algorithm & Digital \\newline + Print/Scan \\bigstrut[t]\\\\"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 473,
+   "token": "@cite(SEIBOLD_2020)",
+   "wrapper": "?",
+   "context": "\\multirow{2}[2]{*}{C Seibold et al. \\cite{SEIBOLD_2020}} & \\multirow{2}[2]{*}{D-MAD} & \\multirow{2}[2]{*}{Deep Learning} & \\multirow{2}[2]{*}{Layer Wise Relevan"
+  },
+  {
+   "file": "MAD_Survey_Final_Version.tex",
+   "line": 476,
+   "token": "@cite(BorderCtrl_MAD_2020)",
+   "wrapper": "?",
+   "context": "D Ortego et al. \\cite{BorderCtrl_MAD_2020} & D-MAD & Demorphing, Deep CNN based  & Auto-encoders & Digital \\newline + Print/Scan \\bigstrut[t]\\\\"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.051798,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`FaceMorph.bib` did not parse \u2014 a value opened at line 1019 is never closed"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "MAD_Survey_Final_Version.xtex",
+    "offset": 4307,
+    "length": 16,
+    "line": 79,
+    "column": 179
+   },
+   "message": "citation checking unavailable: `FaceMorph.bib` did not parse \u2014 a value opened at line 1019 is never closed",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

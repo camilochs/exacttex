@@ -1,0 +1,57 @@
+{
+ "coverage": 0.03215,
+ "bibliography": {
+  "state": "complete",
+  "entries": 116
+ },
+ "diagnostics": [
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "luke1991",
+   "span": {
+    "file": "main.xtex",
+    "offset": 16582,
+    "length": 21,
+    "line": 108,
+    "column": 177
+   },
+   "message": "citation key `luke1991` is in no `.bib` this document declares, and `main.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "verheule2003",
+   "span": {
+    "file": "main.xtex",
+    "offset": 16582,
+    "length": 21,
+    "line": 108,
+    "column": 177
+   },
+   "message": "citation key `verheule2003` is in no `.bib` this document declares, and `main.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "luke1991",
+   "span": {
+    "file": "main.xtex",
+    "offset": 17322,
+    "length": 8,
+    "line": 108,
+    "column": 917
+   },
+   "message": "citation key `luke1991` is in no `.bib` this document declares, and `main.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  }
+ ]
+}

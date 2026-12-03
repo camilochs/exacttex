@@ -1,0 +1,41 @@
+{
+ "coverage": 0.022137,
+ "bibliography": {
+  "state": "complete",
+  "entries": 82
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_text.xtex",
+    "offset": 25957,
+    "length": 21,
+    "line": 278,
+    "column": 40
+   },
+   "message": "`@ref(prop:main1intro)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main_text.xtex",
+    "offset": 45126,
+    "length": 23,
+    "line": 488,
+    "column": 70
+   },
+   "message": "`@ref(thm:zvscmlsiintro)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "coverage": 0.008801,
+ "bibliography": {
+  "state": "complete",
+  "entries": 18
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sigma18-017.xtex",
+    "offset": 33366,
+    "length": 17,
+    "line": 429,
+    "column": 363
+   },
+   "message": "`@cite(gut,Marvan)` is inside an argument of `\\smash`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

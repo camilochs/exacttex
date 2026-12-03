@@ -1,0 +1,57 @@
+{
+ "coverage": 0.022839,
+ "bibliography": {
+  "state": "complete",
+  "entries": 92
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_LRE_UD_SocMedia.xtex",
+    "offset": 34086,
+    "length": 20,
+    "line": 518,
+    "column": 55
+   },
+   "message": "`@citep(Blodgett2018)` is inside an argument of `\\multirow`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_LRE_UD_SocMedia.xtex",
+    "offset": 34395,
+    "length": 18,
+    "line": 522,
+    "column": 42
+   },
+   "message": "`@citep(Foster2011)` is inside an argument of `\\multirow`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main_LRE_UD_SocMedia.xtex",
+    "offset": 35616,
+    "length": 16,
+    "line": 540,
+    "column": 41
+   },
+   "message": "`@citep(Wang2014)` is inside an argument of `\\multirow`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

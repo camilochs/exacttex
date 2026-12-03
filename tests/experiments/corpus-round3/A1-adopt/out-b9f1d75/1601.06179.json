@@ -1,0 +1,35 @@
+{
+ "paper": "1601.06179",
+ "main": "sigma16-110.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "sigma16-110.tex",
+   "converted": true,
+   "citations": 73,
+   "citation_keys": 74,
+   "ids": 110,
+   "refs": 54,
+   "imports": 0,
+   "left": 16,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 15,
+  "a star or an optional argument keeps the citation as written": 1
+ },
+ "check_exit": 0,
+ "coverage": 0.020854,
+ "bibliography": {
+  "state": "complete",
+  "entries": 56
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "sigma16-110.tex": "identical"
+ }
+}

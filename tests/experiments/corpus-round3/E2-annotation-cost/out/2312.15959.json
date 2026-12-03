@@ -1,0 +1,355 @@
+{
+ "paper": "2312.15959",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 4877,
+   "chars_after": 4949,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 9
+  },
+  {
+   "file": "abstract.tex",
+   "chars_before": 2942,
+   "chars_after": 2942,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "introduction.tex",
+   "chars_before": 44542,
+   "chars_after": 44518,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "preliminaries.tex",
+   "chars_before": 15130,
+   "chars_after": 15106,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "lowerbound.tex",
+   "chars_before": 25716,
+   "chars_after": 25692,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "exact.tex",
+   "chars_before": 24963,
+   "chars_after": 24948,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "approximation.tex",
+   "chars_before": 77633,
+   "chars_after": 77561,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "partitioning.tex",
+   "chars_before": 10729,
+   "chars_after": 10726,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "conclusion.tex",
+   "chars_before": 1382,
+   "chars_after": 1379,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "appendixJournal.tex",
+   "chars_before": 3171,
+   "chars_after": 3171,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 10,
+ "chars_before": 211085,
+ "chars_after": 210992,
+ "delta_pct": -0.044058080867896816,
+ "unrepaired": {
+  "chars_after": 210968,
+  "chars_before": 211085,
+  "converted_files": 10,
+  "check_exit": 1,
+  "coverage": 0.022789,
+  "bibliography": {
+   "state": "complete",
+   "entries": 81
+  },
+  "errors": 1,
+  "advisories": 30,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.05542790818864438
+ },
+ "stats": {
+  "cite_cmds_live": 100,
+  "cite_keys_live": 147,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 24,
+  "other_cite_cmds": 0,
+  "labels_live": 63,
+  "labels_outside_grammar": 0,
+  "refs_live": 106,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 6,
+  "float_envs": 6,
+  "cite_cmds_annotated": 68,
+  "cite_keys_annotated": 68,
+  "ids_annotated": 55,
+  "refs_annotated": 91,
+  "inputs_root": 9,
+  "inputs_imported": 9,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 1,
+  "defects_reverted": 1,
+  "leaks_reverted": 30,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "introduction.tex",
+   "line": 9,
+   "token": "@cite(bosyk2012collision)",
+   "wrapper": "new",
+   "context": "\\new{Some other common values of $\\alpha$ that are used in the literature are: $\\alpha=2$ (Collision entropy~\\cite{bosyk2012collision}) and $\\alpha\\rightarrow \\"
+  },
+  {
+   "file": "introduction.tex",
+   "line": 9,
+   "token": "@cite(konig2009operational)",
+   "wrapper": "?",
+   "context": "\\new{Some other common values of $\\alpha$ that are used in the literature are: $\\alpha=2$ (Collision entropy~\\cite{bosyk2012collision}) and $\\alpha\\rightarrow \\"
+  },
+  {
+   "file": "introduction.tex",
+   "line": 47,
+   "token": "@id(ex4)",
+   "wrapper": "?",
+   "context": "\\label{ex4}"
+  },
+  {
+   "file": "preliminaries.tex",
+   "line": 55,
+   "token": "@ref(sec:appndx:renyi)",
+   "wrapper": "new",
+   "context": "\\new{For completeness, we show proofs are shown in Appendix~\\ref{sec:appndx:renyi}.}"
+  },
+  {
+   "file": "preliminaries.tex",
+   "line": 103,
+   "token": "@cite(efraimidis2006weighted)",
+   "wrapper": "?",
+   "context": "A range tree can be used to return a uniform sample in a query rectangle. More formally, the goal is to construct a data structure such that given a query recta"
+  },
+  {
+   "file": "lowerbound.tex",
+   "line": 89,
+   "token": "@id(theorem:r-matrix)",
+   "wrapper": "?",
+   "context": "\\begin{thm}\\label{theorem:r-matrix}"
+  },
+  {
+   "file": "lowerbound.tex",
+   "line": 194,
+   "token": "@id(cor:prep-tradeoff)",
+   "wrapper": "?",
+   "context": "\\begin{cor}\\label{cor:prep-tradeoff}"
+  },
+  {
+   "file": "lowerbound.tex",
+   "line": 200,
+   "token": "@ref(subsec:query-tradeoff)",
+   "wrapper": "?",
+   "context": "\\paragraph{Space-query tradeoff for $d=1$.} Using the same ideas as in Subsection~\\ref{subsec:query-tradeoff} and \\cite{goldstein_set_intersection}, we show tha"
+  },
+  {
+   "file": "lowerbound.tex",
+   "line": 200,
+   "token": "@cite(goldstein_set_intersection)",
+   "wrapper": "?",
+   "context": "\\paragraph{Space-query tradeoff for $d=1$.} Using the same ideas as in Subsection~\\ref{subsec:query-tradeoff} and \\cite{goldstein_set_intersection}, we show tha"
+  },
+  {
+   "file": "lowerbound.tex",
+   "line": 200,
+   "token": "@ref(cor:prep-tradeoff)",
+   "wrapper": "?",
+   "context": "\\paragraph{Space-query tradeoff for $d=1$.} Using the same ideas as in Subsection~\\ref{subsec:query-tradeoff} and \\cite{goldstein_set_intersection}, we show tha"
+  },
+  {
+   "file": "lowerbound.tex",
+   "line": 201,
+   "token": "@ref(subsec:query-tradeoff)",
+   "wrapper": "?",
+   "context": "We use a similar reduction as in Subsection~\\ref{subsec:query-tradeoff}, but instead of the matrix multiplication, we start from a set intersection instance. Gi"
+  },
+  {
+   "file": "lowerbound.tex",
+   "line": 202,
+   "token": "@ref(subsec:query-tradeoff)",
+   "wrapper": "?",
+   "context": "We follow the construction exactly like in Subsection~\\ref{subsec:query-tradeoff}."
+  },
+  {
+   "file": "lowerbound.tex",
+   "line": 204,
+   "token": "@ref(subsec:query-tradeoff)",
+   "wrapper": "?",
+   "context": "Let $U=\\mathcal{U}$ be the set of colors in the instance of the range entropy query we construct. For each $i \\in [g]$, we build an array of points $A_i$, conta"
+  },
+  {
+   "file": "lowerbound.tex",
+   "line": 204,
+   "token": "@ref(subsec:query-tradeoff)",
+   "wrapper": "?",
+   "context": "Let $U=\\mathcal{U}$ be the set of colors in the instance of the range entropy query we construct. For each $i \\in [g]$, we build an array of points $A_i$, conta"
+  },
+  {
+   "file": "lowerbound.tex",
+   "line": 204,
+   "token": "@ref(lem:s-matrix)",
+   "wrapper": "?",
+   "context": "Let $U=\\mathcal{U}$ be the set of colors in the instance of the range entropy query we construct. For each $i \\in [g]$, we build an array of points $A_i$, conta"
+  },
+  {
+   "file": "lowerbound.tex",
+   "line": 204,
+   "token": "@ref(lem:r-matrix)",
+   "wrapper": "?",
+   "context": "Let $U=\\mathcal{U}$ be the set of colors in the instance of the range entropy query we construct. For each $i \\in [g]$, we build an array of points $A_i$, conta"
+  },
+  {
+   "file": "lowerbound.tex",
+   "line": 204,
+   "token": "@cite(goldstein_set_intersection)",
+   "wrapper": "?",
+   "context": "Let $U=\\mathcal{U}$ be the set of colors in the instance of the range entropy query we construct. For each $i \\in [g]$, we build an array of points $A_i$, conta"
+  },
+  {
+   "file": "lowerbound.tex",
+   "line": 206,
+   "token": "@id(thm:lbd1)",
+   "wrapper": "?",
+   "context": "\\label{thm:lbd1}"
+  },
+  {
+   "file": "exact.tex",
+   "line": 58,
+   "token": "@id(thm:exact1d)",
+   "wrapper": "?",
+   "context": "\\label{thm:exact1d}"
+  },
+  {
+   "file": "exact.tex",
+   "line": 111,
+   "token": "@cite(esmailpour2025theoretical)",
+   "wrapper": "new",
+   "context": "Finally, for each bucket $P_i$ we construct a modified range tree $\\mathcal{T}'_i$ over all $R_i$, such that given a query rectangle $R$ it returns the maximal "
+  },
+  {
+   "file": "exact.tex",
+   "line": 139,
+   "token": "@ref(subsec:DS1)",
+   "wrapper": "?",
+   "context": "Similarly to Subsection~\\ref{subsec:DS1}, the data structure can be extended straightforwardly to the range S-entropy query using the the Equations~\\eqref{eq:en"
+  },
+  {
+   "file": "exact.tex",
+   "line": 143,
+   "token": "@id(thm:d-dim-entopy)",
+   "wrapper": "?",
+   "context": "\\label{thm:d-dim-entopy}"
+  },
+  {
+   "file": "approximation.tex",
+   "line": 70,
+   "token": "@ref(sec:prelim)",
+   "wrapper": "?",
+   "context": "We extend the range tree data structure for range sampling queries we showed in Section~\\ref{sec:prelim}. Given a query rectangle $R$ and a color $u_j$, the goa"
+  },
+  {
+   "file": "approximation.tex",
+   "line": 71,
+   "token": "@ref(sec:prelim)",
+   "wrapper": "?",
+   "context": "We construct a standard range tree on the points set $P$, as in Section~\\ref{sec:prelim}. Using the same notation as in Section~\\ref{sec:prelim}, for a $d$-leve"
+  },
+  {
+   "file": "approximation.tex",
+   "line": 71,
+   "token": "@ref(sec:prelim)",
+   "wrapper": "?",
+   "context": "We construct a standard range tree on the points set $P$, as in Section~\\ref{sec:prelim}. Using the same notation as in Section~\\ref{sec:prelim}, for a $d$-leve"
+  },
+  {
+   "file": "approximation.tex",
+   "line": 123,
+   "token": "@cite(chakrabarti2007near)",
+   "wrapper": "?",
+   "context": "The next Lemma holds by a simple convexity argument as shown in~\\cite{chakrabarti2007near}."
+  },
+  {
+   "file": "approximation.tex",
+   "line": 124,
+   "token": "@cite(chakrabarti2007near)",
+   "wrapper": "?",
+   "context": "\\begin{lemC}[\\hspace{-0.2mm}\\cite{chakrabarti2007near}]"
+  },
+  {
+   "file": "approximation.tex",
+   "line": 125,
+   "token": "@id(lem:maxprobentr)",
+   "wrapper": "?",
+   "context": "\\label{lem:maxprobentr}"
+  },
+  {
+   "file": "approximation.tex",
+   "line": 128,
+   "token": "@ref(lem:maxprobentr)",
+   "wrapper": "?",
+   "context": "If for every color $u_i\\in u(P)$ it holds $\\frac{P(u_i)\\cap R}{|P\\cap R|}\\leq \\frac{2}{3}$, then by Lemma~\\ref{lem:maxprobentr} it follows that $H(P\\cap R)>0.9$"
+  },
+  {
+   "file": "appendixJournal.tex",
+   "line": 5,
+   "token": "@id(sec:appndx:renyi)",
+   "wrapper": "?",
+   "context": "\\label{sec:appndx:renyi}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "theorem:r-matrix",
+   "file": "lowerbound.xtex",
+   "line": 111,
+   "message": "identifier `theorem:r-matrix` is not declared",
+   "classification": "compiler-unreachable: \\label{theorem:r-matrix} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.022684,
+ "bibliography": {
+  "state": "complete",
+  "entries": 81
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

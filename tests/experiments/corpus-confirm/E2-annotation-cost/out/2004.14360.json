@@ -1,0 +1,96 @@
+{
+ "paper": "2004.14360",
+ "main": "phisher.tex",
+ "files": [
+  {
+   "file": "phisher.tex",
+   "chars_before": 34661,
+   "chars_after": 34635,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "figures/abstraction-comparison.tex",
+   "chars_before": 875,
+   "chars_after": 875,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 2,
+ "chars_before": 35536,
+ "chars_after": 35510,
+ "delta_pct": -0.07316524088248537,
+ "unrepaired": {
+  "chars_after": 35510,
+  "chars_before": 35536,
+  "converted_files": 2,
+  "check_exit": 1,
+  "coverage": 0.044939,
+  "bibliography": {
+   "state": "complete",
+   "entries": 35
+  },
+  "errors": 2,
+  "advisories": 0,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.07316524088248537
+ },
+ "stats": {
+  "cite_cmds_live": 37,
+  "cite_keys_live": 42,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 2,
+  "other_cite_cmds": 0,
+  "labels_live": 10,
+  "labels_outside_grammar": 0,
+  "refs_live": 12,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 2,
+  "cite_cmds_annotated": 35,
+  "cite_keys_annotated": 37,
+  "ids_annotated": 10,
+  "refs_annotated": 10,
+  "inputs_root": 1,
+  "inputs_imported": 1,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 2,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [
+  {
+   "code": "XT1004",
+   "name": "fig:model",
+   "file": "phisher.xtex",
+   "line": 164,
+   "message": "reference `fig:model` requires figure, but its target is table",
+   "classification": "prefix-class mismatch on a real document [target classed as table]: `fig:` prefix",
+   "reverted": true
+  },
+  {
+   "code": "XT1004",
+   "name": "fig:model",
+   "file": "phisher.xtex",
+   "line": 292,
+   "message": "reference `fig:model` requires figure, but its target is table",
+   "classification": "prefix-class mismatch on a real document [target classed as table]: `fig:` prefix",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.044094,
+ "bibliography": {
+  "state": "complete",
+  "entries": 35
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

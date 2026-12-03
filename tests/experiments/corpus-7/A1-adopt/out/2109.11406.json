@@ -1,0 +1,240 @@
+{
+ "paper": "2109.11406",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 16,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tex/01_Introduction.tex",
+   "converted": true,
+   "citations": 25,
+   "citation_keys": 31,
+   "ids": 2,
+   "refs": 8,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tex/02_Methodology.tex",
+   "converted": true,
+   "citations": 13,
+   "citation_keys": 13,
+   "ids": 1,
+   "refs": 1,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "tex/03_Background.tex",
+   "converted": true,
+   "citations": 52,
+   "citation_keys": 58,
+   "ids": 11,
+   "refs": 8,
+   "imports": 0,
+   "left": 5,
+   "reason": ""
+  },
+  {
+   "file": "tex/04_Challenges.tex",
+   "converted": true,
+   "citations": 34,
+   "citation_keys": 36,
+   "ids": 2,
+   "refs": 5,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "tex/05_01_Resources_Typo.tex",
+   "converted": true,
+   "citations": 7,
+   "citation_keys": 8,
+   "ids": 1,
+   "refs": 1,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "tex/05_02_Resources_Corpora.tex",
+   "converted": true,
+   "citations": 24,
+   "citation_keys": 24,
+   "ids": 2,
+   "refs": 3,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "tex/05_03_Resources_LM-Embeddings.tex",
+   "converted": true,
+   "citations": 22,
+   "citation_keys": 22,
+   "ids": 0,
+   "refs": 1,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "tex/06_00_Approaches_Intro.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 2,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tex/06_01_Approaches_RB.tex",
+   "converted": true,
+   "citations": 12,
+   "citation_keys": 12,
+   "ids": 1,
+   "refs": 2,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tex/06_02_Approaches_ML.tex",
+   "converted": true,
+   "citations": 16,
+   "citation_keys": 16,
+   "ids": 1,
+   "refs": 2,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "tex/06_03_Approaches_DL.tex",
+   "converted": true,
+   "citations": 46,
+   "citation_keys": 49,
+   "ids": 1,
+   "refs": 8,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "tex/07_00_Strategies_Intro.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tex/07_01_Strategies_OCR.tex",
+   "converted": true,
+   "citations": 15,
+   "citation_keys": 17,
+   "ids": 1,
+   "refs": 1,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "tex/07_02_Strategies_Diachronicity.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 6,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tex/07_03_Strategies_LackofResources.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 7,
+   "ids": 0,
+   "refs": 2,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tex/09_Conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "\\input is converted in the root file only": 6,
+  "a star or an optional argument keeps the citation as written": 8
+ },
+ "check_exit": 1,
+ "coverage": 0.055407,
+ "bibliography": {
+  "state": "complete",
+  "entries": 203
+ },
+ "errors": [
+  {
+   "code": "XT1020",
+   "name": "fig:iob",
+   "file": "tex/03_Background.xtex",
+   "line": 53,
+   "message": "prose says `Fig.` but `fig:iob` is a table"
+  },
+  {
+   "code": "XT1020",
+   "name": "fig:iob",
+   "file": "tex/03_Background.xtex",
+   "line": 83,
+   "message": "prose says `Fig.` but `fig:iob` is a table"
+  }
+ ],
+ "advisories": {
+  "XT2007": 2
+ },
+ "advisory_items": [
+  {
+   "code": "XT2007",
+   "name": "fig:iob",
+   "file": "tex/03_Background.xtex",
+   "line": 53,
+   "message": "reference `fig:iob` requires figure, but its target is table"
+  },
+  {
+   "code": "XT2007",
+   "name": "fig:iob",
+   "file": "tex/03_Background.xtex",
+   "line": 83,
+   "message": "reference `fig:iob` requires figure, but its target is table"
+  }
+ ]
+}

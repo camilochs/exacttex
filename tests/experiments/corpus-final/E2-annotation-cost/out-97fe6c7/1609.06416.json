@@ -1,0 +1,221 @@
+{
+ "paper": "1609.06416",
+ "main": "manuscript2.tex",
+ "files": [
+  {
+   "file": "manuscript2.tex",
+   "chars_before": 83786,
+   "chars_after": 83786,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 83786,
+ "chars_after": 83786,
+ "delta_pct": 0.0,
+ "unrepaired": {
+  "chars_after": 83786,
+  "chars_before": 83786,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.019538,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "the document declares no bibliography"
+  },
+  "errors": 0,
+  "advisories": 20,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": 0.0
+ },
+ "stats": {
+  "cite_cmds_live": 70,
+  "cite_keys_live": 121,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 0,
+  "labels_outside_grammar": 0,
+  "refs_live": 33,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 4,
+  "cite_cmds_annotated": 51,
+  "cite_keys_annotated": 102,
+  "ids_annotated": 0,
+  "refs_annotated": 33,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 19,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "manuscript2.tex",
+   "line": 490,
+   "token": "@cite(Qiao2014)",
+   "wrapper": "?",
+   "context": "\\multirow{2}{*}{BP\\cite{Qiao2014}}"
+  },
+  {
+   "file": "manuscript2.tex",
+   "line": 494,
+   "token": "@cite(Qiao2014)",
+   "wrapper": "?",
+   "context": "\\multirow{2}{*}{2-BP\\cite{Qiao2014}}"
+  },
+  {
+   "file": "manuscript2.tex",
+   "line": 498,
+   "token": "@cite(Qiao2014)",
+   "wrapper": "?",
+   "context": "\\multirow{2}{*}{3-BP\\cite{Qiao2014}}"
+  },
+  {
+   "file": "manuscript2.tex",
+   "line": 502,
+   "token": "@cite(Qiao2014)",
+   "wrapper": "?",
+   "context": "\\multirow{2}{*}{4-BP\\cite{Qiao2014}}"
+  },
+  {
+   "file": "manuscript2.tex",
+   "line": 506,
+   "token": "@cite(Qiao2014)",
+   "wrapper": "?",
+   "context": "\\multirow{2}{*}{5-BP\\cite{Qiao2014}}"
+  },
+  {
+   "file": "manuscript2.tex",
+   "line": 510,
+   "token": "@cite(Schusteritsch2016)",
+   "wrapper": "?",
+   "context": "\\multirow{2}{*}{HP\\cite{Schusteritsch2016}}"
+  },
+  {
+   "file": "manuscript2.tex",
+   "line": 514,
+   "token": "@cite(JPCL2014)",
+   "wrapper": "?",
+   "context": "\\multirow{2}{*}{BC$_2$N\\cite{JPCL2014}}"
+  },
+  {
+   "file": "manuscript2.tex",
+   "line": 518,
+   "token": "@cite(JPCL2014)",
+   "wrapper": "?",
+   "context": "\\multirow{2}{*}{2-BC$_2$N\\cite{JPCL2014}}"
+  },
+  {
+   "file": "manuscript2.tex",
+   "line": 522,
+   "token": "@cite(JPCL2014)",
+   "wrapper": "?",
+   "context": "\\multirow{2}{*}{3-BC$_2$N\\cite{JPCL2014}}"
+  },
+  {
+   "file": "manuscript2.tex",
+   "line": 526,
+   "token": "@cite(JPCL2014)",
+   "wrapper": "?",
+   "context": "\\multirow{2}{*}{4-BC$_2$N\\cite{JPCL2014}}"
+  },
+  {
+   "file": "manuscript2.tex",
+   "line": 530,
+   "token": "@cite(JPCL2014)",
+   "wrapper": "?",
+   "context": "\\multirow{2}{*}{5-BC$_2$N\\cite{JPCL2014}}"
+  },
+  {
+   "file": "manuscript2.tex",
+   "line": 534,
+   "token": "@cite(SR2016)",
+   "wrapper": "?",
+   "context": "\\multirow{2}{*}{Ti$_2$CO$_2$\\cite{SR2016}}"
+  },
+  {
+   "file": "manuscript2.tex",
+   "line": 538,
+   "token": "@cite(Zhang2015)",
+   "wrapper": "?",
+   "context": "\\multirow{2}{*}{Ti$_2$CO$_2$\\cite{Zhang2015}}"
+  },
+  {
+   "file": "manuscript2.tex",
+   "line": 542,
+   "token": "@cite(Dai2015)",
+   "wrapper": "?",
+   "context": "\\multirow{2}{*}{TiS$_3$\\cite{Dai2015}}"
+  },
+  {
+   "file": "manuscript2.tex",
+   "line": 546,
+   "token": "@cite(Jing2015)",
+   "wrapper": "?",
+   "context": "\\multirow{2}{*}{GeCH$_3$\\cite{Jing2015}}"
+  },
+  {
+   "file": "manuscript2.tex",
+   "line": 550,
+   "token": "@cite(NS2016)",
+   "wrapper": "?",
+   "context": "\\multirow{3}{*}{Sc$_2$CF$_2$\\cite{NS2016}}"
+  },
+  {
+   "file": "manuscript2.tex",
+   "line": 555,
+   "token": "@cite(NS2016)",
+   "wrapper": "?",
+   "context": "\\multirow{3}{*}{Sc$_2$C(OH)$_2$\\cite{NS2016}}"
+  },
+  {
+   "file": "manuscript2.tex",
+   "line": 560,
+   "token": "@cite(SR2016)",
+   "wrapper": "?",
+   "context": "\\multirow{3}{*}{Hf$_2$CO$_2$\\cite{SR2016}}"
+  },
+  {
+   "file": "manuscript2.tex",
+   "line": 565,
+   "token": "@cite(SR2016)",
+   "wrapper": "?",
+   "context": "\\multirow{3}{*}{Zr$_2$CO$_2$\\cite{SR2016}}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.019538,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "the document declares no bibliography"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "manuscript2.xtex",
+    "offset": 3257,
+    "length": 13,
+    "line": 76,
+    "column": 51
+   },
+   "message": "citation checking unavailable: the document declares no bibliography",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

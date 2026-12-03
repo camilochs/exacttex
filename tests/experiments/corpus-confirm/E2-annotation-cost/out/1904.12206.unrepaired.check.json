@@ -1,0 +1,265 @@
+{
+ "coverage": 0.033292,
+ "bibliography": {
+  "state": "complete",
+  "entries": 48
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:cnn_mort",
+   "span": {
+    "file": "exp.xtex",
+    "offset": 6196,
+    "length": 12,
+    "line": 108,
+    "column": 14
+   },
+   "message": "identifier `fig:cnn_mort` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:cnn_los",
+   "span": {
+    "file": "exp.xtex",
+    "offset": 6219,
+    "length": 11,
+    "line": 108,
+    "column": 37
+   },
+   "message": "identifier `fig:cnn_los` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:rnn_mort",
+   "span": {
+    "file": "exp.xtex",
+    "offset": 6410,
+    "length": 12,
+    "line": 112,
+    "column": 14
+   },
+   "message": "identifier `fig:rnn_mort` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:rnn_los",
+   "span": {
+    "file": "exp.xtex",
+    "offset": 6433,
+    "length": 11,
+    "line": 112,
+    "column": 37
+   },
+   "message": "identifier `fig:rnn_los` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:cnn_mort",
+   "span": {
+    "file": "exp.xtex",
+    "offset": 7653,
+    "length": 12,
+    "line": 131,
+    "column": 41
+   },
+   "message": "identifier `fig:cnn_mort` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:learning",
+   "span": {
+    "file": "exp.xtex",
+    "offset": 8045,
+    "length": 12,
+    "line": 140,
+    "column": 16
+   },
+   "message": "identifier `fig:learning` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:rnn_mort",
+   "span": {
+    "file": "exp.xtex",
+    "offset": 8700,
+    "length": 12,
+    "line": 150,
+    "column": 22
+   },
+   "message": "identifier `fig:rnn_mort` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:rnn_los",
+   "span": {
+    "file": "exp.xtex",
+    "offset": 8723,
+    "length": 11,
+    "line": 150,
+    "column": 45
+   },
+   "message": "identifier `fig:rnn_los` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:adversarial",
+   "span": {
+    "file": "exp.xtex",
+    "offset": 9028,
+    "length": 15,
+    "line": 157,
+    "column": 25
+   },
+   "message": "identifier `fig:adversarial` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:adversarial",
+   "span": {
+    "file": "exp.xtex",
+    "offset": 9856,
+    "length": 15,
+    "line": 169,
+    "column": 26
+   },
+   "message": "identifier `fig:adversarial` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "exp.xtex",
+    "offset": 3392,
+    "length": 17,
+    "line": 73,
+    "column": 32
+   },
+   "message": "`@id(fig:cnn_mort)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "exp.xtex",
+    "offset": 3512,
+    "length": 16,
+    "line": 74,
+    "column": 37
+   },
+   "message": "`@id(fig:cnn_los)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "exp.xtex",
+    "offset": 3628,
+    "length": 17,
+    "line": 75,
+    "column": 32
+   },
+   "message": "`@id(fig:rnn_mort)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "exp.xtex",
+    "offset": 3748,
+    "length": 16,
+    "line": 76,
+    "column": 37
+   },
+   "message": "`@id(fig:rnn_los)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "exp.xtex",
+    "offset": 6692,
+    "length": 17,
+    "line": 119,
+    "column": 32
+   },
+   "message": "`@id(fig:learning)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "exp.xtex",
+    "offset": 6808,
+    "length": 20,
+    "line": 120,
+    "column": 44
+   },
+   "message": "`@id(fig:adversarial)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

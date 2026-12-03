@@ -1,0 +1,107 @@
+{
+ "paper": "2111.03179",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 74165,
+   "chars_after": 74111,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 74165,
+ "chars_after": 74111,
+ "delta_pct": -0.07281062495786422,
+ "unrepaired": {
+  "chars_after": 74099,
+  "chars_before": 74165,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.017083,
+  "bibliography": {
+   "state": "complete",
+   "entries": 35
+  },
+  "errors": 2,
+  "advisories": 0,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.0889907638373896
+ },
+ "stats": {
+  "cite_cmds_live": 30,
+  "cite_keys_live": 59,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 22,
+  "labels_outside_grammar": 0,
+  "refs_live": 35,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 2,
+  "cite_cmds_annotated": 30,
+  "cite_keys_annotated": 59,
+  "ids_annotated": 18,
+  "refs_annotated": 35,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 4,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [
+  {
+   "code": "XT1001",
+   "name": "snr",
+   "file": "main.xtex",
+   "line": 262,
+   "message": "identifier `snr` is already declared",
+   "classification": "real: \\label{snr} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "pq1",
+   "file": "main.xtex",
+   "line": 913,
+   "message": "identifier `pq1` is already declared",
+   "classification": "real: \\label{pq1} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "pq1",
+   "file": "main.xtex",
+   "line": 879,
+   "message": "identifier `pq1` is already declared by a `\\label{pq1}` in the source",
+   "classification": "real: \\label{pq1} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "snr",
+   "file": "main.xtex",
+   "line": 203,
+   "message": "identifier `snr` is already declared by a `\\label{snr}` in the source",
+   "classification": "real: \\label{snr} appears 2x in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.016648,
+ "bibliography": {
+  "state": "complete",
+  "entries": 35
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,127 @@
+{
+ "paper": "1812.08973",
+ "main": "IEEESHT.tex",
+ "files": [
+  {
+   "file": "IEEESHT.tex",
+   "chars_before": 91521,
+   "chars_after": 91443,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 91521,
+ "chars_after": 91443,
+ "delta_pct": -0.0852263414953945,
+ "unrepaired": {
+  "chars_after": 91431,
+  "chars_before": 91521,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.02042,
+  "bibliography": {
+   "state": "complete",
+   "entries": 31
+  },
+  "errors": 3,
+  "advisories": 4,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.0983380863408398
+ },
+ "stats": {
+  "cite_cmds_live": 47,
+  "cite_keys_live": 47,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 30,
+  "labels_outside_grammar": 0,
+  "refs_live": 47,
+  "refs_outside_grammar": 1,
+  "other_ref_cmds": 0,
+  "float_envs": 12,
+  "cite_cmds_annotated": 47,
+  "cite_keys_annotated": 47,
+  "ids_annotated": 26,
+  "refs_annotated": 43,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 3,
+  "leaks_reverted": 4,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "IEEESHT.tex",
+   "line": 708,
+   "token": "@id(com1)",
+   "wrapper": "?",
+   "context": "\\subfigure {\\includegraphics[width=1\\hsize]{comp1.eps} \\label{com1} }"
+  },
+  {
+   "file": "IEEESHT.tex",
+   "line": 709,
+   "token": "@id(com2)",
+   "wrapper": "?",
+   "context": "\\subfigure {\\includegraphics[width=1\\hsize]{comp2.eps} \\label{com2} }"
+  },
+  {
+   "file": "IEEESHT.tex",
+   "line": 729,
+   "token": "@id(DeeDuk)",
+   "wrapper": "?",
+   "context": "\\subfigure [Selected frames of tracking results for Sequences \\emph{Birds}, \\emph{Boy}, \\emph{Caviar} and \\emph{Dog}.] {\\includegraphics[width=1\\hsize]{Quanevl1"
+  },
+  {
+   "file": "IEEESHT.tex",
+   "line": 730,
+   "token": "@id(DeeDuk1)",
+   "wrapper": "?",
+   "context": "\\subfigure [Selected frames of tracking results for Sequences \\emph{DroganBaby}, \\emph{Girl}, \\emph{Jogging}, \\emph{MountainBike}, \\emph{Singer1} and \\emph{Walk"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "DeeDuk1",
+   "file": "IEEESHT.xtex",
+   "line": 691,
+   "message": "identifier `DeeDuk1` is not declared",
+   "classification": "compiler-unreachable: \\label{DeeDuk1} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "DeeDuk1",
+   "file": "IEEESHT.xtex",
+   "line": 736,
+   "message": "identifier `DeeDuk1` is not declared",
+   "classification": "compiler-unreachable: \\label{DeeDuk1} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "DeeDuk1",
+   "file": "IEEESHT.xtex",
+   "line": 737,
+   "message": "identifier `DeeDuk1` is not declared",
+   "classification": "compiler-unreachable: \\label{DeeDuk1} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.019991,
+ "bibliography": {
+  "state": "complete",
+  "entries": 31
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

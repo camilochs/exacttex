@@ -1,0 +1,36 @@
+{
+ "paper": "1806.06409",
+ "main": "arxiv-dp-homoreno.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "arxiv-dp-homoreno.tex",
+   "converted": true,
+   "citations": 45,
+   "citation_keys": 57,
+   "ids": 93,
+   "refs": 50,
+   "imports": 0,
+   "left": 12,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a star or an optional argument keeps the citation as written": 9,
+  "a key is outside the grammar's bibkey, or the list carries spaces": 2,
+  "the identifier is outside the grammar's ident": 1
+ },
+ "check_exit": 0,
+ "coverage": 0.023685,
+ "bibliography": {
+  "state": "complete",
+  "entries": 44
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "arxiv-dp-homoreno.tex": "identical"
+ }
+}

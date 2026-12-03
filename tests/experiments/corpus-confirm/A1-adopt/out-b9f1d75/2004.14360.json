@@ -1,0 +1,56 @@
+{
+ "paper": "2004.14360",
+ "main": "phisher.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "phisher.tex",
+   "converted": true,
+   "citations": 35,
+   "citation_keys": 37,
+   "ids": 10,
+   "refs": 12,
+   "imports": 1,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "figures/abstraction-comparison.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 2
+ },
+ "check_exit": 1,
+ "coverage": 0.044939,
+ "bibliography": {
+  "state": "complete",
+  "entries": 35
+ },
+ "errors": [
+  {
+   "code": "XT1004",
+   "name": "fig:model",
+   "file": "phisher.xtex",
+   "line": 164,
+   "message": "reference `fig:model` requires figure, but its target is table"
+  },
+  {
+   "code": "XT1004",
+   "name": "fig:model",
+   "file": "phisher.xtex",
+   "line": 292,
+   "message": "reference `fig:model` requires figure, but its target is table"
+  }
+ ],
+ "advisories": {}
+}

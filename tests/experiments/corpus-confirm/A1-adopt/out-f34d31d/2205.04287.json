@@ -1,0 +1,189 @@
+{
+ "paper": "2205.04287",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 13,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "macro.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "Sections/introduction.tex",
+   "converted": true,
+   "citations": 26,
+   "citation_keys": 37,
+   "ids": 2,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "Sections/definitions.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 3,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "Sections/delay.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 3,
+   "ids": 5,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "Sections/completness.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 3,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "Sections/regularity.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 4,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "Sections/applications.tex",
+   "converted": true,
+   "citations": 8,
+   "citation_keys": 8,
+   "ids": 5,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "Sections/conclusion.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "Appendix/discussion-delay-notion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "Appendix/comparison.tex",
+   "converted": true,
+   "citations": 4,
+   "citation_keys": 4,
+   "ids": 5,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "Appendix/completeness-details.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 4,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "Appendix/regularity-details.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 11,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "Appendix/inclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 0,
+ "coverage": 0.016832,
+ "bibliography": {
+  "state": "complete",
+  "entries": 43
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "macro.tex": "identical",
+  "Sections/introduction.tex": "identical",
+  "Sections/definitions.tex": "identical",
+  "Sections/delay.tex": "identical",
+  "Sections/completness.tex": "identical",
+  "Sections/regularity.tex": "identical",
+  "Sections/applications.tex": "identical",
+  "Sections/conclusion.tex": "identical",
+  "Appendix/discussion-delay-notion.tex": "identical",
+  "Appendix/comparison.tex": "identical",
+  "Appendix/completeness-details.tex": "identical",
+  "Appendix/regularity-details.tex": "identical",
+  "Appendix/inclusion.tex": "identical"
+ }
+}

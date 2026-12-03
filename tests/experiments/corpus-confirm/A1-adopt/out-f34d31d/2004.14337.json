@@ -1,0 +1,59 @@
+{
+ "paper": "2004.14337",
+ "main": "ACC_paper_main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "ACC_paper_main.tex",
+   "converted": true,
+   "citations": 16,
+   "citation_keys": 16,
+   "ids": 4,
+   "refs": 4,
+   "imports": 2,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "2_methodology.tex",
+   "converted": true,
+   "citations": 21,
+   "citation_keys": 21,
+   "ids": 13,
+   "refs": 16,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "3_results.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 8,
+   "refs": 9,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "the identifier is outside the grammar's ident": 2
+ },
+ "check_exit": 0,
+ "coverage": 0.033108,
+ "bibliography": {
+  "state": "complete",
+  "entries": 32
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "ACC_paper_main.tex": "identical",
+  "2_methodology.tex": "identical",
+  "3_results.tex": "identical"
+ }
+}

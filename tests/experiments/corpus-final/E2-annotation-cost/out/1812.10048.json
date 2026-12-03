@@ -1,0 +1,98 @@
+{
+ "paper": "1812.10048",
+ "main": "main_for_rxiv.tex",
+ "files": [
+  {
+   "file": "main_for_rxiv.tex",
+   "chars_before": 54721,
+   "chars_after": 54589,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 54721,
+ "chars_after": 54589,
+ "delta_pct": -0.24122366184828495,
+ "unrepaired": {
+  "chars_after": 54580,
+  "chars_before": 54721,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.029754,
+  "bibliography": {
+   "state": "complete",
+   "entries": 38
+  },
+  "errors": 2,
+  "advisories": 0,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.2576707297015771
+ },
+ "stats": {
+  "cite_cmds_live": 40,
+  "cite_keys_live": 49,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 5,
+  "other_cite_cmds": 1,
+  "labels_live": 48,
+  "labels_outside_grammar": 1,
+  "refs_live": 31,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 9,
+  "cite_cmds_annotated": 35,
+  "cite_keys_annotated": 38,
+  "ids_annotated": 44,
+  "refs_annotated": 31,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 3,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [
+  {
+   "code": "XT1001",
+   "name": "eq:18",
+   "file": "main_for_rxiv.xtex",
+   "line": 537,
+   "message": "identifier `eq:18` is already declared",
+   "classification": "real: \\label{eq:18} appears 3x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:18",
+   "file": "main_for_rxiv.xtex",
+   "line": 645,
+   "message": "identifier `eq:18` is already declared",
+   "classification": "real: \\label{eq:18} appears 3x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:18",
+   "file": "main_for_rxiv.xtex",
+   "line": 248,
+   "message": "identifier `eq:18` is already declared by a `\\label{eq:18}` in the source",
+   "classification": "real: \\label{eq:18} appears 3x in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.029199,
+ "bibliography": {
+  "state": "complete",
+  "entries": 38
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

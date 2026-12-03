@@ -1,0 +1,113 @@
+{
+ "paper": "1909.04393",
+ "main": "FROM_formalism.tex",
+ "files": [
+  {
+   "file": "FROM_formalism.tex",
+   "chars_before": 26472,
+   "chars_after": 26448,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 26472,
+ "chars_after": 26448,
+ "delta_pct": -0.09066183136899365,
+ "unrepaired": {
+  "chars_after": 26448,
+  "chars_before": 26472,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.011419,
+  "bibliography": {
+   "state": "complete",
+   "entries": 4
+  },
+  "errors": 0,
+  "advisories": 6,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.09066183136899365
+ },
+ "stats": {
+  "cite_cmds_live": 5,
+  "cite_keys_live": 5,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 9,
+  "labels_outside_grammar": 1,
+  "refs_live": 11,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 0,
+  "cite_cmds_annotated": 5,
+  "cite_keys_annotated": 5,
+  "ids_annotated": 8,
+  "refs_annotated": 5,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 6,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "FROM_formalism.tex",
+   "line": 203,
+   "token": "@ref(taxonomymodel)",
+   "wrapper": "?",
+   "context": "\\begin{definition}{\\textbf{Concept}s (in model \\ref{taxonomymodel})}"
+  },
+  {
+   "file": "FROM_formalism.tex",
+   "line": 207,
+   "token": "@ref(taxonomymodel)",
+   "wrapper": "?",
+   "context": "\\begin{definition}{\\textbf{Parameter Matching} (in \\ref{taxonomymodel}).}"
+  },
+  {
+   "file": "FROM_formalism.tex",
+   "line": 240,
+   "token": "@ref(ontologymodel)",
+   "wrapper": "?",
+   "context": "\\begin{definition}{\\textbf{Web Services} (in model \\ref{ontologymodel}) are tuples $\\langle name, I, O, relations \\rangle$ with $I, O$ defined as in def. \\ref{s"
+  },
+  {
+   "file": "FROM_formalism.tex",
+   "line": 240,
+   "token": "@ref(servicedef)",
+   "wrapper": "?",
+   "context": "\\begin{definition}{\\textbf{Web Services} (in model \\ref{ontologymodel}) are tuples $\\langle name, I, O, relations \\rangle$ with $I, O$ defined as in def. \\ref{s"
+  },
+  {
+   "file": "FROM_formalism.tex",
+   "line": 244,
+   "token": "@ref(ontologymodel)",
+   "wrapper": "?",
+   "context": "\\begin{definition}{\\textbf{Inference Rules} (in \\ref{ontologymodel}) are tuples $rule = \\langle \\hspace{0.5px} name, parameters, preconditions, \\mathit{effects}"
+  },
+  {
+   "file": "FROM_formalism.tex",
+   "line": 253,
+   "token": "@ref(ontologymodel)",
+   "wrapper": "?",
+   "context": "\\begin{definition}{\\textbf{Parameter Matching} (in \\ref{ontologymodel}). In ontology $\\mathbb{G} = \\langle \\hspace{3px} \\mathbb{C}, subtypeOf, \\mathbb{R}, \\math"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.011419,
+ "bibliography": {
+  "state": "complete",
+  "entries": 4
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

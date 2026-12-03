@@ -1,0 +1,197 @@
+{
+ "paper": "1603.03999",
+ "main": "quantum_journal.tex",
+ "files": [
+  {
+   "file": "quantum_journal.tex",
+   "chars_before": 3149,
+   "chars_after": 3293,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 18
+  },
+  {
+   "file": "Qcircuit.tex",
+   "chars_before": 9401,
+   "chars_after": 9401,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/0_abstract.tex",
+   "chars_before": 1617,
+   "chars_after": 1617,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/1_introduction.tex",
+   "chars_before": 16805,
+   "chars_after": 16805,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/2_stabilizer_formalism.tex",
+   "chars_before": 3951,
+   "chars_after": 3948,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/3_gates.tex",
+   "chars_before": 12764,
+   "chars_after": 12743,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/4_tableaux.tex",
+   "chars_before": 11122,
+   "chars_after": 11110,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/5_classes.tex",
+   "chars_before": 12370,
+   "chars_after": 12367,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/6_invariants.tex",
+   "chars_before": 23201,
+   "chars_after": 23192,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/7_equivalence.tex",
+   "chars_before": 10724,
+   "chars_after": 10712,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/8_circuit_identities.tex",
+   "chars_before": 12356,
+   "chars_after": 12332,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/9_universal_construction.tex",
+   "chars_before": 24579,
+   "chars_after": 24558,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/10_completing.tex",
+   "chars_before": 15664,
+   "chars_after": 15655,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/11_references.tex",
+   "chars_before": 3627,
+   "chars_after": 3621,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/A0_enumeration.tex",
+   "chars_before": 6779,
+   "chars_after": 6773,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/A1_classical_gates.tex",
+   "chars_before": 3993,
+   "chars_after": 3984,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/A2_gta.tex",
+   "chars_before": 1704,
+   "chars_after": 1701,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/A25_canonical.tex",
+   "chars_before": 3555,
+   "chars_after": 3552,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/A3_canonical_form.tex",
+   "chars_before": 4226,
+   "chars_after": 4217,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 19,
+ "chars_before": 181587,
+ "chars_after": 181581,
+ "delta_pct": -0.0033042012919427054,
+ "unrepaired": {
+  "chars_after": 181581,
+  "chars_before": 181587,
+  "converted_files": 19,
+  "check_exit": 0,
+  "coverage": 0.027618,
+  "bibliography": {
+   "state": "complete",
+   "entries": 32
+  },
+  "errors": 0,
+  "advisories": 0,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.0033042012919427054
+ },
+ "stats": {
+  "cite_cmds_live": 34,
+  "cite_keys_live": 49,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 10,
+  "other_cite_cmds": 0,
+  "labels_live": 50,
+  "labels_outside_grammar": 0,
+  "refs_live": 111,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 16,
+  "cite_cmds_annotated": 24,
+  "cite_keys_annotated": 25,
+  "ids_annotated": 50,
+  "refs_annotated": 111,
+  "inputs_root": 18,
+  "inputs_imported": 18,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 2,
+  "defects_reverted": 0,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.027618,
+ "bibliography": {
+  "state": "complete",
+  "entries": 32
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

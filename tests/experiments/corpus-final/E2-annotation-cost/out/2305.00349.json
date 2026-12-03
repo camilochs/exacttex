@@ -1,0 +1,331 @@
+{
+ "paper": "2305.00349",
+ "main": "UnmeasConfound_renamed.tex",
+ "files": [
+  {
+   "file": "UnmeasConfound_renamed.tex",
+   "chars_before": 94249,
+   "chars_after": 94186,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 94249,
+ "chars_after": 94186,
+ "delta_pct": -0.06684421054865304,
+ "unrepaired": {
+  "chars_after": 94168,
+  "chars_before": 94249,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.030276,
+  "bibliography": {
+   "state": "complete",
+   "entries": 142
+  },
+  "errors": 25,
+  "advisories": 10,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.08594255641969677
+ },
+ "stats": {
+  "cite_cmds_live": 63,
+  "cite_keys_live": 89,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 9,
+  "other_cite_cmds": 7,
+  "labels_live": 29,
+  "labels_outside_grammar": 2,
+  "refs_live": 71,
+  "refs_outside_grammar": 3,
+  "other_ref_cmds": 13,
+  "float_envs": 4,
+  "cite_cmds_annotated": 54,
+  "cite_keys_annotated": 66,
+  "ids_annotated": 21,
+  "refs_annotated": 43,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 21,
+  "leaks_reverted": 10,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "UnmeasConfound_renamed.tex",
+   "line": 359,
+   "token": "@id(fig:front6a)",
+   "wrapper": "subcaption",
+   "context": "\\subcaption{\\label{fig:front6a}Modified extended DAG.}"
+  },
+  {
+   "file": "UnmeasConfound_renamed.tex",
+   "line": 392,
+   "token": "@id(fig:front6b)",
+   "wrapper": "subcaption",
+   "context": "\\subcaption{\\label{fig:front6b} SWIG corresponding to an intervention on the modified extended graph on in Figure \\ref{fig:front6a}.}"
+  },
+  {
+   "file": "UnmeasConfound_renamed.tex",
+   "line": 392,
+   "token": "@ref(fig:front6a)",
+   "wrapper": "?",
+   "context": "\\subcaption{\\label{fig:front6b} SWIG corresponding to an intervention on the modified extended graph on in Figure \\ref{fig:front6a}.}"
+  },
+  {
+   "file": "UnmeasConfound_renamed.tex",
+   "line": 424,
+   "token": "@id(fig:front6c)",
+   "wrapper": "subcaption",
+   "context": "\\subcaption{\\label{fig:front6c} DAG for reading off Assumption \\ref{ass:dismiss}.}"
+  },
+  {
+   "file": "UnmeasConfound_renamed.tex",
+   "line": 424,
+   "token": "@ref(ass:dismiss)",
+   "wrapper": "?",
+   "context": "\\subcaption{\\label{fig:front6c} DAG for reading off Assumption \\ref{ass:dismiss}.}"
+  },
+  {
+   "file": "UnmeasConfound_renamed.tex",
+   "line": 525,
+   "token": "@id(fig:front1)",
+   "wrapper": "subcaption",
+   "context": "\\subcaption{\\label{fig:front1}DAG of the observed random variables.}"
+  },
+  {
+   "file": "UnmeasConfound_renamed.tex",
+   "line": 557,
+   "token": "@id(fig:front2a)",
+   "wrapper": "subcaption",
+   "context": "\\subcaption{\\label{fig:front2a}SWIG of the counterfactual variables corresponding to Figure \\ref{fig:front1} with intervention on treatment or exposure $A$.}"
+  },
+  {
+   "file": "UnmeasConfound_renamed.tex",
+   "line": 557,
+   "token": "@ref(fig:front1)",
+   "wrapper": "?",
+   "context": "\\subcaption{\\label{fig:front2a}SWIG of the counterfactual variables corresponding to Figure \\ref{fig:front1} with intervention on treatment or exposure $A$.}"
+  },
+  {
+   "file": "UnmeasConfound_renamed.tex",
+   "line": 589,
+   "token": "@id(fig:front2b)",
+   "wrapper": "subcaption",
+   "context": "\\subcaption{\\label{fig:front2b}SWIG of the counterfactual variables corresponding to Figure \\ref{fig:front1} with intervention on mediator variable $M$.}"
+  },
+  {
+   "file": "UnmeasConfound_renamed.tex",
+   "line": 589,
+   "token": "@ref(fig:front1)",
+   "wrapper": "?",
+   "context": "\\subcaption{\\label{fig:front2b}SWIG of the counterfactual variables corresponding to Figure \\ref{fig:front1} with intervention on mediator variable $M$.}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "sec:appendix_discrete",
+   "file": "UnmeasConfound_renamed.xtex",
+   "line": 237,
+   "message": "identifier `sec:appendix_discrete` is not declared",
+   "classification": "compiler-unreachable: \\label{sec:appendix_discrete} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:front6a",
+   "file": "UnmeasConfound_renamed.xtex",
+   "line": 266,
+   "message": "identifier `fig:front6a` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:front6a} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:front6b",
+   "file": "UnmeasConfound_renamed.xtex",
+   "line": 266,
+   "message": "identifier `fig:front6b` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:front6b} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "eg:fulcher",
+   "file": "UnmeasConfound_renamed.xtex",
+   "line": 268,
+   "message": "identifier `eg:fulcher` is not declared",
+   "classification": "compiler-unreachable: \\label{eg:fulcher} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:front6a",
+   "file": "UnmeasConfound_renamed.xtex",
+   "line": 272,
+   "message": "identifier `fig:front6a` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:front6a} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "app:sepeff_generalid",
+   "file": "UnmeasConfound_renamed.xtex",
+   "line": 317,
+   "message": "identifier `app:sepeff_generalid` is not declared",
+   "classification": "compiler-unreachable: \\label{app:sepeff_generalid} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "sec:appendix_nongen",
+   "file": "UnmeasConfound_renamed.xtex",
+   "line": 326,
+   "message": "identifier `sec:appendix_nongen` is not declared",
+   "classification": "compiler-unreachable: \\label{sec:appendix_nongen} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "app:sepeff_generalid",
+   "file": "UnmeasConfound_renamed.xtex",
+   "line": 326,
+   "message": "identifier `app:sepeff_generalid` is not declared",
+   "classification": "compiler-unreachable: \\label{app:sepeff_generalid} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:front2b",
+   "file": "UnmeasConfound_renamed.xtex",
+   "line": 480,
+   "message": "identifier `fig:front2b` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:front2b} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:front1",
+   "file": "UnmeasConfound_renamed.xtex",
+   "line": 496,
+   "message": "identifier `fig:front1` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:front1} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:front2b",
+   "file": "UnmeasConfound_renamed.xtex",
+   "line": 496,
+   "message": "identifier `fig:front2b` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:front2b} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:front2a",
+   "file": "UnmeasConfound_renamed.xtex",
+   "line": 496,
+   "message": "identifier `fig:front2a` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:front2a} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:front1",
+   "file": "UnmeasConfound_renamed.xtex",
+   "line": 636,
+   "message": "identifier `fig:front1` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:front1} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "sec:EIF_deriv",
+   "file": "UnmeasConfound_renamed.xtex",
+   "line": 658,
+   "message": "identifier `sec:EIF_deriv` is not declared",
+   "classification": "compiler-unreachable: \\label{sec:EIF_deriv} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "sec:appendix_robust",
+   "file": "UnmeasConfound_renamed.xtex",
+   "line": 701,
+   "message": "identifier `sec:appendix_robust` is not declared",
+   "classification": "compiler-unreachable: \\label{sec:appendix_robust} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "sec:appendix_estimators",
+   "file": "UnmeasConfound_renamed.xtex",
+   "line": 717,
+   "message": "identifier `sec:appendix_estimators` is not declared",
+   "classification": "compiler-unreachable: \\label{sec:appendix_estimators} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "sec:appendix_robust",
+   "file": "UnmeasConfound_renamed.xtex",
+   "line": 722,
+   "message": "identifier `sec:appendix_robust` is not declared",
+   "classification": "compiler-unreachable: \\label{sec:appendix_robust} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "sec:asymp",
+   "file": "UnmeasConfound_renamed.xtex",
+   "line": 765,
+   "message": "identifier `sec:asymp` is not declared",
+   "classification": "compiler-unreachable: \\label{sec:asymp} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "sec:asymp",
+   "file": "UnmeasConfound_renamed.xtex",
+   "line": 775,
+   "message": "identifier `sec:asymp` is not declared",
+   "classification": "compiler-unreachable: \\label{sec:asymp} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "sec:appendix_estimators",
+   "file": "UnmeasConfound_renamed.xtex",
+   "line": 779,
+   "message": "identifier `sec:appendix_estimators` is not declared",
+   "classification": "compiler-unreachable: \\label{sec:appendix_estimators} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "sec:extrasim",
+   "file": "UnmeasConfound_renamed.xtex",
+   "line": 786,
+   "message": "identifier `sec:extrasim` is not declared",
+   "classification": "compiler-unreachable: \\label{sec:extrasim} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.025004,
+ "bibliography": {
+  "state": "complete",
+  "entries": 142
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

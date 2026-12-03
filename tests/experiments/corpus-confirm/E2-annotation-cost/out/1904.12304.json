@@ -1,0 +1,274 @@
+{
+ "paper": "1904.12304",
+ "main": "egbib.tex",
+ "files": [
+  {
+   "file": "egbib.tex",
+   "chars_before": 23774,
+   "chars_after": 23760,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 5
+  },
+  {
+   "file": "introduction.tex",
+   "chars_before": 5216,
+   "chars_after": 5213,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "relatedwork.tex",
+   "chars_before": 6037,
+   "chars_after": 6037,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "methods.tex",
+   "chars_before": 13622,
+   "chars_after": 13604,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "results.tex",
+   "chars_before": 12781,
+   "chars_after": 12757,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "conclusion.tex",
+   "chars_before": 5270,
+   "chars_after": 5270,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 6,
+ "chars_before": 66700,
+ "chars_after": 66641,
+ "delta_pct": -0.08845577211394302,
+ "unrepaired": {
+  "chars_after": 66608,
+  "chars_before": 66700,
+  "converted_files": 6,
+  "check_exit": 1,
+  "coverage": 0.041136,
+  "bibliography": {
+   "state": "complete",
+   "entries": 43
+  },
+  "errors": 3,
+  "advisories": 3,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.13793103448275862
+ },
+ "stats": {
+  "cite_cmds_live": 85,
+  "cite_keys_live": 118,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 44,
+  "labels_outside_grammar": 0,
+  "refs_live": 46,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 37,
+  "cite_cmds_annotated": 74,
+  "cite_keys_annotated": 102,
+  "ids_annotated": 33,
+  "refs_annotated": 46,
+  "inputs_root": 5,
+  "inputs_imported": 5,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 6,
+  "leaks_reverted": 16,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "egbib.tex",
+   "line": 73,
+   "token": "@id(fig:cover)",
+   "wrapper": "?",
+   "context": "\\label{fig:cover}"
+  },
+  {
+   "file": "introduction.tex",
+   "line": 6,
+   "token": "@cite(panos)",
+   "wrapper": "?",
+   "context": "\\caption{\\small{{\\bf Qualitative results of point cloud shape completion given input data missing 70\\% of  its original points.} We present RL-GAN-Net, which ob"
+  },
+  {
+   "file": "methods.tex",
+   "line": 8,
+   "token": "@id(fig:AE)",
+   "wrapper": "?",
+   "context": "\\label{fig:AE}"
+  },
+  {
+   "file": "methods.tex",
+   "line": 15,
+   "token": "@id(fig:lGAN)",
+   "wrapper": "?",
+   "context": "\\label{fig:lGAN}"
+  },
+  {
+   "file": "methods.tex",
+   "line": 22,
+   "token": "@id(fig:RL)",
+   "wrapper": "?",
+   "context": "\\label{fig:RL}"
+  },
+  {
+   "file": "methods.tex",
+   "line": 24,
+   "token": "@id(fig:NN)",
+   "wrapper": "?",
+   "context": "\\caption{Network architecture of the three fundamental building blocks of RL-GAN-Net.}\\label{fig:NN}"
+  },
+  {
+   "file": "results.tex",
+   "line": 39,
+   "token": "@cite(pointnet)",
+   "wrapper": "small",
+   "context": "\\caption{\\small{Classification accuracy~\\cite{pointnet}}}"
+  },
+  {
+   "file": "results.tex",
+   "line": 110,
+   "token": "@cite(daiEPN)",
+   "wrapper": "?",
+   "context": "\\caption{\\small{\\textbf{Performance Comparison.} Comparison of RLGAN-Net vs Dai et al.\\cite{daiEPN} for their $32^3$ and $128^3$ resolution results. We converte"
+  },
+  {
+   "file": "conclusion.tex",
+   "line": 19,
+   "token": "@cite(pointnetplus,rsnet,sonet)",
+   "wrapper": "?",
+   "context": "It should be noted here that our technique can be combined with an advanced version of the point cloud processors, e.g., PointNet++, RS-Net, or SO-Net ~\\cite{po"
+  },
+  {
+   "file": "conclusion.tex",
+   "line": 20,
+   "token": "@cite(pointset)",
+   "wrapper": "?",
+   "context": "the Chamfer distance to train our encoder whereas EMD distance might work better~\\cite{pointset}."
+  },
+  {
+   "file": "conclusion.tex",
+   "line": 32,
+   "token": "@cite(dqn,ddpg)",
+   "wrapper": "?",
+   "context": "In this work, we have demonstrated a robust and real time point cloud shape completion framework. Even though reinforcement learning had great success recently "
+  },
+  {
+   "file": "conclusion.tex",
+   "line": 34,
+   "token": "@cite(CMUshape)",
+   "wrapper": "?",
+   "context": "Our primary motivation to come up with this technique was to remove the cumbersome and costly optimization process that is not real time. Gurumurthy et al~\\cite"
+  },
+  {
+   "file": "conclusion.tex",
+   "line": 38,
+   "token": "@cite(inpainting)",
+   "wrapper": "?",
+   "context": "With this work, we have demonstrated a hidden potential in RL-based techniques for other closely related tasks such as image in-painting \\cite{inpainting}. An i"
+  },
+  {
+   "file": "conclusion.tex",
+   "line": 40,
+   "token": "@cite(pointnetplus,rsnet,sonet)",
+   "wrapper": "?",
+   "context": "It should be noted here that our technique can be combined with advanced version of the point cloud processors, e.g., PointNet++, RS-Net,SO-Net \\cite{pointnetpl"
+  },
+  {
+   "file": "conclusion.tex",
+   "line": 41,
+   "token": "@cite(pointset)",
+   "wrapper": "?",
+   "context": "Chamfer loss\\cite{pointset} to train our encoder whereas EMD loss\\cite{pointset} might work better. On similar ground better practices in training GAN will lead"
+  },
+  {
+   "file": "conclusion.tex",
+   "line": 41,
+   "token": "@cite(pointset)",
+   "wrapper": "?",
+   "context": "Chamfer loss\\cite{pointset} to train our encoder whereas EMD loss\\cite{pointset} might work better. On similar ground better practices in training GAN will lead"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1001",
+   "name": "fig:results20",
+   "file": "results.xtex",
+   "line": 23,
+   "message": "identifier `fig:results20` is already declared",
+   "classification": "real: \\label{fig:results20} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:angela",
+   "file": "results.xtex",
+   "line": 110,
+   "message": "identifier `fig:angela` is already declared",
+   "classification": "real: \\label{fig:angela} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:results70",
+   "file": "introduction.xtex",
+   "line": 6,
+   "message": "identifier `fig:results70` is already declared",
+   "classification": "real: \\label{fig:results70} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:angela",
+   "file": "egbib.xtex",
+   "line": 356,
+   "message": "identifier `fig:angela` is already declared by a `\\label{fig:angela}` in the source",
+   "classification": "real: \\label{fig:angela} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:results20",
+   "file": "egbib.xtex",
+   "line": 282,
+   "message": "identifier `fig:results20` is already declared by a `\\label{fig:results20}` in the source",
+   "classification": "real: \\label{fig:results20} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:results70",
+   "file": "egbib.xtex",
+   "line": 306,
+   "message": "identifier `fig:results70` is already declared by a `\\label{fig:results70}` in the source",
+   "classification": "real: \\label{fig:results70} appears 2x in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.039585,
+ "bibliography": {
+  "state": "complete",
+  "entries": 43
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

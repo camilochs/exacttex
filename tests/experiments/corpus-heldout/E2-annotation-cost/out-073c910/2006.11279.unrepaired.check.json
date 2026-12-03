@@ -1,0 +1,36 @@
+{
+ "coverage": 0.010365,
+ "bibliography": {
+  "state": "complete",
+  "entries": 14
+ },
+ "diagnostics": [
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "N_SRPO",
+   "span": {
+    "file": "DRPOdcV2.xtex",
+    "offset": 49526,
+    "length": 11,
+    "line": 594,
+    "column": 75
+   },
+   "message": "identifier `N_SRPO` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "DRPOdcV2.xtex",
+      "offset": 29408,
+      "length": 11,
+      "line": 363,
+      "column": 52
+     }
+    }
+   ]
+  }
+ ]
+}

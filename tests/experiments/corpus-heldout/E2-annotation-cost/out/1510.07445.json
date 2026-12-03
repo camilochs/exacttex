@@ -1,0 +1,78 @@
+{
+ "paper": "1510.07445",
+ "main": "sigma16-058.tex",
+ "files": [
+  {
+   "file": "sigma16-058.tex",
+   "chars_before": 199844,
+   "chars_after": 199622,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 199844,
+ "chars_after": 199622,
+ "delta_pct": -0.1110866475851164,
+ "unrepaired": {
+  "chars_after": 199622,
+  "chars_before": 199844,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.014898,
+  "bibliography": {
+   "state": "complete",
+   "entries": 68
+  },
+  "errors": 0,
+  "advisories": 1,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.1110866475851164
+ },
+ "stats": {
+  "cite_cmds_live": 130,
+  "cite_keys_live": 162,
+  "cite_with_optarg_or_star": 76,
+  "cite_keys_outside_grammar": 10,
+  "other_cite_cmds": 0,
+  "labels_live": 74,
+  "labels_outside_grammar": 0,
+  "refs_live": 97,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 16,
+  "float_envs": 0,
+  "cite_cmds_annotated": 44,
+  "cite_keys_annotated": 57,
+  "ids_annotated": 74,
+  "refs_annotated": 96,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 1,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "sigma16-058.tex",
+   "line": 1067,
+   "token": "@ref(prop:markov)",
+   "wrapper": "?",
+   "context": "\\begin{Example}[cf.\\ Proposition~\\ref{prop:markov}]"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.014898,
+ "bibliography": {
+  "state": "complete",
+  "entries": 68
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

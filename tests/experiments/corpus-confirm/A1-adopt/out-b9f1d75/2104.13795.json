@@ -1,0 +1,182 @@
+{
+ "paper": "2104.13795",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 13,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "01-Introduction.tex",
+   "converted": true,
+   "citations": 26,
+   "citation_keys": 40,
+   "ids": 0,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "03-Preliminaries.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "04-lambda-IAM.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 5,
+   "ids": 5,
+   "refs": 0,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "05-Tree_Intersection_Types.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 2,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "06-The_Tree_IAM.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 3,
+   "refs": 2,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "07-The_lambda-IAM_and_TIAM_bisimulation.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 2,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "08-The_Space_of_Interactions.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 7,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "09-On_the_IAM_Space_In_Efficiency.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 7,
+   "ids": 1,
+   "refs": 4,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "99-infinite.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "99-types.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 5,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "99-bisimulation.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 8,
+   "refs": 3,
+   "imports": 0,
+   "left": 4,
+   "reason": ""
+  },
+  {
+   "file": "99-space.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "99-inefficiency.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 2,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "the path is not literal: \\, #, $, a quote, a parenthesis or edge spaces": 3,
+  "\\input is converted in the root file only": 6
+ },
+ "check_exit": 1,
+ "coverage": 0.01379,
+ "bibliography": {
+  "state": "complete",
+  "entries": 36
+ },
+ "errors": [
+  {
+   "code": "XT1005",
+   "name": "TRPOPL2021",
+   "file": "07-The_lambda-IAM_and_TIAM_bisimulation.xtex",
+   "line": 80,
+   "message": "citation key `TRPOPL2021` is not in the bibliography"
+  }
+ ],
+ "advisories": {}
+}

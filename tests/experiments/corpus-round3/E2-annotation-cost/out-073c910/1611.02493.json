@@ -1,0 +1,624 @@
+{
+ "paper": "1611.02493",
+ "main": "paper.tex",
+ "files": [
+  {
+   "file": "paper.tex",
+   "chars_before": 90967,
+   "chars_after": 90919,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 90967,
+ "chars_after": 90919,
+ "delta_pct": -0.05276638781096442,
+ "unrepaired": {
+  "chars_after": 90682,
+  "chars_before": 90967,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.003341,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "the document declares no bibliography"
+  },
+  "errors": 0,
+  "advisories": 79,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.31330042762760124
+ },
+ "stats": {
+  "cite_cmds_live": 0,
+  "cite_keys_live": 0,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 95,
+  "labels_outside_grammar": 0,
+  "refs_live": 0,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 0,
+  "cite_cmds_annotated": 0,
+  "cite_keys_annotated": 0,
+  "ids_annotated": 16,
+  "refs_annotated": 0,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 79,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "paper.tex",
+   "line": 1279,
+   "token": "@id(ref-Akmon:2011)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Akmon:2011}{\\label{ref-Akmon:2011}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1286,
+   "token": "@id(ref-Alpert:2008)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Alpert:2008}{\\label{ref-Alpert:2008}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1291,
+   "token": "@id(ref-Anderson:2011)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Anderson:2011}{\\label{ref-Anderson:2011}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1296,
+   "token": "@id(ref-Bailey:2013)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Bailey:2013}{\\label{ref-Bailey:2013}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1303,
+   "token": "@id(ref-Bearman:1989)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Bearman:1989}{\\label{ref-Bearman:1989}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1308,
+   "token": "@id(ref-Bentley:1997)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Bentley:1997}{\\label{ref-Bentley:1997}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1314,
+   "token": "@id(ref-Boles:1985)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Boles:1985}{\\label{ref-Boles:1985}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1319,
+   "token": "@id(ref-Booms:1987)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Booms:1987}{\\label{ref-Booms:1987}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1325,
+   "token": "@id(ref-Botticelli:2000)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Botticelli:2000}{\\label{ref-Botticelli:2000}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1329,
+   "token": "@id(ref-Braun:2006)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Braun:2006}{\\label{ref-Braun:2006}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1333,
+   "token": "@id(ref-Ceglowski:2011)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Ceglowski:2011}{\\label{ref-Ceglowski:2011}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1337,
+   "token": "@id(ref-Centivany:2016)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Centivany:2016}{\\label{ref-Centivany:2016}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1343,
+   "token": "@id(ref-DeCerteau:2011)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-DeCerteau:2011}{\\label{ref-DeCerteau:2011}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1347,
+   "token": "@id(ref-Cook:1993)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Cook:1993}{\\label{ref-Cook:1993}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1352,
+   "token": "@id(ref-Cook:2011)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Cook:2011}{\\label{ref-Cook:2011}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1357,
+   "token": "@id(ref-Couture:2005)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Couture:2005}{\\label{ref-Couture:2005}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1361,
+   "token": "@id(ref-Cox:2010)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Cox:2010}{\\label{ref-Cox:2010}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1366,
+   "token": "@id(ref-Dijk:2013)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Dijk:2013}{\\label{ref-Dijk:2013}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1371,
+   "token": "@id(ref-Dougherty:2014)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Dougherty:2014}{\\label{ref-Dougherty:2014}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1377,
+   "token": "@id(ref-Eastwood:1992)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Eastwood:1992}{\\label{ref-Eastwood:1992}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1382,
+   "token": "@id(ref-Emerson:2011)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Emerson:2011}{\\label{ref-Emerson:2011}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1386,
+   "token": "@id(ref-Eslami:2016)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Eslami:2016}{\\label{ref-Eslami:2016}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1394,
+   "token": "@id(ref-Geertz:1973a)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Geertz:1973a}{\\label{ref-Geertz:1973a}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1399,
+   "token": "@id(ref-Geiger:2014)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Geiger:2014}{\\label{ref-Geiger:2014}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1405,
+   "token": "@id(ref-Geiger:2016)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Geiger:2016}{\\label{ref-Geiger:2016}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1410,
+   "token": "@id(ref-Gillespie:2015)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Gillespie:2015}{\\label{ref-Gillespie:2015}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1415,
+   "token": "@id(ref-Gillespie:2010)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Gillespie:2010}{\\label{ref-Gillespie:2010}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1419,
+   "token": "@id(ref-Gillespie:2017)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Gillespie:2017}{\\label{ref-Gillespie:2017}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1424,
+   "token": "@id(ref-Gomes:2006)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Gomes:2006}{\\label{ref-Gomes:2006}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1429,
+   "token": "@id(ref-Gomes:2011)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Gomes:2011}{\\label{ref-Gomes:2011}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1433,
+   "token": "@id(ref-Greene:1998)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Greene:1998}{\\label{ref-Greene:1998}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1437,
+   "token": "@id(ref-Grotke:2011)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Grotke:2011}{\\label{ref-Grotke:2011}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1442,
+   "token": "@id(ref-Grotke:2012)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Grotke:2012}{\\label{ref-Grotke:2012}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1447,
+   "token": "@id(ref-Ham:1993)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Ham:1993}{\\label{ref-Ham:1993}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1452,
+   "token": "@id(ref-Harris:2002)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Harris:2002}{\\label{ref-Harris:2002}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1456,
+   "token": "@id(ref-Holstein:2011)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Holstein:2011}{\\label{ref-Holstein:2011}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1460,
+   "token": "@id(ref-Houston:2016)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Houston:2016}{\\label{ref-Houston:2016}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1466,
+   "token": "@id(ref-Huurdeman:2015)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Huurdeman:2015}{\\label{ref-Huurdeman:2015}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1472,
+   "token": "@id(ref-Jackson:2014c)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Jackson:2014c}{\\label{ref-Jackson:2014c}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1478,
+   "token": "@id(ref-Jackson:2014)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Jackson:2014}{\\label{ref-Jackson:2014}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1484,
+   "token": "@id(ref-Jackson:2014a)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Jackson:2014a}{\\label{ref-Jackson:2014a}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1489,
+   "token": "@id(ref-Jackson:2013a)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Jackson:2013a}{\\label{ref-Jackson:2013a}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1494,
+   "token": "@id(ref-Jasanoff:2006)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Jasanoff:2006}{\\label{ref-Jasanoff:2006}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1498,
+   "token": "@id(ref-Jenkinson:1922)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Jenkinson:1922}{\\label{ref-Jenkinson:1922}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1503,
+   "token": "@id(ref-Jordan:1996)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Jordan:1996}{\\label{ref-Jordan:1996}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1507,
+   "token": "@id(ref-Kahle:2007)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Kahle:2007}{\\label{ref-Kahle:2007}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1511,
+   "token": "@id(ref-Karasti:2010)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Karasti:2010}{\\label{ref-Karasti:2010}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1516,
+   "token": "@id(ref-Kitchin:2016)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Kitchin:2016}{\\label{ref-Kitchin:2016}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1520,
+   "token": "@id(ref-Kuutti:2014)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Kuutti:2014}{\\label{ref-Kuutti:2014}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1526,
+   "token": "@id(ref-Lasfargues:2012)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Lasfargues:2012}{\\label{ref-Lasfargues:2012}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1531,
+   "token": "@id(ref-Leetaru:2015a)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Leetaru:2015a}{\\label{ref-Leetaru:2015a}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1537,
+   "token": "@id(ref-Leetaru:2015)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Leetaru:2015}{\\label{ref-Leetaru:2015}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1542,
+   "token": "@id(ref-Lyons:2016)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Lyons:2016}{\\label{ref-Lyons:2016}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1547,
+   "token": "@id(ref-Madhavan:2008)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Madhavan:2008}{\\label{ref-Madhavan:2008}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1552,
+   "token": "@id(ref-Marill:2004)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Marill:2004}{\\label{ref-Marill:2004}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1558,
+   "token": "@id(ref-Mohr:2004)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Mohr:2004}{\\label{ref-Mohr:2004}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1564,
+   "token": "@id(ref-Monteiro:2013)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Monteiro:2013}{\\label{ref-Monteiro:2013}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1569,
+   "token": "@id(ref-NDSA:2012)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-NDSA:2012}{\\label{ref-NDSA:2012}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1574,
+   "token": "@id(ref-Neubert:2014)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Neubert:2014}{\\label{ref-Neubert:2014}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1579,
+   "token": "@id(ref-Niu:2012b)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Niu:2012b}{\\label{ref-Niu:2012b}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1584,
+   "token": "@id(ref-Niu:2012a)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Niu:2012a}{\\label{ref-Niu:2012a}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1589,
+   "token": "@id(ref-Pendse:2014)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Pendse:2014}{\\label{ref-Pendse:2014}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1594,
+   "token": "@id(ref-Phillips:2006)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Phillips:2006}{\\label{ref-Phillips:2006}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1599,
+   "token": "@id(ref-Ribes:2009)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Ribes:2009}{\\label{ref-Ribes:2009}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1604,
+   "token": "@id(ref-Ribes:2010)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Ribes:2010}{\\label{ref-Ribes:2010}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1611,
+   "token": "@id(ref-Rosner:2014)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Rosner:2014}{\\label{ref-Rosner:2014}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1618,
+   "token": "@id(ref-Saad:2012)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Saad:2012}{\\label{ref-Saad:2012}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1623,
+   "token": "@id(ref-Samuels:1986)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Samuels:1986}{\\label{ref-Samuels:1986}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1628,
+   "token": "@id(ref-Sanderson:2011)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Sanderson:2011}{\\label{ref-Sanderson:2011}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1633,
+   "token": "@id(ref-Schellenberg:1956)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Schellenberg:1956}{\\label{ref-Schellenberg:1956}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1638,
+   "token": "@id(ref-Seaver:2013)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Seaver:2013}{\\label{ref-Seaver:2013}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1642,
+   "token": "@id(ref-Star:1999)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Star:1999}{\\label{ref-Star:1999}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1646,
+   "token": "@id(ref-Suchman:1986)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Suchman:1986}{\\label{ref-Suchman:1986}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1650,
+   "token": "@id(ref-Szydlowski:2010)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Szydlowski:2010}{\\label{ref-Szydlowski:2010}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1654,
+   "token": "@id(ref-Taylor:1992)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Taylor:1992}{\\label{ref-Taylor:1992}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1658,
+   "token": "@id(ref-Trace:2010)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Trace:2010}{\\label{ref-Trace:2010}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1662,
+   "token": "@id(ref-Tschan:2002)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Tschan:2002}{\\label{ref-Tschan:2002}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1666,
+   "token": "@id(ref-Yaco:2015)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Yaco:2015}{\\label{ref-Yaco:2015}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1672,
+   "token": "@id(ref-Zittrain:2014)",
+   "wrapper": "?",
+   "context": "\\hyperdef{}{ref-Zittrain:2014}{\\label{ref-Zittrain:2014}}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.003332,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "the document declares no bibliography"
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,97 @@
+{
+ "paper": "1910.00707",
+ "main": "Kavak_HF_23Sept2019.tex",
+ "files": [
+  {
+   "file": "Kavak_HF_23Sept2019.tex",
+   "chars_before": 57235,
+   "chars_after": 57163,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 57235,
+ "chars_after": 57163,
+ "delta_pct": -0.12579715209225126,
+ "unrepaired": {
+  "chars_after": 57163,
+  "chars_before": 57235,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.043642,
+  "bibliography": {
+   "state": "complete",
+   "entries": 63
+  },
+  "errors": 2,
+  "advisories": 1,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.12579715209225126
+ },
+ "stats": {
+  "cite_cmds_live": 85,
+  "cite_keys_live": 105,
+  "cite_with_optarg_or_star": 3,
+  "cite_keys_outside_grammar": 12,
+  "other_cite_cmds": 1,
+  "labels_live": 24,
+  "labels_outside_grammar": 0,
+  "refs_live": 41,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 15,
+  "cite_cmds_annotated": 70,
+  "cite_keys_annotated": 71,
+  "ids_annotated": 24,
+  "refs_annotated": 40,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 2,
+  "leaks_reverted": 1,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "Kavak_HF_23Sept2019.tex",
+   "line": 240,
+   "token": "@ref(results)",
+   "wrapper": "?",
+   "context": "The observed morphology of the HF map reveals a ridge of emission that separates the peak of the H$_{2}$ and the C$^{+}$ emission near the front of the PDR from"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1020",
+   "name": "table:3gauss",
+   "file": "Kavak_HF_23Sept2019.xtex",
+   "line": 164,
+   "message": "prose says `Fig.` but `table:3gauss` is a table",
+   "classification": "prose-word mismatch on a real document [target classed as table]: `table:` prefix",
+   "reverted": true
+  },
+  {
+   "code": "XT1020",
+   "name": "fig:HFSEDs",
+   "file": "Kavak_HF_23Sept2019.xtex",
+   "line": 208,
+   "message": "prose says `Appendix` but `fig:HFSEDs` is a figure",
+   "classification": "prose-word mismatch on a real document [target classed as figure]: `fig:` prefix",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.042732,
+ "bibliography": {
+  "state": "complete",
+  "entries": 63
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,169 @@
+{
+ "paper": "2306.14052",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 8,
+   "refs": 0,
+   "imports": 11,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "math_commands.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/abstract.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/introduction.tex",
+   "converted": true,
+   "citations": 7,
+   "citation_keys": 7,
+   "ids": 1,
+   "refs": 2,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "sections/methods/method_alg_training.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 2,
+   "refs": 0,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "sections/methods/method_alg_inference.tex",
+   "converted": true,
+   "citations": 14,
+   "citation_keys": 14,
+   "ids": 3,
+   "refs": 4,
+   "imports": 0,
+   "left": 8,
+   "reason": ""
+  },
+  {
+   "file": "sections/methods/method_system.tex",
+   "converted": true,
+   "citations": 32,
+   "citation_keys": 32,
+   "ids": 1,
+   "refs": 15,
+   "imports": 0,
+   "left": 4,
+   "reason": ""
+  },
+  {
+   "file": "sections/methods/method_hardware.tex",
+   "converted": true,
+   "citations": 25,
+   "citation_keys": 25,
+   "ids": 8,
+   "refs": 20,
+   "imports": 0,
+   "left": 6,
+   "reason": ""
+  },
+  {
+   "file": "sections/methods/method_broader.tex",
+   "converted": true,
+   "citations": 12,
+   "citation_keys": 12,
+   "ids": 1,
+   "refs": 5,
+   "imports": 0,
+   "left": 4,
+   "reason": ""
+  },
+  {
+   "file": "sections/methods/method_cross.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/future.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 0,
+   "refs": 1,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "sections/appendix.tex",
+   "converted": true,
+   "citations": 112,
+   "citation_keys": 112,
+   "ids": 6,
+   "refs": 7,
+   "imports": 0,
+   "left": 4,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 21,
+  "\\input is converted in the root file only": 9,
+  "the identifier is outside the grammar's ident": 2
+ },
+ "check_exit": 0,
+ "coverage": 0.033757,
+ "bibliography": {
+  "state": "complete",
+  "entries": 271
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "math_commands.tex": "identical",
+  "sections/abstract.tex": "identical",
+  "sections/introduction.tex": "identical",
+  "sections/methods/method_alg_training.tex": "identical",
+  "sections/methods/method_alg_inference.tex": "identical",
+  "sections/methods/method_system.tex": "identical",
+  "sections/methods/method_hardware.tex": "identical",
+  "sections/methods/method_broader.tex": "identical",
+  "sections/methods/method_cross.tex": "identical",
+  "sections/future.tex": "identical",
+  "sections/appendix.tex": "identical"
+ }
+}

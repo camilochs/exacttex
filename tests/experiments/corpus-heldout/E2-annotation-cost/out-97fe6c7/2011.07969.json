@@ -1,0 +1,155 @@
+{
+ "paper": "2011.07969",
+ "main": "zhou-springer.tex",
+ "files": [
+  {
+   "file": "zhou-springer.tex",
+   "chars_before": 61904,
+   "chars_after": 61754,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 61904,
+ "chars_after": 61754,
+ "delta_pct": -0.24231067459291808,
+ "unrepaired": {
+  "chars_after": 61718,
+  "chars_before": 61904,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.031691,
+  "bibliography": {
+   "state": "complete",
+   "entries": 29
+  },
+  "errors": 0,
+  "advisories": 12,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.3004652364952184
+ },
+ "stats": {
+  "cite_cmds_live": 35,
+  "cite_keys_live": 52,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 62,
+  "labels_outside_grammar": 0,
+  "refs_live": 42,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 64,
+  "float_envs": 4,
+  "cite_cmds_annotated": 35,
+  "cite_keys_annotated": 52,
+  "ids_annotated": 50,
+  "refs_annotated": 42,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 12,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "zhou-springer.tex",
+   "line": 695,
+   "token": "@id(Fig1sub1)",
+   "wrapper": "?",
+   "context": "\\label{Fig1sub1}"
+  },
+  {
+   "file": "zhou-springer.tex",
+   "line": 698,
+   "token": "@id(Fig1sub2)",
+   "wrapper": "?",
+   "context": "\\label{Fig1sub2}"
+  },
+  {
+   "file": "zhou-springer.tex",
+   "line": 701,
+   "token": "@id(Fig1sub3)",
+   "wrapper": "?",
+   "context": "\\label{Fig1sub3}"
+  },
+  {
+   "file": "zhou-springer.tex",
+   "line": 704,
+   "token": "@id(Fig1sub4)",
+   "wrapper": "?",
+   "context": "\\label{Fig1sub4}"
+  },
+  {
+   "file": "zhou-springer.tex",
+   "line": 726,
+   "token": "@id(Fig2sub1)",
+   "wrapper": "?",
+   "context": "\\label{Fig2sub1}"
+  },
+  {
+   "file": "zhou-springer.tex",
+   "line": 729,
+   "token": "@id(Fig2sub2)",
+   "wrapper": "?",
+   "context": "\\label{Fig2sub2}"
+  },
+  {
+   "file": "zhou-springer.tex",
+   "line": 732,
+   "token": "@id(Fig2sub3)",
+   "wrapper": "?",
+   "context": "\\label{Fig2sub3}"
+  },
+  {
+   "file": "zhou-springer.tex",
+   "line": 735,
+   "token": "@id(Fig2sub4)",
+   "wrapper": "?",
+   "context": "\\label{Fig2sub4}"
+  },
+  {
+   "file": "zhou-springer.tex",
+   "line": 770,
+   "token": "@id(Fig3sub1)",
+   "wrapper": "?",
+   "context": "\\label{Fig3sub1}"
+  },
+  {
+   "file": "zhou-springer.tex",
+   "line": 773,
+   "token": "@id(Fig3sub2)",
+   "wrapper": "?",
+   "context": "\\label{Fig3sub2}"
+  },
+  {
+   "file": "zhou-springer.tex",
+   "line": 776,
+   "token": "@id(Fig3sub3)",
+   "wrapper": "?",
+   "context": "\\label{Fig3sub3}"
+  },
+  {
+   "file": "zhou-springer.tex",
+   "line": 779,
+   "token": "@id(Fig3sub4)",
+   "wrapper": "?",
+   "context": "\\label{Fig3sub4}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.031673,
+ "bibliography": {
+  "state": "complete",
+  "entries": 29
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

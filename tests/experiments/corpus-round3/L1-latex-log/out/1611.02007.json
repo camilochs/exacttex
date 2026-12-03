@@ -1,0 +1,40 @@
+{
+ "paper": "1611.02007",
+ "main": "attic/acl2016.tex",
+ "exit": 12,
+ "secs": 1.7,
+ "pdf": false,
+ "log": true,
+ "shipped_bbl": false,
+ "latex_errors": 3,
+ "undefined_references": [
+  "sec:conclusion",
+  "sec:experimental_settings",
+  "sec:results",
+  "sec:topicrankpp",
+  "subsec:topicrank"
+ ],
+ "undefined_citations": [
+  "bougouin2013topicrank",
+  "brin1998pagerank",
+  "gutwin1999keyphrasesfordigitallibraries",
+  "hasan2014state_of_the_art",
+  "hassan2010conundrums",
+  "hulth-megyesi:2006:COLACL",
+  "litvak2008graphbased",
+  "liu2010topicalpagerank",
+  "liu2011vocabularygap",
+  "medelyan2006kea++",
+  "medelyan2008smalltrainingset",
+  "mihalcea2004textrank",
+  "wan2008expandrank",
+  "zhang2013wordtopicmultirank"
+ ],
+ "labels_defined_twice": [],
+ "aux_labels": {
+  "sec: introduction": "section.1",
+  "sec:related_work": "section.2",
+  "subsec:ake": "subsection.2.1",
+  "subsec:aka": "subsection.2.2"
+ }
+}

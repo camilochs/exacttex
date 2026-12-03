@@ -1,0 +1,1092 @@
+{
+ "coverage": 0.023505,
+ "bibliography": {
+  "state": "complete",
+  "entries": 221
+ },
+ "diagnostics": [
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "def:binding-free-ctxt",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 167479,
+    "length": 26,
+    "line": 2608,
+    "column": 49
+   },
+   "message": "identifier `def:binding-free-ctxt` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "lmcs24.xtex",
+      "offset": 144942,
+      "length": 26,
+      "line": 2139,
+      "column": 37
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:hypergraph-sub-arr",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 46955,
+    "length": 22,
+    "line": 655,
+    "column": 368
+   },
+   "message": "identifier `fig:hypergraph-sub-arr` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:interaction-opr-none",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 60974,
+    "length": 24,
+    "line": 847,
+    "column": 226
+   },
+   "message": "identifier `fig:interaction-opr-none` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:rewrite-micro-beta",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 78679,
+    "length": 22,
+    "line": 1144,
+    "column": 50
+   },
+   "message": "identifier `fig:rewrite-micro-beta` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:interaction-contr-R",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 223146,
+    "length": 23,
+    "line": 3695,
+    "column": 79
+   },
+   "message": "identifier `fig:interaction-contr-R` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:interaction-I",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 223177,
+    "length": 17,
+    "line": 3695,
+    "column": 110
+   },
+   "message": "identifier `fig:interaction-I` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:interaction-opr-none",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 223202,
+    "length": 24,
+    "line": 3695,
+    "column": 135
+   },
+   "message": "identifier `fig:interaction-opr-none` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:interaction-contr-R",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 226921,
+    "length": 23,
+    "line": 3771,
+    "column": 74
+   },
+   "message": "identifier `fig:interaction-contr-R` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:interaction-I",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 226952,
+    "length": 17,
+    "line": 3771,
+    "column": 105
+   },
+   "message": "identifier `fig:interaction-I` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:interaction-opr-none",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 226977,
+    "length": 24,
+    "line": 3771,
+    "column": 130
+   },
+   "message": "identifier `fig:interaction-opr-none` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:interaction-contr-R",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 227438,
+    "length": 23,
+    "line": 3780,
+    "column": 78
+   },
+   "message": "identifier `fig:interaction-contr-R` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:interaction-I",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 227469,
+    "length": 17,
+    "line": 3780,
+    "column": 109
+   },
+   "message": "identifier `fig:interaction-I` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:interaction-opr-none",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 227494,
+    "length": 24,
+    "line": 3780,
+    "column": 134
+   },
+   "message": "identifier `fig:interaction-opr-none` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:interaction-opr-next",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 227725,
+    "length": 24,
+    "line": 3784,
+    "column": 65
+   },
+   "message": "identifier `fig:interaction-opr-next` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:interaction-opr-next",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 237662,
+    "length": 24,
+    "line": 4027,
+    "column": 105
+   },
+   "message": "identifier `fig:interaction-opr-next` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:interaction-contr-R",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 288508,
+    "length": 23,
+    "line": 5253,
+    "column": 45
+   },
+   "message": "identifier `fig:interaction-contr-R` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:interaction-opr-none",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 288539,
+    "length": 24,
+    "line": 5253,
+    "column": 76
+   },
+   "message": "identifier `fig:interaction-opr-none` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 18207,
+    "length": 17,
+    "line": 242,
+    "column": 2
+   },
+   "message": "`@id(fig:AST-beta)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 18302,
+    "length": 22,
+    "line": 247,
+    "column": 2
+   },
+   "message": "`@id(fig:hypernet-beta)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 18417,
+    "length": 32,
+    "line": 252,
+    "column": 2
+   },
+   "message": "`@id(fig:decorated-hypernet-beta)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 29745,
+    "length": 18,
+    "line": 369,
+    "column": 2
+   },
+   "message": "`@id(fig:case-move)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 30405,
+    "length": 19,
+    "line": 389,
+    "column": 2
+   },
+   "message": "`@id(fig:case-visit)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 30954,
+    "length": 29,
+    "line": 406,
+    "column": 2
+   },
+   "message": "`@id(fig:case-visit-reduction)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 32084,
+    "length": 20,
+    "line": 441,
+    "column": 2
+   },
+   "message": "`@id(fig:case-update)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 32616,
+    "length": 31,
+    "line": 457,
+    "column": 2
+   },
+   "message": "`@id(fig:case-update-irrelevant)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 44762,
+    "length": 26,
+    "line": 612,
+    "column": 12
+   },
+   "message": "`@id(fig:hypergraph-normal)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 44859,
+    "length": 25,
+    "line": 616,
+    "column": 12
+   },
+   "message": "`@id(fig:hypergraph-graph)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 44955,
+    "length": 26,
+    "line": 620,
+    "column": 12
+   },
+   "message": "`@id(fig:hypergraph-simple)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 45077,
+    "length": 27,
+    "line": 625,
+    "column": 12
+   },
+   "message": "`@id(fig:hypergraph-sub-all)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 45177,
+    "length": 30,
+    "line": 629,
+    "column": 12
+   },
+   "message": "`@id(fig:hypergraph-sub-arrows)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 45283,
+    "length": 27,
+    "line": 633,
+    "column": 12
+   },
+   "message": "`@id(fig:hypergraph-sub-arr)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 59898,
+    "length": 22,
+    "line": 820,
+    "column": 12
+   },
+   "message": "`@id(fig:interaction-V)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 59987,
+    "length": 30,
+    "line": 824,
+    "column": 12
+   },
+   "message": "`@id(fig:interaction-opr-first)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 60092,
+    "length": 29,
+    "line": 828,
+    "column": 12
+   },
+   "message": "`@id(fig:interaction-opr-next)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 60199,
+    "length": 29,
+    "line": 833,
+    "column": 12
+   },
+   "message": "`@id(fig:interaction-opr-last)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 60302,
+    "length": 29,
+    "line": 837,
+    "column": 12
+   },
+   "message": "`@id(fig:interaction-opr-none)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 60405,
+    "length": 19,
+    "line": 841,
+    "column": 12
+   },
+   "message": "`@id(fig:subst-rule)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 63463,
+    "length": 22,
+    "line": 871,
+    "column": 22
+   },
+   "message": "`@id(fig:rewrite-arith)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 63562,
+    "length": 27,
+    "line": 875,
+    "column": 22
+   },
+   "message": "`@id(fig:rewrite-micro-beta)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 63674,
+    "length": 21,
+    "line": 879,
+    "column": 25
+   },
+   "message": "`@id(fig:rewrite-stat)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 125036,
+    "length": 34,
+    "line": 1845,
+    "column": 2
+   },
+   "message": "`@id(fig:transl-lambda-ex-original)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 125153,
+    "length": 32,
+    "line": 1850,
+    "column": 2
+   },
+   "message": "`@id(fig:transl-lambda-ex-simple)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 127087,
+    "length": 28,
+    "line": 1867,
+    "column": 2
+   },
+   "message": "`@id(fig:transl-ref-ex-alone)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 127225,
+    "length": 28,
+    "line": 1872,
+    "column": 2
+   },
+   "message": "`@id(fig:transl-ref-ex-store)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 135687,
+    "length": 28,
+    "line": 1995,
+    "column": 12
+   },
+   "message": "`@id(fig:interaction-contr-L)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 135788,
+    "length": 28,
+    "line": 1999,
+    "column": 12
+   },
+   "message": "`@id(fig:interaction-contr-R)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 135889,
+    "length": 22,
+    "line": 2003,
+    "column": 12
+   },
+   "message": "`@id(fig:interaction-I)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 137108,
+    "length": 20,
+    "line": 2018,
+    "column": 30
+   },
+   "message": "`@id(fig:rewrite-ref)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 137206,
+    "length": 22,
+    "line": 2022,
+    "column": 25
+   },
+   "message": "`@id(fig:rewrite-deref)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 137305,
+    "length": 23,
+    "line": 2026,
+    "column": 22
+   },
+   "message": "`@id(fig:rewrite-assign)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 137409,
+    "length": 19,
+    "line": 2030,
+    "column": 28
+   },
+   "message": "`@id(fig:rewrite-eq)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 232279,
+    "length": 16,
+    "line": 3904,
+    "column": 35
+   },
+   "message": "`@ref(item:State)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 232885,
+    "length": 17,
+    "line": 3919,
+    "column": 35
+   },
+   "message": "`@ref(item:OneWay)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 234293,
+    "length": 22,
+    "line": 3949,
+    "column": 35
+   },
+   "message": "`@ref(item:ExitingSafe)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 284724,
+    "length": 16,
+    "line": 5169,
+    "column": 31
+   },
+   "message": "`@ref(item:Final)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 285335,
+    "length": 29,
+    "line": 5182,
+    "column": 31
+   },
+   "message": "`@ref(item:RootedNotExitToken)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 285522,
+    "length": 40,
+    "line": 5187,
+    "column": 9
+   },
+   "message": "`@ref(item:ValueOrNonEnteringSearchToken)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 292033,
+    "length": 18,
+    "line": 5340,
+    "column": 35
+   },
+   "message": "`@ref(item:forward)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 302848,
+    "length": 20,
+    "line": 5612,
+    "column": 35
+   },
+   "message": "`@ref(item:backward2)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 322964,
+    "length": 26,
+    "line": 6142,
+    "column": 35
+   },
+   "message": "`@ref(item:SameStepsRooted)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 327368,
+    "length": 28,
+    "line": 6267,
+    "column": 35
+   },
+   "message": "`@ref(item:ToStateRefinement)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 340741,
+    "length": 23,
+    "line": 6555,
+    "column": 35
+   },
+   "message": "`@ref(item:DeepTransfer)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 342362,
+    "length": 25,
+    "line": 6590,
+    "column": 35
+   },
+   "message": "`@ref(item:DeepBFPreserve)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 347605,
+    "length": 25,
+    "line": 6705,
+    "column": 35
+   },
+   "message": "`@ref(item:DeepBFTransfer)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 355141,
+    "length": 24,
+    "line": 6859,
+    "column": 35
+   },
+   "message": "`@ref(item:ContrPreserve)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 372883,
+    "length": 25,
+    "line": 7282,
+    "column": 2
+   },
+   "message": "`@id(fig:ShallowOverlapEx)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lmcs24.xtex",
+    "offset": 373029,
+    "length": 24,
+    "line": 7287,
+    "column": 2
+   },
+   "message": "`@id(tab:RobustContrCtxt)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

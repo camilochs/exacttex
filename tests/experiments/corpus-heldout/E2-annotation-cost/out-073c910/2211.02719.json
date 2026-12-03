@@ -1,0 +1,127 @@
+{
+ "paper": "2211.02719",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 113434,
+   "chars_after": 113254,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 113434,
+ "chars_after": 113254,
+ "delta_pct": -0.15868258194192217,
+ "unrepaired": {
+  "chars_after": 113254,
+  "chars_before": 113434,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.037215,
+  "bibliography": {
+   "state": "complete",
+   "entries": 64
+  },
+  "errors": 0,
+  "advisories": 8,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.15868258194192217
+ },
+ "stats": {
+  "cite_cmds_live": 43,
+  "cite_keys_live": 91,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 61,
+  "labels_outside_grammar": 1,
+  "refs_live": 184,
+  "refs_outside_grammar": 11,
+  "other_ref_cmds": 0,
+  "float_envs": 3,
+  "cite_cmds_annotated": 39,
+  "cite_keys_annotated": 87,
+  "ids_annotated": 60,
+  "refs_annotated": 169,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 8,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 608,
+   "token": "@cite(ben)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[$\\mathcal{G}$-adjusted restricted isometry property \\cite{ben}]"
+  },
+  {
+   "file": "main.tex",
+   "line": 616,
+   "token": "@cite(ben)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[Theorem 13.9 in \\cite{ben}]"
+  },
+  {
+   "file": "main.tex",
+   "line": 639,
+   "token": "@cite(ben)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[Nondegenerate collection \\cite{ben}]"
+  },
+  {
+   "file": "main.tex",
+   "line": 658,
+   "token": "@cite(ben)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[Coherence of an unsaturated collection $\\boldsymbol{\\mathscr{C}}$ \\cite{ben}] Let $\\boldsymbol{\\mathscr{A}}_1,\\cdots, \\boldsymbol{\\mathscr{A}"
+  },
+  {
+   "file": "main.tex",
+   "line": 757,
+   "token": "@ref(CS)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorem \\ref{CS}]"
+  },
+  {
+   "file": "main.tex",
+   "line": 871,
+   "token": "@ref(OSthm)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorem \\ref{OSthm}:]"
+  },
+  {
+   "file": "main.tex",
+   "line": 884,
+   "token": "@ref(thmS)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorem \\ref{thmS}:]"
+  },
+  {
+   "file": "main.tex",
+   "line": 981,
+   "token": "@ref(fullsignalerror)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Corollary \\ref{fullsignalerror}:]"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.037215,
+ "bibliography": {
+  "state": "complete",
+  "entries": 64
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

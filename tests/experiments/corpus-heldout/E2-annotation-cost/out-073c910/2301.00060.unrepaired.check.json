@@ -1,0 +1,313 @@
+{
+ "coverage": 0.049007,
+ "bibliography": {
+  "state": "complete",
+  "entries": 48
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "tmi.xtex",
+    "offset": 20605,
+    "length": 21,
+    "line": 158,
+    "column": 58
+   },
+   "message": "`@ref(VirtualCatheter)` is inside an argument of `\\Algphase`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "tmi.xtex",
+    "offset": 21642,
+    "length": 31,
+    "line": 177,
+    "column": 49
+   },
+   "message": "`@ref(nonrigid_methods_overview)` is inside an argument of `\\Algphase`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "tmi.xtex",
+    "offset": 29613,
+    "length": 27,
+    "line": 237,
+    "column": 32
+   },
+   "message": "`@ref(nonrigid_methods_long)` is inside an argument of `\\Algphase`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "tmi.xtex",
+    "offset": 29946,
+    "length": 20,
+    "line": 242,
+    "column": 93
+   },
+   "message": "`@ref(eq:deform_long)` is inside an argument of `\\Comment`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "tmi.xtex",
+    "offset": 30082,
+    "length": 20,
+    "line": 243,
+    "column": 115
+   },
+   "message": "`@ref(eq:matrixbasis)` is inside an argument of `\\Comment`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "tmi.xtex",
+    "offset": 30206,
+    "length": 16,
+    "line": 244,
+    "column": 103
+   },
+   "message": "`@ref(eq:stretch)` is inside an argument of `\\Comment`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "tmi.xtex",
+    "offset": 30254,
+    "length": 26,
+    "line": 246,
+    "column": 30
+   },
+   "message": "`@ref(nonrigid_methods_rot)` is inside an argument of `\\Algphase`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "tmi.xtex",
+    "offset": 30633,
+    "length": 21,
+    "line": 251,
+    "column": 103
+   },
+   "message": "`@ref(eq:deform_theta)` is inside an argument of `\\Comment`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "tmi.xtex",
+    "offset": 30793,
+    "length": 26,
+    "line": 252,
+    "column": 138
+   },
+   "message": "`@ref(eq:matrixbasis_theta)` is inside an argument of `\\Comment`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "tmi.xtex",
+    "offset": 30937,
+    "length": 14,
+    "line": 253,
+    "column": 117
+   },
+   "message": "`@ref(eq:twist)` is inside an argument of `\\Comment`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "tmi.xtex",
+    "offset": 30982,
+    "length": 28,
+    "line": 255,
+    "column": 29
+   },
+   "message": "`@ref(nonrigid_methods_trans)` is inside an argument of `\\Algphase`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "tmi.xtex",
+    "offset": 31134,
+    "length": 26,
+    "line": 256,
+    "column": 122
+   },
+   "message": "`@ref(eq:matrixbasis_trans)` is inside an argument of `\\Comment`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "tmi.xtex",
+    "offset": 31283,
+    "length": 26,
+    "line": 257,
+    "column": 122
+   },
+   "message": "`@ref(eq:matrixbasis_trans)` is inside an argument of `\\Comment`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "tmi.xtex",
+    "offset": 31641,
+    "length": 13,
+    "line": 261,
+    "column": 131
+   },
+   "message": "`@ref(eq:bend)` is inside an argument of `\\Comment`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "tmi.xtex",
+    "offset": 54148,
+    "length": 28,
+    "line": 424,
+    "column": 7
+   },
+   "message": "`@cite(karmakar2022framework)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "tmi.xtex",
+    "offset": 54232,
+    "length": 35,
+    "line": 425,
+    "column": 7
+   },
+   "message": "`@cite(tsiknakis2023octregistration)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "tmi.xtex",
+    "offset": 54338,
+    "length": 28,
+    "line": 427,
+    "column": 7
+   },
+   "message": "`@cite(karmakar2022framework)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "tmi.xtex",
+    "offset": 54427,
+    "length": 27,
+    "line": 428,
+    "column": 7
+   },
+   "message": "`@cite(molony2016evaluation)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "tmi.xtex",
+    "offset": 54531,
+    "length": 28,
+    "line": 430,
+    "column": 7
+   },
+   "message": "`@cite(karmakar2022framework)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

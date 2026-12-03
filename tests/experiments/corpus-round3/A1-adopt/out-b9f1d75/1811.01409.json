@@ -1,0 +1,116 @@
+{
+ "paper": "1811.01409",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 7,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "./tex_new/abstract.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "./tex_new/introduction.tex",
+   "converted": true,
+   "citations": 7,
+   "citation_keys": 7,
+   "ids": 1,
+   "refs": 5,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "./tex_new/related-work.tex",
+   "converted": true,
+   "citations": 14,
+   "citation_keys": 17,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "./tex_new/lexical-resources.tex",
+   "converted": true,
+   "citations": 13,
+   "citation_keys": 13,
+   "ids": 5,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "./tex_new/algorithm.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 4,
+   "refs": 22,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "./tex_new/evaluation.tex",
+   "converted": true,
+   "citations": 4,
+   "citation_keys": 5,
+   "ids": 5,
+   "refs": 5,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "./tex_new/conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 0,
+ "coverage": 0.023684,
+ "bibliography": {
+  "state": "complete",
+  "entries": 33
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "./tex_new/abstract.tex": "identical",
+  "./tex_new/introduction.tex": "identical",
+  "./tex_new/related-work.tex": "identical",
+  "./tex_new/lexical-resources.tex": "identical",
+  "./tex_new/algorithm.tex": "identical",
+  "./tex_new/evaluation.tex": "identical",
+  "./tex_new/conclusion.tex": "identical"
+ }
+}

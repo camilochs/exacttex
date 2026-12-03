@@ -1,0 +1,162 @@
+{
+ "paper": "1806.02245",
+ "main": "mainfinal.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "mainfinal.tex",
+   "converted": true,
+   "citations": 16,
+   "citation_keys": 21,
+   "ids": 86,
+   "refs": 119,
+   "imports": 0,
+   "left": 19,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 6,
+  "the identifier is outside the grammar's ident": 13
+ },
+ "check_exit": 1,
+ "coverage": 0.025712,
+ "bibliography": {
+  "state": "complete",
+  "entries": 31
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "eq:36",
+   "file": "mainfinal.xtex",
+   "line": 497,
+   "message": "identifier `eq:36` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "appendix17",
+   "file": "mainfinal.xtex",
+   "line": 878,
+   "message": "identifier `appendix17` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "appendix17",
+   "file": "mainfinal.xtex",
+   "line": 884,
+   "message": "identifier `appendix17` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:lambdaa2",
+   "file": "mainfinal.xtex",
+   "line": 910,
+   "message": "identifier `eq:lambdaa2` is already declared"
+  }
+ ],
+ "advisories": {
+  "XT2004": 14
+ },
+ "advisory_items": [
+  {
+   "code": "XT2004",
+   "name": "eq:deltar",
+   "file": "mainfinal.xtex",
+   "line": 251,
+   "message": "identifier `eq:deltar` is declared by no `\\label`; `\\label{eq:deltar}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "eq:current",
+   "file": "mainfinal.xtex",
+   "line": 282,
+   "message": "identifier `eq:current` is declared by no `\\label`; `\\label{eq:current}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "eq:vsc_single",
+   "file": "mainfinal.xtex",
+   "line": 285,
+   "message": "identifier `eq:vsc_single` is declared by no `\\label`; `\\label{eq:vsc_single}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "eq:generalg",
+   "file": "mainfinal.xtex",
+   "line": 293,
+   "message": "identifier `eq:generalg` is declared by no `\\label`; `\\label{eq:generalg}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "eq:deltar",
+   "file": "mainfinal.xtex",
+   "line": 329,
+   "message": "identifier `eq:deltar` is declared by no `\\label`; `\\label{eq:deltar}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "eq:ga",
+   "file": "mainfinal.xtex",
+   "line": 480,
+   "message": "identifier `eq:ga` is declared by no `\\label`; `\\label{eq:ga}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "eq:generalg",
+   "file": "mainfinal.xtex",
+   "line": 480,
+   "message": "identifier `eq:generalg` is declared by no `\\label`; `\\label{eq:generalg}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "eq:ga2",
+   "file": "mainfinal.xtex",
+   "line": 534,
+   "message": "identifier `eq:ga2` is declared by no `\\label`; `\\label{eq:ga2}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "eq:ga2",
+   "file": "mainfinal.xtex",
+   "line": 544,
+   "message": "identifier `eq:ga2` is declared by no `\\label`; `\\label{eq:ga2}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "eq:generalg",
+   "file": "mainfinal.xtex",
+   "line": 721,
+   "message": "identifier `eq:generalg` is declared by no `\\label`; `\\label{eq:generalg}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "eq:generalg",
+   "file": "mainfinal.xtex",
+   "line": 723,
+   "message": "identifier `eq:generalg` is declared by no `\\label`; `\\label{eq:generalg}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "eq:gs",
+   "file": "mainfinal.xtex",
+   "line": 723,
+   "message": "identifier `eq:gs` is declared by no `\\label`; `\\label{eq:gs}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "eq:generalg",
+   "file": "mainfinal.xtex",
+   "line": 814,
+   "message": "identifier `eq:generalg` is declared by no `\\label`; `\\label{eq:generalg}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "eq:generalg",
+   "file": "mainfinal.xtex",
+   "line": 860,
+   "message": "identifier `eq:generalg` is declared by no `\\label`; `\\label{eq:generalg}` may declare it, and the check cannot tell"
+  }
+ ]
+}

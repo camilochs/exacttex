@@ -1,0 +1,169 @@
+{
+ "coverage": 0.014898,
+ "bibliography": {
+  "state": "complete",
+  "entries": 44
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "stage2.xtex",
+    "offset": 20369,
+    "length": 37,
+    "line": 204,
+    "column": 35
+   },
+   "message": "`@id(fig:ResultsLO:anthrax_bangladesh)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "stage2.xtex",
+    "offset": 20512,
+    "length": 32,
+    "line": 206,
+    "column": 33
+   },
+   "message": "`@id(fig:ResultsLO:ecoli_germany)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "stage2.xtex",
+    "offset": 20799,
+    "length": 34,
+    "line": 213,
+    "column": 32
+   },
+   "message": "`@id(fig:ResultsHO:botulism_france)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "stage2.xtex",
+    "offset": 20934,
+    "length": 32,
+    "line": 215,
+    "column": 30
+   },
+   "message": "`@id(fig:ResultsHO:cholera_kenya)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "stage2.xtex",
+    "offset": 21063,
+    "length": 31,
+    "line": 217,
+    "column": 29
+   },
+   "message": "`@id(fig:ResultsHO:mumps_canada)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "stage1.xtex",
+    "offset": 30183,
+    "length": 16,
+    "line": 445,
+    "column": 15
+   },
+   "message": "`@id(fig:oscHigh)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "stage1.xtex",
+    "offset": 31016,
+    "length": 17,
+    "line": 483,
+    "column": 15
+   },
+   "message": "`@id(fig:oscHigh1)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "stage1.xtex",
+    "offset": 31850,
+    "length": 17,
+    "line": 520,
+    "column": 15
+   },
+   "message": "`@id(fig:oscHigh2)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "overview.xtex",
+    "offset": 2187,
+    "length": 17,
+    "line": 24,
+    "column": 14
+   },
+   "message": "`@id(fig:pipeline)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "overview.xtex",
+    "offset": 2296,
+    "length": 12,
+    "line": 26,
+    "column": 14
+   },
+   "message": "`@id(fig:GUI)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

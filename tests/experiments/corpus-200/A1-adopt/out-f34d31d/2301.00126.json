@@ -1,0 +1,81 @@
+{
+ "paper": "2301.00126",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 4,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "introduction.tex",
+   "converted": true,
+   "citations": 14,
+   "citation_keys": 27,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "MaterialsandMethods.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 3,
+   "ids": 5,
+   "refs": 3,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "ResultsandDiscussion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 8,
+   "refs": 4,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "conclusions.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 1,
+ "coverage": 0.020446,
+ "bibliography": {
+  "state": "complete",
+  "entries": 29
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "t3",
+   "file": "MaterialsandMethods.xtex",
+   "line": 227,
+   "message": "identifier `t3` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

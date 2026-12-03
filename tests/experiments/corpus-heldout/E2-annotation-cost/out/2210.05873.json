@@ -1,0 +1,189 @@
+{
+ "paper": "2210.05873",
+ "main": "arxiv.tex",
+ "files": [
+  {
+   "file": "arxiv.tex",
+   "chars_before": 61498,
+   "chars_after": 61391,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "mathsymbol.tex",
+   "chars_before": 5097,
+   "chars_after": 5097,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 2,
+ "chars_before": 66595,
+ "chars_after": 66488,
+ "delta_pct": -0.1606727231774157,
+ "unrepaired": {
+  "chars_after": 66467,
+  "chars_before": 66595,
+  "converted_files": 2,
+  "check_exit": 1,
+  "coverage": 0.028162,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "`ref.bib` could not be read"
+  },
+  "errors": 1,
+  "advisories": 1,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.19220662211877768
+ },
+ "stats": {
+  "cite_cmds_live": 47,
+  "cite_keys_live": 80,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 17,
+  "other_cite_cmds": 0,
+  "labels_live": 44,
+  "labels_outside_grammar": 0,
+  "refs_live": 40,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 4,
+  "cite_cmds_annotated": 30,
+  "cite_keys_annotated": 31,
+  "ids_annotated": 37,
+  "refs_annotated": 34,
+  "inputs_root": 1,
+  "inputs_imported": 1,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 1,
+  "leaks_reverted": 12,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "arxiv.tex",
+   "line": 712,
+   "token": "@id(thm:sym)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}\\label{thm:sym}"
+  },
+  {
+   "file": "arxiv.tex",
+   "line": 714,
+   "token": "@id(eqn:sym)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{eqn:sym}"
+  },
+  {
+   "file": "arxiv.tex",
+   "line": 722,
+   "token": "@id(assump)",
+   "wrapper": "?",
+   "context": "\\begin{assumption}\\label{assump}"
+  },
+  {
+   "file": "arxiv.tex",
+   "line": 736,
+   "token": "@ref(assump)",
+   "wrapper": "?",
+   "context": "Since we are dealing with nonlinear model, Assumption \\ref{assump} requires to control the sum of partial correlation in each slice being bounded by $C_1 p_0^{\\"
+  },
+  {
+   "file": "arxiv.tex",
+   "line": 740,
+   "token": "@id(lemma:suff:ols)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}\\label{lemma:suff:ols}"
+  },
+  {
+   "file": "arxiv.tex",
+   "line": 741,
+   "token": "@ref(eq:mirror)",
+   "wrapper": "?",
+   "context": "Consider the the mirror statistics $M_j$'s are defined as in (\\ref{eq:mirror}). If Assumption~\\ref{assump} holds, then"
+  },
+  {
+   "file": "arxiv.tex",
+   "line": 741,
+   "token": "@ref(assump)",
+   "wrapper": "?",
+   "context": "Consider the the mirror statistics $M_j$'s are defined as in (\\ref{eq:mirror}). If Assumption~\\ref{assump} holds, then"
+  },
+  {
+   "file": "arxiv.tex",
+   "line": 742,
+   "token": "@id(def:weak:dep)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{def:weak:dep}"
+  },
+  {
+   "file": "arxiv.tex",
+   "line": 760,
+   "token": "@id(lem:slln)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}\\label{lem:slln}"
+  },
+  {
+   "file": "arxiv.tex",
+   "line": 761,
+   "token": "@ref(assump)",
+   "wrapper": "?",
+   "context": "Suppose Assumption \\ref{assump} holds and $G_0(t)$ is a continuous function. Then, we have"
+  },
+  {
+   "file": "arxiv.tex",
+   "line": 769,
+   "token": "@ref(thm:fdr)",
+   "wrapper": "?",
+   "context": "With the aid of this lemma, we show that the proposed MTA method controls the FDR asymptotically Theorem~\\ref{thm:fdr}."
+  },
+  {
+   "file": "arxiv.tex",
+   "line": 771,
+   "token": "@id(thm:fdr)",
+   "wrapper": "?",
+   "context": "\\label{thm:fdr}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "remark:z",
+   "file": "arxiv.xtex",
+   "line": 366,
+   "message": "identifier `remark:z` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.027942,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`ref.bib` could not be read"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "arxiv.xtex",
+    "offset": 8350,
+    "length": 15,
+    "line": 225,
+    "column": 79
+   },
+   "message": "citation checking unavailable: `ref.bib` could not be read",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

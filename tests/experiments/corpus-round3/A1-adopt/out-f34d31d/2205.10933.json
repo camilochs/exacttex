@@ -1,0 +1,107 @@
+{
+ "paper": "2205.10933",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 6,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/intro.tex",
+   "converted": true,
+   "citations": 20,
+   "citation_keys": 20,
+   "ids": 0,
+   "refs": 2,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "sections/related.tex",
+   "converted": true,
+   "citations": 14,
+   "citation_keys": 14,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "sections/method.tex",
+   "converted": true,
+   "citations": 7,
+   "citation_keys": 7,
+   "ids": 3,
+   "refs": 10,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/experiments.tex",
+   "converted": true,
+   "citations": 14,
+   "citation_keys": 17,
+   "ids": 12,
+   "refs": 20,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/appendix.tex",
+   "converted": true,
+   "citations": 14,
+   "citation_keys": 17,
+   "ids": 25,
+   "refs": 33,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 2
+ },
+ "check_exit": 0,
+ "coverage": 0.032133,
+ "bibliography": {
+  "state": "complete",
+  "entries": 63
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "sections/intro.tex": "identical",
+  "sections/related.tex": "identical",
+  "sections/method.tex": "identical",
+  "sections/experiments.tex": "identical",
+  "sections/conclusion.tex": "identical",
+  "sections/appendix.tex": "identical"
+ }
+}

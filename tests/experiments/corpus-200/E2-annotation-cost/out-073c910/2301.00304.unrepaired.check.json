@@ -1,0 +1,89 @@
+{
+ "coverage": 0.040257,
+ "bibliography": {
+  "state": "complete",
+  "entries": 113
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "New_IEEEtran_how-to.xtex",
+    "offset": 13027,
+    "length": 26,
+    "line": 139,
+    "column": 142
+   },
+   "message": "`@cite(gulati2020conformer)` is inside an argument of `\\makecell`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "New_IEEEtran_how-to.xtex",
+    "offset": 13082,
+    "length": 11,
+    "line": 139,
+    "column": 197
+   },
+   "message": "`@cite(rnnt)` is inside an argument of `\\makecell`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "New_IEEEtran_how-to.xtex",
+    "offset": 13504,
+    "length": 14,
+    "line": 143,
+    "column": 116
+   },
+   "message": "`@cite(lstmrnn)` is inside an argument of `\\makecell`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "New_IEEEtran_how-to.xtex",
+    "offset": 14726,
+    "length": 38,
+    "line": 155,
+    "column": 122
+   },
+   "message": "`@cite(peddinti2015time,Povey_ASRU2011)` is inside an argument of `\\makecell`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "New_IEEEtran_how-to.xtex",
+    "offset": 17003,
+    "length": 28,
+    "line": 173,
+    "column": 107
+   },
+   "message": "`@cite(conneau21_interspeech)` is inside an argument of `\\makecell`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

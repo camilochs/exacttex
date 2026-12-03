@@ -1,0 +1,438 @@
+{
+ "paper": "2202.07104",
+ "main": "template.tex",
+ "files": [
+  {
+   "file": "template.tex",
+   "chars_before": 216031,
+   "chars_after": 215944,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 216031,
+ "chars_after": 215944,
+ "delta_pct": -0.040271998000286996,
+ "unrepaired": {
+  "chars_after": 215926,
+  "chars_before": 216031,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.071354,
+  "bibliography": {
+   "state": "complete",
+   "entries": 528
+  },
+  "errors": 10,
+  "advisories": 42,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.04860413551758776
+ },
+ "stats": {
+  "cite_cmds_live": 463,
+  "cite_keys_live": 841,
+  "cite_with_optarg_or_star": 2,
+  "cite_keys_outside_grammar": 52,
+  "other_cite_cmds": 7,
+  "labels_live": 35,
+  "labels_outside_grammar": 0,
+  "refs_live": 55,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 16,
+  "cite_cmds_annotated": 373,
+  "cite_keys_annotated": 584,
+  "ids_annotated": 29,
+  "refs_annotated": 47,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 8,
+  "leaks_reverted": 42,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "template.tex",
+   "line": 621,
+   "token": "@id(tab:iot:application:taxonomy)",
+   "wrapper": "?",
+   "context": "\\label{tab:iot:application:taxonomy}"
+  },
+  {
+   "file": "template.tex",
+   "line": 795,
+   "token": "@id(tab:iot:devices:tasks)",
+   "wrapper": "?",
+   "context": "\\label{tab:iot:devices:tasks}"
+  },
+  {
+   "file": "template.tex",
+   "line": 910,
+   "token": "@cite(ashton2009internet,atzori2017understanding)",
+   "wrapper": "?",
+   "context": "Source &\\cite{ashton2009internet,atzori2017understanding} &\\cite{pfisterer2011spitfire,atzori2017understanding} &\\cite{atzori2017understanding,gubbi2013internet"
+  },
+  {
+   "file": "template.tex",
+   "line": 910,
+   "token": "@cite(pfisterer2011spitfire,atzori2017understanding)",
+   "wrapper": "?",
+   "context": "Source &\\cite{ashton2009internet,atzori2017understanding} &\\cite{pfisterer2011spitfire,atzori2017understanding} &\\cite{atzori2017understanding,gubbi2013internet"
+  },
+  {
+   "file": "template.tex",
+   "line": 910,
+   "token": "@cite(atzori2017understanding,gubbi2013internet)",
+   "wrapper": "?",
+   "context": "Source &\\cite{ashton2009internet,atzori2017understanding} &\\cite{pfisterer2011spitfire,atzori2017understanding} &\\cite{atzori2017understanding,gubbi2013internet"
+  },
+  {
+   "file": "template.tex",
+   "line": 910,
+   "token": "@cite(bonomi2012fog,guo2013opportunistic,grieves2017digital)",
+   "wrapper": "?",
+   "context": "Source &\\cite{ashton2009internet,atzori2017understanding} &\\cite{pfisterer2011spitfire,atzori2017understanding} &\\cite{atzori2017understanding,gubbi2013internet"
+  },
+  {
+   "file": "template.tex",
+   "line": 912,
+   "token": "@id(tab:iot:generations)",
+   "wrapper": "?",
+   "context": "\\label{tab:iot:generations}"
+  },
+  {
+   "file": "template.tex",
+   "line": 969,
+   "token": "@cite(akyildiz2010internet,akyildiz2015internet,gravina2017multi,miraz2018internet,singh2021wireless)",
+   "wrapper": "?",
+   "context": "Body Area& BAN & BLE, Zigbee & \\cite{akyildiz2010internet,akyildiz2015internet,gravina2017multi,miraz2018internet,singh2021wireless}\\\\"
+  },
+  {
+   "file": "template.tex",
+   "line": 970,
+   "token": "@cite(arslan2006ultra,tozlu2012wi)",
+   "wrapper": "?",
+   "context": "Personal Area & PAN & UWB, Bluetooth, WiFi & \\cite{arslan2006ultra,tozlu2012wi}\\\\"
+  },
+  {
+   "file": "template.tex",
+   "line": 971,
+   "token": "@cite(tozlu2012wi,ratasuk2016overview)",
+   "wrapper": "?",
+   "context": "Local Area& LAN & WiFi, LTE & \\cite{tozlu2012wi,ratasuk2016overview}  \\\\"
+  },
+  {
+   "file": "template.tex",
+   "line": 974,
+   "token": "@id(tab:phy:technologies)",
+   "wrapper": "?",
+   "context": "\\label{tab:phy:technologies}"
+  },
+  {
+   "file": "template.tex",
+   "line": 1212,
+   "token": "@cite(song2010semantic,hachem2011ontologies,wang2012comprehensive,szilagyi2016ontologies,de2020context,knappmeyer2013survey,perera2014context)",
+   "wrapper": "?",
+   "context": "Ontologies& Make semantic sense of the data and produce knowledge and context&~\\cite{song2010semantic,hachem2011ontologies,wang2012comprehensive,szilagyi2016ont"
+  },
+  {
+   "file": "template.tex",
+   "line": 1213,
+   "token": "@cite(ngu2017iot,razzaque2016middleware,mineraud2016gap,fremantle2017survey,almusaylim2019review)",
+   "wrapper": "?",
+   "context": "Middleware & Infrastructure to identify, process, store, secure and present information&\\cite{ngu2017iot,razzaque2016middleware,mineraud2016gap,fremantle2017sur"
+  },
+  {
+   "file": "template.tex",
+   "line": 1216,
+   "token": "@cite(kulkarni2011computational,alsheikh2014machine,al2020survey,atitallah2020leveraging)",
+   "wrapper": "?",
+   "context": "AI\\&ML& Machine learning and deep learning &~\\cite{kulkarni2011computational,alsheikh2014machine,al2020survey,atitallah2020leveraging}\\\\[5pt]"
+  },
+  {
+   "file": "template.tex",
+   "line": 1217,
+   "token": "@cite(christidis2016blockchains,zheng2017overview,dorri2017blockchain,khan2018iot,mistry2020blockchain)",
+   "wrapper": "?",
+   "context": "Blockchain & Security, trust, and privacy through smart contracts &\\cite{christidis2016blockchains,zheng2017overview,dorri2017blockchain,khan2018iot,mistry2020b"
+  },
+  {
+   "file": "template.tex",
+   "line": 1218,
+   "token": "@cite(kranz2010embedded,koreshoff2013approaching,atzori2011siot,atzori2014smart,chatain2020digiglo,genay2021being,pei2022hand)",
+   "wrapper": "?",
+   "context": "HCI&Human-Computer Interaction for improved access&~\\cite{kranz2010embedded,koreshoff2013approaching,atzori2011siot,atzori2014smart,chatain2020digiglo,genay2021"
+  },
+  {
+   "file": "template.tex",
+   "line": 1219,
+   "token": "@cite(vinyals2011survey,wu2014cognitive,kataria2021towards,gath2020cogarch)",
+   "wrapper": "?",
+   "context": "ABM&Agent-based modelling  Objects&\\cite{vinyals2011survey,wu2014cognitive,kataria2021towards,gath2020cogarch}\\\\"
+  },
+  {
+   "file": "template.tex",
+   "line": 1221,
+   "token": "@id(tab:iot:reserach:ongoing)",
+   "wrapper": "?",
+   "context": "\\label{tab:iot:reserach:ongoing}"
+  },
+  {
+   "file": "template.tex",
+   "line": 1266,
+   "token": "@cite(schall2009handheld)",
+   "wrapper": "?",
+   "context": "Infrastructure Management~\\cite{schall2009handheld} & 2009 & * & \\checkmark & * & \\checkmark & -  \\\\[5pt]"
+  },
+  {
+   "file": "template.tex",
+   "line": 1267,
+   "token": "@cite(white2009sitelens)",
+   "wrapper": "?",
+   "context": "City Information~\\cite{white2009sitelens}           & 2009 & * & \\checkmark & \\checkmark & \\checkmark & -  \\\\[5pt]"
+  },
+  {
+   "file": "template.tex",
+   "line": 1268,
+   "token": "@cite(madsen2013interactive)",
+   "wrapper": "?",
+   "context": "History~\\cite{madsen2013interactive}                & 2013 & * & \\checkmark & - & \\checkmark & -  \\\\[5pt]"
+  },
+  {
+   "file": "template.tex",
+   "line": 1269,
+   "token": "@cite(xu2014building)",
+   "wrapper": "?",
+   "context": "City Information (concept)~\\cite{xu2014building}    & 2014 & * & * & * & * & *  \\\\[5pt]"
+  },
+  {
+   "file": "template.tex",
+   "line": 1270,
+   "token": "@cite(elsayed2015situated)",
+   "wrapper": "?",
+   "context": "Shopping~\\cite{elsayed2015situated}                 & 2015 & * & \\checkmark & \\checkmark & * & -  \\\\[5pt]"
+  },
+  {
+   "file": "template.tex",
+   "line": 1271,
+   "token": "@cite(jo2016ariot)",
+   "wrapper": "?",
+   "context": "IoT device interaction~\\cite{jo2016ariot}           & 2016 & \\checkmark & \\checkmark & - & \\checkmark & *  \\\\[5pt]"
+  },
+  {
+   "file": "template.tex",
+   "line": 1272,
+   "token": "@cite(zollmann2016visgis)",
+   "wrapper": "?",
+   "context": "City Information~\\cite{zollmann2016visgis}          & 2016 & * & \\checkmark & * & \\checkmark & -  \\\\[5pt]"
+  },
+  {
+   "file": "template.tex",
+   "line": 1273,
+   "token": "@cite(abao2018design)",
+   "wrapper": "?",
+   "context": "Shopping~\\cite{abao2018design}                      & 2018 & * & \\checkmark & \\checkmark & * & -  \\\\[5pt]"
+  },
+  {
+   "file": "template.tex",
+   "line": 1274,
+   "token": "@cite(dave2018framework)",
+   "wrapper": "?",
+   "context": "Smart Campus~\\cite{dave2018framework}               & 2018 & \\checkmark & \\checkmark & \\checkmark & \\checkmark & \\checkmark \\\\[5pt]"
+  },
+  {
+   "file": "template.tex",
+   "line": 1275,
+   "token": "@cite(lochhead2018communicating)",
+   "wrapper": "?",
+   "context": "Evacuation~\\cite{lochhead2018communicating}         & 2018 & * & - & - & \\checkmark & -  \\\\[5pt]"
+  },
+  {
+   "file": "template.tex",
+   "line": 1276,
+   "token": "@cite(pratt2018through)",
+   "wrapper": "?",
+   "context": "Medicine~\\cite{pratt2018through}                    & 2018 & \\checkmark & \\checkmark & - & \\checkmark & -  \\\\[5pt]"
+  },
+  {
+   "file": "template.tex",
+   "line": 1277,
+   "token": "@cite(stojanovic2018towards)",
+   "wrapper": "?",
+   "context": "Facility Management~\\cite{stojanovic2018towards}    & 2018 & \\checkmark & \\checkmark & \\checkmark & \\checkmark & - \\\\[5pt]"
+  },
+  {
+   "file": "template.tex",
+   "line": 1278,
+   "token": "@cite(lee2019novel)",
+   "wrapper": "?",
+   "context": "Rehabilitation~\\cite{lee2019novel}                  & 2019 & \\checkmark & \\checkmark & * & \\checkmark & -  \\\\[5pt]"
+  },
+  {
+   "file": "template.tex",
+   "line": 1279,
+   "token": "@cite(park2019iot)",
+   "wrapper": "?",
+   "context": "IoT device visualisation~\\cite{park2019iot}         & 2019 & \\checkmark & - & - & \\checkmark & -  \\\\[5pt]"
+  },
+  {
+   "file": "template.tex",
+   "line": 1280,
+   "token": "@cite(guarese2020augmented)",
+   "wrapper": "?",
+   "context": "Seat Selection~\\cite{guarese2020augmented}          & 2020 & * & \\checkmark & \\checkmark & * & -  \\\\[5pt]"
+  },
+  {
+   "file": "template.tex",
+   "line": 1281,
+   "token": "@cite(mourtzis2020real)",
+   "wrapper": "?",
+   "context": "Equipment Maintenance~\\cite{mourtzis2020real}       & 2020 & * & \\checkmark & - & \\checkmark & -  \\\\[5pt]"
+  },
+  {
+   "file": "template.tex",
+   "line": 1282,
+   "token": "@cite(prouzeau2020corsican)",
+   "wrapper": "?",
+   "context": "In situ visualisation~\\cite{prouzeau2020corsican}   & 2020 & * & \\checkmark & * & \\checkmark & *  \\\\[5pt]"
+  },
+  {
+   "file": "template.tex",
+   "line": 1283,
+   "token": "@cite(vidal2020analysis)",
+   "wrapper": "?",
+   "context": "Education~\\cite{vidal2020analysis}                  & 2020 & \\checkmark & \\checkmark & \\checkmark & \\checkmark & *  \\\\[5pt]"
+  },
+  {
+   "file": "template.tex",
+   "line": 1284,
+   "token": "@cite(vidal2020creating)",
+   "wrapper": "?",
+   "context": "Training \\& Assistance~\\cite{vidal2020creating}     & 2020 & * & * & - & \\checkmark & *  \\\\[5pt]"
+  },
+  {
+   "file": "template.tex",
+   "line": 1285,
+   "token": "@cite(chen2021development)",
+   "wrapper": "?",
+   "context": "Firefighting~\\cite{chen2021development}             & 2021 & - & - & \\checkmark & \\checkmark & -  \\\\[5pt]"
+  },
+  {
+   "file": "template.tex",
+   "line": 1286,
+   "token": "@cite(gruebel2021fused)",
+   "wrapper": "?",
+   "context": "General~\\cite{gruebel2021fused}                     & 2021 & \\checkmark & \\checkmark & \\checkmark & \\checkmark & *  \\\\[5pt]"
+  },
+  {
+   "file": "template.tex",
+   "line": 1287,
+   "token": "@cite(hua2021arciot)",
+   "wrapper": "?",
+   "context": "IoT device interaction~\\cite{hua2021arciot}         & 2021 & \\checkmark & \\checkmark & \\checkmark & \\checkmark & - \\\\[5pt]"
+  },
+  {
+   "file": "template.tex",
+   "line": 1288,
+   "token": "@cite(fleck2022ragrug)",
+   "wrapper": "?",
+   "context": "General~\\cite{fleck2022ragrug}                      & 2022 & \\checkmark & \\checkmark & \\checkmark & \\checkmark & *  \\\\[5pt]"
+  },
+  {
+   "file": "template.tex",
+   "line": 1291,
+   "token": "@id(tab:fused:twins:instances)",
+   "wrapper": "?",
+   "context": "\\label{tab:fused:twins:instances}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "tab:iot:application:taxonomy",
+   "file": "template.xtex",
+   "line": 605,
+   "message": "identifier `tab:iot:application:taxonomy` is not declared",
+   "classification": "compiler-unreachable: \\label{tab:iot:application:taxonomy} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "tab:iot:devices:tasks",
+   "file": "template.xtex",
+   "line": 780,
+   "message": "identifier `tab:iot:devices:tasks` is not declared",
+   "classification": "compiler-unreachable: \\label{tab:iot:devices:tasks} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "tab:iot:generations",
+   "file": "template.xtex",
+   "line": 892,
+   "message": "identifier `tab:iot:generations` is not declared",
+   "classification": "compiler-unreachable: \\label{tab:iot:generations} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "tab:phy:technologies",
+   "file": "template.xtex",
+   "line": 958,
+   "message": "identifier `tab:phy:technologies` is not declared",
+   "classification": "compiler-unreachable: \\label{tab:phy:technologies} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "tab:iot:reserach:ongoing",
+   "file": "template.xtex",
+   "line": 1202,
+   "message": "identifier `tab:iot:reserach:ongoing` is not declared",
+   "classification": "compiler-unreachable: \\label{tab:iot:reserach:ongoing} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "tab:fused:twins:instances",
+   "file": "template.xtex",
+   "line": 1252,
+   "message": "identifier `tab:fused:twins:instances` is not declared",
+   "classification": "compiler-unreachable: \\label{tab:fused:twins:instances} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "tab:fused:twins:instances",
+   "file": "template.xtex",
+   "line": 1297,
+   "message": "identifier `tab:fused:twins:instances` is not declared",
+   "classification": "compiler-unreachable: \\label{tab:fused:twins:instances} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "tab:fused:twins:instances",
+   "file": "template.xtex",
+   "line": 1531,
+   "message": "identifier `tab:fused:twins:instances` is not declared",
+   "classification": "compiler-unreachable: \\label{tab:fused:twins:instances} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.069973,
+ "bibliography": {
+  "state": "complete",
+  "entries": 528
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

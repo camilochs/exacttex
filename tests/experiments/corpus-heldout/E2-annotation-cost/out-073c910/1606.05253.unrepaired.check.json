@@ -1,0 +1,25 @@
+{
+ "coverage": 0.016947,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "the document declares no bibliography"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "nature2_LT.xtex",
+    "offset": 2852,
+    "length": 9,
+    "line": 51,
+    "column": 138
+   },
+   "message": "citation checking unavailable: the document declares no bibliography",
+   "related": []
+  }
+ ]
+}

@@ -1,0 +1,201 @@
+{
+ "coverage": 0.032809,
+ "bibliography": {
+  "state": "complete",
+  "entries": 146
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 35988,
+    "length": 21,
+    "line": 374,
+    "column": 18
+   },
+   "message": "`@cite(Tibshirani1997)` is inside an argument of `\\makebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 36099,
+    "length": 16,
+    "line": 376,
+    "column": 27
+   },
+   "message": "`@cite(Zhang2007)` is inside an argument of `\\makebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 36243,
+    "length": 16,
+    "line": 378,
+    "column": 24
+   },
+   "message": "`@cite(Simon2011)` is inside an argument of `\\makebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 36351,
+    "length": 14,
+    "line": 380,
+    "column": 24
+   },
+   "message": "`@cite(Kim2012)` is inside an argument of `\\makebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 36497,
+    "length": 16,
+    "line": 382,
+    "column": 31
+   },
+   "message": "`@cite(Simon2013)` is inside an argument of `\\makebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 36598,
+    "length": 14,
+    "line": 384,
+    "column": 17
+   },
+   "message": "`@cite(Fan2002)` is inside an argument of `\\makebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 36754,
+    "length": 14,
+    "line": 386,
+    "column": 16
+   },
+   "message": "`@cite(Fan2010)` is inside an argument of `\\makebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 36951,
+    "length": 14,
+    "line": 390,
+    "column": 8
+   },
+   "message": "`@cite(Lee2011)` is inside an argument of `\\makebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 37085,
+    "length": 14,
+    "line": 392,
+    "column": 8
+   },
+   "message": "`@cite(Lee2015)` is inside an argument of `\\makebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 37234,
+    "length": 18,
+    "line": 394,
+    "column": 8
+   },
+   "message": "`@cite(Konrath2013)` is inside an argument of `\\makebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 37328,
+    "length": 17,
+    "line": 396,
+    "column": 8
+   },
+   "message": "`@cite(Madjar2021)` is inside an argument of `\\makebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 37429,
+    "length": 13,
+    "line": 398,
+    "column": 8
+   },
+   "message": "`@cite(Mu2021)` is inside an argument of `\\makebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

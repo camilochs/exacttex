@@ -1,0 +1,403 @@
+{
+ "paper": "2407.12560",
+ "main": "main_SI_arxiv.tex",
+ "files": [
+  {
+   "file": "main_SI_arxiv.tex",
+   "chars_before": 130007,
+   "chars_after": 129992,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 130007,
+ "chars_after": 129992,
+ "delta_pct": -0.0115378402701393,
+ "unrepaired": {
+  "chars_after": 129971,
+  "chars_before": 130007,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.009147,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "the document declares no bibliography"
+  },
+  "errors": 0,
+  "advisories": 1,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.02769081664833432
+ },
+ "stats": {
+  "cite_cmds_live": 101,
+  "cite_keys_live": 160,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 28,
+  "other_cite_cmds": 0,
+  "labels_live": 12,
+  "labels_outside_grammar": 0,
+  "refs_live": 0,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 83,
+  "float_envs": 8,
+  "cite_cmds_annotated": 35,
+  "cite_keys_annotated": 44,
+  "ids_annotated": 5,
+  "refs_annotated": 0,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 45,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 458,
+   "token": "@id(sec:diffusion_approx)",
+   "wrapper": "?",
+   "context": "\\label{sec:diffusion_approx}"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 459,
+   "token": "@cite(ethier1980diffusion)",
+   "wrapper": "subsection",
+   "context": "\\subsection{Simplified theorem from Ref.~\\cite{ethier1980diffusion}}"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 461,
+   "token": "@cite(kimura1962probability)",
+   "wrapper": "?",
+   "context": "Justifying the diffusion approximation for population genetics models is a challenging topic in probability theory. The diffusion approximation was introduced i"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 461,
+   "token": "@cite(ethier1980diffusion)",
+   "wrapper": "?",
+   "context": "Justifying the diffusion approximation for population genetics models is a challenging topic in probability theory. The diffusion approximation was introduced i"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 461,
+   "token": "@cite(ethier1980diffusion)",
+   "wrapper": "?",
+   "context": "Justifying the diffusion approximation for population genetics models is a challenging topic in probability theory. The diffusion approximation was introduced i"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 461,
+   "token": "@cite(ethier1980diffusion)",
+   "wrapper": "?",
+   "context": "Justifying the diffusion approximation for population genetics models is a challenging topic in probability theory. The diffusion approximation was introduced i"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 566,
+   "token": "@id(fig:phi_rho_different_s_x_1_N)",
+   "wrapper": "?",
+   "context": "\\label{fig:phi_rho_different_s_x_1_N}"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 572,
+   "token": "@id(fig:phisi2)",
+   "wrapper": "?",
+   "context": "\\label{fig:phisi2}"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 580,
+   "token": "@cite(ewens2004mathematical)",
+   "wrapper": "?",
+   "context": "We would like to determine the mean time $t(x)$ it takes to reach mutant extinction or fixation, starting from a given initial mutant fraction $x$. The uncondit"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 599,
+   "token": "@cite(ewens2004mathematical)",
+   "wrapper": "?",
+   "context": "This formula is consistent with the general solution $(4.21)$ given in Ref.~\\cite{ewens2004mathematical}."
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 613,
+   "token": "@cite(ewens2004mathematical)",
+   "wrapper": "?",
+   "context": "The mean absorption time conditioned on mutant fixation can then be expressed as~\\cite{ewens2004mathematical}"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 636,
+   "token": "@cite(desai2007beneficial)",
+   "wrapper": "?",
+   "context": "where we introduced the effective population size $N_e=N/(2-\\rho)$, see \\cref{sec:effective_pop} of the main text. This expression is consistent with the fixati"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 676,
+   "token": "@cite(chia1969demographic)",
+   "wrapper": "?",
+   "context": "In Ref.~\\cite{chia1969demographic}, Chia and Watterson presented a population genetics model for a population with a fixed size of $N$ individuals. In this mode"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 677,
+   "token": "@cite(chia1969demographic)",
+   "wrapper": "?",
+   "context": "$ 0 \\leq r \\leq N \\text{ and } 0 \\leq N-r \\leq m$. For completeness, below we summarize results from~\\cite{chia1969demographic}, and apply them to our partial u"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 679,
+   "token": "@cite(chia1969demographic)",
+   "wrapper": "?",
+   "context": "Chia and Watterson computed all the eigenvalues of the transition matrix of the corresponding Markov process~\\cite{chia1969demographic}. They also included a ra"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 715,
+   "token": "@cite(chia1969demographic)",
+   "wrapper": "?",
+   "context": "Chia and Watterson provided an explicit expression of all eigenvalues of the transition matrix for neutral mutants in Ref.~\\cite{chia1969demographic}. Here, we "
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 733,
+   "token": "@cite(chia1969demographic)",
+   "wrapper": "?",
+   "context": "Looking at the survival of one viable individual across several generations, we can write the generating function of its number of viable offspring $V$, $\\phi(z"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 733,
+   "token": "@cite(chia1969demographic)",
+   "wrapper": "?",
+   "context": "Looking at the survival of one viable individual across several generations, we can write the generating function of its number of viable offspring $V$, $\\phi(z"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 747,
+   "token": "@cite(ewens2004mathematical)",
+   "wrapper": "subsection",
+   "context": "\\subsection{Derivation of the leading non-unit eigenvalue using Ref.~\\cite{ewens2004mathematical}}"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 748,
+   "token": "@cite(ewens2004mathematical)",
+   "wrapper": "?",
+   "context": "Here, we present another method proposed in~\\cite{ewens2004mathematical} to compute the leading non-unit eigenvalue $\\lambda_*$ of the transition matrix for the"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 748,
+   "token": "@cite(ewens2004mathematical)",
+   "wrapper": "?",
+   "context": "Here, we present another method proposed in~\\cite{ewens2004mathematical} to compute the leading non-unit eigenvalue $\\lambda_*$ of the transition matrix for the"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 803,
+   "token": "@cite(cannings1974latent)",
+   "wrapper": "?",
+   "context": "In this section, we study the coalescent process associated with our model with partial updates, in the case of neutral mutants. Importantly, in this specific c"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 803,
+   "token": "@cite(mohle1998,mohle2001classification)",
+   "wrapper": "?",
+   "context": "In this section, we study the coalescent process associated with our model with partial updates, in the case of neutral mutants. Importantly, in this specific c"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 806,
+   "token": "@id(sec:Kingman)",
+   "wrapper": "?",
+   "context": "\\label{sec:Kingman}"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 820,
+   "token": "@cite(mohle1998)",
+   "wrapper": "?",
+   "context": "Kingman stated that under these conditions, the scaled continuous time process converges to a process called the \\emph{$n$-coalescent}, also known as Kingman's "
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 820,
+   "token": "@cite(cannings1974latent)",
+   "wrapper": "?",
+   "context": "Kingman stated that under these conditions, the scaled continuous time process converges to a process called the \\emph{$n$-coalescent}, also known as Kingman's "
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 828,
+   "token": "@cite(mohle2001classification)",
+   "wrapper": "?",
+   "context": "Note that this time scaling is different from the one we chose above to obtain convergence to the diffusion process. The latter considered the discrete process "
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 830,
+   "token": "@cite(watterson1975,hudson1983,tajima1983)",
+   "wrapper": "?",
+   "context": "Note that models where $\\rho\\to 0$ when $N\\to \\infty$, and in particular the Moran model, are degenerate cases, with $\\mathbb{V}[\\nu_1] \\rightarrow 0$. They sho"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 863,
+   "token": "@cite(broder1984r)",
+   "wrapper": "?",
+   "context": "with the $r$-Stirling number of the second kind defined as~\\cite{broder1984r}"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 876,
+   "token": "@id(sec:Gladstien)",
+   "wrapper": "?",
+   "context": "\\label{sec:Gladstien}"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 877,
+   "token": "@cite(gladstien1978)",
+   "wrapper": "?",
+   "context": "In Ref.~\\cite{gladstien1978}, considering a general framework of constant-size haploid models without selection, which includes the Chia and Watterson model, Gl"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 877,
+   "token": "@cite(chia1969demographic)",
+   "wrapper": "?",
+   "context": "In Ref.~\\cite{gladstien1978}, considering a general framework of constant-size haploid models without selection, which includes the Chia and Watterson model, Gl"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 882,
+   "token": "@cite(gladstien1978)",
+   "wrapper": "?",
+   "context": "We recover \\cref{eq:Gii_gen}, as expected. Besides, Gladstien~\\cite{gladstien1978} and Felsenstein~\\cite{felsenstein1971rate} state that, for $i=2,\\dots ,N$:"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 882,
+   "token": "@cite(felsenstein1971rate)",
+   "wrapper": "?",
+   "context": "We recover \\cref{eq:Gii_gen}, as expected. Besides, Gladstien~\\cite{gladstien1978} and Felsenstein~\\cite{felsenstein1971rate} state that, for $i=2,\\dots ,N$:"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 941,
+   "token": "@cite(gladstien1978)",
+   "wrapper": "?",
+   "context": "From the general result in \\cref{eq:Gii_largeN}, we recover known cases for both Moran and Wright-Fisher models~\\cite{gladstien1978}:"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 949,
+   "token": "@cite(gladstien1978)",
+   "wrapper": "?",
+   "context": "A similar calculation can be performed for $G_{i,i-1}$, the probability of having one coalescence in one discrete time step, starting from the expression of $G_"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 949,
+   "token": "@cite(felsenstein1971rate)",
+   "wrapper": "?",
+   "context": "A similar calculation can be performed for $G_{i,i-1}$, the probability of having one coalescence in one discrete time step, starting from the expression of $G_"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 960,
+   "token": "@cite(gladstien1978)",
+   "wrapper": "?",
+   "context": "Again, we recover the limits of Moran and Wright-Fisher models~\\cite{gladstien1978}:"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 1001,
+   "token": "@cite(ewens1982concept)",
+   "wrapper": "?",
+   "context": "\\caption{Time $T_{\\text{MRCA}}$ to the most recent common ancestor starting with $N$ individuals, expressed in generations (i.e.\\ rescaled with the generation t"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 1002,
+   "token": "@id(fig:t_MRCA)",
+   "wrapper": "?",
+   "context": "\\label{fig:t_MRCA}"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 1037,
+   "token": "@cite(wakeley2009extensions)",
+   "wrapper": "?",
+   "context": "In Ref.~\\cite{wakeley2009extensions}, Wakeley and Sargsyan defined the coalescent effective size for neutral models that converge to Kingman's coalescent. They "
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 1043,
+   "token": "@cite(tavare2004part)",
+   "wrapper": "?",
+   "context": "In our partial update model, $\\beta_N=\\rho$, as the probability of being a newly born lineage is simply the probability of being among the $M$ newly produced of"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 1051,
+   "token": "@cite(kingman1982a,wakeley2009extensions)",
+   "wrapper": "?",
+   "context": "This is the inverse of $c_N=N/[\\rho(2-\\rho)]$, the time rescaling needed to obtain convergence to Kingman's coalescent, see \\cref{sec:Kingman}. Note that we rec"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 1053,
+   "token": "@cite(wakeley2009extensions)",
+   "wrapper": "?",
+   "context": "Wakeley and Sargsyan~\\cite{wakeley2009extensions} defined the coalescent effective size as $N_{e,c}=\\beta_N/\\alpha_N$. In our partial update model, this yields"
+  },
+  {
+   "file": "main_SI_arxiv.tex",
+   "line": 1067,
+   "token": "@id(fig:N_e_rho)",
+   "wrapper": "?",
+   "context": "\\label{fig:N_e_rho}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.009146,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "the document declares no bibliography"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "main_SI_arxiv.xtex",
+    "offset": 3809,
+    "length": 16,
+    "line": 72,
+    "column": 93
+   },
+   "message": "citation checking unavailable: the document declares no bibliography",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

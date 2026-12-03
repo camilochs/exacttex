@@ -1,0 +1,118 @@
+{
+ "paper": "2307.00348",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 7,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "camera-ready_sections/1_introduction.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "camera-ready_sections/2_relatedwork.tex",
+   "converted": true,
+   "citations": 10,
+   "citation_keys": 10,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "camera-ready_sections/3_system.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 3,
+   "refs": 5,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "camera-ready_sections/4_userstudy.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 1,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "camera-ready_sections/5_result-discuss.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 2,
+   "refs": 7,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "camera-ready_sections/6_limitation-future.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "camera-ready_sections/7_conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 1
+ },
+ "check_exit": 0,
+ "coverage": 0.029434,
+ "bibliography": {
+  "state": "complete",
+  "entries": 21
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "camera-ready_sections/1_introduction.tex": "identical",
+  "camera-ready_sections/2_relatedwork.tex": "identical",
+  "camera-ready_sections/3_system.tex": "identical",
+  "camera-ready_sections/4_userstudy.tex": "identical",
+  "camera-ready_sections/5_result-discuss.tex": "identical",
+  "camera-ready_sections/6_limitation-future.tex": "identical",
+  "camera-ready_sections/7_conclusion.tex": "identical"
+ }
+}

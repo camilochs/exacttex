@@ -1,0 +1,54 @@
+{
+ "paper": "2101.02868",
+ "main": "manuscript_single.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "manuscript_single.tex",
+   "converted": true,
+   "citations": 56,
+   "citation_keys": 85,
+   "ids": 59,
+   "refs": 33,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "the identifier is outside the grammar's ident": 1,
+  "a star or an optional argument keeps the citation as written": 1
+ },
+ "check_exit": 1,
+ "coverage": 0.036286,
+ "bibliography": {
+  "state": "complete",
+  "entries": 51
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "optimal_CF_n",
+   "file": "manuscript_single.xtex",
+   "line": 394,
+   "message": "identifier `optimal_CF_n` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "App:theo_1",
+   "file": "manuscript_single.xtex",
+   "line": 619,
+   "message": "identifier `App:theo_1` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "App:theo_1",
+   "file": "manuscript_single.xtex",
+   "line": 636,
+   "message": "identifier `App:theo_1` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

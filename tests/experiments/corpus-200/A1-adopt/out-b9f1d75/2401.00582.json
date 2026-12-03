@@ -1,0 +1,38 @@
+{
+ "paper": "2401.00582",
+ "main": "templateArxiv.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "templateArxiv.tex",
+   "converted": true,
+   "citations": 12,
+   "citation_keys": 12,
+   "ids": 8,
+   "refs": 8,
+   "imports": 0,
+   "left": 6,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "the identifier is outside the grammar's ident": 6
+ },
+ "check_exit": 1,
+ "coverage": 0.011399,
+ "bibliography": {
+  "state": "complete",
+  "entries": 12
+ },
+ "errors": [
+  {
+   "code": "XT1020",
+   "name": "tab:Carbon",
+   "file": "templateArxiv.xtex",
+   "line": 235,
+   "message": "prose says `Figure` but `tab:Carbon` is a table"
+  }
+ ],
+ "advisories": {}
+}

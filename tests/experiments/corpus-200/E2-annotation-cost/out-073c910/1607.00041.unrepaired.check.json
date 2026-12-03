@@ -1,0 +1,73 @@
+{
+ "coverage": 0.035312,
+ "bibliography": {
+  "state": "complete",
+  "entries": 42
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "thm:boundpsucc",
+   "span": {
+    "file": "entprod.xtex",
+    "offset": 87928,
+    "length": 14,
+    "line": 1557,
+    "column": 18
+   },
+   "message": "identifier `thm:boundpsucc` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "entprod.xtex",
+    "offset": 55989,
+    "length": 22,
+    "line": 983,
+    "column": 32
+   },
+   "message": "`@ref(thm:CompBetaSpec)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "entprod.xtex",
+    "offset": 59258,
+    "length": 21,
+    "line": 1057,
+    "column": 32
+   },
+   "message": "`@ref(thm:betaVsAlpha)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "entprod.xtex",
+    "offset": 81912,
+    "length": 19,
+    "line": 1474,
+    "column": 76
+   },
+   "message": "`@id(thm:boundpsucc)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

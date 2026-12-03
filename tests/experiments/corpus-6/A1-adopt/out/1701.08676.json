@@ -1,0 +1,119 @@
+{
+ "paper": "1701.08676",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 7,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "intro.tex",
+   "converted": true,
+   "citations": 9,
+   "citation_keys": 12,
+   "ids": 0,
+   "refs": 5,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "related.tex",
+   "converted": true,
+   "citations": 28,
+   "citation_keys": 33,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "prelim.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "model.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 10,
+   "refs": 15,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "pcr-abstraction.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 13,
+   "refs": 17,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "verification.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 2,
+   "ids": 1,
+   "refs": 5,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "conclusion.tex",
+   "converted": true,
+   "citations": 4,
+   "citation_keys": 6,
+   "ids": 0,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "\\input is converted in the root file only": 2
+ },
+ "check_exit": 0,
+ "coverage": 0.016153,
+ "bibliography": {
+  "state": "complete",
+  "entries": 32
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "intro.tex": "identical",
+  "related.tex": "identical",
+  "prelim.tex": "identical",
+  "model.tex": "identical",
+  "pcr-abstraction.tex": "identical",
+  "verification.tex": "identical",
+  "conclusion.tex": "identical"
+ }
+}

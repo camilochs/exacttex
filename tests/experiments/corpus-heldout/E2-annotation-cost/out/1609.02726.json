@@ -1,0 +1,102 @@
+{
+ "paper": "1609.02726",
+ "main": "damPrincipal.tex",
+ "files": [
+  {
+   "file": "damPrincipal.tex",
+   "chars_before": 53828,
+   "chars_after": 53744,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 53828,
+ "chars_after": 53744,
+ "delta_pct": -0.1560526120234822,
+ "unrepaired": {
+  "chars_after": 56406,
+  "chars_before": 56474,
+  "converted_files": 3,
+  "check_exit": 0,
+  "coverage": 0.023531,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "`journal.bib` could not be read"
+  },
+  "errors": 0,
+  "advisories": 3,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.12040939193257075
+ },
+ "stats": {
+  "cite_cmds_live": 34,
+  "cite_keys_live": 51,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 1,
+  "other_cite_cmds": 0,
+  "labels_live": 31,
+  "labels_outside_grammar": 3,
+  "refs_live": 37,
+  "refs_outside_grammar": 7,
+  "other_ref_cmds": 0,
+  "float_envs": 4,
+  "cite_cmds_annotated": 33,
+  "cite_keys_annotated": 49,
+  "ids_annotated": 28,
+  "refs_annotated": 30,
+  "inputs_root": 2,
+  "inputs_imported": 1,
+  "inputs_left": 1,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 2,
+  "revert_rounds": 1,
+  "import_leaks": 2
+ },
+ "leaks": [
+  {
+   "file": "damPrincipal.tex",
+   "line": 139,
+   "token": "@import(\"graph.xtex\")",
+   "wrapper": "?",
+   "context": "\\scalebox{0.88}{\\input{graph}}"
+  },
+  {
+   "file": "damPrincipal.tex",
+   "line": 154,
+   "token": "@import(\"optimum.xtex\")",
+   "wrapper": "?",
+   "context": "\\scalebox{0.88}{\\input{optimum}}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.023538,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`journal.bib` could not be read"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "damPrincipal.xtex",
+    "offset": 3944,
+    "length": 5,
+    "line": 104,
+    "column": 379
+   },
+   "message": "citation checking unavailable: `journal.bib` could not be read",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

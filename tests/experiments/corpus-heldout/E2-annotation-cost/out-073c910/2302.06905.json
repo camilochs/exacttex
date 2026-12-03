@@ -1,0 +1,3058 @@
+{
+ "paper": "2302.06905",
+ "main": "mixture8.tex",
+ "files": [
+  {
+   "file": "mixture8.tex",
+   "chars_before": 135778,
+   "chars_after": 135772,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 135778,
+ "chars_after": 135772,
+ "delta_pct": -0.004418978037679153,
+ "unrepaired": {
+  "chars_after": 135772,
+  "chars_before": 135778,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.016629,
+  "bibliography": {
+   "state": "complete",
+   "entries": 58
+  },
+  "errors": 0,
+  "advisories": 110,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.004418978037679153
+ },
+ "stats": {
+  "cite_cmds_live": 102,
+  "cite_keys_live": 142,
+  "cite_with_optarg_or_star": 26,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 3,
+  "labels_outside_grammar": 1,
+  "refs_live": 119,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 164,
+  "float_envs": 4,
+  "cite_cmds_annotated": 75,
+  "cite_keys_annotated": 115,
+  "ids_annotated": 2,
+  "refs_annotated": 110,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 10,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "mixture8.tex",
+   "line": 366,
+   "token": "@ref(TTH1)",
+   "wrapper": "?",
+   "context": "The convergence of this algorithm is guaranteed by Theorem \\ref{TTH1}."
+  },
+  {
+   "file": "mixture8.tex",
+   "line": 718,
+   "token": "@ref(AL1)",
+   "wrapper": "?",
+   "context": "Then, Algorithm \\ref{AL1} satisfies the conditions"
+  },
+  {
+   "file": "mixture8.tex",
+   "line": 849,
+   "token": "@ref(L6)",
+   "wrapper": "?",
+   "context": "\\begin{proofof}{Lemma \\ref{L6}}"
+  },
+  {
+   "file": "mixture8.tex",
+   "line": 896,
+   "token": "@cite(RISB)",
+   "wrapper": "?",
+   "context": "The reference \\cite{RISB} considers the same problem setting"
+  },
+  {
+   "file": "mixture8.tex",
+   "line": 903,
+   "token": "@ref(TH1)",
+   "wrapper": "?",
+   "context": "The ideas of Theorems \\ref{TH1} and \\ref{TH2} are quite similar to"
+  },
+  {
+   "file": "mixture8.tex",
+   "line": 903,
+   "token": "@ref(TH2)",
+   "wrapper": "?",
+   "context": "The ideas of Theorems \\ref{TH1} and \\ref{TH2} are quite similar to"
+  },
+  {
+   "file": "mixture8.tex",
+   "line": 972,
+   "token": "@ref(AL2)",
+   "wrapper": "?",
+   "context": "To discuss the first method with error, we consider Algorithm \\ref{AL2} instead of Algorithm \\ref{AL1}."
+  },
+  {
+   "file": "mixture8.tex",
+   "line": 972,
+   "token": "@ref(AL1)",
+   "wrapper": "?",
+   "context": "To discuss the first method with error, we consider Algorithm \\ref{AL2} instead of Algorithm \\ref{AL1}."
+  },
+  {
+   "file": "mixture8.tex",
+   "line": 1131,
+   "token": "@ref(AL1)",
+   "wrapper": "?",
+   "context": "Algorithm \\ref{AL1} satisfies"
+  },
+  {
+   "file": "mixture8.tex",
+   "line": 1140,
+   "token": "@ref(Th5)",
+   "wrapper": "?",
+   "context": "Due to Theorem \\ref{Th5}, even when the condition (A2) does not hold"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.016629,
+ "bibliography": {
+  "state": "complete",
+  "entries": 58
+ },
+ "diagnostics": [
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "setup",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 9903,
+    "length": 5,
+    "line": 250,
+    "column": 14
+   },
+   "message": "identifier `setup` is declared by no `\\label`; `\\Label{setup}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`setup` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 10936,
+      "length": 7,
+      "line": 268,
+      "column": 32
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "S4",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 10280,
+    "length": 2,
+    "line": 257,
+    "column": 14
+   },
+   "message": "identifier `S4` is declared by no `\\label`; `\\Label{S4}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`S4` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 51526,
+      "length": 4,
+      "line": 1407,
+      "column": 64
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "S5",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 10371,
+    "length": 2,
+    "line": 259,
+    "column": 14
+   },
+   "message": "identifier `S5` is declared by no `\\label`; `\\Label{S5}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`S5` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 71979,
+      "length": 4,
+      "line": 1905,
+      "column": 27
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "S6",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 10490,
+    "length": 2,
+    "line": 261,
+    "column": 14
+   },
+   "message": "identifier `S6` is declared by no `\\label`; `\\Label{S6}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`S6` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 78468,
+      "length": 4,
+      "line": 2082,
+      "column": 36
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "S7",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 10557,
+    "length": 2,
+    "line": 262,
+    "column": 14
+   },
+   "message": "identifier `S7` is declared by no `\\label`; `\\Label{S7}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`S7` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 87693,
+      "length": 4,
+      "line": 2322,
+      "column": 35
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "S7B",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 10713,
+    "length": 3,
+    "line": 263,
+    "column": 14
+   },
+   "message": "identifier `S7B` is declared by no `\\label`; `\\Label{S7B}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`S7B` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 90956,
+      "length": 5,
+      "line": 2406,
+      "column": 39
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "setup",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 10896,
+    "length": 5,
+    "line": 266,
+    "column": 80
+   },
+   "message": "identifier `setup` is declared by no `\\label`; `\\Label{setup}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`setup` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 10936,
+      "length": 7,
+      "line": 268,
+      "column": 32
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 13730,
+    "length": 3,
+    "line": 345,
+    "column": 27
+   },
+   "message": "identifier `AL1` is declared by no `\\label`; `\\Label{AL1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 13906,
+      "length": 5,
+      "line": 351,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 13823,
+    "length": 3,
+    "line": 347,
+    "column": 48
+   },
+   "message": "identifier `AL1` is declared by no `\\label`; `\\Label{AL1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 13906,
+      "length": 5,
+      "line": 351,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 15185,
+    "length": 3,
+    "line": 396,
+    "column": 24
+   },
+   "message": "identifier `AL1` is declared by no `\\label`; `\\Label{AL1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 13906,
+      "length": 5,
+      "line": 351,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 18847,
+    "length": 3,
+    "line": 499,
+    "column": 20
+   },
+   "message": "identifier `AL1` is declared by no `\\label`; `\\Label{AL1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 13906,
+      "length": 5,
+      "line": 351,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "L1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 19000,
+    "length": 2,
+    "line": 502,
+    "column": 32
+   },
+   "message": "identifier `L1` is declared by no `\\label`; `\\Label{L1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`L1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 15728,
+      "length": 4,
+      "line": 414,
+      "column": 20
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "L2",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 19013,
+    "length": 2,
+    "line": 502,
+    "column": 45
+   },
+   "message": "identifier `L2` is declared by no `\\label`; `\\Label{L2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`L2` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 17477,
+      "length": 4,
+      "line": 462,
+      "column": 20
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "L1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 19201,
+    "length": 2,
+    "line": 505,
+    "column": 32
+   },
+   "message": "identifier `L1` is declared by no `\\label`; `\\Label{L1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`L1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 15728,
+      "length": 4,
+      "line": 414,
+      "column": 20
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "L2",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 19214,
+    "length": 2,
+    "line": 505,
+    "column": 45
+   },
+   "message": "identifier `L2` is declared by no `\\label`; `\\Label{L2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`L2` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 17477,
+      "length": 4,
+      "line": 462,
+      "column": 20
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 19711,
+    "length": 3,
+    "line": 520,
+    "column": 27
+   },
+   "message": "identifier `AL1` is declared by no `\\label`; `\\Label{AL1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 13906,
+      "length": 5,
+      "line": 351,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 19948,
+    "length": 3,
+    "line": 526,
+    "column": 16
+   },
+   "message": "identifier `AL1` is declared by no `\\label`; `\\Label{AL1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 13906,
+      "length": 5,
+      "line": 351,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 20758,
+    "length": 3,
+    "line": 567,
+    "column": 42
+   },
+   "message": "identifier `AL1` is declared by no `\\label`; `\\Label{AL1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 13906,
+      "length": 5,
+      "line": 351,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 22780,
+    "length": 3,
+    "line": 637,
+    "column": 16
+   },
+   "message": "identifier `AL1` is declared by no `\\label`; `\\Label{AL1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 13906,
+      "length": 5,
+      "line": 351,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 23021,
+    "length": 3,
+    "line": 646,
+    "column": 16
+   },
+   "message": "identifier `AL1` is declared by no `\\label`; `\\Label{AL1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 13906,
+      "length": 5,
+      "line": 351,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 23340,
+    "length": 3,
+    "line": 657,
+    "column": 16
+   },
+   "message": "identifier `AL1` is declared by no `\\label`; `\\Label{AL1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 13906,
+      "length": 5,
+      "line": 351,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "S3-2",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 23443,
+    "length": 4,
+    "line": 661,
+    "column": 45
+   },
+   "message": "identifier `S3-2` is declared by no `\\label`; `\\Label{S3-2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`S3-2` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 102208,
+      "length": 6,
+      "line": 2689,
+      "column": 68
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "TH1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 23764,
+    "length": 3,
+    "line": 669,
+    "column": 14
+   },
+   "message": "identifier `TH1` is declared by no `\\label`; `\\Label{TH1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`TH1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 22586,
+      "length": 5,
+      "line": 631,
+      "column": 22
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 23837,
+    "length": 3,
+    "line": 669,
+    "column": 87
+   },
+   "message": "identifier `AL1` is declared by no `\\label`; `\\Label{AL1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 13906,
+      "length": 5,
+      "line": 351,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "TH1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 23865,
+    "length": 3,
+    "line": 670,
+    "column": 23
+   },
+   "message": "identifier `TH1` is declared by no `\\label`; `\\Label{TH1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`TH1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 22586,
+      "length": 5,
+      "line": 631,
+      "column": 22
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "TH1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 24322,
+    "length": 3,
+    "line": 679,
+    "column": 62
+   },
+   "message": "identifier `TH1` is declared by no `\\label`; `\\Label{TH1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`TH1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 22586,
+      "length": 5,
+      "line": 631,
+      "column": 22
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 25088,
+    "length": 3,
+    "line": 696,
+    "column": 16
+   },
+   "message": "identifier `AL1` is declared by no `\\label`; `\\Label{AL1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 13906,
+      "length": 5,
+      "line": 351,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 25329,
+    "length": 3,
+    "line": 705,
+    "column": 16
+   },
+   "message": "identifier `AL1` is declared by no `\\label`; `\\Label{AL1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 13906,
+      "length": 5,
+      "line": 351,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 25661,
+    "length": 3,
+    "line": 714,
+    "column": 16
+   },
+   "message": "identifier `AL1` is declared by no `\\label`; `\\Label{AL1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 13906,
+      "length": 5,
+      "line": 351,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "S3-3",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 26152,
+    "length": 4,
+    "line": 727,
+    "column": 45
+   },
+   "message": "identifier `S3-3` is declared by no `\\label`; `\\Label{S3-3}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`S3-3` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 106190,
+      "length": 6,
+      "line": 2793,
+      "column": 43
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "S3-2",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 26402,
+    "length": 4,
+    "line": 732,
+    "column": 33
+   },
+   "message": "identifier `S3-2` is declared by no `\\label`; `\\Label{S3-2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`S3-2` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 102208,
+      "length": 6,
+      "line": 2689,
+      "column": 68
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "TH1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 26439,
+    "length": 3,
+    "line": 732,
+    "column": 70
+   },
+   "message": "identifier `TH1` is declared by no `\\label`; `\\Label{TH1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`TH1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 22586,
+      "length": 5,
+      "line": 631,
+      "column": 22
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 26919,
+    "length": 3,
+    "line": 749,
+    "column": 16
+   },
+   "message": "identifier `AL1` is declared by no `\\label`; `\\Label{AL1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 13906,
+      "length": 5,
+      "line": 351,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 27463,
+    "length": 3,
+    "line": 758,
+    "column": 16
+   },
+   "message": "identifier `AL1` is declared by no `\\label`; `\\Label{AL1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 13906,
+      "length": 5,
+      "line": 351,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "L6",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 29094,
+    "length": 2,
+    "line": 801,
+    "column": 18
+   },
+   "message": "identifier `L6` is declared by no `\\label`; `\\Label{L6}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`L6` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 27902,
+      "length": 4,
+      "line": 771,
+      "column": 20
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 29192,
+    "length": 3,
+    "line": 802,
+    "column": 16
+   },
+   "message": "identifier `AL1` is declared by no `\\label`; `\\Label{AL1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 13906,
+      "length": 5,
+      "line": 351,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "S2-1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 29342,
+    "length": 4,
+    "line": 804,
+    "column": 53
+   },
+   "message": "identifier `S2-1` is declared by no `\\label`; `\\Label{S2-1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`S2-1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 10993,
+      "length": 6,
+      "line": 269,
+      "column": 50
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "S2-1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 29458,
+    "length": 4,
+    "line": 808,
+    "column": 56
+   },
+   "message": "identifier `S2-1` is declared by no `\\label`; `\\Label{S2-1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`S2-1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 10993,
+      "length": 6,
+      "line": 269,
+      "column": 50
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "TH1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 31733,
+    "length": 3,
+    "line": 880,
+    "column": 46
+   },
+   "message": "identifier `TH1` is declared by no `\\label`; `\\Label{TH1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`TH1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 22586,
+      "length": 5,
+      "line": 631,
+      "column": 22
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "TH2",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 31747,
+    "length": 3,
+    "line": 880,
+    "column": 60
+   },
+   "message": "identifier `TH2` is declared by no `\\label`; `\\Label{TH2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`TH2` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 24894,
+      "length": 5,
+      "line": 690,
+      "column": 22
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "RR1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 31781,
+    "length": 3,
+    "line": 881,
+    "column": 29
+   },
+   "message": "identifier `RR1` is declared by no `\\label`; `\\Label{RR1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`RR1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 18049,
+      "length": 5,
+      "line": 486,
+      "column": 21
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "TH1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 32249,
+    "length": 3,
+    "line": 891,
+    "column": 15
+   },
+   "message": "identifier `TH1` is declared by no `\\label`; `\\Label{TH1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`TH1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 22586,
+      "length": 5,
+      "line": 631,
+      "column": 22
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "TH2",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 32263,
+    "length": 3,
+    "line": 891,
+    "column": 29
+   },
+   "message": "identifier `TH2` is declared by no `\\label`; `\\Label{TH2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`TH2` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 24894,
+      "length": 5,
+      "line": 690,
+      "column": 22
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL3",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 38616,
+    "length": 3,
+    "line": 1057,
+    "column": 47
+   },
+   "message": "identifier `AL3` is declared by no `\\label`; `\\Label{AL3}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL3` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 37405,
+      "length": 5,
+      "line": 1023,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL3",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 39825,
+    "length": 3,
+    "line": 1094,
+    "column": 35
+   },
+   "message": "identifier `AL3` is declared by no `\\label`; `\\Label{AL3}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL3` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 37405,
+      "length": 5,
+      "line": 1023,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL3",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 40180,
+    "length": 3,
+    "line": 1102,
+    "column": 16
+   },
+   "message": "identifier `AL3` is declared by no `\\label`; `\\Label{AL3}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL3` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 37405,
+      "length": 5,
+      "line": 1023,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "S3-4",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 40590,
+    "length": 4,
+    "line": 1116,
+    "column": 45
+   },
+   "message": "identifier `S3-4` is declared by no `\\label`; `\\Label{S3-4}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`S3-4` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 109570,
+      "length": 6,
+      "line": 2880,
+      "column": 43
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 40646,
+    "length": 3,
+    "line": 1117,
+    "column": 50
+   },
+   "message": "identifier `AL1` is declared by no `\\label`; `\\Label{AL1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 13906,
+      "length": 5,
+      "line": 351,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL3",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 40660,
+    "length": 3,
+    "line": 1117,
+    "column": 64
+   },
+   "message": "identifier `AL3` is declared by no `\\label`; `\\Label{AL3}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL3` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 37405,
+      "length": 5,
+      "line": 1023,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "S2-2",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 40939,
+    "length": 4,
+    "line": 1122,
+    "column": 53
+   },
+   "message": "identifier `S2-2` is declared by no `\\label`; `\\Label{S2-2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`S2-2` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 33038,
+      "length": 6,
+      "line": 913,
+      "column": 57
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "S2-2",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 42740,
+    "length": 4,
+    "line": 1180,
+    "column": 56
+   },
+   "message": "identifier `S2-2` is declared by no `\\label`; `\\Label{S2-2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`S2-2` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 33038,
+      "length": 6,
+      "line": 913,
+      "column": 57
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 43854,
+    "length": 3,
+    "line": 1211,
+    "column": 71
+   },
+   "message": "identifier `AL1` is declared by no `\\label`; `\\Label{AL1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 13906,
+      "length": 5,
+      "line": 351,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 44228,
+    "length": 3,
+    "line": 1219,
+    "column": 40
+   },
+   "message": "identifier `AL1` is declared by no `\\label`; `\\Label{AL1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 13906,
+      "length": 5,
+      "line": 351,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 47546,
+    "length": 3,
+    "line": 1313,
+    "column": 43
+   },
+   "message": "identifier `AL1` is declared by no `\\label`; `\\Label{AL1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 13906,
+      "length": 5,
+      "line": 351,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL4",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 47775,
+    "length": 3,
+    "line": 1319,
+    "column": 27
+   },
+   "message": "identifier `AL4` is declared by no `\\label`; `\\Label{AL4}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL4` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 47846,
+      "length": 5,
+      "line": 1323,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL4",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 48619,
+    "length": 3,
+    "line": 1342,
+    "column": 71
+   },
+   "message": "identifier `AL4` is declared by no `\\label`; `\\Label{AL4}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL4` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 47846,
+      "length": 5,
+      "line": 1323,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 50159,
+    "length": 3,
+    "line": 1382,
+    "column": 47
+   },
+   "message": "identifier `AL1` is declared by no `\\label`; `\\Label{AL1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 13906,
+      "length": 5,
+      "line": 351,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "TH1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 50897,
+    "length": 3,
+    "line": 1393,
+    "column": 63
+   },
+   "message": "identifier `TH1` is declared by no `\\label`; `\\Label{TH1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`TH1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 22586,
+      "length": 5,
+      "line": 631,
+      "column": 22
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 51210,
+    "length": 3,
+    "line": 1400,
+    "column": 23
+   },
+   "message": "identifier `AL1` is declared by no `\\label`; `\\Label{AL1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 13906,
+      "length": 5,
+      "line": 351,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL3",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 51221,
+    "length": 3,
+    "line": 1400,
+    "column": 34
+   },
+   "message": "identifier `AL3` is declared by no `\\label`; `\\Label{AL3}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL3` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 37405,
+      "length": 5,
+      "line": 1023,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL4",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 51236,
+    "length": 3,
+    "line": 1400,
+    "column": 49
+   },
+   "message": "identifier `AL4` is declared by no `\\label`; `\\Label{AL4}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL4` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 47846,
+      "length": 5,
+      "line": 1323,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL4",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 51344,
+    "length": 3,
+    "line": 1402,
+    "column": 55
+   },
+   "message": "identifier `AL4` is declared by no `\\label`; `\\Label{AL4}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL4` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 47846,
+      "length": 5,
+      "line": 1323,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL4",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 51365,
+    "length": 3,
+    "line": 1403,
+    "column": 16
+   },
+   "message": "identifier `AL4` is declared by no `\\label`; `\\Label{AL4}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL4` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 47846,
+      "length": 5,
+      "line": 1323,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "setup",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 67543,
+    "length": 5,
+    "line": 1798,
+    "column": 43
+   },
+   "message": "identifier `setup` is declared by no `\\label`; `\\Label{setup}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`setup` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 10936,
+      "length": 7,
+      "line": 268,
+      "column": 32
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "setup",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 70087,
+    "length": 5,
+    "line": 1862,
+    "column": 43
+   },
+   "message": "identifier `setup` is declared by no `\\label`; `\\Label{setup}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`setup` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 10936,
+      "length": 7,
+      "line": 268,
+      "column": 32
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "MXT",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 70183,
+    "length": 3,
+    "line": 1863,
+    "column": 43
+   },
+   "message": "identifier `MXT` is declared by no `\\label`; `\\Label{MXT}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`MXT` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 89119,
+      "length": 5,
+      "line": 2357,
+      "column": 50
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL3",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 71556,
+    "length": 3,
+    "line": 1895,
+    "column": 27
+   },
+   "message": "identifier `AL3` is declared by no `\\label`; `\\Label{AL3}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL3` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 37405,
+      "length": 5,
+      "line": 1023,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 71587,
+    "length": 3,
+    "line": 1895,
+    "column": 58
+   },
+   "message": "identifier `AL1` is declared by no `\\label`; `\\Label{AL1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 13906,
+      "length": 5,
+      "line": 351,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "TH8",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 71659,
+    "length": 3,
+    "line": 1897,
+    "column": 20
+   },
+   "message": "identifier `TH8` is declared by no `\\label`; `\\Label{TH8}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`TH8` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 39892,
+      "length": 5,
+      "line": 1096,
+      "column": 22
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL3",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 71731,
+    "length": 3,
+    "line": 1897,
+    "column": 92
+   },
+   "message": "identifier `AL3` is declared by no `\\label`; `\\Label{AL3}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL3` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 37405,
+      "length": 5,
+      "line": 1023,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "setup",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 73787,
+    "length": 5,
+    "line": 1948,
+    "column": 42
+   },
+   "message": "identifier `setup` is declared by no `\\label`; `\\Label{setup}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`setup` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 10936,
+      "length": 7,
+      "line": 268,
+      "column": 32
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "TTH1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 74748,
+    "length": 4,
+    "line": 1978,
+    "column": 14
+   },
+   "message": "identifier `TTH1` is declared by no `\\label`; `\\Label{TTH1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`TTH1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 19809,
+      "length": 6,
+      "line": 523,
+      "column": 22
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 74786,
+    "length": 3,
+    "line": 1979,
+    "column": 16
+   },
+   "message": "identifier `AL1` is declared by no `\\label`; `\\Label{AL1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 13906,
+      "length": 5,
+      "line": 351,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 75108,
+    "length": 3,
+    "line": 1988,
+    "column": 61
+   },
+   "message": "identifier `AL1` is declared by no `\\label`; `\\Label{AL1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 13906,
+      "length": 5,
+      "line": 351,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL3",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 76275,
+    "length": 3,
+    "line": 2010,
+    "column": 40
+   },
+   "message": "identifier `AL3` is declared by no `\\label`; `\\Label{AL3}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL3` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 37405,
+      "length": 5,
+      "line": 1023,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 76306,
+    "length": 3,
+    "line": 2010,
+    "column": 71
+   },
+   "message": "identifier `AL1` is declared by no `\\label`; `\\Label{AL1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 13906,
+      "length": 5,
+      "line": 351,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "L6",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 76513,
+    "length": 2,
+    "line": 2019,
+    "column": 26
+   },
+   "message": "identifier `L6` is declared by no `\\label`; `\\Label{L6}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`L6` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 27902,
+      "length": 4,
+      "line": 771,
+      "column": 20
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "L9",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 76526,
+    "length": 2,
+    "line": 2019,
+    "column": 39
+   },
+   "message": "identifier `L9` is declared by no `\\label`; `\\Label{L9}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`L9` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 76384,
+      "length": 4,
+      "line": 2013,
+      "column": 20
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "TH1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 76562,
+    "length": 3,
+    "line": 2020,
+    "column": 32
+   },
+   "message": "identifier `TH1` is declared by no `\\label`; `\\Label{TH1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`TH1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 22586,
+      "length": 5,
+      "line": 631,
+      "column": 22
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "TH1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 76725,
+    "length": 3,
+    "line": 2024,
+    "column": 14
+   },
+   "message": "identifier `TH1` is declared by no `\\label`; `\\Label{TH1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`TH1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 22586,
+      "length": 5,
+      "line": 631,
+      "column": 22
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "S4",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 78514,
+    "length": 2,
+    "line": 2083,
+    "column": 42
+   },
+   "message": "identifier `S4` is declared by no `\\label`; `\\Label{S4}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`S4` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 51526,
+      "length": 4,
+      "line": 1407,
+      "column": 64
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 84188,
+    "length": 3,
+    "line": 2219,
+    "column": 16
+   },
+   "message": "identifier `AL1` is declared by no `\\label`; `\\Label{AL1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 13906,
+      "length": 5,
+      "line": 351,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "con-fig1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 85517,
+    "length": 8,
+    "line": 2260,
+    "column": 11
+   },
+   "message": "identifier `con-fig1` is declared by no `\\label`; `\\Label{con-fig1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`con-fig1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 87018,
+      "length": 10,
+      "line": 2298,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "con-fig2",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 85753,
+    "length": 8,
+    "line": 2265,
+    "column": 11
+   },
+   "message": "identifier `con-fig2` is declared by no `\\label`; `\\Label{con-fig2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`con-fig2` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 87622,
+      "length": 10,
+      "line": 2318,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "con-fig1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 87544,
+    "length": 8,
+    "line": 2315,
+    "column": 44
+   },
+   "message": "identifier `con-fig1` is declared by no `\\label`; `\\Label{con-fig1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`con-fig1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 87018,
+      "length": 10,
+      "line": 2298,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "S5",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 88171,
+    "length": 2,
+    "line": 2334,
+    "column": 20
+   },
+   "message": "identifier `S5` is declared by no `\\label`; `\\Label{S5}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`S5` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 71979,
+      "length": 4,
+      "line": 1905,
+      "column": 27
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "setup",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 88667,
+    "length": 5,
+    "line": 2342,
+    "column": 42
+   },
+   "message": "identifier `setup` is declared by no `\\label`; `\\Label{setup}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`setup` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 10936,
+      "length": 7,
+      "line": 268,
+      "column": 32
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "L9",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 89037,
+    "length": 2,
+    "line": 2354,
+    "column": 28
+   },
+   "message": "identifier `L9` is declared by no `\\label`; `\\Label{L9}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`L9` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 76384,
+      "length": 4,
+      "line": 2013,
+      "column": 20
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "S4-5-2",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 89232,
+    "length": 6,
+    "line": 2359,
+    "column": 30
+   },
+   "message": "identifier `S4-5-2` is declared by no `\\label`; `\\Label{S4-5-2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`S4-5-2` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 68809,
+      "length": 8,
+      "line": 1831,
+      "column": 36
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 92914,
+    "length": 3,
+    "line": 2466,
+    "column": 21
+   },
+   "message": "identifier `AL1` is declared by no `\\label`; `\\Label{AL1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 13906,
+      "length": 5,
+      "line": 351,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "TTH1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 94416,
+    "length": 4,
+    "line": 2515,
+    "column": 14
+   },
+   "message": "identifier `TTH1` is declared by no `\\label`; `\\Label{TTH1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`TTH1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 19809,
+      "length": 6,
+      "line": 523,
+      "column": 22
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 94454,
+    "length": 3,
+    "line": 2516,
+    "column": 16
+   },
+   "message": "identifier `AL1` is declared by no `\\label`; `\\Label{AL1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 13906,
+      "length": 5,
+      "line": 351,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "AL4",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 96834,
+    "length": 3,
+    "line": 2566,
+    "column": 19
+   },
+   "message": "identifier `AL4` is declared by no `\\label`; `\\Label{AL4}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`AL4` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 47846,
+      "length": 5,
+      "line": 1323,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "TH1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 102172,
+    "length": 3,
+    "line": 2689,
+    "column": 32
+   },
+   "message": "identifier `TH1` is declared by no `\\label`; `\\Label{TH1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`TH1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 22586,
+      "length": 5,
+      "line": 631,
+      "column": 22
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "Cor1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 102196,
+    "length": 4,
+    "line": 2689,
+    "column": 56
+   },
+   "message": "identifier `Cor1` is declared by no `\\label`; `\\Label{Cor1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`Cor1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 26469,
+      "length": 6,
+      "line": 734,
+      "column": 24
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "LLX",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 102814,
+    "length": 3,
+    "line": 2703,
+    "column": 46
+   },
+   "message": "identifier `LLX` is declared by no `\\label`; `\\Label{LLX}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`LLX` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 98560,
+      "length": 5,
+      "line": 2600,
+      "column": 20
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "L1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 104892,
+    "length": 2,
+    "line": 2751,
+    "column": 56
+   },
+   "message": "identifier `L1` is declared by no `\\label`; `\\Label{L1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`L1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 15728,
+      "length": 4,
+      "line": 414,
+      "column": 20
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "L2",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 104905,
+    "length": 2,
+    "line": 2751,
+    "column": 69
+   },
+   "message": "identifier `L2` is declared by no `\\label`; `\\Label{L2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`L2` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 17477,
+      "length": 4,
+      "line": 462,
+      "column": 20
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "TH1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 105850,
+    "length": 3,
+    "line": 2780,
+    "column": 31
+   },
+   "message": "identifier `TH1` is declared by no `\\label`; `\\Label{TH1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`TH1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 22586,
+      "length": 5,
+      "line": 631,
+      "column": 22
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "Cor1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 105908,
+    "length": 4,
+    "line": 2783,
+    "column": 24
+   },
+   "message": "identifier `Cor1` is declared by no `\\label`; `\\Label{Cor1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`Cor1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 26469,
+      "length": 6,
+      "line": 734,
+      "column": 24
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "TH2",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 106179,
+    "length": 3,
+    "line": 2793,
+    "column": 32
+   },
+   "message": "identifier `TH2` is declared by no `\\label`; `\\Label{TH2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`TH2` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 24894,
+      "length": 5,
+      "line": 690,
+      "column": 22
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "L2",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 107101,
+    "length": 2,
+    "line": 2815,
+    "column": 37
+   },
+   "message": "identifier `L2` is declared by no `\\label`; `\\Label{L2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`L2` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 17477,
+      "length": 4,
+      "line": 462,
+      "column": 20
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "LLX",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 107342,
+    "length": 3,
+    "line": 2821,
+    "column": 46
+   },
+   "message": "identifier `LLX` is declared by no `\\label`; `\\Label{LLX}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`LLX` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 98560,
+      "length": 5,
+      "line": 2600,
+      "column": 20
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "TH1",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 109425,
+    "length": 3,
+    "line": 2876,
+    "column": 49
+   },
+   "message": "identifier `TH1` is declared by no `\\label`; `\\Label{TH1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`TH1` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 22586,
+      "length": 5,
+      "line": 631,
+      "column": 22
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "TH8",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 109559,
+    "length": 3,
+    "line": 2880,
+    "column": 32
+   },
+   "message": "identifier `TH8` is declared by no `\\label`; `\\Label{TH8}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`TH8` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 39892,
+      "length": 5,
+      "line": 1096,
+      "column": 22
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "LLX",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 112457,
+    "length": 3,
+    "line": 2959,
+    "column": 31
+   },
+   "message": "identifier `LLX` is declared by no `\\label`; `\\Label{LLX}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`LLX` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 98560,
+      "length": 5,
+      "line": 2600,
+      "column": 20
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "LLX",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 113815,
+    "length": 3,
+    "line": 2988,
+    "column": 37
+   },
+   "message": "identifier `LLX` is declared by no `\\label`; `\\Label{LLX}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`LLX` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 98560,
+      "length": 5,
+      "line": 2600,
+      "column": 20
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "L2",
+   "span": {
+    "file": "mixture8.xtex",
+    "offset": 117165,
+    "length": 2,
+    "line": 3068,
+    "column": 36
+   },
+   "message": "identifier `L2` is declared by no `\\label`; `\\Label{L2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`L2` is an argument of `\\Label` here",
+     "span": {
+      "file": "mixture8.xtex",
+      "offset": 17477,
+      "length": 4,
+      "line": 462,
+      "column": 20
+     }
+    }
+   ]
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

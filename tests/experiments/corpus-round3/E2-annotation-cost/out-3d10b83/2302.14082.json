@@ -1,0 +1,134 @@
+{
+ "paper": "2302.14082",
+ "main": "main_final.tex",
+ "files": [
+  {
+   "file": "main_final.tex",
+   "chars_before": 82401,
+   "chars_after": 82236,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 82401,
+ "chars_after": 82236,
+ "delta_pct": -0.2002402883460152,
+ "unrepaired": {
+  "chars_after": 82209,
+  "chars_before": 82401,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.037074,
+  "bibliography": {
+   "state": "complete",
+   "entries": 230
+  },
+  "errors": 0,
+  "advisories": 9,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.23300688098445407
+ },
+ "stats": {
+  "cite_cmds_live": 55,
+  "cite_keys_live": 103,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 4,
+  "other_cite_cmds": 0,
+  "labels_live": 64,
+  "labels_outside_grammar": 0,
+  "refs_live": 0,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 87,
+  "float_envs": 8,
+  "cite_cmds_annotated": 51,
+  "cite_keys_annotated": 92,
+  "ids_annotated": 55,
+  "refs_annotated": 0,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 9,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main_final.tex",
+   "line": 399,
+   "token": "@id(fig:foliation1)",
+   "wrapper": "?",
+   "context": "\\subfloat[]{\\includegraphics[width=0.99\\columnwidth]{figures/delta_n_plot.pdf} \\label{fig:foliation1}} \\\\"
+  },
+  {
+   "file": "main_final.tex",
+   "line": 400,
+   "token": "@id(fig:foliation2)",
+   "wrapper": "?",
+   "context": "\\subfloat[]{\\includegraphics[width=0.99\\columnwidth]{figures/foliation.pdf} \\label{fig:foliation2}}"
+  },
+  {
+   "file": "main_final.tex",
+   "line": 553,
+   "token": "@id(alg:startsampling)",
+   "wrapper": "?",
+   "context": "\\For{$c$ in $\\{1, \\dots, C_{\\mathrm{max}}\\}$ \\label{alg:startsampling}}{"
+  },
+  {
+   "file": "main_final.tex",
+   "line": 554,
+   "token": "@id(alg:line1.2)",
+   "wrapper": "?",
+   "context": "$\\phi$ = \\FSample($\\lambda$, $\\kappa$) \\tcp*[l]{sample configurations $\\vect{\\phi}\\in\\realset^{n\\times N_S \\times N_T}$} \\label{alg:line1.2}"
+  },
+  {
+   "file": "main_final.tex",
+   "line": 556,
+   "token": "@id(alg:endsampling)",
+   "wrapper": "?",
+   "context": "}\\label{alg:endsampling}"
+  },
+  {
+   "file": "main_final.tex",
+   "line": 560,
+   "token": "@id(alg:line3.2)",
+   "wrapper": "?",
+   "context": "draw samples $\\vect{\\phi}=\\{\\phi_i\\}_{i=1}^m$ from $\\vect{\\Phi}$ where $\\phi_i\\in\\realset^{N_S\\times N_T}\\,\\,\\forall i\\in\\{1,\\dots,\\,m\\}$ \\label{alg:line3.2}\\\\"
+  },
+  {
+   "file": "main_final.tex",
+   "line": 561,
+   "token": "@id(alg:line4.2)",
+   "wrapper": "?",
+   "context": "use $\\vect{\\phi}$ to evaluate $\\frac{1}{m}\\sum_{i=1}^m \\ln q_\\theta(\\phi_i)$; \\label{alg:line4.2}\\\\"
+  },
+  {
+   "file": "main_final.tex",
+   "line": 562,
+   "token": "@id(alg:line5.2)",
+   "wrapper": "?",
+   "context": "$\\Delta \\theta =  \\argminAlg\\limits_\\theta \\estimateE{p}{\\ln q_\\theta(\\phi)} $; \\label{alg:line5.2}\\\\"
+  },
+  {
+   "file": "main_final.tex",
+   "line": 563,
+   "token": "@id(alg:line6.2)",
+   "wrapper": "?",
+   "context": "update $f_\\theta$ with $\\theta \\leftarrow \\theta + \\eta \\, \\Delta \\theta$ \\label{alg:line6.2};"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.037062,
+ "bibliography": {
+  "state": "complete",
+  "entries": 230
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

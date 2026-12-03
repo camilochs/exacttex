@@ -1,0 +1,104 @@
+{
+ "paper": "1611.03313",
+ "main": "wacv17 17.41.04/main.tex",
+ "files": [
+  {
+   "file": "wacv17 17.41.04/main.tex",
+   "chars_before": 45052,
+   "chars_after": 45057,
+   "emitted": false,
+   "identity": "missing"
+  },
+  {
+   "file": "definitions.tex",
+   "chars_before": 3826,
+   "chars_after": 3826,
+   "emitted": false,
+   "identity": "missing"
+  }
+ ],
+ "converted_files": 2,
+ "chars_before": 48878,
+ "chars_after": 48883,
+ "delta_pct": 0.010229551127296534,
+ "unrepaired": {
+  "chars_after": 48883,
+  "chars_before": 48878,
+  "converted_files": 2,
+  "check_exit": 1,
+  "coverage": 0.01558,
+  "bibliography": {
+   "state": "complete",
+   "entries": 16
+  },
+  "errors": 1,
+  "advisories": 0,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": 0.010229551127296534
+ },
+ "stats": {
+  "cite_cmds_live": 27,
+  "cite_keys_live": 30,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 1,
+  "other_cite_cmds": 0,
+  "labels_live": 19,
+  "labels_outside_grammar": 18,
+  "refs_live": 19,
+  "refs_outside_grammar": 18,
+  "other_ref_cmds": 0,
+  "float_envs": 17,
+  "cite_cmds_annotated": 26,
+  "cite_keys_annotated": 27,
+  "ids_annotated": 1,
+  "refs_annotated": 1,
+  "inputs_root": 1,
+  "inputs_imported": 1,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [
+  {
+   "code": "XT1009",
+   "name": "definitions.xtex",
+   "file": "wacv17 17.41.04/main.xtex",
+   "line": 35,
+   "message": "import path `definitions.xtex` does not resolve",
+   "classification": "unexpected code, not reverted",
+   "reverted": false
+  }
+ ],
+ "check_exit": 1,
+ "build_exit": 1,
+ "coverage": 0.01558,
+ "bibliography": {
+  "state": "complete",
+  "entries": 16
+ },
+ "diagnostics": [
+  {
+   "code": "XT1009",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "definitions.xtex",
+   "span": {
+    "file": "wacv17 17.41.04/main.xtex",
+    "offset": 1117,
+    "length": 27,
+    "line": 35,
+    "column": 1
+   },
+   "message": "import path `definitions.xtex` does not resolve",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": "error: wacv17 17.41.04/main.xtex does not pass the check (1 error above); nothing was written\n"
+}

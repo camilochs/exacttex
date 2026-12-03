@@ -1,0 +1,95 @@
+{
+ "paper": "1603.01770",
+ "main": "iccc2016.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "iccc2016.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 5,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "./introduction.tex",
+   "converted": true,
+   "citations": 7,
+   "citation_keys": 8,
+   "ids": 2,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "./system.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "./approach.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 4,
+   "ids": 5,
+   "refs": 3,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "./evaluation.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 2,
+   "refs": 2,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "./conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "\\input is converted in the root file only": 2,
+  "a key is outside the grammar's bibkey, or the list carries spaces": 1
+ },
+ "check_exit": 1,
+ "coverage": 0.013126,
+ "bibliography": {
+  "state": "complete",
+  "entries": 28
+ },
+ "errors": [
+  {
+   "code": "XT1005",
+   "name": "CapDun07",
+   "file": "./introduction.xtex",
+   "line": 32,
+   "message": "citation key `CapDun07` is not in the bibliography"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

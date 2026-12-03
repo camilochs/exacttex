@@ -1,0 +1,39 @@
+{
+ "paper": "1910.02464",
+ "main": "Resource_Preservability_CYHsieh_Published_Version-3-3.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "Resource_Preservability_CYHsieh_Published_Version-3-3.tex",
+   "converted": true,
+   "citations": 120,
+   "citation_keys": 184,
+   "ids": 109,
+   "refs": 152,
+   "imports": 0,
+   "left": 6,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 6
+ },
+ "check_exit": 1,
+ "coverage": 0.045748,
+ "bibliography": {
+  "state": "complete",
+  "entries": 84
+ },
+ "errors": [
+  {
+   "code": "XT1005",
+   "name": "App:Well-defined",
+   "file": "Resource_Preservability_CYHsieh_Published_Version-3-3.xtex",
+   "line": 1039,
+   "message": "citation key `App:Well-defined` is not in the bibliography"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

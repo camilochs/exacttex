@@ -1,0 +1,39 @@
+{
+ "paper": "1607.07303",
+ "main": "flowshop-percolation.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "flowshop-percolation.tex",
+   "converted": true,
+   "citations": 24,
+   "citation_keys": 31,
+   "ids": 73,
+   "refs": 67,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 1
+ },
+ "check_exit": 1,
+ "coverage": 0.034511,
+ "bibliography": {
+  "state": "complete",
+  "entries": 16
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "eq38",
+   "file": "flowshop-percolation.xtex",
+   "line": 1382,
+   "message": "identifier `eq38` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

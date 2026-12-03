@@ -1,0 +1,155 @@
+{
+ "paper": "2311.05533",
+ "main": "journal_final_merged-revision.tex",
+ "files": [
+  {
+   "file": "journal_final_merged-revision.tex",
+   "chars_before": 118779,
+   "chars_after": 118596,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 118779,
+ "chars_after": 118596,
+ "delta_pct": -0.15406763821887706,
+ "unrepaired": {
+  "chars_after": 118596,
+  "chars_before": 118779,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.042081,
+  "bibliography": {
+   "state": "complete",
+   "entries": 30
+  },
+  "errors": 0,
+  "advisories": 12,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.15406763821887706
+ },
+ "stats": {
+  "cite_cmds_live": 51,
+  "cite_keys_live": 63,
+  "cite_with_optarg_or_star": 1,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 61,
+  "labels_outside_grammar": 0,
+  "refs_live": 117,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 20,
+  "float_envs": 3,
+  "cite_cmds_annotated": 49,
+  "cite_keys_annotated": 61,
+  "ids_annotated": 61,
+  "refs_annotated": 106,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 12,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "journal_final_merged-revision.tex",
+   "line": 332,
+   "token": "@ref(alg:fully_randomized)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}[Boundedness Hypothesis -- \\ref{alg:fully_randomized}] \\label{lem:lipschitz_randomized}"
+  },
+  {
+   "file": "journal_final_merged-revision.tex",
+   "line": 344,
+   "token": "@ref(alg:fully_randomized)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}[Trend Hypothesis -- \\ref{alg:fully_randomized}] \\label{lem:randomized_expected_differences}"
+  },
+  {
+   "file": "journal_final_merged-revision.tex",
+   "line": 399,
+   "token": "@ref(alg:fully_randomized)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}[Concentration of \\ref{alg:fully_randomized}'s Random Variables] \\label{lem1:concentration_random}"
+  },
+  {
+   "file": "journal_final_merged-revision.tex",
+   "line": 435,
+   "token": "@ref(lem:clean_up)",
+   "wrapper": "?",
+   "context": "\\begin{proof} [Proof of Lemma~\\ref{lem:clean_up}]"
+  },
+  {
+   "file": "journal_final_merged-revision.tex",
+   "line": 581,
+   "token": "@ref(thm:main_upper_bound)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorem~\\ref{thm:main_upper_bound}]"
+  },
+  {
+   "file": "journal_final_merged-revision.tex",
+   "line": 597,
+   "token": "@ref(alg:degree_greedy)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}[Lipschitz Condition -- \\ref{alg:degree_greedy}] \\label{lem:boundedness_greedy}"
+  },
+  {
+   "file": "journal_final_merged-revision.tex",
+   "line": 663,
+   "token": "@ref(table:red_changes)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof Sketch of Table \\ref{table:red_changes}]"
+  },
+  {
+   "file": "journal_final_merged-revision.tex",
+   "line": 700,
+   "token": "@ref(table:type_changes_min)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof Sketch of Table \\ref{table:type_changes_min}]"
+  },
+  {
+   "file": "journal_final_merged-revision.tex",
+   "line": 748,
+   "token": "@ref(table:type_changes_max)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof Sketch of Table \\ref{table:type_changes_max}]"
+  },
+  {
+   "file": "journal_final_merged-revision.tex",
+   "line": 794,
+   "token": "@ref(alg:degree_greedy)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}[Concentration of \\ref{alg:degree_greedy}'s Random Variables] \\label{lem:concentration_random}"
+  },
+  {
+   "file": "journal_final_merged-revision.tex",
+   "line": 959,
+   "token": "@ref(thm:main_lower_bound)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorem~\\ref{thm:main_lower_bound}]"
+  },
+  {
+   "file": "journal_final_merged-revision.tex",
+   "line": 983,
+   "token": "@cite(warnke2019wormald)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[Differential Equation Method, \\cite{warnke2019wormald}] \\label{thm:differential_equation_method}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.042081,
+ "bibliography": {
+  "state": "complete",
+  "entries": 30
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

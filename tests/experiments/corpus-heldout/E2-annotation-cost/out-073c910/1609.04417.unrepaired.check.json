@@ -1,0 +1,89 @@
+{
+ "coverage": 0.024913,
+ "bibliography": {
+  "state": "complete",
+  "entries": 37
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "An_Adaptive_Psychoacoustic_Model_for_Automatic_Speech_Recognition.xtex",
+    "offset": 35763,
+    "length": 15,
+    "line": 436,
+    "column": 30
+   },
+   "message": "`@id(fig:2dft:a)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "An_Adaptive_Psychoacoustic_Model_for_Automatic_Speech_Recognition.xtex",
+    "offset": 35904,
+    "length": 15,
+    "line": 438,
+    "column": 30
+   },
+   "message": "`@id(fig:2dft:b)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "An_Adaptive_Psychoacoustic_Model_for_Automatic_Speech_Recognition.xtex",
+    "offset": 36053,
+    "length": 15,
+    "line": 440,
+    "column": 36
+   },
+   "message": "`@id(fig:2dft:c)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "An_Adaptive_Psychoacoustic_Model_for_Automatic_Speech_Recognition.xtex",
+    "offset": 36207,
+    "length": 14,
+    "line": 442,
+    "column": 41
+   },
+   "message": "`@cite(Dai12sc)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "An_Adaptive_Psychoacoustic_Model_for_Automatic_Speech_Recognition.xtex",
+    "offset": 36225,
+    "length": 15,
+    "line": 442,
+    "column": 59
+   },
+   "message": "`@id(fig:2dft:d)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

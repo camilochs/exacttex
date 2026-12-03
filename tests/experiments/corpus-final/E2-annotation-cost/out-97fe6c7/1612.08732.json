@@ -1,0 +1,99 @@
+{
+ "paper": "1612.08732",
+ "main": "sigma16-118.tex",
+ "files": [
+  {
+   "file": "sigma16-118.tex",
+   "chars_before": 183399,
+   "chars_after": 182883,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 183399,
+ "chars_after": 182883,
+ "delta_pct": -0.28135376964978,
+ "unrepaired": {
+  "chars_after": 182883,
+  "chars_before": 183399,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.029511,
+  "bibliography": {
+   "state": "complete",
+   "entries": 25
+  },
+  "errors": 0,
+  "advisories": 4,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.28135376964978
+ },
+ "stats": {
+  "cite_cmds_live": 79,
+  "cite_keys_live": 91,
+  "cite_with_optarg_or_star": 5,
+  "cite_keys_outside_grammar": 8,
+  "other_cite_cmds": 0,
+  "labels_live": 174,
+  "labels_outside_grammar": 2,
+  "refs_live": 169,
+  "refs_outside_grammar": 10,
+  "other_ref_cmds": 357,
+  "float_envs": 3,
+  "cite_cmds_annotated": 63,
+  "cite_keys_annotated": 66,
+  "ids_annotated": 172,
+  "refs_annotated": 158,
+  "inputs_root": 1,
+  "inputs_imported": 0,
+  "inputs_left": 1,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 4,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "sigma16-118.tex",
+   "line": 1049,
+   "token": "@cite(TV1)",
+   "wrapper": "?",
+   "context": "\\begin{Lemma}[\\cite{TV1}]\\label{iM>0}"
+  },
+  {
+   "file": "sigma16-118.tex",
+   "line": 1490,
+   "token": "@cite(HagoodThompsonMonthly)",
+   "wrapper": "?",
+   "context": "\\begin{Proposition}[\\cite{HagoodThompsonMonthly}]"
+  },
+  {
+   "file": "sigma16-118.tex",
+   "line": 1498,
+   "token": "@ref(noblow)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorem \\ref{noblow}] Since ${(\\ell\\geq 1)}$, we have"
+  },
+  {
+   "file": "sigma16-118.tex",
+   "line": 1569,
+   "token": "@cite(BT5)",
+   "wrapper": "?",
+   "context": "\\begin{Theorem}[\\cite{BT5}]\\label{theo-cont-Q} The polynomial $Q(z;\\vec \\l)$ is continuous in $\\vec \\l$."
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.029511,
+ "bibliography": {
+  "state": "complete",
+  "entries": 25
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

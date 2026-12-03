@@ -1,0 +1,153 @@
+{
+ "coverage": 0.038351,
+ "bibliography": {
+  "state": "complete",
+  "entries": 39
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:results3",
+   "span": {
+    "file": "iosart2x.xtex",
+    "offset": 60095,
+    "length": 12,
+    "line": 609,
+    "column": 875
+   },
+   "message": "identifier `fig:results3` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "iosart2x.xtex",
+    "offset": 18844,
+    "length": 24,
+    "line": 186,
+    "column": 95
+   },
+   "message": "`@id(fig:test_data_boden)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "iosart2x.xtex",
+    "offset": 18967,
+    "length": 25,
+    "line": 187,
+    "column": 97
+   },
+   "message": "`@id(fig:train_data_boden)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "iosart2x.xtex",
+    "offset": 19099,
+    "length": 28,
+    "line": 188,
+    "column": 103
+   },
+   "message": "`@id(fig:test_data_stockholm)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "iosart2x.xtex",
+    "offset": 19234,
+    "length": 29,
+    "line": 189,
+    "column": 105
+   },
+   "message": "`@id(fig:train_data_stockholm)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "iosart2x.xtex",
+    "offset": 60264,
+    "length": 17,
+    "line": 613,
+    "column": 123
+   },
+   "message": "`@id(fig:results1)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "iosart2x.xtex",
+    "offset": 60401,
+    "length": 17,
+    "line": 614,
+    "column": 118
+   },
+   "message": "`@id(fig:results2)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "iosart2x.xtex",
+    "offset": 60536,
+    "length": 17,
+    "line": 615,
+    "column": 114
+   },
+   "message": "`@id(fig:results3)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "iosart2x.xtex",
+    "offset": 60673,
+    "length": 17,
+    "line": 616,
+    "column": 118
+   },
+   "message": "`@id(fig:results4)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

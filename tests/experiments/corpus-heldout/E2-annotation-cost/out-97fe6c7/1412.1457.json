@@ -1,0 +1,284 @@
+{
+ "paper": "1412.1457",
+ "main": "cont-frac-cycles.tex",
+ "files": [
+  {
+   "file": "cont-frac-cycles.tex",
+   "chars_before": 74415,
+   "chars_after": 74325,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 74415,
+ "chars_after": 74325,
+ "delta_pct": -0.12094335819391251,
+ "unrepaired": {
+  "chars_after": 74325,
+  "chars_before": 74415,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.023074,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "the document declares no bibliography"
+  },
+  "errors": 0,
+  "advisories": 29,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.12094335819391251
+ },
+ "stats": {
+  "cite_cmds_live": 53,
+  "cite_keys_live": 54,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 4,
+  "labels_live": 30,
+  "labels_outside_grammar": 0,
+  "refs_live": 23,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 23,
+  "float_envs": 2,
+  "cite_cmds_annotated": 25,
+  "cite_keys_annotated": 26,
+  "ids_annotated": 30,
+  "refs_annotated": 23,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 28,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "cont-frac-cycles.tex",
+   "line": 591,
+   "token": "@cite(Khrushchev08a)",
+   "wrapper": "citelist",
+   "context": "current research \\citelist{\\cite{Khrushchev08a}"
+  },
+  {
+   "file": "cont-frac-cycles.tex",
+   "line": 592,
+   "token": "@cite(BorweinPoortenShallitZudilin14a)",
+   "wrapper": "?",
+   "context": "\\cite{BorweinPoortenShallitZudilin14a} \\cite{Karpenkov2013a}"
+  },
+  {
+   "file": "cont-frac-cycles.tex",
+   "line": 592,
+   "token": "@cite(Karpenkov2013a)",
+   "wrapper": "?",
+   "context": "\\cite{BorweinPoortenShallitZudilin14a} \\cite{Karpenkov2013a}"
+  },
+  {
+   "file": "cont-frac-cycles.tex",
+   "line": 593,
+   "token": "@cite(Kirillov06)",
+   "wrapper": "?",
+   "context": "\\cite{Kirillov06}*{\\S~E.3}}. A fruitful and geometrically appealing"
+  },
+  {
+   "file": "cont-frac-cycles.tex",
+   "line": 597,
+   "token": "@cite(PaydonWall42a)",
+   "wrapper": "citelist",
+   "context": "papers~\\citelist{\\cite{PaydonWall42a} \\cite{Schwerdtfeger45a}"
+  },
+  {
+   "file": "cont-frac-cycles.tex",
+   "line": 597,
+   "token": "@cite(Schwerdtfeger45a)",
+   "wrapper": "?",
+   "context": "papers~\\citelist{\\cite{PaydonWall42a} \\cite{Schwerdtfeger45a}"
+  },
+  {
+   "file": "cont-frac-cycles.tex",
+   "line": 598,
+   "token": "@cite(PiranianThron57a)",
+   "wrapper": "?",
+   "context": "\\cite{PiranianThron57a} \\cite{Beardon04b}"
+  },
+  {
+   "file": "cont-frac-cycles.tex",
+   "line": 598,
+   "token": "@cite(Beardon04b)",
+   "wrapper": "?",
+   "context": "\\cite{PiranianThron57a} \\cite{Beardon04b}"
+  },
+  {
+   "file": "cont-frac-cycles.tex",
+   "line": 599,
+   "token": "@cite(Schwerdtfeger79a)",
+   "wrapper": "?",
+   "context": "\\cite{Schwerdtfeger79a}*{Ex.~10.2}} and in particular"
+  },
+  {
+   "file": "cont-frac-cycles.tex",
+   "line": 608,
+   "token": "@cite(Beardon03a)",
+   "wrapper": "citelist",
+   "context": "introduced recently as well~\\citelist{\\cite{Beardon03a}"
+  },
+  {
+   "file": "cont-frac-cycles.tex",
+   "line": 609,
+   "token": "@cite(Karpenkov2013a)",
+   "wrapper": "?",
+   "context": "\\cite{Karpenkov2013a}}."
+  },
+  {
+   "file": "cont-frac-cycles.tex",
+   "line": 616,
+   "token": "@cite(Schwerdtfeger79a)",
+   "wrapper": "citelist",
+   "context": "also~\\citelist{\\cite{Schwerdtfeger79a} \\cite{Cnops02a}*{\\S~4.1}"
+  },
+  {
+   "file": "cont-frac-cycles.tex",
+   "line": 616,
+   "token": "@cite(Cnops02a)",
+   "wrapper": "?",
+   "context": "also~\\citelist{\\cite{Schwerdtfeger79a} \\cite{Cnops02a}*{\\S~4.1}"
+  },
+  {
+   "file": "cont-frac-cycles.tex",
+   "line": 617,
+   "token": "@cite(FillmoreSpringer90a)",
+   "wrapper": "?",
+   "context": "\\cite{FillmoreSpringer90a} \\cite{Kirillov06}*{\\S~4.2}"
+  },
+  {
+   "file": "cont-frac-cycles.tex",
+   "line": 617,
+   "token": "@cite(Kirillov06)",
+   "wrapper": "?",
+   "context": "\\cite{FillmoreSpringer90a} \\cite{Kirillov06}*{\\S~4.2}"
+  },
+  {
+   "file": "cont-frac-cycles.tex",
+   "line": 618,
+   "token": "@cite(Kisil06a)",
+   "wrapper": "?",
+   "context": "\\cite{Kisil06a} \\cite{Kisil12a}}. Linking the above relations we may"
+  },
+  {
+   "file": "cont-frac-cycles.tex",
+   "line": 618,
+   "token": "@cite(Kisil12a)",
+   "wrapper": "?",
+   "context": "\\cite{Kisil06a} \\cite{Kisil12a}}. Linking the above relations we may"
+  },
+  {
+   "file": "cont-frac-cycles.tex",
+   "line": 878,
+   "token": "@cite(Cnops02a)",
+   "wrapper": "citelist",
+   "context": "rediscovered by various authors~\\citelist{\\cite{Cnops02a}*{\\S~4.1}"
+  },
+  {
+   "file": "cont-frac-cycles.tex",
+   "line": 879,
+   "token": "@cite(FillmoreSpringer90a)",
+   "wrapper": "?",
+   "context": "\\cite{FillmoreSpringer90a} \\cite{Kirillov06}*{\\S~4.2}}, see"
+  },
+  {
+   "file": "cont-frac-cycles.tex",
+   "line": 879,
+   "token": "@cite(Kirillov06)",
+   "wrapper": "?",
+   "context": "\\cite{FillmoreSpringer90a} \\cite{Kirillov06}*{\\S~4.2}}, see"
+  },
+  {
+   "file": "cont-frac-cycles.tex",
+   "line": 905,
+   "token": "@cite(Kirillov06)",
+   "wrapper": "citelist",
+   "context": "condition~\\citelist{\\cite{Kirillov06}*{Lem.~4.1(c)}"
+  },
+  {
+   "file": "cont-frac-cycles.tex",
+   "line": 906,
+   "token": "@cite(Kisil12a)",
+   "wrapper": "?",
+   "context": "\\cite{Kisil12a}*{Ex.~5.26}} of \\(\\cycle{}{}\\) and"
+  },
+  {
+   "file": "cont-frac-cycles.tex",
+   "line": 947,
+   "token": "@cite(Kisil12a)",
+   "wrapper": "citelist",
+   "context": "in~\\citelist{\\cite{Kisil12a}*{App.~B}\\cite{Kisil05b}}.} to check the"
+  },
+  {
+   "file": "cont-frac-cycles.tex",
+   "line": 947,
+   "token": "@cite(Kisil05b)",
+   "wrapper": "?",
+   "context": "in~\\citelist{\\cite{Kisil12a}*{App.~B}\\cite{Kisil05b}}.} to check the"
+  },
+  {
+   "file": "cont-frac-cycles.tex",
+   "line": 1115,
+   "token": "@cite(Beardon03a)",
+   "wrapper": "citelist",
+   "context": "also~\\citelist{\\cite{Beardon03a}*{\\S~5} \\cite{Cnops02a}*{Thm.~4.10}})"
+  },
+  {
+   "file": "cont-frac-cycles.tex",
+   "line": 1115,
+   "token": "@cite(Cnops02a)",
+   "wrapper": "?",
+   "context": "also~\\citelist{\\cite{Beardon03a}*{\\S~5} \\cite{Cnops02a}*{Thm.~4.10}})"
+  },
+  {
+   "file": "cont-frac-cycles.tex",
+   "line": 1167,
+   "token": "@cite(FillmoreSpringer90a)",
+   "wrapper": "citelist",
+   "context": "\\(2\\times 2\\) matrices~\\citelist{\\cite{FillmoreSpringer90a} \\cite{Cnops02a}*{(4.12)}}:"
+  },
+  {
+   "file": "cont-frac-cycles.tex",
+   "line": 1167,
+   "token": "@cite(Cnops02a)",
+   "wrapper": "?",
+   "context": "\\(2\\times 2\\) matrices~\\citelist{\\cite{FillmoreSpringer90a} \\cite{Cnops02a}*{(4.12)}}:"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.023074,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "the document declares no bibliography"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "cont-frac-cycles.xtex",
+    "offset": 32889,
+    "length": 10,
+    "line": 600,
+    "column": 7
+   },
+   "message": "citation checking unavailable: the document declares no bibliography",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

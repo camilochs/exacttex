@@ -1,0 +1,169 @@
+{
+ "coverage": 0.038265,
+ "bibliography": {
+  "state": "complete",
+  "entries": 46
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "v76i12.xtex",
+    "offset": 2056,
+    "length": 17,
+    "line": 58,
+    "column": 74
+   },
+   "message": "`@cite(shpitser06)` is inside an argument of `\\Abstract`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "v76i12.xtex",
+    "offset": 20405,
+    "length": 18,
+    "line": 320,
+    "column": 33
+   },
+   "message": "`@citep(shpitser06)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "v76i12.xtex",
+    "offset": 22433,
+    "length": 18,
+    "line": 334,
+    "column": 28
+   },
+   "message": "`@citep(shpitser06)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "v76i12.xtex",
+    "offset": 23008,
+    "length": 18,
+    "line": 339,
+    "column": 30
+   },
+   "message": "`@citep(shpitser06)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "v76i12.xtex",
+    "offset": 23900,
+    "length": 18,
+    "line": 352,
+    "column": 27
+   },
+   "message": "`@citep(shpitser06)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "v76i12.xtex",
+    "offset": 82067,
+    "length": 15,
+    "line": 931,
+    "column": 34
+   },
+   "message": "`@citep(pearl09)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "v76i12.xtex",
+    "offset": 85759,
+    "length": 15,
+    "line": 968,
+    "column": 48
+   },
+   "message": "`@citep(pearl09)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "v76i12.xtex",
+    "offset": 86664,
+    "length": 15,
+    "line": 976,
+    "column": 34
+   },
+   "message": "`@citep(pearl09)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "v76i12.xtex",
+    "offset": 88124,
+    "length": 18,
+    "line": 988,
+    "column": 35
+   },
+   "message": "`@citep(shpitser06)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "v76i12.xtex",
+    "offset": 88902,
+    "length": 18,
+    "line": 993,
+    "column": 51
+   },
+   "message": "`@citep(shpitser06)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

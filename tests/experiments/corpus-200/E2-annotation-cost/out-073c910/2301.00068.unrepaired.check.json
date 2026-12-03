@@ -1,0 +1,25 @@
+{
+ "coverage": 0.040794,
+ "bibliography": {
+  "state": "complete",
+  "entries": 173
+ },
+ "diagnostics": [
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "paperno2016Lambada",
+   "span": {
+    "file": "acl_latex.xtex",
+    "offset": 7560,
+    "length": 18,
+    "line": 118,
+    "column": 84
+   },
+   "message": "citation key `paperno2016Lambada` is in no `.bib` this document declares, and `acl_latex.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  }
+ ]
+}

@@ -1,0 +1,192 @@
+{
+ "coverage": 0.0211,
+ "bibliography": {
+  "state": "complete",
+  "entries": 16
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:a",
+   "span": {
+    "file": "Paper-ICL-joint-US-BF-resubmit.xtex",
+    "offset": 25410,
+    "length": 5,
+    "line": 237,
+    "column": 160
+   },
+   "message": "identifier `fig:a` is not declared \u2014 did you mean `fig1`?",
+   "related": [
+    {
+     "message": "`fig1` is declared here",
+     "span": {
+      "file": "Paper-ICL-joint-US-BF-resubmit.xtex",
+      "offset": 22320,
+      "length": 4,
+      "line": 219,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:b",
+   "span": {
+    "file": "Paper-ICL-joint-US-BF-resubmit.xtex",
+    "offset": 25423,
+    "length": 5,
+    "line": 237,
+    "column": 173
+   },
+   "message": "identifier `fig:b` is not declared \u2014 did you mean `fig1`?",
+   "related": [
+    {
+     "message": "`fig1` is declared here",
+     "span": {
+      "file": "Paper-ICL-joint-US-BF-resubmit.xtex",
+      "offset": 22320,
+      "length": 4,
+      "line": 219,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:c",
+   "span": {
+    "file": "Paper-ICL-joint-US-BF-resubmit.xtex",
+    "offset": 25439,
+    "length": 5,
+    "line": 237,
+    "column": 189
+   },
+   "message": "identifier `fig:c` is not declared \u2014 did you mean `fig1`?",
+   "related": [
+    {
+     "message": "`fig1` is declared here",
+     "span": {
+      "file": "Paper-ICL-joint-US-BF-resubmit.xtex",
+      "offset": 22320,
+      "length": 4,
+      "line": 219,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:a",
+   "span": {
+    "file": "Paper-ICL-joint-US-BF-resubmit.xtex",
+    "offset": 26426,
+    "length": 5,
+    "line": 237,
+    "column": 1176
+   },
+   "message": "identifier `fig:a` is not declared \u2014 did you mean `fig1`?",
+   "related": [
+    {
+     "message": "`fig1` is declared here",
+     "span": {
+      "file": "Paper-ICL-joint-US-BF-resubmit.xtex",
+      "offset": 22320,
+      "length": 4,
+      "line": 219,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:b",
+   "span": {
+    "file": "Paper-ICL-joint-US-BF-resubmit.xtex",
+    "offset": 26447,
+    "length": 5,
+    "line": 237,
+    "column": 1197
+   },
+   "message": "identifier `fig:b` is not declared \u2014 did you mean `fig1`?",
+   "related": [
+    {
+     "message": "`fig1` is declared here",
+     "span": {
+      "file": "Paper-ICL-joint-US-BF-resubmit.xtex",
+      "offset": 22320,
+      "length": 4,
+      "line": 219,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Paper-ICL-joint-US-BF-resubmit.xtex",
+    "offset": 21961,
+    "length": 10,
+    "line": 207,
+    "column": 2
+   },
+   "message": "`@id(fig:a)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Paper-ICL-joint-US-BF-resubmit.xtex",
+    "offset": 22078,
+    "length": 10,
+    "line": 211,
+    "column": 1
+   },
+   "message": "`@id(fig:b)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Paper-ICL-joint-US-BF-resubmit.xtex",
+    "offset": 22182,
+    "length": 10,
+    "line": 215,
+    "column": 1
+   },
+   "message": "`@id(fig:c)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

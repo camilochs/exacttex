@@ -1,0 +1,89 @@
+{
+ "paper": "2304.12653",
+ "main": "wileyNJD-AMS.tex",
+ "files": [
+  {
+   "file": "wileyNJD-AMS.tex",
+   "chars_before": 68908,
+   "chars_after": 68839,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 68908,
+ "chars_after": 68839,
+ "delta_pct": -0.10013351134846461,
+ "unrepaired": {
+  "chars_after": 68833,
+  "chars_before": 68908,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.035911,
+  "bibliography": {
+   "state": "complete",
+   "entries": 38
+  },
+  "errors": 1,
+  "advisories": 0,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.10884077320485284
+ },
+ "stats": {
+  "cite_cmds_live": 58,
+  "cite_keys_live": 66,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 25,
+  "labels_outside_grammar": 0,
+  "refs_live": 63,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 12,
+  "cite_cmds_annotated": 58,
+  "cite_keys_annotated": 66,
+  "ids_annotated": 23,
+  "refs_annotated": 63,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 2,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [
+  {
+   "code": "XT1001",
+   "name": "theorem4",
+   "file": "wileyNJD-AMS.xtex",
+   "line": 309,
+   "message": "identifier `theorem4` is already declared",
+   "classification": "real: \\label{theorem4} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "theorem4",
+   "file": "wileyNJD-AMS.xtex",
+   "line": 278,
+   "message": "identifier `theorem4` is already declared by a `\\label{theorem4}` in the source",
+   "classification": "real: \\label{theorem4} appears 2x in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.03553,
+ "bibliography": {
+  "state": "complete",
+  "entries": 38
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

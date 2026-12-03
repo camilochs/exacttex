@@ -1,0 +1,249 @@
+{
+ "coverage": 0.022214,
+ "bibliography": {
+  "state": "complete",
+  "entries": 27
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "bare_jrnl.xtex",
+    "offset": 60453,
+    "length": 10,
+    "line": 786,
+    "column": 322
+   },
+   "message": "`@ref(l:dm)` is inside an argument of `\\shortstack`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "bare_jrnl.xtex",
+    "offset": 60568,
+    "length": 14,
+    "line": 786,
+    "column": 437
+   },
+   "message": "`@ref(sec:time)` is inside an argument of `\\shortstack`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "bare_jrnl.xtex",
+    "offset": 61238,
+    "length": 10,
+    "line": 789,
+    "column": 334
+   },
+   "message": "`@ref(l:dm)` is inside an argument of `\\shortstack`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "bare_jrnl.xtex",
+    "offset": 61252,
+    "length": 14,
+    "line": 789,
+    "column": 348
+   },
+   "message": "`@ref(leb:tran)` is inside an argument of `\\shortstack`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "bare_jrnl.xtex",
+    "offset": 61598,
+    "length": 14,
+    "line": 790,
+    "column": 258
+   },
+   "message": "`@ref(smrt:blk)` is inside an argument of `\\shortstack`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "bare_jrnl.xtex",
+    "offset": 61942,
+    "length": 17,
+    "line": 793,
+    "column": 183
+   },
+   "message": "`@ref(sec:contact)` is inside an argument of `\\shortstack`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "bare_jrnl.xtex",
+    "offset": 61964,
+    "length": 8,
+    "line": 793,
+    "column": 205
+   },
+   "message": "`@ref(ds)` is inside an argument of `\\shortstack`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "bare_jrnl.xtex",
+    "offset": 63400,
+    "length": 14,
+    "line": 802,
+    "column": 222
+   },
+   "message": "`@ref(l:codehp)` is inside an argument of `\\shortstack`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "bare_jrnl.xtex",
+    "offset": 75375,
+    "length": 14,
+    "line": 885,
+    "column": 5
+   },
+   "message": "`@cite(bitcoin)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "bare_jrnl.xtex",
+    "offset": 75392,
+    "length": 14,
+    "line": 885,
+    "column": 22
+   },
+   "message": "`@cite(alidori)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "bare_jrnl.xtex",
+    "offset": 75409,
+    "length": 14,
+    "line": 885,
+    "column": 39
+   },
+   "message": "`@cite(alidori)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "bare_jrnl.xtex",
+    "offset": 75450,
+    "length": 12,
+    "line": 885,
+    "column": 80
+   },
+   "message": "`@cite(zhang)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "bare_jrnl.xtex",
+    "offset": 75463,
+    "length": 11,
+    "line": 885,
+    "column": 93
+   },
+   "message": "`@cite(afar)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "bare_jrnl.xtex",
+    "offset": 75475,
+    "length": 13,
+    "line": 885,
+    "column": 105
+   },
+   "message": "`@cite(rourab)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "bare_jrnl.xtex",
+    "offset": 75491,
+    "length": 13,
+    "line": 885,
+    "column": 121
+   },
+   "message": "`@cite(rourab)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

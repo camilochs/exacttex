@@ -1,0 +1,89 @@
+{
+ "coverage": 0.055404,
+ "bibliography": {
+  "state": "complete",
+  "entries": 2829
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Tonkens.Herbert.CDC24.xtex",
+    "offset": 15019,
+    "length": 25,
+    "line": 240,
+    "column": 33
+   },
+   "message": "`@cite(AubinBayenEtAl2011)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Tonkens.Herbert.CDC24.xtex",
+    "offset": 16806,
+    "length": 26,
+    "line": 258,
+    "column": 40
+   },
+   "message": "`@cite(AmesGrizzleEtAl2014)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "Tonkens.Herbert.CDC24.xtex",
+    "offset": 28787,
+    "length": 28,
+    "line": 401,
+    "column": 25
+   },
+   "message": "`@ref(alg:HJR_boundary_march)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "Tonkens.Herbert.CDC24.xtex",
+    "offset": 34359,
+    "length": 28,
+    "line": 458,
+    "column": 29
+   },
+   "message": "`@ref(alg:HJR_boundary_march)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "Tonkens.Herbert.CDC24.xtex",
+    "offset": 35199,
+    "length": 28,
+    "line": 469,
+    "column": 38
+   },
+   "message": "`@ref(alg:HJR_boundary_march)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

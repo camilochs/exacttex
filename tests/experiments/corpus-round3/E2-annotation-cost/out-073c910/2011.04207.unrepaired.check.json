@@ -1,0 +1,297 @@
+{
+ "coverage": 0.020257,
+ "bibliography": {
+  "state": "complete",
+  "entries": 70
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "MMABS_01132016.xtex",
+    "offset": 24446,
+    "length": 17,
+    "line": 487,
+    "column": 49
+   },
+   "message": "`@citep(Shao_1995)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MMABS_01132016.xtex",
+    "offset": 24573,
+    "length": 20,
+    "line": 489,
+    "column": 44
+   },
+   "message": "`@cite(Horowitz_2001)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MMABS_01132016.xtex",
+    "offset": 37133,
+    "length": 33,
+    "line": 734,
+    "column": 19
+   },
+   "message": "`@cite(ankenman_nelson_staum_2010)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "MMABS_01132016.xtex",
+    "offset": 37773,
+    "length": 13,
+    "line": 744,
+    "column": 16
+   },
+   "message": "`@ref(eq.MSE1)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MMABS_01132016.xtex",
+    "offset": 37863,
+    "length": 21,
+    "line": 745,
+    "column": 44
+   },
+   "message": "`@cite(DenHertog_2006)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MMABS_01132016.xtex",
+    "offset": 39509,
+    "length": 18,
+    "line": 777,
+    "column": 18
+   },
+   "message": "`@cite(Santer_2003)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MMABS_01132016.xtex",
+    "offset": 40036,
+    "length": 19,
+    "line": 785,
+    "column": 8
+   },
+   "message": "`@cite(Picheny_2010)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "MMABS_01132016.xtex",
+    "offset": 41235,
+    "length": 13,
+    "line": 808,
+    "column": 20
+   },
+   "message": "`@ref(eq.CI_3)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "MMABS_01132016.xtex",
+    "offset": 41281,
+    "length": 13,
+    "line": 809,
+    "column": 12
+   },
+   "message": "`@ref(eq.CI_2)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "MMABS_01132016.xtex",
+    "offset": 41439,
+    "length": 13,
+    "line": 811,
+    "column": 34
+   },
+   "message": "`@ref(eq.CI_3)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "MMABS_01132016.xtex",
+    "offset": 41514,
+    "length": 13,
+    "line": 812,
+    "column": 46
+   },
+   "message": "`@ref(eq.CI_2)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "MMABS_01132016.xtex",
+    "offset": 50861,
+    "length": 13,
+    "line": 1019,
+    "column": 34
+   },
+   "message": "`@ref(eq.CI_3)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "MMABS_01132016.xtex",
+    "offset": 52352,
+    "length": 21,
+    "line": 1058,
+    "column": 27
+   },
+   "message": "`@ref(thm:consistency)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "MMABS_01132016.xtex",
+    "offset": 52420,
+    "length": 13,
+    "line": 1059,
+    "column": 22
+   },
+   "message": "`@ref(eq.CI_3)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MMABS_01132016.xtex",
+    "offset": 52536,
+    "length": 29,
+    "line": 1061,
+    "column": 10
+   },
+   "message": "`@cite(barton_nelson_xie_2011)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "MMABS_01132016.xtex",
+    "offset": 52637,
+    "length": 21,
+    "line": 1062,
+    "column": 45
+   },
+   "message": "`@ref(thm:consistency)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "MMABS_01132016.xtex",
+    "offset": 52831,
+    "length": 19,
+    "line": 1067,
+    "column": 9
+   },
+   "message": "`@ref(sec:empirical)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "MMABS_01132016.xtex",
+    "offset": 72348,
+    "length": 13,
+    "line": 1469,
+    "column": 5
+   },
+   "message": "`@ref(eq.CI_2)` is inside an argument of `\\textcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

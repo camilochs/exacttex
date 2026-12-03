@@ -1,0 +1,173 @@
+{
+ "paper": "2406.19799",
+ "main": "Manuscript.tex",
+ "files": [
+  {
+   "file": "Manuscript.tex",
+   "chars_before": 90589,
+   "chars_after": 90451,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 90589,
+ "chars_after": 90451,
+ "delta_pct": -0.15233637638123834,
+ "unrepaired": {
+  "chars_after": 90436,
+  "chars_before": 90589,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.058716,
+  "bibliography": {
+   "state": "complete",
+   "entries": 50
+  },
+  "errors": 4,
+  "advisories": 8,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.16889467816180773
+ },
+ "stats": {
+  "cite_cmds_live": 39,
+  "cite_keys_live": 61,
+  "cite_with_optarg_or_star": 12,
+  "cite_keys_outside_grammar": 7,
+  "other_cite_cmds": 0,
+  "labels_live": 51,
+  "labels_outside_grammar": 0,
+  "refs_live": 146,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 5,
+  "float_envs": 23,
+  "cite_cmds_annotated": 20,
+  "cite_keys_annotated": 20,
+  "ids_annotated": 46,
+  "refs_annotated": 138,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 5,
+  "leaks_reverted": 8,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "Manuscript.tex",
+   "line": 118,
+   "token": "@ref(eq:fractional-time-heat)",
+   "wrapper": "?",
+   "context": "\\noindent {As mentioned above (\\ref{eq:fractional-time-heat}) has mild solution given by the stochastic convolution}"
+  },
+  {
+   "file": "Manuscript.tex",
+   "line": 166,
+   "token": "@ref(eq:stochastic-convolution)",
+   "wrapper": "?",
+   "context": "\\begin{proof} {By (\\ref{eq:stochastic-convolution}) we have that"
+  },
+  {
+   "file": "Manuscript.tex",
+   "line": 668,
+   "token": "@ref(thm:spectral-convergence)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorem \\ref{thm:spectral-convergence}] Let $N > M$. Clearly $\\Tilde{X}_N(t) - \\Tilde{X}_M(t) = \\sum_{k = M + 1}^{N} c_k(t) e_k$. Using L"
+  },
+  {
+   "file": "Manuscript.tex",
+   "line": 729,
+   "token": "@ref(thm-convergence)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorem \\ref{thm-convergence}] We divide the proof into four parts. In Part 1 we consider the case where $\\gamma > m + \\frac{3}{2}$. In P"
+  },
+  {
+   "file": "Manuscript.tex",
+   "line": 876,
+   "token": "@ref(lem:projection-computation)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Lemma \\ref{lem:projection-computation}] First observe that"
+  },
+  {
+   "file": "Manuscript.tex",
+   "line": 926,
+   "token": "@ref(lem:boundedness-p0)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Lemma \\ref{lem:boundedness-p0}] Let $h(s) = g(s) + \\alpha f_{t_n}(s)$, where $g \\in \\mathcal{P}_0(\\mathcal{I})$, and $f_t(s) = (t - s)^{\\"
+  },
+  {
+   "file": "Manuscript.tex",
+   "line": 958,
+   "token": "@ref(cor:opt-rate-balancing)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Corollary \\ref{cor:opt-rate-balancing}]"
+  },
+  {
+   "file": "Manuscript.tex",
+   "line": 1036,
+   "token": "@ref(cor:comp-cost)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Corollary \\ref{cor:comp-cost}]"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1001",
+   "name": "fig:constant",
+   "file": "Manuscript.xtex",
+   "line": 485,
+   "message": "identifier `fig:constant` is already declared",
+   "classification": "real: \\label{fig:constant} appears 5x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:constant",
+   "file": "Manuscript.xtex",
+   "line": 490,
+   "message": "identifier `fig:constant` is already declared",
+   "classification": "real: \\label{fig:constant} appears 5x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:constant",
+   "file": "Manuscript.xtex",
+   "line": 521,
+   "message": "identifier `fig:constant` is already declared",
+   "classification": "real: \\label{fig:constant} appears 5x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:constant",
+   "file": "Manuscript.xtex",
+   "line": 526,
+   "message": "identifier `fig:constant` is already declared",
+   "classification": "real: \\label{fig:constant} appears 5x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:constant",
+   "file": "Manuscript.xtex",
+   "line": 473,
+   "message": "identifier `fig:constant` is already declared by a `\\label{fig:constant}` in the source",
+   "classification": "real: \\label{fig:constant} appears 5x in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.057766,
+ "bibliography": {
+  "state": "complete",
+  "entries": 50
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,57 @@
+{
+ "coverage": 0.029478,
+ "bibliography": {
+  "state": "complete",
+  "entries": 45
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "tbl:vieta_accuracy",
+   "span": {
+    "file": "swift_notes.xtex",
+    "offset": 11819,
+    "length": 18,
+    "line": 151,
+    "column": 117
+   },
+   "message": "identifier `tbl:vieta_accuracy` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "swift_notes.xtex",
+    "offset": 12587,
+    "length": 23,
+    "line": 154,
+    "column": 120
+   },
+   "message": "`@id(tbl:vieta_accuracy)` is inside an argument of `\\centering`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "swift_notes.xtex",
+    "offset": 26165,
+    "length": 22,
+    "line": 284,
+    "column": 44
+   },
+   "message": "`@id(tbl:heston_params)` is inside an argument of `\\centering`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

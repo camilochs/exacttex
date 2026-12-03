@@ -1,0 +1,87 @@
+{
+ "paper": "2210.03463",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 42786,
+   "chars_after": 42748,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "supplemental.tex",
+   "chars_before": 38279,
+   "chars_after": 38189,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 2,
+ "chars_before": 81065,
+ "chars_after": 80937,
+ "delta_pct": -0.1578979830999815,
+ "unrepaired": {
+  "chars_after": 80937,
+  "chars_before": 81065,
+  "converted_files": 2,
+  "check_exit": 1,
+  "coverage": 0.047799,
+  "bibliography": {
+   "state": "complete",
+   "entries": 31
+  },
+  "errors": 1,
+  "advisories": 0,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.1578979830999815
+ },
+ "stats": {
+  "cite_cmds_live": 62,
+  "cite_keys_live": 74,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 2,
+  "other_cite_cmds": 0,
+  "labels_live": 44,
+  "labels_outside_grammar": 0,
+  "refs_live": 64,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 10,
+  "cite_cmds_annotated": 59,
+  "cite_keys_annotated": 69,
+  "ids_annotated": 44,
+  "refs_annotated": 64,
+  "inputs_root": 1,
+  "inputs_imported": 1,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 1,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [
+  {
+   "code": "XT1005",
+   "name": "WilburnEddy_remote20",
+   "file": "main.xtex",
+   "line": 343,
+   "message": "citation key `WilburnEddy_remote20` is not in the bibliography",
+   "classification": "real: key absent from every .bib in the paper",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.047466,
+ "bibliography": {
+  "state": "complete",
+  "entries": 31
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

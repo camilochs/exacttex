@@ -1,0 +1,410 @@
+{
+ "paper": "2302.09060",
+ "main": "quantum-template.tex",
+ "files": [
+  {
+   "file": "quantum-template.tex",
+   "chars_before": 129054,
+   "chars_after": 129000,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 129054,
+ "chars_after": 129000,
+ "delta_pct": -0.041842949463015484,
+ "unrepaired": {
+  "chars_after": 128952,
+  "chars_before": 129054,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.011016,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "the document declares no bibliography"
+  },
+  "errors": 0,
+  "advisories": 2,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.07903668231902924
+ },
+ "stats": {
+  "cite_cmds_live": 63,
+  "cite_keys_live": 94,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 20,
+  "other_cite_cmds": 0,
+  "labels_live": 49,
+  "labels_outside_grammar": 15,
+  "refs_live": 84,
+  "refs_outside_grammar": 41,
+  "other_ref_cmds": 26,
+  "float_envs": 8,
+  "cite_cmds_annotated": 30,
+  "cite_keys_annotated": 34,
+  "ids_annotated": 18,
+  "refs_annotated": 26,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 46,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "quantum-template.tex",
+   "line": 645,
+   "token": "@cite(Sania2014)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}[\\cite{Sania2014}]"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 698,
+   "token": "@cite(DiVincenzo-2002a)",
+   "wrapper": "?",
+   "context": "Secondly, it is well-known that every bipartite state can be converted into a Werner state when Alice and Bob simultaneously apply one of twelve random Clifford"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 701,
+   "token": "@cite(Cavalcanti-2017a)",
+   "wrapper": "?",
+   "context": "\\textit{Conclusions -- }  In this work we studied the shared randomness cost $\\gamma(\\rho_{AB})$ for simulating c-to-cq channels built using $\\rho_{AB}$. We cha"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 733,
+   "token": "@ref(appendixA)",
+   "wrapper": "?",
+   "context": "In section~\\ref{appendixA} we establish a detailed geometrical connection between our problem and the analysis of zonotopes, a special type of convex polytope."
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 735,
+   "token": "@ref(appendixB)",
+   "wrapper": "?",
+   "context": "In section~\\ref{appendixB}, we prove prop.~\\ref{Prop:Main} and cor.~\\ref{Cor: Main} of the main text related to the first geometric inequality - the circumradiu"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 735,
+   "token": "@ref(Prop:Main)",
+   "wrapper": "?",
+   "context": "In section~\\ref{appendixB}, we prove prop.~\\ref{Prop:Main} and cor.~\\ref{Cor: Main} of the main text related to the first geometric inequality - the circumradiu"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 736,
+   "token": "@ref(appendixD)",
+   "wrapper": "?",
+   "context": "In section~\\ref{appendixD}, we connect our problem to the zonotope approximation problems and thm~\\ref{thm:SC lowerbound} and thm~\\ref{thm: zonotope approx} are"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 738,
+   "token": "@ref(appendixC)",
+   "wrapper": "?",
+   "context": "In section~\\ref{appendixC}, we provide an optimization-based criterion for the computation of the compatibility radius $R(\\{ \\Pi_{\\lambda}\\})$ for a given $\\{ \\"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 740,
+   "token": "@ref(appendixE)",
+   "wrapper": "?",
+   "context": "In section~\\ref{appendixE}, we give special examples of symmetric POVMs and calculate their compatibility region $\\mathfrak{m}_{\\{ \\Pi_{\\lambda}\\}}$ and compati"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 741,
+   "token": "@ref(appendixF)",
+   "wrapper": "?",
+   "context": "\\\\In section~\\ref{appendixF}, we establish the connection shared randomness cost in unsteerable state and compatible measurements."
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 743,
+   "token": "@ref(appendixG)",
+   "wrapper": "?",
+   "context": "Finally, in section~\\ref{appendixG}, we provide evidence and conjecture that the simulation cost of noisy spin measurements (PVMs) might be strictly smaller tha"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 745,
+   "token": "@id(appendixA)",
+   "wrapper": "?",
+   "context": "\\label{appendixA}"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 772,
+   "token": "@id(pro:constrained)",
+   "wrapper": "?",
+   "context": "\\label{pro:constrained}"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 773,
+   "token": "@cite(scott2016)",
+   "wrapper": "?",
+   "context": "The \\textit{constrained zonotope} $\\mathfrak{m}_{\\{ \\Pi_{\\lambda}\\}}:=\\left\\{2\\sum_{\\lambda}q_{\\lambda}\\alpha_{\\lambda}\\eta_{\\lambda}\\hat{n}_{\\lambda}\\bigg| 0\\l"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 776,
+   "token": "@id(pro:projected)",
+   "wrapper": "?",
+   "context": "\\label{pro:projected}"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 782,
+   "token": "@ref(appendixC)",
+   "wrapper": "?",
+   "context": "\\item Analytically, when computing the compatibility radius $R(\\{ \\Pi_{\\lambda}\\})= \\inf_{\\substack{|\\vec{c}|=1, -1\\le c_0\\le 1}}\\sum_{\\lambda}|\\alpha_{\\lambda}"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 814,
+   "token": "@ref(Prop:Main)",
+   "wrapper": "section",
+   "context": "\\section{Proof of proposition~\\ref{Prop:Main}, and Corollary~\\ref{Cor: Main}}"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 815,
+   "token": "@id(appendixB)",
+   "wrapper": "?",
+   "context": "\\label{appendixB}"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 816,
+   "token": "@cite(Murray1979)",
+   "wrapper": "?",
+   "context": "\\yujie Here we sketch the proof of the circumradius\u2013inradius inequality for an $n$-simplex, following Murray \\cite{Murray1979}. As noted in the remark below, th"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 818,
+   "token": "@cite(Murray1979)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}[The circumradius-inradius inequality\\cite{Murray1979}] The inradius $r$ of an arbitrary $n$-simplex is at least $n$ times less than it circumradiu"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 819,
+   "token": "@id(lem:nsimplex)",
+   "wrapper": "?",
+   "context": "\\label{lem:nsimplex}"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 841,
+   "token": "@id(Prop:Main)",
+   "wrapper": "?",
+   "context": "\\label{Prop:Main}"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 846,
+   "token": "@ref(lem:nsimplex)",
+   "wrapper": "?",
+   "context": "To apply Lemma~\\ref{lem:nsimplex}, we begin with the planar case.  Given any three-outcome POVM $\\{ \\Pi_{\\lambda}\\}_{i=1}^3$, observe that the set $\\mf{m}_{\\{ \\"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 860,
+   "token": "@id(appendixD)",
+   "wrapper": "?",
+   "context": "\\label{appendixD}"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 863,
+   "token": "@id(prop:Bourgain1989)",
+   "wrapper": "?",
+   "context": "\\label{prop:Bourgain1989}"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 864,
+   "token": "@cite(Bourgain1989)",
+   "wrapper": "?",
+   "context": "\\yujie [proposition 6.6 \\cite{Bourgain1989}] \\blk For any zonotope generated by $2n$ line segments $\\{\\pm\\alpha_{\\lambda} \\hat{n}_{\\lambda}\\}$ with $\\sum_{\\lamb"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 873,
+   "token": "@cite(Bourgain1989)",
+   "wrapper": "?",
+   "context": "The proof is given in detail in \\cite{Bourgain1989}  based on inequalities obtained from spherical harmonic expansion of these quantities."
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 888,
+   "token": "@ref(prop:Bourgain1989)",
+   "wrapper": "?",
+   "context": "(see Eq. \\eqref{eq:symradius} for the derivation of the last equality).  From Lemma~\\ref{prop:Bourgain1989}, we have a lower bound on"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 918,
+   "token": "@cite(siegel2023)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}[\\yujie Theorem 1 \\cite{siegel2023} \\blk]"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 919,
+   "token": "@id(Prop:lb-Bourgain_SM)",
+   "wrapper": "?",
+   "context": "\\label{Prop:lb-Bourgain_SM}"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 927,
+   "token": "@ref(Prop:lb-Bourgain_SM)",
+   "wrapper": "?",
+   "context": "\\noindent  Since $\\inf_{\\hat{x}}\\sum_{\\lambda=1}^n\\alpha_{\\lambda} |(\\hat{x}\\cdot\\hat{n}_{\\lambda})|\\le \\sum_{\\lambda=1}^n \\alpha_{\\lambda}\\int |(\\hat{x}\\cdot\\h"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 945,
+   "token": "@id(appendixC)",
+   "wrapper": "?",
+   "context": "\\label{appendixC}"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 946,
+   "token": "@cite(Nguyen2019)",
+   "wrapper": "?",
+   "context": "\\yujie The following proposition is closely related to theorem 1 in \\cite{Nguyen2019} for quantum steering for bipartite state. \\blk"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 1041,
+   "token": "@ref(appendixA)",
+   "wrapper": "?",
+   "context": "As discussed in Section~\\ref{appendixA}, the compatible region is a convex zonotope. Instead of running over all hyperplane boundaries given by operator $C=c_0\\"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 1041,
+   "token": "@cite(Nguyen2019)",
+   "wrapper": "?",
+   "context": "As discussed in Section~\\ref{appendixA}, the compatible region is a convex zonotope. Instead of running over all hyperplane boundaries given by operator $C=c_0\\"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 1057,
+   "token": "@id(appendixE)",
+   "wrapper": "?",
+   "context": "\\label{appendixE}"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 1146,
+   "token": "@id(tab:my_label)",
+   "wrapper": "?",
+   "context": "\\label{tab:my_label}"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 1153,
+   "token": "@id(fig:planar)",
+   "wrapper": "?",
+   "context": "\\label{fig:planar}"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 1232,
+   "token": "@id(appendixF)",
+   "wrapper": "?",
+   "context": "\\label{appendixF}"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 1235,
+   "token": "@cite(Uola2014,Quintino2014)",
+   "wrapper": "?",
+   "context": "It is well known that a noisy two-qubit Werner state is unsteerable under projective measurements (PVMs) iff the corresponding family of noisy qubit spin observ"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 1235,
+   "token": "@cite(Uola2014,Quintino2014)",
+   "wrapper": "?",
+   "context": "It is well known that a noisy two-qubit Werner state is unsteerable under projective measurements (PVMs) iff the corresponding family of noisy qubit spin observ"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 1302,
+   "token": "@id(appendixG)",
+   "wrapper": "?",
+   "context": "\\label{appendixG}"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 1359,
+   "token": "@ref(appendixC)",
+   "wrapper": "?",
+   "context": "First, we used the criteria for computing the compatible radius $R(\\{\\Pi_{\\lambda}\\})$ in appendix~\\ref{appendixC} to obtain a close form expression:"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 1406,
+   "token": "@ref(appendixF)",
+   "wrapper": "?",
+   "context": "The linearly independence of $\\{\\Pi_{\\lambda}\\}$ implies $\\sum_ap_{a|\\lambda}=1$, thus $\\{M^r_a\\}_a$ can be simultaneous simulated by $\\{\\Pi_{\\lambda}\\}$, and t"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 1415,
+   "token": "@id(thm:planar_SM)",
+   "wrapper": "?",
+   "context": "\\label{thm:planar_SM}"
+  },
+  {
+   "file": "quantum-template.tex",
+   "line": 1451,
+   "token": "@ref(eq:lp-r)",
+   "wrapper": "?",
+   "context": "\\ref{eq:lp-r} to shift the element $p_{a|\\lambda}$ in row $a$ by:"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.011012,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "the document declares no bibliography"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "quantum-template.xtex",
+    "offset": 5884,
+    "length": 13,
+    "line": 124,
+    "column": 542
+   },
+   "message": "citation checking unavailable: the document declares no bibliography",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,180 @@
+{
+ "coverage": 0.01999,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`neuromorphic_computing.bib` did not parse \u2014 an entry delimiter `{` opened at line 6587 is never closed"
+ },
+ "diagnostics": [
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "equation",
+   "name": "eq:placement",
+   "span": {
+    "file": "sections/reliability.xtex",
+    "offset": 4381,
+    "length": 17,
+    "line": 62,
+    "column": 5
+   },
+   "message": "identifier `eq:placement` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "sections/reliability.xtex",
+      "offset": 4080,
+      "length": 17,
+      "line": 54,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "sections/conclusions.xtex",
+    "offset": 2065,
+    "length": 16,
+    "line": 19,
+    "column": 90
+   },
+   "message": "citation checking unavailable: `neuromorphic_computing.bib` did not parse \u2014 an entry delimiter `{` opened at line 6587 is never closed",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "import",
+   "span": {
+    "file": "cal19a.xtex",
+    "offset": 22060,
+    "length": 33,
+    "line": 516,
+    "column": 2
+   },
+   "message": "`@import(\"sections/abstract.xtex\")` is inside an argument of `\\IEEEtitleabstractindextext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sections/conclusions.xtex",
+    "offset": 295,
+    "length": 19,
+    "line": 6,
+    "column": 28
+   },
+   "message": "`@cite(song2018high)` is inside an argument of `\\mr`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sections/evaluation.xtex",
+    "offset": 1741,
+    "length": 20,
+    "line": 40,
+    "column": 85
+   },
+   "message": "`@cite(lee2019system)` is inside an argument of `\\mr`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sections/evaluation.xtex",
+    "offset": 1775,
+    "length": 24,
+    "line": 40,
+    "column": 119
+   },
+   "message": "`@cite(balaji2019mapping)` is inside an argument of `\\mr`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sections/evaluation.xtex",
+    "offset": 1897,
+    "length": 18,
+    "line": 40,
+    "column": 241
+   },
+   "message": "`@ref(fig:tradeoff)` is inside an argument of `\\mr`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sections/reliability.xtex",
+    "offset": 190,
+    "length": 18,
+    "line": 2,
+    "column": 186
+   },
+   "message": "`@cite(gao2017nbti)` is inside an argument of `\\mr`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sections/background.xtex",
+    "offset": 1466,
+    "length": 23,
+    "line": 10,
+    "column": 143
+   },
+   "message": "`@cite(grun2010analysis)` is inside an argument of `\\mr`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sections/background.xtex",
+    "offset": 3690,
+    "length": 22,
+    "line": 35,
+    "column": 53
+   },
+   "message": "`@ref(fig:overview_pcm)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

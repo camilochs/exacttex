@@ -1,0 +1,393 @@
+{
+ "coverage": 0.020734,
+ "bibliography": {
+  "state": "complete",
+  "entries": 97
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 13639,
+    "length": 26,
+    "line": 105,
+    "column": 15
+   },
+   "message": "`@id(table:best_candidates)` is inside an argument of `\\tablecaption`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "main.xtex",
+    "offset": 19310,
+    "length": 18,
+    "line": 200,
+    "column": 61
+   },
+   "message": "`@citet(mocnik2018)` is inside an argument of `\\tablenotetext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "main.xtex",
+    "offset": 19334,
+    "length": 21,
+    "line": 200,
+    "column": 85
+   },
+   "message": "`@citet(malavolta2018)` is inside an argument of `\\tablenotetext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "main.xtex",
+    "offset": 19365,
+    "length": 16,
+    "line": 200,
+    "column": 116
+   },
+   "message": "`@citet(dai2017b)` is inside an argument of `\\tablenotetext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 33419,
+    "length": 31,
+    "line": 270,
+    "column": 15
+   },
+   "message": "`@id(table:InjectionTesttargets)` is inside an argument of `\\tablecaption`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 47669,
+    "length": 26,
+    "line": 347,
+    "column": 15
+   },
+   "message": "`@id(table:phasefit_param0)` is inside an argument of `\\tablecaption`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "main.xtex",
+    "offset": 50315,
+    "length": 17,
+    "line": 391,
+    "column": 32
+   },
+   "message": "`@citet(bryan2012)` is inside an argument of `\\tablenotetext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "main.xtex",
+    "offset": 50365,
+    "length": 21,
+    "line": 392,
+    "column": 32
+   },
+   "message": "`@citet(malavolta2018)` is inside an argument of `\\tablenotetext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "main.xtex",
+    "offset": 50419,
+    "length": 17,
+    "line": 393,
+    "column": 32
+   },
+   "message": "`@citet(smith2014)` is inside an argument of `\\tablenotetext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "main.xtex",
+    "offset": 50469,
+    "length": 18,
+    "line": 394,
+    "column": 32
+   },
+   "message": "`@citet(maxted2015)` is inside an argument of `\\tablenotetext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "main.xtex",
+    "offset": 50594,
+    "length": 18,
+    "line": 395,
+    "column": 106
+   },
+   "message": "`@citet(claret2011)` is inside an argument of `\\tablenotetext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "main.xtex",
+    "offset": 50645,
+    "length": 16,
+    "line": 396,
+    "column": 32
+   },
+   "message": "`@citet(dai2017b)` is inside an argument of `\\tablenotetext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "main.xtex",
+    "offset": 50694,
+    "length": 18,
+    "line": 397,
+    "column": 32
+   },
+   "message": "`@citet(mocnik2018)` is inside an argument of `\\tablenotetext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 51157,
+    "length": 25,
+    "line": 405,
+    "column": 15
+   },
+   "message": "`@id(table:phasefit_param)` is inside an argument of `\\tablecaption`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "main.xtex",
+    "offset": 54439,
+    "length": 18,
+    "line": 449,
+    "column": 32
+   },
+   "message": "`@citet(grziwa2016)` is inside an argument of `\\tablenotetext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "main.xtex",
+    "offset": 54490,
+    "length": 17,
+    "line": 450,
+    "column": 32
+   },
+   "message": "`@citet(brahm2015)` is inside an argument of `\\tablenotetext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "main.xtex",
+    "offset": 54540,
+    "length": 17,
+    "line": 451,
+    "column": 32
+   },
+   "message": "`@citet(rabus2016)` is inside an argument of `\\tablenotetext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "main.xtex",
+    "offset": 54590,
+    "length": 21,
+    "line": 452,
+    "column": 32
+   },
+   "message": "`@citet(eigmuller2017)` is inside an argument of `\\tablenotetext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "main.xtex",
+    "offset": 54718,
+    "length": 18,
+    "line": 453,
+    "column": 106
+   },
+   "message": "`@citet(claret2011)` is inside an argument of `\\tablenotetext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 76983,
+    "length": 30,
+    "line": 562,
+    "column": 15
+   },
+   "message": "`@id(table:secondaryeclp_param)` is inside an argument of `\\tablecaption`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "main.xtex",
+    "offset": 79366,
+    "length": 16,
+    "line": 606,
+    "column": 32
+   },
+   "message": "`@citet(dai2017a)` is inside an argument of `\\tablenotetext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "main.xtex",
+    "offset": 79415,
+    "length": 20,
+    "line": 607,
+    "column": 32
+   },
+   "message": "`@citet(sinukoff2017)` is inside an argument of `\\tablenotetext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "main.xtex",
+    "offset": 79468,
+    "length": 17,
+    "line": 608,
+    "column": 32
+   },
+   "message": "`@citet(rabus2016)` is inside an argument of `\\tablenotetext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "main.xtex",
+    "offset": 79523,
+    "length": 18,
+    "line": 609,
+    "column": 37
+   },
+   "message": "`@citet(claret2011)` is inside an argument of `\\tablenotetext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

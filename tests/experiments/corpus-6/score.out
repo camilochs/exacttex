@@ -1,0 +1,21 @@
+transport: 577 of 577 files byte-identical; 577 with no diagnostic
+readers: 43 items, agree on 42, Cohen's kappa 0.94; a {'defect': 31, 'not a defect': 12}; b {'defect': 32, 'not a defect': 11}
+adoption: 200 papers, 405 of 405 files converted; 5806 identifiers, 7596 references, 9348 citations, 205 imports written; emitted: identical 321; emitted: identical but for the extension an import writes 25
+check: 18 of 200 papers refused; 0 not checked
+   advisory: a defect the build is not stopped for                records   23  distinct    9  papers   6
+   advisory: the document is right                                records   19  distinct   10  papers   3
+   error: a defect of the published paper                         records   33  distinct   23  papers  18
+   error: a false positive of the compiler                        records    1  distinct    1  papers   1
+distinct errors that are defects: 23 of 24 (95.8%, Wilson 95% 79.8 to 99.3)
+advisory: a defect the build is not stopped for:
+    1702.04164 XT2007 fig:detailedlocalsearch 1
+    1807.08932 XT2007 eq:covarianceSettings 22
+    1807.08932 XT2007 eq:gravityFieldScience 25
+    1807.08932 XT2007 eq:measErrors 15
+    1807.08932 XT2007 eq:numericalResults 12
+    2003.02567 XT2007 tab:funit 10
+    2207.10772 XT2006 Info-BackGroud-EstMethod 3
+    2406.18531 XT2007 alg:NGSC 13
+    2502.10094 XT2007 sec:LIFspikessimulation 42
+error: a false positive of the compiler:
+    1607.08116 XT1020 PCM 26

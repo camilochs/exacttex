@@ -1,0 +1,120 @@
+{
+ "paper": "1507.02257",
+ "main": "poincare-extension.tex",
+ "files": [
+  {
+   "file": "poincare-extension.tex",
+   "chars_before": 92954,
+   "chars_after": 92798,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 92954,
+ "chars_after": 92798,
+ "delta_pct": -0.16782494567205283,
+ "unrepaired": {
+  "chars_after": 92798,
+  "chars_before": 92954,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.023072,
+  "bibliography": {
+   "state": "complete",
+   "entries": 19
+  },
+  "errors": 0,
+  "advisories": 7,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.16782494567205283
+ },
+ "stats": {
+  "cite_cmds_live": 12,
+  "cite_keys_live": 12,
+  "cite_with_optarg_or_star": 2,
+  "cite_keys_outside_grammar": 1,
+  "other_cite_cmds": 6,
+  "labels_live": 52,
+  "labels_outside_grammar": 0,
+  "refs_live": 33,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 50,
+  "float_envs": 1,
+  "cite_cmds_annotated": 2,
+  "cite_keys_annotated": 2,
+  "ids_annotated": 52,
+  "refs_annotated": 33,
+  "inputs_root": 6,
+  "inputs_imported": 0,
+  "inputs_left": 6,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 7,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "poincare-extension.tex",
+   "line": 1021,
+   "token": "@cite(Kisil06a)",
+   "wrapper": "citelist",
+   "context": "elliptic, parabolic and hyperbolic cases \\citelist{\\cite{Kisil06a}"
+  },
+  {
+   "file": "poincare-extension.tex",
+   "line": 1726,
+   "token": "@cite(Pimenov65a)",
+   "wrapper": "?",
+   "context": "geometries~\\citelist{\\cite[Apps.~A--B]{Yaglom79} \\cite{Pimenov65a}}."
+  },
+  {
+   "file": "poincare-extension.tex",
+   "line": 1734,
+   "token": "@cite(FillmoreSpringer90a)",
+   "wrapper": "?",
+   "context": "known~\\citelist{\\amscite{Cnops02a}*{(4.12)} \\cite{FillmoreSpringer90a}"
+  },
+  {
+   "file": "poincare-extension.tex",
+   "line": 1747,
+   "token": "@cite(FillmoreSpringer90a)",
+   "wrapper": "?",
+   "context": "\\cite{FillmoreSpringer90a} \\amscite{Schwerdtfeger79a}*{\\S~1.1}"
+  },
+  {
+   "file": "poincare-extension.tex",
+   "line": 1759,
+   "token": "@cite(FillmoreSpringer90a)",
+   "wrapper": "?",
+   "context": "\\cite{FillmoreSpringer90a} \\cite{Kisil12a} \\cite{Kisil06a}}. To"
+  },
+  {
+   "file": "poincare-extension.tex",
+   "line": 1759,
+   "token": "@cite(Kisil12a)",
+   "wrapper": "?",
+   "context": "\\cite{FillmoreSpringer90a} \\cite{Kisil12a} \\cite{Kisil06a}}. To"
+  },
+  {
+   "file": "poincare-extension.tex",
+   "line": 1759,
+   "token": "@cite(Kisil06a)",
+   "wrapper": "?",
+   "context": "\\cite{FillmoreSpringer90a} \\cite{Kisil12a} \\cite{Kisil06a}}. To"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.023072,
+ "bibliography": {
+  "state": "complete",
+  "entries": 19
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

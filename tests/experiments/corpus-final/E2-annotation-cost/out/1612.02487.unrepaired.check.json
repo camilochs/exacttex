@@ -1,0 +1,105 @@
+{
+ "coverage": 0.022426,
+ "bibliography": {
+  "state": "complete",
+  "entries": 39
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:overview_ui",
+   "span": {
+    "file": "evaluation.xtex",
+    "offset": 2439,
+    "length": 15,
+    "line": 21,
+    "column": 59
+   },
+   "message": "identifier `fig:overview_ui` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:overview_flow",
+   "span": {
+    "file": "method.xtex",
+    "offset": 271,
+    "length": 17,
+    "line": 4,
+    "column": 11
+   },
+   "message": "identifier `fig:overview_flow` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:overview_ui",
+   "span": {
+    "file": "method.xtex",
+    "offset": 508,
+    "length": 15,
+    "line": 4,
+    "column": 248
+   },
+   "message": "identifier `fig:overview_ui` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:overview_ui",
+   "span": {
+    "file": "method.xtex",
+    "offset": 6249,
+    "length": 15,
+    "line": 70,
+    "column": 140
+   },
+   "message": "identifier `fig:overview_ui` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "introduction.xtex",
+    "offset": 52,
+    "length": 20,
+    "line": 3,
+    "column": 18
+   },
+   "message": "`@id(fig:overview_ui)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "introduction.xtex",
+    "offset": 151,
+    "length": 22,
+    "line": 5,
+    "column": 18
+   },
+   "message": "`@id(fig:overview_flow)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

@@ -1,0 +1,553 @@
+{
+ "coverage": 0.024536,
+ "bibliography": {
+  "state": "complete",
+  "entries": 64
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "equation",
+   "name": "eq::dynamics_general",
+   "span": {
+    "file": "main.xtex",
+    "offset": 34941,
+    "length": 20,
+    "line": 291,
+    "column": 82
+   },
+   "message": "identifier `eq::dynamics_general` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "equation",
+   "name": "eq::dynamics_general",
+   "span": {
+    "file": "main.xtex",
+    "offset": 35769,
+    "length": 20,
+    "line": 303,
+    "column": 34
+   },
+   "message": "identifier `eq::dynamics_general` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "equation",
+   "name": "eq::dynamics_general",
+   "span": {
+    "file": "main.xtex",
+    "offset": 53550,
+    "length": 20,
+    "line": 504,
+    "column": 39
+   },
+   "message": "identifier `eq::dynamics_general` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "equation",
+   "name": "eq::augmented",
+   "span": {
+    "file": "main.xtex",
+    "offset": 70626,
+    "length": 13,
+    "line": 700,
+    "column": 37
+   },
+   "message": "identifier `eq::augmented` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "equation",
+   "name": "eq::cbf_two_states",
+   "span": {
+    "file": "main.xtex",
+    "offset": 108065,
+    "length": 18,
+    "line": 1119,
+    "column": 270
+   },
+   "message": "identifier `eq::cbf_two_states` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "equation",
+   "name": "eq::cbf_two_states",
+   "span": {
+    "file": "main.xtex",
+    "offset": 108793,
+    "length": 18,
+    "line": 1124,
+    "column": 124
+   },
+   "message": "identifier `eq::cbf_two_states` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 33054,
+    "length": 25,
+    "line": 275,
+    "column": 1
+   },
+   "message": "`@id(eq::dynamics_general)` is inside an argument of `\\eqn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 35544,
+    "length": 23,
+    "line": 297,
+    "column": 3
+   },
+   "message": "`@id(eq::cbf_derivative)` is inside an argument of `\\eqn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 36932,
+    "length": 27,
+    "line": 319,
+    "column": 3
+   },
+   "message": "`@id(eq::hobcf_intersection)` is inside an argument of `\\eqn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 37599,
+    "length": 30,
+    "line": 326,
+    "column": 7
+   },
+   "message": "`@id(eq::hobcf_cbf_derivatrive)` is inside an argument of `\\eqn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 38207,
+    "length": 30,
+    "line": 332,
+    "column": 3
+   },
+   "message": "`@id(eq::linear_classK_example)` is inside an argument of `\\eqn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 41915,
+    "length": 23,
+    "line": 388,
+    "column": 1
+   },
+   "message": "`@id(eq::Theta_dynamics)` is inside an argument of `\\eqn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 43277,
+    "length": 33,
+    "line": 410,
+    "column": 5
+   },
+   "message": "`@id(eq::cbf_control_intersection)` is inside an argument of `\\eqn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 53812,
+    "length": 18,
+    "line": 507,
+    "column": 1
+   },
+   "message": "`@id(eq::augmented)` is inside an argument of `\\eqn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 55627,
+    "length": 35,
+    "line": 539,
+    "column": 1
+   },
+   "message": "`@id(eq::rtcbf_derivative_condition)` is inside an argument of `\\eqn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 72303,
+    "length": 32,
+    "line": 727,
+    "column": 9
+   },
+   "message": "`@id(eq::comparison_system_rtcbf)` is inside an argument of `\\eqn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 73776,
+    "length": 24,
+    "line": 735,
+    "column": 14
+   },
+   "message": "`@id(eq::construct_alpha)` is inside an argument of `\\eqn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 80080,
+    "length": 27,
+    "line": 783,
+    "column": 1
+   },
+   "message": "`@id(eq::alpha_minimum_norm)` is inside an argument of `\\eqn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 80175,
+    "length": 23,
+    "line": 788,
+    "column": 1
+   },
+   "message": "`@id(eq::u_special_case)` is inside an argument of `\\eqn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 81220,
+    "length": 27,
+    "line": 810,
+    "column": 1
+   },
+   "message": "`@id(eq::thm3_diff_equation)` is inside an argument of `\\eqn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 92424,
+    "length": 22,
+    "line": 907,
+    "column": 1
+   },
+   "message": "`@id(eq::nu_trajectory)` is inside an argument of `\\eqn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 93431,
+    "length": 26,
+    "line": 918,
+    "column": 3
+   },
+   "message": "`@id(eq::sampled_data_rule)` is inside an argument of `\\eqn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 94319,
+    "length": 28,
+    "line": 931,
+    "column": 3
+   },
+   "message": "`@id(eq::nu_final_derivative)` is inside an argument of `\\eqn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 96828,
+    "length": 29,
+    "line": 973,
+    "column": 1
+   },
+   "message": "`@id(eq::nu_final_lower_bound)` is inside an argument of `\\eqn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 101604,
+    "length": 29,
+    "line": 1065,
+    "column": 1
+   },
+   "message": "`@id(eq::dynamics_multi_agent)` is inside an argument of `\\eqn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 107117,
+    "length": 23,
+    "line": 1108,
+    "column": 229
+   },
+   "message": "`@id(eq::cbf_two_states)` is inside an argument of `\\eqn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 109778,
+    "length": 26,
+    "line": 1133,
+    "column": 1
+   },
+   "message": "`@id(eq::allowed_halfspace)` is inside an argument of `\\eqn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 111799,
+    "length": 14,
+    "line": 1162,
+    "column": 1
+   },
+   "message": "`@id(eq::rho_d)` is inside an argument of `\\eqn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 114870,
+    "length": 18,
+    "line": 1191,
+    "column": 1
+   },
+   "message": "`@id(eq::rho_theta)` is inside an argument of `\\eqn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 116915,
+    "length": 14,
+    "line": 1206,
+    "column": 1
+   },
+   "message": "`@id(eq::trust)` is inside an argument of `\\eqn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 118355,
+    "length": 18,
+    "line": 1224,
+    "column": 5
+   },
+   "message": "`@id(eq::alpha_dot)` is inside an argument of `\\eqn`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 123748,
+    "length": 32,
+    "line": 1263,
+    "column": 174
+   },
+   "message": "`@ref(algo::rt_cbf_point_optimal)` is inside an argument of `\\small`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 127493,
+    "length": 22,
+    "line": 1303,
+    "column": 273
+   },
+   "message": "`@ref(fig::acc_barrier)` is inside an argument of `\\small`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 135662,
+    "length": 20,
+    "line": 1385,
+    "column": 220
+   },
+   "message": "`@ref(fig::scenario1)` is inside an argument of `\\small`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

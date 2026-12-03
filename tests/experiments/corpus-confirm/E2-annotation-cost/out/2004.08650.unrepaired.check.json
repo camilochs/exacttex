@@ -1,0 +1,415 @@
+{
+ "coverage": 0.039925,
+ "bibliography": {
+  "state": "complete",
+  "entries": 25
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "tbl:jackel_clamping_1",
+   "span": {
+    "file": "arb_free_interpolation.xtex",
+    "offset": 34302,
+    "length": 21,
+    "line": 328,
+    "column": 226
+   },
+   "message": "identifier `tbl:jackel_clamping_1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:jaeckel_decf_dens",
+   "span": {
+    "file": "arb_free_interpolation.xtex",
+    "offset": 36135,
+    "length": 21,
+    "line": 338,
+    "column": 667
+   },
+   "message": "identifier `fig:jaeckel_decf_dens` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "tbl:jackel_clamping_1",
+   "span": {
+    "file": "arb_free_interpolation.xtex",
+    "offset": 37760,
+    "length": 21,
+    "line": 354,
+    "column": 129
+   },
+   "message": "identifier `tbl:jackel_clamping_1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "tbl:jackel_clamping_1",
+   "span": {
+    "file": "arb_free_interpolation.xtex",
+    "offset": 39442,
+    "length": 21,
+    "line": 381,
+    "column": 43
+   },
+   "message": "identifier `tbl:jackel_clamping_1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:jaeckel_inc_vol",
+   "span": {
+    "file": "arb_free_interpolation.xtex",
+    "offset": 40090,
+    "length": 19,
+    "line": 381,
+    "column": 691
+   },
+   "message": "identifier `fig:jaeckel_inc_vol` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "tbl:jackel_clamping_1",
+   "span": {
+    "file": "arb_free_interpolation.xtex",
+    "offset": 41224,
+    "length": 21,
+    "line": 391,
+    "column": 165
+   },
+   "message": "identifier `tbl:jackel_clamping_1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:density_spx_mar18_2020_1_lvg",
+   "span": {
+    "file": "arb_free_interpolation.xtex",
+    "offset": 42604,
+    "length": 32,
+    "line": 401,
+    "column": 372
+   },
+   "message": "identifier `fig:density_spx_mar18_2020_1_lvg` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "tbl:jackel_clamping_1",
+   "span": {
+    "file": "arb_free_interpolation.xtex",
+    "offset": 44464,
+    "length": 21,
+    "line": 418,
+    "column": 129
+   },
+   "message": "identifier `tbl:jackel_clamping_1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:variance_kahale_lvg1",
+   "span": {
+    "file": "arb_free_interpolation.xtex",
+    "offset": 51776,
+    "length": 24,
+    "line": 471,
+    "column": 731
+   },
+   "message": "identifier `fig:variance_kahale_lvg1` is not declared \u2014 did you mean `fig:variance_kahale_lvg1m`?",
+   "related": [
+    {
+     "message": "`fig:variance_kahale_lvg1m` is declared here",
+     "span": {
+      "file": "arb_free_interpolation.xtex",
+      "offset": 53213,
+      "length": 25,
+      "line": 487,
+      "column": 136
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:variance_kahale_lvgm",
+   "span": {
+    "file": "arb_free_interpolation.xtex",
+    "offset": 52543,
+    "length": 24,
+    "line": 481,
+    "column": 269
+   },
+   "message": "identifier `fig:variance_kahale_lvgm` is not declared \u2014 did you mean `fig:variance_kahale_lvg1m`?",
+   "related": [
+    {
+     "message": "`fig:variance_kahale_lvg1m` is declared here",
+     "span": {
+      "file": "arb_free_interpolation.xtex",
+      "offset": 53213,
+      "length": 25,
+      "line": 487,
+      "column": 136
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "arb_free_interpolation.xtex",
+    "offset": 36204,
+    "length": 25,
+    "line": 341,
+    "column": 14
+   },
+   "message": "`@id(fig:jaeckel_decf_vol)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "arb_free_interpolation.xtex",
+    "offset": 36389,
+    "length": 26,
+    "line": 343,
+    "column": 14
+   },
+   "message": "`@id(fig:jaeckel_decf_dens)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "arb_free_interpolation.xtex",
+    "offset": 36585,
+    "length": 27,
+    "line": 345,
+    "column": 73
+   },
+   "message": "`@ref(tbl:jackel_clamping_1)` is inside an argument of `\\centering`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "arb_free_interpolation.xtex",
+    "offset": 36625,
+    "length": 28,
+    "line": 345,
+    "column": 113
+   },
+   "message": "`@ref(sec:market_data_jackel)` is inside an argument of `\\centering`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "arb_free_interpolation.xtex",
+    "offset": 38960,
+    "length": 24,
+    "line": 375,
+    "column": 14
+   },
+   "message": "`@id(fig:jaeckel_inc_vol)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "arb_free_interpolation.xtex",
+    "offset": 39106,
+    "length": 25,
+    "line": 377,
+    "column": 14
+   },
+   "message": "`@id(fig:jaeckel_inc_dens)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "arb_free_interpolation.xtex",
+    "offset": 39314,
+    "length": 27,
+    "line": 379,
+    "column": 74
+   },
+   "message": "`@ref(tbl:jackel_clamping_1)` is inside an argument of `\\centering`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "arb_free_interpolation.xtex",
+    "offset": 39354,
+    "length": 28,
+    "line": 379,
+    "column": 114
+   },
+   "message": "`@ref(sec:market_data_jackel)` is inside an argument of `\\centering`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "arb_free_interpolation.xtex",
+    "offset": 42685,
+    "length": 33,
+    "line": 404,
+    "column": 14
+   },
+   "message": "`@id(fig:vol_spx_mar18_2020_1_lvg)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "arb_free_interpolation.xtex",
+    "offset": 42839,
+    "length": 37,
+    "line": 406,
+    "column": 14
+   },
+   "message": "`@id(fig:density_spx_mar18_2020_1_lvg)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "arb_free_interpolation.xtex",
+    "offset": 51849,
+    "length": 29,
+    "line": 474,
+    "column": 13
+   },
+   "message": "`@id(fig:variance_kahale_lvg1)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "arb_free_interpolation.xtex",
+    "offset": 51985,
+    "length": 29,
+    "line": 476,
+    "column": 13
+   },
+   "message": "`@id(fig:variance_kahale_lvgm)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "arb_free_interpolation.xtex",
+    "offset": 65090,
+    "length": 25,
+    "line": 639,
+    "column": 140
+   },
+   "message": "`@cite(jackel2014clamping)` is inside an argument of `\\centering`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "arb_free_interpolation.xtex",
+    "offset": 66637,
+    "length": 26,
+    "line": 664,
+    "column": 3
+   },
+   "message": "`@id(tbl:jackel_clamping_1)` is inside an argument of `\\centering`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

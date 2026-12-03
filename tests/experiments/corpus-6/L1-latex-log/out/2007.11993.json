@@ -1,0 +1,42 @@
+{
+ "paper": "2007.11993",
+ "main": "elsarticle-template.tex",
+ "exit": 12,
+ "secs": 3.4,
+ "pdf": true,
+ "log": true,
+ "shipped_bbl": true,
+ "latex_errors": 2,
+ "undefined_references": [],
+ "undefined_citations": [],
+ "labels_defined_twice": [
+  "a",
+  "sub@a"
+ ],
+ "aux_labels": {
+  "introduction": "section.1",
+  "fig:Staistics": "figure.caption.5",
+  "materialandMethods": "section.2",
+  "Datasets": "subsection.2.1",
+  "tab:dataset": "table.caption.6",
+  "a": "subfigure.2.6",
+  "fig:sample": "figure.caption.7",
+  "fig:kcv": "figure.caption.8",
+  "COVIDNet": "subsection.2.2",
+  "fig:network": "figure.caption.9",
+  "fig:blocks": "figure.caption.10",
+  "tab:models": "table.caption.11",
+  "Training": "subsection.2.3",
+  "ResultsandDiscussion": "section.3",
+  "tab:allresults": "table.caption.14",
+  "tab:cm1": "table.caption.16",
+  "tab:cm2": "table.caption.18",
+  "tab:cm3": "table.caption.20",
+  "tab:cm4": "table.caption.22",
+  "tab:cm5": "table.caption.23",
+  "tab:previousWork2016": "table.caption.25",
+  "Discussion": "section.4",
+  "fig:classwiseperfm": "figure.caption.26",
+  "Conclusion": "section.5"
+ }
+}

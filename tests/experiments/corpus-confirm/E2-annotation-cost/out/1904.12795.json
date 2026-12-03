@@ -1,0 +1,141 @@
+{
+ "paper": "1904.12795",
+ "main": "paper.tex",
+ "files": [
+  {
+   "file": "paper.tex",
+   "chars_before": 50572,
+   "chars_after": 50503,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 50572,
+ "chars_after": 50503,
+ "delta_pct": -0.13643913628094598,
+ "unrepaired": {
+  "chars_after": 50503,
+  "chars_before": 50572,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.031681,
+  "bibliography": {
+   "state": "complete",
+   "entries": 53
+  },
+  "errors": 0,
+  "advisories": 10,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.13643913628094598
+ },
+ "stats": {
+  "cite_cmds_live": 37,
+  "cite_keys_live": 54,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 8,
+  "other_cite_cmds": 0,
+  "labels_live": 23,
+  "labels_outside_grammar": 0,
+  "refs_live": 37,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 10,
+  "cite_cmds_annotated": 29,
+  "cite_keys_annotated": 29,
+  "ids_annotated": 23,
+  "refs_annotated": 27,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 10,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "paper.tex",
+   "line": 324,
+   "token": "@ref(fig:results1)",
+   "wrapper": "sm",
+   "context": "Medieval Island    \\sm{(Fig.~\\ref{fig:results1} top)}       &  4700 & 94   &    2 & $2~\\times~2$ & 15.0  &   1  &  16.0 \\\\ % 10240 x  9216px"
+  },
+  {
+   "file": "paper.tex",
+   "line": 325,
+   "token": "@ref(fig:results1)",
+   "wrapper": "sm",
+   "context": "Dinosaur Park      \\sm{(Fig.~\\ref{fig:results1} bottom)}    & 17000 & 22   &    2 & $2~\\times~2$ & 4.5   &   5  &   9.5 \\\\ %  4352 x  5120px"
+  },
+  {
+   "file": "paper.tex",
+   "line": 326,
+   "token": "@ref(fig:results2)",
+   "wrapper": "sm",
+   "context": "Mountain Painting  \\sm{(Fig.~\\ref{fig:results2} top)}       &  7800 & 620  &    2 & $2~\\times~2$ & 25.0  &   0  &  25.0 \\\\ % 30464 x 20224px"
+  },
+  {
+   "file": "paper.tex",
+   "line": 327,
+   "token": "@ref(fig:results2)",
+   "wrapper": "sm",
+   "context": "Space Panorama     \\sm{(Fig.~\\ref{fig:results2} bottom)}    &  5000 & 6.5  &    5 & $1~\\times~1$ & 1.2   &   10 &  11.2 \\\\ %  2528 x  2528px"
+  },
+  {
+   "file": "paper.tex",
+   "line": 329,
+   "token": "@ref(Fig:comparison)",
+   "wrapper": "sm",
+   "context": "STTO               \\sm{(Fig.~\\ref{Fig:comparison} top)}     & 0.27  & 1    &  --- &          --- & 9.4   &  --- &   9.4 \\\\"
+  },
+  {
+   "file": "paper.tex",
+   "line": 330,
+   "token": "@ref(Fig:comparison)",
+   "wrapper": "sm",
+   "context": "NSTS               \\sm{(Fig.~\\ref{Fig:comparison} top)}     & 0.27  & 1.08 &  --- &          --- & 2000  &  --- &  2000 \\\\"
+  },
+  {
+   "file": "paper.tex",
+   "line": 331,
+   "token": "@ref(Fig:comparison)",
+   "wrapper": "sm",
+   "context": "TileGAN            \\sm{(Fig.~\\ref{Fig:comparison} top)}     & 17000 & 9.8  &    2 & $2~\\times~2$ & 3.0   &    0 &     3 \\\\"
+  },
+  {
+   "file": "paper.tex",
+   "line": 333,
+   "token": "@ref(Fig:comparison)",
+   "wrapper": "sm",
+   "context": "STTO               \\sm{(Fig.~\\ref{Fig:comparison} bottom)}  & 0.27  & 1    &  --- &          --- & 10.25 &  --- & 10.25 \\\\"
+  },
+  {
+   "file": "paper.tex",
+   "line": 334,
+   "token": "@ref(Fig:comparison)",
+   "wrapper": "sm",
+   "context": "NSTS               \\sm{(Fig.~\\ref{Fig:comparison} bottom)}  & 0.27  & 1.08 &  --- &          --- & 2000  &  --- &  2000 \\\\"
+  },
+  {
+   "file": "paper.tex",
+   "line": 335,
+   "token": "@ref(Fig:comparison)",
+   "wrapper": "sm",
+   "context": "TileGAN            \\sm{(Fig.~\\ref{Fig:comparison} bottom)}  & 17000 & 9.8  &    2 & $2~\\times~2$ & 3.0   &    0 &     3 \\\\"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.031681,
+ "bibliography": {
+  "state": "complete",
+  "entries": 53
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

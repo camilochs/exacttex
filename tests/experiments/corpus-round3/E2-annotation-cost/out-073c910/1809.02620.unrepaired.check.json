@@ -1,0 +1,212 @@
+{
+ "coverage": 0.021047,
+ "bibliography": {
+  "state": "complete",
+  "entries": 42
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "table_1",
+   "span": {
+    "file": "D.wt2018.SPB.CDD.v3.accept.xtex",
+    "offset": 21492,
+    "length": 7,
+    "line": 240,
+    "column": 998
+   },
+   "message": "identifier `table_1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "table_1",
+   "span": {
+    "file": "D.wt2018.SPB.CDD.v3.accept.xtex",
+    "offset": 21777,
+    "length": 7,
+    "line": 250,
+    "column": 147
+   },
+   "message": "identifier `table_1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "table_1",
+   "span": {
+    "file": "D.wt2018.SPB.CDD.v3.accept.xtex",
+    "offset": 30955,
+    "length": 7,
+    "line": 321,
+    "column": 115
+   },
+   "message": "identifier `table_1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "table_1",
+   "span": {
+    "file": "D.wt2018.SPB.CDD.v3.accept.xtex",
+    "offset": 31613,
+    "length": 7,
+    "line": 321,
+    "column": 773
+   },
+   "message": "identifier `table_1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "table_1",
+   "span": {
+    "file": "D.wt2018.SPB.CDD.v3.accept.xtex",
+    "offset": 32747,
+    "length": 7,
+    "line": 323,
+    "column": 635
+   },
+   "message": "identifier `table_1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "table_1",
+   "span": {
+    "file": "D.wt2018.SPB.CDD.v3.accept.xtex",
+    "offset": 45565,
+    "length": 7,
+    "line": 410,
+    "column": 177
+   },
+   "message": "identifier `table_1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "table_1",
+   "span": {
+    "file": "D.wt2018.SPB.CDD.v3.accept.xtex",
+    "offset": 46355,
+    "length": 7,
+    "line": 410,
+    "column": 967
+   },
+   "message": "identifier `table_1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "tab.logD.age",
+   "span": {
+    "file": "D.wt2018.SPB.CDD.v3.accept.xtex",
+    "offset": 59871,
+    "length": 12,
+    "line": 480,
+    "column": 24
+   },
+   "message": "identifier `tab.logD.age` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1020",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "eq:fit",
+   "span": {
+    "file": "D.wt2018.SPB.CDD.v3.accept.xtex",
+    "offset": 37535,
+    "length": 6,
+    "line": 342,
+    "column": 311
+   },
+   "message": "prose says `Figure` but `eq:fit` is an equation",
+   "related": [
+    {
+     "message": "equation declared here",
+     "span": {
+      "file": "D.wt2018.SPB.CDD.v3.accept.xtex",
+      "offset": 29344,
+      "length": 6,
+      "line": 313,
+      "column": 21
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "D.wt2018.SPB.CDD.v3.accept.xtex",
+    "offset": 17344,
+    "length": 11,
+    "line": 216,
+    "column": 167
+   },
+   "message": "`@ref(fig.1)` is inside an argument of `\\citep`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "D.wt2018.SPB.CDD.v3.accept.xtex",
+    "offset": 22745,
+    "length": 12,
+    "line": 261,
+    "column": 295
+   },
+   "message": "`@id(table_1)` is inside an argument of `\\tablecaption`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "D.wt2018.SPB.CDD.v3.accept.xtex",
+    "offset": 60962,
+    "length": 17,
+    "line": 490,
+    "column": 62
+   },
+   "message": "`@id(tab.logD.age)` is inside an argument of `\\tablecaption`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

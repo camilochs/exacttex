@@ -1,0 +1,680 @@
+{
+ "paper": "1804.10392",
+ "main": "fuzzy_Lodic.tex",
+ "files": [
+  {
+   "file": "fuzzy_Lodic.tex",
+   "chars_before": 36799,
+   "chars_after": 36799,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 36799,
+ "chars_after": 36799,
+ "delta_pct": 0.0,
+ "unrepaired": {
+  "chars_after": 36769,
+  "chars_before": 36799,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.0,
+  "bibliography": {
+   "state": "complete",
+   "entries": 34
+  },
+  "errors": 0,
+  "advisories": 0,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.08152395445528411
+ },
+ "stats": {
+  "cite_cmds_live": 57,
+  "cite_keys_live": 57,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 10,
+  "labels_outside_grammar": 0,
+  "refs_live": 26,
+  "refs_outside_grammar": 6,
+  "other_ref_cmds": 0,
+  "float_envs": 7,
+  "cite_cmds_annotated": 0,
+  "cite_keys_annotated": 0,
+  "ids_annotated": 0,
+  "refs_annotated": 0,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 87,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 69,
+   "token": "@cite(lai2009computational)",
+   "wrapper": "?",
+   "context": "Computational intelligence (CI) and artificial intelligence (AI) can offer unsupervised and hybrid instruction that enables relearning sensorimotor function wit"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 69,
+   "token": "@cite(xie2011iterative)",
+   "wrapper": "?",
+   "context": "Computational intelligence (CI) and artificial intelligence (AI) can offer unsupervised and hybrid instruction that enables relearning sensorimotor function wit"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 69,
+   "token": "@cite(kavalier2005video)",
+   "wrapper": "?",
+   "context": "Computational intelligence (CI) and artificial intelligence (AI) can offer unsupervised and hybrid instruction that enables relearning sensorimotor function wit"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 70,
+   "token": "@cite(lilly2011fuzzy)",
+   "wrapper": "?",
+   "context": "It is well known that a person can manage a complicated process on his/her own using heuristics whereby the expert knowledge is acquired by experimentation or t"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 70,
+   "token": "@cite(czekalski2006evolution)",
+   "wrapper": "?",
+   "context": "It is well known that a person can manage a complicated process on his/her own using heuristics whereby the expert knowledge is acquired by experimentation or t"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 71,
+   "token": "@cite(lilly2011fuzzy)",
+   "wrapper": "?",
+   "context": "Systems with complex non-linear control problems require highly sophisticated computer systems on which to build the knowledge \\cite{lilly2011fuzzy}. In general"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 71,
+   "token": "@cite(lai2009computational)",
+   "wrapper": "?",
+   "context": "Systems with complex non-linear control problems require highly sophisticated computer systems on which to build the knowledge \\cite{lilly2011fuzzy}. In general"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 72,
+   "token": "@cite(zarandi2008reinforcement)",
+   "wrapper": "?",
+   "context": "This structure can be implemented using a fuzzy logic that utilises a linguistic system by employing the terms of natural language and makes decisions based on "
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 72,
+   "token": "@cite(czekalski2006evolution)",
+   "wrapper": "?",
+   "context": "This structure can be implemented using a fuzzy logic that utilises a linguistic system by employing the terms of natural language and makes decisions based on "
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 72,
+   "token": "@cite(zadeh1994role)",
+   "wrapper": "?",
+   "context": "This structure can be implemented using a fuzzy logic that utilises a linguistic system by employing the terms of natural language and makes decisions based on "
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 72,
+   "token": "@cite(gaines1972learning)",
+   "wrapper": "?",
+   "context": "This structure can be implemented using a fuzzy logic that utilises a linguistic system by employing the terms of natural language and makes decisions based on "
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 77,
+   "token": "@cite(xie2011iterative)",
+   "wrapper": "?",
+   "context": "The development and simulation of fuzzy logic based learning mechanisms related to robotic rehabilitation is well-documented, utilizing various devices to emula"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 77,
+   "token": "@cite(macdonald2007formation)",
+   "wrapper": "?",
+   "context": "The development and simulation of fuzzy logic based learning mechanisms related to robotic rehabilitation is well-documented, utilizing various devices to emula"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 77,
+   "token": "@cite(singh2013real)",
+   "wrapper": "?",
+   "context": "The development and simulation of fuzzy logic based learning mechanisms related to robotic rehabilitation is well-documented, utilizing various devices to emula"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 77,
+   "token": "@cite(nawrocka2014fuzzy)",
+   "wrapper": "?",
+   "context": "The development and simulation of fuzzy logic based learning mechanisms related to robotic rehabilitation is well-documented, utilizing various devices to emula"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 77,
+   "token": "@cite(skoda2015estimation)",
+   "wrapper": "?",
+   "context": "The development and simulation of fuzzy logic based learning mechanisms related to robotic rehabilitation is well-documented, utilizing various devices to emula"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 77,
+   "token": "@cite(cho2015control)",
+   "wrapper": "?",
+   "context": "The development and simulation of fuzzy logic based learning mechanisms related to robotic rehabilitation is well-documented, utilizing various devices to emula"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 77,
+   "token": "@cite(huq2013development)",
+   "wrapper": "?",
+   "context": "The development and simulation of fuzzy logic based learning mechanisms related to robotic rehabilitation is well-documented, utilizing various devices to emula"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 78,
+   "token": "@cite(chang2008experimental)",
+   "wrapper": "?",
+   "context": "The relationships between movements of upper extremities identifying joint angles using a fuzzy logic system have been reported \\cite{chang2008experimental}; th"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 78,
+   "token": "@cite(macdonald2007formation)",
+   "wrapper": "?",
+   "context": "The relationships between movements of upper extremities identifying joint angles using a fuzzy logic system have been reported \\cite{chang2008experimental}; th"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 79,
+   "token": "@cite(karime2014fuzzy)",
+   "wrapper": "?",
+   "context": "\\cite{karime2014fuzzy} have introduced and assessed an adaptive home based rehabilitation framework for wrist training. A fuzzy logic adaptation engine was used"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 79,
+   "token": "@cite(fernandez2015serious)",
+   "wrapper": "?",
+   "context": "\\cite{karime2014fuzzy} have introduced and assessed an adaptive home based rehabilitation framework for wrist training. A fuzzy logic adaptation engine was used"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 79,
+   "token": "@cite(pirovano2012self)",
+   "wrapper": "?",
+   "context": "\\cite{karime2014fuzzy} have introduced and assessed an adaptive home based rehabilitation framework for wrist training. A fuzzy logic adaptation engine was used"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 80,
+   "token": "@cite(liu2014fuzzy)",
+   "wrapper": "?",
+   "context": "\\cite{liu2014fuzzy} have proposed a fuzzy logic risk-predictor of Parkinson's disease through a 2D game called Pumpkin Garden. The game takes a player's histori"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 83,
+   "token": "@ref(Fig1)",
+   "wrapper": "?",
+   "context": "The upper limb orientation with the maximum and minimum values are shown in Fig. \\ref{Fig1}-a. The joint hierarchy is illustrated in Fig. \\ref{Fig1}-b. The join"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 83,
+   "token": "@ref(Fig1)",
+   "wrapper": "?",
+   "context": "The upper limb orientation with the maximum and minimum values are shown in Fig. \\ref{Fig1}-a. The joint hierarchy is illustrated in Fig. \\ref{Fig1}-b. The join"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 84,
+   "token": "@ref(Fig1)",
+   "wrapper": "?",
+   "context": "Fig. \\ref{Fig1}-c shows the terms used for upper limb movements. The upper arm abduction (moves the limb laterally away from the midline of the body), adduction"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 90,
+   "token": "@id(Fig1)",
+   "wrapper": "?",
+   "context": "\\label{Fig1}"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 93,
+   "token": "@ref(Fig2)",
+   "wrapper": "?",
+   "context": "Microsoft Kinect Xbox One version 2 (Microsoft in 2010) and Myo armband (Thalmic Labs in 2016) devices offer a portable 3D motion capture capability, enabling u"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 100,
+   "token": "@id(Fig2)",
+   "wrapper": "?",
+   "context": "\\label{Fig2}"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 102,
+   "token": "@ref(Fig2)",
+   "wrapper": "?",
+   "context": "The Myo armband is shown in Fig.~\\ref{Fig2}-a; it streams the accelerometer, gyroscope, and electromyography (EMG) data and the inertial measurement unit (IMU) "
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 104,
+   "token": "@ref(Fig2)",
+   "wrapper": "?",
+   "context": "The footrests adjust to accommodate a range of sizes and include non-slip materials to help keep the pedals on the floor (Fig.~\\ref{Fig2}-c).\\\\"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 107,
+   "token": "@cite(grecu2009analysis)",
+   "wrapper": "?",
+   "context": "each body segment in real-world motions \\cite{grecu2009analysis}."
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 108,
+   "token": "@cite(grecu2009analysis)",
+   "wrapper": "?",
+   "context": "The movement of a kinematic chain, whether it is a robot or an animated character, is modeled by the kinematic equations of the chain \\cite{grecu2009analysis}, "
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 108,
+   "token": "@cite(tolani1996real)",
+   "wrapper": "?",
+   "context": "The movement of a kinematic chain, whether it is a robot or an animated character, is modeled by the kinematic equations of the chain \\cite{grecu2009analysis}, "
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 108,
+   "token": "@cite(lura2012creation)",
+   "wrapper": "?",
+   "context": "The movement of a kinematic chain, whether it is a robot or an animated character, is modeled by the kinematic equations of the chain \\cite{grecu2009analysis}, "
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 109,
+   "token": "@cite(lura2012creation)",
+   "wrapper": "?",
+   "context": "The IK determines the typical parameters that provide a desired position of the end-effector to achieve the task and is known as action planning \\cite{lura2012c"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 110,
+   "token": "@cite(papaleo2012inverse)",
+   "wrapper": "?",
+   "context": "IK techniques provide direct control over the placement of an end effector object at the end of a kinematic chain of joints, solving for the joint rotations whi"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 110,
+   "token": "@cite(tolani1996real)",
+   "wrapper": "?",
+   "context": "IK techniques provide direct control over the placement of an end effector object at the end of a kinematic chain of joints, solving for the joint rotations whi"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 110,
+   "token": "@cite(welman1993inverse)",
+   "wrapper": "?",
+   "context": "IK techniques provide direct control over the placement of an end effector object at the end of a kinematic chain of joints, solving for the joint rotations whi"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 110,
+   "token": "@ref(nerves)",
+   "wrapper": "?",
+   "context": "IK techniques provide direct control over the placement of an end effector object at the end of a kinematic chain of joints, solving for the joint rotations whi"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 110,
+   "token": "@ref(InverseKin)",
+   "wrapper": "?",
+   "context": "IK techniques provide direct control over the placement of an end effector object at the end of a kinematic chain of joints, solving for the joint rotations whi"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 113,
+   "token": "@id(InverseKin)",
+   "wrapper": "?",
+   "context": "\\label{InverseKin}"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 132,
+   "token": "@id(nerves)",
+   "wrapper": "?",
+   "context": "\\label{nerves}"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 138,
+   "token": "@cite(karime2014fuzzy)",
+   "wrapper": "?",
+   "context": "\\item Average angular velocity (AV) of the  wrist($AV_{W}$), the elbow ($AV_{E}$), and the shoulder ($AV_{S}$). It is defined by the Eqn.~\\ref{Eqn. 2}, where $v"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 157,
+   "token": "@ref(nerves)",
+   "wrapper": "?",
+   "context": "In designing the ReHabGame, a broad spectrum of rehabilitation exercises were studied with advice obtained through direct collaboration and consultancy sessions"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 163,
+   "token": "@cite(esfahlani2016intelligent)",
+   "wrapper": "?",
+   "context": "The rehabilitation therapy is performed through four game scenarios \\cite{esfahlani2016intelligent}. Fig~\\ref{Menu}-I shows the main menu of the game in that th"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 163,
+   "token": "@ref(Menu)",
+   "wrapper": "?",
+   "context": "The rehabilitation therapy is performed through four game scenarios \\cite{esfahlani2016intelligent}. Fig~\\ref{Menu}-I shows the main menu of the game in that th"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 163,
+   "token": "@ref(Menu)",
+   "wrapper": "?",
+   "context": "The rehabilitation therapy is performed through four game scenarios \\cite{esfahlani2016intelligent}. Fig~\\ref{Menu}-I shows the main menu of the game in that th"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 165,
+   "token": "@ref(Menu)",
+   "wrapper": "?",
+   "context": "\\item \\textbf{\"Reach-Grasp-Collect fruits\"} game to engage the upper limbs and body posture that is a \"Two Players\" game as depicted in Fig~\\ref{Menu}-a and the"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 165,
+   "token": "@ref(Menu)",
+   "wrapper": "?",
+   "context": "\\item \\textbf{\"Reach-Grasp-Collect fruits\"} game to engage the upper limbs and body posture that is a \"Two Players\" game as depicted in Fig~\\ref{Menu}-a and the"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 171,
+   "token": "@id(Menu)",
+   "wrapper": "?",
+   "context": "\\label{Menu}"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 173,
+   "token": "@ref(Menu)",
+   "wrapper": "?",
+   "context": "\\item \\textbf{\"Button Reach-Press-Hold\"} game in that buttons are generated in a matrix format. The player should reach the buttons and hold them steadily for a"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 174,
+   "token": "@ref(Menu)",
+   "wrapper": "?",
+   "context": "\\item \\textbf{\"Sling Shot and Hit\"} game for engaging torso and upper limb. The player should pull the sling stretching it with the aim of hitting the target cu"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 182,
+   "token": "@id(Fuzzy)",
+   "wrapper": "?",
+   "context": "\\label{Fuzzy}"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 186,
+   "token": "@cite(lilly2011fuzzy)",
+   "wrapper": "?",
+   "context": "\\cite{lilly2011fuzzy} and \\cite{wang1997course}. The intensity of the game and game progression is based on completion of a task rather than by per-session. In "
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 186,
+   "token": "@cite(wang1997course)",
+   "wrapper": "?",
+   "context": "\\cite{lilly2011fuzzy} and \\cite{wang1997course}. The intensity of the game and game progression is based on completion of a task rather than by per-session. In "
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 186,
+   "token": "@cite(zadeh1994role)",
+   "wrapper": "?",
+   "context": "\\cite{lilly2011fuzzy} and \\cite{wang1997course}. The intensity of the game and game progression is based on completion of a task rather than by per-session. In "
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 186,
+   "token": "@cite(lilly2011fuzzy)",
+   "wrapper": "?",
+   "context": "\\cite{lilly2011fuzzy} and \\cite{wang1997course}. The intensity of the game and game progression is based on completion of a task rather than by per-session. In "
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 186,
+   "token": "@cite(lilly2011fuzzy)",
+   "wrapper": "?",
+   "context": "\\cite{lilly2011fuzzy} and \\cite{wang1997course}. The intensity of the game and game progression is based on completion of a task rather than by per-session. In "
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 186,
+   "token": "@cite(macdonald2007formation)",
+   "wrapper": "?",
+   "context": "\\cite{lilly2011fuzzy} and \\cite{wang1997course}. The intensity of the game and game progression is based on completion of a task rather than by per-session. In "
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 187,
+   "token": "@cite(chang2008experimental)",
+   "wrapper": "?",
+   "context": "\\cite{chang2008experimental}, \\cite{chang2010adaptive} and \\cite{barghout2009haptic}, MF specifies a fuzzy set $A$ as Eqn. \\ref{Eqn. 3},"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 187,
+   "token": "@cite(chang2010adaptive)",
+   "wrapper": "?",
+   "context": "\\cite{chang2008experimental}, \\cite{chang2010adaptive} and \\cite{barghout2009haptic}, MF specifies a fuzzy set $A$ as Eqn. \\ref{Eqn. 3},"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 187,
+   "token": "@cite(barghout2009haptic)",
+   "wrapper": "?",
+   "context": "\\cite{chang2008experimental}, \\cite{chang2010adaptive} and \\cite{barghout2009haptic}, MF specifies a fuzzy set $A$ as Eqn. \\ref{Eqn. 3},"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 188,
+   "token": "@cite(czogala2012fuzzy)",
+   "wrapper": "?",
+   "context": "\\cite{czogala2012fuzzy}."
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 199,
+   "token": "@cite(lilly2011fuzzy)",
+   "wrapper": "?",
+   "context": "The collection of numbers on which a variable is defined are the universe of discourse for the variable. Consider the system where a variable within a universe "
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 212,
+   "token": "@cite(lilly2011fuzzy)",
+   "wrapper": "?",
+   "context": "In this study a multi-input and single-output (MISO) fuzzy system is developed \\cite{lilly2011fuzzy}. The MISO model is designed with $n$ inputs and every $i^{t"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 212,
+   "token": "@cite(czogala2012fuzzy)",
+   "wrapper": "?",
+   "context": "In this study a multi-input and single-output (MISO) fuzzy system is developed \\cite{lilly2011fuzzy}. The MISO model is designed with $n$ inputs and every $i^{t"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 212,
+   "token": "@cite(lilly2011fuzzy)",
+   "wrapper": "?",
+   "context": "In this study a multi-input and single-output (MISO) fuzzy system is developed \\cite{lilly2011fuzzy}. The MISO model is designed with $n$ inputs and every $i^{t"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 231,
+   "token": "@ref(Fuzzy)",
+   "wrapper": "?",
+   "context": "According to the schematic of the fuzzy system illustrated in Fig. \\ref{Fuzzy} in order to get crisp output from the system the defuzzification interface is req"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 231,
+   "token": "@cite(cordon1997applicability)",
+   "wrapper": "?",
+   "context": "According to the schematic of the fuzzy system illustrated in Fig. \\ref{Fuzzy} in order to get crisp output from the system the defuzzification interface is req"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 231,
+   "token": "@cite(alcala1999techniques)",
+   "wrapper": "?",
+   "context": "According to the schematic of the fuzzy system illustrated in Fig. \\ref{Fuzzy} in order to get crisp output from the system the defuzzification interface is req"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 234,
+   "token": "@cite(alcala1999techniques)",
+   "wrapper": "?",
+   "context": "Two main tasks are needed to design an intelligent system for the ReHabgame. Firstly the fuzzy operators involved in the Inference System need to be selected, a"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 234,
+   "token": "@cite(bigler2012mild)",
+   "wrapper": "?",
+   "context": "Two main tasks are needed to design an intelligent system for the ReHabgame. Firstly the fuzzy operators involved in the Inference System need to be selected, a"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 234,
+   "token": "@cite(dounskaia2010control)",
+   "wrapper": "?",
+   "context": "Two main tasks are needed to design an intelligent system for the ReHabgame. Firstly the fuzzy operators involved in the Inference System need to be selected, a"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 234,
+   "token": "@cite(siler2005fuzzy)",
+   "wrapper": "?",
+   "context": "Two main tasks are needed to design an intelligent system for the ReHabgame. Firstly the fuzzy operators involved in the Inference System need to be selected, a"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 235,
+   "token": "@cite(fernandez2015serious)",
+   "wrapper": "?",
+   "context": "The intelligent fuzzy logic inference system proposes an exercise that is more appropriate for the player based on his/her performance with out any further harm"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 235,
+   "token": "@cite(liu2014fuzzy)",
+   "wrapper": "?",
+   "context": "The intelligent fuzzy logic inference system proposes an exercise that is more appropriate for the player based on his/her performance with out any further harm"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 247,
+   "token": "@id(inputs)",
+   "wrapper": "?",
+   "context": "\\label{inputs}"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 250,
+   "token": "@ref(inputs)",
+   "wrapper": "?",
+   "context": "The triangular fuzzy set diagrams are consistent within the constraints of the above conditions with small arbitrary error overlaps (Fig. \\ref{inputs}). This fo"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 252,
+   "token": "@ref(product)",
+   "wrapper": "?",
+   "context": "The control rules are implemented using fuzzy conditional statements (if/then, or/and, and not) and the relations between subsets. $A \\times B$ (maximum/or), $A"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 254,
+   "token": "@id(product)",
+   "wrapper": "?",
+   "context": "\\label{product}"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 265,
+   "token": "@cite(dounskaia2010control)",
+   "wrapper": "?",
+   "context": "The rules are derived from the experimental findings, physiotherapy consultancy and collaboration, leading joint hypothesis (interpretation of control of human "
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 265,
+   "token": "@ref(surface)",
+   "wrapper": "?",
+   "context": "The rules are derived from the experimental findings, physiotherapy consultancy and collaboration, leading joint hypothesis (interpretation of control of human "
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 265,
+   "token": "@ref(Rules)",
+   "wrapper": "?",
+   "context": "The rules are derived from the experimental findings, physiotherapy consultancy and collaboration, leading joint hypothesis (interpretation of control of human "
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 267,
+   "token": "@id(Rules)",
+   "wrapper": "?",
+   "context": "\\label{Rules}"
+  },
+  {
+   "file": "fuzzy_Lodic.tex",
+   "line": 281,
+   "token": "@id(surface)",
+   "wrapper": "?",
+   "context": "\\label{surface}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.0,
+ "bibliography": {
+  "state": "complete",
+  "entries": 34
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,88 @@
+{
+ "paper": "2011.09248",
+ "main": "P0277_Zoib_Extended.tex",
+ "files": [
+  {
+   "file": "P0277_Zoib_Extended.tex",
+   "chars_before": 17005,
+   "chars_after": 16989,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 1
+  },
+  {
+   "file": "reference_ZOIB.tex",
+   "chars_before": 1522,
+   "chars_after": 1522,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 2,
+ "chars_before": 18527,
+ "chars_after": 18511,
+ "delta_pct": -0.08636044691531279,
+ "unrepaired": {
+  "chars_after": 18508,
+  "chars_before": 18527,
+  "converted_files": 2,
+  "check_exit": 1,
+  "coverage": 0.016964,
+  "bibliography": {
+   "state": "complete",
+   "entries": 8
+  },
+  "errors": 1,
+  "advisories": 0,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.10255303071193393
+ },
+ "stats": {
+  "cite_cmds_live": 10,
+  "cite_keys_live": 10,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 10,
+  "labels_outside_grammar": 1,
+  "refs_live": 8,
+  "refs_outside_grammar": 1,
+  "other_ref_cmds": 0,
+  "float_envs": 2,
+  "cite_cmds_annotated": 10,
+  "cite_keys_annotated": 10,
+  "ids_annotated": 8,
+  "refs_annotated": 7,
+  "inputs_root": 1,
+  "inputs_imported": 1,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 1,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [
+  {
+   "code": "XT1001",
+   "name": "J4",
+   "file": "P0277_Zoib_Extended.xtex",
+   "line": 90,
+   "message": "identifier `J4` is already declared by a `\\label{J4}` in the source",
+   "classification": "real: \\label{J4} appears 2x in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.016583,
+ "bibliography": {
+  "state": "complete",
+  "entries": 8
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

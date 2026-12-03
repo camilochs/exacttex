@@ -1,0 +1,39 @@
+{
+ "paper": "2304.14984",
+ "main": "markovFisherStrutturato.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "markovFisherStrutturato.tex",
+   "converted": true,
+   "citations": 94,
+   "citation_keys": 114,
+   "ids": 116,
+   "refs": 242,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 3
+ },
+ "check_exit": 1,
+ "coverage": 0.035055,
+ "bibliography": {
+  "state": "complete",
+  "entries": 60
+ },
+ "errors": [
+  {
+   "code": "XT1020",
+   "name": "cf:fig:figstandardmonotones",
+   "file": "markovFisherStrutturato.xtex",
+   "line": 1690,
+   "message": "prose says `Table` but `cf:fig:figstandardmonotones` is a figure"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

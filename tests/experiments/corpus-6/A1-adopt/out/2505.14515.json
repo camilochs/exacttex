@@ -1,0 +1,108 @@
+{
+ "paper": "2505.14515",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 6,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "config/config.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "config/front.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "input/introduction.tex",
+   "converted": true,
+   "citations": 20,
+   "citation_keys": 20,
+   "ids": 7,
+   "refs": 26,
+   "imports": 0,
+   "left": 20,
+   "reason": ""
+  },
+  {
+   "file": "input/construction.tex",
+   "converted": true,
+   "citations": 6,
+   "citation_keys": 6,
+   "ids": 19,
+   "refs": 26,
+   "imports": 0,
+   "left": 4,
+   "reason": ""
+  },
+  {
+   "file": "input/usecases.tex",
+   "converted": true,
+   "citations": 4,
+   "citation_keys": 4,
+   "ids": 10,
+   "refs": 33,
+   "imports": 0,
+   "left": 11,
+   "reason": ""
+  },
+  {
+   "file": "input/conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 23,
+  "\\input is converted in the root file only": 14
+ },
+ "check_exit": 0,
+ "coverage": 0.030382,
+ "bibliography": {
+  "state": "complete",
+  "entries": 120
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "config/config.tex": "identical",
+  "config/front.tex": "identical",
+  "input/introduction.tex": "identical",
+  "input/construction.tex": "identical",
+  "input/usecases.tex": "identical",
+  "input/conclusion.tex": "identical"
+ }
+}

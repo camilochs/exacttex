@@ -1,0 +1,322 @@
+{
+ "paper": "2303.12966",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 162154,
+   "chars_after": 162043,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 162154,
+ "chars_after": 162043,
+ "delta_pct": -0.06845344549008966,
+ "unrepaired": {
+  "chars_after": 161968,
+  "chars_before": 162154,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.024536,
+  "bibliography": {
+   "state": "complete",
+   "entries": 64
+  },
+  "errors": 6,
+  "advisories": 28,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.11470577352393403
+ },
+ "stats": {
+  "cite_cmds_live": 58,
+  "cite_keys_live": 81,
+  "cite_with_optarg_or_star": 4,
+  "cite_keys_outside_grammar": 8,
+  "other_cite_cmds": 0,
+  "labels_live": 62,
+  "labels_outside_grammar": 0,
+  "refs_live": 67,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 89,
+  "float_envs": 14,
+  "cite_cmds_annotated": 46,
+  "cite_keys_annotated": 57,
+  "ids_annotated": 37,
+  "refs_annotated": 58,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 6,
+  "leaks_reverted": 28,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 275,
+   "token": "@id(eq::dynamics_general)",
+   "wrapper": "?",
+   "context": "\\label{eq::dynamics_general}"
+  },
+  {
+   "file": "main.tex",
+   "line": 297,
+   "token": "@id(eq::cbf_derivative)",
+   "wrapper": "?",
+   "context": "\\label{eq::cbf_derivative}"
+  },
+  {
+   "file": "main.tex",
+   "line": 319,
+   "token": "@id(eq::hobcf_intersection)",
+   "wrapper": "?",
+   "context": "\\label{eq::hobcf_intersection}"
+  },
+  {
+   "file": "main.tex",
+   "line": 326,
+   "token": "@id(eq::hobcf_cbf_derivatrive)",
+   "wrapper": "?",
+   "context": "\\label{eq::hobcf_cbf_derivatrive}"
+  },
+  {
+   "file": "main.tex",
+   "line": 332,
+   "token": "@id(eq::linear_classK_example)",
+   "wrapper": "?",
+   "context": "\\label{eq::linear_classK_example}"
+  },
+  {
+   "file": "main.tex",
+   "line": 388,
+   "token": "@id(eq::Theta_dynamics)",
+   "wrapper": "?",
+   "context": "\\label{eq::Theta_dynamics}"
+  },
+  {
+   "file": "main.tex",
+   "line": 410,
+   "token": "@id(eq::cbf_control_intersection)",
+   "wrapper": "?",
+   "context": "\\label{eq::cbf_control_intersection}"
+  },
+  {
+   "file": "main.tex",
+   "line": 507,
+   "token": "@id(eq::augmented)",
+   "wrapper": "?",
+   "context": "\\label{eq::augmented}"
+  },
+  {
+   "file": "main.tex",
+   "line": 539,
+   "token": "@id(eq::rtcbf_derivative_condition)",
+   "wrapper": "?",
+   "context": "\\label{eq::rtcbf_derivative_condition}"
+  },
+  {
+   "file": "main.tex",
+   "line": 727,
+   "token": "@id(eq::comparison_system_rtcbf)",
+   "wrapper": "?",
+   "context": "\\label{eq::comparison_system_rtcbf}"
+  },
+  {
+   "file": "main.tex",
+   "line": 735,
+   "token": "@id(eq::construct_alpha)",
+   "wrapper": "?",
+   "context": "\\label{eq::construct_alpha}"
+  },
+  {
+   "file": "main.tex",
+   "line": 783,
+   "token": "@id(eq::alpha_minimum_norm)",
+   "wrapper": "?",
+   "context": "\\label{eq::alpha_minimum_norm}"
+  },
+  {
+   "file": "main.tex",
+   "line": 788,
+   "token": "@id(eq::u_special_case)",
+   "wrapper": "?",
+   "context": "\\label{eq::u_special_case}"
+  },
+  {
+   "file": "main.tex",
+   "line": 810,
+   "token": "@id(eq::thm3_diff_equation)",
+   "wrapper": "?",
+   "context": "\\label{eq::thm3_diff_equation}"
+  },
+  {
+   "file": "main.tex",
+   "line": 907,
+   "token": "@id(eq::nu_trajectory)",
+   "wrapper": "?",
+   "context": "\\label{eq::nu_trajectory}"
+  },
+  {
+   "file": "main.tex",
+   "line": 918,
+   "token": "@id(eq::sampled_data_rule)",
+   "wrapper": "?",
+   "context": "\\label{eq::sampled_data_rule}"
+  },
+  {
+   "file": "main.tex",
+   "line": 931,
+   "token": "@id(eq::nu_final_derivative)",
+   "wrapper": "?",
+   "context": "\\label{eq::nu_final_derivative}"
+  },
+  {
+   "file": "main.tex",
+   "line": 973,
+   "token": "@id(eq::nu_final_lower_bound)",
+   "wrapper": "?",
+   "context": "\\label{eq::nu_final_lower_bound}"
+  },
+  {
+   "file": "main.tex",
+   "line": 1065,
+   "token": "@id(eq::dynamics_multi_agent)",
+   "wrapper": "?",
+   "context": "\\label{eq::dynamics_multi_agent}"
+  },
+  {
+   "file": "main.tex",
+   "line": 1108,
+   "token": "@id(eq::cbf_two_states)",
+   "wrapper": "?",
+   "context": "\\implies \\frac{\\partial \\psi^{k-1}_{ij}}{\\partial x_i}\\dot{x}_i + \\frac{\\partial \\psi^{k-1}_{ij}}{\\partial x_j}\\dot x_j  + \\frac{\\psi_{ij}^{k-1}}{\\partial \\Thet"
+  },
+  {
+   "file": "main.tex",
+   "line": 1133,
+   "token": "@id(eq::allowed_halfspace)",
+   "wrapper": "?",
+   "context": "\\label{eq::allowed_halfspace}"
+  },
+  {
+   "file": "main.tex",
+   "line": 1162,
+   "token": "@id(eq::rho_d)",
+   "wrapper": "?",
+   "context": "\\label{eq::rho_d}"
+  },
+  {
+   "file": "main.tex",
+   "line": 1191,
+   "token": "@id(eq::rho_theta)",
+   "wrapper": "?",
+   "context": "\\label{eq::rho_theta}"
+  },
+  {
+   "file": "main.tex",
+   "line": 1206,
+   "token": "@id(eq::trust)",
+   "wrapper": "?",
+   "context": "\\label{eq::trust}"
+  },
+  {
+   "file": "main.tex",
+   "line": 1224,
+   "token": "@id(eq::alpha_dot)",
+   "wrapper": "?",
+   "context": "\\label{eq::alpha_dot}"
+  },
+  {
+   "file": "main.tex",
+   "line": 1263,
+   "token": "@ref(algo::rt_cbf_point_optimal)",
+   "wrapper": "small",
+   "context": "\\caption{\\small{Time of failure as a function of the initial location $x_0\\in [-1.95, 3.0]$ of the double integrator agent. The initial velocity is zero. Algori"
+  },
+  {
+   "file": "main.tex",
+   "line": 1303,
+   "token": "@ref(fig::acc_barrier)",
+   "wrapper": "small",
+   "context": "\\caption{\\small{Velocity variation for the ACC problem. The dotted pink line ends when CBF-QP becomes infeasible. The leader decelerates for the first 10 second"
+  },
+  {
+   "file": "main.tex",
+   "line": 1385,
+   "token": "@ref(fig::scenario1)",
+   "wrapper": "small",
+   "context": "\\caption{\\small{Scenario 1: Variation of $\\classK$ function parameters (a) and barrier functions (b) of Robot 1 with time. UC1, UC2 are the uncooperative agents"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "eq::dynamics_general",
+   "file": "main.xtex",
+   "line": 291,
+   "message": "identifier `eq::dynamics_general` is not declared",
+   "classification": "compiler-unreachable: \\label{eq::dynamics_general} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "eq::dynamics_general",
+   "file": "main.xtex",
+   "line": 303,
+   "message": "identifier `eq::dynamics_general` is not declared",
+   "classification": "compiler-unreachable: \\label{eq::dynamics_general} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "eq::dynamics_general",
+   "file": "main.xtex",
+   "line": 504,
+   "message": "identifier `eq::dynamics_general` is not declared",
+   "classification": "compiler-unreachable: \\label{eq::dynamics_general} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "eq::augmented",
+   "file": "main.xtex",
+   "line": 700,
+   "message": "identifier `eq::augmented` is not declared",
+   "classification": "compiler-unreachable: \\label{eq::augmented} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "eq::cbf_two_states",
+   "file": "main.xtex",
+   "line": 1119,
+   "message": "identifier `eq::cbf_two_states` is not declared",
+   "classification": "compiler-unreachable: \\label{eq::cbf_two_states} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "eq::cbf_two_states",
+   "file": "main.xtex",
+   "line": 1124,
+   "message": "identifier `eq::cbf_two_states` is not declared",
+   "classification": "compiler-unreachable: \\label{eq::cbf_two_states} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.02363,
+ "bibliography": {
+  "state": "complete",
+  "entries": 64
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

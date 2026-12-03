@@ -1,0 +1,401 @@
+{
+ "paper": "2112.05311",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 59675,
+   "chars_after": 59626,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 7
+  },
+  {
+   "file": "toy_cond1.tex",
+   "chars_before": 25149,
+   "chars_after": 25146,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "toy_cond2.tex",
+   "chars_before": 107692,
+   "chars_after": 107689,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "toy_cond3.tex",
+   "chars_before": 162605,
+   "chars_after": 162602,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "toy_cond4.tex",
+   "chars_before": 204796,
+   "chars_after": 204793,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "toy_singular1.tex",
+   "chars_before": 87074,
+   "chars_after": 87071,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "toy_singular2.tex",
+   "chars_before": 70269,
+   "chars_after": 70266,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "image1.tex",
+   "chars_before": 29456,
+   "chars_after": 29453,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 8,
+ "chars_before": 746716,
+ "chars_after": 746646,
+ "delta_pct": -0.00937438062128038,
+ "unrepaired": {
+  "chars_after": 746646,
+  "chars_before": 746716,
+  "converted_files": 8,
+  "check_exit": 0,
+  "coverage": 0.003875,
+  "bibliography": {
+   "state": "complete",
+   "entries": 35
+  },
+  "errors": 0,
+  "advisories": 40,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.00937438062128038
+ },
+ "stats": {
+  "cite_cmds_live": 38,
+  "cite_keys_live": 52,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 42,
+  "labels_outside_grammar": 0,
+  "refs_live": 128,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 61,
+  "float_envs": 8,
+  "cite_cmds_annotated": 34,
+  "cite_keys_annotated": 48,
+  "ids_annotated": 42,
+  "refs_annotated": 92,
+  "inputs_root": 7,
+  "inputs_imported": 7,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 40,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 271,
+   "token": "@cite(cr71a)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[e.g.~\\cite{cr71a}]"
+  },
+  {
+   "file": "main.tex",
+   "line": 340,
+   "token": "@cite(lu91)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[\\cite{lu91}]"
+  },
+  {
+   "file": "main.tex",
+   "line": 450,
+   "token": "@cite(ms18)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[\\cite{ms18}]"
+  },
+  {
+   "file": "main.tex",
+   "line": 792,
+   "token": "@ref(algo:asor2)",
+   "wrapper": "STATE",
+   "context": "\\STATE{run Algorithm~\\ref{algo:asor2} for the shifted problem with $V_\\sigma (\\vecx) = \\frac{1}{2} \\vecx^\\trans (A+\\sigma I) \\vecx - \\vecx^\\trans \\vecb$ to set "
+  },
+  {
+   "file": "main.tex",
+   "line": 793,
+   "token": "@ref(algo:asor2)",
+   "wrapper": "STATE",
+   "context": "\\STATE{run Algorithm~\\ref{algo:asor2} for \\eqref{nqp} using the initial guess $\\vecx_0$}"
+  },
+  {
+   "file": "main.tex",
+   "line": 997,
+   "token": "@cite(ma77)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}[e.g. \\cite{ma77}]"
+  },
+  {
+   "file": "toy_cond1.tex",
+   "line": 10,
+   "token": "@ref(algo:asor2)",
+   "wrapper": "?",
+   "context": "legend entries={$\\omega=1.0$,$\\omega=1.2$,$\\omega=1.5$,$\\omega=1.9$,Algorithm~\\ref{algo:asor2},Algorithm~\\ref{algo:asor3}},"
+  },
+  {
+   "file": "toy_cond1.tex",
+   "line": 10,
+   "token": "@ref(algo:asor3)",
+   "wrapper": "?",
+   "context": "legend entries={$\\omega=1.0$,$\\omega=1.2$,$\\omega=1.5$,$\\omega=1.9$,Algorithm~\\ref{algo:asor2},Algorithm~\\ref{algo:asor3}},"
+  },
+  {
+   "file": "toy_cond1.tex",
+   "line": 595,
+   "token": "@ref(algo:asor2)",
+   "wrapper": "?",
+   "context": "legend entries={$\\omega=1.0$,$\\omega=1.2$,$\\omega=1.5$,$\\omega=1.9$,Algorithm~\\ref{algo:asor2},Algorithm~\\ref{algo:asor3}},"
+  },
+  {
+   "file": "toy_cond1.tex",
+   "line": 595,
+   "token": "@ref(algo:asor3)",
+   "wrapper": "?",
+   "context": "legend entries={$\\omega=1.0$,$\\omega=1.2$,$\\omega=1.5$,$\\omega=1.9$,Algorithm~\\ref{algo:asor2},Algorithm~\\ref{algo:asor3}},"
+  },
+  {
+   "file": "toy_cond1.tex",
+   "line": 1187,
+   "token": "@ref(algo:asor2)",
+   "wrapper": "?",
+   "context": "legend entries={Algorithm~\\ref{algo:asor2},Algorithm~\\ref{algo:asor3}},"
+  },
+  {
+   "file": "toy_cond1.tex",
+   "line": 1187,
+   "token": "@ref(algo:asor3)",
+   "wrapper": "?",
+   "context": "legend entries={Algorithm~\\ref{algo:asor2},Algorithm~\\ref{algo:asor3}},"
+  },
+  {
+   "file": "toy_cond2.tex",
+   "line": 10,
+   "token": "@ref(algo:asor2)",
+   "wrapper": "?",
+   "context": "legend entries={$\\omega=1.0$,$\\omega=1.7$,$\\omega=1.8$,$\\omega=1.9$,Algorithm~\\ref{algo:asor2},Algorithm~\\ref{algo:asor3}},"
+  },
+  {
+   "file": "toy_cond2.tex",
+   "line": 10,
+   "token": "@ref(algo:asor3)",
+   "wrapper": "?",
+   "context": "legend entries={$\\omega=1.0$,$\\omega=1.7$,$\\omega=1.8$,$\\omega=1.9$,Algorithm~\\ref{algo:asor2},Algorithm~\\ref{algo:asor3}},"
+  },
+  {
+   "file": "toy_cond2.tex",
+   "line": 2653,
+   "token": "@ref(algo:asor2)",
+   "wrapper": "?",
+   "context": "legend entries={$\\omega=1.0$,$\\omega=1.7$,$\\omega=1.8$,$\\omega=1.9$,Algorithm~\\ref{algo:asor2},Algorithm~\\ref{algo:asor3}},"
+  },
+  {
+   "file": "toy_cond2.tex",
+   "line": 2653,
+   "token": "@ref(algo:asor3)",
+   "wrapper": "?",
+   "context": "legend entries={$\\omega=1.0$,$\\omega=1.7$,$\\omega=1.8$,$\\omega=1.9$,Algorithm~\\ref{algo:asor2},Algorithm~\\ref{algo:asor3}},"
+  },
+  {
+   "file": "toy_cond2.tex",
+   "line": 5303,
+   "token": "@ref(algo:asor2)",
+   "wrapper": "?",
+   "context": "legend entries={Algorithm~\\ref{algo:asor2},Algorithm~\\ref{algo:asor3}},"
+  },
+  {
+   "file": "toy_cond2.tex",
+   "line": 5303,
+   "token": "@ref(algo:asor3)",
+   "wrapper": "?",
+   "context": "legend entries={Algorithm~\\ref{algo:asor2},Algorithm~\\ref{algo:asor3}},"
+  },
+  {
+   "file": "toy_cond3.tex",
+   "line": 10,
+   "token": "@ref(algo:asor2)",
+   "wrapper": "?",
+   "context": "legend entries={$\\omega=1.0$,$\\omega=1.85$,$\\omega=1.9$,$\\omega=1.95$,Algorithm~\\ref{algo:asor2},Algorithm~\\ref{algo:asor3}},"
+  },
+  {
+   "file": "toy_cond3.tex",
+   "line": 10,
+   "token": "@ref(algo:asor3)",
+   "wrapper": "?",
+   "context": "legend entries={$\\omega=1.0$,$\\omega=1.85$,$\\omega=1.9$,$\\omega=1.95$,Algorithm~\\ref{algo:asor2},Algorithm~\\ref{algo:asor3}},"
+  },
+  {
+   "file": "toy_cond3.tex",
+   "line": 4088,
+   "token": "@ref(algo:asor2)",
+   "wrapper": "?",
+   "context": "legend entries={$\\omega=1.0$,$\\omega=1.85$,$\\omega=1.9$,$\\omega=1.95$,Algorithm~\\ref{algo:asor2},Algorithm~\\ref{algo:asor3}},"
+  },
+  {
+   "file": "toy_cond3.tex",
+   "line": 4088,
+   "token": "@ref(algo:asor3)",
+   "wrapper": "?",
+   "context": "legend entries={$\\omega=1.0$,$\\omega=1.85$,$\\omega=1.9$,$\\omega=1.95$,Algorithm~\\ref{algo:asor2},Algorithm~\\ref{algo:asor3}},"
+  },
+  {
+   "file": "toy_cond3.tex",
+   "line": 8173,
+   "token": "@ref(algo:asor2)",
+   "wrapper": "?",
+   "context": "legend entries={Algorithm~\\ref{algo:asor2},Algorithm~\\ref{algo:asor3}},"
+  },
+  {
+   "file": "toy_cond3.tex",
+   "line": 8173,
+   "token": "@ref(algo:asor3)",
+   "wrapper": "?",
+   "context": "legend entries={Algorithm~\\ref{algo:asor2},Algorithm~\\ref{algo:asor3}},"
+  },
+  {
+   "file": "toy_cond4.tex",
+   "line": 10,
+   "token": "@ref(algo:asor2)",
+   "wrapper": "?",
+   "context": "legend entries={$\\omega=1.0$,$\\omega=1.85$,$\\omega=1.9$,$\\omega=1.95$,Algorithm~\\ref{algo:asor2},Algorithm~\\ref{algo:asor3}},"
+  },
+  {
+   "file": "toy_cond4.tex",
+   "line": 10,
+   "token": "@ref(algo:asor3)",
+   "wrapper": "?",
+   "context": "legend entries={$\\omega=1.0$,$\\omega=1.85$,$\\omega=1.9$,$\\omega=1.95$,Algorithm~\\ref{algo:asor2},Algorithm~\\ref{algo:asor3}},"
+  },
+  {
+   "file": "toy_cond4.tex",
+   "line": 5097,
+   "token": "@ref(algo:asor2)",
+   "wrapper": "?",
+   "context": "legend entries={$\\omega=1.0$,$\\omega=1.85$,$\\omega=1.9$,$\\omega=1.95$,Algorithm~\\ref{algo:asor2},Algorithm~\\ref{algo:asor3}},"
+  },
+  {
+   "file": "toy_cond4.tex",
+   "line": 5097,
+   "token": "@ref(algo:asor3)",
+   "wrapper": "?",
+   "context": "legend entries={$\\omega=1.0$,$\\omega=1.85$,$\\omega=1.9$,$\\omega=1.95$,Algorithm~\\ref{algo:asor2},Algorithm~\\ref{algo:asor3}},"
+  },
+  {
+   "file": "toy_cond4.tex",
+   "line": 10191,
+   "token": "@ref(algo:asor2)",
+   "wrapper": "?",
+   "context": "legend entries={Algorithm~\\ref{algo:asor2},Algorithm~\\ref{algo:asor3}},"
+  },
+  {
+   "file": "toy_cond4.tex",
+   "line": 10191,
+   "token": "@ref(algo:asor3)",
+   "wrapper": "?",
+   "context": "legend entries={Algorithm~\\ref{algo:asor2},Algorithm~\\ref{algo:asor3}},"
+  },
+  {
+   "file": "toy_singular1.tex",
+   "line": 10,
+   "token": "@ref(algo:asor2)",
+   "wrapper": "?",
+   "context": "legend entries={$\\omega=1.0$,$\\omega=1.85$,$\\omega=1.9$,$\\omega=1.95$,Algorithm~\\ref{algo:asor2}},"
+  },
+  {
+   "file": "toy_singular1.tex",
+   "line": 4334,
+   "token": "@ref(algo:asor2)",
+   "wrapper": "?",
+   "context": "legend entries={Algorithm~\\ref{algo:asor2}},"
+  },
+  {
+   "file": "toy_singular2.tex",
+   "line": 10,
+   "token": "@ref(algo:asor2)",
+   "wrapper": "?",
+   "context": "legend entries={$\\omega=1.0$,$\\omega=1.85$,$\\omega=1.9$,$\\omega=1.95$,Algorithm~\\ref{algo:asor2}},"
+  },
+  {
+   "file": "toy_singular2.tex",
+   "line": 2903,
+   "token": "@ref(algo:asor2)",
+   "wrapper": "?",
+   "context": "legend entries={Algorithm~\\ref{algo:asor2}},"
+  },
+  {
+   "file": "toy_singular2.tex",
+   "line": 3651,
+   "token": "@ref(algo:asor2)",
+   "wrapper": "?",
+   "context": "legend entries={Algorithm~\\ref{algo:asor2} for the shifted problem,Algorithm~\\ref{algo:asor2}with new initial guess},"
+  },
+  {
+   "file": "toy_singular2.tex",
+   "line": 3651,
+   "token": "@ref(algo:asor2)",
+   "wrapper": "?",
+   "context": "legend entries={Algorithm~\\ref{algo:asor2} for the shifted problem,Algorithm~\\ref{algo:asor2}with new initial guess},"
+  },
+  {
+   "file": "toy_singular2.tex",
+   "line": 3652,
+   "token": "@ref(algo:asor4)",
+   "wrapper": "?",
+   "context": "title = {Algorithm~\\ref{algo:asor4}},"
+  },
+  {
+   "file": "image1.tex",
+   "line": 10,
+   "token": "@ref(algo:asor2)",
+   "wrapper": "?",
+   "context": "legend entries={$\\omega=0.2$,$\\omega=0.3$,$\\omega=1.0$,$\\omega=1.9$,Algorithm~\\ref{algo:asor2}},"
+  },
+  {
+   "file": "image1.tex",
+   "line": 788,
+   "token": "@ref(algo:asor2)",
+   "wrapper": "?",
+   "context": "legend entries={$\\omega=0.2$,$\\omega=0.3$,$\\omega=1.0$,$\\omega=1.9$,Algorithm~\\ref{algo:asor2}},"
+  },
+  {
+   "file": "image1.tex",
+   "line": 1567,
+   "token": "@ref(algo:asor2)",
+   "wrapper": "?",
+   "context": "legend entries={Algorithm~\\ref{algo:asor2}},"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.003875,
+ "bibliography": {
+  "state": "complete",
+  "entries": 35
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

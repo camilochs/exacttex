@@ -1,0 +1,204 @@
+{
+ "paper": "1908.08190",
+ "main": "diversity_final3.tex",
+ "files": [
+  {
+   "file": "diversity_final3.tex",
+   "chars_before": 115616,
+   "chars_after": 115571,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 115616,
+ "chars_after": 115571,
+ "delta_pct": -0.03892194851923609,
+ "unrepaired": {
+  "chars_after": 115559,
+  "chars_before": 115616,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.058873,
+  "bibliography": {
+   "state": "complete",
+   "entries": 182
+  },
+  "errors": 0,
+  "advisories": 3,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.04930113479103238
+ },
+ "stats": {
+  "cite_cmds_live": 176,
+  "cite_keys_live": 329,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 2,
+  "other_cite_cmds": 0,
+  "labels_live": 19,
+  "labels_outside_grammar": 0,
+  "refs_live": 49,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 12,
+  "cite_cmds_annotated": 164,
+  "cite_keys_annotated": 307,
+  "ids_annotated": 15,
+  "refs_annotated": 44,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 19,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "diversity_final3.tex",
+   "line": 316,
+   "token": "@ref(CLONECOUNTS)",
+   "wrapper": "?",
+   "context": "(see clone counts in Section \\ref{CLONECOUNTS}).}{in a certain"
+  },
+  {
+   "file": "diversity_final3.tex",
+   "line": 1500,
+   "token": "@ref(BARCODE_EXPT)",
+   "wrapper": "?",
+   "context": "in Figure~\\ref{BARCODE_EXPT}}, stem cells (HSCs) were extracted from"
+  },
+  {
+   "file": "diversity_final3.tex",
+   "line": 2115,
+   "token": "@cite(domina2017categorical)",
+   "wrapper": "?",
+   "context": "system~\\cite{domina2017categorical}.} In this context, the social"
+  },
+  {
+   "file": "diversity_final3.tex",
+   "line": 2412,
+   "token": "@ref(eq:logi-setup)",
+   "wrapper": "?",
+   "context": "Eq.~(\\ref{eq:logi-setup}) and (a) $\\alpha = 10^{-8}$, (b) $\\alpha ="
+  },
+  {
+   "file": "diversity_final3.tex",
+   "line": 2419,
+   "token": "@id(fig:goyal)",
+   "wrapper": "?",
+   "context": "\\label{fig:goyal}"
+  },
+  {
+   "file": "diversity_final3.tex",
+   "line": 2424,
+   "token": "@id(appendix:pn)",
+   "wrapper": "?",
+   "context": "\\label{appendix:pn}"
+  },
+  {
+   "file": "diversity_final3.tex",
+   "line": 2427,
+   "token": "@id(ap:ckreal)",
+   "wrapper": "?",
+   "context": "\\label{ap:ckreal}"
+  },
+  {
+   "file": "diversity_final3.tex",
+   "line": 2451,
+   "token": "@id(FIG2)",
+   "wrapper": "?",
+   "context": "\\label{FIG2}"
+  },
+  {
+   "file": "diversity_final3.tex",
+   "line": 2475,
+   "token": "@cite(gotelli2013measuring)",
+   "wrapper": "?",
+   "context": "sample size when $q\\geq 2$ \\cite{gotelli2013measuring}. The reason is"
+  },
+  {
+   "file": "diversity_final3.tex",
+   "line": 2486,
+   "token": "@cite(chao2014rarefaction)",
+   "wrapper": "?",
+   "context": "Chao et al. \\cite{chao2014rarefaction} for the first time unified the"
+  },
+  {
+   "file": "diversity_final3.tex",
+   "line": 2490,
+   "token": "@cite(chao2014rarefaction)",
+   "wrapper": "?",
+   "context": "the reference sample \\cite{chao2014rarefaction}:"
+  },
+  {
+   "file": "diversity_final3.tex",
+   "line": 2516,
+   "token": "@ref(eq:sample-general)",
+   "wrapper": "?",
+   "context": "more difficult.  Eq.~(\\ref{eq:sample-general}) is still valid, but"
+  },
+  {
+   "file": "diversity_final3.tex",
+   "line": 2517,
+   "token": "@ref(eq:sample-interpolation-combination)",
+   "wrapper": "?",
+   "context": "Eq.~(\\ref{eq:sample-interpolation-combination}) is not.  In fact, for"
+  },
+  {
+   "file": "diversity_final3.tex",
+   "line": 2519,
+   "token": "@cite(chao2014rarefaction)",
+   "wrapper": "?",
+   "context": "al. \\cite{chao2014rarefaction} derived nearly unbiased expressions for"
+  },
+  {
+   "file": "diversity_final3.tex",
+   "line": 2532,
+   "token": "@cite(chao2013entropy)",
+   "wrapper": "?",
+   "context": "al. \\cite{chao2013entropy} and $\\psi$ is the Stirling number of the"
+  },
+  {
+   "file": "diversity_final3.tex",
+   "line": 2545,
+   "token": "@cite(chao1984nonparametric)",
+   "wrapper": "?",
+   "context": "\\cite{chao1984nonparametric}.}"
+  },
+  {
+   "file": "diversity_final3.tex",
+   "line": 2548,
+   "token": "@cite(chao2014rarefaction)",
+   "wrapper": "?",
+   "context": "Chao {\\it et al.} obtained \\cite{chao2014rarefaction}:"
+  },
+  {
+   "file": "diversity_final3.tex",
+   "line": 2560,
+   "token": "@cite(chao2013entropy)",
+   "wrapper": "?",
+   "context": "\\cite{chao2013entropy}:"
+  },
+  {
+   "file": "diversity_final3.tex",
+   "line": 2572,
+   "token": "@cite(chao2014rarefaction)",
+   "wrapper": "?",
+   "context": "\\cite{chao2014rarefaction}."
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.058867,
+ "bibliography": {
+  "state": "complete",
+  "entries": 182
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

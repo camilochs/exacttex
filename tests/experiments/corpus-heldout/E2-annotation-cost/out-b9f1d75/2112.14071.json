@@ -1,0 +1,242 @@
+{
+ "paper": "2112.14071",
+ "main": "Main.tex",
+ "files": [
+  {
+   "file": "Main.tex",
+   "chars_before": 12834,
+   "chars_after": 12874,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 1
+  },
+  {
+   "file": "preamble.tex",
+   "chars_before": 8358,
+   "chars_after": 8358,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "introduction.tex",
+   "chars_before": 2702,
+   "chars_after": 2702,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "modelling.tex",
+   "chars_before": 10827,
+   "chars_after": 10797,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "preliminaries.tex",
+   "chars_before": 2772,
+   "chars_after": 2760,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "forward_analysis.tex",
+   "chars_before": 24130,
+   "chars_after": 24079,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "adjoint.tex",
+   "chars_before": 7454,
+   "chars_after": 7439,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "inverse.tex",
+   "chars_before": 11370,
+   "chars_after": 11352,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "numerics.tex",
+   "chars_before": 11317,
+   "chars_after": 11287,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "appendix.tex",
+   "chars_before": 5104,
+   "chars_after": 5092,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 10,
+ "chars_before": 96868,
+ "chars_after": 96740,
+ "delta_pct": -0.13213858033612752,
+ "unrepaired": {
+  "chars_after": 96710,
+  "chars_before": 96868,
+  "converted_files": 10,
+  "check_exit": 1,
+  "coverage": 0.003552,
+  "bibliography": {
+   "state": "complete",
+   "entries": 46
+  },
+  "errors": 3,
+  "advisories": 10,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.1631085601024074
+ },
+ "stats": {
+  "cite_cmds_live": 33,
+  "cite_keys_live": 52,
+  "cite_with_optarg_or_star": 11,
+  "cite_keys_outside_grammar": 4,
+  "other_cite_cmds": 0,
+  "labels_live": 66,
+  "labels_outside_grammar": 0,
+  "refs_live": 19,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 82,
+  "float_envs": 15,
+  "cite_cmds_annotated": 18,
+  "cite_keys_annotated": 27,
+  "ids_annotated": 56,
+  "refs_annotated": 15,
+  "inputs_root": 9,
+  "inputs_imported": 9,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 12,
+  "defects_reverted": 4,
+  "leaks_reverted": 10,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "modelling.tex",
+   "line": 24,
+   "token": "@ref(rem:models)",
+   "wrapper": "?",
+   "context": "We point to Remark~\\ref{rem:models} for their relation to existing models in the literature."
+  },
+  {
+   "file": "modelling.tex",
+   "line": 63,
+   "token": "@id(ass:rho)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{ass:rho}"
+  },
+  {
+   "file": "modelling.tex",
+   "line": 67,
+   "token": "@id(ass:CA)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{ass:CA}"
+  },
+  {
+   "file": "modelling.tex",
+   "line": 83,
+   "token": "@id(Sym)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{Sym}"
+  },
+  {
+   "file": "modelling.tex",
+   "line": 96,
+   "token": "@ref(lem:coercivityI)",
+   "wrapper": "corrBK",
+   "context": "\\corrBK{from Lemma~\\ref{lem:coercivityI}}"
+  },
+  {
+   "file": "modelling.tex",
+   "line": 130,
+   "token": "@id(CArem)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{CArem}"
+  },
+  {
+   "file": "inverse.tex",
+   "line": 34,
+   "token": "@ref(Pro:state:exis_uni1)",
+   "wrapper": "corrBK",
+   "context": "\\corrBK{In case of limited regularity of $\\bfu^n$ -- note that according to Propositions~\\ref{Pro:state:exis_uni1}, \\ref{Pro:state:exis_uni2}, we have $\\bfu^n\\i"
+  },
+  {
+   "file": "inverse.tex",
+   "line": 34,
+   "token": "@ref(Pro:state:exis_uni2)",
+   "wrapper": "?",
+   "context": "\\corrBK{In case of limited regularity of $\\bfu^n$ -- note that according to Propositions~\\ref{Pro:state:exis_uni1}, \\ref{Pro:state:exis_uni2}, we have $\\bfu^n\\i"
+  },
+  {
+   "file": "inverse.tex",
+   "line": 35,
+   "token": "@id(Jeta)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{Jeta}"
+  },
+  {
+   "file": "inverse.tex",
+   "line": 125,
+   "token": "@id(isotropic)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{isotropic}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1001",
+   "name": "key",
+   "file": "numerics.xtex",
+   "line": 36,
+   "message": "identifier `key` is already declared",
+   "classification": "real: \\label{key} appears 4x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "key",
+   "file": "numerics.xtex",
+   "line": 49,
+   "message": "identifier `key` is already declared",
+   "classification": "real: \\label{key} appears 4x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "key",
+   "file": "numerics.xtex",
+   "line": 139,
+   "message": "identifier `key` is already declared",
+   "classification": "real: \\label{key} appears 4x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "key",
+   "file": "numerics.xtex",
+   "line": 27,
+   "message": "identifier `key` is already declared by a `\\label{key}` in the source",
+   "classification": "real: \\label{key} appears 4x in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.0035,
+ "bibliography": {
+  "state": "complete",
+  "entries": 46
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

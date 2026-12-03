@@ -1,0 +1,170 @@
+{
+ "paper": "2410.04285",
+ "main": "paper.tex",
+ "files": [
+  {
+   "file": "paper.tex",
+   "chars_before": 114984,
+   "chars_after": 114785,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 1
+  },
+  {
+   "file": "macros.tex",
+   "chars_before": 4886,
+   "chars_after": 4886,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 2,
+ "chars_before": 119870,
+ "chars_after": 119671,
+ "delta_pct": -0.16601318094602485,
+ "unrepaired": {
+  "chars_after": 119671,
+  "chars_before": 119870,
+  "converted_files": 2,
+  "check_exit": 0,
+  "coverage": 0.037758,
+  "bibliography": {
+   "state": "complete",
+   "entries": 160
+  },
+  "errors": 0,
+  "advisories": 13,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.16601318094602485
+ },
+ "stats": {
+  "cite_cmds_live": 29,
+  "cite_keys_live": 51,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 4,
+  "other_cite_cmds": 0,
+  "labels_live": 69,
+  "labels_outside_grammar": 0,
+  "refs_live": 77,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 120,
+  "float_envs": 8,
+  "cite_cmds_annotated": 24,
+  "cite_keys_annotated": 38,
+  "ids_annotated": 69,
+  "refs_annotated": 65,
+  "inputs_root": 1,
+  "inputs_imported": 1,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 13,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "paper.tex",
+   "line": 1394,
+   "token": "@citep(khaled2020better)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[Corollary 1 \\citep{khaled2020better}]"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1415,
+   "token": "@ref(proposition:iterations)",
+   "wrapper": "?",
+   "context": "\\begin{restate-proposition}{\\ref{proposition:iterations}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1441,
+   "token": "@ref(proposition:median)",
+   "wrapper": "?",
+   "context": "\\begin{restate-proposition}{\\ref{proposition:median}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1511,
+   "token": "@ref(theorem_mindflayer_convergence)",
+   "wrapper": "?",
+   "context": "\\begin{restate-theorem}{\\ref{theorem_mindflayer_convergence}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1542,
+   "token": "@ref(lemma_mindflayer_unbiased)",
+   "wrapper": "?",
+   "context": "\\begin{restate-lemma}{\\ref{lemma_mindflayer_unbiased}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1570,
+   "token": "@ref(lemma_mindflayer_variance)",
+   "wrapper": "?",
+   "context": "\\begin{restate-lemma}{\\ref{lemma_mindflayer_variance}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1673,
+   "token": "@ref(theorem_mindflayer_time_complexity)",
+   "wrapper": "?",
+   "context": "\\begin{restate-theorem}{\\ref{theorem_mindflayer_time_complexity}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1755,
+   "token": "@ref(lemma_mindflayer_time_complexity)",
+   "wrapper": "?",
+   "context": "\\begin{restate-lemma}{\\ref{lemma_mindflayer_time_complexity}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1845,
+   "token": "@ref(theorem_heteromindflayer_convergence)",
+   "wrapper": "?",
+   "context": "\\begin{restate-theorem}{\\ref{theorem_heteromindflayer_convergence}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1878,
+   "token": "@ref(proof_lemma_heteromindflayer_unbiased)",
+   "wrapper": "?",
+   "context": "\\begin{restate-lemma}{\\ref{proof_lemma_heteromindflayer_unbiased}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1903,
+   "token": "@ref(lemma_heteromindflayer_variance)",
+   "wrapper": "?",
+   "context": "\\begin{restate-lemma}{\\ref{lemma_heteromindflayer_variance}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1988,
+   "token": "@ref(theorem_heteromindflayer_time_complexity)",
+   "wrapper": "?",
+   "context": "\\begin{restate-theorem}{\\ref{theorem_heteromindflayer_time_complexity}}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 2059,
+   "token": "@ref(lemma_vecna_time_complexity)",
+   "wrapper": "?",
+   "context": "\\begin{restate-lemma}{\\ref{lemma_vecna_time_complexity}}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.037758,
+ "bibliography": {
+  "state": "complete",
+  "entries": 160
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

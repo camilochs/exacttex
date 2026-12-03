@@ -1,0 +1,78 @@
+{
+ "paper": "1812.09895",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 73192,
+   "chars_after": 73117,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 73192,
+ "chars_after": 73117,
+ "delta_pct": -0.10247021532407913,
+ "unrepaired": {
+  "chars_after": 73117,
+  "chars_before": 73192,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.029292,
+  "bibliography": {
+   "state": "complete",
+   "entries": 38
+  },
+  "errors": 0,
+  "advisories": 1,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.10247021532407913
+ },
+ "stats": {
+  "cite_cmds_live": 42,
+  "cite_keys_live": 50,
+  "cite_with_optarg_or_star": 10,
+  "cite_keys_outside_grammar": 6,
+  "other_cite_cmds": 0,
+  "labels_live": 25,
+  "labels_outside_grammar": 0,
+  "refs_live": 41,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 9,
+  "cite_cmds_annotated": 26,
+  "cite_keys_annotated": 26,
+  "ids_annotated": 25,
+  "refs_annotated": 40,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 1,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 773,
+   "token": "@ref(alg:forward_model)",
+   "wrapper": "?",
+   "context": "\\caption[Different samples of fields obtained via Algorithm \\ref{alg:forward_model}]{Different field samples from the distribution $\\mathcal{N}(\\cdot |0, \\mathc"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.029292,
+ "bibliography": {
+  "state": "complete",
+  "entries": 38
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

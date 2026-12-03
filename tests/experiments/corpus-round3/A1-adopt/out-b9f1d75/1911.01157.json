@@ -1,0 +1,102 @@
+{
+ "paper": "1911.01157",
+ "main": "remi.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "remi.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 6,
+   "refs": 0,
+   "imports": 6,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "introduction.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 5,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "preliminaries.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 3,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "algorithm.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 5,
+   "ids": 12,
+   "refs": 16,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "evaluation.tex",
+   "converted": true,
+   "citations": 9,
+   "citation_keys": 9,
+   "ids": 5,
+   "refs": 8,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "relatedwork.tex",
+   "converted": true,
+   "citations": 10,
+   "citation_keys": 11,
+   "ids": 0,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 1,
+ "coverage": 0.017103,
+ "bibliography": {
+  "state": "complete",
+  "entries": 17
+ },
+ "errors": [
+  {
+   "code": "XT1020",
+   "name": "tab:language",
+   "file": "algorithm.xtex",
+   "line": 235,
+   "message": "prose says `Figure` but `tab:language` is a table"
+  }
+ ],
+ "advisories": {}
+}

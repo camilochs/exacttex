@@ -1,0 +1,47 @@
+{
+ "paper": "2304.01373",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 101,
+   "citation_keys": 155,
+   "ids": 30,
+   "refs": 0,
+   "imports": 1,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "appendices/evaluation_plots.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 1,
+ "coverage": 0.03451,
+ "bibliography": {
+  "state": "complete",
+  "entries": 156
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "table:hardware",
+   "file": "main.xtex",
+   "line": 583,
+   "message": "identifier `table:hardware` is already declared"
+  }
+ ],
+ "advisories": {}
+}

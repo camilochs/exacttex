@@ -1,0 +1,265 @@
+{
+ "coverage": 0.026754,
+ "bibliography": {
+  "state": "complete",
+  "entries": 72
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "Table:Source_catalog",
+   "span": {
+    "file": "Nowhere_to_Hide_Catalog.xtex",
+    "offset": 36391,
+    "length": 20,
+    "line": 253,
+    "column": 730
+   },
+   "message": "identifier `Table:Source_catalog` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "Table:Source_catalog",
+   "span": {
+    "file": "Nowhere_to_Hide_Catalog.xtex",
+    "offset": 43747,
+    "length": 20,
+    "line": 301,
+    "column": 122
+   },
+   "message": "identifier `Table:Source_catalog` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "Table:Derived_properties",
+   "span": {
+    "file": "Nowhere_to_Hide_Catalog.xtex",
+    "offset": 43778,
+    "length": 24,
+    "line": 301,
+    "column": 153
+   },
+   "message": "identifier `Table:Derived_properties` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "Table:Derived_properties",
+   "span": {
+    "file": "Nowhere_to_Hide_Catalog.xtex",
+    "offset": 48053,
+    "length": 24,
+    "line": 330,
+    "column": 449
+   },
+   "message": "identifier `Table:Derived_properties` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Nowhere_to_Hide_Catalog.xtex",
+    "offset": 81475,
+    "length": 25,
+    "line": 470,
+    "column": 84
+   },
+   "message": "`@id(Table:Source_catalog)` is inside an argument of `\\longtab`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "Nowhere_to_Hide_Catalog.xtex",
+    "offset": 88748,
+    "length": 25,
+    "line": 513,
+    "column": 114
+   },
+   "message": "`@citet(Barger_specz_2008)` is inside an argument of `\\tablefoottext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "Nowhere_to_Hide_Catalog.xtex",
+    "offset": 88794,
+    "length": 20,
+    "line": 513,
+    "column": 160
+   },
+   "message": "`@citet(Smail2004:sz)` is inside an argument of `\\tablefoottext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "Nowhere_to_Hide_Catalog.xtex",
+    "offset": 88834,
+    "length": 22,
+    "line": 513,
+    "column": 200
+   },
+   "message": "`@citet(Chapman:2005wh)` is inside an argument of `\\tablefoottext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "Nowhere_to_Hide_Catalog.xtex",
+    "offset": 88876,
+    "length": 26,
+    "line": 513,
+    "column": 242
+   },
+   "message": "`@citet(Skelton_HST3D_2014)` is inside an argument of `\\tablefoottext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "Nowhere_to_Hide_Catalog.xtex",
+    "offset": 88922,
+    "length": 21,
+    "line": 513,
+    "column": 288
+   },
+   "message": "`@citet(Murphy:2017ja)` is inside an argument of `\\tablefoottext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "Nowhere_to_Hide_Catalog.xtex",
+    "offset": 88963,
+    "length": 18,
+    "line": 513,
+    "column": 329
+   },
+   "message": "`@citet(Cowie2017z)` is inside an argument of `\\tablefoottext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "Nowhere_to_Hide_Catalog.xtex",
+    "offset": 89038,
+    "length": 23,
+    "line": 513,
+    "column": 404
+   },
+   "message": "`@citet(Yang_photz_2014)` is inside an argument of `\\tablefoottext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "Nowhere_to_Hide_Catalog.xtex",
+    "offset": 89081,
+    "length": 18,
+    "line": 513,
+    "column": 447
+   },
+   "message": "`@citet(Cowie2004z)` is inside an argument of `\\tablefoottext`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Nowhere_to_Hide_Catalog.xtex",
+    "offset": 89362,
+    "length": 29,
+    "line": 519,
+    "column": 73
+   },
+   "message": "`@id(Table:Derived_properties)` is inside an argument of `\\longtab`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "Nowhere_to_Hide_Catalog.xtex",
+    "offset": 100136,
+    "length": 18,
+    "line": 614,
+    "column": 178
+   },
+   "message": "`@citep(Fey:2015jc)` is inside an argument of `\\tablefoot`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "Nowhere_to_Hide_Catalog.xtex",
+    "offset": 101012,
+    "length": 19,
+    "line": 639,
+    "column": 58
+   },
+   "message": "`@citet(chi2013deep)` is inside an argument of `\\tablefoot`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

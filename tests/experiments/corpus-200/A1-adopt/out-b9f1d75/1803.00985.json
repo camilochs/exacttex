@@ -1,0 +1,91 @@
+{
+ "paper": "1803.00985",
+ "main": "artigo.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "artigo.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 5,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "Introducao.tex",
+   "converted": true,
+   "citations": 7,
+   "citation_keys": 7,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "background.tex",
+   "converted": true,
+   "citations": 22,
+   "citation_keys": 22,
+   "ids": 6,
+   "refs": 4,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "propose.tex",
+   "converted": true,
+   "citations": 4,
+   "citation_keys": 4,
+   "ids": 12,
+   "refs": 29,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "Results.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 5,
+   "ids": 13,
+   "refs": 14,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "Conclusao.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 1,
+ "coverage": 0.047267,
+ "bibliography": {
+  "state": "complete",
+  "entries": 25
+ },
+ "errors": [
+  {
+   "code": "XT1020",
+   "name": "Eq_bayesLamdas",
+   "file": "propose.xtex",
+   "line": 164,
+   "message": "prose says `Figure` but `Eq_bayesLamdas` is an equation"
+  }
+ ],
+ "advisories": {}
+}

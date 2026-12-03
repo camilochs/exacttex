@@ -1,0 +1,167 @@
+{
+ "paper": "1810.09084",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 11,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "section/abstract.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "section/introduction.tex",
+   "converted": true,
+   "citations": 7,
+   "citation_keys": 7,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "section/novelty-representation.tex",
+   "converted": true,
+   "citations": 12,
+   "citation_keys": 12,
+   "ids": 4,
+   "refs": 7,
+   "imports": 0,
+   "left": 8,
+   "reason": ""
+  },
+  {
+   "file": "section/percept-integration.tex",
+   "converted": true,
+   "citations": 8,
+   "citation_keys": 8,
+   "ids": 3,
+   "refs": 5,
+   "imports": 0,
+   "left": 4,
+   "reason": ""
+  },
+  {
+   "file": "section/episodic-memory.tex",
+   "converted": true,
+   "citations": 6,
+   "citation_keys": 6,
+   "ids": 2,
+   "refs": 3,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "section/neuromodulation.tex",
+   "converted": true,
+   "citations": 51,
+   "citation_keys": 51,
+   "ids": 5,
+   "refs": 8,
+   "imports": 0,
+   "left": 13,
+   "reason": ""
+  },
+  {
+   "file": "section/learning.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 2,
+   "refs": 4,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "section/reasoning.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 1,
+   "refs": 3,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "section/evidence.tex",
+   "converted": true,
+   "citations": 8,
+   "citation_keys": 8,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 6,
+   "reason": ""
+  },
+  {
+   "file": "section/back-propagation.tex",
+   "converted": true,
+   "citations": 10,
+   "citation_keys": 10,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "section/conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 38
+ },
+ "check_exit": 0,
+ "coverage": 0.054231,
+ "bibliography": {
+  "state": "complete",
+  "entries": 161
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "section/abstract.tex": "identical",
+  "section/introduction.tex": "identical",
+  "section/novelty-representation.tex": "identical",
+  "section/percept-integration.tex": "identical",
+  "section/episodic-memory.tex": "identical",
+  "section/neuromodulation.tex": "identical",
+  "section/learning.tex": "identical",
+  "section/reasoning.tex": "identical",
+  "section/evidence.tex": "identical",
+  "section/back-propagation.tex": "identical",
+  "section/conclusion.tex": "identical"
+ }
+}

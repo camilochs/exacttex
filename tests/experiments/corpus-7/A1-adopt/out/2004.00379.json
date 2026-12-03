@@ -1,0 +1,72 @@
+{
+ "paper": "2004.00379",
+ "main": "author.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "author.tex",
+   "converted": true,
+   "citations": 31,
+   "citation_keys": 31,
+   "ids": 13,
+   "refs": 4,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 1,
+ "coverage": 0.036969,
+ "bibliography": {
+  "state": "complete",
+  "entries": 24
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "fig:gull",
+   "file": "author.xtex",
+   "line": 176,
+   "message": "identifier `fig:gull` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:gull2",
+   "file": "author.xtex",
+   "line": 181,
+   "message": "identifier `fig:gull2` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:gull",
+   "file": "author.xtex",
+   "line": 191,
+   "message": "identifier `fig:gull` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:gull2",
+   "file": "author.xtex",
+   "line": 196,
+   "message": "identifier `fig:gull2` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:gull",
+   "file": "author.xtex",
+   "line": 209,
+   "message": "identifier `fig:gull` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:gull2",
+   "file": "author.xtex",
+   "line": 214,
+   "message": "identifier `fig:gull2` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

@@ -1,0 +1,57 @@
+{
+ "coverage": 0.020834,
+ "bibliography": {
+  "state": "complete",
+  "entries": 15
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "arxiv_v1.xtex",
+    "offset": 24181,
+    "length": 14,
+    "line": 383,
+    "column": 180
+   },
+   "message": "`@ref(lem:lem1)` is inside an argument of `\\Comment`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "arxiv_v1.xtex",
+    "offset": 29175,
+    "length": 14,
+    "line": 449,
+    "column": 73
+   },
+   "message": "`@ref(lem:app2)` is inside an argument of `\\Comment`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "arxiv_v1.xtex",
+    "offset": 34677,
+    "length": 14,
+    "line": 542,
+    "column": 24
+   },
+   "message": "`@ref(thm:main)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "coverage": 0.058873,
+ "bibliography": {
+  "state": "complete",
+  "entries": 182
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "diversity_final3.xtex",
+    "offset": 13196,
+    "length": 17,
+    "line": 316,
+    "column": 32
+   },
+   "message": "`@ref(CLONECOUNTS)` is inside an argument of `\\replaced`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "diversity_final3.xtex",
+    "offset": 65234,
+    "length": 18,
+    "line": 1500,
+    "column": 13
+   },
+   "message": "`@ref(BARCODE_EXPT)` is inside an argument of `\\added`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "diversity_final3.xtex",
+    "offset": 95886,
+    "length": 28,
+    "line": 2115,
+    "column": 10
+   },
+   "message": "`@cite(domina2017categorical)` is inside an argument of `\\deleted`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

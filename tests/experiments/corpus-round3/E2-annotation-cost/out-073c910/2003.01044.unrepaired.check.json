@@ -1,0 +1,1065 @@
+{
+ "coverage": 0.058135,
+ "bibliography": {
+  "state": "complete",
+  "entries": 58
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:mdg-ice-convergence-linear-advection-p-minus-one",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 34292,
+    "length": 52,
+    "line": 560,
+    "column": 75
+   },
+   "message": "identifier `fig:mdg-ice-convergence-linear-advection-p-minus-one` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:mdg-ice-convergence-linear-advection-dpg",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 34626,
+    "length": 44,
+    "line": 563,
+    "column": 77
+   },
+   "message": "identifier `fig:mdg-ice-convergence-linear-advection-dpg` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:burgers-steady-viscous-shock-p4-Re-0100",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 101959,
+    "length": 43,
+    "line": 1528,
+    "column": 32
+   },
+   "message": "identifier `fig:burgers-steady-viscous-shock-p4-Re-0100` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:burgers-steady-viscous-shock-p4-Re-1000",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 102020,
+    "length": 43,
+    "line": 1529,
+    "column": 17
+   },
+   "message": "identifier `fig:burgers-steady-viscous-shock-p4-Re-1000` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:burgers-steady-viscous-shock-p4-Re-0100",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 102408,
+    "length": 43,
+    "line": 1534,
+    "column": 38
+   },
+   "message": "identifier `fig:burgers-steady-viscous-shock-p4-Re-0100` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:burgers-steady-viscous-shock-p4-Re-1000",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 102469,
+    "length": 43,
+    "line": 1535,
+    "column": 17
+   },
+   "message": "identifier `fig:burgers-steady-viscous-shock-p4-Re-1000` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:entropy-waves-convergence-velocity-weighted-0_1",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 109934,
+    "length": 51,
+    "line": 1655,
+    "column": 66
+   },
+   "message": "identifier `fig:entropy-waves-convergence-velocity-weighted-0_1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:entropy-waves-convergence-velocity-weighted-0_1",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 110931,
+    "length": 51,
+    "line": 1671,
+    "column": 70
+   },
+   "message": "identifier `fig:entropy-waves-convergence-velocity-weighted-0_1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:entropy-waves-convergence-velocity-least-squares-0_1",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 111241,
+    "length": 56,
+    "line": 1676,
+    "column": 51
+   },
+   "message": "identifier `fig:entropy-waves-convergence-velocity-least-squares-0_1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:Inviscid-Bow-Shock-1D-Pressure",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 116107,
+    "length": 34,
+    "line": 1766,
+    "column": 51
+   },
+   "message": "identifier `fig:Inviscid-Bow-Shock-1D-Pressure` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:Inviscid-Bow-Shock-1D-Pressure",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 116326,
+    "length": 34,
+    "line": 1769,
+    "column": 36
+   },
+   "message": "identifier `fig:Inviscid-Bow-Shock-1D-Pressure` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:Viscous-Bow-Shock-DG-Mesh",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 121787,
+    "length": 29,
+    "line": 1878,
+    "column": 16
+   },
+   "message": "identifier `fig:Viscous-Bow-Shock-DG-Mesh` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:Viscous-Bow-Shock-DG-Temperature",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 121967,
+    "length": 36,
+    "line": 1880,
+    "column": 31
+   },
+   "message": "identifier `fig:Viscous-Bow-Shock-DG-Temperature` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:Viscous-Bow-Shock-DG-Mesh",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 126072,
+    "length": 29,
+    "line": 1960,
+    "column": 48
+   },
+   "message": "identifier `fig:Viscous-Bow-Shock-DG-Mesh` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:Bow-Shock-1D-Density",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 132676,
+    "length": 24,
+    "line": 2072,
+    "column": 66
+   },
+   "message": "identifier `fig:Bow-Shock-1D-Density` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 28319,
+    "length": 57,
+    "line": 481,
+    "column": 11
+   },
+   "message": "`@id(fig:mdg-ice-convergence-linear-advection-p-minus-one)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 28593,
+    "length": 59,
+    "line": 484,
+    "column": 39
+   },
+   "message": "`@ref(eq:advection-1d-weak-form-p-test-space-MESH-DEPENDENT)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 28807,
+    "length": 61,
+    "line": 486,
+    "column": 39
+   },
+   "message": "`@ref(eq:advection-1d-weak-form-pm1-test-space-MESH-DEPENDENT)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 29008,
+    "length": 49,
+    "line": 491,
+    "column": 11
+   },
+   "message": "`@id(fig:mdg-ice-convergence-linear-advection-dpg)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 29274,
+    "length": 59,
+    "line": 494,
+    "column": 39
+   },
+   "message": "`@ref(eq:advection-1d-weak-form-p-test-space-MESH-DEPENDENT)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 29413,
+    "length": 60,
+    "line": 496,
+    "column": 14
+   },
+   "message": "`@ref(eq:advection-1d-weak-form-trial-to-test-MESH-DEPENDENT)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 92336,
+    "length": 54,
+    "line": 1359,
+    "column": 11
+   },
+   "message": "`@id(fig:steady-boundary-layer-convergence-static-mesh)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 92640,
+    "length": 55,
+    "line": 1365,
+    "column": 11
+   },
+   "message": "`@id(fig:steady-boundary-layer-convergence-dynamic-mesh)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 93475,
+    "length": 45,
+    "line": 1382,
+    "column": 11
+   },
+   "message": "`@id(fig:steady-boundary-layer-convergence-p2)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 93774,
+    "length": 45,
+    "line": 1388,
+    "column": 11
+   },
+   "message": "`@id(fig:steady-boundary-layer-convergence-p3)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 98818,
+    "length": 48,
+    "line": 1478,
+    "column": 11
+   },
+   "message": "`@id(fig:burgers-steady-viscous-shock-p2-Re-0100)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 99101,
+    "length": 48,
+    "line": 1483,
+    "column": 11
+   },
+   "message": "`@id(fig:burgers-steady-viscous-shock-p4-Re-0100)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 99997,
+    "length": 48,
+    "line": 1498,
+    "column": 11
+   },
+   "message": "`@id(fig:burgers-steady-viscous-shock-p2-Re-1000)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 100280,
+    "length": 48,
+    "line": 1503,
+    "column": 11
+   },
+   "message": "`@id(fig:burgers-steady-viscous-shock-p4-Re-1000)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 107444,
+    "length": 56,
+    "line": 1617,
+    "column": 11
+   },
+   "message": "`@id(fig:entropy-waves-convergence-velocity-weighted-0_1)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 107690,
+    "length": 13,
+    "line": 1620,
+    "column": 39
+   },
+   "message": "`@citep(Cor18)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 107816,
+    "length": 61,
+    "line": 1620,
+    "column": 165
+   },
+   "message": "`@id(fig:entropy-waves-convergence-velocity-least-squares-0_1)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 111721,
+    "length": 32,
+    "line": 1687,
+    "column": 11
+   },
+   "message": "`@id(fig:Inviscid-Bow-Shock-Mesh)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 111968,
+    "length": 32,
+    "line": 1694,
+    "column": 11
+   },
+   "message": "`@id(fig:Inviscid-Bow-Shock-Mach)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 112214,
+    "length": 36,
+    "line": 1701,
+    "column": 11
+   },
+   "message": "`@id(fig:Inviscid-Bow-Shock-Pressure)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 112468,
+    "length": 46,
+    "line": 1708,
+    "column": 11
+   },
+   "message": "`@id(fig:Inviscid-Bow-Shock-EnthalpyStagnation)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 113330,
+    "length": 39,
+    "line": 1724,
+    "column": 11
+   },
+   "message": "`@id(fig:Inviscid-Bow-Shock-1D-Pressure)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 113709,
+    "length": 35,
+    "line": 1730,
+    "column": 20
+   },
+   "message": "`@id(fig:Inviscid-Bow-Shock-1D-Mach)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 119617,
+    "length": 34,
+    "line": 1828,
+    "column": 11
+   },
+   "message": "`@id(fig:Viscous-Bow-Shock-DG-Mesh)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 119868,
+    "length": 41,
+    "line": 1835,
+    "column": 11
+   },
+   "message": "`@id(fig:Viscous-Bow-Shock-DG-Temperature)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 120386,
+    "length": 31,
+    "line": 1847,
+    "column": 11
+   },
+   "message": "`@id(fig:Viscous-Bow-Shock-Mesh)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 120659,
+    "length": 38,
+    "line": 1854,
+    "column": 11
+   },
+   "message": "`@id(fig:Viscous-Bow-Shock-Temperature)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 120946,
+    "length": 31,
+    "line": 1861,
+    "column": 11
+   },
+   "message": "`@id(fig:Viscous-Bow-Shock-Mach)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 121219,
+    "length": 35,
+    "line": 1868,
+    "column": 11
+   },
+   "message": "`@id(fig:Viscous-Bow-Shock-Pressure)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 122287,
+    "length": 33,
+    "line": 1887,
+    "column": 11
+   },
+   "message": "`@id(fig:Bow-Shock-1D-Temperature)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 122567,
+    "length": 31,
+    "line": 1891,
+    "column": 20
+   },
+   "message": "`@id(fig:Bow-Shock-1D-VelocityX)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 122849,
+    "length": 30,
+    "line": 1895,
+    "column": 20
+   },
+   "message": "`@id(fig:Bow-Shock-1D-Pressure)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 123144,
+    "length": 29,
+    "line": 1902,
+    "column": 11
+   },
+   "message": "`@id(fig:Bow-Shock-1D-Density)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 123494,
+    "length": 36,
+    "line": 1908,
+    "column": 20
+   },
+   "message": "`@id(fig:Bow-Shock-1D-FluxXMomentumX)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 123760,
+    "length": 50,
+    "line": 1912,
+    "column": 20
+   },
+   "message": "`@id(fig:Bow-Shock-1D-FluxXEnergyStagnationDensity)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 124609,
+    "length": 40,
+    "line": 1929,
+    "column": 11
+   },
+   "message": "`@id(fig:Viscous-Bow-Shock-Re-10000-Mesh)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 124891,
+    "length": 47,
+    "line": 1936,
+    "column": 11
+   },
+   "message": "`@id(fig:Viscous-Bow-Shock-Re-10000-Temperature)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 125187,
+    "length": 40,
+    "line": 1943,
+    "column": 11
+   },
+   "message": "`@id(fig:Viscous-Bow-Shock-Re-10000-Mach)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 125469,
+    "length": 44,
+    "line": 1950,
+    "column": 11
+   },
+   "message": "`@id(fig:Viscous-Bow-Shock-Re-10000-Pressure)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 126261,
+    "length": 42,
+    "line": 1965,
+    "column": 11
+   },
+   "message": "`@id(fig:Bow-Shock-1D-Re-10000-Temperature)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 126588,
+    "length": 40,
+    "line": 1970,
+    "column": 20
+   },
+   "message": "`@id(fig:Bow-Shock-1D-Re-10000-VelocityX)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 126933,
+    "length": 39,
+    "line": 1975,
+    "column": 20
+   },
+   "message": "`@id(fig:Bow-Shock-1D-Re-10000-Pressure)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 127277,
+    "length": 38,
+    "line": 1982,
+    "column": 11
+   },
+   "message": "`@id(fig:Bow-Shock-1D-Re-10000-Density)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 127677,
+    "length": 45,
+    "line": 1988,
+    "column": 20
+   },
+   "message": "`@id(fig:Bow-Shock-1D-Re-10000-FluxXMomentumX)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 127973,
+    "length": 59,
+    "line": 1993,
+    "column": 20
+   },
+   "message": "`@id(fig:Bow-Shock-1D-Re-10000-FluxXEnergyStagnationDensity)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 128940,
+    "length": 55,
+    "line": 2012,
+    "column": 11
+   },
+   "message": "`@id(fig:Viscous-Bow-Shock-Temperature-Re-00001000-zoom)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 129232,
+    "length": 32,
+    "line": 2016,
+    "column": 17
+   },
+   "message": "`@ref(fig:Viscous-Bow-Shock-Mesh)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 129276,
+    "length": 39,
+    "line": 2016,
+    "column": 61
+   },
+   "message": "`@ref(fig:Viscous-Bow-Shock-Temperature)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 129705,
+    "length": 55,
+    "line": 2026,
+    "column": 11
+   },
+   "message": "`@id(fig:Viscous-Bow-Shock-Temperature-Re-00010000-zoom)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 129997,
+    "length": 41,
+    "line": 2030,
+    "column": 17
+   },
+   "message": "`@ref(fig:Viscous-Bow-Shock-Re-10000-Mesh)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "mdpg_ice.xtex",
+    "offset": 130050,
+    "length": 48,
+    "line": 2030,
+    "column": 70
+   },
+   "message": "`@ref(fig:Viscous-Bow-Shock-Re-10000-Temperature)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

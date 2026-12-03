@@ -1,0 +1,25 @@
+{
+ "coverage": 0.016964,
+ "bibliography": {
+  "state": "complete",
+  "entries": 8
+ },
+ "diagnostics": [
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "equation",
+   "name": "J4",
+   "span": {
+    "file": "P0277_Zoib_Extended.xtex",
+    "offset": 8114,
+    "length": 2,
+    "line": 90,
+    "column": 8
+   },
+   "message": "identifier `J4` is already declared by a `\\label{J4}` in the source",
+   "related": []
+  }
+ ]
+}

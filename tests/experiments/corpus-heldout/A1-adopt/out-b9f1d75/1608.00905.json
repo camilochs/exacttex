@@ -1,0 +1,36 @@
+{
+ "paper": "1608.00905",
+ "main": "llncs.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "llncs.tex",
+   "converted": true,
+   "citations": 41,
+   "citation_keys": 54,
+   "ids": 6,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 1,
+ "coverage": 0.025683,
+ "bibliography": {
+  "state": "complete",
+  "entries": 38
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "fig:f10",
+   "file": "llncs.xtex",
+   "line": 236,
+   "message": "identifier `fig:f10` is already declared by a `\\label{fig:f10}` in the source"
+  }
+ ],
+ "advisories": {}
+}

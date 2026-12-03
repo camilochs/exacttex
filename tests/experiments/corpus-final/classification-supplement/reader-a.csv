@@ -1,0 +1,16 @@
+item,verdict,reason
+1,not a defect,paper-coranking.tex lines 96-103 \input{input/related_work.tex} and input/related_work.tex is present in the paper folder; nothing requests a .xtex file.
+2,not a defect,main.tex line 35 does \input{definitions} and definitions.tex is present in the paper folder; nothing requests definitions.xtex.
+3,defect,"\label{eq:placeholder_label} is on several compiled equations, openwork.tex lines 222, 229, 236, 243, 249, 278, 325 and 332 (pdflatex reports multiply defined)."
+4,not a defect,"The second \label{epsilondelta} (ICDE_FullVersion.tex line 3072) sits inside \nop{...} opened at line 3047, and \nop is defined as \newcommand{\nop}[1]{} at line 26; the compiled .aux holds the label once."
+5,not a defect,paper-coranking.tex lines 96-103 \input{input/introduction.tex} and input/introduction.tex is present in the paper folder; nothing requests a .xtex file.
+6,not a defect,paper-coranking.tex lines 96-103 \input{input/experimental_setup.tex} and input/experimental_setup.tex is present in the paper folder; nothing requests a .xtex file.
+7,not a defect,paper-coranking.tex lines 96-103 \input{input/conclusion.tex} and input/conclusion.tex is present in the paper folder; nothing requests a .xtex file.
+8,not a defect,"The second \label{hardness2} (ICDE_FullVersion.tex line 747) lies inside a \nop{...} block, and \nop discards its argument (\newcommand{\nop}[1]{} at line 26); the compiled .aux holds the label once (Theorem at line 633)."
+9,defect,"\label{fig:f10} is set in a subfigure at llncs.tex line 224 and again in the figure at line 236, both compiled (pdflatex reports multiply defined)."
+10,not a defect,paper-coranking.tex lines 96-103 \input{input/qualitative_example.tex} and input/qualitative_example.tex is present in the paper folder; nothing requests a .xtex file.
+11,not a defect,paper-coranking.tex lines 96-103 \input{input/topiccorank.tex} and input/topiccorank.tex is present in the paper folder; nothing requests a .xtex file.
+12,defect,"\citep{CapDun07} at introduction.tex line 32 (\input at iccc2016.tex line 82) has no \bibitem in the shipped iccc2016.bbl, and the .bib is not shipped."
+13,defect,"\citep{hauert2007via} at main.tex line 121 has no \bibitem in the shipped main.bbl (7 entries), and main.bib is not shipped."
+14,not a defect,paper-coranking.tex lines 96-103 \input{input/experimental_results.tex} and input/experimental_results.tex is present in the paper folder; nothing requests a .xtex file.
+15,not a defect,"The second \label{sec:testc-minim} (paper.tex line 1341) is inside \hide{...} opened at line 1339, and \hide is \newcommand{\hide}[1]{} at line 25; the compiled .aux holds the label once."

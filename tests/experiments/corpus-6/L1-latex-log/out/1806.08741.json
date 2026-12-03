@@ -1,0 +1,36 @@
+{
+ "paper": "1806.08741",
+ "main": "itkSSLIC.tex",
+ "exit": 0,
+ "secs": 3.2,
+ "pdf": true,
+ "log": true,
+ "shipped_bbl": true,
+ "latex_errors": 0,
+ "undefined_references": [],
+ "undefined_citations": [],
+ "labels_defined_twice": [
+  "fig:a",
+  "fig:b",
+  "sub@fig:a",
+  "sub@fig:b"
+ ],
+ "aux_labels": {
+  "fig:a": "figure.caption.3",
+  "fig:b": "figure.caption.3",
+  "fig:astronaut": "figure.caption.2",
+  "fig:c": "figure.caption.3",
+  "fig:vh_slices": "figure.caption.3",
+  "fig:bsub_3d": "figure.caption.4",
+  "fig:thread_time": "figure.caption.6",
+  "fig:thread_speedup": "figure.caption.7",
+  "fig:ITKv5_time": "figure.caption.9",
+  "fig:ITKv5_speedup": "figure.caption.10",
+  "tab:vh_2d": "table.1",
+  "tab:vh_3d": "table.2",
+  "tab:ITKv5_time_wo": "table.3",
+  "tab:ITKv5_time_w": "table.4",
+  "tab:ITKv5_speedup_wo": "table.5",
+  "tab:ITKv5_speedup_w": "table.6"
+ }
+}

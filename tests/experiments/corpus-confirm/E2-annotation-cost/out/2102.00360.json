@@ -1,0 +1,87 @@
+{
+ "paper": "2102.00360",
+ "main": "manuscript.tex",
+ "files": [
+  {
+   "file": "manuscript.tex",
+   "chars_before": 109549,
+   "chars_after": 109414,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 109549,
+ "chars_after": 109414,
+ "delta_pct": -0.12323252608421802,
+ "unrepaired": {
+  "chars_after": 109414,
+  "chars_before": 109549,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.038414,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "`manuscript.bib` did not parse \u2014 two fields at line 903 have no comma between them"
+  },
+  "errors": 0,
+  "advisories": 1,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.12323252608421802
+ },
+ "stats": {
+  "cite_cmds_live": 57,
+  "cite_keys_live": 88,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 3,
+  "other_cite_cmds": 0,
+  "labels_live": 45,
+  "labels_outside_grammar": 0,
+  "refs_live": 110,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 21,
+  "cite_cmds_annotated": 54,
+  "cite_keys_annotated": 74,
+  "ids_annotated": 45,
+  "refs_annotated": 110,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.038414,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`manuscript.bib` did not parse \u2014 two fields at line 903 have no comma between them"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "manuscript.xtex",
+    "offset": 4202,
+    "length": 20,
+    "line": 58,
+    "column": 142
+   },
+   "message": "citation checking unavailable: `manuscript.bib` did not parse \u2014 two fields at line 903 have no comma between them",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

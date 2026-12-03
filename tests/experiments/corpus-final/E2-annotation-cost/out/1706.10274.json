@@ -1,0 +1,162 @@
+{
+ "paper": "1706.10274",
+ "main": "SKM_Main.tex",
+ "files": [
+  {
+   "file": "SKM_Main.tex",
+   "chars_before": 6022,
+   "chars_after": 6126,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 13
+  },
+  {
+   "file": "source_tex/abstract.tex",
+   "chars_before": 642,
+   "chars_after": 642,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "source_tex/intro.tex",
+   "chars_before": 3348,
+   "chars_after": 3348,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "source_tex/related.tex",
+   "chars_before": 1877,
+   "chars_after": 1874,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "source_tex/ARRA_model.tex",
+   "chars_before": 4772,
+   "chars_after": 4769,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "source_tex/ARRAmodelsection.tex",
+   "chars_before": 3707,
+   "chars_after": 3704,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "source_tex/RRAtranslations.tex",
+   "chars_before": 611,
+   "chars_after": 608,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "source_tex/mapRRA97_sec.tex",
+   "chars_before": 3072,
+   "chars_after": 3072,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "source_tex/algo_MapRRA97.tex",
+   "chars_before": 4523,
+   "chars_after": 4520,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "source_tex/algo_MapRRA-U.tex",
+   "chars_before": 6117,
+   "chars_after": 6114,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "source_tex/mapRRA-U_sec.tex",
+   "chars_before": 4286,
+   "chars_after": 4283,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "source_tex/ARRA_example.tex",
+   "chars_before": 4648,
+   "chars_after": 4648,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "source_tex/conclusion.tex",
+   "chars_before": 916,
+   "chars_after": 913,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "source_tex/ack.tex",
+   "chars_before": 104,
+   "chars_after": 104,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 14,
+ "chars_before": 44645,
+ "chars_after": 44725,
+ "delta_pct": 0.17919139881285698,
+ "unrepaired": {
+  "chars_after": 44725,
+  "chars_before": 44645,
+  "converted_files": 14,
+  "check_exit": 0,
+  "coverage": 0.028396,
+  "bibliography": {
+   "state": "complete",
+   "entries": 20
+  },
+  "errors": 0,
+  "advisories": 0,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": 0.17919139881285698
+ },
+ "stats": {
+  "cite_cmds_live": 22,
+  "cite_keys_live": 40,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 3,
+  "other_cite_cmds": 0,
+  "labels_live": 8,
+  "labels_outside_grammar": 0,
+  "refs_live": 8,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 1,
+  "cite_cmds_annotated": 19,
+  "cite_keys_annotated": 29,
+  "ids_annotated": 8,
+  "refs_annotated": 8,
+  "inputs_root": 13,
+  "inputs_imported": 13,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.028396,
+ "bibliography": {
+  "state": "complete",
+  "entries": 20
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

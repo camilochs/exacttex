@@ -1,0 +1,59 @@
+{
+ "paper": "2112.11131",
+ "main": "omnisolver.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "omnisolver.tex",
+   "converted": true,
+   "citations": 12,
+   "citation_keys": 15,
+   "ids": 4,
+   "refs": 13,
+   "imports": 0,
+   "left": 8,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "the identifier is outside the grammar's ident": 8
+ },
+ "check_exit": 1,
+ "coverage": 0.027462,
+ "bibliography": {
+  "state": "complete",
+  "entries": 15
+ },
+ "errors": [
+  {
+   "code": "XT1003",
+   "name": "lst:solver",
+   "file": "omnisolver.xtex",
+   "line": 312,
+   "message": "identifier `lst:solver` is not declared"
+  },
+  {
+   "code": "XT1003",
+   "name": "lst:yaml",
+   "file": "omnisolver.xtex",
+   "line": 329,
+   "message": "identifier `lst:yaml` is not declared"
+  },
+  {
+   "code": "XT1003",
+   "name": "lst:init",
+   "file": "omnisolver.xtex",
+   "line": 347,
+   "message": "identifier `lst:init` is not declared"
+  },
+  {
+   "code": "XT1003",
+   "name": "lst:setup",
+   "file": "omnisolver.xtex",
+   "line": 350,
+   "message": "identifier `lst:setup` is not declared"
+  }
+ ],
+ "advisories": {}
+}

@@ -1,0 +1,68 @@
+{
+ "paper": "1912.04231",
+ "main": "TinPal_archive.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "TinPal_archive.tex",
+   "converted": true,
+   "citations": 74,
+   "citation_keys": 79,
+   "ids": 102,
+   "refs": 100,
+   "imports": 0,
+   "left": 22,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 22
+ },
+ "check_exit": 1,
+ "coverage": 0.044691,
+ "bibliography": {
+  "state": "complete",
+  "entries": 41
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "fig:existing_end",
+   "file": "TinPal_archive.xtex",
+   "line": 1068,
+   "message": "identifier `fig:existing_end` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:enhanced_end",
+   "file": "TinPal_archive.xtex",
+   "line": 1074,
+   "message": "identifier `fig:enhanced_end` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:syspal1_end",
+   "file": "TinPal_archive.xtex",
+   "line": 1080,
+   "message": "identifier `fig:syspal1_end` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:syspal2_end",
+   "file": "TinPal_archive.xtex",
+   "line": 1086,
+   "message": "identifier `fig:syspal2_end` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:syspal3_end",
+   "file": "TinPal_archive.xtex",
+   "line": 1092,
+   "message": "identifier `fig:syspal3_end` is already declared"
+  }
+ ],
+ "advisories": {
+  "XT2003": 9
+ }
+}

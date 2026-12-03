@@ -1,0 +1,78 @@
+{
+ "paper": "2312.16431",
+ "main": "qPA4_A2NA1A1.tex",
+ "files": [
+  {
+   "file": "qPA4_A2NA1A1.tex",
+   "chars_before": 112003,
+   "chars_after": 111790,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 112003,
+ "chars_after": 111790,
+ "delta_pct": -0.1901734774961385,
+ "unrepaired": {
+  "chars_after": 111790,
+  "chars_before": 112003,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.044583,
+  "bibliography": {
+   "state": "complete",
+   "entries": 64
+  },
+  "errors": 0,
+  "advisories": 1,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.1901734774961385
+ },
+ "stats": {
+  "cite_cmds_live": 59,
+  "cite_keys_live": 118,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 1,
+  "other_cite_cmds": 0,
+  "labels_live": 74,
+  "labels_outside_grammar": 3,
+  "refs_live": 43,
+  "refs_outside_grammar": 4,
+  "other_ref_cmds": 159,
+  "float_envs": 4,
+  "cite_cmds_annotated": 57,
+  "cite_keys_annotated": 112,
+  "ids_annotated": 71,
+  "refs_annotated": 39,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 1,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "qPA4_A2NA1A1.tex",
+   "line": 196,
+   "token": "@cite(nakazono2023higerA4A6)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[\\cite{nakazono2023higerA4A6}]\\label{theorem:symmetry_A2NA1}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.044583,
+ "bibliography": {
+  "state": "complete",
+  "entries": 64
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

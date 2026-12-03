@@ -1,0 +1,41 @@
+{
+ "coverage": 0.021292,
+ "bibliography": {
+  "state": "complete",
+  "entries": 215
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "synthetic_probability.xtex",
+    "offset": 9897,
+    "length": 17,
+    "line": 67,
+    "column": 34
+   },
+   "message": "`@cite(cho_jacobs)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "synthetic_probability.xtex",
+    "offset": 11364,
+    "length": 12,
+    "line": 90,
+    "column": 38
+   },
+   "message": "`@cite(fritz)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

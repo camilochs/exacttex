@@ -1,0 +1,154 @@
+{
+ "paper": "2112.14071",
+ "main": "Main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "Main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 9,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "preamble.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "introduction.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 3,
+   "ids": 0,
+   "refs": 5,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "modelling.tex",
+   "converted": true,
+   "citations": 7,
+   "citation_keys": 10,
+   "ids": 10,
+   "refs": 2,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "preliminaries.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 4,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "forward_analysis.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 3,
+   "ids": 17,
+   "refs": 2,
+   "imports": 0,
+   "left": 8,
+   "reason": ""
+  },
+  {
+   "file": "adjoint.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 5,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "inverse.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 3,
+   "ids": 6,
+   "refs": 3,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "numerics.tex",
+   "converted": true,
+   "citations": 7,
+   "citation_keys": 8,
+   "ids": 14,
+   "refs": 0,
+   "imports": 0,
+   "left": 12,
+   "reason": ""
+  },
+  {
+   "file": "appendix.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 4,
+   "refs": 2,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 4,
+  "a star or an optional argument keeps the citation as written": 9,
+  "the identifier is outside the grammar's ident": 1,
+  "\\input is converted in the root file only": 12
+ },
+ "check_exit": 1,
+ "coverage": 0.003552,
+ "bibliography": {
+  "state": "complete",
+  "entries": 46
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "key",
+   "file": "numerics.xtex",
+   "line": 36,
+   "message": "identifier `key` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "key",
+   "file": "numerics.xtex",
+   "line": 49,
+   "message": "identifier `key` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "key",
+   "file": "numerics.xtex",
+   "line": 139,
+   "message": "identifier `key` is already declared"
+  }
+ ],
+ "advisories": {}
+}

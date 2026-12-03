@@ -1,0 +1,511 @@
+{
+ "coverage": 0.039393,
+ "bibliography": {
+  "state": "complete",
+  "entries": 42
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:4obs1",
+   "span": {
+    "file": "results.xtex",
+    "offset": 7334,
+    "length": 9,
+    "line": 73,
+    "column": 423
+   },
+   "message": "identifier `fig:4obs1` is not declared \u2014 did you mean `fig:4obs`?",
+   "related": [
+    {
+     "message": "`fig:4obs` is declared here",
+     "span": {
+      "file": "results.xtex",
+      "offset": 6423,
+      "length": 8,
+      "line": 52,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:4obs3",
+   "span": {
+    "file": "results.xtex",
+    "offset": 7350,
+    "length": 9,
+    "line": 73,
+    "column": 439
+   },
+   "message": "identifier `fig:4obs3` is not declared \u2014 did you mean `fig:4obs`?",
+   "related": [
+    {
+     "message": "`fig:4obs` is declared here",
+     "span": {
+      "file": "results.xtex",
+      "offset": 6423,
+      "length": 8,
+      "line": 52,
+      "column": 7
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:column_traj1",
+   "span": {
+    "file": "results.xtex",
+    "offset": 8280,
+    "length": 16,
+    "line": 82,
+    "column": 509
+   },
+   "message": "identifier `fig:column_traj1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:column_traj2",
+   "span": {
+    "file": "results.xtex",
+    "offset": 8632,
+    "length": 16,
+    "line": 82,
+    "column": 861
+   },
+   "message": "identifier `fig:column_traj2` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "equation",
+   "name": "eq:controls",
+   "span": {
+    "file": "approach.xtex",
+    "offset": 7591,
+    "length": 11,
+    "line": 100,
+    "column": 24
+   },
+   "message": "identifier `eq:controls` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "equation",
+   "name": "eq:p_coll",
+   "span": {
+    "file": "approach.xtex",
+    "offset": 7694,
+    "length": 9,
+    "line": 100,
+    "column": 127
+   },
+   "message": "identifier `eq:p_coll` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "equation",
+   "name": "eq:p_coll",
+   "span": {
+    "file": "approach.xtex",
+    "offset": 7791,
+    "length": 9,
+    "line": 100,
+    "column": 224
+   },
+   "message": "identifier `eq:p_coll` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "equation",
+   "name": "eq:p_coll",
+   "span": {
+    "file": "approach.xtex",
+    "offset": 8003,
+    "length": 9,
+    "line": 100,
+    "column": 436
+   },
+   "message": "identifier `eq:p_coll` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "results.xtex",
+    "offset": 88,
+    "length": 12,
+    "line": 3,
+    "column": 55
+   },
+   "message": "`@id(fig:cp1)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "results.xtex",
+    "offset": 163,
+    "length": 12,
+    "line": 4,
+    "column": 56
+   },
+   "message": "`@id(fig:cp2)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "results.xtex",
+    "offset": 241,
+    "length": 12,
+    "line": 5,
+    "column": 59
+   },
+   "message": "`@id(fig:cp3)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "results.xtex",
+    "offset": 367,
+    "length": 12,
+    "line": 8,
+    "column": 72
+   },
+   "message": "`@id(fig:cp4)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "results.xtex",
+    "offset": 454,
+    "length": 12,
+    "line": 9,
+    "column": 68
+   },
+   "message": "`@id(fig:cp5)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "results.xtex",
+    "offset": 560,
+    "length": 12,
+    "line": 10,
+    "column": 87
+   },
+   "message": "`@id(fig:cp6)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "results.xtex",
+    "offset": 2740,
+    "length": 34,
+    "line": 27,
+    "column": 18
+   },
+   "message": "`@cite(park2012ICAPS,kamel2017IROS)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "results.xtex",
+    "offset": 3109,
+    "length": 21,
+    "line": 31,
+    "column": 29
+   },
+   "message": "`@cite(dutoit2011IEEE)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "results.xtex",
+    "offset": 5802,
+    "length": 14,
+    "line": 45,
+    "column": 58
+   },
+   "message": "`@id(fig:4obs1)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "results.xtex",
+    "offset": 5881,
+    "length": 14,
+    "line": 46,
+    "column": 58
+   },
+   "message": "`@id(fig:4obs2)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "results.xtex",
+    "offset": 5960,
+    "length": 14,
+    "line": 47,
+    "column": 58
+   },
+   "message": "`@id(fig:4obs3)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "results.xtex",
+    "offset": 6039,
+    "length": 21,
+    "line": 48,
+    "column": 58
+   },
+   "message": "`@id(fig:column_traj1)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "results.xtex",
+    "offset": 6125,
+    "length": 21,
+    "line": 49,
+    "column": 58
+   },
+   "message": "`@id(fig:column_traj2)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "approach.xtex",
+    "offset": 7437,
+    "length": 16,
+    "line": 97,
+    "column": 42
+   },
+   "message": "`@id(eq:controls)` is inside an argument of `\\addConstraint`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "approach.xtex",
+    "offset": 7540,
+    "length": 14,
+    "line": 98,
+    "column": 86
+   },
+   "message": "`@id(eq:p_coll)` is inside an argument of `\\addConstraint`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "collision.xtex",
+    "offset": 17812,
+    "length": 24,
+    "line": 176,
+    "column": 35
+   },
+   "message": "`@cite(lambert2008ICCARV)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "collision.xtex",
+    "offset": 17905,
+    "length": 34,
+    "line": 178,
+    "column": 18
+   },
+   "message": "`@cite(park2012ICAPS,kamel2017IROS)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "collision.xtex",
+    "offset": 18011,
+    "length": 21,
+    "line": 180,
+    "column": 29
+   },
+   "message": "`@cite(dutoit2011IEEE)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "collision.xtex",
+    "offset": 18117,
+    "length": 19,
+    "line": 182,
+    "column": 36
+   },
+   "message": "`@cite(park2018IEEE)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "collision.xtex",
+    "offset": 18207,
+    "length": 17,
+    "line": 184,
+    "column": 20
+   },
+   "message": "`@cite(zhu2019RAL)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "collision.xtex",
+    "offset": 18298,
+    "length": 19,
+    "line": 186,
+    "column": 27
+   },
+   "message": "`@cite(hardy2013TRO)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "collision.xtex",
+    "offset": 18387,
+    "length": 20,
+    "line": 188,
+    "column": 23
+   },
+   "message": "`@cite(thomas2021ISR)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "paper": "2304.09850",
+ "main": "Tonkens.Herbert.CDC24.tex",
+ "files": [
+  {
+   "file": "Tonkens.Herbert.CDC24.tex",
+   "chars_before": 54411,
+   "chars_after": 54293,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 1
+  },
+  {
+   "file": "lemma1_original.tex",
+   "chars_before": 2598,
+   "chars_after": 2598,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 2,
+ "chars_before": 57009,
+ "chars_after": 56891,
+ "delta_pct": -0.20698486203932712,
+ "unrepaired": {
+  "chars_after": 56891,
+  "chars_before": 57009,
+  "converted_files": 2,
+  "check_exit": 0,
+  "coverage": 0.055404,
+  "bibliography": {
+   "state": "complete",
+   "entries": 2829
+  },
+  "errors": 0,
+  "advisories": 5,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.20698486203932712
+ },
+ "stats": {
+  "cite_cmds_live": 36,
+  "cite_keys_live": 40,
+  "cite_with_optarg_or_star": 1,
+  "cite_keys_outside_grammar": 2,
+  "other_cite_cmds": 0,
+  "labels_live": 42,
+  "labels_outside_grammar": 0,
+  "refs_live": 72,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 22,
+  "float_envs": 6,
+  "cite_cmds_annotated": 31,
+  "cite_keys_annotated": 32,
+  "ids_annotated": 42,
+  "refs_annotated": 69,
+  "inputs_root": 1,
+  "inputs_imported": 1,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 5,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "Tonkens.Herbert.CDC24.tex",
+   "line": 240,
+   "token": "@cite(AubinBayenEtAl2011)",
+   "wrapper": "?",
+   "context": "\\begin{mydef}[Viability kernel,~\\cite{AubinBayenEtAl2011}]\\label{def:viability}"
+  },
+  {
+   "file": "Tonkens.Herbert.CDC24.tex",
+   "line": 258,
+   "token": "@cite(AmesGrizzleEtAl2014)",
+   "wrapper": "?",
+   "context": "\\begin{mydef}[Control Barrier Function~\\cite{AmesGrizzleEtAl2014}]\\label{def:cbf}"
+  },
+  {
+   "file": "Tonkens.Herbert.CDC24.tex",
+   "line": 401,
+   "token": "@ref(alg:HJR_boundary_march)",
+   "wrapper": "?",
+   "context": "\\begin{mylem}[Algorithm~\\ref{alg:HJR_boundary_march} converges to a control-invariant set]\\label{lem:CI_set}"
+  },
+  {
+   "file": "Tonkens.Herbert.CDC24.tex",
+   "line": 458,
+   "token": "@ref(alg:HJR_boundary_march)",
+   "wrapper": "?",
+   "context": "\\begin{mytheorem}[Algorithm~\\ref{alg:HJR_boundary_march} recovers the viability kernel of the initial candidate safe set]\\label{thm:algsafe}"
+  },
+  {
+   "file": "Tonkens.Herbert.CDC24.tex",
+   "line": 469,
+   "token": "@ref(alg:HJR_boundary_march)",
+   "wrapper": "?",
+   "context": "\\begin{myremark}[Convergence of Alg.~\\ref{alg:HJR_boundary_march}]"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.055404,
+ "bibliography": {
+  "state": "complete",
+  "entries": 2829
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

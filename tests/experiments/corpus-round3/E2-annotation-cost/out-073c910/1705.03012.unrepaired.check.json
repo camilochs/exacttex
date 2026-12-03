@@ -1,0 +1,73 @@
+{
+ "coverage": 0.017911,
+ "bibliography": {
+  "state": "complete",
+  "entries": 67
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "apjfinalv3.xtex",
+    "offset": 18966,
+    "length": 8,
+    "line": 230,
+    "column": 95
+   },
+   "message": "`@ref(li)` is inside an argument of `\\tablecaption`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "apjfinalv3.xtex",
+    "offset": 18977,
+    "length": 17,
+    "line": 230,
+    "column": 106
+   },
+   "message": "`@id(tab:mathmode)` is inside an argument of `\\tablecaption`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "apjfinalv3.xtex",
+    "offset": 51652,
+    "length": 9,
+    "line": 563,
+    "column": 55
+   },
+   "message": "`@ref(fit)` is inside an argument of `\\tablecaption`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "apjfinalv3.xtex",
+    "offset": 51664,
+    "length": 17,
+    "line": 563,
+    "column": 67
+   },
+   "message": "`@id(tab:mathmode)` is inside an argument of `\\tablecaption`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

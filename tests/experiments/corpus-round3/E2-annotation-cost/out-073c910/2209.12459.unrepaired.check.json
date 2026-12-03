@@ -1,0 +1,89 @@
+{
+ "coverage": 0.029393,
+ "bibliography": {
+  "state": "complete",
+  "entries": 25
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "ablationPathSaliency.xtex",
+    "offset": 73842,
+    "length": 22,
+    "line": 948,
+    "column": 6
+   },
+   "message": "`@id(monAlgEx-original)` is inside an argument of `\\parbox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "ablationPathSaliency.xtex",
+    "offset": 74112,
+    "length": 20,
+    "line": 956,
+    "column": 6
+   },
+   "message": "`@id(monAlgEx-result)` is inside an argument of `\\parbox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "ablationPathSaliency.xtex",
+    "offset": 74382,
+    "length": 21,
+    "line": 965,
+    "column": 6
+   },
+   "message": "`@id(monAlgEx-decrIvs)` is inside an argument of `\\parbox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "ablationPathSaliency.xtex",
+    "offset": 74587,
+    "length": 22,
+    "line": 971,
+    "column": 6
+   },
+   "message": "`@id(monAlgEx-grownIvs)` is inside an argument of `\\parbox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "ablationPathSaliency.xtex",
+    "offset": 74794,
+    "length": 23,
+    "line": 977,
+    "column": 6
+   },
+   "message": "`@id(monAlgEx-mergedIvs)` is inside an argument of `\\parbox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

@@ -1,0 +1,201 @@
+{
+ "coverage": 0.023953,
+ "bibliography": {
+  "state": "complete",
+  "entries": 245
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 29455,
+    "length": 47,
+    "line": 356,
+    "column": 127
+   },
+   "message": "`@cite(epstein1903theorieI,epstein1903theorieII)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 29635,
+    "length": 26,
+    "line": 357,
+    "column": 4
+   },
+   "message": "`@cite(buchheit2024epstein)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 30226,
+    "length": 11,
+    "line": 362,
+    "column": 1
+   },
+   "message": "`@id(holreg)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 31309,
+    "length": 18,
+    "line": 382,
+    "column": 1
+   },
+   "message": "`@id(hol-integrand)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 35877,
+    "length": 25,
+    "line": 495,
+    "column": 56
+   },
+   "message": "`@cite(sauter2010boundary)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 36110,
+    "length": 18,
+    "line": 497,
+    "column": 1
+   },
+   "message": "`@id(hol-bernstein)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 39402,
+    "length": 27,
+    "line": 540,
+    "column": 410
+   },
+   "message": "`@cite(piessens2012quadpack)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 43463,
+    "length": 51,
+    "line": 580,
+    "column": 128
+   },
+   "message": "`@cite(buchheit2022singular,gelfand1964generalizedI)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 45981,
+    "length": 27,
+    "line": 613,
+    "column": 320
+   },
+   "message": "`@cite(piessens2012quadpack)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 47857,
+    "length": 15,
+    "line": 634,
+    "column": 1
+   },
+   "message": "`@id(eq:A_kappa)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 49629,
+    "length": 29,
+    "line": 667,
+    "column": 120
+   },
+   "message": "`@cite(roblesnavarro2025exact)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 72480,
+    "length": 41,
+    "line": 937,
+    "column": 548
+   },
+   "message": "`@cite(burkard2026dynamic,burkard2026high)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

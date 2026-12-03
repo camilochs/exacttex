@@ -1,0 +1,249 @@
+{
+ "coverage": 0.000203,
+ "bibliography": {
+  "state": "complete",
+  "entries": 59
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 23164,
+    "length": 14,
+    "line": 157,
+    "column": 1
+   },
+   "message": "`@id(fig:Model)` is inside an argument of `\\centering`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 30098,
+    "length": 19,
+    "line": 204,
+    "column": 1
+   },
+   "message": "`@id(fig:experiment)` is inside an argument of `\\centering`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 33791,
+    "length": 15,
+    "line": 234,
+    "column": 1
+   },
+   "message": "`@id(fig:fix_SC)` is inside an argument of `\\centering`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 34721,
+    "length": 22,
+    "line": 244,
+    "column": 1
+   },
+   "message": "`@id(fig:fix_SC_addmig)` is inside an argument of `\\centering`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 37634,
+    "length": 20,
+    "line": 267,
+    "column": 1
+   },
+   "message": "`@id(fig:fixSb_alpha)` is inside an argument of `\\centering`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 41174,
+    "length": 18,
+    "line": 288,
+    "column": 1
+   },
+   "message": "`@id(fig:fix_FD_TA)` is inside an argument of `\\centering`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 44484,
+    "length": 13,
+    "line": 307,
+    "column": 1
+   },
+   "message": "`@id(fig:wash)` is inside an argument of `\\centering`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 45940,
+    "length": 17,
+    "line": 323,
+    "column": 1
+   },
+   "message": "`@id(fig:immortal)` is inside an argument of `\\centering`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 47228,
+    "length": 14,
+    "line": 336,
+    "column": 1
+   },
+   "message": "`@id(fig:1Stem)` is inside an argument of `\\centering`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 74880,
+    "length": 9,
+    "line": 801,
+    "column": 2
+   },
+   "message": "`@id(fig4)` is inside an argument of `\\centering`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 76757,
+    "length": 9,
+    "line": 817,
+    "column": 1
+   },
+   "message": "`@id(fig5)` is inside an argument of `\\centering`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 77439,
+    "length": 9,
+    "line": 826,
+    "column": 1
+   },
+   "message": "`@id(fig6)` is inside an argument of `\\centering`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 130051,
+    "length": 10,
+    "line": 1287,
+    "column": 1
+   },
+   "message": "`@id(CaseB)` is inside an argument of `\\centering`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 161274,
+    "length": 10,
+    "line": 1597,
+    "column": 1165
+   },
+   "message": "`@id(CaseI)` is inside an argument of `\\centering`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 171462,
+    "length": 22,
+    "line": 1676,
+    "column": 1
+   },
+   "message": "`@id(fig:fix_1Sb_in_FD)` is inside an argument of `\\centering`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

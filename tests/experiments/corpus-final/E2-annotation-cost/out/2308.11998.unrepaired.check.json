@@ -1,0 +1,425 @@
+{
+ "coverage": 0.026601,
+ "bibliography": {
+  "state": "complete",
+  "entries": 331
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "table",
+   "name": "tab:metrics",
+   "span": {
+    "file": "manuscript_arxiv_v2.xtex",
+    "offset": 129865,
+    "length": 11,
+    "line": 1749,
+    "column": 450
+   },
+   "message": "identifier `tab:metrics` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "manuscript_arxiv_v2.xtex",
+    "offset": 123232,
+    "length": 16,
+    "line": 1671,
+    "column": 2
+   },
+   "message": "`@id(tab:metrics)` is inside an argument of `\\afterpage`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "manuscript_arxiv_v2.xtex",
+    "offset": 123341,
+    "length": 28,
+    "line": 1676,
+    "column": 1
+   },
+   "message": "`@cite(ricci_evaluating_2022)` is inside an argument of `\\afterpage`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "manuscript_arxiv_v2.xtex",
+    "offset": 123760,
+    "length": 28,
+    "line": 1680,
+    "column": 1
+   },
+   "message": "`@cite(ricci_evaluating_2022)` is inside an argument of `\\afterpage`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "manuscript_arxiv_v2.xtex",
+    "offset": 124195,
+    "length": 28,
+    "line": 1684,
+    "column": 1
+   },
+   "message": "`@cite(ricci_evaluating_2022)` is inside an argument of `\\afterpage`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "manuscript_arxiv_v2.xtex",
+    "offset": 124701,
+    "length": 28,
+    "line": 1691,
+    "column": 1
+   },
+   "message": "`@cite(ricci_evaluating_2022)` is inside an argument of `\\afterpage`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "manuscript_arxiv_v2.xtex",
+    "offset": 125173,
+    "length": 28,
+    "line": 1695,
+    "column": 1
+   },
+   "message": "`@cite(ricci_evaluating_2022)` is inside an argument of `\\afterpage`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "manuscript_arxiv_v2.xtex",
+    "offset": 125956,
+    "length": 38,
+    "line": 1708,
+    "column": 1
+   },
+   "message": "`@cite(malthouse_multistakeholder_2019)` is inside an argument of `\\afterpage`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "manuscript_arxiv_v2.xtex",
+    "offset": 126324,
+    "length": 25,
+    "line": 1712,
+    "column": 1
+   },
+   "message": "`@cite(jannach_price_2017)` is inside an argument of `\\afterpage`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "manuscript_arxiv_v2.xtex",
+    "offset": 126676,
+    "length": 27,
+    "line": 1716,
+    "column": 1
+   },
+   "message": "`@cite(cai_trustworthy_2019)` is inside an argument of `\\afterpage`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "manuscript_arxiv_v2.xtex",
+    "offset": 127212,
+    "length": 15,
+    "line": 1719,
+    "column": 366
+   },
+   "message": "`@ref(eq:profit)` is inside an argument of `\\afterpage`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "manuscript_arxiv_v2.xtex",
+    "offset": 127371,
+    "length": 28,
+    "line": 1720,
+    "column": 1
+   },
+   "message": "`@cite(kompan_exploring_2022)` is inside an argument of `\\afterpage`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "manuscript_arxiv_v2.xtex",
+    "offset": 127730,
+    "length": 23,
+    "line": 1724,
+    "column": 1
+   },
+   "message": "`@cite(louca_joint_2019)` is inside an argument of `\\afterpage`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "manuscript_arxiv_v2.xtex",
+    "offset": 134990,
+    "length": 33,
+    "line": 1799,
+    "column": 1
+   },
+   "message": "`@cite(maragheh_prospect-net_2022)` is inside an argument of `\\selectfont`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "manuscript_arxiv_v2.xtex",
+    "offset": 135435,
+    "length": 28,
+    "line": 1802,
+    "column": 1
+   },
+   "message": "`@cite(cavenaghi_online_2022)` is inside an argument of `\\selectfont`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "manuscript_arxiv_v2.xtex",
+    "offset": 135901,
+    "length": 29,
+    "line": 1806,
+    "column": 1
+   },
+   "message": "`@cite(agarwal_improving_2022)` is inside an argument of `\\selectfont`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "manuscript_arxiv_v2.xtex",
+    "offset": 136338,
+    "length": 21,
+    "line": 1809,
+    "column": 1
+   },
+   "message": "`@cite(li_revman_2021)` is inside an argument of `\\selectfont`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "manuscript_arxiv_v2.xtex",
+    "offset": 136791,
+    "length": 28,
+    "line": 1813,
+    "column": 1
+   },
+   "message": "`@cite(ji_reinforcement_2021)` is inside an argument of `\\selectfont`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "manuscript_arxiv_v2.xtex",
+    "offset": 137241,
+    "length": 29,
+    "line": 1816,
+    "column": 1
+   },
+   "message": "`@cite(deng_personalized_2020)` is inside an argument of `\\selectfont`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "manuscript_arxiv_v2.xtex",
+    "offset": 137710,
+    "length": 27,
+    "line": 1820,
+    "column": 1
+   },
+   "message": "`@cite(pei_value-aware_2019)` is inside an argument of `\\selectfont`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "manuscript_arxiv_v2.xtex",
+    "offset": 138162,
+    "length": 32,
+    "line": 1823,
+    "column": 1
+   },
+   "message": "`@cite(lin_pareto-efficient_2019)` is inside an argument of `\\selectfont`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "manuscript_arxiv_v2.xtex",
+    "offset": 138644,
+    "length": 23,
+    "line": 1827,
+    "column": 1
+   },
+   "message": "`@cite(zhang_smart_2017)` is inside an argument of `\\selectfont`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "manuscript_arxiv_v2.xtex",
+    "offset": 139105,
+    "length": 28,
+    "line": 1831,
+    "column": 1
+   },
+   "message": "`@cite(panniello_impact_2016)` is inside an argument of `\\selectfont`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "manuscript_arxiv_v2.xtex",
+    "offset": 139567,
+    "length": 27,
+    "line": 1835,
+    "column": 1
+   },
+   "message": "`@cite(zhao_e-commerce_2015)` is inside an argument of `\\selectfont`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "manuscript_arxiv_v2.xtex",
+    "offset": 140012,
+    "length": 22,
+    "line": 1838,
+    "column": 1
+   },
+   "message": "`@cite(zhu_bundle_2014)` is inside an argument of `\\selectfont`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "manuscript_arxiv_v2.xtex",
+    "offset": 140471,
+    "length": 24,
+    "line": 1843,
+    "column": 1
+   },
+   "message": "`@cite(azaria_movie_2013)` is inside an argument of `\\selectfont`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

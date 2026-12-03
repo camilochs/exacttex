@@ -1,0 +1,52 @@
+{
+ "paper": "1605.00448",
+ "main": "cascaded-spam-detection.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "cascaded-spam-detection.tex",
+   "converted": true,
+   "citations": 60,
+   "citation_keys": 62,
+   "ids": 38,
+   "refs": 33,
+   "imports": 0,
+   "left": 5,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 5
+ },
+ "check_exit": 1,
+ "coverage": 0.03034,
+ "bibliography": {
+  "state": "complete",
+  "entries": 45
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "fig:fig5",
+   "file": "cascaded-spam-detection.xtex",
+   "line": 356,
+   "message": "identifier `fig:fig5` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:eq8",
+   "file": "cascaded-spam-detection.xtex",
+   "line": 630,
+   "message": "identifier `eq:eq8` is already declared"
+  },
+  {
+   "code": "XT1003",
+   "name": "tab:tab15",
+   "file": "cascaded-spam-detection.xtex",
+   "line": 733,
+   "message": "identifier `tab:tab15` is not declared \u2014 did you mean `tab:tab1`?"
+  }
+ ],
+ "advisories": {}
+}

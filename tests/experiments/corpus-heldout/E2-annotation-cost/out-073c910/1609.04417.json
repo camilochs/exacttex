@@ -1,0 +1,106 @@
+{
+ "paper": "1609.04417",
+ "main": "An_Adaptive_Psychoacoustic_Model_for_Automatic_Speech_Recognition.tex",
+ "files": [
+  {
+   "file": "An_Adaptive_Psychoacoustic_Model_for_Automatic_Speech_Recognition.tex",
+   "chars_before": 66061,
+   "chars_after": 65962,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 66061,
+ "chars_after": 65962,
+ "delta_pct": -0.1498614916516553,
+ "unrepaired": {
+  "chars_after": 65950,
+  "chars_before": 66061,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.024913,
+  "bibliography": {
+   "state": "complete",
+   "entries": 37
+  },
+  "errors": 0,
+  "advisories": 5,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.16802652094276502
+ },
+ "stats": {
+  "cite_cmds_live": 41,
+  "cite_keys_live": 65,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 2,
+  "other_cite_cmds": 0,
+  "labels_live": 38,
+  "labels_outside_grammar": 1,
+  "refs_live": 20,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 3,
+  "float_envs": 7,
+  "cite_cmds_annotated": 38,
+  "cite_keys_annotated": 60,
+  "ids_annotated": 33,
+  "refs_annotated": 20,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 5,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "An_Adaptive_Psychoacoustic_Model_for_Automatic_Speech_Recognition.tex",
+   "line": 436,
+   "token": "@id(fig:2dft:a)",
+   "wrapper": "?",
+   "context": "\\subfigure[Babble]      {\\label{fig:2dft:a} %% label for second subfigure"
+  },
+  {
+   "file": "An_Adaptive_Psychoacoustic_Model_for_Automatic_Speech_Recognition.tex",
+   "line": 438,
+   "token": "@id(fig:2dft:b)",
+   "wrapper": "?",
+   "context": "\\subfigure[Restaurant]  {\\label{fig:2dft:b} %% label for second subfigure"
+  },
+  {
+   "file": "An_Adaptive_Psychoacoustic_Model_for_Automatic_Speech_Recognition.tex",
+   "line": 440,
+   "token": "@id(fig:2dft:c)",
+   "wrapper": "?",
+   "context": "\\subfigure[Clean Speech]      {\\label{fig:2dft:c} %% label for second subfigure"
+  },
+  {
+   "file": "An_Adaptive_Psychoacoustic_Model_for_Automatic_Speech_Recognition.tex",
+   "line": 442,
+   "token": "@cite(Dai12sc)",
+   "wrapper": "?",
+   "context": "\\subfigure[2D psychoacoustic filter \\cite{Dai12sc}]  {\\label{fig:2dft:d} %% label for second subfigure"
+  },
+  {
+   "file": "An_Adaptive_Psychoacoustic_Model_for_Automatic_Speech_Recognition.tex",
+   "line": 442,
+   "token": "@id(fig:2dft:d)",
+   "wrapper": "?",
+   "context": "\\subfigure[2D psychoacoustic filter \\cite{Dai12sc}]  {\\label{fig:2dft:d} %% label for second subfigure"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.024908,
+ "bibliography": {
+  "state": "complete",
+  "entries": 37
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

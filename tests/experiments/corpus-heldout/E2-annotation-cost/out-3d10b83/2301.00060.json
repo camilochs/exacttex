@@ -1,0 +1,204 @@
+{
+ "paper": "2301.00060",
+ "main": "tmi.tex",
+ "files": [
+  {
+   "file": "tmi.tex",
+   "chars_before": 66285,
+   "chars_after": 66174,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 66285,
+ "chars_after": 66174,
+ "delta_pct": -0.16745870106358904,
+ "unrepaired": {
+  "chars_after": 66174,
+  "chars_before": 66285,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.049007,
+  "bibliography": {
+   "state": "complete",
+   "entries": 48
+  },
+  "errors": 0,
+  "advisories": 19,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.16745870106358904
+ },
+ "stats": {
+  "cite_cmds_live": 50,
+  "cite_keys_live": 77,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 38,
+  "labels_outside_grammar": 1,
+  "refs_live": 56,
+  "refs_outside_grammar": 3,
+  "other_ref_cmds": 0,
+  "float_envs": 7,
+  "cite_cmds_annotated": 45,
+  "cite_keys_annotated": 72,
+  "ids_annotated": 37,
+  "refs_annotated": 39,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 19,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "tmi.tex",
+   "line": 158,
+   "token": "@ref(VirtualCatheter)",
+   "wrapper": "Algphase",
+   "context": "\\Algphase{Initialize Pullback from CCTA Morphology (Sec. \\ref{VirtualCatheter})}"
+  },
+  {
+   "file": "tmi.tex",
+   "line": 177,
+   "token": "@ref(nonrigid_methods_overview)",
+   "wrapper": "Algphase",
+   "context": "\\Algphase{Non-rigid Registration w/ Lumen (Sec. \\ref{nonrigid_methods_overview})}"
+  },
+  {
+   "file": "tmi.tex",
+   "line": 237,
+   "token": "@ref(nonrigid_methods_long)",
+   "wrapper": "Algphase",
+   "context": "\\Algphase{Stretch Frames (Sec. \\ref{nonrigid_methods_long})}"
+  },
+  {
+   "file": "tmi.tex",
+   "line": 242,
+   "token": "@ref(eq:deform_long)",
+   "wrapper": "Comment",
+   "context": "\\State $\\mathbf{p}^s \\leftarrow \\text{DeformCtrlPts(}\\mathbf{x}^s\\text{)}$\\Comment{Equation \\ref{eq:deform_long}}"
+  },
+  {
+   "file": "tmi.tex",
+   "line": 243,
+   "token": "@ref(eq:matrixbasis)",
+   "wrapper": "Comment",
+   "context": "\\State $\\textbf{s} \\leftarrow \\text{BsplineDeform(}\\mathbf{s}_\\text{init},\\mathbf{p}^s\\text{)}$ \\Comment{Equation \\ref{eq:matrixbasis}}"
+  },
+  {
+   "file": "tmi.tex",
+   "line": 244,
+   "token": "@ref(eq:stretch)",
+   "wrapper": "Comment",
+   "context": "\\State $\\mathbf{F}^{s} \\leftarrow \\varphi_\\text{long}(\\mathbf{s})\\circ \\textbf{F}.$ \\Comment{Equation \\ref{eq:stretch}}"
+  },
+  {
+   "file": "tmi.tex",
+   "line": 246,
+   "token": "@ref(nonrigid_methods_rot)",
+   "wrapper": "Algphase",
+   "context": "\\Algphase{Twist Frames (Sec. \\ref{nonrigid_methods_rot})}"
+  },
+  {
+   "file": "tmi.tex",
+   "line": 251,
+   "token": "@ref(eq:deform_theta)",
+   "wrapper": "Comment",
+   "context": "\\State $\\mathbf{p}^\\theta \\leftarrow \\text{DeformCtrlPts(}\\mathbf{x}^\\theta\\text{)}$\\Comment{Equation \\ref{eq:deform_theta}}"
+  },
+  {
+   "file": "tmi.tex",
+   "line": 252,
+   "token": "@ref(eq:matrixbasis_theta)",
+   "wrapper": "Comment",
+   "context": "\\State $\\boldsymbol{\\theta} \\leftarrow \\text{BsplineDeform(}\\boldsymbol{\\theta}_\\text{init},\\mathbf{p}^\\theta\\text{)}$ \\Comment{Equation \\ref{eq:matrixbasis_the"
+  },
+  {
+   "file": "tmi.tex",
+   "line": 253,
+   "token": "@ref(eq:twist)",
+   "wrapper": "Comment",
+   "context": "\\State $\\mathbf{F}^{\\theta} \\leftarrow \\varphi_\\text{rot}(\\boldsymbol{\\theta})\\circ \\mathbf{F}^s$ \\Comment{Equation \\ref{eq:twist}}"
+  },
+  {
+   "file": "tmi.tex",
+   "line": 255,
+   "token": "@ref(nonrigid_methods_trans)",
+   "wrapper": "Algphase",
+   "context": "\\Algphase{Bend Frames (Sec. \\ref{nonrigid_methods_trans})}"
+  },
+  {
+   "file": "tmi.tex",
+   "line": 256,
+   "token": "@ref(eq:matrixbasis_trans)",
+   "wrapper": "Comment",
+   "context": "\\State $\\mathbf{d}^u  \\leftarrow \\text{BsplineDeform(}\\mathbf{d}^u_\\text{init},\\mathbf{p}^{u}\\text{)}$ \\Comment{Equation \\ref{eq:matrixbasis_trans}}"
+  },
+  {
+   "file": "tmi.tex",
+   "line": 257,
+   "token": "@ref(eq:matrixbasis_trans)",
+   "wrapper": "Comment",
+   "context": "\\State $\\mathbf{d}^v  \\leftarrow \\text{BsplineDeform(}\\mathbf{d}^v_\\text{init},\\mathbf{p}^{v}\\text{)}$ \\Comment{Equation \\ref{eq:matrixbasis_trans}}"
+  },
+  {
+   "file": "tmi.tex",
+   "line": 261,
+   "token": "@ref(eq:bend)",
+   "wrapper": "Comment",
+   "context": "\\State $\\mathbf{F}^{\\varphi} \\leftarrow \\varphi_\\text{trans}(\\mathbf{d}^u,\\mathbf{d}^v)\\circ \\mathbf{F}^\\theta$ \\Comment{Equation \\ref{eq:bend}}"
+  },
+  {
+   "file": "tmi.tex",
+   "line": 424,
+   "token": "@cite(karmakar2022framework)",
+   "wrapper": "?",
+   "context": "\\cite{karmakar2022framework} & OCT-OCT & 9  & $0.9 \\pm 0.8$ & $7.7 \\pm 6.7$\\\\"
+  },
+  {
+   "file": "tmi.tex",
+   "line": 425,
+   "token": "@cite(tsiknakis2023octregistration)",
+   "wrapper": "?",
+   "context": "\\cite{tsiknakis2023octregistration} & OCT-OCT & 21  & $5.6 \\pm 6.7$ & $1.2 \\pm 0.81$\\\\"
+  },
+  {
+   "file": "tmi.tex",
+   "line": 427,
+   "token": "@cite(karmakar2022framework)",
+   "wrapper": "?",
+   "context": "\\cite{karmakar2022framework} & OCT-IVUS & 7  &  $1.45 \\pm 0.7$ & $29.1 \\pm 23.2$\\\\"
+  },
+  {
+   "file": "tmi.tex",
+   "line": 428,
+   "token": "@cite(molony2016evaluation)",
+   "wrapper": "?",
+   "context": "\\cite{molony2016evaluation} & OCT-IVUS & 12  & $ 5.0 \\pm 6.2$ & $17.8 \\pm 21.9 $\\\\"
+  },
+  {
+   "file": "tmi.tex",
+   "line": 430,
+   "token": "@cite(karmakar2022framework)",
+   "wrapper": "?",
+   "context": "\\cite{karmakar2022framework} & CT-OCT & 40  & $ 11.7 \\pm 12.1 $ & $77.9 \\pm 61.0$ \\\\"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.049007,
+ "bibliography": {
+  "state": "complete",
+  "entries": 48
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

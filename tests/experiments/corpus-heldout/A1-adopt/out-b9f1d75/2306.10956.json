@@ -1,0 +1,56 @@
+{
+ "paper": "2306.10956",
+ "main": "elsarticle-template-num.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "elsarticle-template-num.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 2,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "body.tex",
+   "converted": true,
+   "citations": 62,
+   "citation_keys": 63,
+   "ids": 30,
+   "refs": 52,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "appendices.tex",
+   "converted": true,
+   "citations": 4,
+   "citation_keys": 4,
+   "ids": 6,
+   "refs": 12,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 0,
+ "coverage": 0.030751,
+ "bibliography": {
+  "state": "complete",
+  "entries": 59
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "elsarticle-template-num.tex": "identical but for the extension an import writes",
+  "body.tex": "identical",
+  "appendices.tex": "identical"
+ }
+}

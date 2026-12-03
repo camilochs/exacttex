@@ -1,0 +1,36 @@
+{
+ "paper": "2006.11279",
+ "main": "DRPOdcV2.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "DRPOdcV2.tex",
+   "converted": true,
+   "citations": 27,
+   "citation_keys": 27,
+   "ids": 14,
+   "refs": 5,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 1,
+ "coverage": 0.010365,
+ "bibliography": {
+  "state": "complete",
+  "entries": 14
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "N_SRPO",
+   "file": "DRPOdcV2.xtex",
+   "line": 594,
+   "message": "identifier `N_SRPO` is already declared"
+  }
+ ],
+ "advisories": {}
+}

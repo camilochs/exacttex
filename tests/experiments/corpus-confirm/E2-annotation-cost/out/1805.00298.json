@@ -1,0 +1,127 @@
+{
+ "paper": "1805.00298",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 57830,
+   "chars_after": 57761,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 57830,
+ "chars_after": 57761,
+ "delta_pct": -0.11931523430745287,
+ "unrepaired": {
+  "chars_after": 57761,
+  "chars_before": 57830,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.019009,
+  "bibliography": {
+   "state": "complete",
+   "entries": 22
+  },
+  "errors": 0,
+  "advisories": 8,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.11931523430745287
+ },
+ "stats": {
+  "cite_cmds_live": 36,
+  "cite_keys_live": 55,
+  "cite_with_optarg_or_star": 13,
+  "cite_keys_outside_grammar": 1,
+  "other_cite_cmds": 0,
+  "labels_live": 24,
+  "labels_outside_grammar": 1,
+  "refs_live": 28,
+  "refs_outside_grammar": 1,
+  "other_ref_cmds": 47,
+  "float_envs": 0,
+  "cite_cmds_annotated": 17,
+  "cite_keys_annotated": 35,
+  "ids_annotated": 23,
+  "refs_annotated": 24,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 8,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 611,
+   "token": "@cite(jahn04)",
+   "wrapper": "?",
+   "context": "{\\bf(i)} It has been realized in vector optimization (see, e.g., \\cite{jahn04}) that in the setting under consideration the concept of Geoffrion-properly effici"
+  },
+  {
+   "file": "main.tex",
+   "line": 611,
+   "token": "@cite(Benson1979)",
+   "wrapper": "?",
+   "context": "{\\bf(i)} It has been realized in vector optimization (see, e.g., \\cite{jahn04}) that in the setting under consideration the concept of Geoffrion-properly effici"
+  },
+  {
+   "file": "main.tex",
+   "line": 611,
+   "token": "@cite(Henig82)",
+   "wrapper": "?",
+   "context": "{\\bf(i)} It has been realized in vector optimization (see, e.g., \\cite{jahn04}) that in the setting under consideration the concept of Geoffrion-properly effici"
+  },
+  {
+   "file": "main.tex",
+   "line": 611,
+   "token": "@cite(Borwein77)",
+   "wrapper": "?",
+   "context": "{\\bf(i)} It has been realized in vector optimization (see, e.g., \\cite{jahn04}) that in the setting under consideration the concept of Geoffrion-properly effici"
+  },
+  {
+   "file": "main.tex",
+   "line": 612,
+   "token": "@ref(Theorem42)",
+   "wrapper": "?",
+   "context": "Thus Theorem~\\ref{Theorem42} also provides sufficient conditions for the existence of properly efficient solutions in the senses of Benson, Henig, and Borwein."
+  },
+  {
+   "file": "main.tex",
+   "line": 622,
+   "token": "@ref(Theorem42)",
+   "wrapper": "?",
+   "context": "and therefore we get $[f(\\mathbb{R}^n)]^{\\oplus}\\cap(-\\mathbb{R}^m_+)=\\{0\\}$. The converse is true when $m=1$ but fails in general. Thus our Theorem~\\ref{Theore"
+  },
+  {
+   "file": "main.tex",
+   "line": 626,
+   "token": "@ref(Theorem42)",
+   "wrapper": "?",
+   "context": "and  that $f$ satisfies the Palais--Smale condition. Theorem~\\ref{Theorem42} tells us that this problem admits a Geoffrion-properly efficient solution. However,"
+  },
+  {
+   "file": "main.tex",
+   "line": 626,
+   "token": "@cite(ha10)",
+   "wrapper": "?",
+   "context": "and  that $f$ satisfies the Palais--Smale condition. Theorem~\\ref{Theorem42} tells us that this problem admits a Geoffrion-properly efficient solution. However,"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.019009,
+ "bibliography": {
+  "state": "complete",
+  "entries": 22
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

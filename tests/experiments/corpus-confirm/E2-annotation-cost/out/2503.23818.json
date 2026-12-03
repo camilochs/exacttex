@@ -1,0 +1,179 @@
+{
+ "paper": "2503.23818",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 76972,
+   "chars_after": 76885,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 76972,
+ "chars_after": 76885,
+ "delta_pct": -0.11302811411942004,
+ "unrepaired": {
+  "chars_after": 76885,
+  "chars_before": 76972,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.023904,
+  "bibliography": {
+   "state": "complete",
+   "entries": 30
+  },
+  "errors": 0,
+  "advisories": 4,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.11302811411942004
+ },
+ "stats": {
+  "cite_cmds_live": 33,
+  "cite_keys_live": 40,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 5,
+  "other_cite_cmds": 0,
+  "labels_live": 29,
+  "labels_outside_grammar": 0,
+  "refs_live": 32,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 18,
+  "float_envs": 8,
+  "cite_cmds_annotated": 28,
+  "cite_keys_annotated": 28,
+  "ids_annotated": 29,
+  "refs_annotated": 32,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.023904,
+ "bibliography": {
+  "state": "complete",
+  "entries": 30
+ },
+ "diagnostics": [
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "box",
+   "span": {
+    "file": "main.xtex",
+    "offset": 25944,
+    "length": 3,
+    "line": 366,
+    "column": 45
+   },
+   "message": "identifier `box` is declared by no `\\label`; `\\begin{box}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`box` is an argument of `\\begin` here",
+     "span": {
+      "file": "main.xtex",
+      "offset": 24813,
+      "length": 5,
+      "line": 339,
+      "column": 97
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "box3",
+   "span": {
+    "file": "main.xtex",
+    "offset": 32141,
+    "length": 4,
+    "line": 449,
+    "column": 47
+   },
+   "message": "identifier `box3` is declared by no `\\label`; `\\begin{box3}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`box3` is an argument of `\\begin` here",
+     "span": {
+      "file": "main.xtex",
+      "offset": 30818,
+      "length": 6,
+      "line": 414,
+      "column": 90
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "box3",
+   "span": {
+    "file": "main.xtex",
+    "offset": 32774,
+    "length": 4,
+    "line": 471,
+    "column": 31
+   },
+   "message": "identifier `box3` is declared by no `\\label`; `\\begin{box3}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`box3` is an argument of `\\begin` here",
+     "span": {
+      "file": "main.xtex",
+      "offset": 30818,
+      "length": 6,
+      "line": 414,
+      "column": 90
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "box2",
+   "span": {
+    "file": "main.xtex",
+    "offset": 36249,
+    "length": 4,
+    "line": 519,
+    "column": 51
+   },
+   "message": "identifier `box2` is declared by no `\\label`; `\\begin{box2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`box2` is an argument of `\\begin` here",
+     "span": {
+      "file": "main.xtex",
+      "offset": 35429,
+      "length": 6,
+      "line": 498,
+      "column": 36
+     }
+    }
+   ]
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

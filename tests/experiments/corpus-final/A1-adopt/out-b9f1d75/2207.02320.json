@@ -1,0 +1,34 @@
+{
+ "paper": "2207.02320",
+ "main": "manuscript.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "manuscript.tex",
+   "converted": true,
+   "citations": 23,
+   "citation_keys": 30,
+   "ids": 12,
+   "refs": 16,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 1
+ },
+ "check_exit": 0,
+ "coverage": 0.022988,
+ "bibliography": {
+  "state": "complete",
+  "entries": 19
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "manuscript.tex": "identical"
+ }
+}

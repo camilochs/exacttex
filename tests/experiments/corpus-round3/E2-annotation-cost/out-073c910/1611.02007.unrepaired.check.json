@@ -1,0 +1,121 @@
+{
+ "coverage": 0.044983,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`biblio.bib` could not be read"
+ },
+ "diagnostics": [
+  {
+   "code": "XT1009",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "input/introduction.xtex",
+   "span": {
+    "file": "attic/acl2016.xtex",
+    "offset": 5346,
+    "length": 34,
+    "line": 119,
+    "column": 3
+   },
+   "message": "import path `input/introduction.xtex` does not resolve",
+   "related": []
+  },
+  {
+   "code": "XT1009",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "input/related_work.xtex",
+   "span": {
+    "file": "attic/acl2016.xtex",
+    "offset": 5383,
+    "length": 34,
+    "line": 120,
+    "column": 3
+   },
+   "message": "import path `input/related_work.xtex` does not resolve",
+   "related": []
+  },
+  {
+   "code": "XT1009",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "input/topiccorank.xtex",
+   "span": {
+    "file": "attic/acl2016.xtex",
+    "offset": 5420,
+    "length": 33,
+    "line": 121,
+    "column": 3
+   },
+   "message": "import path `input/topiccorank.xtex` does not resolve",
+   "related": []
+  },
+  {
+   "code": "XT1009",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "input/experimental_setup.xtex",
+   "span": {
+    "file": "attic/acl2016.xtex",
+    "offset": 5456,
+    "length": 40,
+    "line": 122,
+    "column": 3
+   },
+   "message": "import path `input/experimental_setup.xtex` does not resolve",
+   "related": []
+  },
+  {
+   "code": "XT1009",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "input/experimental_results.xtex",
+   "span": {
+    "file": "attic/acl2016.xtex",
+    "offset": 5499,
+    "length": 42,
+    "line": 123,
+    "column": 3
+   },
+   "message": "import path `input/experimental_results.xtex` does not resolve",
+   "related": []
+  },
+  {
+   "code": "XT1009",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "input/qualitative_example.xtex",
+   "span": {
+    "file": "attic/acl2016.xtex",
+    "offset": 5544,
+    "length": 41,
+    "line": 124,
+    "column": 3
+   },
+   "message": "import path `input/qualitative_example.xtex` does not resolve",
+   "related": []
+  },
+  {
+   "code": "XT1009",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "input/conclusion.xtex",
+   "span": {
+    "file": "attic/acl2016.xtex",
+    "offset": 5588,
+    "length": 32,
+    "line": 125,
+    "column": 3
+   },
+   "message": "import path `input/conclusion.xtex` does not resolve",
+   "related": []
+  }
+ ]
+}

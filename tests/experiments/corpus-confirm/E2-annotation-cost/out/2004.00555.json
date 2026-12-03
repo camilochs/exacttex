@@ -1,0 +1,104 @@
+{
+ "paper": "2004.00555",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 165158,
+   "chars_after": 165029,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 165158,
+ "chars_after": 165029,
+ "delta_pct": -0.07810702478838445,
+ "unrepaired": {
+  "chars_after": 165023,
+  "chars_before": 165158,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.013004,
+  "bibliography": {
+   "state": "complete",
+   "entries": 38
+  },
+  "errors": 2,
+  "advisories": 2,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.0817399096622628
+ },
+ "stats": {
+  "cite_cmds_live": 81,
+  "cite_keys_live": 81,
+  "cite_with_optarg_or_star": 41,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 46,
+  "labels_outside_grammar": 1,
+  "refs_live": 67,
+  "refs_outside_grammar": 3,
+  "other_ref_cmds": 21,
+  "float_envs": 0,
+  "cite_cmds_annotated": 40,
+  "cite_keys_annotated": 40,
+  "ids_annotated": 43,
+  "refs_annotated": 62,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 1,
+  "defects_reverted": 2,
+  "leaks_reverted": 2,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 1441,
+   "token": "@ref(arithmetic-level-raising)",
+   "wrapper": "?",
+   "context": "\\begin{myproof}{Theorem}{\\ref{arithmetic-level-raising}}"
+  },
+  {
+   "file": "main.tex",
+   "line": 1989,
+   "token": "@ref(main-symm)",
+   "wrapper": "?",
+   "context": "\\begin{myproof}{Theorem}{\\ref{main-symm}} We prove the theorem by contradiction. Suppose that $\\rmH^{1}_{f}(\\QQ, \\mathrm{Sym}^{3}\\rmV_{f}(-1))$ has dimension $>"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1001",
+   "name": "main-symm",
+   "file": "main.xtex",
+   "line": 1870,
+   "message": "identifier `main-symm` is already declared",
+   "classification": "real: \\label{main-symm} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "n-adm",
+   "file": "main.xtex",
+   "line": 1897,
+   "message": "identifier `n-adm` is already declared",
+   "classification": "real: \\label{n-adm} appears 2x in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.012858,
+ "bibliography": {
+  "state": "complete",
+  "entries": 38
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

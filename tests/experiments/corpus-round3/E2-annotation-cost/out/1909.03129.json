@@ -1,0 +1,92 @@
+{
+ "paper": "1909.03129",
+ "main": "article.tex",
+ "files": [
+  {
+   "file": "article.tex",
+   "chars_before": 61468,
+   "chars_after": 61426,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 61468,
+ "chars_after": 61426,
+ "delta_pct": -0.06832823583002538,
+ "unrepaired": {
+  "chars_after": 61426,
+  "chars_before": 61468,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.019243,
+  "bibliography": {
+   "state": "complete",
+   "entries": 61
+  },
+  "errors": 0,
+  "advisories": 3,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.06832823583002538
+ },
+ "stats": {
+  "cite_cmds_live": 42,
+  "cite_keys_live": 71,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 11,
+  "other_cite_cmds": 0,
+  "labels_live": 14,
+  "labels_outside_grammar": 0,
+  "refs_live": 35,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 14,
+  "cite_cmds_annotated": 31,
+  "cite_keys_annotated": 32,
+  "ids_annotated": 14,
+  "refs_annotated": 32,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 3,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "article.tex",
+   "line": 101,
+   "token": "@ref(tab:phosample)",
+   "wrapper": "textbf",
+   "context": "\\tablecomments{\\textbf{Table \\ref{tab:phosample} is published in its entirety in the machine-readable format. A portion is shown here for guidance regarding its"
+  },
+  {
+   "file": "article.tex",
+   "line": 249,
+   "token": "@ref(tab:datasample)",
+   "wrapper": "textbf",
+   "context": "\\tablecomments{\\textbf{Table \\ref{tab:datasample} is published in its entirety in the machine-readable format. A portion is shown here for guidance regarding it"
+  },
+  {
+   "file": "article.tex",
+   "line": 298,
+   "token": "@ref(tab:example)",
+   "wrapper": "textbf",
+   "context": "\\tablecomments{\\textbf{Table \\ref{tab:example} is published in its entirety in the machine-readable format. A portion is shown here for guidance regarding its f"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.019243,
+ "bibliography": {
+  "state": "complete",
+  "entries": 61
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

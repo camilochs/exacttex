@@ -1,0 +1,911 @@
+{
+ "paper": "1901.08566",
+ "main": "RobustnessV9.tex",
+ "files": [
+  {
+   "file": "RobustnessV9.tex",
+   "chars_before": 97237,
+   "chars_after": 97237,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 97237,
+ "chars_after": 97237,
+ "delta_pct": 0.0,
+ "unrepaired": {
+  "chars_after": 97099,
+  "chars_before": 97237,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.0,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "the document declares no bibliography"
+  },
+  "errors": 0,
+  "advisories": 0,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.1419212851075208
+ },
+ "stats": {
+  "cite_cmds_live": 62,
+  "cite_keys_live": 99,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 47,
+  "labels_outside_grammar": 1,
+  "refs_live": 14,
+  "refs_outside_grammar": 2,
+  "other_ref_cmds": 46,
+  "float_envs": 1,
+  "cite_cmds_annotated": 0,
+  "cite_keys_annotated": 0,
+  "ids_annotated": 0,
+  "refs_annotated": 0,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 120,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "RobustnessV9.tex",
+   "line": 194,
+   "token": "@cite(GourResource)",
+   "wrapper": "?",
+   "context": "\\section{Introduction}Resource theories \\cite{GourResource} constitute a powerful toolbox to study physical systems in the presence of limitations resulting fro"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 194,
+   "token": "@cite(CoeckeCategory)",
+   "wrapper": "?",
+   "context": "\\section{Introduction}Resource theories \\cite{GourResource} constitute a powerful toolbox to study physical systems in the presence of limitations resulting fro"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 194,
+   "token": "@cite(BrandaoTherm,Goold2016)",
+   "wrapper": "?",
+   "context": "\\section{Introduction}Resource theories \\cite{GourResource} constitute a powerful toolbox to study physical systems in the presence of limitations resulting fro"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 194,
+   "token": "@cite(PlenioEnt,ENTrev)",
+   "wrapper": "?",
+   "context": "\\section{Introduction}Resource theories \\cite{GourResource} constitute a powerful toolbox to study physical systems in the presence of limitations resulting fro"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 194,
+   "token": "@cite(GrudkaContextuality)",
+   "wrapper": "?",
+   "context": "\\section{Introduction}Resource theories \\cite{GourResource} constitute a powerful toolbox to study physical systems in the presence of limitations resulting fro"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 194,
+   "token": "@cite(BarrettNonLocality)",
+   "wrapper": "?",
+   "context": "\\section{Introduction}Resource theories \\cite{GourResource} constitute a powerful toolbox to study physical systems in the presence of limitations resulting fro"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 194,
+   "token": "@cite(GallegoSteering2015)",
+   "wrapper": "?",
+   "context": "\\section{Introduction}Resource theories \\cite{GourResource} constitute a powerful toolbox to study physical systems in the presence of limitations resulting fro"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 194,
+   "token": "@cite(VeitchMagic)",
+   "wrapper": "?",
+   "context": "\\section{Introduction}Resource theories \\cite{GourResource} constitute a powerful toolbox to study physical systems in the presence of limitations resulting fro"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 197,
+   "token": "@cite(Barnett09,StructureStateDISC)",
+   "wrapper": "?",
+   "context": "For any resource theory it is desirable to give operational interpretation of resource objects i.e to identify a task for which a given resource object would pr"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 197,
+   "token": "@cite(BrunnerQSD)",
+   "wrapper": "?",
+   "context": "For any resource theory it is desirable to give operational interpretation of resource objects i.e to identify a task for which a given resource object would pr"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 197,
+   "token": "@cite(SpekkensMetro)",
+   "wrapper": "?",
+   "context": "For any resource theory it is desirable to give operational interpretation of resource objects i.e to identify a task for which a given resource object would pr"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 197,
+   "token": "@cite(BaeNSQSD)",
+   "wrapper": "?",
+   "context": "For any resource theory it is desirable to give operational interpretation of resource objects i.e to identify a task for which a given resource object would pr"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 197,
+   "token": "@cite(HSPreview)",
+   "wrapper": "?",
+   "context": "For any resource theory it is desirable to give operational interpretation of resource objects i.e to identify a task for which a given resource object would pr"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 197,
+   "token": "@cite(Skrzypczyk_robustness,Adesso_subchannel)",
+   "wrapper": "?",
+   "context": "For any resource theory it is desirable to give operational interpretation of resource objects i.e to identify a task for which a given resource object would pr"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 197,
+   "token": "@cite(Vidal_robustness)",
+   "wrapper": "?",
+   "context": "For any resource theory it is desirable to give operational interpretation of resource objects i.e to identify a task for which a given resource object would pr"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 197,
+   "token": "@cite(BrandaoGourRes,Regula_2017,GourResource)",
+   "wrapper": "?",
+   "context": "For any resource theory it is desirable to give operational interpretation of resource objects i.e to identify a task for which a given resource object would pr"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 199,
+   "token": "@cite(AbergSuperposition,PlenioCoherence,ReviewCoherence)",
+   "wrapper": "?",
+   "context": "We apply our general results to two classes of free measurements: incoherent measurement and separable measurements. Incoherent measurements are POVM analogues "
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 199,
+   "token": "@cite(BandSep,WatrousBook,BaganPurity,KarginHypo)",
+   "wrapper": "?",
+   "context": "We apply our general results to two classes of free measurements: incoherent measurement and separable measurements. Incoherent measurements are POVM analogues "
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 199,
+   "token": "@cite(Nathanson2005,Chitambar2014)",
+   "wrapper": "?",
+   "context": "We apply our general results to two classes of free measurements: incoherent measurement and separable measurements. Incoherent measurements are POVM analogues "
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 201,
+   "token": "@cite(DarianoMetro,HorodeckiFund,SpekkensParity,Cavalcanti2017,WinterDistillation,BiswasCoherence)",
+   "wrapper": "?",
+   "context": "Traditionally, operational interpretations of quantum resources were developed case-by-case for different resource theories \\cite{DarianoMetro,HorodeckiFund,Spe"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 202,
+   "token": "@cite(Adesso_subchannel)",
+   "wrapper": "?",
+   "context": "A recent paper \\cite{Adesso_subchannel} gave an unified treatment of this problem for all quantum resource theories in which the set of free objects is convex s"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 203,
+   "token": "@cite(PianiChannel)",
+   "wrapper": "?",
+   "context": "Specifically, the authors of this work showed that in this context all resource states offer advantage for some sub-channel discrimination problem (this result "
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 203,
+   "token": "@cite(AdessoRobustness)",
+   "wrapper": "?",
+   "context": "Specifically, the authors of this work showed that in this context all resource states offer advantage for some sub-channel discrimination problem (this result "
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 203,
+   "token": "@cite(PianiSteering)",
+   "wrapper": "?",
+   "context": "Specifically, the authors of this work showed that in this context all resource states offer advantage for some sub-channel discrimination problem (this result "
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 203,
+   "token": "@cite(PianiAssymetry)",
+   "wrapper": "?",
+   "context": "Specifically, the authors of this work showed that in this context all resource states offer advantage for some sub-channel discrimination problem (this result "
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 203,
+   "token": "@cite(Adesso_subchannel)",
+   "wrapper": "?",
+   "context": "Specifically, the authors of this work showed that in this context all resource states offer advantage for some sub-channel discrimination problem (this result "
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 203,
+   "token": "@cite(Skrzypczyk_robustness)",
+   "wrapper": "?",
+   "context": "Specifically, the authors of this work showed that in this context all resource states offer advantage for some sub-channel discrimination problem (this result "
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 205,
+   "token": "@cite(HeinoComp,Leo2017)",
+   "wrapper": "?",
+   "context": "So far, research in quantum resource theories focussed mainly on quantum states while quantum measurements, despite their importance, did not receive much atten"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 205,
+   "token": "@cite(OszmaniecPOVM,MOPOST)",
+   "wrapper": "?",
+   "context": "So far, research in quantum resource theories focussed mainly on quantum states while quantum measurements, despite their importance, did not receive much atten"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 205,
+   "token": "@cite(Leo2017,Kleinmann2016a)",
+   "wrapper": "?",
+   "context": "So far, research in quantum resource theories focussed mainly on quantum states while quantum measurements, despite their importance, did not receive much atten"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 211,
+   "token": "@cite(DAriano2005)",
+   "wrapper": "?",
+   "context": "Throughout the paper we will be interested in POVMs on finite dimensional Hilbert space $\\H\\approx \\C^d$. Such generalized measurements (POVMs) can be understoo"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 213,
+   "token": "@cite(Barnett09,StructureStateDISC)",
+   "wrapper": "?",
+   "context": "Our operational interpretation of \\emph{resourcefullness} of quantum measurements will be based on the task of minimal-error state discrimination \\cite{Barnett0"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 214,
+   "token": "@id(eq:prMESD)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{eq:prMESD}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 226,
+   "token": "@ref(th:witness)",
+   "wrapper": "?",
+   "context": "A figure demonstrating some of the key ideas of the paper. The blue part denotes the of all free measurements $\\F$ while orange part denotes  the set of all $n$"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 226,
+   "token": "@ref(th:witness)",
+   "wrapper": "?",
+   "context": "A figure demonstrating some of the key ideas of the paper. The blue part denotes the of all free measurements $\\F$ while orange part denotes  the set of all $n$"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 232,
+   "token": "@cite(Vidal_robustness,Adesso_subchannel,Skrzypczyk_robustness)",
+   "wrapper": "?",
+   "context": "For every set of free measurements $\\F$ it is possible to introduce a geometric measure quantifying the minimum amount of noise which has to be added to a given"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 233,
+   "token": "@id(eq:robDEF)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{eq:robDEF}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 237,
+   "token": "@id(lem:prop)",
+   "wrapper": "?",
+   "context": "\\begin{prop}[Properties of robustness]\\label{lem:prop}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 247,
+   "token": "@id(th:witness)",
+   "wrapper": "?",
+   "context": "\\begin{thm}[Minimal-error state discrimination \\\\ can certify resource character of measurements] \\label{th:witness}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 249,
+   "token": "@id(eq:advantageRES)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{eq:advantageRES}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 257,
+   "token": "@ref(th:opROB)",
+   "wrapper": "?",
+   "context": "The above result shows the qualitative advantage of resourceful measurements for a class of state-discrimination tasks. In what follows we show a natural way to"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 257,
+   "token": "@cite(Brandao_witness)",
+   "wrapper": "?",
+   "context": "The above result shows the qualitative advantage of resourceful measurements for a class of state-discrimination tasks. In what follows we show a natural way to"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 259,
+   "token": "@id(lem:AltROB)",
+   "wrapper": "?",
+   "context": "\\begin{lem}\\label{lem:AltROB}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 261,
+   "token": "@id(eq:AltRob)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{eq:AltRob}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 273,
+   "token": "@id(th:opROB)",
+   "wrapper": "?",
+   "context": "[Operational interpretation of robustness in terms of quantum state discrimination] \\label{th:opROB} For any class of free measurements $\\F$ and any POVM $\\M \\i"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 274,
+   "token": "@id(eq:opROB)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{eq:opROB}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 282,
+   "token": "@id(eq:INEQ1)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{eq:INEQ1}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 289,
+   "token": "@ref(lem:AltROB)",
+   "wrapper": "?",
+   "context": "To show LHS\\eqref{eq:opROB} $\\leq$ RHS\\eqref{eq:opROB}, we use the dual characterization of the generalized robustness from Lemma \\ref{lem:AltROB}. Let $\\left(Z"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 294,
+   "token": "@id(eq:INEQ2)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{eq:INEQ2}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 301,
+   "token": "@ref(th:witness)",
+   "wrapper": "?",
+   "context": "Importantly, Theorems \\ref{th:witness} and \\ref{th:opROB} are valid \\emph{for all} convex and compact sets of free measurements $\\F$. In particular, we can dire"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 301,
+   "token": "@ref(th:opROB)",
+   "wrapper": "?",
+   "context": "Importantly, Theorems \\ref{th:witness} and \\ref{th:opROB} are valid \\emph{for all} convex and compact sets of free measurements $\\F$. In particular, we can dire"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 301,
+   "token": "@cite(OszmaniecPOVM,MOPOST)",
+   "wrapper": "?",
+   "context": "Importantly, Theorems \\ref{th:witness} and \\ref{th:opROB} are valid \\emph{for all} convex and compact sets of free measurements $\\F$. In particular, we can dire"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 301,
+   "token": "@cite(Leo2017,Kleinmann2016a)",
+   "wrapper": "?",
+   "context": "Importantly, Theorems \\ref{th:witness} and \\ref{th:opROB} are valid \\emph{for all} convex and compact sets of free measurements $\\F$. In particular, we can dire"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 304,
+   "token": "@cite(PlenioCoherence,ReviewCoherence)",
+   "wrapper": "?",
+   "context": "Quantum coherence or superposition is one of the salient nonclassical aspects of quantum theory. Recently, this feature of quantum theory was investigated thoro"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 304,
+   "token": "@cite(PianiChannel)",
+   "wrapper": "?",
+   "context": "Quantum coherence or superposition is one of the salient nonclassical aspects of quantum theory. Recently, this feature of quantum theory was investigated thoro"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 304,
+   "token": "@cite(HilleryAlgo)",
+   "wrapper": "?",
+   "context": "Quantum coherence or superposition is one of the salient nonclassical aspects of quantum theory. Recently, this feature of quantum theory was investigated thoro"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 304,
+   "token": "@cite(SpekkensMetro)",
+   "wrapper": "?",
+   "context": "Quantum coherence or superposition is one of the salient nonclassical aspects of quantum theory. Recently, this feature of quantum theory was investigated thoro"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 304,
+   "token": "@cite(BrandaoTherm)",
+   "wrapper": "?",
+   "context": "Quantum coherence or superposition is one of the salient nonclassical aspects of quantum theory. Recently, this feature of quantum theory was investigated thoro"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 304,
+   "token": "@cite(PlenioCoherence,BrussPOVM)",
+   "wrapper": "?",
+   "context": "Quantum coherence or superposition is one of the salient nonclassical aspects of quantum theory. Recently, this feature of quantum theory was investigated thoro"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 304,
+   "token": "@cite(PlenioEvol,BeraEvolution)",
+   "wrapper": "?",
+   "context": "Quantum coherence or superposition is one of the salient nonclassical aspects of quantum theory. Recently, this feature of quantum theory was investigated thoro"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 304,
+   "token": "@cite(WinterDistillation,BiswasCoherence)",
+   "wrapper": "?",
+   "context": "Quantum coherence or superposition is one of the salient nonclassical aspects of quantum theory. Recently, this feature of quantum theory was investigated thoro"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 309,
+   "token": "@ref(lem:prop)",
+   "wrapper": "?",
+   "context": "Importantly, $R_\\IC(\\M)$ satisfies a number of natural properties stated in Lemma \\ref{lem:prop}. Here, the class of free operations $\\OO_\\IC$ can be chosen to "
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 309,
+   "token": "@ref(th:opROB)",
+   "wrapper": "?",
+   "context": "Importantly, $R_\\IC(\\M)$ satisfies a number of natural properties stated in Lemma \\ref{lem:prop}. Here, the class of free operations $\\OO_\\IC$ can be chosen to "
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 309,
+   "token": "@cite(sdpREV)",
+   "wrapper": "?",
+   "context": "Importantly, $R_\\IC(\\M)$ satisfies a number of natural properties stated in Lemma \\ref{lem:prop}. Here, the class of free operations $\\OO_\\IC$ can be chosen to "
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 311,
+   "token": "@id(eq:SDPincohDef)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{eq:SDPincohDef}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 327,
+   "token": "@id(DualincohLem)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{DualincohLem}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 340,
+   "token": "@id(lem:dualINCOH)",
+   "wrapper": "?",
+   "context": "\\begin{prop}[Alternative characterisation of robustness for incoherent measurements] \\label{lem:dualINCOH}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 342,
+   "token": "@id(eq:opROBincoh)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{eq:opROBincoh}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 345,
+   "token": "@cite(KorzDist)",
+   "wrapper": "?",
+   "context": "where the outer optimisation is over ensembles $\\E_0=\\lbrace 1/n, \\sigma_i \\rbrace_{i=1}^n$ consisting of states that cannot be classically distinguished \\cite{"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 353,
+   "token": "@id(lem:maxCOH)",
+   "wrapper": "?",
+   "context": "\\begin{prop}[Maximal advantage of coherent measurements over incoherent measurements]\\label{lem:maxCOH}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 361,
+   "token": "@ref(lem:dualINCOH)",
+   "wrapper": "?",
+   "context": "From Lemma \\ref{lem:dualINCOH} it follows that $R_\\IC(\\M)+1=\\sum_i \\tr(M_i \\sigma_i)$, where   $\\sigma_i$ cannot be classically distinguished. Since for any $\\r"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 366,
+   "token": "@id(eq:onlysoln)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{eq:onlysoln}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 371,
+   "token": "@id(eq:validPOVMApp)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{eq:validPOVMApp}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 382,
+   "token": "@id(lem:relPOWsep2)",
+   "wrapper": "?",
+   "context": "\\begin{prop}[Maximal advantage of entangled meaurements over separable measurements] \\label{lem:relPOWsep2}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 384,
+   "token": "@id(eq:UBbipart)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{eq:UBbipart}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 389,
+   "token": "@id(eq:UBmultipart)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{eq:UBmultipart}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 395,
+   "token": "@cite(Vidal_robustness)",
+   "wrapper": "?",
+   "context": "The upper bounds in \\eqref{eq:UBbipart} and \\eqref{eq:UBmultipart} follow from application of explicit simulation strategy based on  (global) depolarizing map $"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 395,
+   "token": "@cite(Gurvits2004)",
+   "wrapper": "?",
+   "context": "The upper bounds in \\eqref{eq:UBbipart} and \\eqref{eq:UBmultipart} follow from application of explicit simulation strategy based on  (global) depolarizing map $"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 395,
+   "token": "@cite(Nathanson2005)",
+   "wrapper": "?",
+   "context": "The upper bounds in \\eqref{eq:UBbipart} and \\eqref{eq:UBmultipart} follow from application of explicit simulation strategy based on  (global) depolarizing map $"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 395,
+   "token": "@cite(Montanaro2007)",
+   "wrapper": "?",
+   "context": "The upper bounds in \\eqref{eq:UBbipart} and \\eqref{eq:UBmultipart} follow from application of explicit simulation strategy based on  (global) depolarizing map $"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 399,
+   "token": "@cite(Hayden2004,Nathanson2005,Matthews2009)",
+   "wrapper": "?",
+   "context": "The above results complement existing results  \\cite{Hayden2004,Nathanson2005,Matthews2009} on the relative power of LOCC separable, and global state discrimina"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 403,
+   "token": "@cite(ArminSelftest,PiotrPOVM)",
+   "wrapper": "?",
+   "context": "We finish with giving possible directions of further study. First, it is tempting to ask if non-free character of measurements can be certified in a device-inde"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 403,
+   "token": "@cite(Nathanson2005,Chitambar2014)",
+   "wrapper": "?",
+   "context": "We finish with giving possible directions of further study. First, it is tempting to ask if non-free character of measurements can be certified in a device-inde"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 403,
+   "token": "@cite(OszmaniecPOVM,MOPOST)",
+   "wrapper": "?",
+   "context": "We finish with giving possible directions of further study. First, it is tempting to ask if non-free character of measurements can be certified in a device-inde"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 411,
+   "token": "@cite(GuhnePOVM,Takagi2019)",
+   "wrapper": "?",
+   "context": "{Note added----} Upon the completion of this work we became aware of two works \\cite{GuhnePOVM,Takagi2019} that independently obtained results overlapping with "
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 411,
+   "token": "@ref(th:opROB)",
+   "wrapper": "?",
+   "context": "{Note added----} Upon the completion of this work we became aware of two works \\cite{GuhnePOVM,Takagi2019} that independently obtained results overlapping with "
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 411,
+   "token": "@cite(TeikoComp,CavalComp)",
+   "wrapper": "?",
+   "context": "{Note added----} Upon the completion of this work we became aware of two works \\cite{GuhnePOVM,Takagi2019} that independently obtained results overlapping with "
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 1110,
+   "token": "@ref(app:proofGEN)",
+   "wrapper": "?",
+   "context": "In what follows we give proofs that were omitted in the main part of the manuscript. In Part \\ref{app:proofGEN} we give proofs concerning the general properties"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 1110,
+   "token": "@ref(app:proofPART)",
+   "wrapper": "?",
+   "context": "In what follows we give proofs that were omitted in the main part of the manuscript. In Part \\ref{app:proofGEN} we give proofs concerning the general properties"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 1114,
+   "token": "@id(app:proofGEN)",
+   "wrapper": "?",
+   "context": "\\section{Proofs of general results}\\label{app:proofGEN}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 1118,
+   "token": "@id(eq:robDEF1)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{eq:robDEF1}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 1124,
+   "token": "@id(lem:prop1)",
+   "wrapper": "?",
+   "context": "\\begin{prop}[Properties of robustness]\\label{lem:prop1}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 1133,
+   "token": "@id(pseudomix)",
+   "wrapper": "?",
+   "context": "\\begin{eqnarray}\\label{pseudomix}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 1160,
+   "token": "@id(eq:mapACTS)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{eq:mapACTS}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 1167,
+   "token": "@id(lem:AltROB2)",
+   "wrapper": "?",
+   "context": "\\begin{lem}\\label{lem:AltROB2}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 1169,
+   "token": "@id(eq:AltRob2)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{eq:AltRob2}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 1180,
+   "token": "@cite(Brandao_witness)",
+   "wrapper": "?",
+   "context": "Our proof starategy is the following. The problem in \\eqref{eq:AltRob2} belongs to the class of semi-infinite optimisation problems \\cite{Brandao_witness}. We w"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 1181,
+   "token": "@id(eq:secondPROB)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{eq:secondPROB}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 1188,
+   "token": "@id(eq:thirdproblem)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{eq:thirdproblem}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 1194,
+   "token": "@id(n6)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{n6}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 1208,
+   "token": "@id(app:proofPART)",
+   "wrapper": "?",
+   "context": "\\section{Proofs of results that concern particular classes of free measurements}\\label{app:proofPART}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 1219,
+   "token": "@id(eq:SDPincoh)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{eq:SDPincoh}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 1235,
+   "token": "@id(DualincohLemApp)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{DualincohLemApp}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 1247,
+   "token": "@id(n16)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{n16}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 1256,
+   "token": "@cite(Skrz2016,sdpREV)",
+   "wrapper": "?",
+   "context": "To construct the dual of the optimization problem \\cite{Skrz2016,sdpREV} given in \\eqref{n16}, we start by writing down the \\textit{Lagrangian} associated with "
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 1257,
+   "token": "@id(Lagincoh)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{Lagincoh}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 1261,
+   "token": "@id(eq:Dualincoh)",
+   "wrapper": "?",
+   "context": "\\begin{equation} \\label{eq:Dualincoh}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 1279,
+   "token": "@id(lem:relPOWsep)",
+   "wrapper": "?",
+   "context": "\\begin{prop}[Maximal advantage of entangled measurements over separable measurements] \\label{lem:relPOWsep}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 1281,
+   "token": "@id(eq:UBbipart2)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{eq:UBbipart2}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 1286,
+   "token": "@id(eq:UBmultipart2)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{eq:UBmultipart2}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 1297,
+   "token": "@cite(Nathanson2005)",
+   "wrapper": "?",
+   "context": "\\emph{(i) Biparticle case} Let $D=min\\lbrace d_A,d_B\\rbrace$. Following Nathanson \\cite{Nathanson2005}, we consider an uniform  ensemble $\\E_0=\\lbrace{\\frac{1}{"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 1298,
+   "token": "@id(eq:states)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{eq:states}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 1301,
+   "token": "@cite(BandSep)",
+   "wrapper": "?",
+   "context": "Since vectors $\\ket{\\Psi_{nm}}$ are orthogonal, they can be distinguished perfectly by measurement $\\M_0$ whose effects are of the form $M_{nm}=\\Psi_{nm}+R_{nm}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 1302,
+   "token": "@id(eq:usefunINEQ)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{eq:usefunINEQ}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 1310,
+   "token": "@id(eq:randomENSAMBL)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{eq:randomENSAMBL}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 1318,
+   "token": "@cite(Montanaro2007)",
+   "wrapper": "?",
+   "context": "The above ensemble is random as states composing it are independent random pure states i.e. $\\Psi_i = U_i \\Psi_0 U^\\dagger_i$, for $U_i$  distributed according "
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 1319,
+   "token": "@id(eq:PGM)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{eq:PGM}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 1322,
+   "token": "@cite(Gross2009)",
+   "wrapper": "?",
+   "context": "Importantly, since states $\\Psi_i$ are Haar random, they are typically highly entangled and this causes them to be indistinguishable by separable measurements. "
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 1327,
+   "token": "@id(eq:boundOVERLAP)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{eq:boundOVERLAP}"
+  },
+  {
+   "file": "RobustnessV9.tex",
+   "line": 1331,
+   "token": "@id(eq:finalUPPER)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{eq:finalUPPER}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.0,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "the document declares no bibliography"
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

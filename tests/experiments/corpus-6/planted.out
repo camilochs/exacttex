@@ -1,0 +1,12 @@
+papers 80; left out {'the check refuses the adopted paper': 9}; planted into 71; LaTeX builds 69 of them to a PDF, and `latexmk -Werror` already refuses 18 of those before any plant
+| Planted defect | Plants | ExactTeX stops | ExactTeX reports | Naive checker | Plants where LaTeX builds | latexmk -Werror |
+|---|---|---|---|---|---|---|
+| Reference to nothing | 60 | 58 (97%) | 58 (97%) | 60 (100%) | 59 | 57 (97%) |
+| Citation key in no bibliography | 70 | 70 (100%) | 70 (100%) | 70 (100%) | 68 | 67 (99%) |
+| Identifier declared twice | 62 | 62 (100%) | 62 (100%) | 62 (100%) | 60 | 60 (100%) |
+| Name against its object (prefix) | 38 | 0 (0%) | 38 (100%) | 38 (100%) | 38 | 0 (0%) |
+| Name against its object (prose word) | 56 | 52 (93%) | 52 (93%) | 54 (96%) | 55 | 0 (0%) |
+| Figure file missing | 70 | 70 (100%) | 70 (100%) | no such check | 68 | 67 (99%) |
+| Length with an invalid unit | 61 | 61 (100%) | 61 (100%) | no such check | 59 | 58 (98%) |
+codes ExactTeX gives: {'A1 nothing': 2, 'A1 XT1003': 58, 'A2 XT1005': 70, 'A3 XT1001': 45, 'A3 XT1001;XT1020': 4, 'A3 XT1001;XT1020;XT2007': 13, 'A4 XT2007': 38, 'A5 XT1006': 70, 'A6 XT1007': 61, 'A7 nothing': 4, 'A7 XT1020': 52}
+no plant site: {'A4': 33, 'A6': 10, 'A1': 11, 'A2': 1, 'A3': 9, 'A5': 1, 'A7': 15}

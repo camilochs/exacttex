@@ -1,0 +1,116 @@
+{
+ "paper": "2202.09269",
+ "main": "root.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "root.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 7,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/0_abstract.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/1_introduction.tex",
+   "converted": true,
+   "citations": 6,
+   "citation_keys": 7,
+   "ids": 2,
+   "refs": 3,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "sections/2_related_work.tex",
+   "converted": true,
+   "citations": 14,
+   "citation_keys": 15,
+   "ids": 2,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/3_method.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 7,
+   "ids": 5,
+   "refs": 7,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/4_evaluation.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 3,
+   "refs": 7,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/5_conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/6_acknowledgment.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 1
+ },
+ "check_exit": 1,
+ "coverage": 0.041422,
+ "bibliography": {
+  "state": "complete",
+  "entries": 30
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "fig:slack_dist",
+   "file": "sections/1_introduction.xtex",
+   "line": 10,
+   "message": "identifier `fig:slack_dist` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

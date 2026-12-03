@@ -1,0 +1,90 @@
+{
+ "coverage": 0.036633,
+ "bibliography": {
+  "state": "complete",
+  "entries": 27
+ },
+ "diagnostics": [
+  {
+   "code": "XT1004",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "table",
+   "name": "tab:transform-cd",
+   "span": {
+    "file": "main.xtex",
+    "offset": 18747,
+    "length": 16,
+    "line": 155,
+    "column": 14
+   },
+   "message": "reference `tab:transform-cd` requires table, but its target is figure",
+   "related": [
+    {
+     "message": "figure declared here",
+     "span": {
+      "file": "main.xtex",
+      "offset": 21051,
+      "length": 16,
+      "line": 189,
+      "column": 13
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1004",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "table",
+   "name": "tab:pairwise",
+   "span": {
+    "file": "main.xtex",
+    "offset": 22919,
+    "length": 12,
+    "line": 200,
+    "column": 14
+   },
+   "message": "reference `tab:pairwise` requires table, but its target is figure",
+   "related": [
+    {
+     "message": "figure declared here",
+     "span": {
+      "file": "main.xtex",
+      "offset": 24371,
+      "length": 12,
+      "line": 222,
+      "column": 9
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1020",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "section",
+   "name": "fig:pipeline",
+   "span": {
+    "file": "main.xtex",
+    "offset": 5842,
+    "length": 7,
+    "line": 74,
+    "column": 121
+   },
+   "message": "prose says `Section` but `fig:pipeline` is a figure",
+   "related": [
+    {
+     "message": "figure declared here",
+     "span": {
+      "file": "main.xtex",
+      "offset": 5648,
+      "length": 12,
+      "line": 68,
+      "column": 13
+     }
+    }
+   ]
+  }
+ ]
+}

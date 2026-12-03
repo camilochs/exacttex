@@ -1,0 +1,57 @@
+{
+ "coverage": 0.034563,
+ "bibliography": {
+  "state": "complete",
+  "entries": 69
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "staDRIP_ml4h.xtex",
+    "offset": 14967,
+    "length": 14,
+    "line": 162,
+    "column": 379
+   },
+   "message": "`@ref(sec:data)` is inside an argument of `\\xl`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "staDRIP_ml4h.xtex",
+    "offset": 16439,
+    "length": 18,
+    "line": 173,
+    "column": 79
+   },
+   "message": "`@ref(apd:pred_res)` is inside an argument of `\\xl`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "staDRIP_ml4h.xtex",
+    "offset": 32776,
+    "length": 14,
+    "line": 294,
+    "column": 115
+   },
+   "message": "`@ref(sec:data)` is inside an argument of `\\xl`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

@@ -1,0 +1,251 @@
+{
+ "paper": "1909.07702",
+ "main": "Carbon_revised.tex",
+ "files": [
+  {
+   "file": "Carbon_revised.tex",
+   "chars_before": 91650,
+   "chars_after": 91593,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 91650,
+ "chars_after": 91593,
+ "delta_pct": -0.062193126022913256,
+ "unrepaired": {
+  "chars_after": 91578,
+  "chars_before": 91650,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.023116,
+  "bibliography": {
+   "state": "complete",
+   "entries": 82
+  },
+  "errors": 9,
+  "advisories": 14,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.07855973813420622
+ },
+ "stats": {
+  "cite_cmds_live": 92,
+  "cite_keys_live": 126,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 27,
+  "other_cite_cmds": 0,
+  "labels_live": 25,
+  "labels_outside_grammar": 1,
+  "refs_live": 34,
+  "refs_outside_grammar": 1,
+  "other_ref_cmds": 0,
+  "float_envs": 11,
+  "cite_cmds_annotated": 56,
+  "cite_keys_annotated": 57,
+  "ids_annotated": 19,
+  "refs_annotated": 24,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 9,
+  "leaks_reverted": 14,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "Carbon_revised.tex",
+   "line": 207,
+   "token": "@id(tab1)",
+   "wrapper": "tablecaption",
+   "context": "\\tablecaption{Lines of C\\ione, C\\ii, C\\iii, and C\\iv\\ used in our analysis. \\label{tab1}}"
+  },
+  {
+   "file": "Carbon_revised.tex",
+   "line": 512,
+   "token": "@id(tab_param)",
+   "wrapper": "tablecaption",
+   "context": "\\tablecaption{Atmospheric parameters of the selected stars, SN ratio, and sources of the data. \\label{tab_param}}"
+  },
+  {
+   "file": "Carbon_revised.tex",
+   "line": 544,
+   "token": "@citet(2012AA...539A.143N)",
+   "wrapper": "?",
+   "context": "1 \\citet{2012AA...539A.143N}; 2 \\citet{2011AA...532A...2N}; 3 \\citet{2004AA...413..693M}; 4 \\citet{2015AA...575A..34M}."
+  },
+  {
+   "file": "Carbon_revised.tex",
+   "line": 544,
+   "token": "@citet(2011AA...532A...2N)",
+   "wrapper": "?",
+   "context": "1 \\citet{2012AA...539A.143N}; 2 \\citet{2011AA...532A...2N}; 3 \\citet{2004AA...413..693M}; 4 \\citet{2015AA...575A..34M}."
+  },
+  {
+   "file": "Carbon_revised.tex",
+   "line": 544,
+   "token": "@citet(2004AA...413..693M)",
+   "wrapper": "?",
+   "context": "1 \\citet{2012AA...539A.143N}; 2 \\citet{2011AA...532A...2N}; 3 \\citet{2004AA...413..693M}; 4 \\citet{2015AA...575A..34M}."
+  },
+  {
+   "file": "Carbon_revised.tex",
+   "line": 544,
+   "token": "@citet(2015AA...575A..34M)",
+   "wrapper": "?",
+   "context": "1 \\citet{2012AA...539A.143N}; 2 \\citet{2011AA...532A...2N}; 3 \\citet{2004AA...413..693M}; 4 \\citet{2015AA...575A..34M}."
+  },
+  {
+   "file": "Carbon_revised.tex",
+   "line": 545,
+   "token": "@citet(2017AA...597A..22S)",
+   "wrapper": "?",
+   "context": "$^*$ \\citet{2017AA...597A..22S} ; $^{**}$ \\citet{2018AA...613A..65H}."
+  },
+  {
+   "file": "Carbon_revised.tex",
+   "line": 545,
+   "token": "@citet(2018AA...613A..65H)",
+   "wrapper": "?",
+   "context": "$^*$ \\citet{2017AA...597A..22S} ; $^{**}$ \\citet{2018AA...613A..65H}."
+  },
+  {
+   "file": "Carbon_revised.tex",
+   "line": 696,
+   "token": "@id(tabhot)",
+   "wrapper": "tablecaption",
+   "context": "\\tablecaption{NLTE and LTE Carbon abundances in 20 B-type stars. \\label{tabhot}}"
+  },
+  {
+   "file": "Carbon_revised.tex",
+   "line": 832,
+   "token": "@id(C3abn)",
+   "wrapper": "tablecaption",
+   "context": "\\tablecaption{NLTE and LTE Carbon abundances in two O-type stars \\label{C3abn}}"
+  },
+  {
+   "file": "Carbon_revised.tex",
+   "line": 864,
+   "token": "@id(Final)",
+   "wrapper": "tablecaption",
+   "context": "\\tablecaption{ The Carbon NLTE abundances obtained from emission and absorption lines of four ionization stages \\label{Final}}"
+  },
+  {
+   "file": "Carbon_revised.tex",
+   "line": 1032,
+   "token": "@citep(detail)",
+   "wrapper": "software",
+   "context": "\\software{DETAIL \\citep{detail}, SynthV\\_NLTE \\citep{2016MNRAS.456.1221R}, BINMAG \\citep{binmag3,2018ascl.soft05015K}}."
+  },
+  {
+   "file": "Carbon_revised.tex",
+   "line": 1032,
+   "token": "@citep(2016MNRAS.456.1221R)",
+   "wrapper": "?",
+   "context": "\\software{DETAIL \\citep{detail}, SynthV\\_NLTE \\citep{2016MNRAS.456.1221R}, BINMAG \\citep{binmag3,2018ascl.soft05015K}}."
+  },
+  {
+   "file": "Carbon_revised.tex",
+   "line": 1032,
+   "token": "@citep(binmag3,2018ascl.soft05015K)",
+   "wrapper": "?",
+   "context": "\\software{DETAIL \\citep{detail}, SynthV\\_NLTE \\citep{2016MNRAS.456.1221R}, BINMAG \\citep{binmag3,2018ascl.soft05015K}}."
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "tab1",
+   "file": "Carbon_revised.xtex",
+   "line": 202,
+   "message": "identifier `tab1` is not declared",
+   "classification": "compiler-unreachable: \\label{tab1} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "tab1",
+   "file": "Carbon_revised.xtex",
+   "line": 378,
+   "message": "identifier `tab1` is not declared",
+   "classification": "compiler-unreachable: \\label{tab1} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "tab_param",
+   "file": "Carbon_revised.xtex",
+   "line": 487,
+   "message": "identifier `tab_param` is not declared",
+   "classification": "compiler-unreachable: \\label{tab_param} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "tab1",
+   "file": "Carbon_revised.xtex",
+   "line": 624,
+   "message": "identifier `tab1` is not declared",
+   "classification": "compiler-unreachable: \\label{tab1} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "tabhot",
+   "file": "Carbon_revised.xtex",
+   "line": 625,
+   "message": "identifier `tabhot` is not declared",
+   "classification": "compiler-unreachable: \\label{tabhot} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "Final",
+   "file": "Carbon_revised.xtex",
+   "line": 627,
+   "message": "identifier `Final` is not declared",
+   "classification": "compiler-unreachable: \\label{Final} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "tabhot",
+   "file": "Carbon_revised.xtex",
+   "line": 653,
+   "message": "identifier `tabhot` is not declared",
+   "classification": "compiler-unreachable: \\label{tabhot} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "C3abn",
+   "file": "Carbon_revised.xtex",
+   "line": 660,
+   "message": "identifier `C3abn` is not declared",
+   "classification": "compiler-unreachable: \\label{C3abn} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "tab_param",
+   "file": "Carbon_revised.xtex",
+   "line": 682,
+   "message": "identifier `tab_param` is not declared",
+   "classification": "compiler-unreachable: \\label{tab_param} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.021955,
+ "bibliography": {
+  "state": "complete",
+  "entries": 82
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,62 @@
+item,verdict,reason
+1,not a defect,"final-theoretics.tex: label is defined via \plabel/\alabel macro (lines 222-229) at the cited place, so it resolves."
+2,defect,"gestalt_arxiv_clean.tex:486 label sits in a subfigure of a figure float, but line 460 says Table."
+3,not a defect,"final-theoretics.tex: label is defined via \plabel/\alabel macro (lines 222-229) at the cited place, so it resolves."
+4,defect,Article_file.tex:133 and 140 both define sec:level3 in compiled text.
+5,not a defect,"final-theoretics.tex: label is defined via \plabel/\alabel macro (lines 222-229) at the cited place, so it resolves."
+6,not a defect,"final-theoretics.tex: label is defined via \plabel/\alabel macro (lines 222-229) at the cited place, so it resolves."
+7,defect,"main.tex:374,380,388 define eq:state_const three times."
+8,defect,main.tex:246 fig:res-reward is inside a table environment.
+9,not a defect,"The main manuscript.tex never uses \ref{outline}; the hits are in save/ archive files not included, and save/manuscript.tex defines it at line 386."
+10,defect,main.tex:250 and 314 both define sec:Model.
+11,defect,"main.tex bibliography (289-358) has no bibitem cl1 (only commented/cs1, cs2)."
+12,defect,tex/03_Background.tex:79 fig:iob is in a table* environment (input from main.tex:254).
+13,defect,"Resource_Preservability...tex:1039 cites \cite{App:Well-defined}, which is only a footnote label, no bibitem."
+14,defect,jimaging-1588447.tex:924 and 965 both define tab:incremental_MNIST_all.
+15,defect,"author.tex:107,181,196,214 define fig:gull2 repeatedly."
+16,defect,"GRB171010A.tex:955,1044,1118,1204,1281 all define tab:specfitting."
+17,not a defect,"final-theoretics.tex: label is defined via \plabel/\alabel macro (lines 222-229) at the cited place, so it resolves."
+18,not a defect,"final-theoretics.tex: label is defined via \plabel/\alabel macro (lines 222-229) at the cited place, so it resolves."
+19,defect,"Article_file.tex:117,131,231,245 all define sec:level2."
+20,defect,word2bits.tex:317 and 405 both define intrinsic-table.
+21,defect,"Article_file.tex:58,115,291,422 all define sec:level1."
+22,not a defect,"final-theoretics.tex: label is defined via \plabel/\alabel macro (lines 222-229) at the cited place, so it resolves."
+23,not a defect,"final-theoretics.tex: label is defined via \plabel/\alabel macro (lines 222-229) at the cited place, so it resolves."
+24,defect,preliminary_ancestral_graph.tex:132 and 140 both define def:o-markov_equiv; file is \input at main_kdd.tex:96.
+25,not a defect,"95-survey-instrument-experiment.tex:254 defines app:part2:panas via \mylabel macro (main.tex:91), included via 93-appendix.tex."
+26,defect,Polarity_TPAMI_arXiv.tex:549 tab:overall is inside figure*.
+27,defect,main.tex:1136 and 1141 both define eq:safeset1.
+28,defect,"paper.tex:100,116,174,249 all define sect:data."
+29,defect,No bibitem el_setouhy_randomized_2004 in thebibliography (lines 217-321).
+30,defect,lv.tex:272 and 865 both define sec:lv_l122_time (outside comment env at 10-32); lv input at main.tex:239.
+31,defect,No bibitem williams_time_1935 in thebibliography.
+32,defect,"paper.tex:111,141,197,207,217,227 define fig1 repeatedly."
+33,defect,"author.tex:102,176,191,209 define fig:gull repeatedly."
+34,defect,No bibitem williams_use_1937 in thebibliography.
+35,defect,main.tex:169 fig:firstwin is inside a table environment.
+36,defect,predelays1812.tex:336 and 807 both define StagHuntGranica before \end{document}.
+37,not a defect,"methodology.tex:58 uses \captionof{table}, so the label refers to a Table counter and prose Table is right."
+38,not a defect,"final-theoretics.tex: label is defined via \plabel/\alabel macro (lines 222-229) at the cited place, so it resolves."
+39,not a defect,"final-theoretics.tex: label is defined via \plabel/\alabel macro (lines 222-229) at the cited place, so it resolves."
+40,not a defect,"final-theoretics.tex: label is defined via \plabel/\alabel macro (lines 222-229) at the cited place, so it resolves."
+41,not a defect,"final-theoretics.tex: label is defined via \plabel/\alabel macro (lines 222-229) at the cited place, so it resolves."
+42,defect,f.tex:1605 and 1789 both define alg:f_curt_algorithm_optimal_samples; f input at main.tex:233.
+43,not a defect,"final-theoretics.tex: label is defined via \plabel/\alabel macro (lines 222-229) at the cited place, so it resolves."
+44,defect,IOP.Mytemplate.tex:228 and 237 both define PhaseD.
+45,not a defect,"final-theoretics.tex: label is defined via \plabel/\alabel macro (lines 222-229) at the cited place, so it resolves."
+46,defect,"gestalt_arxiv_clean.tex:424 label is on a subfigure of a figure float, while line 444 says Table."
+47,defect,main.tex bibliography (289-358) has no bibitem cl2.
+48,defect,arxiv.tex:443 fig:cat_dist lies in a table environment (opened at ~line 408).
+49,defect,cvpr.tex:506 and 629 both define tab:hyper_mu_gamma.
+50,defect,"main.tex:1277,1284,1293,1300 all define fig:corner_pred_had."
+51,not a defect,"final-theoretics.tex: label is defined via \plabel/\alabel macro (lines 222-229) at the cited place, so it resolves."
+52,not a defect,"final-theoretics.tex: label is defined via \plabel/\alabel macro (lines 222-229) at the cited place, so it resolves."
+53,defect,arxiv.tex:249 says Figure but fig:cat_dist is attached to a table environment.
+54,defect,No bibitem kirkwood_geometric_1979 in thebibliography.
+55,defect,tex/03_Background.tex:53 says Fig. but label at line 79 is in a table*.
+56,defect,IOP.Mytemplate.tex:195 and 215 both define HamiltonianT.
+57,not a defect,"final-theoretics.tex: label is defined via \plabel/\alabel macro (lines 222-229) at the cited place, so it resolves."
+58,defect,lattice-gas.tex:724 refs fig:top17A; only fig:top17 is defined.
+59,defect,paper.tex:149 and 150 both define tab1.
+60,defect,mismatch.tex:339 and 359 both define overallfidelity before \end{document}.
+61,defect,"IOP.Mytemplate.tex:259,283,288 all define PF."

@@ -1,0 +1,377 @@
+{
+ "coverage": 0.023116,
+ "bibliography": {
+  "state": "complete",
+  "entries": 82
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "tab1",
+   "span": {
+    "file": "Carbon_revised.xtex",
+    "offset": 18646,
+    "length": 4,
+    "line": 202,
+    "column": 14
+   },
+   "message": "identifier `tab1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "tab1",
+   "span": {
+    "file": "Carbon_revised.xtex",
+    "offset": 28088,
+    "length": 4,
+    "line": 378,
+    "column": 70
+   },
+   "message": "identifier `tab1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "tab_param",
+   "span": {
+    "file": "Carbon_revised.xtex",
+    "offset": 38376,
+    "length": 9,
+    "line": 487,
+    "column": 77
+   },
+   "message": "identifier `tab_param` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "tab1",
+   "span": {
+    "file": "Carbon_revised.xtex",
+    "offset": 46380,
+    "length": 4,
+    "line": 624,
+    "column": 130
+   },
+   "message": "identifier `tab1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "tabhot",
+   "span": {
+    "file": "Carbon_revised.xtex",
+    "offset": 46403,
+    "length": 6,
+    "line": 625,
+    "column": 17
+   },
+   "message": "identifier `tabhot` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "Final",
+   "span": {
+    "file": "Carbon_revised.xtex",
+    "offset": 46718,
+    "length": 5,
+    "line": 627,
+    "column": 126
+   },
+   "message": "identifier `Final` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "tabhot",
+   "span": {
+    "file": "Carbon_revised.xtex",
+    "offset": 50097,
+    "length": 6,
+    "line": 653,
+    "column": 146
+   },
+   "message": "identifier `tabhot` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "C3abn",
+   "span": {
+    "file": "Carbon_revised.xtex",
+    "offset": 50729,
+    "length": 5,
+    "line": 660,
+    "column": 17
+   },
+   "message": "identifier `C3abn` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "tab_param",
+   "span": {
+    "file": "Carbon_revised.xtex",
+    "offset": 52428,
+    "length": 9,
+    "line": 682,
+    "column": 182
+   },
+   "message": "identifier `tab_param` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Carbon_revised.xtex",
+    "offset": 19028,
+    "length": 9,
+    "line": 207,
+    "column": 77
+   },
+   "message": "`@id(tab1)` is inside an argument of `\\tablecaption`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Carbon_revised.xtex",
+    "offset": 40457,
+    "length": 14,
+    "line": 512,
+    "column": 96
+   },
+   "message": "`@id(tab_param)` is inside an argument of `\\tablecaption`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "Carbon_revised.xtex",
+    "offset": 43637,
+    "length": 26,
+    "line": 544,
+    "column": 5
+   },
+   "message": "`@citet(2012AA...539A.143N)` is inside an argument of `\\tablecomments`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "Carbon_revised.xtex",
+    "offset": 43667,
+    "length": 26,
+    "line": 544,
+    "column": 35
+   },
+   "message": "`@citet(2011AA...532A...2N)` is inside an argument of `\\tablecomments`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "Carbon_revised.xtex",
+    "offset": 43697,
+    "length": 26,
+    "line": 544,
+    "column": 65
+   },
+   "message": "`@citet(2004AA...413..693M)` is inside an argument of `\\tablecomments`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "Carbon_revised.xtex",
+    "offset": 43727,
+    "length": 26,
+    "line": 544,
+    "column": 95
+   },
+   "message": "`@citet(2015AA...575A..34M)` is inside an argument of `\\tablecomments`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "Carbon_revised.xtex",
+    "offset": 43762,
+    "length": 26,
+    "line": 545,
+    "column": 8
+   },
+   "message": "`@citet(2017AA...597A..22S)` is inside an argument of `\\tablecomments`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citet",
+   "span": {
+    "file": "Carbon_revised.xtex",
+    "offset": 43799,
+    "length": 26,
+    "line": 545,
+    "column": 45
+   },
+   "message": "`@citet(2018AA...613A..65H)` is inside an argument of `\\tablecomments`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Carbon_revised.xtex",
+    "offset": 52999,
+    "length": 11,
+    "line": 696,
+    "column": 67
+   },
+   "message": "`@id(tabhot)` is inside an argument of `\\tablecaption`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Carbon_revised.xtex",
+    "offset": 69791,
+    "length": 10,
+    "line": 832,
+    "column": 68
+   },
+   "message": "`@id(C3abn)` is inside an argument of `\\tablecaption`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "Carbon_revised.xtex",
+    "offset": 71595,
+    "length": 10,
+    "line": 864,
+    "column": 113
+   },
+   "message": "`@id(Final)` is inside an argument of `\\tablecaption`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "Carbon_revised.xtex",
+    "offset": 90386,
+    "length": 14,
+    "line": 1032,
+    "column": 18
+   },
+   "message": "`@citep(detail)` is inside an argument of `\\software`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "Carbon_revised.xtex",
+    "offset": 90415,
+    "length": 27,
+    "line": 1032,
+    "column": 47
+   },
+   "message": "`@citep(2016MNRAS.456.1221R)` is inside an argument of `\\software`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "Carbon_revised.xtex",
+    "offset": 90451,
+    "length": 35,
+    "line": 1032,
+    "column": 83
+   },
+   "message": "`@citep(binmag3,2018ascl.soft05015K)` is inside an argument of `\\software`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

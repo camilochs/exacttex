@@ -1,0 +1,310 @@
+{
+ "paper": "2307.08326",
+ "main": "00_root.tex",
+ "files": [
+  {
+   "file": "00_root.tex",
+   "chars_before": 4104,
+   "chars_after": 4168,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 8
+  },
+  {
+   "file": "00_commands.tex",
+   "chars_before": 5865,
+   "chars_after": 5865,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "01_introduction.tex",
+   "chars_before": 7306,
+   "chars_after": 7303,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "03_metrics.tex",
+   "chars_before": 18960,
+   "chars_after": 18930,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "02_methodology.tex",
+   "chars_before": 9682,
+   "chars_after": 9670,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "04_results.tex",
+   "chars_before": 3024,
+   "chars_after": 3015,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "05_discussion.tex",
+   "chars_before": 10215,
+   "chars_after": 10215,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "06_limitations.tex",
+   "chars_before": 1175,
+   "chars_after": 1175,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "07_future.tex",
+   "chars_before": 1244,
+   "chars_after": 1244,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 9,
+ "chars_before": 61575,
+ "chars_after": 61585,
+ "delta_pct": 0.016240357287860333,
+ "unrepaired": {
+  "chars_after": 61585,
+  "chars_before": 61575,
+  "converted_files": 9,
+  "check_exit": 0,
+  "coverage": 0.046408,
+  "bibliography": {
+   "state": "complete",
+   "entries": 106
+  },
+  "errors": 0,
+  "advisories": 26,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": 0.016240357287860333
+ },
+ "stats": {
+  "cite_cmds_live": 115,
+  "cite_keys_live": 158,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 14,
+  "other_cite_cmds": 0,
+  "labels_live": 18,
+  "labels_outside_grammar": 0,
+  "refs_live": 24,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 5,
+  "cite_cmds_annotated": 85,
+  "cite_keys_annotated": 110,
+  "ids_annotated": 18,
+  "refs_annotated": 14,
+  "inputs_root": 8,
+  "inputs_imported": 8,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 3,
+  "defects_reverted": 0,
+  "leaks_reverted": 26,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "03_metrics.tex",
+   "line": 73,
+   "token": "@cite(Dimara2021DecisionTasks)",
+   "wrapper": "?",
+   "context": "Our previous discussions revolved around decision making stages and properties. \\revision{To identify \\quotes{decision-focused} visualization tools, we follow t"
+  },
+  {
+   "file": "03_metrics.tex",
+   "line": 115,
+   "token": "@cite(Cibulski2020PAVED)",
+   "wrapper": "?",
+   "context": "retrieval of any criteria value from any alternative \\cite{Cibulski2020PAVED}.}"
+  },
+  {
+   "file": "03_metrics.tex",
+   "line": 169,
+   "token": "@ref(fig:interaction_taxonomy)",
+   "wrapper": "highlightme",
+   "context": "\\highlightme{This paper assesses visualization tools on their flexibility for decision making, encompassing all the aforementioned interaction classes. Fig.\\,\\r"
+  },
+  {
+   "file": "03_metrics.tex",
+   "line": 169,
+   "token": "@cite(Dimara2021Organizations)",
+   "wrapper": "?",
+   "context": "\\highlightme{This paper assesses visualization tools on their flexibility for decision making, encompassing all the aforementioned interaction classes. Fig.\\,\\r"
+  },
+  {
+   "file": "03_metrics.tex",
+   "line": 169,
+   "token": "@cite(bajracharya2018interactive)",
+   "wrapper": "?",
+   "context": "\\highlightme{This paper assesses visualization tools on their flexibility for decision making, encompassing all the aforementioned interaction classes. Fig.\\,\\r"
+  },
+  {
+   "file": "03_metrics.tex",
+   "line": 170,
+   "token": "@cite(Dimara2020Interaction)",
+   "wrapper": "?",
+   "context": "Our focus is on \\emph{data} comprising criteria, alternatives, and preferences, which are critical for implementing the \\tag{choice} stage. The three extra inte"
+  },
+  {
+   "file": "02_methodology.tex",
+   "line": 28,
+   "token": "@ref(fig:papercollection)",
+   "wrapper": "?",
+   "context": "claimed that their tool supports decision making. Ultimately, we identified \\trackchanges{27} papers on the design of \\quotes{decision-focused} visualization to"
+  },
+  {
+   "file": "02_methodology.tex",
+   "line": 28,
+   "token": "@ref(sec:metrics_tags_decisionfocusedvis)",
+   "wrapper": "?",
+   "context": "claimed that their tool supports decision making. Ultimately, we identified \\trackchanges{27} papers on the design of \\quotes{decision-focused} visualization to"
+  },
+  {
+   "file": "02_methodology.tex",
+   "line": 73,
+   "token": "@ref(sec:metrics_tags_flexibility)",
+   "wrapper": "revision",
+   "context": "\\revision{To identify the user allowable tasks, the coders used the definitions from the interaction framework reviewed  in Sec.\\,\\ref{sec:metrics_tags_flexibil"
+  },
+  {
+   "file": "02_methodology.tex",
+   "line": 73,
+   "token": "@cite(Dimara2020Interaction)",
+   "wrapper": "?",
+   "context": "\\revision{To identify the user allowable tasks, the coders used the definitions from the interaction framework reviewed  in Sec.\\,\\ref{sec:metrics_tags_flexibil"
+  },
+  {
+   "file": "04_results.tex",
+   "line": 42,
+   "token": "@ref(fig:dmtable)",
+   "wrapper": "?",
+   "context": "in Fig.\\,\\ref{fig:dmtable}}, letter in Fig,\\,\\ref{fig:dmtools_mosaic})."
+  },
+  {
+   "file": "05_discussion.tex",
+   "line": 35,
+   "token": "@ref(sec:introduction)",
+   "wrapper": "?",
+   "context": "In Sec. \\ref{sec:introduction} and \\ref{sec:metrics_tags}, we discussed the information processing requirements of decision makers, using the city planner scena"
+  },
+  {
+   "file": "05_discussion.tex",
+   "line": 35,
+   "token": "@ref(sec:metrics_tags)",
+   "wrapper": "?",
+   "context": "In Sec. \\ref{sec:introduction} and \\ref{sec:metrics_tags}, we discussed the information processing requirements of decision makers, using the city planner scena"
+  },
+  {
+   "file": "05_discussion.tex",
+   "line": 35,
+   "token": "@ref(fig:decisionmatrix)",
+   "wrapper": "?",
+   "context": "In Sec. \\ref{sec:introduction} and \\ref{sec:metrics_tags}, we discussed the information processing requirements of decision makers, using the city planner scena"
+  },
+  {
+   "file": "05_discussion.tex",
+   "line": 36,
+   "token": "@ref(fig:dmtable)",
+   "wrapper": "?",
+   "context": "In our scenario, the decision maker, using the urban planning-relevant tool BNVA (from our review, Fig.~\\ref{fig:dmtable}.11, Fig.~\\ref{fig:dmtools_mosaic}.d), "
+  },
+  {
+   "file": "05_discussion.tex",
+   "line": 36,
+   "token": "@ref(fig:dmtools_mosaic)",
+   "wrapper": "?",
+   "context": "In our scenario, the decision maker, using the urban planning-relevant tool BNVA (from our review, Fig.~\\ref{fig:dmtable}.11, Fig.~\\ref{fig:dmtools_mosaic}.d), "
+  },
+  {
+   "file": "05_discussion.tex",
+   "line": 43,
+   "token": "@cite(xia2018dataink)",
+   "wrapper": "?",
+   "context": "To create a flexible decision space, BNVA could transcend traditional formats like tabular layouts and embrace sketch-based capabilities \\cite{xia2018dataink}."
+  },
+  {
+   "file": "05_discussion.tex",
+   "line": 44,
+   "token": "@cite(LeGoc2019Dynamic)",
+   "wrapper": "?",
+   "context": "Mirroring the flexibility offered by Zooids \\cite{LeGoc2019Dynamic}, within a digital whiteboard,"
+  },
+  {
+   "file": "05_discussion.tex",
+   "line": 48,
+   "token": "@cite(Wall2018Podium)",
+   "wrapper": "?",
+   "context": "Infusing BNVA with automation capabilities could guide planners further by spotlighting solutions aligning with their preferences, akin to Podium \\cite{Wall2018"
+  },
+  {
+   "file": "05_discussion.tex",
+   "line": 58,
+   "token": "@cite(Baumer2022Political)",
+   "wrapper": "revision",
+   "context": "\\revision{Tool designs should be influenced by user profiles, encompassing decision makers with diverse goals, domains, and varying data analysis and visualizat"
+  },
+  {
+   "file": "05_discussion.tex",
+   "line": 60,
+   "token": "@cite(Dimara2021DecisionTasks)",
+   "wrapper": "?",
+   "context": "Even when decision makers were involved, it was usually post-initial prototyping or during the final evaluation. Consistent with prior reviews \\cite{Dimara2021D"
+  },
+  {
+   "file": "05_discussion.tex",
+   "line": 60,
+   "token": "@cite(mahyar2020designing)",
+   "wrapper": "?",
+   "context": "Even when decision makers were involved, it was usually post-initial prototyping or during the final evaluation. Consistent with prior reviews \\cite{Dimara2021D"
+  },
+  {
+   "file": "06_limitations.tex",
+   "line": 6,
+   "token": "@cite(Gratzl2013Lineup)",
+   "wrapper": "?",
+   "context": "Additionally, papers without the word \\quotes{decision} in abstracts or titles might still be relevant tools \\cite{Gratzl2013Lineup} or concepts like comparison"
+  },
+  {
+   "file": "06_limitations.tex",
+   "line": 6,
+   "token": "@cite(Gleicher2017Comparison)",
+   "wrapper": "?",
+   "context": "Additionally, papers without the word \\quotes{decision} in abstracts or titles might still be relevant tools \\cite{Gratzl2013Lineup} or concepts like comparison"
+  },
+  {
+   "file": "06_limitations.tex",
+   "line": 8,
+   "token": "@cite(malczewski2020emerging)",
+   "wrapper": "?",
+   "context": "such as from the GIS \\cite{malczewski2020emerging} or PubMed \\cite{park2022impact} community, may also have pertinent papers.}"
+  },
+  {
+   "file": "06_limitations.tex",
+   "line": 8,
+   "token": "@cite(park2022impact)",
+   "wrapper": "?",
+   "context": "such as from the GIS \\cite{malczewski2020emerging} or PubMed \\cite{park2022impact} community, may also have pertinent papers.}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.046408,
+ "bibliography": {
+  "state": "complete",
+  "entries": 106
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

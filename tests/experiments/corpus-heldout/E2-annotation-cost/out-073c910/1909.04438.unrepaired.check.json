@@ -1,0 +1,266 @@
+{
+ "coverage": 0.021576,
+ "bibliography": {
+  "state": "complete",
+  "entries": 32
+ },
+ "diagnostics": [
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "section4",
+   "span": {
+    "file": "final.xtex",
+    "offset": 15585,
+    "length": 8,
+    "line": 209,
+    "column": 254
+   },
+   "message": "identifier `section4` is declared by no `\\label`; `\\lab{section4}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`section4` is an argument of `\\lab` here",
+     "span": {
+      "file": "final.xtex",
+      "offset": 23880,
+      "length": 10,
+      "line": 374,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "ass1",
+   "span": {
+    "file": "final.xtex",
+    "offset": 21785,
+    "length": 4,
+    "line": 329,
+    "column": 83
+   },
+   "message": "identifier `ass1` is declared by no `\\label`; `\\lab{ass1}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`ass1` is an argument of `\\lab` here",
+     "span": {
+      "file": "final.xtex",
+      "offset": 17008,
+      "length": 6,
+      "line": 241,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2004",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "ass2",
+   "span": {
+    "file": "final.xtex",
+    "offset": 21800,
+    "length": 4,
+    "line": 329,
+    "column": 98
+   },
+   "message": "identifier `ass2` is declared by no `\\label`; `\\lab{ass2}` may declare it, and the check cannot tell",
+   "related": [
+    {
+     "message": "`ass2` is an argument of `\\lab` here",
+     "span": {
+      "file": "final.xtex",
+      "offset": 17139,
+      "length": 6,
+      "line": 246,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "final.xtex",
+    "offset": 11697,
+    "length": 13,
+    "line": 196,
+    "column": 38
+   },
+   "message": "`@cite(He2018)` is inside an argument of `\\ro`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "final.xtex",
+    "offset": 11897,
+    "length": 15,
+    "line": 196,
+    "column": 238
+   },
+   "message": "`@cite(Ortega02)` is inside an argument of `\\ro`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "final.xtex",
+    "offset": 11999,
+    "length": 12,
+    "line": 196,
+    "column": 340
+   },
+   "message": "`@cite(Ast08)` is inside an argument of `\\ro`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "final.xtex",
+    "offset": 12041,
+    "length": 13,
+    "line": 196,
+    "column": 382
+   },
+   "message": "`@cite(He2018)` is inside an argument of `\\ro`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "final.xtex",
+    "offset": 12190,
+    "length": 24,
+    "line": 196,
+    "column": 531
+   },
+   "message": "`@cite(He2018CEP,ACC2018)` is inside an argument of `\\ro`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "final.xtex",
+    "offset": 24297,
+    "length": 17,
+    "line": 375,
+    "column": 407
+   },
+   "message": "`@ref(tab:simpars)` is inside an argument of `\\ro`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "final.xtex",
+    "offset": 34727,
+    "length": 11,
+    "line": 501,
+    "column": 173
+   },
+   "message": "`@ref(block)` is inside an argument of `\\ro`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "final.xtex",
+    "offset": 35226,
+    "length": 10,
+    "line": 507,
+    "column": 86
+   },
+   "message": "`@id(block)` is inside an argument of `\\ro`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "final.xtex",
+    "offset": 35426,
+    "length": 32,
+    "line": 511,
+    "column": 158
+   },
+   "message": "`@cite(Rah09,kwasinski07,arora16)` is inside an argument of `\\ro`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "final.xtex",
+    "offset": 40750,
+    "length": 18,
+    "line": 573,
+    "column": 38
+   },
+   "message": "`@ref(fig:line_reg)` is inside an argument of `\\ro`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "final.xtex",
+    "offset": 40778,
+    "length": 18,
+    "line": 573,
+    "column": 66
+   },
+   "message": "`@ref(fig:load_reg)` is inside an argument of `\\ro`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

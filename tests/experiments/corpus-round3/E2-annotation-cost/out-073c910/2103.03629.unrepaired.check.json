@@ -1,0 +1,265 @@
+{
+ "coverage": 0.046862,
+ "bibliography": {
+  "state": "complete",
+  "entries": 242
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "samplepaper.xtex",
+    "offset": 35017,
+    "length": 23,
+    "line": 336,
+    "column": 13
+   },
+   "message": "`@cite(aviles2019graphx)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "samplepaper.xtex",
+    "offset": 35158,
+    "length": 18,
+    "line": 337,
+    "column": 11
+   },
+   "message": "`@cite(liu2020semi)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "samplepaper.xtex",
+    "offset": 35281,
+    "length": 27,
+    "line": 338,
+    "column": 11
+   },
+   "message": "`@cite(unnikrishnan2020semi)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "samplepaper.xtex",
+    "offset": 35362,
+    "length": 23,
+    "line": 339,
+    "column": 9
+   },
+   "message": "`@cite(chen2020improved)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "samplepaper.xtex",
+    "offset": 36896,
+    "length": 23,
+    "line": 368,
+    "column": 48
+   },
+   "message": "`@cite(aviles2019graphx)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "samplepaper.xtex",
+    "offset": 36931,
+    "length": 23,
+    "line": 368,
+    "column": 83
+   },
+   "message": "`@cite(chen2020improved)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "samplepaper.xtex",
+    "offset": 36961,
+    "length": 18,
+    "line": 368,
+    "column": 113
+   },
+   "message": "`@cite(liu2020semi)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "samplepaper.xtex",
+    "offset": 36992,
+    "length": 18,
+    "line": 368,
+    "column": 144
+   },
+   "message": "`@cite(liu2020semi)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "samplepaper.xtex",
+    "offset": 40031,
+    "length": 21,
+    "line": 399,
+    "column": 31
+   },
+   "message": "`@cite(wang2017chestx)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "samplepaper.xtex",
+    "offset": 40065,
+    "length": 21,
+    "line": 399,
+    "column": 65
+   },
+   "message": "`@cite(li2018thoracic)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "samplepaper.xtex",
+    "offset": 40097,
+    "length": 27,
+    "line": 399,
+    "column": 97
+   },
+   "message": "`@cite(rajpurkar2017chexnet)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "samplepaper.xtex",
+    "offset": 40132,
+    "length": 20,
+    "line": 399,
+    "column": 132
+   },
+   "message": "`@cite(guan2020multi)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "samplepaper.xtex",
+    "offset": 40165,
+    "length": 18,
+    "line": 399,
+    "column": 165
+   },
+   "message": "`@cite(ma2019multi)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "samplepaper.xtex",
+    "offset": 40201,
+    "length": 24,
+    "line": 399,
+    "column": 201
+   },
+   "message": "`@cite(hermoza2020region)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "samplepaper.xtex",
+    "offset": 42406,
+    "length": 22,
+    "line": 429,
+    "column": 29
+   },
+   "message": "`@cite(gyawali2020semi)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "samplepaper.xtex",
+    "offset": 43121,
+    "length": 18,
+    "line": 442,
+    "column": 24
+   },
+   "message": "`@cite(liu2020semi)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "coverage": 0.061979,
+ "bibliography": {
+  "state": "complete",
+  "entries": 39
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "main.xtex",
+    "offset": 43489,
+    "length": 32,
+    "line": 642,
+    "column": 109
+   },
+   "message": "`@ref(fig:spinlock-classic-sassy)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "main.xtex",
+    "offset": 43587,
+    "length": 44,
+    "line": 642,
+    "column": 207
+   },
+   "message": "`@id(fig:safety-proof-concrete-spinlock-defs)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

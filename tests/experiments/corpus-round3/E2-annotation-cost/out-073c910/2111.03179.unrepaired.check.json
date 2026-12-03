@@ -1,0 +1,63 @@
+{
+ "coverage": 0.017083,
+ "bibliography": {
+  "state": "complete",
+  "entries": 35
+ },
+ "diagnostics": [
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "equation",
+   "name": "snr",
+   "span": {
+    "file": "main.xtex",
+    "offset": 16107,
+    "length": 8,
+    "line": 262,
+    "column": 17
+   },
+   "message": "identifier `snr` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "main.xtex",
+      "offset": 12549,
+      "length": 8,
+      "line": 203,
+      "column": 18
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "equation",
+   "name": "pq1",
+   "span": {
+    "file": "main.xtex",
+    "offset": 63866,
+    "length": 8,
+    "line": 913,
+    "column": 17
+   },
+   "message": "identifier `pq1` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "main.xtex",
+      "offset": 62697,
+      "length": 8,
+      "line": 879,
+      "column": 17
+     }
+    }
+   ]
+  }
+ ]
+}

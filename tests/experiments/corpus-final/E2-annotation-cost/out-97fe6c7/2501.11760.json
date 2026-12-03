@@ -1,0 +1,301 @@
+{
+ "paper": "2501.11760",
+ "main": "new.tex",
+ "files": [
+  {
+   "file": "new.tex",
+   "chars_before": 125526,
+   "chars_after": 125331,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 125526,
+ "chars_after": 125331,
+ "delta_pct": -0.15534630275799435,
+ "unrepaired": {
+  "chars_after": 125331,
+  "chars_before": 125526,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.058507,
+  "bibliography": {
+   "state": "complete",
+   "entries": 117
+  },
+  "errors": 1,
+  "advisories": 30,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.15534630275799435
+ },
+ "stats": {
+  "cite_cmds_live": 101,
+  "cite_keys_live": 138,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 4,
+  "other_cite_cmds": 0,
+  "labels_live": 65,
+  "labels_outside_grammar": 0,
+  "refs_live": 117,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 49,
+  "cite_cmds_annotated": 77,
+  "cite_keys_annotated": 105,
+  "ids_annotated": 65,
+  "refs_annotated": 108,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 1,
+  "leaks_reverted": 29,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "new.tex",
+   "line": 355,
+   "token": "@cite(satija2015spatial)",
+   "wrapper": "?",
+   "context": "Louvain \\cite{blondel2008fast} & Community detection & Cell co-expression network & \\parbox[t]{5.5cm}{\\raggedright Seurat \\cite{satija2015spatial}, Scanpy \\cite"
+  },
+  {
+   "file": "new.tex",
+   "line": 355,
+   "token": "@cite(wolf2018scanpy)",
+   "wrapper": "?",
+   "context": "Louvain \\cite{blondel2008fast} & Community detection & Cell co-expression network & \\parbox[t]{5.5cm}{\\raggedright Seurat \\cite{satija2015spatial}, Scanpy \\cite"
+  },
+  {
+   "file": "new.tex",
+   "line": 355,
+   "token": "@cite(langfelder2008wgcna)",
+   "wrapper": "?",
+   "context": "Louvain \\cite{blondel2008fast} & Community detection & Cell co-expression network & \\parbox[t]{5.5cm}{\\raggedright Seurat \\cite{satija2015spatial}, Scanpy \\cite"
+  },
+  {
+   "file": "new.tex",
+   "line": 358,
+   "token": "@cite(satija2015spatial)",
+   "wrapper": "?",
+   "context": "PCA \\cite{pearson1901liii} & Linear embedding & Gene $\\times$ cell matrix & \\parbox[t]{5.5cm}{\\raggedright Seurat \\cite{satija2015spatial}, Scanpy \\cite{wolf201"
+  },
+  {
+   "file": "new.tex",
+   "line": 358,
+   "token": "@cite(wolf2018scanpy)",
+   "wrapper": "?",
+   "context": "PCA \\cite{pearson1901liii} & Linear embedding & Gene $\\times$ cell matrix & \\parbox[t]{5.5cm}{\\raggedright Seurat \\cite{satija2015spatial}, Scanpy \\cite{wolf201"
+  },
+  {
+   "file": "new.tex",
+   "line": 358,
+   "token": "@cite(kiselev2017sc3)",
+   "wrapper": "?",
+   "context": "PCA \\cite{pearson1901liii} & Linear embedding & Gene $\\times$ cell matrix & \\parbox[t]{5.5cm}{\\raggedright Seurat \\cite{satija2015spatial}, Scanpy \\cite{wolf201"
+  },
+  {
+   "file": "new.tex",
+   "line": 358,
+   "token": "@cite(zheng2017massively)",
+   "wrapper": "?",
+   "context": "PCA \\cite{pearson1901liii} & Linear embedding & Gene $\\times$ cell matrix & \\parbox[t]{5.5cm}{\\raggedright Seurat \\cite{satija2015spatial}, Scanpy \\cite{wolf201"
+  },
+  {
+   "file": "new.tex",
+   "line": 359,
+   "token": "@cite(satija2015spatial)",
+   "wrapper": "?",
+   "context": "t-SNE \\cite{van2008visualizing} & Manifold embedding & Gene $\\times$ cell matrix & \\parbox[t]{5.5cm}{\\raggedright Seurat~\\cite{satija2015spatial}, Scanpy \\cite{"
+  },
+  {
+   "file": "new.tex",
+   "line": 359,
+   "token": "@cite(wolf2018scanpy)",
+   "wrapper": "?",
+   "context": "t-SNE \\cite{van2008visualizing} & Manifold embedding & Gene $\\times$ cell matrix & \\parbox[t]{5.5cm}{\\raggedright Seurat~\\cite{satija2015spatial}, Scanpy \\cite{"
+  },
+  {
+   "file": "new.tex",
+   "line": 360,
+   "token": "@cite(satija2015spatial)",
+   "wrapper": "?",
+   "context": "UMAP \\cite{mcinnes2018umap} & Manifold embedding & Gene $\\times$ cell matrix & \\parbox[t]{5.5cm}{\\raggedright Seurat~\\cite{satija2015spatial}, Scanpy \\cite{wolf"
+  },
+  {
+   "file": "new.tex",
+   "line": 360,
+   "token": "@cite(wolf2018scanpy)",
+   "wrapper": "?",
+   "context": "UMAP \\cite{mcinnes2018umap} & Manifold embedding & Gene $\\times$ cell matrix & \\parbox[t]{5.5cm}{\\raggedright Seurat~\\cite{satija2015spatial}, Scanpy \\cite{wolf"
+  },
+  {
+   "file": "new.tex",
+   "line": 361,
+   "token": "@cite(grover_Node2Vec_2016,snap_Node2Vec_nodate)",
+   "wrapper": "?",
+   "context": "Node2Vec \\cite{grover2016Node2Vec} & Graph embedding & Cell co-expression network & \\parbox[t]{5.5cm}{\\raggedright Multiple implementations available~\\cite{grov"
+  },
+  {
+   "file": "new.tex",
+   "line": 366,
+   "token": "@cite(Chitra2019)",
+   "wrapper": "?",
+   "context": "\\parbox[t]{2cm}{\\raggedright EDVW \\cite{Chitra2019} + word2vec \\cite{mikolov2013efficient}\\strut} & Hypergraph embedding & Gene $\\times$ cell matrix & \\parbox[t"
+  },
+  {
+   "file": "new.tex",
+   "line": 366,
+   "token": "@cite(mikolov2013efficient)",
+   "wrapper": "?",
+   "context": "\\parbox[t]{2cm}{\\raggedright EDVW \\cite{Chitra2019} + word2vec \\cite{mikolov2013efficient}\\strut} & Hypergraph embedding & Gene $\\times$ cell matrix & \\parbox[t"
+  },
+  {
+   "file": "new.tex",
+   "line": 366,
+   "token": "@cite(Chitra2019)",
+   "wrapper": "?",
+   "context": "\\parbox[t]{2cm}{\\raggedright EDVW \\cite{Chitra2019} + word2vec \\cite{mikolov2013efficient}\\strut} & Hypergraph embedding & Gene $\\times$ cell matrix & \\parbox[t"
+  },
+  {
+   "file": "new.tex",
+   "line": 366,
+   "token": "@cite(wan2025comem)",
+   "wrapper": "?",
+   "context": "\\parbox[t]{2cm}{\\raggedright EDVW \\cite{Chitra2019} + word2vec \\cite{mikolov2013efficient}\\strut} & Hypergraph embedding & Gene $\\times$ cell matrix & \\parbox[t"
+  },
+  {
+   "file": "new.tex",
+   "line": 367,
+   "token": "@cite(mikolov2013efficient)",
+   "wrapper": "?",
+   "context": "\\parbox[t]{2cm}{\\raggedright DIPHW + word2vec \\cite{mikolov2013efficient}\\strut} & Hypergraph embedding & Gene $\\times$ cell matrix & \\parbox[t]{5.5cm}{\\raggedr"
+  },
+  {
+   "file": "new.tex",
+   "line": 367,
+   "token": "@cite(wan2025comem)",
+   "wrapper": "?",
+   "context": "\\parbox[t]{2cm}{\\raggedright DIPHW + word2vec \\cite{mikolov2013efficient}\\strut} & Hypergraph embedding & Gene $\\times$ cell matrix & \\parbox[t]{5.5cm}{\\raggedr"
+  },
+  {
+   "file": "new.tex",
+   "line": 368,
+   "token": "@cite(mikolov2013efficient)",
+   "wrapper": "?",
+   "context": "\\parbox[t]{2cm}{\\raggedright CoMem + word2vec \\cite{mikolov2013efficient}\\strut} & Hypergraph embedding & \\parbox[t]{2.8cm}{\\raggedright Gene $\\times$ cell matr"
+  },
+  {
+   "file": "new.tex",
+   "line": 368,
+   "token": "@cite(wan2025comem)",
+   "wrapper": "?",
+   "context": "\\parbox[t]{2cm}{\\raggedright CoMem + word2vec \\cite{mikolov2013efficient}\\strut} & Hypergraph embedding & \\parbox[t]{2.8cm}{\\raggedright Gene $\\times$ cell matr"
+  },
+  {
+   "file": "new.tex",
+   "line": 1080,
+   "token": "@ref(fig:PerformanceByModularity)",
+   "wrapper": "?",
+   "context": "\\multirow{16}{*}{\\cell{0.3\\textwidth}{Experiments on simulated scRNA-seq data across modularity levels (Fig.~\\ref{fig:PerformanceByModularity} for average genes"
+  },
+  {
+   "file": "new.tex",
+   "line": 1098,
+   "token": "@ref(fig:PerformanceByModularity)",
+   "wrapper": "?",
+   "context": "\\multirow{4}{*}{\\cell{0.3\\textwidth}{Experiments on simulated scRNA-seq data across modularity levels (Fig.~\\ref{fig:PerformanceByModularity} for number of modu"
+  },
+  {
+   "file": "new.tex",
+   "line": 1104,
+   "token": "@ref(fig:Ngenes_ARI)",
+   "wrapper": "?",
+   "context": "\\cell{0.26\\textwidth}{Experiments on the impact of module sizes on ARI clustering performance (Fig.~\\ref{fig:Ngenes_ARI})} &"
+  },
+  {
+   "file": "new.tex",
+   "line": 1107,
+   "token": "@ref(fig:Nmodules_ARI)",
+   "wrapper": "?",
+   "context": "\\cell{0.26\\textwidth}{Experiments on the impact of module counts on ARI clustering performance (Fig.~\\ref{fig:Nmodules_ARI})} &"
+  },
+  {
+   "file": "new.tex",
+   "line": 1110,
+   "token": "@ref(tab:scMixology)",
+   "wrapper": "?",
+   "context": "\\multirow{5}{*}{\\cell{0.3\\textwidth}{Comparison of ARI and NMI across clustering methods for the ScMixology benchmark datasets (Table~\\ref{tab:scMixology})}}"
+  },
+  {
+   "file": "new.tex",
+   "line": 1117,
+   "token": "@ref(subsec:human_pancreas_results)",
+   "wrapper": "?",
+   "context": "\\multirow{6}{*}{\\cell{0.3\\textwidth}{Experiments on human pancreas (Section~\\ref{subsec:human_pancreas_results})}}"
+  },
+  {
+   "file": "new.tex",
+   "line": 1125,
+   "token": "@ref(subsec:mouse_pancreas_brain_results)",
+   "wrapper": "?",
+   "context": "\\multirow{2}{*}{\\cell{0.3\\textwidth}{Experiments on mouse pancreas (Section~\\ref{subsec:mouse_pancreas_brain_results})}}"
+  },
+  {
+   "file": "new.tex",
+   "line": 1129,
+   "token": "@ref(subsec:human_brain_results)",
+   "wrapper": "?",
+   "context": "\\multirow{2}{*}{\\cell{0.3\\textwidth}{Experiments on human brain (Section~\\ref{subsec:human_brain_results})}}"
+  },
+  {
+   "file": "new.tex",
+   "line": 1133,
+   "token": "@ref(subsec:mouse_pancreas_brain_results)",
+   "wrapper": "?",
+   "context": "\\multirow{2}{*}{\\cell{0.3\\textwidth}{Experiments on mouse brain (Section~\\ref{subsec:mouse_pancreas_brain_results})}}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1020",
+   "name": "fig:CoMem_HumanPancreas",
+   "file": "new.xtex",
+   "line": 562,
+   "message": "prose says `Table` but `fig:CoMem_HumanPancreas` is a figure",
+   "classification": "prose-word mismatch on a real document [target classed as figure]: `fig:` prefix; the paper uses \\appendix",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.058044,
+ "bibliography": {
+  "state": "complete",
+  "entries": 117
+ },
+ "diagnostics": [
+  {
+   "code": "XT2005",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "grover2016Node2Vec",
+   "span": {
+    "file": "new.xtex",
+    "offset": 35105,
+    "length": 18,
+    "line": 361,
+    "column": 20
+   },
+   "message": "citation key `grover2016Node2Vec` is defined as `grover2016node2vec`: BibTeX matches the two, and Biber would not",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

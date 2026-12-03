@@ -1,0 +1,80 @@
+{
+ "paper": "1803.07116",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 26,
+   "citation_keys": 31,
+   "ids": 6,
+   "refs": 10,
+   "imports": 4,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "figures/stats-eoarwiki.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "figures/model-overview.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "figures/Baselines-BLEU.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "figures/category_bleu.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 0,
+ "coverage": 0.049002,
+ "bibliography": {
+  "state": "complete",
+  "entries": 18
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "figures/stats-eoarwiki.tex": "identical",
+  "figures/model-overview.tex": "identical",
+  "figures/Baselines-BLEU.tex": "identical",
+  "figures/category_bleu.tex": "identical"
+ }
+}

@@ -1,0 +1,505 @@
+{
+ "coverage": 0.022789,
+ "bibliography": {
+  "state": "complete",
+  "entries": 81
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "theorem:r-matrix",
+   "span": {
+    "file": "lowerbound.xtex",
+    "offset": 13112,
+    "length": 16,
+    "line": 111,
+    "column": 798
+   },
+   "message": "identifier `theorem:r-matrix` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "appendixJournal.xtex",
+    "offset": 55,
+    "length": 21,
+    "line": 5,
+    "column": 1
+   },
+   "message": "`@id(sec:appndx:renyi)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "approximation.xtex",
+    "offset": 12305,
+    "length": 16,
+    "line": 70,
+    "column": 89
+   },
+   "message": "`@ref(sec:prelim)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "approximation.xtex",
+    "offset": 12531,
+    "length": 16,
+    "line": 71,
+    "column": 73
+   },
+   "message": "`@ref(sec:prelim)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "approximation.xtex",
+    "offset": 12587,
+    "length": 16,
+    "line": 71,
+    "column": 129
+   },
+   "message": "`@ref(sec:prelim)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "approximation.xtex",
+    "offset": 19446,
+    "length": 26,
+    "line": 123,
+    "column": 65
+   },
+   "message": "`@cite(chakrabarti2007near)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "approximation.xtex",
+    "offset": 19502,
+    "length": 26,
+    "line": 124,
+    "column": 29
+   },
+   "message": "`@cite(chakrabarti2007near)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "approximation.xtex",
+    "offset": 19530,
+    "length": 20,
+    "line": 125,
+    "column": 1
+   },
+   "message": "`@id(lem:maxprobentr)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "approximation.xtex",
+    "offset": 19869,
+    "length": 21,
+    "line": 128,
+    "column": 107
+   },
+   "message": "`@ref(lem:maxprobentr)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "exact.xtex",
+    "offset": 7635,
+    "length": 16,
+    "line": 58,
+    "column": 1
+   },
+   "message": "`@id(thm:exact1d)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "exact.xtex",
+    "offset": 14687,
+    "length": 32,
+    "line": 111,
+    "column": 417
+   },
+   "message": "`@cite(esmailpour2025theoretical)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "exact.xtex",
+    "offset": 20574,
+    "length": 16,
+    "line": 139,
+    "column": 25
+   },
+   "message": "`@ref(subsec:DS1)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "exact.xtex",
+    "offset": 20902,
+    "length": 21,
+    "line": 143,
+    "column": 1
+   },
+   "message": "`@id(thm:d-dim-entopy)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lowerbound.xtex",
+    "offset": 10652,
+    "length": 21,
+    "line": 89,
+    "column": 12
+   },
+   "message": "`@id(theorem:r-matrix)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lowerbound.xtex",
+    "offset": 21950,
+    "length": 22,
+    "line": 194,
+    "column": 12
+   },
+   "message": "`@id(cor:prep-tradeoff)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "lowerbound.xtex",
+    "offset": 22334,
+    "length": 27,
+    "line": 200,
+    "column": 83
+   },
+   "message": "`@ref(subsec:query-tradeoff)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "lowerbound.xtex",
+    "offset": 22366,
+    "length": 33,
+    "line": 200,
+    "column": 115
+   },
+   "message": "`@cite(goldstein_set_intersection)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "lowerbound.xtex",
+    "offset": 22458,
+    "length": 23,
+    "line": 200,
+    "column": 207
+   },
+   "message": "`@ref(cor:prep-tradeoff)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "lowerbound.xtex",
+    "offset": 22764,
+    "length": 27,
+    "line": 201,
+    "column": 45
+   },
+   "message": "`@ref(subsec:query-tradeoff)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "lowerbound.xtex",
+    "offset": 23401,
+    "length": 27,
+    "line": 202,
+    "column": 55
+   },
+   "message": "`@ref(subsec:query-tradeoff)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "lowerbound.xtex",
+    "offset": 24250,
+    "length": 27,
+    "line": 204,
+    "column": 786
+   },
+   "message": "`@ref(subsec:query-tradeoff)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "lowerbound.xtex",
+    "offset": 24771,
+    "length": 27,
+    "line": 204,
+    "column": 1307
+   },
+   "message": "`@ref(subsec:query-tradeoff)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "lowerbound.xtex",
+    "offset": 24889,
+    "length": 18,
+    "line": 204,
+    "column": 1425
+   },
+   "message": "`@ref(lem:s-matrix)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "lowerbound.xtex",
+    "offset": 24912,
+    "length": 18,
+    "line": 204,
+    "column": 1448
+   },
+   "message": "`@ref(lem:r-matrix)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "lowerbound.xtex",
+    "offset": 25197,
+    "length": 33,
+    "line": 204,
+    "column": 1733
+   },
+   "message": "`@cite(goldstein_set_intersection)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lowerbound.xtex",
+    "offset": 25435,
+    "length": 13,
+    "line": 206,
+    "column": 1
+   },
+   "message": "`@id(thm:lbd1)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "preliminaries.xtex",
+    "offset": 3182,
+    "length": 22,
+    "line": 55,
+    "column": 61
+   },
+   "message": "`@ref(sec:appndx:renyi)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "preliminaries.xtex",
+    "offset": 9799,
+    "length": 29,
+    "line": 103,
+    "column": 915
+   },
+   "message": "`@cite(efraimidis2006weighted)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "introduction.xtex",
+    "offset": 1315,
+    "length": 25,
+    "line": 9,
+    "column": 110
+   },
+   "message": "`@cite(bosyk2012collision)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "introduction.xtex",
+    "offset": 1386,
+    "length": 27,
+    "line": 9,
+    "column": 181
+   },
+   "message": "`@cite(konig2009operational)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "introduction.xtex",
+    "offset": 4685,
+    "length": 8,
+    "line": 47,
+    "column": 1
+   },
+   "message": "`@id(ex4)` is inside an argument of `\\new`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

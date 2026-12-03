@@ -1,0 +1,36 @@
+{
+ "coverage": 0.044331,
+ "bibliography": {
+  "state": "complete",
+  "entries": 39
+ },
+ "diagnostics": [
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "eq:also_imply",
+   "span": {
+    "file": "appendixNew.xtex",
+    "offset": 1555,
+    "length": 18,
+    "line": 33,
+    "column": 6
+   },
+   "message": "identifier `eq:also_imply` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "appendixNew.xtex",
+      "offset": 1135,
+      "length": 18,
+      "line": 25,
+      "column": 6
+     }
+    }
+   ]
+  }
+ ]
+}

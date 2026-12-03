@@ -1,0 +1,184 @@
+{
+ "paper": "2212.13295",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 41745,
+   "chars_after": 41751,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 1
+  },
+  {
+   "file": "tables/datasets.tex",
+   "chars_before": 3897,
+   "chars_after": 3891,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "tables/summary2.tex",
+   "chars_before": 1930,
+   "chars_after": 1927,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 3,
+ "chars_before": 47572,
+ "chars_after": 47569,
+ "delta_pct": -0.00630623055578912,
+ "unrepaired": {
+  "chars_after": 47569,
+  "chars_before": 47572,
+  "converted_files": 3,
+  "check_exit": 0,
+  "coverage": 0.086192,
+  "bibliography": {
+   "state": "complete",
+   "entries": 190
+  },
+  "errors": 0,
+  "advisories": 14,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.00630623055578912
+ },
+ "stats": {
+  "cite_cmds_live": 164,
+  "cite_keys_live": 290,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 35,
+  "other_cite_cmds": 0,
+  "labels_live": 5,
+  "labels_outside_grammar": 0,
+  "refs_live": 18,
+  "refs_outside_grammar": 10,
+  "other_ref_cmds": 0,
+  "float_envs": 4,
+  "cite_cmds_annotated": 115,
+  "cite_keys_annotated": 163,
+  "ids_annotated": 5,
+  "refs_annotated": 8,
+  "inputs_root": 2,
+  "inputs_imported": 2,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 14,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 84,
+   "token": "@cite(morris2008molecular)",
+   "wrapper": "?",
+   "context": "\\textbf{Molecular docking.} Computational procedure used to predict the predominant three-dimensional binding mode(s) of a molecule w.r.t. another (macro)molecu"
+  },
+  {
+   "file": "main.tex",
+   "line": 85,
+   "token": "@cite(foster2019generative)",
+   "wrapper": "?",
+   "context": "\\textbf{Generative deep learning.} Deep learning methods that aim to model the underlying data distribution of a given set of samples and, by sampling from the "
+  },
+  {
+   "file": "main.tex",
+   "line": 86,
+   "token": "@cite(bronstein2021geometric)",
+   "wrapper": "?",
+   "context": "\\textbf{Geometric deep learning.} Umbrella term to identify neural network architectures that incorporate and process symmetry information in their design\\cite{"
+  },
+  {
+   "file": "main.tex",
+   "line": 87,
+   "token": "@cite(consonni2009molecular)",
+   "wrapper": "?",
+   "context": "\\textbf{Molecular descriptors.} Numerical features obtained from a molecular representation with the goal of capturing pre-defined chemical information\\cite{con"
+  },
+  {
+   "file": "main.tex",
+   "line": 91,
+   "token": "@cite(weininger1988smiles)",
+   "wrapper": "?",
+   "context": "\\textbf{Simplified Molecular Input Line Entry System (SMILES)}\\cite{weininger1988smiles}\\textbf{.} String-based chemical notation capturing two-dimensional mole"
+  },
+  {
+   "file": "tables/datasets.tex",
+   "line": 12,
+   "token": "@cite(berman2003announcing)",
+   "wrapper": "?",
+   "context": "\\makecell[tl]{\\textit{Protein Data Bank}\\\\ (PDB)\\cite{berman2003announcing}} & {\\makecell[tl] {Structural data of biological\\\\ macromolecules.}} & 189,735 struc"
+  },
+  {
+   "file": "tables/datasets.tex",
+   "line": 25,
+   "token": "@cite(varadi2022alphafold)",
+   "wrapper": "?",
+   "context": "\\makecell[tl]{{\\textit{AlphaFold Protein}}\\\\ \\textit{Structure Database}\\cite{varadi2022alphafold}} & \\makecell[tl]{Predictions of protein structures \\\\by Alpha"
+  },
+  {
+   "file": "tables/datasets.tex",
+   "line": 25,
+   "token": "@cite(jumper2021highly)",
+   "wrapper": "makecell",
+   "context": "\\makecell[tl]{{\\textit{AlphaFold Protein}}\\\\ \\textit{Structure Database}\\cite{varadi2022alphafold}} & \\makecell[tl]{Predictions of protein structures \\\\by Alpha"
+  },
+  {
+   "file": "tables/datasets.tex",
+   "line": 27,
+   "token": "@cite(hekkelman2021alphafill)",
+   "wrapper": "?",
+   "context": "\\makecell[tl]{{\\textit{AlphaFill}} \\cite{hekkelman2021alphafill}} & \\makecell[tl]{Common ligands and cofactor \\\\ transplants for AlphaFold models.} & \\makecell["
+  },
+  {
+   "file": "tables/datasets.tex",
+   "line": 29,
+   "token": "@cite(benson2007moad,smith2019moad)",
+   "wrapper": "?",
+   "context": "\\makecell[tl]{\\textit{Binding MOAD}\\cite{benson2007moad,smith2019moad}} & \\makecell[tl]{X-ray crystal structures with \\\\ bound ligands and experimental \\\\ bindi"
+  },
+  {
+   "file": "tables/datasets.tex",
+   "line": 33,
+   "token": "@cite(mysinger2012dude)",
+   "wrapper": "?",
+   "context": "\\makecell[tl]{\\textit{Directory of Useful}\\\\ {\\textit{Decoys (DUD-E)}}\\cite{mysinger2012dude}}"
+  },
+  {
+   "file": "tables/datasets.tex",
+   "line": 36,
+   "token": "@cite(liu2007bindingdb)",
+   "wrapper": "?",
+   "context": "\\makecell[tl]{\\textit{BindingDB}~\\cite{liu2007bindingdb}\\\\ validation sets} & \\makecell[tl]{Binding affinities of protein-ligand\\\\pairs curated from the literat"
+  },
+  {
+   "file": "tables/datasets.tex",
+   "line": 38,
+   "token": "@cite(gaulton2012chembl)",
+   "wrapper": "makecell",
+   "context": "\\textit{BigBind}\\cite{brocidiacono2022bigbind} & \\makecell[tl]{Associated protein structures\\\\ to ChEMBL~\\cite{gaulton2012chembl} assay data\\\\ via Pocketome.~\\c"
+  },
+  {
+   "file": "tables/datasets.tex",
+   "line": 38,
+   "token": "@cite(kufareva2012pocketome)",
+   "wrapper": "?",
+   "context": "\\textit{BigBind}\\cite{brocidiacono2022bigbind} & \\makecell[tl]{Associated protein structures\\\\ to ChEMBL~\\cite{gaulton2012chembl} assay data\\\\ via Pocketome.~\\c"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.086192,
+ "bibliography": {
+  "state": "complete",
+  "entries": 190
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

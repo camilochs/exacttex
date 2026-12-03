@@ -1,0 +1,151 @@
+{
+ "paper": "2301.00823",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 8,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "01-Introduction.tex",
+   "converted": true,
+   "citations": 49,
+   "citation_keys": 82,
+   "ids": 1,
+   "refs": 7,
+   "imports": 0,
+   "left": 6,
+   "reason": ""
+  },
+  {
+   "file": "02-Background.tex",
+   "converted": true,
+   "citations": 50,
+   "citation_keys": 63,
+   "ids": 4,
+   "refs": 9,
+   "imports": 0,
+   "left": 4,
+   "reason": ""
+  },
+  {
+   "file": "03-Related-Work.tex",
+   "converted": true,
+   "citations": 59,
+   "citation_keys": 65,
+   "ids": 1,
+   "refs": 4,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "04-Design-and-Implementation.tex",
+   "converted": true,
+   "citations": 18,
+   "citation_keys": 22,
+   "ids": 9,
+   "refs": 11,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "05-Evaluation.tex",
+   "converted": true,
+   "citations": 7,
+   "citation_keys": 7,
+   "ids": 5,
+   "refs": 10,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "06-Discussion.tex",
+   "converted": true,
+   "citations": 32,
+   "citation_keys": 40,
+   "ids": 5,
+   "refs": 10,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "07-Conclusion.tex",
+   "converted": true,
+   "citations": 24,
+   "citation_keys": 29,
+   "ids": 1,
+   "refs": 1,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "08-Appendix.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 5,
+   "refs": 0,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a star or an optional argument keeps the citation as written": 14,
+  "a key is outside the grammar's bibkey, or the list carries spaces": 2,
+  "\\input is converted in the root file only": 1
+ },
+ "check_exit": 1,
+ "coverage": 0.054571,
+ "bibliography": {
+  "state": "complete",
+  "entries": 805
+ },
+ "errors": [
+  {
+   "code": "XT1020",
+   "name": "code:polygon",
+   "file": "06-Discussion.xtex",
+   "line": 79,
+   "message": "prose says `Appendix` but `code:polygon` is a figure"
+  },
+  {
+   "code": "XT1020",
+   "name": "code:modulo",
+   "file": "05-Evaluation.xtex",
+   "line": 12,
+   "message": "prose says `Appendix` but `code:modulo` is a figure"
+  },
+  {
+   "code": "XT1020",
+   "name": "code:extractKthBit",
+   "file": "05-Evaluation.xtex",
+   "line": 12,
+   "message": "prose says `Appendix` but `code:extractKthBit` is a figure"
+  },
+  {
+   "code": "XT1020",
+   "name": "code:polygon",
+   "file": "03-Related-Work.xtex",
+   "line": 57,
+   "message": "prose says `Appendix` but `code:polygon` is a figure"
+  }
+ ],
+ "advisories": {
+  "XT2003": 1
+ }
+}

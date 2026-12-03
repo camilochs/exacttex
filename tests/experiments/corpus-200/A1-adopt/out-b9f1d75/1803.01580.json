@@ -1,0 +1,143 @@
+{
+ "paper": "1803.01580",
+ "main": "v11_synset_calc.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "v11_synset_calc.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 2,
+   "refs": 0,
+   "imports": 9,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "./chapter/1_intro.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "./chapter/2_wvr.tex",
+   "converted": true,
+   "citations": 4,
+   "citation_keys": 4,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "./chapter/3_ints.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 0,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "./chapter/4_rank_centrality.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 4,
+   "refs": 2,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "./chapter/5_calcrank.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 3,
+   "refs": 8,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "./chapter/6_experiments.tex",
+   "converted": true,
+   "citations": 7,
+   "citation_keys": 7,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "./chapter/6_experiments2.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "./chapter/7_conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "./chapter/bibliography.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 1,
+  "a star or an optional argument keeps the citation as written": 1
+ },
+ "check_exit": 0,
+ "coverage": 0.027343,
+ "bibliography": {
+  "state": "complete",
+  "entries": 14
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "v11_synset_calc.tex": "identical but for the extension an import writes",
+  "./chapter/1_intro.tex": "identical",
+  "./chapter/2_wvr.tex": "identical",
+  "./chapter/3_ints.tex": "identical",
+  "./chapter/4_rank_centrality.tex": "identical",
+  "./chapter/5_calcrank.tex": "identical",
+  "./chapter/6_experiments.tex": "identical",
+  "./chapter/6_experiments2.tex": "identical",
+  "./chapter/7_conclusion.tex": "identical",
+  "./chapter/bibliography.tex": "identical"
+ }
+}

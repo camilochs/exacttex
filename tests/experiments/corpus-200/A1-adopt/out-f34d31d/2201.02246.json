@@ -1,0 +1,40 @@
+{
+ "paper": "2201.02246",
+ "main": "QCC_arxiv.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "QCC_arxiv.tex",
+   "converted": true,
+   "citations": 7,
+   "citation_keys": 14,
+   "ids": 36,
+   "refs": 21,
+   "imports": 0,
+   "left": 9,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 3,
+  "the identifier is outside the grammar's ident": 6
+ },
+ "check_exit": 1,
+ "coverage": 0.011671,
+ "bibliography": {
+  "state": "complete",
+  "entries": 19
+ },
+ "errors": [
+  {
+   "code": "XT1005",
+   "name": "Lounesto",
+   "file": "QCC_arxiv.xtex",
+   "line": 358,
+   "message": "citation key `Lounesto` is not in the bibliography \u2014 did you mean `lounesto`?"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

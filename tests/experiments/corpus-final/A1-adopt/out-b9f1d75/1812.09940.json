@@ -1,0 +1,34 @@
+{
+ "paper": "1812.09940",
+ "main": "cloth-arxiv.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "cloth-arxiv.tex",
+   "converted": true,
+   "citations": 19,
+   "citation_keys": 19,
+   "ids": 23,
+   "refs": 27,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 2
+ },
+ "check_exit": 0,
+ "coverage": 0.021213,
+ "bibliography": {
+  "state": "complete",
+  "entries": 22
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "cloth-arxiv.tex": "identical"
+ }
+}

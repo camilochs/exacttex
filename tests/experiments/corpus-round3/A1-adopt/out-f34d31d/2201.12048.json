@@ -1,0 +1,54 @@
+{
+ "paper": "2201.12048",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 42,
+   "citation_keys": 43,
+   "ids": 12,
+   "refs": 18,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 1,
+ "coverage": 0.036633,
+ "bibliography": {
+  "state": "complete",
+  "entries": 27
+ },
+ "errors": [
+  {
+   "code": "XT1020",
+   "name": "fig:pipeline",
+   "file": "main.xtex",
+   "line": 74,
+   "message": "prose says `Section` but `fig:pipeline` is a figure"
+  }
+ ],
+ "advisories": {
+  "XT2007": 2
+ },
+ "advisory_items": [
+  {
+   "code": "XT2007",
+   "name": "tab:transform-cd",
+   "file": "main.xtex",
+   "line": 155,
+   "message": "reference `tab:transform-cd` requires table, but its target is figure"
+  },
+  {
+   "code": "XT2007",
+   "name": "tab:pairwise",
+   "file": "main.xtex",
+   "line": 200,
+   "message": "reference `tab:pairwise` requires table, but its target is figure"
+  }
+ ]
+}

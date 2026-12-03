@@ -1,0 +1,45 @@
+{
+ "paper": "2005.02302",
+ "main": "manuscript.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "manuscript.tex",
+   "converted": true,
+   "citations": 20,
+   "citation_keys": 24,
+   "ids": 30,
+   "refs": 47,
+   "imports": 0,
+   "left": 4,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 4
+ },
+ "check_exit": 1,
+ "coverage": 0.020415,
+ "bibliography": {
+  "state": "complete",
+  "entries": 34
+ },
+ "errors": [
+  {
+   "code": "XT1020",
+   "name": "tab2",
+   "file": "manuscript.xtex",
+   "line": 193,
+   "message": "prose says `Fig.` but `tab2` is a table"
+  },
+  {
+   "code": "XT1005",
+   "name": "team2018r",
+   "file": "manuscript.xtex",
+   "line": 102,
+   "message": "citation key `team2018r` is not in the bibliography"
+  }
+ ],
+ "advisories": {}
+}

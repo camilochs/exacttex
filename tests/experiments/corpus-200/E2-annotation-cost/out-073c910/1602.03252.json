@@ -1,0 +1,183 @@
+{
+ "paper": "1602.03252",
+ "main": "221_v2.tex",
+ "files": [
+  {
+   "file": "221_v2.tex",
+   "chars_before": 31827,
+   "chars_after": 31803,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 31827,
+ "chars_after": 31803,
+ "delta_pct": -0.07540767273070034,
+ "unrepaired": {
+  "chars_after": 31779,
+  "chars_before": 31827,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.01856,
+  "bibliography": {
+   "state": "complete",
+   "entries": 32
+  },
+  "errors": 0,
+  "advisories": 8,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.15081534546140068
+ },
+ "stats": {
+  "cite_cmds_live": 28,
+  "cite_keys_live": 49,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 8,
+  "other_cite_cmds": 0,
+  "labels_live": 16,
+  "labels_outside_grammar": 0,
+  "refs_live": 16,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 8,
+  "cite_cmds_annotated": 12,
+  "cite_keys_annotated": 14,
+  "ids_annotated": 8,
+  "refs_annotated": 16,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 16,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "221_v2.tex",
+   "line": 135,
+   "token": "@id(fig:Zr_FS)",
+   "wrapper": "?",
+   "context": "\\label{fig:Zr_FS}"
+  },
+  {
+   "file": "221_v2.tex",
+   "line": 139,
+   "token": "@id(fig:Hf_FS)",
+   "wrapper": "?",
+   "context": "\\label{fig:Hf_FS}"
+  },
+  {
+   "file": "221_v2.tex",
+   "line": 152,
+   "token": "@id(fig:Zr_spin)",
+   "wrapper": "?",
+   "context": "\\label{fig:Zr_spin}"
+  },
+  {
+   "file": "221_v2.tex",
+   "line": 156,
+   "token": "@id(fig:Zr_ls)",
+   "wrapper": "?",
+   "context": "\\label{fig:Zr_ls}"
+  },
+  {
+   "file": "221_v2.tex",
+   "line": 161,
+   "token": "@id(fig:Hf_spin)",
+   "wrapper": "?",
+   "context": "\\label{fig:Hf_spin}"
+  },
+  {
+   "file": "221_v2.tex",
+   "line": 165,
+   "token": "@id(fig:Hf_ls)",
+   "wrapper": "?",
+   "context": "\\label{fig:Hf_ls}"
+  },
+  {
+   "file": "221_v2.tex",
+   "line": 178,
+   "token": "@id(fig:Hf_spin)",
+   "wrapper": "?",
+   "context": "\\label{fig:Hf_spin}"
+  },
+  {
+   "file": "221_v2.tex",
+   "line": 182,
+   "token": "@id(fig:Hf_ls)",
+   "wrapper": "?",
+   "context": "\\label{fig:Hf_ls}"
+  },
+  {
+   "file": "221_v2.tex",
+   "line": 234,
+   "token": "@cite(sarrao,ramshaw,yuan)",
+   "wrapper": "?",
+   "context": "The physics of other correlated electron systems, where PuCoGa$_5$, and CeCu$_2$Si$_2$ are noteworthy examples, can also benefit from similar ``gentle\" electron"
+  },
+  {
+   "file": "221_v2.tex",
+   "line": 236,
+   "token": "@cite(hewson)",
+   "wrapper": "?",
+   "context": "We note that the $g$-factor anisotropy, as deduced from $H_{c2}$, evolves monotonically and that the Kondo lattice physics \\cite{hewson} is weakly affected in t"
+  },
+  {
+   "file": "221_v2.tex",
+   "line": 236,
+   "token": "@cite(note1)",
+   "wrapper": "?",
+   "context": "We note that the $g$-factor anisotropy, as deduced from $H_{c2}$, evolves monotonically and that the Kondo lattice physics \\cite{hewson} is weakly affected in t"
+  },
+  {
+   "file": "221_v2.tex",
+   "line": 238,
+   "token": "@cite(blumberg)",
+   "wrapper": "?",
+   "context": "Advances in experimental techniques and unprecedented access to ultra-high-purity single crystal specimens have recently spurred progress towards understanding "
+  },
+  {
+   "file": "221_v2.tex",
+   "line": 238,
+   "token": "@cite(riggs,yanagisawa,brad)",
+   "wrapper": "?",
+   "context": "Advances in experimental techniques and unprecedented access to ultra-high-purity single crystal specimens have recently spurred progress towards understanding "
+  },
+  {
+   "file": "221_v2.tex",
+   "line": 238,
+   "token": "@cite(tonegawa)",
+   "wrapper": "?",
+   "context": "Advances in experimental techniques and unprecedented access to ultra-high-purity single crystal specimens have recently spurred progress towards understanding "
+  },
+  {
+   "file": "221_v2.tex",
+   "line": 238,
+   "token": "@cite(okazaki)",
+   "wrapper": "?",
+   "context": "Advances in experimental techniques and unprecedented access to ultra-high-purity single crystal specimens have recently spurred progress towards understanding "
+  },
+  {
+   "file": "221_v2.tex",
+   "line": 238,
+   "token": "@cite(schemm)",
+   "wrapper": "?",
+   "context": "Advances in experimental techniques and unprecedented access to ultra-high-purity single crystal specimens have recently spurred progress towards understanding "
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.018546,
+ "bibliography": {
+  "state": "complete",
+  "entries": 32
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

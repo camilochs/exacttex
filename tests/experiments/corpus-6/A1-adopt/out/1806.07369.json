@@ -1,0 +1,36 @@
+{
+ "paper": "1806.07369",
+ "main": "ieee_temp.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "ieee_temp.tex",
+   "converted": true,
+   "citations": 19,
+   "citation_keys": 30,
+   "ids": 30,
+   "refs": 30,
+   "imports": 0,
+   "left": 13,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 3,
+  "the identifier is outside the grammar's ident": 10
+ },
+ "check_exit": 0,
+ "coverage": 0.036959,
+ "bibliography": {
+  "state": "complete",
+  "entries": 24
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "ieee_temp.tex": "identical"
+ }
+}

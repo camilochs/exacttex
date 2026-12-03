@@ -1,0 +1,457 @@
+{
+ "paper": "2006.01958",
+ "main": "ICDE_FullVersion.tex",
+ "files": [
+  {
+   "file": "ICDE_FullVersion.tex",
+   "chars_before": 212979,
+   "chars_after": 212772,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 212979,
+ "chars_after": 212772,
+ "delta_pct": -0.09719268096854619,
+ "unrepaired": {
+  "chars_after": 212724,
+  "chars_before": 212979,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.021595,
+  "bibliography": {
+   "state": "complete",
+   "entries": 188
+  },
+  "errors": 2,
+  "advisories": 51,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.11973011423661488
+ },
+ "stats": {
+  "cite_cmds_live": 88,
+  "cite_keys_live": 138,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 1,
+  "other_cite_cmds": 0,
+  "labels_live": 87,
+  "labels_outside_grammar": 2,
+  "refs_live": 90,
+  "refs_outside_grammar": 2,
+  "other_ref_cmds": 0,
+  "float_envs": 19,
+  "cite_cmds_annotated": 67,
+  "cite_keys_annotated": 111,
+  "ids_annotated": 69,
+  "refs_annotated": 72,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 2,
+  "leaks_reverted": 50,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 678,
+   "token": "@ref(hardness2)",
+   "wrapper": "?",
+   "context": "\\normalfont The proof is similar to the Theorem \\ref{hardness2}. The only observations required for the proof are: \\textbf{(1)} The degree of each vertex in a $"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 689,
+   "token": "@cite(valiant1979complexity)",
+   "wrapper": "textbf",
+   "context": "\\textbf{Network Reliability~\\cite{valiant1979complexity}.} Given a probabilistic graph $\\G = (V,E,p)$, its {\\em reliability} is the probability that its possibl"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 694,
+   "token": "@cite(valiant1979complexity)",
+   "wrapper": "?",
+   "context": "Computing reliability is $\\#$P-hard~\\cite{valiant1979complexity}. We can show that its decision version is also $\\#$P-hard."
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 707,
+   "token": "@id(decisionreliability)",
+   "wrapper": "?",
+   "context": "\\begin{lem} \\label{decisionreliability}"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 721,
+   "token": "@id(thm1)",
+   "wrapper": "?",
+   "context": "\\begin{lem}\\label{thm1}"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 725,
+   "token": "@cite(sariyuce2015finding,sariyuce2017nucleus,sariyuce2018local)",
+   "wrapper": "?",
+   "context": "We begin the proof with a remark. Consistent with previous works\\cite{sariyuce2015finding,sariyuce2017nucleus,sariyuce2018local}, when $k$ is $0$, we define a d"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 745,
+   "token": "@ref(decisionreliability)",
+   "wrapper": "?",
+   "context": "Based on Lemmas \\ref{decisionreliability} and \\ref{thm1} we finally have that"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 745,
+   "token": "@ref(thm1)",
+   "wrapper": "?",
+   "context": "Based on Lemmas \\ref{decisionreliability} and \\ref{thm1} we finally have that"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 747,
+   "token": "@id(hardness2)",
+   "wrapper": "?",
+   "context": "\\begin{thm} \\label{hardness2}"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 988,
+   "token": "@ref(peelingnuclei)",
+   "wrapper": "?",
+   "context": "Let $\\H$ be a maximal $\\l$-$(k,\\theta)$-nucleus obtained by Algorithm \\ref{peelingnuclei}. For each value of $k$, the algorithm finds all the triangles with $\\P"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 988,
+   "token": "@ref(peelingnuclei)",
+   "wrapper": "?",
+   "context": "Let $\\H$ be a maximal $\\l$-$(k,\\theta)$-nucleus obtained by Algorithm \\ref{peelingnuclei}. For each value of $k$, the algorithm finds all the triangles with $\\P"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 1233,
+   "token": "@cite(press1993incomplete)",
+   "wrapper": "?",
+   "context": "Given two integers $a$, $b$, and a real number $y \\in [0,1]$,  the regularized incomplete beta function $I_y(a,b)$ is defined as follows~\\cite{press1993incomple"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 1234,
+   "token": "@id(regbeta)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{regbeta}"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 1239,
+   "token": "@id(corbeta)",
+   "wrapper": "?",
+   "context": "\\begin{cor}\\label{corbeta}"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 1244,
+   "token": "@id(corebetaequ)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{corebetaequ}"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 1248,
+   "token": "@ref(corebetaequ)",
+   "wrapper": "?",
+   "context": "Let $a = l$, and $b= c_\\t -l +1$, comparing Equation~\\ref{corebetaequ} and Equation~\\ref{regbeta}, the right-hand side of Equation~\\ref{corebetaequ} is equal to"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 1248,
+   "token": "@ref(regbeta)",
+   "wrapper": "?",
+   "context": "Let $a = l$, and $b= c_\\t -l +1$, comparing Equation~\\ref{corebetaequ} and Equation~\\ref{regbeta}, the right-hand side of Equation~\\ref{corebetaequ} is equal to"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 1248,
+   "token": "@ref(corebetaequ)",
+   "wrapper": "?",
+   "context": "Let $a = l$, and $b= c_\\t -l +1$, comparing Equation~\\ref{corebetaequ} and Equation~\\ref{regbeta}, the right-hand side of Equation~\\ref{corebetaequ} is equal to"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 1252,
+   "token": "@cite(pearson1934tables)",
+   "wrapper": "?",
+   "context": "Using the table of incomplete beta functions \\cite{pearson1934tables}, each $I_p$ can be obtained in constant time. Thus, to find"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 1283,
+   "token": "@cite(mukhopadhyay2000probability)",
+   "wrapper": "?",
+   "context": "\\color{black}{For selecting the thresholds we refer to the literature in statistics. In particular, CLT gives a good approximation if the number (for our proble"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 1284,
+   "token": "@cite(le1960approximation)",
+   "wrapper": "?",
+   "context": "Also, regarding Poisson distribution, the existence probability (for our problem $\\Pr(\\mathcal{E}_i$)'s) of the indicator random variables in the sum should be "
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 1368,
+   "token": "@ref(peelingnuclei)",
+   "wrapper": "?",
+   "context": "\\State{$\\C_{\\color{black}{k}} \\gets$ the union of $\\l$-$(k,\\theta)$-nuclei by Algorithm~\\ref{peelingnuclei}}\\label{originalcand}"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 1531,
+   "token": "@ref(casestudy)",
+   "wrapper": "?",
+   "context": "We evaluate our algorithms on three important aspects. First is the efficiency. For this, we report the running time of our algorithms in Subsection \\ref{effici"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 1951,
+   "token": "@ref(Mont)",
+   "wrapper": "?",
+   "context": "Next, we report the running times of our (fully) global and weakly-global nucleus decomposition algorithms, which we denote by FG and WG. We set error-bound $\\e"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 2015,
+   "token": "@cite(sariyuce2017nucleus)",
+   "wrapper": "?",
+   "context": "This is considerably larger than \\textit{ljournal-2008} and also larger than the largest dataset in \\cite{sariyuce2017nucleus} which computes nucleus decomposit"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 2015,
+   "token": "@cite(sariyuce2017nucleus)",
+   "wrapper": "?",
+   "context": "This is considerably larger than \\textit{ljournal-2008} and also larger than the largest dataset in \\cite{sariyuce2017nucleus} which computes nucleus decomposit"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 2016,
+   "token": "@cite(sariyuce2017nucleus)",
+   "wrapper": "?",
+   "context": "For \\textit{enwiki-2013}, the value of this metric is $7,190$ billion which is much larger than the one reported for all the datasets in~\\cite{sariyuce2017nucle"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 2019,
+   "token": "@cite(sariyuce2017nucleus)",
+   "wrapper": "?",
+   "context": "Nevertheless, we note that the largest dataset we handle for global and weakly-global nucleus decomposition, \\textit{ljournal-2008}, is again larger than the la"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 2038,
+   "token": "@ref(global1)",
+   "wrapper": "?",
+   "context": "We report the running time of FG and WG in Figure~\\ref{runtglob} \\color{black}{along with the running time of local (denoted by $L$ in the figure) nucleus decom"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 2038,
+   "token": "@ref(global2)",
+   "wrapper": "?",
+   "context": "We report the running time of FG and WG in Figure~\\ref{runtglob} \\color{black}{along with the running time of local (denoted by $L$ in the figure) nucleus decom"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 2260,
+   "token": "@id(figapprox1)",
+   "wrapper": "?",
+   "context": "\\begin{tikzpicture}\\label{figapprox1}"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 2343,
+   "token": "@id(figapprox2)",
+   "wrapper": "?",
+   "context": "\\begin{tikzpicture}\\label{figapprox2}"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 2408,
+   "token": "@id(figapprox3)",
+   "wrapper": "?",
+   "context": "\\begin{tikzpicture}\\label{figapprox3}"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 2468,
+   "token": "@id(figapproximationresults)",
+   "wrapper": "?",
+   "context": "\\label{figapproximationresults}"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 2507,
+   "token": "@ref(diversedistribution)",
+   "wrapper": "?",
+   "context": "Table~\\ref{diversedistribution} shows the average error and percentage of the triangles with error in their nucleus scores. The conclusion we draw from these re"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 2536,
+   "token": "@id(diversedistribution)",
+   "wrapper": "?",
+   "context": "\\label{diversedistribution}"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 3072,
+   "token": "@id(epsilondelta)",
+   "wrapper": "?",
+   "context": "\\label{epsilondelta}%"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 3080,
+   "token": "@id(casestudy)",
+   "wrapper": "?",
+   "context": "\\color{black}{\\subsection{Case Study} \\label{casestudy}}"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 3081,
+   "token": "@cite(bonchi2014core)",
+   "wrapper": "?",
+   "context": "\\color{black}{\\textbf{Analysis of DBLP Collaboration Network for task-driven team formation.} To show the usefulness of nucleus decomposition in probabilistic g"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 3081,
+   "token": "@cite(bonchi2014core)",
+   "wrapper": "?",
+   "context": "\\color{black}{\\textbf{Analysis of DBLP Collaboration Network for task-driven team formation.} To show the usefulness of nucleus decomposition in probabilistic g"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 3085,
+   "token": "@cite(bonchi2014core)",
+   "wrapper": "?",
+   "context": "To solve task-driven team formation using nucleus decomposition, we extend the definition of \\cite{bonchi2014core} to employ probabilistic nucleus:"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 3089,
+   "token": "@cite(bonchi2014core)",
+   "wrapper": "?",
+   "context": "\\color{black}{In our experiment, we use a DBLP collaboration network from~\\cite{bonchi2014core}, where vertices are authors, and edges represent collaboration o"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 3090,
+   "token": "@cite(blei2003latent,bonchi2014core)",
+   "wrapper": "?",
+   "context": "The dataset has $1,089,442$ vertices and $4,144,697$ edges. For each edge, we take the bag of words of the title of all papers coauthored by the two authors con"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 3091,
+   "token": "@cite(bonchi2014core,huang2016truss)",
+   "wrapper": "?",
+   "context": "Given a task $T$ with keywords, and the input collaboration network, we obtain a probabilistic graph $\\G^T$, in which $p(u,v)$ represents the collaboration leve"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 3121,
+   "token": "@id(taskdrivenex1a)",
+   "wrapper": "subfloat",
+   "context": "\\subfloat[]{\\label{taskdrivenex1a}"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 3125,
+   "token": "@id(taskdrivenex2)",
+   "wrapper": "subfloat",
+   "context": "\\subfloat[]{\\label{taskdrivenex2}"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 3148,
+   "token": "@cite(huang2016truss)",
+   "wrapper": "?",
+   "context": "\\color{black}{Compared to other notions of dense subgraphs in probabilistic graphs, such as truss decomposition of \\cite{huang2016truss}, we observed that our n"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 3149,
+   "token": "@cite(huang2016truss)",
+   "wrapper": "?",
+   "context": "For instance, in the example of \\cite{huang2016truss} for task-driven query of"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 3155,
+   "token": "@cite(huang2016truss)",
+   "wrapper": "?",
+   "context": "This is interesting as it shows that, in some cases, communities obtained by the exponential time algorithm of \\cite{huang2016truss} for global truss can be obt"
+  },
+  {
+   "file": "ICDE_FullVersion.tex",
+   "line": 3167,
+   "token": "@id(ppi_1)",
+   "wrapper": "subfloat",
+   "context": "\\subfloat[]{ \\label{ppi_1}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "taskdrivenex1a",
+   "file": "ICDE_FullVersion.xtex",
+   "line": 3098,
+   "message": "identifier `taskdrivenex1a` is not declared",
+   "classification": "compiler-unreachable: \\label{taskdrivenex1a} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "taskdrivenex2",
+   "file": "ICDE_FullVersion.xtex",
+   "line": 3138,
+   "message": "identifier `taskdrivenex2` is not declared",
+   "classification": "compiler-unreachable: \\label{taskdrivenex2} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.021407,
+ "bibliography": {
+  "state": "complete",
+  "entries": 188
+ },
+ "diagnostics": [
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Genome",
+   "span": {
+    "file": "ICDE_FullVersion.xtex",
+    "offset": 7737,
+    "length": 6,
+    "line": 184,
+    "column": 67
+   },
+   "message": "citation key `Genome` is in no `.bib` this document declares, and `ICDE_FullVersion.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

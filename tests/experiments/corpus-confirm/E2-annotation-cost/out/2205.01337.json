@@ -1,0 +1,163 @@
+{
+ "paper": "2205.01337",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 28234,
+   "chars_after": 28216,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 28234,
+ "chars_after": 28216,
+ "delta_pct": -0.0637529220089254,
+ "unrepaired": {
+  "chars_after": 28204,
+  "chars_before": 28234,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.023461,
+  "bibliography": {
+   "state": "complete",
+   "entries": 19
+  },
+  "errors": 7,
+  "advisories": 4,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.10625487001487569
+ },
+ "stats": {
+  "cite_cmds_live": 19,
+  "cite_keys_live": 32,
+  "cite_with_optarg_or_star": 2,
+  "cite_keys_outside_grammar": 8,
+  "other_cite_cmds": 0,
+  "labels_live": 10,
+  "labels_outside_grammar": 0,
+  "refs_live": 31,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 4,
+  "cite_cmds_annotated": 9,
+  "cite_keys_annotated": 9,
+  "ids_annotated": 6,
+  "refs_annotated": 24,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 7,
+  "leaks_reverted": 4,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 236,
+   "token": "@id(fig:sDR)",
+   "wrapper": "Scaption",
+   "context": "\\Scaption{Mean Detection Rates for NCD\\label{fig:sDR}}\\vspace{2.5mm}"
+  },
+  {
+   "file": "main.tex",
+   "line": 243,
+   "token": "@id(fig:sDR2)",
+   "wrapper": "Scaption",
+   "context": "\\Scaption{Mean Detection Rates for MI\\label{fig:sDR2}}\\vspace{2.5mm}"
+  },
+  {
+   "file": "main.tex",
+   "line": 250,
+   "token": "@id(fig:sDR3)",
+   "wrapper": "Scaption",
+   "context": "\\Scaption{Difference in Detection Rates\\label{fig:sDR3}}\\vspace{2.5mm}"
+  },
+  {
+   "file": "main.tex",
+   "line": 254,
+   "token": "@id(fig:eDR)",
+   "wrapper": "Scaption",
+   "context": "\\Scaption{Detection rates over SNR for different number of bins \\label{fig:eDR}}\\vspace{2.5mm}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "fig:sDR",
+   "file": "main.xtex",
+   "line": 208,
+   "message": "identifier `fig:sDR` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:sDR} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:eDR",
+   "file": "main.xtex",
+   "line": 229,
+   "message": "identifier `fig:eDR` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:eDR} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:sDR3",
+   "file": "main.xtex",
+   "line": 275,
+   "message": "identifier `fig:sDR3` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:sDR3} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:eDR",
+   "file": "main.xtex",
+   "line": 275,
+   "message": "identifier `fig:eDR` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:eDR} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:sDR",
+   "file": "main.xtex",
+   "line": 279,
+   "message": "identifier `fig:sDR` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:sDR} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:sDR2",
+   "file": "main.xtex",
+   "line": 279,
+   "message": "identifier `fig:sDR2` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:sDR2} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:eDR",
+   "file": "main.xtex",
+   "line": 281,
+   "message": "identifier `fig:eDR` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:eDR} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.020157,
+ "bibliography": {
+  "state": "complete",
+  "entries": 19
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

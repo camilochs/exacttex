@@ -1,0 +1,36 @@
+{
+ "paper": "1807.07804",
+ "main": "Manuscript.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "Manuscript.tex",
+   "converted": true,
+   "citations": 28,
+   "citation_keys": 51,
+   "ids": 18,
+   "refs": 43,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 3
+ },
+ "check_exit": 0,
+ "coverage": 0.01731,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "the document declares no bibliography"
+ },
+ "errors": [],
+ "advisories": {
+  "XT2001": 1
+ },
+ "build_exit": 0,
+ "identity": {
+  "Manuscript.tex": "identical"
+ }
+}

@@ -1,0 +1,694 @@
+{
+ "paper": "2302.10674",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 8401,
+   "chars_after": 8525,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 15
+  },
+  {
+   "file": "macros.tex",
+   "chars_before": 10930,
+   "chars_after": 10930,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "files_main/introduction.tex",
+   "chars_before": 12026,
+   "chars_after": 11993,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "files_main/panorama.tex",
+   "chars_before": 18146,
+   "chars_after": 18128,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "files_main/semantics.tex",
+   "chars_before": 20674,
+   "chars_after": 20614,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "files_main/dcproblog.tex",
+   "chars_before": 8212,
+   "chars_after": 8206,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "files_main/tasks.tex",
+   "chars_before": 20773,
+   "chars_after": 20689,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "files_main/dc2smt.tex",
+   "chars_before": 24406,
+   "chars_after": 24376,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "files_main/evaluating.tex",
+   "chars_before": 50940,
+   "chars_after": 50856,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "files_main/related_work.tex",
+   "chars_before": 14440,
+   "chars_after": 14404,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "files_main/conclusions.tex",
+   "chars_before": 3858,
+   "chars_after": 3855,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "files_appendix2/lp_new.tex",
+   "chars_before": 4463,
+   "chars_after": 4460,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "files_appendix2/app_table.tex",
+   "chars_before": 3515,
+   "chars_after": 3512,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "files_appendix2/semantics_proofs.tex",
+   "chars_before": 16436,
+   "chars_after": 16421,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "files_appendix2/syntactic_sugar_semantics.tex",
+   "chars_before": 32519,
+   "chars_after": 32450,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "files_appendix2/detailed_comp_to_GutmanNittiDC.tex",
+   "chars_before": 9916,
+   "chars_after": 9907,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "files_appendix2/transformation_proofs.tex",
+   "chars_before": 20708,
+   "chars_after": 20687,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 17,
+ "chars_before": 280363,
+ "chars_after": 280013,
+ "delta_pct": -0.12483815624743635,
+ "unrepaired": {
+  "chars_after": 279983,
+  "chars_before": 280363,
+  "converted_files": 17,
+  "check_exit": 1,
+  "coverage": 0.050145,
+  "bibliography": {
+   "state": "complete",
+   "entries": 75
+  },
+  "errors": 13,
+  "advisories": 56,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.13553856964007377
+ },
+ "stats": {
+  "cite_cmds_live": 136,
+  "cite_keys_live": 168,
+  "cite_with_optarg_or_star": 9,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 10,
+  "labels_live": 170,
+  "labels_outside_grammar": 2,
+  "refs_live": 282,
+  "refs_outside_grammar": 1,
+  "other_ref_cmds": 0,
+  "float_envs": 6,
+  "cite_cmds_annotated": 114,
+  "cite_keys_annotated": 143,
+  "ids_annotated": 158,
+  "refs_annotated": 235,
+  "inputs_root": 16,
+  "inputs_imported": 16,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 13,
+  "leaks_reverted": 56,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "files_main/introduction.tex",
+   "line": 30,
+   "token": "@citep(fierens2015inference)",
+   "wrapper": "?",
+   "context": "Consider the probabilistic logic program below (written in \\problogsty syntax~\\citep{fierens2015inference}), where we model the behavior of two machines. We fir"
+  },
+  {
+   "file": "files_main/introduction.tex",
+   "line": 30,
+   "token": "@ref(line:exintro:1)",
+   "wrapper": "?",
+   "context": "Consider the probabilistic logic program below (written in \\problogsty syntax~\\citep{fierens2015inference}), where we model the behavior of two machines. We fir"
+  },
+  {
+   "file": "files_main/introduction.tex",
+   "line": 30,
+   "token": "@ref(line:exintro:temp)",
+   "wrapper": "?",
+   "context": "Consider the probabilistic logic program below (written in \\problogsty syntax~\\citep{fierens2015inference}), where we model the behavior of two machines. We fir"
+  },
+  {
+   "file": "files_main/introduction.tex",
+   "line": 30,
+   "token": "@ref(line:exintro:cool1)",
+   "wrapper": "?",
+   "context": "Consider the probabilistic logic program below (written in \\problogsty syntax~\\citep{fierens2015inference}), where we model the behavior of two machines. We fir"
+  },
+  {
+   "file": "files_main/introduction.tex",
+   "line": 30,
+   "token": "@ref(line:exintro:cool2)",
+   "wrapper": "?",
+   "context": "Consider the probabilistic logic program below (written in \\problogsty syntax~\\citep{fierens2015inference}), where we model the behavior of two machines. We fir"
+  },
+  {
+   "file": "files_main/introduction.tex",
+   "line": 30,
+   "token": "@ref(line:exintro:work1)",
+   "wrapper": "?",
+   "context": "Consider the probabilistic logic program below (written in \\problogsty syntax~\\citep{fierens2015inference}), where we model the behavior of two machines. We fir"
+  },
+  {
+   "file": "files_main/introduction.tex",
+   "line": 30,
+   "token": "@ref(line:exintro:work2)",
+   "wrapper": "?",
+   "context": "Consider the probabilistic logic program below (written in \\problogsty syntax~\\citep{fierens2015inference}), where we model the behavior of two machines. We fir"
+  },
+  {
+   "file": "files_main/introduction.tex",
+   "line": 47,
+   "token": "@citep(fierens2015inference,dries2015problog2)",
+   "wrapper": "?",
+   "context": "The (exact) inference algorithm currently implemented in \\problogsys~\\citep{fierens2015inference,dries2015problog2} then returns as answer the probability $\\app"
+  },
+  {
+   "file": "files_main/panorama.tex",
+   "line": 274,
+   "token": "@ref(sec:alw)",
+   "wrapper": "?",
+   "context": "\\captionof{figure}{Graphical representation of the computation graph (\\ie algebraic circuit) used to compute the  probability $(\\mathprobloginline{favorite}=\\to"
+  },
+  {
+   "file": "files_main/semantics.tex",
+   "line": 7,
+   "token": "@citet(gutmann2011magic)",
+   "wrapper": "fixed",
+   "context": "\\fixed{This is inspired by the work of \\citet{gutmann2011magic} and \\citet{nitti2016probabilistic} on the \\dcsty language. We discuss this relationship in more "
+  },
+  {
+   "file": "files_main/semantics.tex",
+   "line": 7,
+   "token": "@citet(nitti2016probabilistic)",
+   "wrapper": "?",
+   "context": "\\fixed{This is inspired by the work of \\citet{gutmann2011magic} and \\citet{nitti2016probabilistic} on the \\dcsty language. We discuss this relationship in more "
+  },
+  {
+   "file": "files_main/semantics.tex",
+   "line": 7,
+   "token": "@ref(sec:related)",
+   "wrapper": "?",
+   "context": "\\fixed{This is inspired by the work of \\citet{gutmann2011magic} and \\citet{nitti2016probabilistic} on the \\dcsty language. We discuss this relationship in more "
+  },
+  {
+   "file": "files_main/semantics.tex",
+   "line": 7,
+   "token": "@ref(sec:dcproblog-dc)",
+   "wrapper": "?",
+   "context": "\\fixed{This is inspired by the work of \\citet{gutmann2011magic} and \\citet{nitti2016probabilistic} on the \\dcsty language. We discuss this relationship in more "
+  },
+  {
+   "file": "files_main/semantics.tex",
+   "line": 77,
+   "token": "@id(def:well-distdb)",
+   "wrapper": "?",
+   "context": "\\label{def:well-distdb}"
+  },
+  {
+   "file": "files_main/semantics.tex",
+   "line": 83,
+   "token": "@ref(def:distDB)",
+   "wrapper": "?",
+   "context": "Note that in Definition~\\ref{def:distDB} we do not impose the restriction of having a countable set of random variables. This allows for modelling a rich class "
+  },
+  {
+   "file": "files_main/semantics.tex",
+   "line": 83,
+   "token": "@ref(sec:fintiedistdb)",
+   "wrapper": "?",
+   "context": "Note that in Definition~\\ref{def:distDB} we do not impose the restriction of having a countable set of random variables. This allows for modelling a rich class "
+  },
+  {
+   "file": "files_main/semantics.tex",
+   "line": 135,
+   "token": "@id(prop:omegaf)",
+   "wrapper": "?",
+   "context": "\\label{prop:omegaf}"
+  },
+  {
+   "file": "files_main/semantics.tex",
+   "line": 140,
+   "token": "@ref(app:proof:omegaf)",
+   "wrapper": "?",
+   "context": "See Appendix~\\ref{app:proof:omegaf}."
+  },
+  {
+   "file": "files_main/semantics.tex",
+   "line": 149,
+   "token": "@id(prop:pfsigma)",
+   "wrapper": "?",
+   "context": "\\label{prop:pfsigma}"
+  },
+  {
+   "file": "files_main/semantics.tex",
+   "line": 155,
+   "token": "@ref(app:proof:pfsigma)",
+   "wrapper": "?",
+   "context": "See Appendix~\\ref{app:proof:pfsigma}."
+  },
+  {
+   "file": "files_main/semantics.tex",
+   "line": 163,
+   "token": "@id(prop:pf)",
+   "wrapper": "?",
+   "context": "\\label{prop:pf}"
+  },
+  {
+   "file": "files_main/semantics.tex",
+   "line": 179,
+   "token": "@ref(app:proof:pf)",
+   "wrapper": "?",
+   "context": "See Appendix~\\ref{app:proof:pf}."
+  },
+  {
+   "file": "files_main/semantics.tex",
+   "line": 207,
+   "token": "@ref(prop:omegaf)",
+   "wrapper": "?",
+   "context": "This follows immediately from Propositions \\ref{prop:omegaf}, \\ref{prop:pfsigma}, and \\ref{prop:pf}."
+  },
+  {
+   "file": "files_main/semantics.tex",
+   "line": 207,
+   "token": "@ref(prop:pfsigma)",
+   "wrapper": "?",
+   "context": "This follows immediately from Propositions \\ref{prop:omegaf}, \\ref{prop:pfsigma}, and \\ref{prop:pf}."
+  },
+  {
+   "file": "files_main/semantics.tex",
+   "line": 207,
+   "token": "@ref(prop:pf)",
+   "wrapper": "?",
+   "context": "This follows immediately from Propositions \\ref{prop:omegaf}, \\ref{prop:pfsigma}, and \\ref{prop:pf}."
+  },
+  {
+   "file": "files_main/semantics.tex",
+   "line": 288,
+   "token": "@citep(kersting2000bayesian,fierens2015inference)",
+   "wrapper": "?",
+   "context": "A practical choice that is often made in probabilistic logic programming~\\citep{kersting2000bayesian,fierens2015inference} restricts the distributional database"
+  },
+  {
+   "file": "files_main/semantics.tex",
+   "line": 353,
+   "token": "@citep(kersting2000bayesian)",
+   "wrapper": "?",
+   "context": "This approach was, for instance, taken by~\\citep{kersting2000bayesian}."
+  },
+  {
+   "file": "files_main/semantics.tex",
+   "line": 354,
+   "token": "@citet(wu2018discrete)",
+   "wrapper": "?",
+   "context": "More recently, \\citet{wu2018discrete} extended these finite Bayesian network to allow also (under certain conditions) for infinite and uncountable numbers of no"
+  },
+  {
+   "file": "files_main/dcproblog.tex",
+   "line": 6,
+   "token": "@ref(sec:detaileddcproblog)",
+   "wrapper": "?",
+   "context": "Here we focus on examples and intuitions and relegate the more technical details to Appendix~\\ref{sec:detaileddcproblog}."
+  },
+  {
+   "file": "files_main/dcproblog.tex",
+   "line": 7,
+   "token": "@ref(sec:semantics_syntactic_sugar)",
+   "wrapper": "?",
+   "context": "Specifically, we discuss the precise semantics of the syntactic sugar introduced below and how to map it onto \\dfplpsty language constructs (Appendix~\\ref{sec:s"
+  },
+  {
+   "file": "files_main/dcproblog.tex",
+   "line": 7,
+   "token": "@ref(sec:dcvalidity)",
+   "wrapper": "?",
+   "context": "Specifically, we discuss the precise semantics of the syntactic sugar introduced below and how to map it onto \\dfplpsty language constructs (Appendix~\\ref{sec:s"
+  },
+  {
+   "file": "files_main/dcproblog.tex",
+   "line": 8,
+   "token": "@ref(sec:Additionalsyntacticsugar)",
+   "wrapper": "?",
+   "context": "In Appendix~\\ref{sec:Additionalsyntacticsugar} we introduce additional syntactic sugar constructs for user-defined sample spaces and multivariate distributions,"
+  },
+  {
+   "file": "files_main/dcproblog.tex",
+   "line": 8,
+   "token": "@ref(sec:beyondmixtures)",
+   "wrapper": "?",
+   "context": "In Appendix~\\ref{sec:Additionalsyntacticsugar} we introduce additional syntactic sugar constructs for user-defined sample spaces and multivariate distributions,"
+  },
+  {
+   "file": "files_main/dc2smt.tex",
+   "line": 213,
+   "token": "@citep(fierens2015inference)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[Model Equivalence~\\citep{fierens2015inference} (Theorem 2, part 1)]"
+  },
+  {
+   "file": "files_main/evaluating.tex",
+   "line": 407,
+   "token": "@ref(eq:prop:alwapproximation)",
+   "wrapper": "?",
+   "context": "The ratio of these two numbers, which corresponds to the ratio in Equation~\\ref{eq:prop:alwapproximation}, is an infinitesimal number having as second argument "
+  },
+  {
+   "file": "files_main/evaluating.tex",
+   "line": 421,
+   "token": "@id(alg:prob_via_alw_kc:kc_qe)",
+   "wrapper": "?",
+   "context": "\\label{alg:prob_via_alw_kc:kc_qe}"
+  },
+  {
+   "file": "files_main/evaluating.tex",
+   "line": 423,
+   "token": "@id(alg:prob_via_alw_kc:kc_e)",
+   "wrapper": "?",
+   "context": "\\label{alg:prob_via_alw_kc:kc_e}"
+  },
+  {
+   "file": "files_main/evaluating.tex",
+   "line": 424,
+   "token": "@id(alg:prob_via_alw_kc:alw_qe)",
+   "wrapper": "?",
+   "context": "$ialw_{q}$ $\\leftarrow$ \\IALW{$\\Gamma_{q}$,$\\mathcal{S}$} \\label{alg:prob_via_alw_kc:alw_qe}"
+  },
+  {
+   "file": "files_main/evaluating.tex",
+   "line": 425,
+   "token": "@ref(alg:unormalize_alw)",
+   "wrapper": "tcp*",
+   "context": "\\tcp*[r]{cf. Algorithm~\\ref{alg:unormalize_alw}}"
+  },
+  {
+   "file": "files_main/evaluating.tex",
+   "line": 426,
+   "token": "@id(alg:prob_via_alw_kc:alw_e)",
+   "wrapper": "?",
+   "context": "$ialw$ $\\leftarrow$ \\IALW{$\\Gamma$,$\\mathcal{S}$}   \\label{alg:prob_via_alw_kc:alw_e}"
+  },
+  {
+   "file": "files_main/evaluating.tex",
+   "line": 427,
+   "token": "@ref(alg:unormalize_alw)",
+   "wrapper": "tcp*",
+   "context": "\\tcp*[r]{cf. Algorithm~\\ref{alg:unormalize_alw}}"
+  },
+  {
+   "file": "files_main/evaluating.tex",
+   "line": 429,
+   "token": "@id(alg:prob_via_alw_kc:conditional)",
+   "wrapper": "?",
+   "context": "\\Return $p$ \\label{alg:prob_via_alw_kc:conditional}"
+  },
+  {
+   "file": "files_main/evaluating.tex",
+   "line": 445,
+   "token": "@ref(alg:eval)",
+   "wrapper": "tcp*",
+   "context": "\\tcp*[r]{cf. Algorithm~\\ref{alg:eval}}"
+  },
+  {
+   "file": "files_main/evaluating.tex",
+   "line": 898,
+   "token": "@ref(line:ex:faulty:temp1)",
+   "wrapper": "?",
+   "context": "If the machine is not faulty the temperature measurements we perform on the machine are distributed according to two Gaussian (Lines~\\ref{line:ex:faulty:temp1} "
+  },
+  {
+   "file": "files_main/evaluating.tex",
+   "line": 898,
+   "token": "@ref(line:ex:faulty:temp2)",
+   "wrapper": "?",
+   "context": "If the machine is not faulty the temperature measurements we perform on the machine are distributed according to two Gaussian (Lines~\\ref{line:ex:faulty:temp1} "
+  },
+  {
+   "file": "files_main/evaluating.tex",
+   "line": 899,
+   "token": "@ref(line:ex:faulty:temp3)",
+   "wrapper": "?",
+   "context": "If the machine is faulty, however, we get a deterministic temperature reading of $2.0$ (Line \\ref{line:ex:faulty:temp3})."
+  },
+  {
+   "file": "files_main/evaluating.tex",
+   "line": 915,
+   "token": "@ref(def:sample_probability_labeling_function)",
+   "wrapper": "?",
+   "context": "In our experiment we compared the performance of SIALW (\\cf Definition~\\ref{def:sample_probability_labeling_function}) to the inference algorithm of \\dcsty~\\cit"
+  },
+  {
+   "file": "files_main/evaluating.tex",
+   "line": 915,
+   "token": "@citep(nitti2016probabilistic)",
+   "wrapper": "?",
+   "context": "In our experiment we compared the performance of SIALW (\\cf Definition~\\ref{def:sample_probability_labeling_function}) to the inference algorithm of \\dcsty~\\cit"
+  },
+  {
+   "file": "files_main/evaluating.tex",
+   "line": 918,
+   "token": "@ref(fig:experiment:faultVScorrectness)",
+   "wrapper": "?",
+   "context": "In Figure~\\ref{fig:experiment:faultVScorrectness} we see that using SIALW computes the correct probability regardless of the fault probability $\\{10^{-5}, 10^{-"
+  },
+  {
+   "file": "files_main/evaluating.tex",
+   "line": 938,
+   "token": "@id(fig:experiment:faultVScorrectness)",
+   "wrapper": "?",
+   "context": "\\label{fig:experiment:faultVScorrectness}"
+  },
+  {
+   "file": "files_main/related_work.tex",
+   "line": 59,
+   "token": "@citep(kersting2000bayesian)",
+   "wrapper": "?",
+   "context": "Bayesian logic programs (BLPs)~\\citep{kersting2000bayesian} can be seen as a special case of \\dcplpsty: while the semantics of \\dcplpsty allow for a (possibly u"
+  },
+  {
+   "file": "files_main/related_work.tex",
+   "line": 121,
+   "token": "@citep(garcez2019neural,marra2024statistical)",
+   "wrapper": "?",
+   "context": "As noted by \\Citet{desmet2023neural} a shortcoming of many neurosymbolic AI systems~\\citep{garcez2019neural,marra2024statistical}, \\ie systems that combine the "
+  },
+  {
+   "file": "files_main/related_work.tex",
+   "line": 122,
+   "token": "@citet(desmet2023neural)",
+   "wrapper": "?",
+   "context": "Based on the semantics of \\dcplpsty, \\citet{desmet2023neural} extended distributional facts to so-called neural-distributional facts."
+  },
+  {
+   "file": "files_main/related_work.tex",
+   "line": 124,
+   "token": "@citep(badreddine2022logic)",
+   "wrapper": "?",
+   "context": "Importantly, they showed that endowing a neurosymbolic system in the discrete-continuous domain with proper probabilistic semantics is advantageous when compari"
+  },
+  {
+   "file": "files_appendix2/semantics_proofs.tex",
+   "line": 267,
+   "token": "@ref(def:consistent-fact-db)",
+   "wrapper": "?",
+   "context": "As \\dfprogram is valid, for every consistent comparison database $\\comparisonfacts_{\\samplefunction(\\randomvariableset)}$ (\\cf Definition~\\ref{def:consistent-fa"
+  },
+  {
+   "file": "files_appendix2/semantics_proofs.tex",
+   "line": 306,
+   "token": "@ref(eq:proof:prop:semantics)",
+   "wrapper": "?",
+   "context": "We rewrite the set in Equation~\\ref{eq:proof:prop:semantics} as"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "alg:prob_via_alw_kc:kc_qe",
+   "file": "files_appendix2/transformation_proofs.xtex",
+   "line": 305,
+   "message": "identifier `alg:prob_via_alw_kc:kc_qe` is not declared",
+   "classification": "compiler-unreachable: \\label{alg:prob_via_alw_kc:kc_qe} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "alg:prob_via_alw_kc:kc_e",
+   "file": "files_appendix2/transformation_proofs.xtex",
+   "line": 305,
+   "message": "identifier `alg:prob_via_alw_kc:kc_e` is not declared",
+   "classification": "compiler-unreachable: \\label{alg:prob_via_alw_kc:kc_e} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "alg:prob_via_alw_kc:alw_qe",
+   "file": "files_appendix2/transformation_proofs.xtex",
+   "line": 306,
+   "message": "identifier `alg:prob_via_alw_kc:alw_qe` is not declared",
+   "classification": "compiler-unreachable: \\label{alg:prob_via_alw_kc:alw_qe} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "alg:prob_via_alw_kc:alw_e",
+   "file": "files_appendix2/transformation_proofs.xtex",
+   "line": 306,
+   "message": "identifier `alg:prob_via_alw_kc:alw_e` is not declared",
+   "classification": "compiler-unreachable: \\label{alg:prob_via_alw_kc:alw_e} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "alg:prob_via_alw_kc:conditional",
+   "file": "files_appendix2/transformation_proofs.xtex",
+   "line": 306,
+   "message": "identifier `alg:prob_via_alw_kc:conditional` is not declared",
+   "classification": "compiler-unreachable: \\label{alg:prob_via_alw_kc:conditional} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "prop:omegaf",
+   "file": "files_appendix2/semantics_proofs.xtex",
+   "line": 19,
+   "message": "identifier `prop:omegaf` is not declared",
+   "classification": "compiler-unreachable: \\label{prop:omegaf} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "prop:pfsigma",
+   "file": "files_appendix2/semantics_proofs.xtex",
+   "line": 45,
+   "message": "identifier `prop:pfsigma` is not declared",
+   "classification": "compiler-unreachable: \\label{prop:pfsigma} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "prop:pf",
+   "file": "files_appendix2/semantics_proofs.xtex",
+   "line": 119,
+   "message": "identifier `prop:pf` is not declared \u2014 did you mean `prop:pp`?",
+   "classification": "compiler-unreachable: \\label{prop:pf} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "def:well-distdb",
+   "file": "files_appendix2/app_table.xtex",
+   "line": 16,
+   "message": "identifier `def:well-distdb` is not declared",
+   "classification": "compiler-unreachable: \\label{def:well-distdb} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "prop:omegaf",
+   "file": "files_appendix2/app_table.xtex",
+   "line": 20,
+   "message": "identifier `prop:omegaf` is not declared",
+   "classification": "compiler-unreachable: \\label{prop:omegaf} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "prop:pfsigma",
+   "file": "files_appendix2/app_table.xtex",
+   "line": 21,
+   "message": "identifier `prop:pfsigma` is not declared",
+   "classification": "compiler-unreachable: \\label{prop:pfsigma} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "prop:pf",
+   "file": "files_appendix2/app_table.xtex",
+   "line": 22,
+   "message": "identifier `prop:pf` is not declared \u2014 did you mean `prop:pp`?",
+   "classification": "compiler-unreachable: \\label{prop:pf} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "def:well-distdb",
+   "file": "files_main/semantics.xtex",
+   "line": 219,
+   "message": "identifier `def:well-distdb` is not declared",
+   "classification": "compiler-unreachable: \\label{def:well-distdb} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.049072,
+ "bibliography": {
+  "state": "complete",
+  "entries": 75
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

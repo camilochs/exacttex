@@ -1,0 +1,41 @@
+{
+ "coverage": 0.020617,
+ "bibliography": {
+  "state": "complete",
+  "entries": 18
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sigma18-058.xtex",
+    "offset": 18437,
+    "length": 10,
+    "line": 245,
+    "column": 30
+   },
+   "message": "`@ref(lem2)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sigma18-058.xtex",
+    "offset": 33220,
+    "length": 14,
+    "line": 471,
+    "column": 32
+   },
+   "message": "`@ref(theorem3)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

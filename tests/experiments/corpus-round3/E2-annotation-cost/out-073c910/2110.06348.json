@@ -1,0 +1,344 @@
+{
+ "paper": "2110.06348",
+ "main": "paper.tex",
+ "files": [
+  {
+   "file": "paper.tex",
+   "chars_before": 3789,
+   "chars_after": 3852,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 9
+  },
+  {
+   "file": "packages.tex",
+   "chars_before": 2771,
+   "chars_after": 2771,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "commands.tex",
+   "chars_before": 1320,
+   "chars_after": 1320,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "introduction.tex",
+   "chars_before": 2988,
+   "chars_after": 2988,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "related_work.tex",
+   "chars_before": 4775,
+   "chars_after": 4775,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "preliminaries.tex",
+   "chars_before": 2784,
+   "chars_after": 2784,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "collision.tex",
+   "chars_before": 18656,
+   "chars_after": 18641,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "approach.tex",
+   "chars_before": 8574,
+   "chars_after": 8568,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "results.tex",
+   "chars_before": 9420,
+   "chars_after": 9405,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "conclusion.tex",
+   "chars_before": 1849,
+   "chars_after": 1849,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 10,
+ "chars_before": 56926,
+ "chars_after": 56953,
+ "delta_pct": 0.04742999683800021,
+ "unrepaired": {
+  "chars_after": 56914,
+  "chars_before": 56926,
+  "converted_files": 10,
+  "check_exit": 1,
+  "coverage": 0.039393,
+  "bibliography": {
+   "state": "complete",
+   "entries": 42
+  },
+  "errors": 8,
+  "advisories": 22,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.02107999859466676
+ },
+ "stats": {
+  "cite_cmds_live": 56,
+  "cite_keys_live": 77,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 3,
+  "other_cite_cmds": 0,
+  "labels_live": 28,
+  "labels_outside_grammar": 0,
+  "refs_live": 37,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 5,
+  "cite_cmds_annotated": 44,
+  "cite_keys_annotated": 57,
+  "ids_annotated": 15,
+  "refs_annotated": 31,
+  "inputs_root": 9,
+  "inputs_imported": 9,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 6,
+  "leaks_reverted": 22,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "collision.tex",
+   "line": 176,
+   "token": "@cite(lambert2008ICCARV)",
+   "wrapper": "?",
+   "context": "Approximate Numerical integral~\\cite{lambert2008ICCARV} & 0.0773 & 1.7932 $\\pm$ 0.1927 & Yes \\\\"
+  },
+  {
+   "file": "collision.tex",
+   "line": 178,
+   "token": "@cite(park2012ICAPS,kamel2017IROS)",
+   "wrapper": "?",
+   "context": "Bounding volume~\\cite{park2012ICAPS,kamel2017IROS} & 1 & 0.0003 $\\pm$ 0.0016  & No\\\\"
+  },
+  {
+   "file": "collision.tex",
+   "line": 180,
+   "token": "@cite(dutoit2011IEEE)",
+   "wrapper": "?",
+   "context": "Center point approximation~\\cite{dutoit2011IEEE} & 0.1027  & 0.0004 $\\pm$ 0.0001 & No \\\\"
+  },
+  {
+   "file": "collision.tex",
+   "line": 182,
+   "token": "@cite(park2018IEEE)",
+   "wrapper": "?",
+   "context": "Maximum probability approximation~\\cite{park2018IEEE}  & 0.7168  & 0.2288 $\\pm$ 0.1626 & No  \\\\"
+  },
+  {
+   "file": "collision.tex",
+   "line": 184,
+   "token": "@cite(zhu2019RAL)",
+   "wrapper": "?",
+   "context": "Chance constraint~\\cite{zhu2019RAL} & 0.1894 & 0.0013 $\\pm$ 0.0000 & No\\\\"
+  },
+  {
+   "file": "collision.tex",
+   "line": 186,
+   "token": "@cite(hardy2013TRO)",
+   "wrapper": "?",
+   "context": "Rectangular bounding box~\\cite{hardy2013TRO} & 0.1582 & 0.0056 $\\pm$ 0.0006 & No\\\\"
+  },
+  {
+   "file": "collision.tex",
+   "line": 188,
+   "token": "@cite(thomas2021ISR)",
+   "wrapper": "?",
+   "context": "Sphere approximation~\\cite{thomas2021ISR}  & 0.0898 & 0.0198 $\\pm$ 0.0309 & Yes\\\\"
+  },
+  {
+   "file": "approach.tex",
+   "line": 97,
+   "token": "@id(eq:controls)",
+   "wrapper": "?",
+   "context": "\\addConstraint{\\B{u}_{k+l}}{\\in \\B{U}}{\\label{eq:controls}}"
+  },
+  {
+   "file": "approach.tex",
+   "line": 98,
+   "token": "@id(eq:p_coll)",
+   "wrapper": "?",
+   "context": "\\addConstraint{P\\left(\\mathcal{C}_{\\B{x}_{k+l},\\B{s}_{k+l}}\\right)}{\\leq \\epsilon}{\\label{eq:p_coll}}"
+  },
+  {
+   "file": "results.tex",
+   "line": 3,
+   "token": "@id(fig:cp1)",
+   "wrapper": "?",
+   "context": "\\subfloat{\\includegraphics[scale=0.193]{figures/bv0}\\label{fig:cp1}}\\hfill"
+  },
+  {
+   "file": "results.tex",
+   "line": 4,
+   "token": "@id(fig:cp2)",
+   "wrapper": "?",
+   "context": "\\subfloat{\\includegraphics[scale=0.193]{figures/our0}\\label{fig:cp2}}\\hfill"
+  },
+  {
+   "file": "results.tex",
+   "line": 5,
+   "token": "@id(fig:cp3)",
+   "wrapper": "?",
+   "context": "\\subfloat{\\includegraphics[scale=0.183]{figures/dutoit0}\\label{fig:cp3}}"
+  },
+  {
+   "file": "results.tex",
+   "line": 8,
+   "token": "@id(fig:cp4)",
+   "wrapper": "?",
+   "context": "\\subfloat[Bounding volume]{\\includegraphics[scale=0.19]{figures/bv01}\\label{fig:cp4}}\\hfill"
+  },
+  {
+   "file": "results.tex",
+   "line": 9,
+   "token": "@id(fig:cp5)",
+   "wrapper": "?",
+   "context": "\\subfloat[Our method]{\\includegraphics[scale=0.19]{figures/our01}\\label{fig:cp5}}\\hfill"
+  },
+  {
+   "file": "results.tex",
+   "line": 10,
+   "token": "@id(fig:cp6)",
+   "wrapper": "?",
+   "context": "\\subfloat[Center point approximation]{\\includegraphics[scale=0.19]{figures/dutoit01}\\label{fig:cp6}}"
+  },
+  {
+   "file": "results.tex",
+   "line": 27,
+   "token": "@cite(park2012ICAPS,kamel2017IROS)",
+   "wrapper": "?",
+   "context": "Bounding volume~\\cite{park2012ICAPS,kamel2017IROS} &0.70$\\pm$0.07 & 7.72 &6.6 & 100& 0.93$\\pm$0.09 & 8.15 & 6.19 &100 & 1.38$\\pm$0.14& 8.78 & 6.54&100 &1.51$\\pm"
+  },
+  {
+   "file": "results.tex",
+   "line": 31,
+   "token": "@cite(dutoit2011IEEE)",
+   "wrapper": "?",
+   "context": "Center point approximation~\\cite{dutoit2011IEEE} & - & - & -& 0& - & - &- &0& 0.10$\\pm$0.02 & 7.02 & 6.01& 55  &0.13$\\pm$0.02 & 7.10 & 6.08& 35 \\\\"
+  },
+  {
+   "file": "results.tex",
+   "line": 45,
+   "token": "@id(fig:4obs1)",
+   "wrapper": "?",
+   "context": "\\subfloat[]{\\includegraphics[scale=0.23]{figures/4obs1}\\label{fig:4obs1}}\\hfill"
+  },
+  {
+   "file": "results.tex",
+   "line": 46,
+   "token": "@id(fig:4obs2)",
+   "wrapper": "?",
+   "context": "\\subfloat[]{\\includegraphics[scale=0.23]{figures/4obs2}\\label{fig:4obs2}}\\hfill"
+  },
+  {
+   "file": "results.tex",
+   "line": 47,
+   "token": "@id(fig:4obs3)",
+   "wrapper": "?",
+   "context": "\\subfloat[]{\\includegraphics[scale=0.23]{figures/4obs3}\\label{fig:4obs3}}\\hfill"
+  },
+  {
+   "file": "results.tex",
+   "line": 48,
+   "token": "@id(fig:column_traj1)",
+   "wrapper": "?",
+   "context": "\\subfloat[]{\\includegraphics[scale=0.23]{figures/nobs2}\\label{fig:column_traj1}}\\hfill"
+  },
+  {
+   "file": "results.tex",
+   "line": 49,
+   "token": "@id(fig:column_traj2)",
+   "wrapper": "?",
+   "context": "\\subfloat[]{\\includegraphics[scale=0.23]{figures/nobs1}\\label{fig:column_traj2}}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "fig:4obs1",
+   "file": "results.xtex",
+   "line": 73,
+   "message": "identifier `fig:4obs1` is not declared \u2014 did you mean `fig:4obs`?",
+   "classification": "compiler-unreachable: \\label{fig:4obs1} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:4obs3",
+   "file": "results.xtex",
+   "line": 73,
+   "message": "identifier `fig:4obs3` is not declared \u2014 did you mean `fig:4obs`?",
+   "classification": "compiler-unreachable: \\label{fig:4obs3} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:column_traj1",
+   "file": "results.xtex",
+   "line": 82,
+   "message": "identifier `fig:column_traj1` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:column_traj1} exists (2x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:column_traj2",
+   "file": "results.xtex",
+   "line": 82,
+   "message": "identifier `fig:column_traj2` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:column_traj2} exists (2x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "eq:controls",
+   "file": "approach.xtex",
+   "line": 100,
+   "message": "identifier `eq:controls` is not declared",
+   "classification": "compiler-unreachable: \\label{eq:controls} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "eq:p_coll",
+   "file": "approach.xtex",
+   "line": 100,
+   "message": "identifier `eq:p_coll` is not declared",
+   "classification": "compiler-unreachable: \\label{eq:p_coll} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.036978,
+ "bibliography": {
+  "state": "complete",
+  "entries": 42
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

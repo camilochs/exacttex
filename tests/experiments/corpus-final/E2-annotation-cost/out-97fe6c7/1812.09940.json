@@ -1,0 +1,78 @@
+{
+ "paper": "1812.09940",
+ "main": "cloth-arxiv.tex",
+ "files": [
+  {
+   "file": "cloth-arxiv.tex",
+   "chars_before": 54044,
+   "chars_after": 53975,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 54044,
+ "chars_after": 53975,
+ "delta_pct": -0.12767374731700096,
+ "unrepaired": {
+  "chars_after": 53975,
+  "chars_before": 54044,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.021213,
+  "bibliography": {
+   "state": "complete",
+   "entries": 22
+  },
+  "errors": 0,
+  "advisories": 1,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.12767374731700096
+ },
+ "stats": {
+  "cite_cmds_live": 22,
+  "cite_keys_live": 29,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 2,
+  "other_cite_cmds": 0,
+  "labels_live": 23,
+  "labels_outside_grammar": 0,
+  "refs_live": 27,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 8,
+  "cite_cmds_annotated": 19,
+  "cite_keys_annotated": 19,
+  "ids_annotated": 23,
+  "refs_annotated": 27,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 1,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "cloth-arxiv.tex",
+   "line": 97,
+   "token": "@cite(info9090223)",
+   "wrapper": "titlenote",
+   "context": "\\titlenote{A previous version \\cite{info9090223} of this work has been published on September 3 2018.}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.021213,
+ "bibliography": {
+  "state": "complete",
+  "entries": 22
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

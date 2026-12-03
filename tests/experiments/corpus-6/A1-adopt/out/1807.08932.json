@@ -1,0 +1,168 @@
+{
+ "paper": "1807.08932",
+ "main": "LaserMethodComparison_JoG.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "LaserMethodComparison_JoG.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 2,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "abstract.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "mainText.tex",
+   "converted": true,
+   "citations": 57,
+   "citation_keys": 69,
+   "ids": 35,
+   "refs": 106,
+   "imports": 0,
+   "left": 30,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a star or an optional argument keeps the citation as written": 23,
+  "a key is outside the grammar's bibkey, or the list carries spaces": 7
+ },
+ "check_exit": 0,
+ "coverage": 0.027447,
+ "bibliography": {
+  "state": "complete",
+  "entries": 90
+ },
+ "errors": [],
+ "advisories": {
+  "XT2007": 15
+ },
+ "advisory_items": [
+  {
+   "code": "XT2007",
+   "name": "eq:measErrors",
+   "file": "mainText.xtex",
+   "line": 459,
+   "message": "reference `eq:measErrors` requires equation, but its target is section"
+  },
+  {
+   "code": "XT2007",
+   "name": "eq:measErrors",
+   "file": "mainText.xtex",
+   "line": 734,
+   "message": "reference `eq:measErrors` requires equation, but its target is section"
+  },
+  {
+   "code": "XT2007",
+   "name": "eq:covarianceSettings",
+   "file": "mainText.xtex",
+   "line": 777,
+   "message": "reference `eq:covarianceSettings` requires equation, but its target is section"
+  },
+  {
+   "code": "XT2007",
+   "name": "eq:numericalResults",
+   "file": "mainText.xtex",
+   "line": 839,
+   "message": "reference `eq:numericalResults` requires equation, but its target is section"
+  },
+  {
+   "code": "XT2007",
+   "name": "eq:covarianceSettings",
+   "file": "mainText.xtex",
+   "line": 986,
+   "message": "reference `eq:covarianceSettings` requires equation, but its target is section"
+  },
+  {
+   "code": "XT2007",
+   "name": "eq:covarianceSettings",
+   "file": "mainText.xtex",
+   "line": 1005,
+   "message": "reference `eq:covarianceSettings` requires equation, but its target is section"
+  },
+  {
+   "code": "XT2007",
+   "name": "eq:covarianceSettings",
+   "file": "mainText.xtex",
+   "line": 1028,
+   "message": "reference `eq:covarianceSettings` requires equation, but its target is section"
+  },
+  {
+   "code": "XT2007",
+   "name": "eq:covarianceSettings",
+   "file": "mainText.xtex",
+   "line": 1035,
+   "message": "reference `eq:covarianceSettings` requires equation, but its target is section"
+  },
+  {
+   "code": "XT2007",
+   "name": "eq:covarianceSettings",
+   "file": "mainText.xtex",
+   "line": 1041,
+   "message": "reference `eq:covarianceSettings` requires equation, but its target is section"
+  },
+  {
+   "code": "XT2007",
+   "name": "eq:covarianceSettings",
+   "file": "mainText.xtex",
+   "line": 1045,
+   "message": "reference `eq:covarianceSettings` requires equation, but its target is section"
+  },
+  {
+   "code": "XT2007",
+   "name": "eq:numericalResults",
+   "file": "mainText.xtex",
+   "line": 1090,
+   "message": "reference `eq:numericalResults` requires equation, but its target is section"
+  },
+  {
+   "code": "XT2007",
+   "name": "eq:measErrors",
+   "file": "mainText.xtex",
+   "line": 1094,
+   "message": "reference `eq:measErrors` requires equation, but its target is section"
+  },
+  {
+   "code": "XT2007",
+   "name": "eq:numericalResults",
+   "file": "mainText.xtex",
+   "line": 1106,
+   "message": "reference `eq:numericalResults` requires equation, but its target is section"
+  },
+  {
+   "code": "XT2007",
+   "name": "eq:gravityFieldScience",
+   "file": "mainText.xtex",
+   "line": 1135,
+   "message": "reference `eq:gravityFieldScience` requires equation, but its target is section"
+  },
+  {
+   "code": "XT2007",
+   "name": "eq:gravityFieldScience",
+   "file": "mainText.xtex",
+   "line": 1157,
+   "message": "reference `eq:gravityFieldScience` requires equation, but its target is section"
+  }
+ ],
+ "build_exit": 0,
+ "identity": {
+  "LaserMethodComparison_JoG.tex": "identical but for the extension an import writes",
+  "abstract.tex": "identical",
+  "mainText.tex": "identical"
+ }
+}

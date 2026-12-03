@@ -1,0 +1,49 @@
+{
+ "paper": "2011.09248",
+ "main": "P0277_Zoib_Extended.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "P0277_Zoib_Extended.tex",
+   "converted": true,
+   "citations": 10,
+   "citation_keys": 10,
+   "ids": 9,
+   "refs": 7,
+   "imports": 1,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "reference_ZOIB.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "the identifier is outside the grammar's ident": 2
+ },
+ "check_exit": 1,
+ "coverage": 0.016964,
+ "bibliography": {
+  "state": "complete",
+  "entries": 8
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "J4",
+   "file": "P0277_Zoib_Extended.xtex",
+   "line": 90,
+   "message": "identifier `J4` is already declared by a `\\label{J4}` in the source"
+  }
+ ],
+ "advisories": {}
+}

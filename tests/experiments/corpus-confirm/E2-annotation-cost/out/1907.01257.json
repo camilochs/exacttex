@@ -1,0 +1,584 @@
+{
+ "paper": "1907.01257",
+ "main": "lmcs24.tex",
+ "files": [
+  {
+   "file": "lmcs24.tex",
+   "chars_before": 391393,
+   "chars_after": 390838,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 391393,
+ "chars_after": 390838,
+ "delta_pct": -0.1418012074819938,
+ "unrepaired": {
+  "chars_after": 390724,
+  "chars_before": 391393,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.023505,
+  "bibliography": {
+   "state": "complete",
+   "entries": 221
+  },
+  "errors": 17,
+  "advisories": 50,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.17092794199180875
+ },
+ "stats": {
+  "cite_cmds_live": 58,
+  "cite_keys_live": 75,
+  "cite_with_optarg_or_star": 3,
+  "cite_keys_outside_grammar": 1,
+  "other_cite_cmds": 0,
+  "labels_live": 223,
+  "labels_outside_grammar": 0,
+  "refs_live": 148,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 351,
+  "float_envs": 31,
+  "cite_cmds_annotated": 54,
+  "cite_keys_annotated": 71,
+  "ids_annotated": 185,
+  "refs_annotated": 118,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 1,
+  "defects_reverted": 18,
+  "leaks_reverted": 50,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "lmcs24.tex",
+   "line": 242,
+   "token": "@id(fig:AST-beta)",
+   "wrapper": "?",
+   "context": "\\label{fig:AST-beta}]{"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 247,
+   "token": "@id(fig:hypernet-beta)",
+   "wrapper": "?",
+   "context": "\\label{fig:hypernet-beta}]{"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 252,
+   "token": "@id(fig:decorated-hypernet-beta)",
+   "wrapper": "?",
+   "context": "\\label{fig:decorated-hypernet-beta}]{"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 369,
+   "token": "@id(fig:case-move)",
+   "wrapper": "?",
+   "context": "\\label{fig:case-move}]{"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 389,
+   "token": "@id(fig:case-visit)",
+   "wrapper": "?",
+   "context": "\\label{fig:case-visit}]{"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 406,
+   "token": "@id(fig:case-visit-reduction)",
+   "wrapper": "?",
+   "context": "\\label{fig:case-visit-reduction}]{"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 441,
+   "token": "@id(fig:case-update)",
+   "wrapper": "?",
+   "context": "\\label{fig:case-update}]{"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 457,
+   "token": "@id(fig:case-update-irrelevant)",
+   "wrapper": "?",
+   "context": "\\label{fig:case-update-irrelevant}]{"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 612,
+   "token": "@id(fig:hypergraph-normal)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:hypergraph-normal}]{"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 616,
+   "token": "@id(fig:hypergraph-graph)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:hypergraph-graph}]{"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 620,
+   "token": "@id(fig:hypergraph-simple)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:hypergraph-simple}]{"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 625,
+   "token": "@id(fig:hypergraph-sub-all)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:hypergraph-sub-all}]{"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 629,
+   "token": "@id(fig:hypergraph-sub-arrows)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:hypergraph-sub-arrows}]{"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 633,
+   "token": "@id(fig:hypergraph-sub-arr)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:hypergraph-sub-arr}]{"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 820,
+   "token": "@id(fig:interaction-V)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:interaction-V}]{"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 824,
+   "token": "@id(fig:interaction-opr-first)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:interaction-opr-first}]{"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 828,
+   "token": "@id(fig:interaction-opr-next)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:interaction-opr-next}]{"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 833,
+   "token": "@id(fig:interaction-opr-last)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:interaction-opr-last}]{"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 837,
+   "token": "@id(fig:interaction-opr-none)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:interaction-opr-none}]{"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 841,
+   "token": "@id(fig:subst-rule)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:subst-rule}]{"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 871,
+   "token": "@id(fig:rewrite-arith)",
+   "wrapper": "?",
+   "context": "\\subfloat[Arithmetic\\label{fig:rewrite-arith}]{"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 875,
+   "token": "@id(fig:rewrite-micro-beta)",
+   "wrapper": "?",
+   "context": "\\subfloat[Micro-beta\\label{fig:rewrite-micro-beta}]{"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 879,
+   "token": "@id(fig:rewrite-stat)",
+   "wrapper": "?",
+   "context": "\\subfloat[$\\keyw{stat}$\\label{fig:rewrite-stat}]{"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 1845,
+   "token": "@id(fig:transl-lambda-ex-original)",
+   "wrapper": "?",
+   "context": "\\label{fig:transl-lambda-ex-original}]{"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 1850,
+   "token": "@id(fig:transl-lambda-ex-simple)",
+   "wrapper": "?",
+   "context": "\\label{fig:transl-lambda-ex-simple}]{"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 1867,
+   "token": "@id(fig:transl-ref-ex-alone)",
+   "wrapper": "?",
+   "context": "\\label{fig:transl-ref-ex-alone}]{"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 1872,
+   "token": "@id(fig:transl-ref-ex-store)",
+   "wrapper": "?",
+   "context": "\\label{fig:transl-ref-ex-store}]{"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 1995,
+   "token": "@id(fig:interaction-contr-L)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:interaction-contr-L}]{"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 1999,
+   "token": "@id(fig:interaction-contr-R)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:interaction-contr-R}]{"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 2003,
+   "token": "@id(fig:interaction-I)",
+   "wrapper": "?",
+   "context": "\\subfloat[\\label{fig:interaction-I}]{"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 2018,
+   "token": "@id(fig:rewrite-ref)",
+   "wrapper": "?",
+   "context": "\\subfloat[Reference creation\\label{fig:rewrite-ref}]{"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 2022,
+   "token": "@id(fig:rewrite-deref)",
+   "wrapper": "?",
+   "context": "\\subfloat[Dereferencing\\label{fig:rewrite-deref}]{"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 2026,
+   "token": "@id(fig:rewrite-assign)",
+   "wrapper": "?",
+   "context": "\\subfloat[Assignment\\label{fig:rewrite-assign}]{"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 2030,
+   "token": "@id(fig:rewrite-eq)",
+   "wrapper": "?",
+   "context": "\\subfloat[Equality testing\\label{fig:rewrite-eq}]{"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 3904,
+   "token": "@ref(item:State)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of the point~(\\ref{item:State})]"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 3919,
+   "token": "@ref(item:OneWay)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of the point~(\\ref{item:OneWay})]"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 3949,
+   "token": "@ref(item:ExitingSafe)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of the point~(\\ref{item:ExitingSafe})]"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 5169,
+   "token": "@ref(item:Final)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of point~(\\ref{item:Final})]"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 5182,
+   "token": "@ref(item:RootedNotExitToken)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of point~(\\ref{item:RootedNotExitToken})]"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 5187,
+   "token": "@ref(item:ValueOrNonEnteringSearchToken)",
+   "wrapper": "?",
+   "context": "point~(\\ref{item:ValueOrNonEnteringSearchToken})]"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 5340,
+   "token": "@ref(item:forward)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of the point~(\\ref{item:forward})]"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 5612,
+   "token": "@ref(item:backward2)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of the point~(\\ref{item:backward2})]"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 6142,
+   "token": "@ref(item:SameStepsRooted)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of the point~(\\ref{item:SameStepsRooted})]"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 6267,
+   "token": "@ref(item:ToStateRefinement)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of the point~(\\ref{item:ToStateRefinement})]"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 6555,
+   "token": "@ref(item:DeepTransfer)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of the point~(\\ref{item:DeepTransfer})]"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 6590,
+   "token": "@ref(item:DeepBFPreserve)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of the point~(\\ref{item:DeepBFPreserve})]"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 6705,
+   "token": "@ref(item:DeepBFTransfer)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of the point~(\\ref{item:DeepBFTransfer})]"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 6859,
+   "token": "@ref(item:ContrPreserve)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of the point~(\\ref{item:ContrPreserve})]"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 7282,
+   "token": "@id(fig:ShallowOverlapEx)",
+   "wrapper": "?",
+   "context": "\\label{fig:ShallowOverlapEx}]{"
+  },
+  {
+   "file": "lmcs24.tex",
+   "line": 7287,
+   "token": "@id(tab:RobustContrCtxt)",
+   "wrapper": "?",
+   "context": "\\label{tab:RobustContrCtxt}]{"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1001",
+   "name": "def:binding-free-ctxt",
+   "file": "lmcs24.xtex",
+   "line": 2608,
+   "message": "identifier `def:binding-free-ctxt` is already declared",
+   "classification": "real: \\label{def:binding-free-ctxt} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:hypergraph-sub-arr",
+   "file": "lmcs24.xtex",
+   "line": 655,
+   "message": "identifier `fig:hypergraph-sub-arr` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:hypergraph-sub-arr} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:interaction-opr-none",
+   "file": "lmcs24.xtex",
+   "line": 847,
+   "message": "identifier `fig:interaction-opr-none` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:interaction-opr-none} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:rewrite-micro-beta",
+   "file": "lmcs24.xtex",
+   "line": 1144,
+   "message": "identifier `fig:rewrite-micro-beta` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:rewrite-micro-beta} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:interaction-contr-R",
+   "file": "lmcs24.xtex",
+   "line": 3695,
+   "message": "identifier `fig:interaction-contr-R` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:interaction-contr-R} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:interaction-I",
+   "file": "lmcs24.xtex",
+   "line": 3695,
+   "message": "identifier `fig:interaction-I` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:interaction-I} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:interaction-opr-none",
+   "file": "lmcs24.xtex",
+   "line": 3695,
+   "message": "identifier `fig:interaction-opr-none` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:interaction-opr-none} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:interaction-contr-R",
+   "file": "lmcs24.xtex",
+   "line": 3771,
+   "message": "identifier `fig:interaction-contr-R` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:interaction-contr-R} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:interaction-I",
+   "file": "lmcs24.xtex",
+   "line": 3771,
+   "message": "identifier `fig:interaction-I` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:interaction-I} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:interaction-opr-none",
+   "file": "lmcs24.xtex",
+   "line": 3771,
+   "message": "identifier `fig:interaction-opr-none` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:interaction-opr-none} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:interaction-contr-R",
+   "file": "lmcs24.xtex",
+   "line": 3780,
+   "message": "identifier `fig:interaction-contr-R` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:interaction-contr-R} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:interaction-I",
+   "file": "lmcs24.xtex",
+   "line": 3780,
+   "message": "identifier `fig:interaction-I` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:interaction-I} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:interaction-opr-none",
+   "file": "lmcs24.xtex",
+   "line": 3780,
+   "message": "identifier `fig:interaction-opr-none` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:interaction-opr-none} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:interaction-opr-next",
+   "file": "lmcs24.xtex",
+   "line": 3784,
+   "message": "identifier `fig:interaction-opr-next` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:interaction-opr-next} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:interaction-opr-next",
+   "file": "lmcs24.xtex",
+   "line": 4027,
+   "message": "identifier `fig:interaction-opr-next` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:interaction-opr-next} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:interaction-contr-R",
+   "file": "lmcs24.xtex",
+   "line": 5253,
+   "message": "identifier `fig:interaction-contr-R` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:interaction-contr-R} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:interaction-opr-none",
+   "file": "lmcs24.xtex",
+   "line": 5253,
+   "message": "identifier `fig:interaction-opr-none` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:interaction-opr-none} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "def:binding-free-ctxt",
+   "file": "lmcs24.xtex",
+   "line": 2139,
+   "message": "identifier `def:binding-free-ctxt` is already declared by a `\\label{def:binding-free-ctxt}` in the source",
+   "classification": "real: \\label{def:binding-free-ctxt} appears 2x in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.02223,
+ "bibliography": {
+  "state": "complete",
+  "entries": 221
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,36 @@
+{
+ "coverage": 0.013958,
+ "bibliography": {
+  "state": "complete",
+  "entries": 15
+ },
+ "diagnostics": [
+  {
+   "code": "XT1020",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "tab:matched_set",
+   "span": {
+    "file": "main.xtex",
+    "offset": 19411,
+    "length": 6,
+    "line": 208,
+    "column": 1027
+   },
+   "message": "prose says `Figure` but `tab:matched_set` is a table",
+   "related": [
+    {
+     "message": "table declared here",
+     "span": {
+      "file": "main.xtex",
+      "offset": 20756,
+      "length": 15,
+      "line": 243,
+      "column": 5
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "paper": "2111.05188",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 7781,
+   "chars_after": 7826,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 6
+  },
+  {
+   "file": "sections/Introduction.tex",
+   "chars_before": 8744,
+   "chars_after": 8738,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/RelatedWorks.tex",
+   "chars_before": 8075,
+   "chars_after": 8075,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/Problem_Formulation.tex",
+   "chars_before": 13222,
+   "chars_after": 13207,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/ElegantFinRL.tex",
+   "chars_before": 16673,
+   "chars_after": 16661,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/Performance_Evaluation.tex",
+   "chars_before": 12785,
+   "chars_after": 12764,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "sections/Conclusions.tex",
+   "chars_before": 4109,
+   "chars_after": 4109,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 7,
+ "chars_before": 71389,
+ "chars_after": 71380,
+ "delta_pct": -0.012606984269285184,
+ "unrepaired": {
+  "chars_after": 71380,
+  "chars_before": 71389,
+  "converted_files": 7,
+  "check_exit": 0,
+  "coverage": 0.033427,
+  "bibliography": {
+   "state": "complete",
+   "entries": 63
+  },
+  "errors": 0,
+  "advisories": 0,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.012606984269285184
+ },
+ "stats": {
+  "cite_cmds_live": 67,
+  "cite_keys_live": 103,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 18,
+  "other_cite_cmds": 0,
+  "labels_live": 19,
+  "labels_outside_grammar": 0,
+  "refs_live": 34,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 8,
+  "cite_cmds_annotated": 49,
+  "cite_keys_annotated": 49,
+  "ids_annotated": 19,
+  "refs_annotated": 34,
+  "inputs_root": 6,
+  "inputs_imported": 6,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.033427,
+ "bibliography": {
+  "state": "complete",
+  "entries": 63
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

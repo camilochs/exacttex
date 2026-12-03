@@ -1,0 +1,239 @@
+{
+ "paper": "2303.16912",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 90546,
+   "chars_after": 90387,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 90546,
+ "chars_after": 90387,
+ "delta_pct": -0.17560135179908554,
+ "unrepaired": {
+  "chars_after": 90387,
+  "chars_before": 90546,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.046399,
+  "bibliography": {
+   "state": "complete",
+   "entries": 233
+  },
+  "errors": 0,
+  "advisories": 24,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.17560135179908554
+ },
+ "stats": {
+  "cite_cmds_live": 77,
+  "cite_keys_live": 82,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 2,
+  "other_cite_cmds": 0,
+  "labels_live": 53,
+  "labels_outside_grammar": 0,
+  "refs_live": 33,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 10,
+  "float_envs": 12,
+  "cite_cmds_annotated": 51,
+  "cite_keys_annotated": 51,
+  "ids_annotated": 53,
+  "refs_annotated": 33,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 24,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 615,
+   "token": "@citep(ref:sutskever:2013)",
+   "wrapper": "?",
+   "context": "sgd                & learning rate             & 0.1 (0.01)     & \\citep{ref:sutskever:2013} \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 616,
+   "token": "@citep(ref:sutskever:2013)",
+   "wrapper": "?",
+   "context": "momentum           & learning rate             & 0.1 (0.01)     & \\citep{ref:sutskever:2013} \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 618,
+   "token": "@citep(ref:sutskever:2013)",
+   "wrapper": "?",
+   "context": "nag                & learning rate             & 0.1 (0.01)     & \\citep{ref:sutskever:2013} \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 620,
+   "token": "@citep(ref:duchi:2011)",
+   "wrapper": "?",
+   "context": "adagrad            & learning rate             & 0.1 (0.01)     & \\citep{ref:duchi:2011}     \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 622,
+   "token": "@citep(ref:hinton:2012)",
+   "wrapper": "?",
+   "context": "rmsprop            & learning rate             & 0.1 (0.01)     & \\citep{ref:hinton:2012}    \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 625,
+   "token": "@citep(ref:zeiler:2012)",
+   "wrapper": "?",
+   "context": "adadelta           & learning rate             & 1.0 (0.95)     & \\citep{ref:zeiler:2012}    \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 628,
+   "token": "@citep(ref:kingma:2014)",
+   "wrapper": "?",
+   "context": "adam               & learning rate             & 0.1 (0.01)     & \\citep{ref:kingma:2014}    \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 632,
+   "token": "@citep(ref:van:2010)",
+   "wrapper": "?",
+   "context": "pso                & population size           & 10             & \\citep{ref:van:2010}       \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 639,
+   "token": "@citep(ref:mezura:2006)",
+   "wrapper": "?",
+   "context": "de                 & population size           & 10             & \\citep{ref:mezura:2006}    \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 644,
+   "token": "@citep(ref:lambora:2019)",
+   "wrapper": "?",
+   "context": "ga                 & population size           & 10             & \\citep{ref:lambora:2019}   \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 679,
+   "token": "@citep(ref:fisher:1936)",
+   "wrapper": "?",
+   "context": "iris             & multivariate    & real                       & 4                   & 3                & 150                & 16             & 10             "
+  },
+  {
+   "file": "main.tex",
+   "line": 680,
+   "token": "@citep(ref:bohanec:1988)",
+   "wrapper": "?",
+   "context": "car              & multivariate    & categorical                & 6                   & 4                & 1728               & 128            & 14             "
+  },
+  {
+   "file": "main.tex",
+   "line": 681,
+   "token": "@citep(ref:waugh:1995)",
+   "wrapper": "?",
+   "context": "abalone          & multivariate    & categorical, integer, real & 8                   & 28               & 4177               & 256            & 17             "
+  },
+  {
+   "file": "main.tex",
+   "line": 682,
+   "token": "@citep(ref:cortez:2009)",
+   "wrapper": "?",
+   "context": "wine quality     & multivariate    & real                       & 12                  & 11               & 4898               & 256            & 20             "
+  },
+  {
+   "file": "main.tex",
+   "line": 683,
+   "token": "@citep(ref:schlimmer:1987)",
+   "wrapper": "?",
+   "context": "mushroom         & multivariate    & categorical                & 22                  & 2                & 8214               & 512            & 17             "
+  },
+  {
+   "file": "main.tex",
+   "line": 684,
+   "token": "@citep(ref:moro:2014)",
+   "wrapper": "?",
+   "context": "bank             & multivariate    & real                       & 17                  & 2                & 45211              & 512            & 89             "
+  },
+  {
+   "file": "main.tex",
+   "line": 685,
+   "token": "@citep(ref:strack:2014)",
+   "wrapper": "?",
+   "context": "diabetic         & multivariate    & integer                    & 55                  & 3                & 100000             & 1024           & 98             "
+  },
+  {
+   "file": "main.tex",
+   "line": 699,
+   "token": "@citep(ref:cassotti:2015)",
+   "wrapper": "?",
+   "context": "fish toxicity       & multivariate              & real           & 7                   & 908                & 64             & 15             & \\citep{ref:casso"
+  },
+  {
+   "file": "main.tex",
+   "line": 700,
+   "token": "@citep(ref:harrison:1978)",
+   "wrapper": "?",
+   "context": "housing             & univariate                & real           & 13                  & 506                & 32             & 16             & \\citep{ref:harri"
+  },
+  {
+   "file": "main.tex",
+   "line": 701,
+   "token": "@citep(ref:cortez:2007)",
+   "wrapper": "?",
+   "context": "forest fires        & multivariate              & real           & 13                  & 517                & 32             & 17             & \\citep{ref:corte"
+  },
+  {
+   "file": "main.tex",
+   "line": 702,
+   "token": "@citep(ref:cortez:2008)",
+   "wrapper": "?",
+   "context": "student performance & multivariate              & integer        & 33                  & 649                & 32             & 21             & \\citep{ref:corte"
+  },
+  {
+   "file": "main.tex",
+   "line": 703,
+   "token": "@citep(ref:tsanas:2009)",
+   "wrapper": "?",
+   "context": "parkinsons          & multivariate              & integer, real  & 26                  & 5875               & 256            & 23             & \\citep{ref:tsana"
+  },
+  {
+   "file": "main.tex",
+   "line": 704,
+   "token": "@citep(ref:de:2008)",
+   "wrapper": "?",
+   "context": "air quality         & multivariate, time series & real           & 15                  & 9358               & 256            & 37             & \\citep{ref:de:20"
+  },
+  {
+   "file": "main.tex",
+   "line": 705,
+   "token": "@citep(ref:fanaee:2014)",
+   "wrapper": "?",
+   "context": "bike                & univariate                & integer, real  & 16                  & 17389              & 256            & 68             & \\citep{ref:fanae"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.046399,
+ "bibliography": {
+  "state": "complete",
+  "entries": 233
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

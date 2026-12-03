@@ -1,0 +1,57 @@
+{
+ "coverage": 0.034358,
+ "bibliography": {
+  "state": "complete",
+  "entries": 22
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "lmcs_2024.xtex",
+    "offset": 12629,
+    "length": 21,
+    "line": 253,
+    "column": 16
+   },
+   "message": "`@cite(HennessyMilner)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "lmcs_2024.xtex",
+    "offset": 33545,
+    "length": 23,
+    "line": 685,
+    "column": 16
+   },
+   "message": "`@cite(NicolaVaandrager)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "lmcs_2024.xtex",
+    "offset": 85143,
+    "length": 32,
+    "line": 1712,
+    "column": 38
+   },
+   "message": "`@ref(thm.branching_theory_equiv)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

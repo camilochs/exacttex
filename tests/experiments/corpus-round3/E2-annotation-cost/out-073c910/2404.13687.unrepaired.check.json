@@ -1,0 +1,25 @@
+{
+ "coverage": 0.013725,
+ "bibliography": {
+  "state": "complete",
+  "entries": 13
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 22403,
+    "length": 18,
+    "line": 429,
+    "column": 15
+   },
+   "message": "`@cite(BaldanKMP19)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "paper": "1809.02620",
+ "main": "D.wt2018.SPB.CDD.v3.accept.tex",
+ "files": [
+  {
+   "file": "D.wt2018.SPB.CDD.v3.accept.tex",
+   "chars_before": 75447,
+   "chars_after": 75360,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 75447,
+ "chars_after": 75360,
+ "delta_pct": -0.11531273609288639,
+ "unrepaired": {
+  "chars_after": 75354,
+  "chars_before": 75447,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.021047,
+  "bibliography": {
+   "state": "complete",
+   "entries": 42
+  },
+  "errors": 9,
+  "advisories": 3,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.12326533858205098
+ },
+ "stats": {
+  "cite_cmds_live": 92,
+  "cite_keys_live": 129,
+  "cite_with_optarg_or_star": 84,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 31,
+  "labels_outside_grammar": 0,
+  "refs_live": 92,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 22,
+  "float_envs": 11,
+  "cite_cmds_annotated": 8,
+  "cite_keys_annotated": 8,
+  "ids_annotated": 29,
+  "refs_annotated": 85,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 7,
+  "leaks_reverted": 3,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "D.wt2018.SPB.CDD.v3.accept.tex",
+   "line": 216,
+   "token": "@ref(fig.1)",
+   "wrapper": "?",
+   "context": "Both of the observations \\citep[see e.g.,][]{Degroote2010Natur,Papics2014AA,Papics2015ApJL,Papics2017AA,Moravveji2015AA} and the theoretical models \\citep[see F"
+  },
+  {
+   "file": "D.wt2018.SPB.CDD.v3.accept.tex",
+   "line": 261,
+   "token": "@id(table_1)",
+   "wrapper": "?",
+   "context": "\\tablecaption{Summary of the Analysis for Observations, including mean period spacing $\\langle\\Delta P\\rangle$, variational frequency of period spacing $f_{\\Del"
+  },
+  {
+   "file": "D.wt2018.SPB.CDD.v3.accept.tex",
+   "line": 490,
+   "token": "@id(tab.logD.age)",
+   "wrapper": "tablecaption",
+   "context": "\\tablecaption{Summary of part seismically analyzed SPB stars.\\label{tab.logD.age}}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "table_1",
+   "file": "D.wt2018.SPB.CDD.v3.accept.xtex",
+   "line": 240,
+   "message": "identifier `table_1` is not declared",
+   "classification": "compiler-unreachable: \\label{table_1} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "table_1",
+   "file": "D.wt2018.SPB.CDD.v3.accept.xtex",
+   "line": 250,
+   "message": "identifier `table_1` is not declared",
+   "classification": "compiler-unreachable: \\label{table_1} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "table_1",
+   "file": "D.wt2018.SPB.CDD.v3.accept.xtex",
+   "line": 321,
+   "message": "identifier `table_1` is not declared",
+   "classification": "compiler-unreachable: \\label{table_1} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "table_1",
+   "file": "D.wt2018.SPB.CDD.v3.accept.xtex",
+   "line": 323,
+   "message": "identifier `table_1` is not declared",
+   "classification": "compiler-unreachable: \\label{table_1} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "table_1",
+   "file": "D.wt2018.SPB.CDD.v3.accept.xtex",
+   "line": 410,
+   "message": "identifier `table_1` is not declared",
+   "classification": "compiler-unreachable: \\label{table_1} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "tab.logD.age",
+   "file": "D.wt2018.SPB.CDD.v3.accept.xtex",
+   "line": 480,
+   "message": "identifier `tab.logD.age` is not declared",
+   "classification": "compiler-unreachable: \\label{tab.logD.age} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1020",
+   "name": "eq:fit",
+   "file": "D.wt2018.SPB.CDD.v3.accept.xtex",
+   "line": 342,
+   "message": "prose says `Figure` but `eq:fit` is an equation",
+   "classification": "prose-word mismatch on a real document [target classed as equation]: `eq:` prefix; the paper uses \\appendix",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.01944,
+ "bibliography": {
+  "state": "complete",
+  "entries": 42
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

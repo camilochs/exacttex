@@ -1,0 +1,107 @@
+{
+ "paper": "2210.05105",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 89235,
+   "chars_after": 89158,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 3
+  },
+  {
+   "file": "preamble.tex",
+   "chars_before": 1840,
+   "chars_after": 1840,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "img/tree_parallelization.tex",
+   "chars_before": 2691,
+   "chars_after": 2691,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "img/local_sparse_transpose.tex",
+   "chars_before": 2842,
+   "chars_after": 2842,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "tables/accuracies.tex",
+   "chars_before": 574,
+   "chars_after": 574,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 5,
+ "chars_before": 97182,
+ "chars_after": 97105,
+ "delta_pct": -0.07923277973287235,
+ "unrepaired": {
+  "chars_after": 97105,
+  "chars_before": 97182,
+  "converted_files": 5,
+  "check_exit": 0,
+  "coverage": 0.041997,
+  "bibliography": {
+   "state": "complete",
+   "entries": 44
+  },
+  "errors": 0,
+  "advisories": 1,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.07923277973287235
+ },
+ "stats": {
+  "cite_cmds_live": 78,
+  "cite_keys_live": 108,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 15,
+  "other_cite_cmds": 0,
+  "labels_live": 35,
+  "labels_outside_grammar": 0,
+  "refs_live": 63,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 8,
+  "float_envs": 18,
+  "cite_cmds_annotated": 62,
+  "cite_keys_annotated": 63,
+  "ids_annotated": 35,
+  "refs_annotated": 63,
+  "inputs_root": 5,
+  "inputs_imported": 4,
+  "inputs_left": 1,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 1,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 671,
+   "token": "@cite(larsen_practical_2022)",
+   "wrapper": "?",
+   "context": "and Kolda \\cite{larsen_practical_2022}]"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.041997,
+ "bibliography": {
+  "state": "complete",
+  "entries": 44
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

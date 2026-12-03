@@ -1,0 +1,88 @@
+{
+ "paper": "2112.12205",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 148754,
+   "chars_after": 148688,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 148754,
+ "chars_after": 148688,
+ "delta_pct": -0.044368554795165174,
+ "unrepaired": {
+  "chars_after": 148688,
+  "chars_before": 148754,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.024359,
+  "bibliography": {
+   "state": "complete",
+   "entries": 70
+  },
+  "errors": 1,
+  "advisories": 1,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.044368554795165174
+ },
+ "stats": {
+  "cite_cmds_live": 111,
+  "cite_keys_live": 148,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 10,
+  "other_cite_cmds": 0,
+  "labels_live": 22,
+  "labels_outside_grammar": 0,
+  "refs_live": 21,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 17,
+  "cite_cmds_annotated": 100,
+  "cite_keys_annotated": 121,
+  "ids_annotated": 22,
+  "refs_annotated": 21,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 1,
+  "leaks_reverted": 1,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 629,
+   "token": "@cite(wenskovitch2020interactive)",
+   "wrapper": "?",
+   "context": "Interactions                            & Relevant interactive features include adding a \\textbf{recommendation system} for events in the narrative and the abil"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1020",
+   "name": "fig:avg-results-exp3",
+   "file": "main.xtex",
+   "line": 554,
+   "message": "prose says `Table` but `fig:avg-results-exp3` is a figure",
+   "classification": "prose-word mismatch on a real document [target classed as figure]: `fig:` prefix",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.024184,
+ "bibliography": {
+  "state": "complete",
+  "entries": 70
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,44 @@
+{
+ "paper": "1807.06953",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 52,
+   "citation_keys": 52,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 1,
+ "coverage": 0.00981,
+ "bibliography": {
+  "state": "complete",
+  "entries": 49
+ },
+ "errors": [
+  {
+   "code": "XT1005",
+   "name": "13",
+   "file": "main.xtex",
+   "line": 160,
+   "message": "citation key `13` is not in the bibliography \u2014 did you mean `03`?"
+  },
+  {
+   "code": "XT1005",
+   "name": "24",
+   "file": "main.xtex",
+   "line": 188,
+   "message": "citation key `24` is not in the bibliography \u2014 did you mean `04`?"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

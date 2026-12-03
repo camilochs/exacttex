@@ -1,0 +1,109 @@
+{
+ "paper": "2212.14779",
+ "main": "paper.tex",
+ "files": [
+  {
+   "file": "paper.tex",
+   "chars_before": 58392,
+   "chars_after": 58326,
+   "emitted": false,
+   "identity": "missing"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 58392,
+ "chars_after": 58326,
+ "delta_pct": -0.11302918207973695,
+ "unrepaired": {
+  "chars_after": 58320,
+  "chars_before": 58392,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.024456,
+  "bibliography": {
+   "state": "complete",
+   "entries": 14
+  },
+  "errors": 0,
+  "advisories": 3,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.12330456226880394
+ },
+ "stats": {
+  "cite_cmds_live": 15,
+  "cite_keys_live": 19,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 24,
+  "labels_outside_grammar": 0,
+  "refs_live": 19,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 3,
+  "cite_cmds_annotated": 15,
+  "cite_keys_annotated": 19,
+  "ids_annotated": 22,
+  "refs_annotated": 18,
+  "inputs_root": 1,
+  "inputs_imported": 0,
+  "inputs_left": 1,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 3,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "paper.tex",
+   "line": 1341,
+   "token": "@id(sec:testc-minim)",
+   "wrapper": "?",
+   "context": "\\label{sec:testc-minim}"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1353,
+   "token": "@ref(alg:test-case-minimization)",
+   "wrapper": "?",
+   "context": "For algorithm~\\ref{alg:test-case-minimization}, let $S$ be the set of traces for"
+  },
+  {
+   "file": "paper.tex",
+   "line": 1362,
+   "token": "@id(alg:test-case-minimization)",
+   "wrapper": "?",
+   "context": "\\label{alg:test-case-minimization}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 1,
+ "build_exit": 1,
+ "coverage": 0.024454,
+ "bibliography": {
+  "state": "complete",
+  "entries": 14
+ },
+ "diagnostics": [
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "section",
+   "name": "sec:testc-minim",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 17263,
+    "length": 15,
+    "line": 399,
+    "column": 5
+   },
+   "message": "identifier `sec:testc-minim` is already declared by a `\\label{sec:testc-minim}` in the source",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": "error: paper.xtex does not pass the check (1 error above); nothing was written\n"
+}

@@ -1,0 +1,137 @@
+{
+ "coverage": 0.039136,
+ "bibliography": {
+  "state": "complete",
+  "entries": 54
+ },
+ "diagnostics": [
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "anderson2015global",
+   "span": {
+    "file": "main.xtex",
+    "offset": 3745,
+    "length": 30,
+    "line": 48,
+    "column": 188
+   },
+   "message": "citation key `anderson2015global` is in no `.bib` this document declares, and `main.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "bellaviti2016increased",
+   "span": {
+    "file": "main.xtex",
+    "offset": 3837,
+    "length": 22,
+    "line": 48,
+    "column": 280
+   },
+   "message": "citation key `bellaviti2016increased` is in no `.bib` this document declares, and `main.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "hwang2019development",
+   "span": {
+    "file": "main.xtex",
+    "offset": 6009,
+    "length": 41,
+    "line": 54,
+    "column": 154
+   },
+   "message": "citation key `hwang2019development` is in no `.bib` this document declares, and `main.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "yao2017learning",
+   "span": {
+    "file": "main.xtex",
+    "offset": 11978,
+    "length": 15,
+    "line": 69,
+    "column": 873
+   },
+   "message": "citation key `yao2017learning` is in no `.bib` this document declares, and `main.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "yao2017learning",
+   "span": {
+    "file": "main.xtex",
+    "offset": 14946,
+    "length": 15,
+    "line": 78,
+    "column": 282
+   },
+   "message": "citation key `yao2017learning` is in no `.bib` this document declares, and `main.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "yao2017learning",
+   "span": {
+    "file": "main.xtex",
+    "offset": 15096,
+    "length": 30,
+    "line": 78,
+    "column": 432
+   },
+   "message": "citation key `yao2017learning` is in no `.bib` this document declares, and `main.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "deng2009imagenet",
+   "span": {
+    "file": "main.xtex",
+    "offset": 44652,
+    "length": 16,
+    "line": 276,
+    "column": 902
+   },
+   "message": "citation key `deng2009imagenet` is in no `.bib` this document declares, and `main.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 55446,
+    "length": 24,
+    "line": 332,
+    "column": 56
+   },
+   "message": "`@cite(allaouzi2019novel)` is inside an argument of `\\cellcolor`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

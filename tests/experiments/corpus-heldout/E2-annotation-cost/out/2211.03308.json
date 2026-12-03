@@ -1,0 +1,1041 @@
+{
+ "paper": "2211.03308",
+ "main": "Q_message_QPIR_H11.tex",
+ "files": [
+  {
+   "file": "Q_message_QPIR_H11.tex",
+   "chars_before": 115153,
+   "chars_after": 115150,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 115153,
+ "chars_after": 115150,
+ "delta_pct": -0.002605229564145094,
+ "unrepaired": {
+  "chars_after": 115150,
+  "chars_before": 115153,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.011201,
+  "bibliography": {
+   "state": "complete",
+   "entries": 54
+  },
+  "errors": 103,
+  "advisories": 4,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.002605229564145094
+ },
+ "stats": {
+  "cite_cmds_live": 16,
+  "cite_keys_live": 66,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 4,
+  "other_cite_cmds": 0,
+  "labels_live": 2,
+  "labels_outside_grammar": 1,
+  "refs_live": 109,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 11,
+  "float_envs": 3,
+  "cite_cmds_annotated": 12,
+  "cite_keys_annotated": 42,
+  "ids_annotated": 1,
+  "refs_annotated": 0,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 103,
+  "leaks_reverted": 6,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "Q_message_QPIR_H11.tex",
+   "line": 527,
+   "token": "@ref(PR1)",
+   "wrapper": "?",
+   "context": "\\multirow{2}{*}{Protocol~\\ref{PR1}}\t&\treal qubit \t\t&\t\\multirow{2}{*}{$2\\sff$ bits}"
+  },
+  {
+   "file": "Q_message_QPIR_H11.tex",
+   "line": 531,
+   "token": "@ref(PR2)",
+   "wrapper": "?",
+   "context": "\\multirow{2}{*}{Protocol~\\ref{PR2}}\t&\treal qudit \t\t&\t\\multirow{2}{*}{$2\\sff$ bits}"
+  },
+  {
+   "file": "Q_message_QPIR_H11.tex",
+   "line": 536,
+   "token": "@ref(PR3)",
+   "wrapper": "?",
+   "context": "\\multirow{2}{*}{Protocol~\\ref{PR3}}\t&\tqudit commutative\t&\t\\multirow{2}{*}{$2\\sff$ bits\t}"
+  },
+  {
+   "file": "Q_message_QPIR_H11.tex",
+   "line": 540,
+   "token": "@ref(PR4)",
+   "wrapper": "?",
+   "context": "\\multirow{3}{*}{Protocol~\\ref{PR4}}&\tqudit \t&\t$2\\sff$ bits\t\t&"
+  },
+  {
+   "file": "Q_message_QPIR_H11.tex",
+   "line": 1612,
+   "token": "@ref(PR2)",
+   "wrapper": "?",
+   "context": "as Answer of Protocol~\\ref{PR2} for $j=1,2,\\ldots, n$."
+  },
+  {
+   "file": "Q_message_QPIR_H11.tex",
+   "line": 1613,
+   "token": "@ref(PR4)",
+   "wrapper": "?",
+   "context": "\\item The servers perform the same operations on $A_j,A_j',B_j,B_j'$ as Answer 2 of Protocol~\\ref{PR4} for $j=1,2,\\ldots, n$."
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "S2",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 349,
+   "message": "identifier `S2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "S3",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 350,
+   "message": "identifier `S3` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "sec:prelim",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 351,
+   "message": "identifier `sec:prelim` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "SPR1",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 352,
+   "message": "identifier `SPR1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "sec:mix",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 352,
+   "message": "identifier `sec:mix` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "sec:conclusion",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 353,
+   "message": "identifier `sec:conclusion` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "tab:vis",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 514,
+   "message": "identifier `tab:vis` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR5",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 548,
+   "message": "identifier `PR5` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR6",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 555,
+   "message": "identifier `PR6` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR7",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 561,
+   "message": "identifier `PR7` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR4",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 567,
+   "message": "identifier `PR4` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR5",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 567,
+   "message": "identifier `PR5` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR7",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 570,
+   "message": "identifier `PR7` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "F1",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 573,
+   "message": "identifier `F1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR1",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 577,
+   "message": "identifier `PR1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR1",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 578,
+   "message": "identifier `PR1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR2",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 579,
+   "message": "identifier `PR2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR3",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 580,
+   "message": "identifier `PR3` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR2",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 598,
+   "message": "identifier `PR2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR3",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 598,
+   "message": "identifier `PR3` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR4",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 599,
+   "message": "identifier `PR4` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR2",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 607,
+   "message": "identifier `PR2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR3",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 607,
+   "message": "identifier `PR3` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR5",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 608,
+   "message": "identifier `PR5` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR2",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 612,
+   "message": "identifier `PR2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR3",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 612,
+   "message": "identifier `PR3` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR5",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 612,
+   "message": "identifier `PR5` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR6",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 613,
+   "message": "identifier `PR6` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR6",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 617,
+   "message": "identifier `PR6` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR7",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 618,
+   "message": "identifier `PR7` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR1",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 861,
+   "message": "identifier `PR1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR1",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 864,
+   "message": "identifier `PR1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR1",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 946,
+   "message": "identifier `PR1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR1",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 976,
+   "message": "identifier `PR1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR2",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1010,
+   "message": "identifier `PR2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR2",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1013,
+   "message": "identifier `PR2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR1",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1070,
+   "message": "identifier `PR1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR3",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1113,
+   "message": "identifier `PR3` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR3",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1116,
+   "message": "identifier `PR3` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR1",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1152,
+   "message": "identifier `PR1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR2",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1220,
+   "message": "identifier `PR2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR1",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1222,
+   "message": "identifier `PR1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR2",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1224,
+   "message": "identifier `PR2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR2",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1229,
+   "message": "identifier `PR2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR4",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1270,
+   "message": "identifier `PR4` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR4",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1273,
+   "message": "identifier `PR4` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR1",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1325,
+   "message": "identifier `PR1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR4",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1330,
+   "message": "identifier `PR4` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR4",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1332,
+   "message": "identifier `PR4` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR4",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1334,
+   "message": "identifier `PR4` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR4",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1335,
+   "message": "identifier `PR4` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR4",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1348,
+   "message": "identifier `PR4` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR4",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1350,
+   "message": "identifier `PR4` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR4",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1351,
+   "message": "identifier `PR4` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR4",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1367,
+   "message": "identifier `PR4` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "S6-H",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1374,
+   "message": "identifier `S6-H` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR4",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1374,
+   "message": "identifier `PR4` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR4",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1376,
+   "message": "identifier `PR4` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR4",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1378,
+   "message": "identifier `PR4` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR1",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1407,
+   "message": "identifier `PR1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR2",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1420,
+   "message": "identifier `PR2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR4",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1421,
+   "message": "identifier `PR4` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR2",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1428,
+   "message": "identifier `PR2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR5",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1453,
+   "message": "identifier `PR5` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR5",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1456,
+   "message": "identifier `PR5` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR5",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1547,
+   "message": "identifier `PR5` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR5",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1549,
+   "message": "identifier `PR5` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR5",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1558,
+   "message": "identifier `PR5` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR4",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1563,
+   "message": "identifier `PR4` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR5",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1563,
+   "message": "identifier `PR5` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR1",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1565,
+   "message": "identifier `PR1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR1",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1599,
+   "message": "identifier `PR1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR5",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1608,
+   "message": "identifier `PR5` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR2",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1621,
+   "message": "identifier `PR2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR6",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1645,
+   "message": "identifier `PR6` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR6",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1648,
+   "message": "identifier `PR6` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR5",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1658,
+   "message": "identifier `PR5` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "LPR5",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1658,
+   "message": "identifier `LPR5` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "append:decomp",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1818,
+   "message": "identifier `append:decomp` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR6",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1839,
+   "message": "identifier `PR6` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR4",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1840,
+   "message": "identifier `PR4` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR5",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1840,
+   "message": "identifier `PR5` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "append:decomp",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1842,
+   "message": "identifier `append:decomp` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR6",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1852,
+   "message": "identifier `PR6` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "append:decomp",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1857,
+   "message": "identifier `append:decomp` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR1",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1885,
+   "message": "identifier `PR1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR6",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1898,
+   "message": "identifier `PR6` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR6",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1903,
+   "message": "identifier `PR6` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR7",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1909,
+   "message": "identifier `PR7` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR6",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1912,
+   "message": "identifier `PR6` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR6",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1915,
+   "message": "identifier `PR6` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR7",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1916,
+   "message": "identifier `PR7` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR7",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1917,
+   "message": "identifier `PR7` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR6",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1918,
+   "message": "identifier `PR6` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR6",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1919,
+   "message": "identifier `PR6` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR7",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1920,
+   "message": "identifier `PR7` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR6",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1921,
+   "message": "identifier `PR6` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR7",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1924,
+   "message": "identifier `PR7` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR7",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1925,
+   "message": "identifier `PR7` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR6",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1926,
+   "message": "identifier `PR6` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "PR7",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1930,
+   "message": "identifier `PR7` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "theo:mix",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1942,
+   "message": "identifier `theo:mix` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "LPR7",
+   "file": "Q_message_QPIR_H11.xtex",
+   "line": 1943,
+   "message": "identifier `LPR7` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.002614,
+ "bibliography": {
+  "state": "complete",
+  "entries": 54
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

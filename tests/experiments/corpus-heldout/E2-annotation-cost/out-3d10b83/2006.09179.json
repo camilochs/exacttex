@@ -1,0 +1,85 @@
+{
+ "paper": "2006.09179",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 78704,
+   "chars_after": 78593,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 78704,
+ "chars_after": 78593,
+ "delta_pct": -0.14103476316324456,
+ "unrepaired": {
+  "chars_after": 78593,
+  "chars_before": 78704,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.057402,
+  "bibliography": {
+   "state": "complete",
+   "entries": 97
+  },
+  "errors": 0,
+  "advisories": 2,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.14103476316324456
+ },
+ "stats": {
+  "cite_cmds_live": 69,
+  "cite_keys_live": 142,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 7,
+  "other_cite_cmds": 0,
+  "labels_live": 37,
+  "labels_outside_grammar": 0,
+  "refs_live": 87,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 5,
+  "float_envs": 20,
+  "cite_cmds_annotated": 62,
+  "cite_keys_annotated": 117,
+  "ids_annotated": 37,
+  "refs_annotated": 85,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 2,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 224,
+   "token": "@ref(fig:maxes)",
+   "wrapper": "PC",
+   "context": "\\PC{As a final statistical analysis of the reconstructed images we show, in Fig.~\\ref{fig:maxes}, a scatter plot of the extreme values of the velocity (in panel"
+  },
+  {
+   "file": "main.tex",
+   "line": 381,
+   "token": "@ref(fig:TG)",
+   "wrapper": "PC",
+   "context": "\\PC{A first validation for the reconstruction of 2d slices of a simple random 3d Taylor-Green flow is shown in Fig. \\ref{fig:TG}. Being the flow differentiable "
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.057402,
+ "bibliography": {
+  "state": "complete",
+  "entries": 97
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

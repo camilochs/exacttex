@@ -1,0 +1,197 @@
+{
+ "paper": "2011.04207",
+ "main": "MMABS_01132016.tex",
+ "files": [
+  {
+   "file": "MMABS_01132016.tex",
+   "chars_before": 165732,
+   "chars_after": 165624,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 165732,
+ "chars_after": 165624,
+ "delta_pct": -0.06516544783143871,
+ "unrepaired": {
+  "chars_after": 165624,
+  "chars_before": 165732,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.020257,
+  "bibliography": {
+   "state": "complete",
+   "entries": 70
+  },
+  "errors": 0,
+  "advisories": 18,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.06516544783143871
+ },
+ "stats": {
+  "cite_cmds_live": 71,
+  "cite_keys_live": 71,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 26,
+  "labels_live": 36,
+  "labels_outside_grammar": 0,
+  "refs_live": 70,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 7,
+  "cite_cmds_annotated": 64,
+  "cite_keys_annotated": 64,
+  "ids_annotated": 36,
+  "refs_annotated": 59,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 18,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "MMABS_01132016.tex",
+   "line": 487,
+   "token": "@citep(Shao_1995)",
+   "wrapper": "?",
+   "context": "the sampling distribution of a moment estimator \\citep{Shao_1995}."
+  },
+  {
+   "file": "MMABS_01132016.tex",
+   "line": 489,
+   "token": "@cite(Horowitz_2001)",
+   "wrapper": "?",
+   "context": "sampling distribution of an estimator, see \\cite{Horowitz_2001}.}"
+  },
+  {
+   "file": "MMABS_01132016.tex",
+   "line": 734,
+   "token": "@cite(ankenman_nelson_staum_2010)",
+   "wrapper": "?",
+   "context": "\\textcolor{black}{\\cite{ankenman_nelson_staum_2010} demonstrate that"
+  },
+  {
+   "file": "MMABS_01132016.tex",
+   "line": 744,
+   "token": "@ref(eq.MSE1)",
+   "wrapper": "?",
+   "context": "the estimator~(\\ref{eq.MSE1}) with plug-in MLEs may sometimes"
+  },
+  {
+   "file": "MMABS_01132016.tex",
+   "line": 745,
+   "token": "@cite(DenHertog_2006)",
+   "wrapper": "?",
+   "context": "underestimate the prediction variance; see \\cite{DenHertog_2006}.}"
+  },
+  {
+   "file": "MMABS_01132016.tex",
+   "line": 777,
+   "token": "@cite(Santer_2003)",
+   "wrapper": "?",
+   "context": "see for instance \\cite{Santer_2003}. Kriging provides inference about"
+  },
+  {
+   "file": "MMABS_01132016.tex",
+   "line": 785,
+   "token": "@cite(Picheny_2010)",
+   "wrapper": "?",
+   "context": "(e.g., \\cite{Picheny_2010}). The success of this paradigm is not"
+  },
+  {
+   "file": "MMABS_01132016.tex",
+   "line": 808,
+   "token": "@ref(eq.CI_3)",
+   "wrapper": "?",
+   "context": "revised objective~(\\ref{eq.CI_3}) is connected to our"
+  },
+  {
+   "file": "MMABS_01132016.tex",
+   "line": 809,
+   "token": "@ref(eq.CI_2)",
+   "wrapper": "?",
+   "context": "objective~(\\ref{eq.CI_2}) through the assumption that the function"
+  },
+  {
+   "file": "MMABS_01132016.tex",
+   "line": 811,
+   "token": "@ref(eq.CI_3)",
+   "wrapper": "?",
+   "context": "delivers an interval satisfying~(\\ref{eq.CI_3}) will be a good"
+  },
+  {
+   "file": "MMABS_01132016.tex",
+   "line": 812,
+   "token": "@ref(eq.CI_2)",
+   "wrapper": "?",
+   "context": "approximation for a CI procedure satisfying~(\\ref{eq.CI_2}) if"
+  },
+  {
+   "file": "MMABS_01132016.tex",
+   "line": 1019,
+   "token": "@ref(eq.CI_3)",
+   "wrapper": "?",
+   "context": "\\textcolor{black}{for objective~(\\ref{eq.CI_3})}."
+  },
+  {
+   "file": "MMABS_01132016.tex",
+   "line": 1058,
+   "token": "@ref(thm:consistency)",
+   "wrapper": "?",
+   "context": "\\textcolor{black}{Theorem~\\ref{thm:consistency} shows that this interval"
+  },
+  {
+   "file": "MMABS_01132016.tex",
+   "line": 1059,
+   "token": "@ref(eq.CI_3)",
+   "wrapper": "?",
+   "context": "satisfies objective~(\\ref{eq.CI_3}) asymptotically.  We are"
+  },
+  {
+   "file": "MMABS_01132016.tex",
+   "line": 1061,
+   "token": "@cite(barton_nelson_xie_2011)",
+   "wrapper": "?",
+   "context": "limited (\\cite{barton_nelson_xie_2011} addressed the ample budget"
+  },
+  {
+   "file": "MMABS_01132016.tex",
+   "line": 1062,
+   "token": "@ref(thm:consistency)",
+   "wrapper": "?",
+   "context": "case), so the consistency result in Theorem~\\ref{thm:consistency} is"
+  },
+  {
+   "file": "MMABS_01132016.tex",
+   "line": 1067,
+   "token": "@ref(sec:empirical)",
+   "wrapper": "?",
+   "context": "Section~\\ref{sec:empirical}, $(\\tau^2, \\pmb{\\theta}, C)$ must be estimated,"
+  },
+  {
+   "file": "MMABS_01132016.tex",
+   "line": 1469,
+   "token": "@ref(eq.CI_2)",
+   "wrapper": "?",
+   "context": "by~(\\ref{eq.CI_2}) because this is the objective desired in practice.}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.020257,
+ "bibliography": {
+  "state": "complete",
+  "entries": 70
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,131 @@
+{
+ "paper": "2207.00495",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 8,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/introduction.tex",
+   "converted": true,
+   "citations": 45,
+   "citation_keys": 60,
+   "ids": 6,
+   "refs": 6,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/karma.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 2,
+   "refs": 5,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/model.tex",
+   "converted": true,
+   "citations": 6,
+   "citation_keys": 6,
+   "ids": 28,
+   "refs": 19,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "sections/strategymodeling.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 6,
+   "refs": 11,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/numerical.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 4,
+   "ids": 13,
+   "refs": 19,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/computation.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 3,
+   "refs": 1,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "sections/alpha1.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 4,
+   "refs": 6,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 1,
+  "a star or an optional argument keeps the citation as written": 5
+ },
+ "check_exit": 0,
+ "coverage": 0.025948,
+ "bibliography": {
+  "state": "complete",
+  "entries": 114
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "sections/introduction.tex": "identical",
+  "sections/karma.tex": "identical",
+  "sections/model.tex": "identical",
+  "sections/strategymodeling.tex": "identical",
+  "sections/numerical.tex": "identical",
+  "sections/conclusion.tex": "identical",
+  "sections/computation.tex": "identical",
+  "sections/alpha1.tex": "identical"
+ }
+}

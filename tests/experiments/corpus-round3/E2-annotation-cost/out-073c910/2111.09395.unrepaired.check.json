@@ -1,0 +1,36 @@
+{
+ "coverage": 0.031071,
+ "bibliography": {
+  "state": "complete",
+  "entries": 54
+ },
+ "diagnostics": [
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "section",
+   "name": "sec:portfolio_allocation",
+   "span": {
+    "file": "sections/Section6-DemoApplication.xtex",
+    "offset": 32013,
+    "length": 29,
+    "line": 430,
+    "column": 1
+   },
+   "message": "identifier `sec:portfolio_allocation` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "sections/Section6-DemoApplication.xtex",
+      "offset": 27409,
+      "length": 29,
+      "line": 407,
+      "column": 1
+     }
+    }
+   ]
+  }
+ ]
+}

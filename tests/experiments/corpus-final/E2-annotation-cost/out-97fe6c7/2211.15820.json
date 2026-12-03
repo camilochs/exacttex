@@ -1,0 +1,277 @@
+{
+ "paper": "2211.15820",
+ "main": "Quartic_twist_theory_EGV_rev.tex",
+ "files": [
+  {
+   "file": "Quartic_twist_theory_EGV_rev.tex",
+   "chars_before": 105765,
+   "chars_after": 105549,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 105765,
+ "chars_after": 105549,
+ "delta_pct": -0.20422635087221672,
+ "unrepaired": {
+  "chars_after": 105534,
+  "chars_before": 105765,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.037986,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "the document declares no bibliography"
+  },
+  "errors": 0,
+  "advisories": 25,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.21840873634945399
+ },
+ "stats": {
+  "cite_cmds_live": 83,
+  "cite_keys_live": 98,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 77,
+  "labels_outside_grammar": 0,
+  "refs_live": 28,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 82,
+  "float_envs": 11,
+  "cite_cmds_annotated": 69,
+  "cite_keys_annotated": 84,
+  "ids_annotated": 72,
+  "refs_annotated": 20,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 27,
+  "revert_rounds": 2,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "Quartic_twist_theory_EGV_rev.tex",
+   "line": 383,
+   "token": "@id(eq:lambda_definition)",
+   "wrapper": "?",
+   "context": "\\label{eq:lambda_definition}"
+  },
+  {
+   "file": "Quartic_twist_theory_EGV_rev.tex",
+   "line": 485,
+   "token": "@cite(davidson:chiral)",
+   "wrapper": "caption",
+   "context": "\\caption{Best fit of the data shown in Fig.~3 of \\cite{davidson:chiral} with the solution $\\beta_\\lambda$ to \\eqref{eq:EL_bulk_clcs} for $k_{3}=8.7$ taken from "
+  },
+  {
+   "file": "Quartic_twist_theory_EGV_rev.tex",
+   "line": 501,
+   "token": "@ref(sec:fits)",
+   "wrapper": "nigh",
+   "context": "\\nigh{The details of our fit are given in Appendix~\\ref{sec:fits}. Here we just heed that ours differs from the fit performed in \\cite{davidson:chiral} (blue cu"
+  },
+  {
+   "file": "Quartic_twist_theory_EGV_rev.tex",
+   "line": 501,
+   "token": "@cite(davidson:chiral)",
+   "wrapper": "?",
+   "context": "\\nigh{The details of our fit are given in Appendix~\\ref{sec:fits}. Here we just heed that ours differs from the fit performed in \\cite{davidson:chiral} (blue cu"
+  },
+  {
+   "file": "Quartic_twist_theory_EGV_rev.tex",
+   "line": 501,
+   "token": "@ref(fig:estimate)",
+   "wrapper": "?",
+   "context": "\\nigh{The details of our fit are given in Appendix~\\ref{sec:fits}. Here we just heed that ours differs from the fit performed in \\cite{davidson:chiral} (blue cu"
+  },
+  {
+   "file": "Quartic_twist_theory_EGV_rev.tex",
+   "line": 501,
+   "token": "@cite(zhou:elasticity_2012)",
+   "wrapper": "?",
+   "context": "\\nigh{The details of our fit are given in Appendix~\\ref{sec:fits}. Here we just heed that ours differs from the fit performed in \\cite{davidson:chiral} (blue cu"
+  },
+  {
+   "file": "Quartic_twist_theory_EGV_rev.tex",
+   "line": 501,
+   "token": "@cite(davidson:chiral)",
+   "wrapper": "?",
+   "context": "\\nigh{The details of our fit are given in Appendix~\\ref{sec:fits}. Here we just heed that ours differs from the fit performed in \\cite{davidson:chiral} (blue cu"
+  },
+  {
+   "file": "Quartic_twist_theory_EGV_rev.tex",
+   "line": 503,
+   "token": "@cite(zhou:elasticity_2012)",
+   "wrapper": "?",
+   "context": "We have also explored the consequences of taking $k_3=8.7$ as in \\cite{zhou:elasticity_2012} and $\\lambda=0$: the best fit of the data in Fig.~\\ref{fig:estimate"
+  },
+  {
+   "file": "Quartic_twist_theory_EGV_rev.tex",
+   "line": 503,
+   "token": "@ref(fig:estimate)",
+   "wrapper": "?",
+   "context": "We have also explored the consequences of taking $k_3=8.7$ as in \\cite{zhou:elasticity_2012} and $\\lambda=0$: the best fit of the data in Fig.~\\ref{fig:estimate"
+  },
+  {
+   "file": "Quartic_twist_theory_EGV_rev.tex",
+   "line": 505,
+   "token": "@ref(fig:estimate)",
+   "wrapper": "nigh",
+   "context": "\\nigh{As shown in Fig.~\\ref{fig:estimate}, for this particular experiment, the fits for the two theories compared here are hardly discernible. Both theories and"
+  },
+  {
+   "file": "Quartic_twist_theory_EGV_rev.tex",
+   "line": 507,
+   "token": "@cite(davidson:chiral)",
+   "wrapper": "?",
+   "context": "The papers \\cite{davidson:chiral} and \\cite{nayani:spontaneous} have provided estimates of the ratio $K_{24}/K_{33}$ for SSY. To compare these estimates to ours"
+  },
+  {
+   "file": "Quartic_twist_theory_EGV_rev.tex",
+   "line": 507,
+   "token": "@cite(nayani:spontaneous)",
+   "wrapper": "?",
+   "context": "The papers \\cite{davidson:chiral} and \\cite{nayani:spontaneous} have provided estimates of the ratio $K_{24}/K_{33}$ for SSY. To compare these estimates to ours"
+  },
+  {
+   "file": "Quartic_twist_theory_EGV_rev.tex",
+   "line": 509,
+   "token": "@id(eq:conversion)",
+   "wrapper": "?",
+   "context": "\\label{eq:conversion}"
+  },
+  {
+   "file": "Quartic_twist_theory_EGV_rev.tex",
+   "line": 512,
+   "token": "@cite(davidson:chiral)",
+   "wrapper": "?",
+   "context": "where $K'_{24}$ and $K''_{24}$ are the saddle-splay constants according to \\cite{davidson:chiral} and \\cite{nayani:spontaneous}, respectively. Thus, $K'_{24}/K_"
+  },
+  {
+   "file": "Quartic_twist_theory_EGV_rev.tex",
+   "line": 512,
+   "token": "@cite(nayani:spontaneous)",
+   "wrapper": "?",
+   "context": "where $K'_{24}$ and $K''_{24}$ are the saddle-splay constants according to \\cite{davidson:chiral} and \\cite{nayani:spontaneous}, respectively. Thus, $K'_{24}/K_"
+  },
+  {
+   "file": "Quartic_twist_theory_EGV_rev.tex",
+   "line": 623,
+   "token": "@id(sec:fits)",
+   "wrapper": "?",
+   "context": "\\section{Data fitting}\\label{sec:fits}"
+  },
+  {
+   "file": "Quartic_twist_theory_EGV_rev.tex",
+   "line": 624,
+   "token": "@cite(davidson:chiral)",
+   "wrapper": "?",
+   "context": "In the experiment performed in \\cite{davidson:chiral} that we try to interpret with our theory, the capillary's radius  $R=45.3\\,\\mu\\mathrm{m}$ was determined w"
+  },
+  {
+   "file": "Quartic_twist_theory_EGV_rev.tex",
+   "line": 634,
+   "token": "@ref(fig:estimate)",
+   "wrapper": "?",
+   "context": "Hence the red bar representing each $\\beta_i$ in Fig.~\\ref{fig:estimate}."
+  },
+  {
+   "file": "Quartic_twist_theory_EGV_rev.tex",
+   "line": 640,
+   "token": "@id(fig:fitting)",
+   "wrapper": "?",
+   "context": "\\label{fig:fitting}"
+  },
+  {
+   "file": "Quartic_twist_theory_EGV_rev.tex",
+   "line": 644,
+   "token": "@id(eq:error_definition)",
+   "wrapper": "?",
+   "context": "\\label{eq:error_definition}"
+  },
+  {
+   "file": "Quartic_twist_theory_EGV_rev.tex",
+   "line": 647,
+   "token": "@ref(fig:fitting)",
+   "wrapper": "?",
+   "context": "where the sum is extended to all collected data. In Fig.~\\ref{fig:fitting}, $\\mathsf{E}$ is plotted as a function of $\\lambda$ for several values of $k_{24}$."
+  },
+  {
+   "file": "Quartic_twist_theory_EGV_rev.tex",
+   "line": 648,
+   "token": "@ref(fig:estimate)",
+   "wrapper": "?",
+   "context": "The minimum of $\\mathsf{E}$ is attained for $k_{24}=32.5$ and $\\lambda=0.142$; its value is $\\mathsf{E}_\\mathrm{min}=0.263$. The corresponding function $\\beta_\\"
+  },
+  {
+   "file": "Quartic_twist_theory_EGV_rev.tex",
+   "line": 648,
+   "token": "@cite(davidson:chiral)",
+   "wrapper": "?",
+   "context": "The minimum of $\\mathsf{E}$ is attained for $k_{24}=32.5$ and $\\lambda=0.142$; its value is $\\mathsf{E}_\\mathrm{min}=0.263$. The corresponding function $\\beta_\\"
+  },
+  {
+   "file": "Quartic_twist_theory_EGV_rev.tex",
+   "line": 648,
+   "token": "@ref(fig:estimate)",
+   "wrapper": "?",
+   "context": "The minimum of $\\mathsf{E}$ is attained for $k_{24}=32.5$ and $\\lambda=0.142$; its value is $\\mathsf{E}_\\mathrm{min}=0.263$. The corresponding function $\\beta_\\"
+  },
+  {
+   "file": "Quartic_twist_theory_EGV_rev.tex",
+   "line": 775,
+   "token": "@cite(davidson:erratum)",
+   "wrapper": "?",
+   "context": "{note} {see also {E}rratum \\cite{davidson:erratum} and {S}upplementary"
+  },
+  {
+   "file": "Quartic_twist_theory_EGV_rev.tex",
+   "line": 1253,
+   "token": "@cite(virga:drops_reprinted)",
+   "wrapper": "?",
+   "context": "\\cite{virga:drops_reprinted}}\\BibitemShut {NoStop}%"
+  },
+  {
+   "file": "Quartic_twist_theory_EGV_rev.tex",
+   "line": 485,
+   "token": "@cite(davidson:chiral)",
+   "wrapper": "caption",
+   "context": "\\caption{Best fit of the data shown in Fig.~3 of \\cite{davidson:chiral} with the solution $\\beta_\\lambda$ to \\eqref{eq:EL_bulk_clcs} for $k_{3}=8.7$ taken from "
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.037772,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "the document declares no bibliography"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "Quartic_twist_theory_EGV_rev.xtex",
+    "offset": 7026,
+    "length": 87,
+    "line": 126,
+    "column": 67
+   },
+   "message": "citation checking unavailable: the document declares no bibliography",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

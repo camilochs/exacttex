@@ -1,0 +1,181 @@
+{
+ "coverage": 0.054573,
+ "bibliography": {
+  "state": "complete",
+  "entries": 805
+ },
+ "diagnostics": [
+  {
+   "code": "XT1020",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "appendix",
+   "name": "code:polygon",
+   "span": {
+    "file": "06-Discussion.xtex",
+    "offset": 30005,
+    "length": 8,
+    "line": 79,
+    "column": 179
+   },
+   "message": "prose says `Appendix` but `code:polygon` is a figure",
+   "related": [
+    {
+     "message": "figure declared here",
+     "span": {
+      "file": "08-Appendix.xtex",
+      "offset": 8322,
+      "length": 12,
+      "line": 167,
+      "column": 9
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1020",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "appendix",
+   "name": "code:modulo",
+   "span": {
+    "file": "05-Evaluation.xtex",
+    "offset": 900,
+    "length": 8,
+    "line": 12,
+    "column": 507
+   },
+   "message": "prose says `Appendix` but `code:modulo` is a figure",
+   "related": [
+    {
+     "message": "figure declared here",
+     "span": {
+      "file": "08-Appendix.xtex",
+      "offset": 6094,
+      "length": 11,
+      "line": 141,
+      "column": 9
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1020",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "appendix",
+   "name": "code:extractKthBit",
+   "span": {
+    "file": "05-Evaluation.xtex",
+    "offset": 964,
+    "length": 8,
+    "line": 12,
+    "column": 571
+   },
+   "message": "prose says `Appendix` but `code:extractKthBit` is a figure",
+   "related": [
+    {
+     "message": "figure declared here",
+     "span": {
+      "file": "08-Appendix.xtex",
+      "offset": 7445,
+      "length": 18,
+      "line": 154,
+      "column": 9
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1020",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "appendix",
+   "name": "code:polygon",
+   "span": {
+    "file": "03-Related-Work.xtex",
+    "offset": 17656,
+    "length": 8,
+    "line": 57,
+    "column": 1210
+   },
+   "message": "prose says `Appendix` but `code:polygon` is a figure",
+   "related": [
+    {
+     "message": "figure declared here",
+     "span": {
+      "file": "08-Appendix.xtex",
+      "offset": 8322,
+      "length": 12,
+      "line": 167,
+      "column": 9
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "eIDAS2023openletter",
+   "span": {
+    "file": "01-Introduction.xtex",
+    "offset": 10361,
+    "length": 19,
+    "line": 29,
+    "column": 1572
+   },
+   "message": "citation key `eIDAS2023openletter` is in no `.bib` this document declares, and `main.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "08-Appendix.xtex",
+    "offset": 1178,
+    "length": 19,
+    "line": 29,
+    "column": 17
+   },
+   "message": "`@id(fig:credential)` is inside an argument of `\\subcaption`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "08-Appendix.xtex",
+    "offset": 2221,
+    "length": 18,
+    "line": 61,
+    "column": 17
+   },
+   "message": "`@id(fig:meta_tree)` is inside an argument of `\\subcaption`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "08-Appendix.xtex",
+    "offset": 3257,
+    "length": 21,
+    "line": 93,
+    "column": 17
+   },
+   "message": "`@id(fig:content_tree)` is inside an argument of `\\subcaption`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

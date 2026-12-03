@@ -1,0 +1,78 @@
+{
+ "paper": "1805.04646",
+ "main": "sigma18-118.tex",
+ "files": [
+  {
+   "file": "sigma18-118.tex",
+   "chars_before": 50367,
+   "chars_after": 50310,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 50367,
+ "chars_after": 50310,
+ "delta_pct": -0.11316933706593603,
+ "unrepaired": {
+  "chars_after": 50310,
+  "chars_before": 50367,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.009958,
+  "bibliography": {
+   "state": "complete",
+   "entries": 11
+  },
+  "errors": 0,
+  "advisories": 1,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.11316933706593603
+ },
+ "stats": {
+  "cite_cmds_live": 30,
+  "cite_keys_live": 31,
+  "cite_with_optarg_or_star": 7,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 20,
+  "labels_outside_grammar": 1,
+  "refs_live": 11,
+  "refs_outside_grammar": 1,
+  "other_ref_cmds": 11,
+  "float_envs": 0,
+  "cite_cmds_annotated": 23,
+  "cite_keys_annotated": 24,
+  "ids_annotated": 19,
+  "refs_annotated": 9,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 1,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "sigma18-118.tex",
+   "line": 363,
+   "token": "@ref(homothm)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorem~\\ref{homothm}]For $Z\\in\\mathscr{N}^p_{\\epsilon}(X,n)$, $\\partial Z$ only lives in $X\\times\\partial^{\\infty}_n\\Box^n$ by definitio"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.009958,
+ "bibliography": {
+  "state": "complete",
+  "entries": 11
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,106 @@
+{
+ "paper": "2111.09395",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 6,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/Section1-Introduction.tex",
+   "converted": true,
+   "citations": 16,
+   "citation_keys": 18,
+   "ids": 1,
+   "refs": 1,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "sections/Section2-ExistingWorks.tex",
+   "converted": true,
+   "citations": 14,
+   "citation_keys": 14,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "sections/Section3-Architecture.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 0,
+   "refs": 3,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/Section3-ElegantRLAgent.tex",
+   "converted": true,
+   "citations": 17,
+   "citation_keys": 18,
+   "ids": 4,
+   "refs": 6,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "sections/Section3-Environment.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 6,
+   "ids": 1,
+   "refs": 2,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/Section6-DemoApplication.tex",
+   "converted": true,
+   "citations": 34,
+   "citation_keys": 35,
+   "ids": 8,
+   "refs": 10,
+   "imports": 0,
+   "left": 4,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 5,
+  "the identifier is outside the grammar's ident": 3
+ },
+ "check_exit": 1,
+ "coverage": 0.031071,
+ "bibliography": {
+  "state": "complete",
+  "entries": 54
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "sec:portfolio_allocation",
+   "file": "sections/Section6-DemoApplication.xtex",
+   "line": 430,
+   "message": "identifier `sec:portfolio_allocation` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

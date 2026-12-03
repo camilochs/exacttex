@@ -1,0 +1,393 @@
+{
+ "coverage": 0.046399,
+ "bibliography": {
+  "state": "complete",
+  "entries": 233
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main.xtex",
+    "offset": 42406,
+    "length": 26,
+    "line": 615,
+    "column": 70
+   },
+   "message": "`@citep(ref:sutskever:2013)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main.xtex",
+    "offset": 42505,
+    "length": 26,
+    "line": 616,
+    "column": 70
+   },
+   "message": "`@citep(ref:sutskever:2013)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main.xtex",
+    "offset": 42703,
+    "length": 26,
+    "line": 618,
+    "column": 70
+   },
+   "message": "`@citep(ref:sutskever:2013)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main.xtex",
+    "offset": 42901,
+    "length": 22,
+    "line": 620,
+    "column": 70
+   },
+   "message": "`@citep(ref:duchi:2011)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main.xtex",
+    "offset": 43099,
+    "length": 23,
+    "line": 622,
+    "column": 70
+   },
+   "message": "`@citep(ref:hinton:2012)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main.xtex",
+    "offset": 43396,
+    "length": 23,
+    "line": 625,
+    "column": 70
+   },
+   "message": "`@citep(ref:zeiler:2012)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main.xtex",
+    "offset": 43693,
+    "length": 23,
+    "line": 628,
+    "column": 70
+   },
+   "message": "`@citep(ref:kingma:2014)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main.xtex",
+    "offset": 44089,
+    "length": 20,
+    "line": 632,
+    "column": 70
+   },
+   "message": "`@citep(ref:van:2010)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main.xtex",
+    "offset": 44782,
+    "length": 23,
+    "line": 639,
+    "column": 70
+   },
+   "message": "`@citep(ref:mezura:2006)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main.xtex",
+    "offset": 45277,
+    "length": 24,
+    "line": 644,
+    "column": 70
+   },
+   "message": "`@citep(ref:lambora:2019)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main.xtex",
+    "offset": 47809,
+    "length": 23,
+    "line": 679,
+    "column": 166
+   },
+   "message": "`@citep(ref:fisher:1936)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main.xtex",
+    "offset": 48004,
+    "length": 24,
+    "line": 680,
+    "column": 166
+   },
+   "message": "`@citep(ref:bohanec:1988)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main.xtex",
+    "offset": 48199,
+    "length": 22,
+    "line": 681,
+    "column": 166
+   },
+   "message": "`@citep(ref:waugh:1995)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main.xtex",
+    "offset": 48394,
+    "length": 23,
+    "line": 682,
+    "column": 166
+   },
+   "message": "`@citep(ref:cortez:2009)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main.xtex",
+    "offset": 48589,
+    "length": 26,
+    "line": 683,
+    "column": 166
+   },
+   "message": "`@citep(ref:schlimmer:1987)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main.xtex",
+    "offset": 48784,
+    "length": 21,
+    "line": 684,
+    "column": 166
+   },
+   "message": "`@citep(ref:moro:2014)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main.xtex",
+    "offset": 48979,
+    "length": 23,
+    "line": 685,
+    "column": 166
+   },
+   "message": "`@citep(ref:strack:2014)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main.xtex",
+    "offset": 49553,
+    "length": 25,
+    "line": 699,
+    "column": 148
+   },
+   "message": "`@citep(ref:cassotti:2015)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main.xtex",
+    "offset": 49729,
+    "length": 25,
+    "line": 700,
+    "column": 148
+   },
+   "message": "`@citep(ref:harrison:1978)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main.xtex",
+    "offset": 49905,
+    "length": 23,
+    "line": 701,
+    "column": 148
+   },
+   "message": "`@citep(ref:cortez:2007)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main.xtex",
+    "offset": 50081,
+    "length": 23,
+    "line": 702,
+    "column": 148
+   },
+   "message": "`@citep(ref:cortez:2008)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main.xtex",
+    "offset": 50257,
+    "length": 23,
+    "line": 703,
+    "column": 148
+   },
+   "message": "`@citep(ref:tsanas:2009)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main.xtex",
+    "offset": 50433,
+    "length": 19,
+    "line": 704,
+    "column": 148
+   },
+   "message": "`@citep(ref:de:2008)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "citep",
+   "span": {
+    "file": "main.xtex",
+    "offset": 50609,
+    "length": 23,
+    "line": 705,
+    "column": 148
+   },
+   "message": "`@citep(ref:fanaee:2014)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

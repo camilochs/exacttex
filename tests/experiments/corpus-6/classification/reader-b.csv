@@ -1,0 +1,44 @@
+item,verdict,reason
+1,defect,paper.tex:657 label fig: sits in a table environment (begin at line 652)
+2,defect,main.tex:160 cites {13}; main.bbl has no bibitem{13} and no .bib is shipped
+3,defect,RLMI_arXiv.tex:245 refs Info-BackGroud-EstMethod; no such label anywhere in the source
+4,not a defect,mainfinal.tex:304 defines \label {eq:ga2} (space after \label is harmless)
+5,defect,main.tex:1587 says Section~\ref{alg:generalise-sbad} but the label is in an algorithm environment (line 309)
+6,not a defect,mainfinal.tex:287 defines \label {eq:generalg} (space after \label is harmless)
+7,defect,"Manuscript.tex:345 (equation) and :836 (table) both define \label{PCM}, uncommented"
+8,defect,experiments.tex:57 and :87 both define \label{fig:Ackley}; file is \input in main.tex:69
+9,defect,itkSSLIC.tex:420 and :443 both define \label{fig:a}
+10,defect,eccv2020submission.tex:406 label tab:funit is inside a figure environment (336-407)
+11,defect,mainfinal.tex:481 and :497 both define \label{eq:36}
+12,defect,mainText.tex:1040 label eq:numericalResults follows \subsection{Numerical Results}
+13,defect,SBM.tex:270 label alg:NGSC is inside figure* (226-271) and the text calls it Figure (line 281); prefix names an algorithm
+14,defect,ARPS_methodology.tex:497 and :615 both define \label{sec:arima}
+15,defect,mainText.tex:650 label eq:measErrors follows \subsection{Measurement Errors}
+16,defect,mainfinal.tex:827 and :878 both define \label{appendix17}
+17,not a defect,mainfinal.tex:300 defines \label {eq:ga} (space after \label is harmless)
+18,defect,root.tex:348 cites he2023point; root.bbl has no such entry and ref.bib is not shipped
+19,not a defect,mainfinal.tex:143 defines \label {eq:vsc_single} (space after \label is harmless)
+20,not a defect,mainfinal.tex:247 defines \label {eq:deltar} (space after \label is harmless)
+21,defect,access_Arxiv.tex:344 and :458 both define \label{key}
+22,defect,mainText.tex:894 label eq:covarianceSettings follows \subsection (line 893)
+23,defect,evaluation.tex:159 writes Table~\ref{fig:reversedtriggers} but the label is in a figure caption (appendix.tex:178)
+24,defect,flowshop-percolation.tex:1338 and :1382 both define \label{eq38}
+25,defect,mainText.tex:1103 label eq:gravityFieldScience follows \subsection (line 1102)
+26,not a defect,Manuscript.tex:881 Tab.\ref{PCM}: the label in effect is the table at :836 (the equation at :345 is the separate duplicate in item 7)
+27,defect,experiments.tex:73 and :80 both define \label{fig:Booth}
+28,not a defect,compositional.bib:386 defines wadoux2021; BibTeX keys match case-insensitively
+29,defect,"paper.tex:102, :125, :156 (and more) all define \label{eq:3}"
+30,defect,main.tex:187 and :195 both define \label{gt621}
+31,defect,itkSSLIC.tex:425 and :448 both define \label{fig:b}
+32,defect,main.tex:211 writes Section~\ref{model} but label model is on a figure caption (line 292)
+33,defect,main.tex:162 and :204 both define \label{cor2}
+34,not a defect,compositional.bib:1258 defines zhang2013; BibTeX keys match case-insensitively
+35,defect,main_text.tex:141 and :251 both define \label{eq4}
+36,defect,99_appendix.tex:836 writes Fig.~\ref{tab:trigger_accuracy_1} but label is in a table* (line 926)
+37,not a defect,mainfinal.tex:294 defines \label {eq:gs} (space after \label is harmless)
+38,defect,1_introduction.tex:10 and 3_method.tex:44 both define \label{fig:slack_dist}; both \input in root.tex
+39,defect,mainfinal.tex:888 and :910 both define \label{eq:lambdaa2}
+40,not a defect,main.bbl:34 provides \harvarditem{Glickman}{1999}{Glicko}; refs.bib has GLICKO
+41,defect,main.tex:188 cites {24}; main.bbl has no bibitem{24}
+42,defect,coincidence_detection.tex:1257 label sec:LIFspikessimulation is in a figure caption
+43,not a defect,mainfinal.tex:274 defines \label {eq:current} (space after \label is harmless)

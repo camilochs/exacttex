@@ -1,0 +1,25 @@
+{
+ "coverage": 0.027317,
+ "bibliography": {
+  "state": "complete",
+  "entries": 188
+ },
+ "diagnostics": [
+  {
+   "code": "XT2003",
+   "severity": "advisory",
+   "blame": "xtex-construct",
+   "entity": "citation",
+   "name": "Zhao2016",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 28816,
+    "length": 8,
+    "line": 166,
+    "column": 5186
+   },
+   "message": "citation key `Zhao2016` is in no `.bib` this document declares, and `paper.bbl` defines it: the citation prints until BibTeX runs again",
+   "related": []
+  }
+ ]
+}

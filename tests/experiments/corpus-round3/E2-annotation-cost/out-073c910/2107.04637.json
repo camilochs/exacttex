@@ -1,0 +1,134 @@
+{
+ "paper": "2107.04637",
+ "main": "LiWei21.tex",
+ "files": [
+  {
+   "file": "LiWei21.tex",
+   "chars_before": 74652,
+   "chars_after": 74493,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 74652,
+ "chars_after": 74493,
+ "delta_pct": -0.21298826555216202,
+ "unrepaired": {
+  "chars_after": 74472,
+  "chars_before": 74652,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.030387,
+  "bibliography": {
+   "state": "complete",
+   "entries": 24
+  },
+  "errors": 4,
+  "advisories": 0,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.24111879119112684
+ },
+ "stats": {
+  "cite_cmds_live": 45,
+  "cite_keys_live": 70,
+  "cite_with_optarg_or_star": 7,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 60,
+  "labels_outside_grammar": 0,
+  "refs_live": 76,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 17,
+  "float_envs": 1,
+  "cite_cmds_annotated": 38,
+  "cite_keys_annotated": 63,
+  "ids_annotated": 53,
+  "refs_annotated": 76,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 7,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [
+  {
+   "code": "XT1001",
+   "name": "eq:P2mn",
+   "file": "LiWei21.xtex",
+   "line": 174,
+   "message": "identifier `eq:P2mn` is already declared",
+   "classification": "real: \\label{eq:P2mn} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:D",
+   "file": "LiWei21.xtex",
+   "line": 667,
+   "message": "identifier `eq:D` is already declared",
+   "classification": "real: \\label{eq:D} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:kerI",
+   "file": "LiWei21.xtex",
+   "line": 746,
+   "message": "identifier `eq:kerI` is already declared",
+   "classification": "real: \\label{eq:kerI} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:w",
+   "file": "LiWei21.xtex",
+   "line": 296,
+   "message": "identifier `eq:w` is already declared by a `\\label{eq:w}` in the source",
+   "classification": "real: \\label{eq:w} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:D",
+   "file": "LiWei21.xtex",
+   "line": 111,
+   "message": "identifier `eq:D` is already declared by a `\\label{eq:D}` in the source",
+   "classification": "real: \\label{eq:D} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:P2mn",
+   "file": "LiWei21.xtex",
+   "line": 170,
+   "message": "identifier `eq:P2mn` is already declared by a `\\label{eq:P2mn}` in the source",
+   "classification": "real: \\label{eq:P2mn} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:kerI",
+   "file": "LiWei21.xtex",
+   "line": 342,
+   "message": "identifier `eq:kerI` is already declared by a `\\label{eq:kerI}` in the source",
+   "classification": "real: \\label{eq:kerI} appears 2x in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.029372,
+ "bibliography": {
+  "state": "complete",
+  "entries": 24
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,31 @@
+{
+ "paper": "2301.01286",
+ "main": "main.tex",
+ "exit": 0,
+ "secs": 4.1,
+ "pdf": true,
+ "log": true,
+ "shipped_bbl": true,
+ "latex_errors": 0,
+ "undefined_references": [],
+ "undefined_citations": [],
+ "labels_defined_twice": [
+  "fig:darts_norm"
+ ],
+ "aux_labels": {
+  "figure:methodology_acc": "figure.caption.1",
+  "fig:darts_norm": "figure.caption.4",
+  "fig:convnext_norm": "figure.caption.2",
+  "fig:newconv_norm": "figure.caption.2",
+  "fig:convblk": "figure.caption.2",
+  "darts_invBN_conv_size": "equation.1",
+  "eq:bottleneck_eq": "equation.2",
+  "tab:comparison": "table.caption.5",
+  "fig:arch-weights1": "figure.caption.3",
+  "fig:genotype": "figure.caption.4",
+  "fig:darts_red": "figure.caption.4",
+  "fig:proposed_genotype_blk": "figure.caption.4",
+  "fig:GradCAM": "figure.caption.6",
+  "fig:arch-weights": "figure.caption.7"
+ }
+}

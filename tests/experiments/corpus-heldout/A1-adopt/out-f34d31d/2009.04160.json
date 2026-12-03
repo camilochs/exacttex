@@ -1,0 +1,44 @@
+{
+ "paper": "2009.04160",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 24,
+   "citation_keys": 25,
+   "ids": 13,
+   "refs": 15,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 1,
+ "coverage": 0.031951,
+ "bibliography": {
+  "state": "complete",
+  "entries": 20
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "fig:",
+   "file": "main.xtex",
+   "line": 224,
+   "message": "identifier `fig:` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:",
+   "file": "main.xtex",
+   "line": 250,
+   "message": "identifier `fig:` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

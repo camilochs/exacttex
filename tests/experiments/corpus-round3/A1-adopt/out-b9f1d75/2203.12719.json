@@ -1,0 +1,191 @@
+{
+ "paper": "2203.12719",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 13,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tex/plots.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tex/abbrev.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tex/macro.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tex/intro.tex",
+   "converted": true,
+   "citations": 6,
+   "citation_keys": 6,
+   "ids": 2,
+   "refs": 0,
+   "imports": 0,
+   "left": 5,
+   "reason": ""
+  },
+  {
+   "file": "tex/related.tex",
+   "converted": true,
+   "citations": 26,
+   "citation_keys": 26,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 7,
+   "reason": ""
+  },
+  {
+   "file": "tex/method.tex",
+   "converted": true,
+   "citations": 15,
+   "citation_keys": 15,
+   "ids": 7,
+   "refs": 0,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "tex/exp-setup.tex",
+   "converted": true,
+   "citations": 23,
+   "citation_keys": 24,
+   "ids": 2,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tex/exp-analysis.tex",
+   "converted": true,
+   "citations": 14,
+   "citation_keys": 14,
+   "ids": 5,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tex/exp-bench.tex",
+   "converted": true,
+   "citations": 20,
+   "citation_keys": 20,
+   "ids": 5,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tex/exp-ablation.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 2,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tex/conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tex/acknowledgments.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tex/supp.tex",
+   "converted": true,
+   "citations": 43,
+   "citation_keys": 45,
+   "ids": 13,
+   "refs": 2,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 11,
+  "\\input is converted in the root file only": 4
+ },
+ "check_exit": 0,
+ "coverage": 0.037232,
+ "bibliography": {
+  "state": "complete",
+  "entries": 93
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "tex/plots.tex": "identical",
+  "tex/abbrev.tex": "identical",
+  "tex/macro.tex": "identical",
+  "tex/intro.tex": "identical",
+  "tex/related.tex": "identical",
+  "tex/method.tex": "identical",
+  "tex/exp-setup.tex": "identical",
+  "tex/exp-analysis.tex": "identical",
+  "tex/exp-bench.tex": "identical",
+  "tex/exp-ablation.tex": "identical",
+  "tex/conclusion.tex": "identical",
+  "tex/acknowledgments.tex": "identical",
+  "tex/supp.tex": "identical"
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "coverage": 0.024385,
+ "bibliography": {
+  "state": "complete",
+  "entries": 147
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "table",
+   "name": "tab:obf-sum",
+   "span": {
+    "file": "main.xtex",
+    "offset": 88410,
+    "length": 11,
+    "line": 833,
+    "column": 15
+   },
+   "message": "identifier `tab:obf-sum` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "table",
+   "name": "tab:obf-sum",
+   "span": {
+    "file": "main.xtex",
+    "offset": 118010,
+    "length": 11,
+    "line": 1065,
+    "column": 115
+   },
+   "message": "identifier `tab:obf-sum` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 82153,
+    "length": 26,
+    "line": 777,
+    "column": 36
+   },
+   "message": "`@cite(barak-impossibility)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 83206,
+    "length": 26,
+    "line": 789,
+    "column": 23
+   },
+   "message": "`@cite(barak-impossibility)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "paper": "1811.02963",
+ "main": "is2jss20181031.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "is2jss20181031.tex",
+   "converted": true,
+   "citations": 74,
+   "citation_keys": 80,
+   "ids": 35,
+   "refs": 17,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 3
+ },
+ "check_exit": 1,
+ "coverage": 0.028192,
+ "bibliography": {
+  "state": "complete",
+  "entries": 50
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "fig:malaria",
+   "file": "is2jss20181031.xtex",
+   "line": 1346,
+   "message": "identifier `fig:malaria` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "sec:conclusion",
+   "file": "is2jss20181031.xtex",
+   "line": 1394,
+   "message": "identifier `sec:conclusion` is already declared"
+  }
+ ],
+ "advisories": {}
+}

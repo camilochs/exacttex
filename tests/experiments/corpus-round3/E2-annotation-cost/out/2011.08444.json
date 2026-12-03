@@ -1,0 +1,200 @@
+{
+ "paper": "2011.08444",
+ "main": "base/clsguide.tex",
+ "files": [
+  {
+   "file": "base/clsguide.tex",
+   "chars_before": 69051,
+   "chars_after": 69009,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 69051,
+ "chars_after": 69009,
+ "delta_pct": -0.0608246078985098,
+ "unrepaired": {
+  "chars_after": 68988,
+  "chars_before": 69051,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.00645,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "the document declares no bibliography"
+  },
+  "errors": 0,
+  "advisories": 1,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.0912369118477647
+ },
+ "stats": {
+  "cite_cmds_live": 3,
+  "cite_keys_live": 3,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 21,
+  "labels_outside_grammar": 0,
+  "refs_live": 18,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 0,
+  "cite_cmds_annotated": 3,
+  "cite_keys_annotated": 3,
+  "ids_annotated": 14,
+  "refs_annotated": 9,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 16,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "base/clsguide.tex",
+   "line": 1138,
+   "token": "@id(Sec:commands.options)",
+   "wrapper": "?",
+   "context": "\\label{Sec:commands.options}"
+  },
+  {
+   "file": "base/clsguide.tex",
+   "line": 1371,
+   "token": "@id(Sec:commands.define)",
+   "wrapper": "?",
+   "context": "\\label{Sec:commands.define}"
+  },
+  {
+   "file": "base/clsguide.tex",
+   "line": 1442,
+   "token": "@id(Sec:commands.misc)",
+   "wrapper": "?",
+   "context": "\\label{Sec:commands.misc}"
+  },
+  {
+   "file": "base/clsguide.tex",
+   "line": 1457,
+   "token": "@id(sec:case)",
+   "wrapper": "?",
+   "context": "\\label{sec:case}"
+  },
+  {
+   "file": "base/clsguide.tex",
+   "line": 1583,
+   "token": "@id(Sec:upgrade)",
+   "wrapper": "?",
+   "context": "\\label{Sec:upgrade}"
+  },
+  {
+   "file": "base/clsguide.tex",
+   "line": 1596,
+   "token": "@id(Sec:try-it)",
+   "wrapper": "?",
+   "context": "\\label{Sec:try-it}"
+  },
+  {
+   "file": "base/clsguide.tex",
+   "line": 1613,
+   "token": "@id(Sec:trouble)",
+   "wrapper": "?",
+   "context": "\\label{Sec:trouble}"
+  },
+  {
+   "file": "base/clsguide.tex",
+   "line": 1738,
+   "token": "@ref(Sec:commands)",
+   "wrapper": "?",
+   "context": "Section~\\ref{Sec:commands} to see if you can now use the \\LaTeXe{}"
+  },
+  {
+   "file": "base/clsguide.tex",
+   "line": 1798,
+   "token": "@ref(Sec:commands.define)",
+   "wrapper": "?",
+   "context": "(described in Section~\\ref{Sec:commands.define})."
+  },
+  {
+   "file": "base/clsguide.tex",
+   "line": 1843,
+   "token": "@ref(Sec:classorpkg)",
+   "wrapper": "?",
+   "context": "See Section~\\ref{Sec:classorpkg} for how to answer this question."
+  },
+  {
+   "file": "base/clsguide.tex",
+   "line": 1846,
+   "token": "@ref(Sec:loading)",
+   "wrapper": "?",
+   "context": "updated version of this other file.  Look at Section~\\ref{Sec:loading}"
+  },
+  {
+   "file": "base/clsguide.tex",
+   "line": 1849,
+   "token": "@ref(Sec:try-it)",
+   "wrapper": "?",
+   "context": "\\item Try it: see Section~\\ref{Sec:try-it}."
+  },
+  {
+   "file": "base/clsguide.tex",
+   "line": 1854,
+   "token": "@ref(Sec:writing)",
+   "wrapper": "?",
+   "context": "read Section~\\ref{Sec:writing}, especially~\\ref{Sec:general}.  You"
+  },
+  {
+   "file": "base/clsguide.tex",
+   "line": 1854,
+   "token": "@ref(Sec:general)",
+   "wrapper": "?",
+   "context": "read Section~\\ref{Sec:writing}, especially~\\ref{Sec:general}.  You"
+  },
+  {
+   "file": "base/clsguide.tex",
+   "line": 1855,
+   "token": "@ref(Sec:structure)",
+   "wrapper": "?",
+   "context": "will also find some useful examples in Section~\\ref{Sec:structure}."
+  },
+  {
+   "file": "base/clsguide.tex",
+   "line": 1869,
+   "token": "@ref(Sec:upgrade)",
+   "wrapper": "?",
+   "context": "Section~\\ref{Sec:upgrade} to find the solutions that will make your"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.006448,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "the document declares no bibliography"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "base/clsguide.xtex",
+    "offset": 4127,
+    "length": 9,
+    "line": 112,
+    "column": 25
+   },
+   "message": "citation checking unavailable: the document declares no bibliography",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

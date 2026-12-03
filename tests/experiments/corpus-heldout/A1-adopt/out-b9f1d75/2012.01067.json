@@ -1,0 +1,180 @@
+{
+ "paper": "2012.01067",
+ "main": "ms.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "ms.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 12,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "defs.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "abstract.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "intro.tex",
+   "converted": true,
+   "citations": 20,
+   "citation_keys": 23,
+   "ids": 1,
+   "refs": 3,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "op_sem.tex",
+   "converted": true,
+   "citations": 11,
+   "citation_keys": 12,
+   "ids": 18,
+   "refs": 8,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "dec_sem.tex",
+   "converted": true,
+   "citations": 4,
+   "citation_keys": 4,
+   "ids": 14,
+   "refs": 4,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "fair_dec_sem.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 10,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "rc11.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 5,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "robustness.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 7,
+   "ids": 4,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "lockexamples.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 4,
+   "reason": ""
+  },
+  {
+   "file": "discussion.tex",
+   "converted": true,
+   "citations": 16,
+   "citation_keys": 19,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "equiv_proof.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 4,
+   "reason": ""
+  },
+  {
+   "file": "termination-checking.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 3,
+   "refs": 0,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a star or an optional argument keeps the citation as written": 1,
+  "the identifier is outside the grammar's ident": 5,
+  "\\input is converted in the root file only": 8
+ },
+ "check_exit": 0,
+ "coverage": 0.014301,
+ "bibliography": {
+  "state": "complete",
+  "entries": 45
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "ms.tex": "identical but for the extension an import writes",
+  "defs.tex": "identical",
+  "abstract.tex": "identical",
+  "intro.tex": "identical",
+  "op_sem.tex": "identical",
+  "dec_sem.tex": "identical",
+  "fair_dec_sem.tex": "identical",
+  "rc11.tex": "identical",
+  "robustness.tex": "identical",
+  "lockexamples.tex": "identical",
+  "discussion.tex": "identical",
+  "equiv_proof.tex": "identical",
+  "termination-checking.tex": "identical"
+ }
+}

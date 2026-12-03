@@ -1,0 +1,198 @@
+{
+ "paper": "1811.01409",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 1627,
+   "chars_after": 1683,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 7
+  },
+  {
+   "file": "tex_new/abstract.tex",
+   "chars_before": 1171,
+   "chars_after": 1171,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "tex_new/introduction.tex",
+   "chars_before": 14511,
+   "chars_after": 14508,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "tex_new/related-work.tex",
+   "chars_before": 5802,
+   "chars_after": 5799,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "tex_new/lexical-resources.tex",
+   "chars_before": 11352,
+   "chars_after": 11337,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "tex_new/algorithm.tex",
+   "chars_before": 16824,
+   "chars_after": 16812,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "tex_new/evaluation.tex",
+   "chars_before": 18787,
+   "chars_after": 18772,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "tex_new/conclusion.tex",
+   "chars_before": 3263,
+   "chars_after": 3260,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 8,
+ "chars_before": 73337,
+ "chars_after": 73342,
+ "delta_pct": 0.0068178409261355115,
+ "unrepaired": {
+  "chars_after": 73342,
+  "chars_before": 73337,
+  "converted_files": 8,
+  "check_exit": 0,
+  "coverage": 0.023684,
+  "bibliography": {
+   "state": "complete",
+   "entries": 33
+  },
+  "errors": 0,
+  "advisories": 11,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": 0.0068178409261355115
+ },
+ "stats": {
+  "cite_cmds_live": 38,
+  "cite_keys_live": 42,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 17,
+  "labels_outside_grammar": 0,
+  "refs_live": 43,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 3,
+  "cite_cmds_annotated": 38,
+  "cite_keys_annotated": 42,
+  "ids_annotated": 17,
+  "refs_annotated": 32,
+  "inputs_root": 7,
+  "inputs_imported": 7,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 11,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "tex_new/algorithm.tex",
+   "line": 87,
+   "token": "@ref(alg2)",
+   "wrapper": "?",
+   "context": "see Algorithm~\\ref{alg2}"
+  },
+  {
+   "file": "tex_new/algorithm.tex",
+   "line": 90,
+   "token": "@ref(lst:Q1bis)",
+   "wrapper": "?",
+   "context": "$verbSenses \\leftarrow $ get verb sense using query in listing \\ref{lst:Q1bis}\\;"
+  },
+  {
+   "file": "tex_new/algorithm.tex",
+   "line": 92,
+   "token": "@ref(lst:Q8)",
+   "wrapper": "?",
+   "context": "$verbSense \\leftarrow $ obtain most frequent verb senses using SPARQL query in listing  \\ref{lst:Q8} \\; %\\ref{Q8}"
+  },
+  {
+   "file": "tex_new/algorithm.tex",
+   "line": 93,
+   "token": "@ref(lst:Q4)",
+   "wrapper": "?",
+   "context": "$vnrole \\leftarrow$ given verbSense extract VN roles using SPARQL query in listing \\ref{lst:Q4} \\; %"
+  },
+  {
+   "file": "tex_new/algorithm.tex",
+   "line": 96,
+   "token": "@ref(alg2)",
+   "wrapper": "?",
+   "context": "see Algorithm~\\ref{alg2}"
+  },
+  {
+   "file": "tex_new/algorithm.tex",
+   "line": 112,
+   "token": "@ref(lst:Q8)",
+   "wrapper": "?",
+   "context": "$verbSense \\leftarrow $ obtain most frequent verb senses using query \\ref{lst:Q8} \\; %\\ref{Q8}"
+  },
+  {
+   "file": "tex_new/algorithm.tex",
+   "line": 113,
+   "token": "@ref(lst:Q4)",
+   "wrapper": "?",
+   "context": "$vnrole \\leftarrow$ given verbSense extract VN roles using query \\ref{lst:Q4} \\; %"
+  },
+  {
+   "file": "tex_new/algorithm.tex",
+   "line": 137,
+   "token": "@ref(lst:Q8)",
+   "wrapper": "?",
+   "context": "$verbSenseQueried \\leftarrow $ obtain most frequent verb senses using query \\ref{lst:Q8} \\;"
+  },
+  {
+   "file": "tex_new/algorithm.tex",
+   "line": 139,
+   "token": "@ref(lst:Q4)",
+   "wrapper": "?",
+   "context": "{$vnrole \\leftarrow$ given verbSense extract VN roles using query \\ref{lst:Q4} }"
+  },
+  {
+   "file": "tex_new/algorithm.tex",
+   "line": 141,
+   "token": "@ref(lst:Q8)",
+   "wrapper": "?",
+   "context": "$verbSense \\leftarrow $ get the next most frequent verb sense obtained by query \\ref{lst:Q8} and so on until the verbSense matches."
+  },
+  {
+   "file": "tex_new/algorithm.tex",
+   "line": 147,
+   "token": "@ref(lst:Q4)",
+   "wrapper": "?",
+   "context": "$vnrole \\leftarrow$ given verbSense extract VN roles using query \\ref{lst:Q4}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.023684,
+ "bibliography": {
+  "state": "complete",
+  "entries": 33
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,46 @@
+{
+ "paper": "1604.00713",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 18,
+   "citation_keys": 18,
+   "ids": 3,
+   "refs": 3,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 3
+ },
+ "check_exit": 1,
+ "coverage": 0.013689,
+ "bibliography": {
+  "state": "complete",
+  "entries": 24
+ },
+ "errors": [
+  {
+   "code": "XT1005",
+   "name": "cl1",
+   "file": "main.xtex",
+   "line": 199,
+   "message": "citation key `cl1` is not in the bibliography \u2014 did you mean `cs1`?"
+  },
+  {
+   "code": "XT1005",
+   "name": "cl2",
+   "file": "main.xtex",
+   "line": 199,
+   "message": "citation key `cl2` is not in the bibliography \u2014 did you mean `cs2`?"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

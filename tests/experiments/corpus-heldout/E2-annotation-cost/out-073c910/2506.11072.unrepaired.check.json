@@ -1,0 +1,25 @@
+{
+ "coverage": 0.016747,
+ "bibliography": {
+  "state": "complete",
+  "entries": 74
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "Interspeech_draft.xtex",
+    "offset": 47658,
+    "length": 20,
+    "line": 625,
+    "column": 267
+   },
+   "message": "`@cite(nordahl2023we)` is inside an argument of `\\blue`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

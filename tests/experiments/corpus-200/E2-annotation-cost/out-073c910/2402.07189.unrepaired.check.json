@@ -1,0 +1,297 @@
+{
+ "coverage": 0.028894,
+ "bibliography": {
+  "state": "complete",
+  "entries": 64
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "table",
+   "name": "tab:e2lsh",
+   "span": {
+    "file": "writeup.xtex",
+    "offset": 25084,
+    "length": 9,
+    "line": 328,
+    "column": 1147
+   },
+   "message": "identifier `tab:e2lsh` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "table",
+   "name": "tab:srp",
+   "span": {
+    "file": "writeup.xtex",
+    "offset": 29629,
+    "length": 7,
+    "line": 366,
+    "column": 1031
+   },
+   "message": "identifier `tab:srp` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "table",
+   "name": "tab:e2lsh",
+   "span": {
+    "file": "writeup.xtex",
+    "offset": 31294,
+    "length": 9,
+    "line": 401,
+    "column": 18
+   },
+   "message": "identifier `tab:e2lsh` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "table",
+   "name": "tab:srp",
+   "span": {
+    "file": "writeup.xtex",
+    "offset": 31314,
+    "length": 7,
+    "line": 401,
+    "column": 38
+   },
+   "message": "identifier `tab:srp` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "writeup.xtex",
+    "offset": 20136,
+    "length": 24,
+    "line": 292,
+    "column": 27
+   },
+   "message": "`@cite(datar2004locality)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "writeup.xtex",
+    "offset": 20212,
+    "length": 17,
+    "line": 293,
+    "column": 27
+   },
+   "message": "`@ref(def:cp_elsh)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "writeup.xtex",
+    "offset": 20730,
+    "length": 17,
+    "line": 303,
+    "column": 27
+   },
+   "message": "`@ref(def:tt_elsh)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "writeup.xtex",
+    "offset": 21066,
+    "length": 14,
+    "line": 311,
+    "column": 9
+   },
+   "message": "`@id(tab:e2lsh)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "writeup.xtex",
+    "offset": 30300,
+    "length": 29,
+    "line": 378,
+    "column": 25
+   },
+   "message": "`@cite(charikar2002similarity)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "writeup.xtex",
+    "offset": 30379,
+    "length": 16,
+    "line": 379,
+    "column": 25
+   },
+   "message": "`@ref(def:CP_SRP)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "writeup.xtex",
+    "offset": 30894,
+    "length": 16,
+    "line": 389,
+    "column": 25
+   },
+   "message": "`@ref(def:TT_SRP)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "writeup.xtex",
+    "offset": 31229,
+    "length": 12,
+    "line": 397,
+    "column": 9
+   },
+   "message": "`@id(tab:srp)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "writeup.xtex",
+    "offset": 42384,
+    "length": 22,
+    "line": 534,
+    "column": 37
+   },
+   "message": "`@cite(kolda2009tensor)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "writeup.xtex",
+    "offset": 43204,
+    "length": 26,
+    "line": 543,
+    "column": 37
+   },
+   "message": "`@cite(oseledets2011tensor)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "writeup.xtex",
+    "offset": 44629,
+    "length": 29,
+    "line": 560,
+    "column": 56
+   },
+   "message": "`@cite(rakhshan2021rademacher)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "writeup.xtex",
+    "offset": 45708,
+    "length": 29,
+    "line": 572,
+    "column": 56
+   },
+   "message": "`@cite(rakhshan2021rademacher)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "writeup.xtex",
+    "offset": 48315,
+    "length": 52,
+    "line": 605,
+    "column": 52
+   },
+   "message": "`@cite(rakhshan2020tensorized,rakhshan2021rademacher)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "writeup.xtex",
+    "offset": 49155,
+    "length": 52,
+    "line": 618,
+    "column": 52
+   },
+   "message": "`@cite(rakhshan2020tensorized,rakhshan2021rademacher)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

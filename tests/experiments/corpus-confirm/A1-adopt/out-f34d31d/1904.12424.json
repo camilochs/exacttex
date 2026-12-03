@@ -1,0 +1,158 @@
+{
+ "paper": "1904.12424",
+ "main": "ms.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "ms.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 9,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "pcsptables.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "Introduction.tex",
+   "converted": true,
+   "citations": 14,
+   "citation_keys": 19,
+   "ids": 0,
+   "refs": 4,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "Basic.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 5,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "TheoremAndP.tex",
+   "converted": true,
+   "citations": 7,
+   "citation_keys": 7,
+   "ids": 2,
+   "refs": 2,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "OurNotation.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 1,
+   "refs": 3,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "Hardness.tex",
+   "converted": true,
+   "citations": 6,
+   "citation_keys": 6,
+   "ids": 4,
+   "refs": 12,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "Sketch.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 8,
+   "refs": 18,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "ManyOneSets.tex",
+   "converted": true,
+   "citations": 4,
+   "citation_keys": 4,
+   "ids": 20,
+   "refs": 30,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "FewOneSets.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 11,
+   "refs": 13,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 0,
+ "coverage": 0.025474,
+ "bibliography": {
+  "state": "complete",
+  "entries": 15
+ },
+ "errors": [],
+ "advisories": {
+  "XT2004": 2
+ },
+ "advisory_items": [
+  {
+   "code": "XT2004",
+   "name": "f:anis",
+   "file": "ManyOneSets.xtex",
+   "line": 155,
+   "message": "identifier `f:anis` is declared by no `\\label`; `\\centfig{f:anis}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "f:aniss",
+   "file": "ManyOneSets.xtex",
+   "line": 188,
+   "message": "identifier `f:aniss` is declared by no `\\label`; `\\centfig{f:aniss}` may declare it, and the check cannot tell"
+  }
+ ],
+ "build_exit": 0,
+ "identity": {
+  "ms.tex": "identical but for the extension an import writes",
+  "pcsptables.tex": "identical",
+  "Introduction.tex": "identical",
+  "Basic.tex": "identical",
+  "TheoremAndP.tex": "identical",
+  "OurNotation.tex": "identical",
+  "Hardness.tex": "identical",
+  "Sketch.tex": "identical",
+  "ManyOneSets.tex": "identical",
+  "FewOneSets.tex": "identical"
+ }
+}

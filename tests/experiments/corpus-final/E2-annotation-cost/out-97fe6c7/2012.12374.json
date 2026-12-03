@@ -1,0 +1,209 @@
+{
+ "paper": "2012.12374",
+ "main": "LYZ20.tex",
+ "files": [
+  {
+   "file": "LYZ20.tex",
+   "chars_before": 91891,
+   "chars_after": 91675,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 91891,
+ "chars_after": 91675,
+ "delta_pct": -0.2350611050048427,
+ "unrepaired": {
+  "chars_after": 91660,
+  "chars_before": 91891,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.038697,
+  "bibliography": {
+   "state": "complete",
+   "entries": 62
+  },
+  "errors": 2,
+  "advisories": 17,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.25138479285240123
+ },
+ "stats": {
+  "cite_cmds_live": 22,
+  "cite_keys_live": 33,
+  "cite_with_optarg_or_star": 2,
+  "cite_keys_outside_grammar": 6,
+  "other_cite_cmds": 0,
+  "labels_live": 78,
+  "labels_outside_grammar": 1,
+  "refs_live": 223,
+  "refs_outside_grammar": 7,
+  "other_ref_cmds": 1,
+  "float_envs": 9,
+  "cite_cmds_annotated": 14,
+  "cite_keys_annotated": 17,
+  "ids_annotated": 72,
+  "refs_annotated": 202,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 2,
+  "leaks_reverted": 17,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "LYZ20.tex",
+   "line": 916,
+   "token": "@ref(wl2err)",
+   "wrapper": "?",
+   "context": "Recall the angle of the reentrant corner $\\pi<\\omega<2\\pi$.  Thus, choosing $\\alpha=3/2<1+\\frac{\\pi}{\\omega}$ in (\\ref{wl2err}), we have"
+  },
+  {
+   "file": "LYZ20.tex",
+   "line": 917,
+   "token": "@id(eqn.11)",
+   "wrapper": "?",
+   "context": "\\be\\label{eqn.11}"
+  },
+  {
+   "file": "LYZ20.tex",
+   "line": 924,
+   "token": "@ref(wl2err)",
+   "wrapper": "?",
+   "context": "Moreover, when $h \\leq h_0:=\\min \\left\\{1, \\sqrt[2\\alpha-2]{\\frac{\\|\\xi\\|}{2C\\|\\xi\\|_{H^\\alpha(\\Omega)}}}\\right\\}$, it follows from (\\ref{wl2err}) that"
+  },
+  {
+   "file": "LYZ20.tex",
+   "line": 925,
+   "token": "@id(xibdd)",
+   "wrapper": "?",
+   "context": "\\be\\label{xibdd}"
+  },
+  {
+   "file": "LYZ20.tex",
+   "line": 929,
+   "token": "@id(xinvbdd)",
+   "wrapper": "?",
+   "context": "\\be\\label{xinvbdd}"
+  },
+  {
+   "file": "LYZ20.tex",
+   "line": 932,
+   "token": "@ref(femw)",
+   "wrapper": "?",
+   "context": "where the constant $C_0$ depends only on $\\xi$ or $\\Omega$. By setting $\\phi = w_n$ in (\\ref{femw}) and applying the Poincar\\'{e} inequality, we obtain"
+  },
+  {
+   "file": "LYZ20.tex",
+   "line": 933,
+   "token": "@id(wnbdd)",
+   "wrapper": "?",
+   "context": "\\be\\label{wnbdd}"
+  },
+  {
+   "file": "LYZ20.tex",
+   "line": 937,
+   "token": "@ref(errbdd)",
+   "wrapper": "?",
+   "context": "For the coefficient $|c_n|$ in (\\ref{errbdd}), by (\\ref{scoefh}), (\\ref{xinvbdd}) and (\\ref{wnbdd}), we have"
+  },
+  {
+   "file": "LYZ20.tex",
+   "line": 937,
+   "token": "@ref(scoefh)",
+   "wrapper": "?",
+   "context": "For the coefficient $|c_n|$ in (\\ref{errbdd}), by (\\ref{scoefh}), (\\ref{xinvbdd}) and (\\ref{wnbdd}), we have"
+  },
+  {
+   "file": "LYZ20.tex",
+   "line": 937,
+   "token": "@ref(xinvbdd)",
+   "wrapper": "?",
+   "context": "For the coefficient $|c_n|$ in (\\ref{errbdd}), by (\\ref{scoefh}), (\\ref{xinvbdd}) and (\\ref{wnbdd}), we have"
+  },
+  {
+   "file": "LYZ20.tex",
+   "line": 937,
+   "token": "@ref(wnbdd)",
+   "wrapper": "?",
+   "context": "For the coefficient $|c_n|$ in (\\ref{errbdd}), by (\\ref{scoefh}), (\\ref{xinvbdd}) and (\\ref{wnbdd}), we have"
+  },
+  {
+   "file": "LYZ20.tex",
+   "line": 938,
+   "token": "@id(cbnd)",
+   "wrapper": "?",
+   "context": "\\be\\label{cbnd}"
+  },
+  {
+   "file": "LYZ20.tex",
+   "line": 948,
+   "token": "@ref(xibdd)",
+   "wrapper": "?",
+   "context": "\\tb{By (\\ref{xi+}), (\\ref{xibdd}), (\\ref{wnbdd}) and (\\ref{eqn.11}), it follows}"
+  },
+  {
+   "file": "LYZ20.tex",
+   "line": 948,
+   "token": "@ref(wnbdd)",
+   "wrapper": "?",
+   "context": "\\tb{By (\\ref{xi+}), (\\ref{xibdd}), (\\ref{wnbdd}) and (\\ref{eqn.11}), it follows}"
+  },
+  {
+   "file": "LYZ20.tex",
+   "line": 948,
+   "token": "@ref(eqn.11)",
+   "wrapper": "?",
+   "context": "\\tb{By (\\ref{xi+}), (\\ref{xibdd}), (\\ref{wnbdd}) and (\\ref{eqn.11}), it follows}"
+  },
+  {
+   "file": "LYZ20.tex",
+   "line": 1125,
+   "token": "@ref(wh1err)",
+   "wrapper": "?",
+   "context": "\\tb{Recall that $w, \\zeta \\in H^\\alpha(\\Omega)$ with $\\alpha<1+\\frac{\\pi}{\\omega}$, so the error estimates in (\\ref{wh1err}) and (\\ref{wl2err}) are still valid "
+  },
+  {
+   "file": "LYZ20.tex",
+   "line": 1125,
+   "token": "@ref(wl2err)",
+   "wrapper": "?",
+   "context": "\\tb{Recall that $w, \\zeta \\in H^\\alpha(\\Omega)$ with $\\alpha<1+\\frac{\\pi}{\\omega}$, so the error estimates in (\\ref{wh1err}) and (\\ref{wl2err}) are still valid "
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "cbnd",
+   "file": "LYZ20.xtex",
+   "line": 955,
+   "message": "identifier `cbnd` is not declared",
+   "classification": "compiler-unreachable: \\label{cbnd} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "eqn.11",
+   "file": "LYZ20.xtex",
+   "line": 955,
+   "message": "identifier `eqn.11` is not declared",
+   "classification": "compiler-unreachable: \\label{eqn.11} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.038451,
+ "bibliography": {
+  "state": "complete",
+  "entries": 62
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,162 @@
+{
+ "paper": "2012.12481",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 30585,
+   "chars_after": 30561,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 30585,
+ "chars_after": 30561,
+ "delta_pct": -0.0784698381559588,
+ "unrepaired": {
+  "chars_after": 30561,
+  "chars_before": 30585,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.027977,
+  "bibliography": {
+   "state": "complete",
+   "entries": 59
+  },
+  "errors": 0,
+  "advisories": 13,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.0784698381559588
+ },
+ "stats": {
+  "cite_cmds_live": 41,
+  "cite_keys_live": 54,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 5,
+  "other_cite_cmds": 0,
+  "labels_live": 8,
+  "labels_outside_grammar": 0,
+  "refs_live": 9,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 7,
+  "cite_cmds_annotated": 23,
+  "cite_keys_annotated": 26,
+  "ids_annotated": 8,
+  "refs_annotated": 9,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 13,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 179,
+   "token": "@cite(zhang2017beyond)",
+   "wrapper": "?",
+   "context": "\\multicolumn{1}{|l|}{CDnCNN-B~\\cite{zhang2017beyond}} & Blind  &  \\multicolumn{1}{|l}{32.43} & \\multicolumn{1}{l|}{0.7900}        \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 180,
+   "token": "@cite(chen2016trainable)",
+   "wrapper": "?",
+   "context": "\\multicolumn{1}{|l|}{TNRD~\\cite{chen2016trainable}} & Non-blind  & \\multicolumn{1}{|l}{33.65} & \\multicolumn{1}{l|}{0.8306}        \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 181,
+   "token": "@cite(burger2012image)",
+   "wrapper": "?",
+   "context": "\\multicolumn{1}{|l|}{LP~\\cite{burger2012image}} & Non-blind  & \\multicolumn{1}{|l}{34.23} & \\multicolumn{1}{l|}{0.8331}        \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 182,
+   "token": "@cite(zhang2018ffdnet)",
+   "wrapper": "?",
+   "context": "\\multicolumn{1}{|l|}{FFDNet~\\cite{zhang2018ffdnet}} & Non-blind & \\multicolumn{1}{|l}{34.40} & \\multicolumn{1}{l|}{0.8474}        \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 183,
+   "token": "@cite(dabov2007image)",
+   "wrapper": "?",
+   "context": "\\multicolumn{1}{|l|}{BM3D~\\cite{dabov2007image}} & Non-blind   & \\multicolumn{1}{|l}{34.51} & \\multicolumn{1}{l|}{0.8507}       \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 184,
+   "token": "@cite(gu2014weighted)",
+   "wrapper": "?",
+   "context": "\\multicolumn{1}{|l|}{WNNM~\\cite{gu2014weighted}} & Non-blind  & \\multicolumn{1}{|l}{34.67} & \\multicolumn{1}{l|}{0.8646}        \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 185,
+   "token": "@cite(aharon2006k)",
+   "wrapper": "?",
+   "context": "\\multicolumn{1}{|l|}{KSVD~\\cite{aharon2006k}} & Non-blind   & \\multicolumn{1}{|l}{36.49} & \\multicolumn{1}{l|}{0.8978}       \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 186,
+   "token": "@cite(xu2017multi)",
+   "wrapper": "?",
+   "context": "\\multicolumn{1}{|l|}{MCWNNM~\\cite{xu2017multi}}  & Non-blind & \\multicolumn{1}{|l}{37.38} & \\multicolumn{1}{l|}{0.9294}        \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 187,
+   "token": "@cite(zhang2018ffdnet)",
+   "wrapper": "?",
+   "context": "\\multicolumn{1}{|l|}{FFDNet+~\\cite{zhang2018ffdnet}} & Non-blind & \\multicolumn{1}{|l}{37.61} & \\multicolumn{1}{l|}{0.9415}       \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 188,
+   "token": "@cite(xu2018trilateral)",
+   "wrapper": "?",
+   "context": "\\multicolumn{1}{|l|}{TWSC~\\cite{xu2018trilateral}}  & Non-blind  & \\multicolumn{1}{|l}{37.96} & \\multicolumn{1}{l|}{0.9416}       \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 189,
+   "token": "@cite(guo2019toward)",
+   "wrapper": "?",
+   "context": "\\multicolumn{1}{|l|}{CBDNet~\\cite{guo2019toward}} & Blind & \\multicolumn{1}{|l}{38.06} & \\multicolumn{1}{l|}{0.9421}           \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 190,
+   "token": "@cite(anwar2019real)",
+   "wrapper": "?",
+   "context": "\\multicolumn{1}{|l|}{RIDNet~\\cite{anwar2019real}} & Blind & \\multicolumn{1}{|l}{39.25} & \\multicolumn{1}{l|}{0.9528}           \\\\"
+  },
+  {
+   "file": "main.tex",
+   "line": 191,
+   "token": "@cite(anwar2020identity)",
+   "wrapper": "?",
+   "context": "\\multicolumn{1}{|l|}{IERD~\\cite{anwar2020identity}}   & Blind  & \\multicolumn{1}{|l}{39.30} & \\multicolumn{1}{l|}{0.9531}          \\\\ \\hline"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.027977,
+ "bibliography": {
+  "state": "complete",
+  "entries": 59
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

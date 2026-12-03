@@ -1,0 +1,60 @@
+{
+ "paper": "1903.00264",
+ "main": "hetero-tangencial.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "hetero-tangencial.tex",
+   "converted": true,
+   "citations": 20,
+   "citation_keys": 25,
+   "ids": 28,
+   "refs": 28,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a star or an optional argument keeps the citation as written": 1
+ },
+ "check_exit": 1,
+ "coverage": 0.015585,
+ "bibliography": {
+  "state": "complete",
+  "entries": 20
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "geometry",
+   "file": "hetero-tangencial.xtex",
+   "line": 279,
+   "message": "identifier `geometry` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "geometry",
+   "file": "hetero-tangencial.xtex",
+   "line": 382,
+   "message": "identifier `geometry` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "geometry",
+   "file": "hetero-tangencial.xtex",
+   "line": 458,
+   "message": "identifier `geometry` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "geometry",
+   "file": "hetero-tangencial.xtex",
+   "line": 502,
+   "message": "identifier `geometry` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

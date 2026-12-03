@@ -1,0 +1,78 @@
+{
+ "paper": "2204.02207",
+ "main": "D3DTv4.tex",
+ "files": [
+  {
+   "file": "D3DTv4.tex",
+   "chars_before": 162796,
+   "chars_after": 162439,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 162796,
+ "chars_after": 162439,
+ "delta_pct": -0.21929285731836162,
+ "unrepaired": {
+  "chars_after": 162439,
+  "chars_before": 162796,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.032215,
+  "bibliography": {
+   "state": "complete",
+   "entries": 84
+  },
+  "errors": 0,
+  "advisories": 1,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.21929285731836162
+ },
+ "stats": {
+  "cite_cmds_live": 112,
+  "cite_keys_live": 184,
+  "cite_with_optarg_or_star": 16,
+  "cite_keys_outside_grammar": 3,
+  "other_cite_cmds": 0,
+  "labels_live": 120,
+  "labels_outside_grammar": 1,
+  "refs_live": 48,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 177,
+  "float_envs": 3,
+  "cite_cmds_annotated": 92,
+  "cite_keys_annotated": 153,
+  "ids_annotated": 119,
+  "refs_annotated": 48,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 1,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "D3DTv4.tex",
+   "line": 2170,
+   "token": "@cite(Bouchard:2018pem)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[\\cite{Bouchard:2018pem}]"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.032215,
+ "bibliography": {
+  "state": "complete",
+  "entries": 84
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

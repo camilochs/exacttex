@@ -1,0 +1,129 @@
+{
+ "paper": "1710.09599",
+ "main": "neuralwalk.tex",
+ "files": [
+  {
+   "file": "neuralwalk.tex",
+   "chars_before": 5495,
+   "chars_after": 5523,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "abstract.tex",
+   "chars_before": 1377,
+   "chars_after": 1377,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "introduction.tex",
+   "chars_before": 11101,
+   "chars_after": 11101,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "background.tex",
+   "chars_before": 10641,
+   "chars_after": 10629,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "model.tex",
+   "chars_before": 14358,
+   "chars_after": 14340,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "experiments.tex",
+   "chars_before": 14089,
+   "chars_after": 14074,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "related.tex",
+   "chars_before": 2129,
+   "chars_after": 2129,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "appendix.tex",
+   "chars_before": 5837,
+   "chars_after": 5831,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 8,
+ "chars_before": 65027,
+ "chars_after": 65004,
+ "delta_pct": -0.03536992326264475,
+ "unrepaired": {
+  "chars_after": 65004,
+  "chars_before": 65027,
+  "converted_files": 8,
+  "check_exit": 1,
+  "coverage": 0.021798,
+  "bibliography": {
+   "state": "complete",
+   "entries": 36
+  },
+  "errors": 1,
+  "advisories": 0,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.03536992326264475
+ },
+ "stats": {
+  "cite_cmds_live": 52,
+  "cite_keys_live": 74,
+  "cite_with_optarg_or_star": 8,
+  "cite_keys_outside_grammar": 7,
+  "other_cite_cmds": 0,
+  "labels_live": 17,
+  "labels_outside_grammar": 0,
+  "refs_live": 26,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 2,
+  "float_envs": 5,
+  "cite_cmds_annotated": 37,
+  "cite_keys_annotated": 39,
+  "ids_annotated": 17,
+  "refs_annotated": 26,
+  "inputs_root": 7,
+  "inputs_imported": 7,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 2,
+  "defects_reverted": 1,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [
+  {
+   "code": "XT1020",
+   "name": "table:classification",
+   "file": "experiments.xtex",
+   "line": 164,
+   "message": "prose says `Table` but `table:classification` is a figure",
+   "classification": "prose-word mismatch on a real document [target classed as figure]: `table:` prefix",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.021442,
+ "bibliography": {
+  "state": "complete",
+  "entries": 36
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

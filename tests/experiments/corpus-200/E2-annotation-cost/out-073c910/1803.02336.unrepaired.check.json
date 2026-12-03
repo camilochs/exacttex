@@ -1,0 +1,41 @@
+{
+ "coverage": 0.047725,
+ "bibliography": {
+  "state": "complete",
+  "entries": 9
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 24732,
+    "length": 12,
+    "line": 606,
+    "column": 23
+   },
+   "message": "`@cite(icm74)` is inside an argument of `\\em`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "main.xtex",
+    "offset": 25820,
+    "length": 13,
+    "line": 638,
+    "column": 23
+   },
+   "message": "`@cite(rm2001)` is inside an argument of `\\em`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

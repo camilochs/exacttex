@@ -1,0 +1,95 @@
+{
+ "paper": "2108.06793",
+ "main": "InfiniteD.tex",
+ "files": [
+  {
+   "file": "InfiniteD.tex",
+   "chars_before": 44343,
+   "chars_after": 44321,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 1
+  },
+  {
+   "file": "tcilatex.tex",
+   "chars_before": 39074,
+   "chars_after": 39074,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 2,
+ "chars_before": 83417,
+ "chars_after": 83395,
+ "delta_pct": -0.02637352098493113,
+ "unrepaired": {
+  "chars_after": 83395,
+  "chars_before": 83417,
+  "converted_files": 2,
+  "check_exit": 0,
+  "coverage": 0.012807,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "`acompat.bib` could not be read"
+  },
+  "errors": 0,
+  "advisories": 1,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.02637352098493113
+ },
+ "stats": {
+  "cite_cmds_live": 16,
+  "cite_keys_live": 30,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 12,
+  "labels_outside_grammar": 2,
+  "refs_live": 51,
+  "refs_outside_grammar": 1,
+  "other_ref_cmds": 1,
+  "float_envs": 4,
+  "cite_cmds_annotated": 16,
+  "cite_keys_annotated": 30,
+  "ids_annotated": 10,
+  "refs_annotated": 50,
+  "inputs_root": 1,
+  "inputs_imported": 1,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.012807,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`acompat.bib` could not be read"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "InfiniteD.xtex",
+    "offset": 2153,
+    "length": 5,
+    "line": 42,
+    "column": 48
+   },
+   "message": "citation checking unavailable: `acompat.bib` could not be read",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

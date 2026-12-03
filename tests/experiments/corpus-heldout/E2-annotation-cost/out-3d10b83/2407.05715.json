@@ -1,0 +1,78 @@
+{
+ "paper": "2407.05715",
+ "main": "chariot-II.tex",
+ "files": [
+  {
+   "file": "chariot-II.tex",
+   "chars_before": 2331,
+   "chars_after": 2339,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 1
+  },
+  {
+   "file": "prelude.tex",
+   "chars_before": 6601,
+   "chars_after": 6601,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 2,
+ "chars_before": 8932,
+ "chars_after": 8940,
+ "delta_pct": 0.08956560680698612,
+ "unrepaired": {
+  "chars_after": 8940,
+  "chars_before": 8932,
+  "converted_files": 2,
+  "check_exit": 0,
+  "coverage": 0.004586,
+  "bibliography": {
+   "state": "complete",
+   "entries": 33
+  },
+  "errors": 0,
+  "advisories": 0,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": 0.08956560680698612
+ },
+ "stats": {
+  "cite_cmds_live": 1,
+  "cite_keys_live": 1,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 0,
+  "labels_outside_grammar": 0,
+  "refs_live": 0,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 1,
+  "float_envs": 0,
+  "cite_cmds_annotated": 1,
+  "cite_keys_annotated": 1,
+  "ids_annotated": 0,
+  "refs_annotated": 0,
+  "inputs_root": 1,
+  "inputs_imported": 1,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.004586,
+ "bibliography": {
+  "state": "complete",
+  "entries": 33
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

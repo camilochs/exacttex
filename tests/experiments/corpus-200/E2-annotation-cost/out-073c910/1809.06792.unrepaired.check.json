@@ -1,0 +1,25 @@
+{
+ "coverage": 0.036367,
+ "bibliography": {
+  "state": "complete",
+  "entries": 45
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "GOE_sq.xtex",
+    "offset": 50139,
+    "length": 10,
+    "line": 377,
+    "column": 20
+   },
+   "message": "`@cite(gre)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

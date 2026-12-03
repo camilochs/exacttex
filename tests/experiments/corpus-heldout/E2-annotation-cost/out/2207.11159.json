@@ -1,0 +1,358 @@
+{
+ "paper": "2207.11159",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 179665,
+   "chars_after": 179347,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 179665,
+ "chars_after": 179347,
+ "delta_pct": -0.1769960760303899,
+ "unrepaired": {
+  "chars_after": 179347,
+  "chars_before": 179665,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.051331,
+  "bibliography": {
+   "state": "complete",
+   "entries": 97
+  },
+  "errors": 0,
+  "advisories": 41,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.1769960760303899
+ },
+ "stats": {
+  "cite_cmds_live": 72,
+  "cite_keys_live": 111,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 1,
+  "other_cite_cmds": 0,
+  "labels_live": 107,
+  "labels_outside_grammar": 1,
+  "refs_live": 294,
+  "refs_outside_grammar": 6,
+  "other_ref_cmds": 65,
+  "float_envs": 17,
+  "cite_cmds_annotated": 71,
+  "cite_keys_annotated": 110,
+  "ids_annotated": 106,
+  "refs_annotated": 247,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 41,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 1013,
+   "token": "@ref(eq:relativeregret)",
+   "wrapper": "eq",
+   "context": "\\caption{ {The performance of Algorithm~\\ref{algucb}+$\\EG^\\pm$ with $\\bm{\\gamma}_1$ and $\\lambda \\in\\{ 0, 0.5,1.0, 1.5\\}$.  Here the $x$-axis of the left figure"
+  },
+  {
+   "file": "main.tex",
+   "line": 1100,
+   "token": "@ref(prop1)",
+   "wrapper": "proof",
+   "context": "\\proof{Proof of Proposition~\\ref{prop1}.}"
+  },
+  {
+   "file": "main.tex",
+   "line": 1146,
+   "token": "@ref(eq:fluid3)",
+   "wrapper": "eq",
+   "context": "where the last inequality is due to \\eq{\\ref{eq:fluid3}}."
+  },
+  {
+   "file": "main.tex",
+   "line": 1188,
+   "token": "@ref(le:ucb0)",
+   "wrapper": "proof",
+   "context": "\\proof{Proof of Lemma~\\ref{le:ucb0}.}"
+  },
+  {
+   "file": "main.tex",
+   "line": 1196,
+   "token": "@ref(eq:leucb00)",
+   "wrapper": "eq",
+   "context": "By \\eq{\\ref{eq:leucb00}} and Cauchy-Schwarz inequality, we have"
+  },
+  {
+   "file": "main.tex",
+   "line": 1203,
+   "token": "@ref(eq:leucb2.9)",
+   "wrapper": "eq",
+   "context": "Noting that $\\|(\\hat{\\mathbfcal{B}}_t -\\mathbfcal{B})\\p\\|_2\\le\\sqrt{N}\\|(\\hat{\\mathbfcal{B}}_t -\\mathbfcal{B})\\p\\|_\\infty$, by \\eq{\\ref{eq:leucb2.9}} we have"
+  },
+  {
+   "file": "main.tex",
+   "line": 1213,
+   "token": "@ref(eq:leucb2)",
+   "wrapper": "eq",
+   "context": "By \\eq{\\ref{eq:leucb2}}, we have"
+  },
+  {
+   "file": "main.tex",
+   "line": 1226,
+   "token": "@ref(eq:leucb2.5)",
+   "wrapper": "eq",
+   "context": "Combining \\eq{\\ref{eq:leucb2.5}} and \\eq{\\ref{eq:leucb3}}, we have"
+  },
+  {
+   "file": "main.tex",
+   "line": 1226,
+   "token": "@ref(eq:leucb3)",
+   "wrapper": "eq",
+   "context": "Combining \\eq{\\ref{eq:leucb2.5}} and \\eq{\\ref{eq:leucb3}}, we have"
+  },
+  {
+   "file": "main.tex",
+   "line": 1236,
+   "token": "@ref(eq:leucb2.9)",
+   "wrapper": "eq",
+   "context": "Combining \\eq{\\ref{eq:leucb2.9}} and \\eq{\\ref{eq:leucb3}}, it is easy to obtain that"
+  },
+  {
+   "file": "main.tex",
+   "line": 1236,
+   "token": "@ref(eq:leucb3)",
+   "wrapper": "eq",
+   "context": "Combining \\eq{\\ref{eq:leucb2.9}} and \\eq{\\ref{eq:leucb3}}, it is easy to obtain that"
+  },
+  {
+   "file": "main.tex",
+   "line": 1250,
+   "token": "@ref(eq:deltar)",
+   "wrapper": "eq",
+   "context": "Combining \\eq{\\ref{eq:deltar}} and \\eq{\\ref{eq:adeltad}}, we have"
+  },
+  {
+   "file": "main.tex",
+   "line": 1250,
+   "token": "@ref(eq:adeltad)",
+   "wrapper": "eq",
+   "context": "Combining \\eq{\\ref{eq:deltar}} and \\eq{\\ref{eq:adeltad}}, we have"
+  },
+  {
+   "file": "main.tex",
+   "line": 1260,
+   "token": "@ref(cor:check-error-bound)",
+   "wrapper": "proof",
+   "context": "\\proof{Proof of Corollary~\\ref{cor:check-error-bound}.}"
+  },
+  {
+   "file": "main.tex",
+   "line": 1290,
+   "token": "@ref(le:ucb00)",
+   "wrapper": "proof",
+   "context": "\\proof{Proof of Lemma~\\ref{le:ucb00}.}"
+  },
+  {
+   "file": "main.tex",
+   "line": 1319,
+   "token": "@ref(eq:lepo3)",
+   "wrapper": "eq",
+   "context": "Therefore , with \\eq{\\ref{eq:lepo3}} we have"
+  },
+  {
+   "file": "main.tex",
+   "line": 1325,
+   "token": "@ref(eq:minrphi)",
+   "wrapper": "eq",
+   "context": "Combining \\eq{\\ref{eq:minrphi}} and \\eq{\\ref{eq:lepo5}}, we have"
+  },
+  {
+   "file": "main.tex",
+   "line": 1325,
+   "token": "@ref(eq:lepo5)",
+   "wrapper": "eq",
+   "context": "Combining \\eq{\\ref{eq:minrphi}} and \\eq{\\ref{eq:lepo5}}, we have"
+  },
+  {
+   "file": "main.tex",
+   "line": 1340,
+   "token": "@ref(le:existence)",
+   "wrapper": "proof",
+   "context": "\\proof{Proof of Lemma~\\ref{le:existence}.}"
+  },
+  {
+   "file": "main.tex",
+   "line": 1345,
+   "token": "@ref(eq:leucb00)",
+   "wrapper": "eq",
+   "context": "For $\\|([\\bm{B} - T^{-2} \\cdot \\mathbf{I}_{N} |\\bm{\\alpha}]-\\hat{\\mathbfcal{B}}_{t})^\\top \\bm{e}_i\\|_{\\bm{\\Lambda}_t}$, by \\eq{\\ref{eq:leucb00}},"
+  },
+  {
+   "file": "main.tex",
+   "line": 1374,
+   "token": "@ref(le:robustness)",
+   "wrapper": "proof",
+   "context": "\\proof{Proof of Lemma~\\ref{le:robustness}}"
+  },
+  {
+   "file": "main.tex",
+   "line": 1380,
+   "token": "@ref(eq:b-t)",
+   "wrapper": "eq",
+   "context": "When the desired event in Lemma~\\ref{le:existence} happens, by \\eq{\\ref{eq:b-t}},"
+  },
+  {
+   "file": "main.tex",
+   "line": 1398,
+   "token": "@ref(eq:leboundcheckB1)",
+   "wrapper": "eq",
+   "context": "And by \\eq{\\ref{eq:leboundcheckB1}}, we have"
+  },
+  {
+   "file": "main.tex",
+   "line": 1414,
+   "token": "@ref(eq:lerobustness)",
+   "wrapper": "eq",
+   "context": "Therefore, combining $(\\bm{B}-T^{-2}\\cdot \\mathbf{I}_{N} +\\tilde{\\bm{X}})+(\\bm{B}-T^{-2}\\cdot \\mathbf{I}_{N} +\\tilde{\\bm{X}})^\\top\\preceq 0$ with \\eq{\\ref{eq:le"
+  },
+  {
+   "file": "main.tex",
+   "line": 1414,
+   "token": "@ref(eq:boundcheckD2)",
+   "wrapper": "eq",
+   "context": "Therefore, combining $(\\bm{B}-T^{-2}\\cdot \\mathbf{I}_{N} +\\tilde{\\bm{X}})+(\\bm{B}-T^{-2}\\cdot \\mathbf{I}_{N} +\\tilde{\\bm{X}})^\\top\\preceq 0$ with \\eq{\\ref{eq:le"
+  },
+  {
+   "file": "main.tex",
+   "line": 1419,
+   "token": "@ref(le:R_r)",
+   "wrapper": "proof",
+   "context": "\\proof{Proof of Lemma~\\ref{le:R_r}.}"
+  },
+  {
+   "file": "main.tex",
+   "line": 1429,
+   "token": "@ref(eq:leucb00)",
+   "wrapper": "eq",
+   "context": "Given the desired event \\eq{\\ref{eq:leucb00}} in Lemma~\\ref{le:ucb0}, for all $t\\le\\tau$, it holds that $[\\bm{B} - T^{-2} \\cdot \\mathbf{I}_{N} |\\bm{\\alpha}]+X\\i"
+  },
+  {
+   "file": "main.tex",
+   "line": 1511,
+   "token": "@ref(eq:def-tildeR)",
+   "wrapper": "eq",
+   "context": "Now we have established Eq.~\\eqref{eq:rplushphi}. Together with the definition of $\\mathcal{\\widetilde{R}}$ (\\eq{\\ref{eq:def-tildeR}}) and that $\\check{\\bm{g}}_"
+  },
+  {
+   "file": "main.tex",
+   "line": 1521,
+   "token": "@ref(eq:thm1regret1)",
+   "wrapper": "eq",
+   "context": "In this step we upper bound the term $\\sum_{t=1}^\\tau\\phi(\\bm{s}_t)-T\\phi\\left(\\frac{1}{T}\\sum_{t=1}^T\\bm{A}\\bm D(\\bm{p}_t)\\right)$ in \\eq{\\ref{eq:thm1regret1}}"
+  },
+  {
+   "file": "main.tex",
+   "line": 1546,
+   "token": "@ref(eq:thm1regret1.5)",
+   "wrapper": "eq",
+   "context": "In this step, we upper bound the term $\\sum_{t=1}^\\tau\\left\\langle\\bm{\\mu}_{t}, \\check{\\bm{g}}_{t}\\right\\rangle$ in \\eq{\\ref{eq:thm1regret1.5}} (as well as Eq.~"
+  },
+  {
+   "file": "main.tex",
+   "line": 1546,
+   "token": "@ref(eq:thm1regret1.5)",
+   "wrapper": "eq",
+   "context": "In this step, we upper bound the term $\\sum_{t=1}^\\tau\\left\\langle\\bm{\\mu}_{t}, \\check{\\bm{g}}_{t}\\right\\rangle$ in \\eq{\\ref{eq:thm1regret1.5}} (as well as Eq.~"
+  },
+  {
+   "file": "main.tex",
+   "line": 1613,
+   "token": "@ref(le:concentration)",
+   "wrapper": "proof",
+   "context": "\\proof{Proof of Lemma~\\ref{le:concentration}.}"
+  },
+  {
+   "file": "main.tex",
+   "line": 1628,
+   "token": "@ref(claim:rplushphi-pf-0)",
+   "wrapper": "proof",
+   "context": "\\proof{Proof of Claim~\\ref{claim:rplushphi-pf-0}.}"
+  },
+  {
+   "file": "main.tex",
+   "line": 1649,
+   "token": "@ref(le:duala)",
+   "wrapper": "proof",
+   "context": "\\proof{Proof of Lemma~\\ref{le:duala}.}"
+  },
+  {
+   "file": "main.tex",
+   "line": 1738,
+   "token": "@ref(eq:relativeregret)",
+   "wrapper": "eq",
+   "context": "\\caption{ {The performance of Algorithm~\\ref{algucb}+$\\EG^\\pm$ with the inventory level $\\bm{\\gamma}_2$ and $\\lambda \\in\\{ 0, 0.5,1.0, 1.5\\}$.  Here the $x$-axi"
+  },
+  {
+   "file": "main.tex",
+   "line": 1764,
+   "token": "@ref(eq:relativeregret)",
+   "wrapper": "eq",
+   "context": "\\caption{ {The performance of Algorithm~\\ref{algucb}+$\\mathrm{PGD}$ with $\\bm{\\gamma}_1$ and $\\lambda \\in\\{ 0, 0.5,1.0, 1.5\\}$.  Here the $x$-axis of the left f"
+  },
+  {
+   "file": "main.tex",
+   "line": 1779,
+   "token": "@ref(eq:relativeregret)",
+   "wrapper": "eq",
+   "context": "\\caption{ {The performance of Algorithm~\\ref{algucb}+$\\mathrm{PGD}$ with the inventory level $\\bm{\\gamma}_2$ and $\\lambda \\in\\{ 0, 0.5,1.0, 1.5\\}$.  Here the $x"
+  },
+  {
+   "file": "main.tex",
+   "line": 1828,
+   "token": "@ref(eq:relativeregret)",
+   "wrapper": "eq",
+   "context": "\\caption{ {The performance of Algorithm~\\ref{algucb}+$\\EG^\\pm$ with $\\bm{\\gamma}_1$ and $\\lambda \\in\\{ 0, 0.5,1.0, 1.5\\}$ in the model misspecified setting.  He"
+  },
+  {
+   "file": "main.tex",
+   "line": 1843,
+   "token": "@ref(eq:relativeregret)",
+   "wrapper": "eq",
+   "context": "\\caption{ The performance of Algorithm~\\ref{algucb}+$\\EG^\\pm$ with the inventory level $\\bm{\\gamma}_2$ and $\\lambda \\in\\{ 0, 0.5,1.0, 1.5\\}$ in the model misspe"
+  },
+  {
+   "file": "main.tex",
+   "line": 1924,
+   "token": "@ref(eq:relativeregret)",
+   "wrapper": "eq",
+   "context": "\\caption{ {The performance of Algorithm~\\ref{algucb}+$\\EG^\\pm$ with $\\bm{\\gamma} = (15,12,30)$ and $\\lambda \\in\\{ 0, 0.5,1.0, 1.5\\}$ on the classic NRM example "
+  },
+  {
+   "file": "main.tex",
+   "line": 1939,
+   "token": "@ref(eq:relativeregret)",
+   "wrapper": "eq",
+   "context": "\\caption{ {The performance of Algorithm~\\ref{algucb}+$\\EG^\\pm$ with $\\bm{\\gamma} = (15,12,30)$ and $\\lambda \\in\\{ 0, 0.5,1.0, 1.5\\}$ on the classic NRM example "
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.051331,
+ "bibliography": {
+  "state": "complete",
+  "entries": 97
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

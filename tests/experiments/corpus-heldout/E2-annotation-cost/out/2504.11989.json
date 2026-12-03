@@ -1,0 +1,155 @@
+{
+ "paper": "2504.11989",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 74636,
+   "chars_after": 74567,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 74636,
+ "chars_after": 74567,
+ "delta_pct": -0.092448684281044,
+ "unrepaired": {
+  "chars_after": 74555,
+  "chars_before": 74636,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.023953,
+  "bibliography": {
+   "state": "complete",
+   "entries": 245
+  },
+  "errors": 0,
+  "advisories": 12,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.10852671632992122
+ },
+ "stats": {
+  "cite_cmds_live": 51,
+  "cite_keys_live": 62,
+  "cite_with_optarg_or_star": 9,
+  "cite_keys_outside_grammar": 1,
+  "other_cite_cmds": 0,
+  "labels_live": 27,
+  "labels_outside_grammar": 0,
+  "refs_live": 13,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 33,
+  "float_envs": 13,
+  "cite_cmds_annotated": 33,
+  "cite_keys_annotated": 40,
+  "ids_annotated": 23,
+  "refs_annotated": 13,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 12,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 356,
+   "token": "@cite(epstein1903theorieI,epstein1903theorieII)",
+   "wrapper": "new",
+   "context": "\\new{While the holomorphic extension of the Epstein zeta function in its argument $\\nu$ had already been discussed by Epstein \\cite{epstein1903theorieI,epstein1"
+  },
+  {
+   "file": "main.tex",
+   "line": 357,
+   "token": "@cite(buchheit2024epstein)",
+   "wrapper": "?",
+   "context": "In \\cite{buchheit2024epstein}, we show that the Epstein zeta function $Z_{\\Lambda,\\nu}(\\bm x,\\bm k)$  admits a jointly holomorphic extension in $(\\nu,\\bm x,\\bm "
+  },
+  {
+   "file": "main.tex",
+   "line": 362,
+   "token": "@id(holreg)",
+   "wrapper": "?",
+   "context": "\\label{holreg}"
+  },
+  {
+   "file": "main.tex",
+   "line": 382,
+   "token": "@id(hol-integrand)",
+   "wrapper": "?",
+   "context": "\\label{hol-integrand}"
+  },
+  {
+   "file": "main.tex",
+   "line": 495,
+   "token": "@cite(sauter2010boundary)",
+   "wrapper": "new",
+   "context": "\\new{Here, we have slightly modified the notation from \\cite{sauter2010boundary} by rescaling $\\rho$ with the interval radius, which simplifies the subsequent e"
+  },
+  {
+   "file": "main.tex",
+   "line": 497,
+   "token": "@id(hol-bernstein)",
+   "wrapper": "?",
+   "context": "\\label{hol-bernstein}"
+  },
+  {
+   "file": "main.tex",
+   "line": 540,
+   "token": "@cite(piessens2012quadpack)",
+   "wrapper": "?",
+   "context": "Each integrand is therefore the product of a holomorphic function in a neighborhood of the integration interval and an algebraic and/or logarithmic singularity "
+  },
+  {
+   "file": "main.tex",
+   "line": 580,
+   "token": "@cite(buchheit2022singular,gelfand1964generalizedI)",
+   "wrapper": "?",
+   "context": "for $\\mu+2k\\neq 0$ for $k=0,\\dots,\\ell+1$. For a discussion of the logarithmic corrections in case that $\\mu+2k=0$ arises, see \\cite{buchheit2022singular,gelfan"
+  },
+  {
+   "file": "main.tex",
+   "line": 613,
+   "token": "@cite(piessens2012quadpack)",
+   "wrapper": "new",
+   "context": "\\new{Beyond this, there are implementation choices of lesser importance. One concerns the adaptive integrator for the one-dimensional integral in $u$. Due to th"
+  },
+  {
+   "file": "main.tex",
+   "line": 634,
+   "token": "@id(eq:A_kappa)",
+   "wrapper": "?",
+   "context": "\\label{eq:A_kappa}"
+  },
+  {
+   "file": "main.tex",
+   "line": 667,
+   "token": "@cite(roblesnavarro2025exact)",
+   "wrapper": "?",
+   "context": "and the  body-centered-cuboid lattice $\\Lambda_{\\rm bcc}=A_{\\rm bcc}\\mathds Z^3$ (blue), given by the lattice matrices \\cite{roblesnavarro2025exact}"
+  },
+  {
+   "file": "main.tex",
+   "line": 937,
+   "token": "@cite(burkard2026dynamic,burkard2026high)",
+   "wrapper": "new",
+   "context": "Accurately incorporating many-body interactions is crucial for advancing our understanding of condensed matter systems. In theoretical chemistry, our method wil"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.023949,
+ "bibliography": {
+  "state": "complete",
+  "entries": 245
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,398 @@
+{
+ "paper": "2606.13780",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 120021,
+   "chars_after": 119883,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 120021,
+ "chars_after": 119883,
+ "delta_pct": -0.11497987852125878,
+ "unrepaired": {
+  "chars_after": 119847,
+  "chars_before": 120021,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.035091,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "`bibliography.bib` could not be read"
+  },
+  "errors": 19,
+  "advisories": 22,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.144974629439848
+ },
+ "stats": {
+  "cite_cmds_live": 74,
+  "cite_keys_live": 110,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 20,
+  "other_cite_cmds": 0,
+  "labels_live": 58,
+  "labels_outside_grammar": 0,
+  "refs_live": 142,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 54,
+  "float_envs": 18,
+  "cite_cmds_annotated": 50,
+  "cite_keys_annotated": 50,
+  "ids_annotated": 46,
+  "refs_annotated": 119,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 18,
+  "leaks_reverted": 21,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 119,
+   "token": "@id(fig:calibration)",
+   "wrapper": "?",
+   "context": "\\subfigure[Upper: a background score distribution with four illustrative scores marked; the raw values do not reveal their tail probabilities. Bottom: the confo"
+  },
+  {
+   "file": "main.tex",
+   "line": 120,
+   "token": "@ref(prop:unif)",
+   "wrapper": "?",
+   "context": "\\subfigure[Validity check (Prop.~\\ref{prop:unif}). Upper: conformal $p$-values on a held-out background sample are approximately uniform. Lower: the empirical e"
+  },
+  {
+   "file": "main.tex",
+   "line": 120,
+   "token": "@id(fig:validity)",
+   "wrapper": "?",
+   "context": "\\subfigure[Validity check (Prop.~\\ref{prop:unif}). Upper: conformal $p$-values on a held-out background sample are approximately uniform. Lower: the empirical e"
+  },
+  {
+   "file": "main.tex",
+   "line": 203,
+   "token": "@cite(Benjamini1995)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[Benjamini--Hochberg, independent case~\\cite{Benjamini1995}]"
+  },
+  {
+   "file": "main.tex",
+   "line": 253,
+   "token": "@id(fig:bh)",
+   "wrapper": "?",
+   "context": "\\subfigure[A single Benjamini--Hochberg triage at target level $q=0.10$: the sorted conformal $p$-values (grey) cross the Benjamini--Hochberg line $iq/m$ (red) "
+  },
+  {
+   "file": "main.tex",
+   "line": 255,
+   "token": "@ref(thm:bh)",
+   "wrapper": "?",
+   "context": "\\subfigure[Mean realised false discovery proportion (red) and mean power (blue) over $2000$ experiments per target level, against $q$; the mean FDP lies at or b"
+  },
+  {
+   "file": "main.tex",
+   "line": 255,
+   "token": "@ref(thm:by)",
+   "wrapper": "?",
+   "context": "\\subfigure[Mean realised false discovery proportion (red) and mean power (blue) over $2000$ experiments per target level, against $q$; the mean FDP lies at or b"
+  },
+  {
+   "file": "main.tex",
+   "line": 255,
+   "token": "@id(fig:fdr-power)",
+   "wrapper": "?",
+   "context": "\\subfigure[Mean realised false discovery proportion (red) and mean power (blue) over $2000$ experiments per target level, against $q$; the mean FDP lies at or b"
+  },
+  {
+   "file": "main.tex",
+   "line": 283,
+   "token": "@cite(Tibshirani2019)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[Validity under covariate shift; \\cite{Tibshirani2019}]"
+  },
+  {
+   "file": "main.tex",
+   "line": 314,
+   "token": "@cite(Vovk2013mondrian)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}[Bin-conditional validity; \\cite{Vovk2013mondrian}]"
+  },
+  {
+   "file": "main.tex",
+   "line": 341,
+   "token": "@cite(Bashari2025)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[Conservative validity under contamination; \\cite{Bashari2025}]"
+  },
+  {
+   "file": "main.tex",
+   "line": 422,
+   "token": "@id(fig:asym-fpr)",
+   "wrapper": "?",
+   "context": "\\subfigure[False-positive rate at $\\alpha=0.05$ on pure background vs template bias: the asymptotic rate (red) diverges as the template is underestimated, and t"
+  },
+  {
+   "file": "main.tex",
+   "line": 423,
+   "token": "@id(fig:asym-pvals)",
+   "wrapper": "?",
+   "context": "\\subfigure[$p$-value histograms at $-10\\%$ bias: asymptotic piles up near zero (fake significance), conformal stays uniform.\\label{fig:asym-pvals}]{\\includegrap"
+  },
+  {
+   "file": "main.tex",
+   "line": 424,
+   "token": "@id(fig:asym-selfdiag)",
+   "wrapper": "?",
+   "context": "\\subfigure[The conformal self-diagnostic on true background: a biased control sample is exposed as a non-uniform exceedance curve, whereas a good control sits o"
+  },
+  {
+   "file": "main.tex",
+   "line": 483,
+   "token": "@id(fig:lhco_validity-score)",
+   "wrapper": "?",
+   "context": "\\subfigure[Anomaly-score distributions for SR background and (truth-labelled) SR signal; the signal populates higher scores, as a working detector requires.\\lab"
+  },
+  {
+   "file": "main.tex",
+   "line": 485,
+   "token": "@id(fig:lhco_validity-exchange)",
+   "wrapper": "?",
+   "context": "\\subfigure[Validity diagnostic: the conformal exceedance $\\Prob(\\hat p\\le a)$ for SR \\emph{background} events. The sideband-calibrated curve (red) bows above th"
+  },
+  {
+   "file": "main.tex",
+   "line": 487,
+   "token": "@ref(sec:weighted)",
+   "wrapper": "?",
+   "context": "\\subfigure[The label-free weighted correction of Sec.~\\ref{sec:weighted} pulls the exceedance back onto the diagonal (blue). Shaded bands are $\\pm1$ total stand"
+  },
+  {
+   "file": "main.tex",
+   "line": 487,
+   "token": "@ref(sec:lhco_size)",
+   "wrapper": "?",
+   "context": "\\subfigure[The label-free weighted correction of Sec.~\\ref{sec:weighted} pulls the exceedance back onto the diagonal (blue). Shaded bands are $\\pm1$ total stand"
+  },
+  {
+   "file": "main.tex",
+   "line": 487,
+   "token": "@id(fig:lhco_validity-weighted)",
+   "wrapper": "?",
+   "context": "\\subfigure[The label-free weighted correction of Sec.~\\ref{sec:weighted} pulls the exceedance back onto the diagonal (blue). Shaded bands are $\\pm1$ total stand"
+  },
+  {
+   "file": "main.tex",
+   "line": 509,
+   "token": "@id(fig:power-sig)",
+   "wrapper": "?",
+   "context": "\\subfigure[Median conformal $p$-value of injected signal events versus injected fraction $f$, unweighted (sideband-calibrated) and label-free weighted; the weig"
+  },
+  {
+   "file": "main.tex",
+   "line": 511,
+   "token": "@id(fig:power-bkg)",
+   "wrapper": "?",
+   "context": "\\subfigure[Background false-positive rate $\\Prob(\\hat p\\le0.05)$ for the label-free weighted $p$-values, versus the signal contamination $\\epsilon$ of the obser"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "fig:calibration",
+   "file": "main.xtex",
+   "line": 115,
+   "message": "identifier `fig:calibration` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:calibration} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:calibration",
+   "file": "main.xtex",
+   "line": 134,
+   "message": "identifier `fig:calibration` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:calibration} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:calibration",
+   "file": "main.xtex",
+   "line": 179,
+   "message": "identifier `fig:calibration` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:calibration} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:validity",
+   "file": "main.xtex",
+   "line": 179,
+   "message": "identifier `fig:validity` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:validity} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:calibration",
+   "file": "main.xtex",
+   "line": 257,
+   "message": "identifier `fig:calibration` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:calibration} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:calibration",
+   "file": "main.xtex",
+   "line": 261,
+   "message": "identifier `fig:calibration` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:calibration} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:bh",
+   "file": "main.xtex",
+   "line": 261,
+   "message": "identifier `fig:bh` is not declared \u2014 did you mean `fig:gv`?",
+   "classification": "compiler-unreachable: \\label{fig:bh} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:fdr-power",
+   "file": "main.xtex",
+   "line": 261,
+   "message": "identifier `fig:fdr-power` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:fdr-power} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:calibration",
+   "file": "main.xtex",
+   "line": 302,
+   "message": "identifier `fig:calibration` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:calibration} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:asym-fpr",
+   "file": "main.xtex",
+   "line": 429,
+   "message": "identifier `fig:asym-fpr` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:asym-fpr} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:asym-pvals",
+   "file": "main.xtex",
+   "line": 429,
+   "message": "identifier `fig:asym-pvals` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:asym-pvals} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:asym-selfdiag",
+   "file": "main.xtex",
+   "line": 429,
+   "message": "identifier `fig:asym-selfdiag` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:asym-selfdiag} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:lhco_validity-score",
+   "file": "main.xtex",
+   "line": 475,
+   "message": "identifier `fig:lhco_validity-score` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:lhco_validity-score} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:lhco_validity-exchange",
+   "file": "main.xtex",
+   "line": 475,
+   "message": "identifier `fig:lhco_validity-exchange` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:lhco_validity-exchange} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:lhco_validity-weighted",
+   "file": "main.xtex",
+   "line": 494,
+   "message": "identifier `fig:lhco_validity-weighted` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:lhco_validity-weighted} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:power-sig",
+   "file": "main.xtex",
+   "line": 504,
+   "message": "identifier `fig:power-sig` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:power-sig} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:power-bkg",
+   "file": "main.xtex",
+   "line": 517,
+   "message": "identifier `fig:power-bkg` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:power-bkg} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:asym-fpr",
+   "file": "main.xtex",
+   "line": 531,
+   "message": "identifier `fig:asym-fpr` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:asym-fpr} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.031711,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`bibliography.bib` could not be read"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "main.xtex",
+    "offset": 6022,
+    "length": 8,
+    "line": 97,
+    "column": 1015
+   },
+   "message": "citation checking unavailable: `bibliography.bib` could not be read",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,183 @@
+{
+ "paper": "2103.03629",
+ "main": "samplepaper.tex",
+ "files": [
+  {
+   "file": "samplepaper.tex",
+   "chars_before": 47678,
+   "chars_after": 47651,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 47678,
+ "chars_after": 47651,
+ "delta_pct": -0.05662989219346449,
+ "unrepaired": {
+  "chars_after": 47651,
+  "chars_before": 47678,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.046862,
+  "bibliography": {
+   "state": "complete",
+   "entries": 242
+  },
+  "errors": 0,
+  "advisories": 16,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.05662989219346449
+ },
+ "stats": {
+  "cite_cmds_live": 88,
+  "cite_keys_live": 124,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 3,
+  "other_cite_cmds": 0,
+  "labels_live": 9,
+  "labels_outside_grammar": 0,
+  "refs_live": 12,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 11,
+  "float_envs": 6,
+  "cite_cmds_annotated": 69,
+  "cite_keys_annotated": 102,
+  "ids_annotated": 9,
+  "refs_annotated": 12,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 16,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "samplepaper.tex",
+   "line": 336,
+   "token": "@cite(aviles2019graphx)",
+   "wrapper": "?",
+   "context": "Graph XNet* \\cite{aviles2019graphx}        & 53.00            & 58.00             & 63.00            & 68.00             & 78.00    & N/A   \\\\"
+  },
+  {
+   "file": "samplepaper.tex",
+   "line": 337,
+   "token": "@cite(liu2020semi)",
+   "wrapper": "?",
+   "context": "SRC-MT*   \\cite{liu2020semi}         & 66.95         & 72.29          & 75.28          & 77.76          & 79.23 & 81.75 \\\\"
+  },
+  {
+   "file": "samplepaper.tex",
+   "line": 338,
+   "token": "@cite(unnikrishnan2020semi)",
+   "wrapper": "?",
+   "context": "NoTeacher \\cite{unnikrishnan2020semi}  & 72.60 & 77.04 & 77.61 & N/A &79.49 &N/A\\\\"
+  },
+  {
+   "file": "samplepaper.tex",
+   "line": 339,
+   "token": "@cite(chen2020improved)",
+   "wrapper": "?",
+   "context": "MOCO V2~\\cite{chen2020improved}     &    65.97      &    73.84     &    77.07      &    79.37       & 80.17 & 81.20  \\\\ \\hline"
+  },
+  {
+   "file": "samplepaper.tex",
+   "line": 368,
+   "token": "@cite(aviles2019graphx)",
+   "wrapper": "?",
+   "context": "Method          & Densenet-121    & GraphXNet ~\\cite{aviles2019graphx} & MOCO V2 ~\\cite{chen2020improved} & MT ~\\cite{liu2020semi} * & SRC-MT ~\\cite{liu2020semi"
+  },
+  {
+   "file": "samplepaper.tex",
+   "line": 368,
+   "token": "@cite(chen2020improved)",
+   "wrapper": "?",
+   "context": "Method          & Densenet-121    & GraphXNet ~\\cite{aviles2019graphx} & MOCO V2 ~\\cite{chen2020improved} & MT ~\\cite{liu2020semi} * & SRC-MT ~\\cite{liu2020semi"
+  },
+  {
+   "file": "samplepaper.tex",
+   "line": 368,
+   "token": "@cite(liu2020semi)",
+   "wrapper": "?",
+   "context": "Method          & Densenet-121    & GraphXNet ~\\cite{aviles2019graphx} & MOCO V2 ~\\cite{chen2020improved} & MT ~\\cite{liu2020semi} * & SRC-MT ~\\cite{liu2020semi"
+  },
+  {
+   "file": "samplepaper.tex",
+   "line": 368,
+   "token": "@cite(liu2020semi)",
+   "wrapper": "?",
+   "context": "Method          & Densenet-121    & GraphXNet ~\\cite{aviles2019graphx} & MOCO V2 ~\\cite{chen2020improved} & MT ~\\cite{liu2020semi} * & SRC-MT ~\\cite{liu2020semi"
+  },
+  {
+   "file": "samplepaper.tex",
+   "line": 399,
+   "token": "@cite(wang2017chestx)",
+   "wrapper": "?",
+   "context": "Method          & Wang et al.~\\cite{wang2017chestx} & Li et al.~\\cite{li2018thoracic} & CheXNet~\\cite{rajpurkar2017chexnet} & CRAL~\\cite{guan2020multi} & Ma et "
+  },
+  {
+   "file": "samplepaper.tex",
+   "line": 399,
+   "token": "@cite(li2018thoracic)",
+   "wrapper": "?",
+   "context": "Method          & Wang et al.~\\cite{wang2017chestx} & Li et al.~\\cite{li2018thoracic} & CheXNet~\\cite{rajpurkar2017chexnet} & CRAL~\\cite{guan2020multi} & Ma et "
+  },
+  {
+   "file": "samplepaper.tex",
+   "line": 399,
+   "token": "@cite(rajpurkar2017chexnet)",
+   "wrapper": "?",
+   "context": "Method          & Wang et al.~\\cite{wang2017chestx} & Li et al.~\\cite{li2018thoracic} & CheXNet~\\cite{rajpurkar2017chexnet} & CRAL~\\cite{guan2020multi} & Ma et "
+  },
+  {
+   "file": "samplepaper.tex",
+   "line": 399,
+   "token": "@cite(guan2020multi)",
+   "wrapper": "?",
+   "context": "Method          & Wang et al.~\\cite{wang2017chestx} & Li et al.~\\cite{li2018thoracic} & CheXNet~\\cite{rajpurkar2017chexnet} & CRAL~\\cite{guan2020multi} & Ma et "
+  },
+  {
+   "file": "samplepaper.tex",
+   "line": 399,
+   "token": "@cite(ma2019multi)",
+   "wrapper": "?",
+   "context": "Method          & Wang et al.~\\cite{wang2017chestx} & Li et al.~\\cite{li2018thoracic} & CheXNet~\\cite{rajpurkar2017chexnet} & CRAL~\\cite{guan2020multi} & Ma et "
+  },
+  {
+   "file": "samplepaper.tex",
+   "line": 399,
+   "token": "@cite(hermoza2020region)",
+   "wrapper": "?",
+   "context": "Method          & Wang et al.~\\cite{wang2017chestx} & Li et al.~\\cite{li2018thoracic} & CheXNet~\\cite{rajpurkar2017chexnet} & CRAL~\\cite{guan2020multi} & Ma et "
+  },
+  {
+   "file": "samplepaper.tex",
+   "line": 429,
+   "token": "@cite(gyawali2020semi)",
+   "wrapper": "?",
+   "context": "\\midrule LatentMixing \\cite{gyawali2020semi} & 65.12 & 66.41 & 67.39 & 67.96& 68.47 \\\\ \\hline"
+  },
+  {
+   "file": "samplepaper.tex",
+   "line": 442,
+   "token": "@cite(liu2020semi)",
+   "wrapper": "?",
+   "context": "SRC-MT \\cite{liu2020semi}     & 93.58 & 71.47       & 60.68 \\\\ \\hline"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.046862,
+ "bibliography": {
+  "state": "complete",
+  "entries": 242
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

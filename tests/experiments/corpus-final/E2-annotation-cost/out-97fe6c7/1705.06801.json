@@ -1,0 +1,92 @@
+{
+ "paper": "1705.06801",
+ "main": "manners2018.tex",
+ "files": [
+  {
+   "file": "manners2018.tex",
+   "chars_before": 145707,
+   "chars_after": 145596,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 145707,
+ "chars_after": 145596,
+ "delta_pct": -0.0761802796022154,
+ "unrepaired": {
+  "chars_after": 145596,
+  "chars_before": 145707,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.017404,
+  "bibliography": {
+   "state": "complete",
+   "entries": 15
+  },
+  "errors": 0,
+  "advisories": 3,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.0761802796022154
+ },
+ "stats": {
+  "cite_cmds_live": 22,
+  "cite_keys_live": 27,
+  "cite_with_optarg_or_star": 3,
+  "cite_keys_outside_grammar": 1,
+  "other_cite_cmds": 0,
+  "labels_live": 37,
+  "labels_outside_grammar": 0,
+  "refs_live": 80,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 15,
+  "float_envs": 1,
+  "cite_cmds_annotated": 17,
+  "cite_keys_annotated": 21,
+  "ids_annotated": 37,
+  "refs_annotated": 78,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 3,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "manners2018.tex",
+   "line": 313,
+   "token": "@cite(green-tao-primes)",
+   "wrapper": "?",
+   "context": "\\begin{proposition}[Essentially from {\\cite{green-tao-primes}}]"
+  },
+  {
+   "file": "manners2018.tex",
+   "line": 1237,
+   "token": "@ref(lem:key-lemma)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Lemma \\ref{lem:key-lemma}]"
+  },
+  {
+   "file": "manners2018.tex",
+   "line": 1657,
+   "token": "@ref(lem:horrible-la)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Lemma \\ref{lem:horrible-la}]"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.017404,
+ "bibliography": {
+  "state": "complete",
+  "entries": 15
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

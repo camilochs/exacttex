@@ -1,0 +1,105 @@
+{
+ "coverage": 0.035543,
+ "bibliography": {
+  "state": "complete",
+  "entries": 21
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lefloch_volatility_asymptotics.xtex",
+    "offset": 12284,
+    "length": 21,
+    "line": 202,
+    "column": 14
+   },
+   "message": "`@id(fig:bachelier_08)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lefloch_volatility_asymptotics.xtex",
+    "offset": 12403,
+    "length": 17,
+    "line": 205,
+    "column": 14
+   },
+   "message": "`@id(fig:black_08)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lefloch_volatility_asymptotics.xtex",
+    "offset": 12798,
+    "length": 28,
+    "line": 213,
+    "column": 14
+   },
+   "message": "`@id(fig:bachelier_black_1_n)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lefloch_volatility_asymptotics.xtex",
+    "offset": 12919,
+    "length": 28,
+    "line": 215,
+    "column": 14
+   },
+   "message": "`@id(fig:bachelier_black_1_b)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lefloch_volatility_asymptotics.xtex",
+    "offset": 13373,
+    "length": 29,
+    "line": 221,
+    "column": 14
+   },
+   "message": "`@id(fig:black_bachelier_05_n)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "lefloch_volatility_asymptotics.xtex",
+    "offset": 13496,
+    "length": 29,
+    "line": 223,
+    "column": 14
+   },
+   "message": "`@id(fig:black_bachelier_05_b)` is inside an argument of `\\subfigure`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

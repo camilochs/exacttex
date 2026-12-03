@@ -1,0 +1,425 @@
+{
+ "coverage": 0.036728,
+ "bibliography": {
+  "state": "complete",
+  "entries": 130
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "parts/5-defense.xtex",
+    "offset": 1865,
+    "length": 22,
+    "line": 32,
+    "column": 87
+   },
+   "message": "`@cite(torres15FPBlock)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "parts/5-defense.xtex",
+    "offset": 1990,
+    "length": 20,
+    "line": 34,
+    "column": 18
+   },
+   "message": "`@cite(faiz15FPguard)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "parts/5-defense.xtex",
+    "offset": 2131,
+    "length": 24,
+    "line": 36,
+    "column": 23
+   },
+   "message": "`@cite(fiore14countering)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "parts/5-defense.xtex",
+    "offset": 2269,
+    "length": 25,
+    "line": 38,
+    "column": 14
+   },
+   "message": "`@cite(baumann16disguised)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "parts/5-defense.xtex",
+    "offset": 2469,
+    "length": 27,
+    "line": 40,
+    "column": 23
+   },
+   "message": "`@cite(nikiforakis15Privari)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "parts/5-defense.xtex",
+    "offset": 2601,
+    "length": 28,
+    "line": 42,
+    "column": 16
+   },
+   "message": "`@cite(laperdrix15Mitigating)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "parts/5-defense.xtex",
+    "offset": 2766,
+    "length": 26,
+    "line": 44,
+    "column": 16
+   },
+   "message": "`@cite(laperdrix17fprandom)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "parts/5-defense.xtex",
+    "offset": 2999,
+    "length": 36,
+    "line": 46,
+    "column": 28
+   },
+   "message": "`@cite(boda12crossBrowser,cao17cross)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "parts/5-defense.xtex",
+    "offset": 3158,
+    "length": 22,
+    "line": 48,
+    "column": 24
+   },
+   "message": "`@cite(yu16cliqz,cliqz)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "parts/5-defense.xtex",
+    "offset": 3328,
+    "length": 26,
+    "line": 50,
+    "column": 23
+   },
+   "message": "`@cite(sjosten19extensions)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "parts/5-defense.xtex",
+    "offset": 3494,
+    "length": 26,
+    "line": 52,
+    "column": 17
+   },
+   "message": "`@cite(trickel19extensions)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "parts/5-defense.xtex",
+    "offset": 3657,
+    "length": 16,
+    "line": 54,
+    "column": 16
+   },
+   "message": "`@cite(wu19webGL)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "parts/5-defense.xtex",
+    "offset": 3903,
+    "length": 21,
+    "line": 58,
+    "column": 80
+   },
+   "message": "`@cite(canvasDefender)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "parts/5-defense.xtex",
+    "offset": 4054,
+    "length": 20,
+    "line": 60,
+    "column": 31
+   },
+   "message": "`@cite(randomSpoofer)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "parts/5-defense.xtex",
+    "offset": 4194,
+    "length": 17,
+    "line": 62,
+    "column": 22
+   },
+   "message": "`@cite(torBrowser)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "parts/5-defense.xtex",
+    "offset": 4346,
+    "length": 15,
+    "line": 64,
+    "column": 19
+   },
+   "message": "`@cite(noscript)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "parts/5-defense.xtex",
+    "offset": 4597,
+    "length": 51,
+    "line": 66,
+    "column": 47
+   },
+   "message": "`@cite(adblockplus,ghostery,ublockGithub,disconnect)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "parts/5-defense.xtex",
+    "offset": 4771,
+    "length": 20,
+    "line": 68,
+    "column": 25
+   },
+   "message": "`@cite(privacyBadger)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "parts/5-defense.xtex",
+    "offset": 4910,
+    "length": 20,
+    "line": 70,
+    "column": 22
+   },
+   "message": "`@cite(canvasBlocker)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "parts/5-defense.xtex",
+    "offset": 5049,
+    "length": 12,
+    "line": 72,
+    "column": 21
+   },
+   "message": "`@cite(brave)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "parts/5-defense.xtex",
+    "offset": 5233,
+    "length": 48,
+    "line": 74,
+    "column": 41
+   },
+   "message": "`@cite(firefoxProtection,torUplift,firefoxFusion)` is inside an argument of `\\scalebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "parts/3-fingerprinting.xtex",
+    "offset": 32181,
+    "length": 30,
+    "line": 398,
+    "column": 20
+   },
+   "message": "`@cite(nikiforakis13Cookieless)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "parts/3-fingerprinting.xtex",
+    "offset": 32413,
+    "length": 18,
+    "line": 400,
+    "column": 13
+   },
+   "message": "`@cite(acar13fpDet)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "parts/3-fingerprinting.xtex",
+    "offset": 32924,
+    "length": 25,
+    "line": 407,
+    "column": 23
+   },
+   "message": "`@cite(acar14neverForgets)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "parts/3-fingerprinting.xtex",
+    "offset": 33209,
+    "length": 28,
+    "line": 411,
+    "column": 29
+   },
+   "message": "`@cite(englehardt2016OpenWPM)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "parts/3-fingerprinting.xtex",
+    "offset": 33574,
+    "length": 24,
+    "line": 413,
+    "column": 20
+   },
+   "message": "`@cite(alFannah18amensia)` is inside an argument of `\\resizebox`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

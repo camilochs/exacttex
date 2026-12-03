@@ -1,0 +1,98 @@
+{
+ "paper": "2201.12048",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 41415,
+   "chars_after": 41379,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 41415,
+ "chars_after": 41379,
+ "delta_pct": -0.086925027164071,
+ "unrepaired": {
+  "chars_after": 41379,
+  "chars_before": 41415,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.036633,
+  "bibliography": {
+   "state": "complete",
+   "entries": 27
+  },
+  "errors": 3,
+  "advisories": 0,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.086925027164071
+ },
+ "stats": {
+  "cite_cmds_live": 42,
+  "cite_keys_live": 43,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 12,
+  "labels_outside_grammar": 0,
+  "refs_live": 18,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 7,
+  "cite_cmds_annotated": 42,
+  "cite_keys_annotated": 43,
+  "ids_annotated": 12,
+  "refs_annotated": 16,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 3,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [
+  {
+   "code": "XT1004",
+   "name": "tab:transform-cd",
+   "file": "main.xtex",
+   "line": 155,
+   "message": "reference `tab:transform-cd` requires table, but its target is figure",
+   "classification": "prefix-class mismatch on a real document [target classed as figure]: `tab:` prefix",
+   "reverted": true
+  },
+  {
+   "code": "XT1004",
+   "name": "tab:pairwise",
+   "file": "main.xtex",
+   "line": 200,
+   "message": "reference `tab:pairwise` requires table, but its target is figure",
+   "classification": "prefix-class mismatch on a real document [target classed as figure]: `tab:` prefix",
+   "reverted": true
+  },
+  {
+   "code": "XT1020",
+   "name": "fig:pipeline",
+   "file": "main.xtex",
+   "line": 74,
+   "message": "prose says `Section` but `fig:pipeline` is a figure",
+   "classification": "prose-word mismatch on a real document [target classed as figure]: `fig:` prefix",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.035232,
+ "bibliography": {
+  "state": "complete",
+  "entries": 27
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

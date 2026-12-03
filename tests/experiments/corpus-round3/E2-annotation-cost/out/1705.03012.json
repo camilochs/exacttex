@@ -1,0 +1,99 @@
+{
+ "paper": "1705.03012",
+ "main": "apjfinalv3.tex",
+ "files": [
+  {
+   "file": "apjfinalv3.tex",
+   "chars_before": 66336,
+   "chars_after": 66327,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 66336,
+ "chars_after": 66327,
+ "delta_pct": -0.013567293777134587,
+ "unrepaired": {
+  "chars_after": 66321,
+  "chars_before": 66336,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.017911,
+  "bibliography": {
+   "state": "complete",
+   "entries": 67
+  },
+  "errors": 0,
+  "advisories": 4,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.02261215629522431
+ },
+ "stats": {
+  "cite_cmds_live": 71,
+  "cite_keys_live": 88,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 8,
+  "other_cite_cmds": 0,
+  "labels_live": 5,
+  "labels_outside_grammar": 0,
+  "refs_live": 19,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 3,
+  "cite_cmds_annotated": 63,
+  "cite_keys_annotated": 70,
+  "ids_annotated": 3,
+  "refs_annotated": 17,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 4,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "apjfinalv3.tex",
+   "line": 230,
+   "token": "@ref(li)",
+   "wrapper": "tablecaption",
+   "context": "\\tablecaption{Parameters used in this work as appearing in the interaction lagrangian in Eq. (\\ref{li}). \\label{tab:mathmode}}"
+  },
+  {
+   "file": "apjfinalv3.tex",
+   "line": 230,
+   "token": "@id(tab:mathmode)",
+   "wrapper": "?",
+   "context": "\\tablecaption{Parameters used in this work as appearing in the interaction lagrangian in Eq. (\\ref{li}). \\label{tab:mathmode}}"
+  },
+  {
+   "file": "apjfinalv3.tex",
+   "line": 563,
+   "token": "@ref(fit)",
+   "wrapper": "tablecaption",
+   "context": "\\tablecaption{Parameters obtained for the fit in Eq. (\\ref{fit}). \\label{tab:mathmode}}"
+  },
+  {
+   "file": "apjfinalv3.tex",
+   "line": 563,
+   "token": "@id(tab:mathmode)",
+   "wrapper": "?",
+   "context": "\\tablecaption{Parameters obtained for the fit in Eq. (\\ref{fit}). \\label{tab:mathmode}}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.017909,
+ "bibliography": {
+  "state": "complete",
+  "entries": 67
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

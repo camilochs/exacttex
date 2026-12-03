@@ -1,0 +1,39 @@
+{
+ "paper": "2012.11066",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 70,
+   "citation_keys": 84,
+   "ids": 38,
+   "refs": 15,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "the identifier is outside the grammar's ident": 2
+ },
+ "check_exit": 1,
+ "coverage": 0.030446,
+ "bibliography": {
+  "state": "complete",
+  "entries": 60
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "eqn-population-market-share",
+   "file": "main.xtex",
+   "line": 508,
+   "message": "identifier `eqn-population-market-share` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

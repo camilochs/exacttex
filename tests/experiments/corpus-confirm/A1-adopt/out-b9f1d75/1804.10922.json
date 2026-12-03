@@ -1,0 +1,59 @@
+{
+ "paper": "1804.10922",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 45,
+   "citation_keys": 48,
+   "ids": 12,
+   "refs": 7,
+   "imports": 0,
+   "left": 7,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 7
+ },
+ "check_exit": 1,
+ "coverage": 0.0274,
+ "bibliography": {
+  "state": "complete",
+  "entries": 45
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "fig:sub1",
+   "file": "main.xtex",
+   "line": 433,
+   "message": "identifier `fig:sub1` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:sub2",
+   "file": "main.xtex",
+   "line": 439,
+   "message": "identifier `fig:sub2` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:sub1",
+   "file": "main.xtex",
+   "line": 672,
+   "message": "identifier `fig:sub1` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:sub2",
+   "file": "main.xtex",
+   "line": 678,
+   "message": "identifier `fig:sub2` is already declared"
+  }
+ ],
+ "advisories": {}
+}

@@ -1,0 +1,391 @@
+{
+ "coverage": 0.022204,
+ "bibliography": {
+  "state": "complete",
+  "entries": 11
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "table2",
+   "span": {
+    "file": "MPF_SparseGeneralizedInversev5.xtex",
+    "offset": 35571,
+    "length": 6,
+    "line": 509,
+    "column": 15
+   },
+   "message": "identifier `table2` is not declared \u2014 did you mean `table1`?",
+   "related": [
+    {
+     "message": "`table1` is declared here",
+     "span": {
+      "file": "MPF_SparseGeneralizedInversev5.xtex",
+      "offset": 33713,
+      "length": 6,
+      "line": 494,
+      "column": 106
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "table2",
+   "span": {
+    "file": "MPF_SparseGeneralizedInversev5.xtex",
+    "offset": 37718,
+    "length": 6,
+    "line": 546,
+    "column": 32
+   },
+   "message": "identifier `table2` is not declared \u2014 did you mean `table1`?",
+   "related": [
+    {
+     "message": "`table1` is declared here",
+     "span": {
+      "file": "MPF_SparseGeneralizedInversev5.xtex",
+      "offset": 33713,
+      "length": 6,
+      "line": 494,
+      "column": 106
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "table2",
+   "span": {
+    "file": "MPF_SparseGeneralizedInversev5.xtex",
+    "offset": 38355,
+    "length": 6,
+    "line": 551,
+    "column": 53
+   },
+   "message": "identifier `table2` is not declared \u2014 did you mean `table1`?",
+   "related": [
+    {
+     "message": "`table1` is declared here",
+     "span": {
+      "file": "MPF_SparseGeneralizedInversev5.xtex",
+      "offset": 33713,
+      "length": 6,
+      "line": 494,
+      "column": 106
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "table2",
+   "span": {
+    "file": "MPF_SparseGeneralizedInversev5.xtex",
+    "offset": 40096,
+    "length": 6,
+    "line": 561,
+    "column": 47
+   },
+   "message": "identifier `table2` is not declared \u2014 did you mean `table1`?",
+   "related": [
+    {
+     "message": "`table1` is declared here",
+     "span": {
+      "file": "MPF_SparseGeneralizedInversev5.xtex",
+      "offset": 33713,
+      "length": 6,
+      "line": 494,
+      "column": 106
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "table2",
+   "span": {
+    "file": "MPF_SparseGeneralizedInversev5.xtex",
+    "offset": 42443,
+    "length": 6,
+    "line": 571,
+    "column": 301
+   },
+   "message": "identifier `table2` is not declared \u2014 did you mean `table1`?",
+   "related": [
+    {
+     "message": "`table1` is declared here",
+     "span": {
+      "file": "MPF_SparseGeneralizedInversev5.xtex",
+      "offset": 33713,
+      "length": 6,
+      "line": 494,
+      "column": 106
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "table3",
+   "span": {
+    "file": "MPF_SparseGeneralizedInversev5.xtex",
+    "offset": 51332,
+    "length": 6,
+    "line": 692,
+    "column": 15
+   },
+   "message": "identifier `table3` is not declared \u2014 did you mean `table1`?",
+   "related": [
+    {
+     "message": "`table1` is declared here",
+     "span": {
+      "file": "MPF_SparseGeneralizedInversev5.xtex",
+      "offset": 33713,
+      "length": 6,
+      "line": 494,
+      "column": 106
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "table3",
+   "span": {
+    "file": "MPF_SparseGeneralizedInversev5.xtex",
+    "offset": 52286,
+    "length": 6,
+    "line": 696,
+    "column": 33
+   },
+   "message": "identifier `table3` is not declared \u2014 did you mean `table1`?",
+   "related": [
+    {
+     "message": "`table1` is declared here",
+     "span": {
+      "file": "MPF_SparseGeneralizedInversev5.xtex",
+      "offset": 33713,
+      "length": 6,
+      "line": 494,
+      "column": 106
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "table3a",
+   "span": {
+    "file": "MPF_SparseGeneralizedInversev5.xtex",
+    "offset": 54455,
+    "length": 7,
+    "line": 748,
+    "column": 12
+   },
+   "message": "identifier `table3a` is not declared \u2014 did you mean `table1`?",
+   "related": [
+    {
+     "message": "`table1` is declared here",
+     "span": {
+      "file": "MPF_SparseGeneralizedInversev5.xtex",
+      "offset": 33713,
+      "length": 6,
+      "line": 494,
+      "column": 106
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "table3",
+   "span": {
+    "file": "MPF_SparseGeneralizedInversev5.xtex",
+    "offset": 54533,
+    "length": 6,
+    "line": 748,
+    "column": 90
+   },
+   "message": "identifier `table3` is not declared \u2014 did you mean `table1`?",
+   "related": [
+    {
+     "message": "`table1` is declared here",
+     "span": {
+      "file": "MPF_SparseGeneralizedInversev5.xtex",
+      "offset": 33713,
+      "length": 6,
+      "line": 494,
+      "column": 106
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "table3a",
+   "span": {
+    "file": "MPF_SparseGeneralizedInversev5.xtex",
+    "offset": 55138,
+    "length": 7,
+    "line": 755,
+    "column": 79
+   },
+   "message": "identifier `table3a` is not declared \u2014 did you mean `table1`?",
+   "related": [
+    {
+     "message": "`table1` is declared here",
+     "span": {
+      "file": "MPF_SparseGeneralizedInversev5.xtex",
+      "offset": 33713,
+      "length": 6,
+      "line": 494,
+      "column": 106
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "MPF_SparseGeneralizedInversev5.xtex",
+    "offset": 7810,
+    "length": 14,
+    "line": 180,
+    "column": 14
+   },
+   "message": "`@cite(Penrose)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "MPF_SparseGeneralizedInversev5.xtex",
+    "offset": 8271,
+    "length": 15,
+    "line": 193,
+    "column": 16
+   },
+   "message": "`@ref(property1)` is inside an argument of `\\noindent`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "MPF_SparseGeneralizedInversev5.xtex",
+    "offset": 8790,
+    "length": 15,
+    "line": 200,
+    "column": 17
+   },
+   "message": "`@ref(property2)` is inside an argument of `\\noindent`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "MPF_SparseGeneralizedInversev5.xtex",
+    "offset": 9261,
+    "length": 15,
+    "line": 204,
+    "column": 17
+   },
+   "message": "`@ref(property3)` is inside an argument of `\\noindent`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "MPF_SparseGeneralizedInversev5.xtex",
+    "offset": 37660,
+    "length": 11,
+    "line": 543,
+    "column": 82
+   },
+   "message": "`@id(table2)` is inside an argument of `\\centering`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "MPF_SparseGeneralizedInversev5.xtex",
+    "offset": 51286,
+    "length": 11,
+    "line": 688,
+    "column": 110
+   },
+   "message": "`@id(table3)` is inside an argument of `\\centering`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "MPF_SparseGeneralizedInversev5.xtex",
+    "offset": 54404,
+    "length": 12,
+    "line": 739,
+    "column": 63
+   },
+   "message": "`@id(table3a)` is inside an argument of `\\centering`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

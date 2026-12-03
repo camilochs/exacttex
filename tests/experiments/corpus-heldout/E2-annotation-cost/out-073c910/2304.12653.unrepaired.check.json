@@ -1,0 +1,36 @@
+{
+ "coverage": 0.035911,
+ "bibliography": {
+  "state": "complete",
+  "entries": 38
+ },
+ "diagnostics": [
+  {
+   "code": "XT1001",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "theorem4",
+   "span": {
+    "file": "wileyNJD-AMS.xtex",
+    "offset": 44001,
+    "length": 13,
+    "line": 309,
+    "column": 223
+   },
+   "message": "identifier `theorem4` is already declared",
+   "related": [
+    {
+     "message": "first declared here",
+     "span": {
+      "file": "wileyNJD-AMS.xtex",
+      "offset": 39914,
+      "length": 13,
+      "line": 278,
+      "column": 231
+     }
+    }
+   ]
+  }
+ ]
+}

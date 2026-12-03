@@ -1,0 +1,36 @@
+{
+ "paper": "1611.06350",
+ "main": "paper_25Nov.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "paper_25Nov.tex",
+   "converted": true,
+   "citations": 25,
+   "citation_keys": 30,
+   "ids": 3,
+   "refs": 8,
+   "imports": 0,
+   "left": 31,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "the identifier is outside the grammar's ident": 18,
+  "a key is outside the grammar's bibkey, or the list carries spaces": 8,
+  "a star or an optional argument keeps the citation as written": 5
+ },
+ "check_exit": 0,
+ "coverage": 0.014566,
+ "bibliography": {
+  "state": "complete",
+  "entries": 49
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "paper_25Nov.tex": "identical"
+ }
+}

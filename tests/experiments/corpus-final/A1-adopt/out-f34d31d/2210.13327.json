@@ -1,0 +1,153 @@
+{
+ "paper": "2210.13327",
+ "main": "DKN_main_supp.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "DKN_main_supp.tex",
+   "converted": true,
+   "citations": 28,
+   "citation_keys": 28,
+   "ids": 68,
+   "refs": 109,
+   "imports": 1,
+   "left": 30,
+   "reason": ""
+  },
+  {
+   "file": "shortcuts.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a star or an optional argument keeps the citation as written": 3,
+  "a key is outside the grammar's bibkey, or the list carries spaces": 3,
+  "the identifier is outside the grammar's ident": 24
+ },
+ "check_exit": 1,
+ "coverage": 0.018507,
+ "bibliography": {
+  "state": "complete",
+  "entries": 196
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "sec:real",
+   "file": "DKN_main_supp.xtex",
+   "line": 708,
+   "message": "identifier `sec:real` is already declared"
+  }
+ ],
+ "advisories": {
+  "XT2004": 14
+ },
+ "advisory_items": [
+  {
+   "code": "XT2004",
+   "name": "ini2",
+   "file": "DKN_main_supp.xtex",
+   "line": 503,
+   "message": "identifier `ini2` is declared by no `\\label`; `\\bel{ini2}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "lm1-5",
+   "file": "DKN_main_supp.xtex",
+   "line": 507,
+   "message": "identifier `lm1-5` is declared by no `\\label`; `\\bel{lm1-5}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "bicc",
+   "file": "DKN_main_supp.xtex",
+   "line": 562,
+   "message": "identifier `bicc` is declared by no `\\label`; `\\bel{bicc}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "ini2",
+   "file": "DKN_main_supp.xtex",
+   "line": 853,
+   "message": "identifier `ini2` is declared by no `\\label`; `\\bel{ini2}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "model00",
+   "file": "DKN_main_supp.xtex",
+   "line": 858,
+   "message": "identifier `model00` is declared by no `\\label`; `\\bel{model00}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "model00",
+   "file": "DKN_main_supp.xtex",
+   "line": 882,
+   "message": "identifier `model00` is declared by no `\\label`; `\\bel{model00}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "ini2",
+   "file": "DKN_main_supp.xtex",
+   "line": 889,
+   "message": "identifier `ini2` is declared by no `\\label`; `\\bel{ini2}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "model00",
+   "file": "DKN_main_supp.xtex",
+   "line": 904,
+   "message": "identifier `model00` is declared by no `\\label`; `\\bel{model00}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "ini2",
+   "file": "DKN_main_supp.xtex",
+   "line": 904,
+   "message": "identifier `ini2` is declared by no `\\label`; `\\bel{ini2}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "model00",
+   "file": "DKN_main_supp.xtex",
+   "line": 1012,
+   "message": "identifier `model00` is declared by no `\\label`; `\\bel{model00}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "model00",
+   "file": "DKN_main_supp.xtex",
+   "line": 1227,
+   "message": "identifier `model00` is declared by no `\\label`; `\\bel{model00}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "ini2",
+   "file": "DKN_main_supp.xtex",
+   "line": 1409,
+   "message": "identifier `ini2` is declared by no `\\label`; `\\bel{ini2}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "init11",
+   "file": "DKN_main_supp.xtex",
+   "line": 1428,
+   "message": "identifier `init11` is declared by no `\\label`; `\\bel{init11}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "init12",
+   "file": "DKN_main_supp.xtex",
+   "line": 1428,
+   "message": "identifier `init12` is declared by no `\\label`; `\\bel{init12}` may declare it, and the check cannot tell"
+  }
+ ]
+}

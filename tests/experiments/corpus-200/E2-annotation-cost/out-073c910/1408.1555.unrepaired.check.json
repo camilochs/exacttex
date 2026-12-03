@@ -1,0 +1,25 @@
+{
+ "coverage": 0.017375,
+ "bibliography": {
+  "state": "complete",
+  "entries": 30
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sigma16-026.xtex",
+    "offset": 58288,
+    "length": 12,
+    "line": 1388,
+    "column": 32
+   },
+   "message": "`@ref(t:main)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

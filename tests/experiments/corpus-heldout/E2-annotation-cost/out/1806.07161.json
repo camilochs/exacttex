@@ -1,0 +1,158 @@
+{
+ "paper": "1806.07161",
+ "main": "v76i12.tex",
+ "files": [
+  {
+   "file": "v76i12.tex",
+   "chars_before": 90035,
+   "chars_after": 89873,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 90035,
+ "chars_after": 89873,
+ "delta_pct": -0.17993002721163992,
+ "unrepaired": {
+  "chars_after": 89873,
+  "chars_before": 90035,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.038265,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "`v76i12.bib` could not be read"
+  },
+  "errors": 0,
+  "advisories": 11,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.17993002721163992
+ },
+ "stats": {
+  "cite_cmds_live": 72,
+  "cite_keys_live": 75,
+  "cite_with_optarg_or_star": 1,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 54,
+  "labels_outside_grammar": 0,
+  "refs_live": 79,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 27,
+  "cite_cmds_annotated": 61,
+  "cite_keys_annotated": 64,
+  "ids_annotated": 54,
+  "refs_annotated": 79,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 10,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "v76i12.tex",
+   "line": 58,
+   "token": "@cite(shpitser06)",
+   "wrapper": "?",
+   "context": "direct indication whether the effect in question is identifiable or not. \\cite{shpitser06} constructed"
+  },
+  {
+   "file": "v76i12.tex",
+   "line": 320,
+   "token": "@citep(shpitser06)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[C-component, \\citep{shpitser06} 3] Let $G = \\langle \\+ V,\\+ E \\rangle$ be a graph. If there exists a set $\\+ B$ such that $\\+ B \\subset \\+ E$"
+  },
+  {
+   "file": "v76i12.tex",
+   "line": 334,
+   "token": "@citep(shpitser06)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[C-tree, \\citep{shpitser06} 4] Let $G$ be a C-component such that every observed node has at most one child. If there is a node $Y$ such that "
+  },
+  {
+   "file": "v76i12.tex",
+   "line": 339,
+   "token": "@citep(shpitser06)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[C-forest, \\citep{shpitser06} 5] Let $G$ be a graph and $\\+ Y$ its root set. If $G$ is a C-component, and every observed node has at most one "
+  },
+  {
+   "file": "v76i12.tex",
+   "line": 352,
+   "token": "@citep(shpitser06)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[Hedge, \\citep{shpitser06} 6] Let $G = \\langle \\+ V, \\+ E \\rangle $ be a graph, and $\\+ X, \\+ Y \\subset \\+ V$ disjoint subsets. If there are t"
+  },
+  {
+   "file": "v76i12.tex",
+   "line": 931,
+   "token": "@citep(pearl09)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[Causal Model, \\citep{pearl09} 7.1.1]"
+  },
+  {
+   "file": "v76i12.tex",
+   "line": 968,
+   "token": "@citep(pearl09)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[Probabilistic Causal Model, \\citep{pearl09} 7.1.6]"
+  },
+  {
+   "file": "v76i12.tex",
+   "line": 976,
+   "token": "@citep(pearl09)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[d-separation, \\citep{pearl09} 1.2.3] Let $H = \\langle \\+ V, \\+ E \\rangle$ be a path and a set $\\+ Z \\subset \\+ V$. $H$ is said to be \\emph{d-"
+  },
+  {
+   "file": "v76i12.tex",
+   "line": 988,
+   "token": "@citep(shpitser06)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[Causal Effect, \\citep{shpitser06}] Let $M = \\langle \\+ U,\\+ V,\\+ F, P(\\+ U)\\rangle$ be a causal model and $\\+ Y, \\+ X \\subset \\+ V$. The \\emp"
+  },
+  {
+   "file": "v76i12.tex",
+   "line": 993,
+   "token": "@citep(shpitser06)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[Causal Effect Identifiability, \\citep{shpitser06} 2] Let $G = \\langle \\+ V, \\+ E \\rangle$ be a graph and $\\+ Y, \\+ X \\subset \\+ V$. The causa"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.038265,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`v76i12.bib` could not be read"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "v76i12.xtex",
+    "offset": 4229,
+    "length": 7,
+    "line": 92,
+    "column": 491
+   },
+   "message": "citation checking unavailable: `v76i12.bib` could not be read",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,121 @@
+{
+ "coverage": 0.04411,
+ "bibliography": {
+  "state": "complete",
+  "entries": 325
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "subfig:sir",
+   "span": {
+    "file": "sd.xtex",
+    "offset": 86381,
+    "length": 10,
+    "line": 620,
+    "column": 128
+   },
+   "message": "identifier `subfig:sir` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "subfig:sir",
+   "span": {
+    "file": "sd.xtex",
+    "offset": 88021,
+    "length": 10,
+    "line": 626,
+    "column": 1201
+   },
+   "message": "identifier `subfig:sir` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "subfig:sihr",
+   "span": {
+    "file": "sd.xtex",
+    "offset": 88047,
+    "length": 11,
+    "line": 626,
+    "column": 1227
+   },
+   "message": "identifier `subfig:sihr` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "unknown-open",
+   "name": "subfig:seiz",
+   "span": {
+    "file": "sd.xtex",
+    "offset": 91104,
+    "length": 11,
+    "line": 636,
+    "column": 873
+   },
+   "message": "identifier `subfig:seiz` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "sd.xtex",
+    "offset": 92241,
+    "length": 15,
+    "line": 642,
+    "column": 20
+   },
+   "message": "`@id(subfig:sir)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "sd.xtex",
+    "offset": 92320,
+    "length": 16,
+    "line": 643,
+    "column": 21
+   },
+   "message": "`@id(subfig:sihr)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "sd.xtex",
+    "offset": 92402,
+    "length": 16,
+    "line": 644,
+    "column": 21
+   },
+   "message": "`@id(subfig:seiz)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

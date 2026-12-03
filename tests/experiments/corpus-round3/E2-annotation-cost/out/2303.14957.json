@@ -1,0 +1,87 @@
+{
+ "paper": "2303.14957",
+ "main": "paper.tex",
+ "files": [
+  {
+   "file": "paper.tex",
+   "chars_before": 28155,
+   "chars_after": 28134,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 28155,
+ "chars_after": 28134,
+ "delta_pct": -0.07458710708577518,
+ "unrepaired": {
+  "chars_after": 28134,
+  "chars_before": 28155,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.033589,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "`paper.bib` could not be read"
+  },
+  "errors": 0,
+  "advisories": 1,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.07458710708577518
+ },
+ "stats": {
+  "cite_cmds_live": 35,
+  "cite_keys_live": 37,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 7,
+  "labels_outside_grammar": 0,
+  "refs_live": 11,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 4,
+  "cite_cmds_annotated": 35,
+  "cite_keys_annotated": 37,
+  "ids_annotated": 7,
+  "refs_annotated": 11,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.033589,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`paper.bib` could not be read"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "paper.xtex",
+    "offset": 4744,
+    "length": 10,
+    "line": 151,
+    "column": 217
+   },
+   "message": "citation checking unavailable: `paper.bib` could not be read",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

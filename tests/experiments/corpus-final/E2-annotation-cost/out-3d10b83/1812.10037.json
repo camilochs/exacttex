@@ -1,0 +1,183 @@
+{
+ "paper": "1812.10037",
+ "main": "sample.tex",
+ "files": [
+  {
+   "file": "sample.tex",
+   "chars_before": 141690,
+   "chars_after": 141567,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 141690,
+ "chars_after": 141567,
+ "delta_pct": -0.08680923142070718,
+ "unrepaired": {
+  "chars_after": 141567,
+  "chars_before": 141690,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.021678,
+  "bibliography": {
+   "state": "complete",
+   "entries": 65
+  },
+  "errors": 0,
+  "advisories": 0,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.08680923142070718
+ },
+ "stats": {
+  "cite_cmds_live": 54,
+  "cite_keys_live": 114,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 1,
+  "labels_live": 43,
+  "labels_outside_grammar": 2,
+  "refs_live": 55,
+  "refs_outside_grammar": 2,
+  "other_ref_cmds": 3,
+  "float_envs": 15,
+  "cite_cmds_annotated": 38,
+  "cite_keys_annotated": 78,
+  "ids_annotated": 41,
+  "refs_annotated": 53,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 16,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "sample.tex",
+   "line": 2372,
+   "token": "@cite(tang-mooney:2000:EMNLP,scissor,zettlemoyer2007online,wong2007learning,lu2008generative,kwiatkowski2011lexical,andreas_semantic_2013,zhao2014type)",
+   "wrapper": "?",
+   "context": "representations~\\cite{tang-mooney:2000:EMNLP,scissor,zettlemoyer2007online,wong2007learning,lu2008generative,kwiatkowski2011lexical,andreas_semantic_2013,zhao20"
+  },
+  {
+   "file": "sample.tex",
+   "line": 2377,
+   "token": "@cite(dong2016language,jia2016data,latent-predictor)",
+   "wrapper": "?",
+   "context": "\\cite{dong2016language,jia2016data,latent-predictor} eschewing the"
+  },
+  {
+   "file": "sample.tex",
+   "line": 2387,
+   "token": "@cite(clarke2010driving,liang2016learning,kwiatkowski2013scaling)",
+   "wrapper": "?",
+   "context": "\\cite{clarke2010driving,liang2016learning,kwiatkowski2013scaling},"
+  },
+  {
+   "file": "sample.tex",
+   "line": 2388,
+   "token": "@cite(krishnamurthy2012weakly,cai2013large)",
+   "wrapper": "?",
+   "context": "using distant supervision \\cite{krishnamurthy2012weakly,cai2013large},"
+  },
+  {
+   "file": "sample.tex",
+   "line": 2389,
+   "token": "@cite(kovcisky2016semantic,jia2016data)",
+   "wrapper": "?",
+   "context": "data augmentation \\cite{kovcisky2016semantic,jia2016data}, transfer"
+  },
+  {
+   "file": "sample.tex",
+   "line": 2390,
+   "token": "@cite(transfer-nsp)",
+   "wrapper": "?",
+   "context": "learning \\cite{transfer-nsp}, sharing parameters for multiple"
+  },
+  {
+   "file": "sample.tex",
+   "line": 2392,
+   "token": "@cite(multilingual-nsp,multi-kb-nsp)",
+   "wrapper": "?",
+   "context": "representations~\\cite{multilingual-nsp,multi-kb-nsp}, and utilizing"
+  },
+  {
+   "file": "sample.tex",
+   "line": 2393,
+   "token": "@cite(iyer2017learning)",
+   "wrapper": "?",
+   "context": "user feedback~\\cite{iyer2017learning}.  \\shortciteA{wang2015building}"
+  },
+  {
+   "file": "sample.tex",
+   "line": 2418,
+   "token": "@cite(dong2018coarse,Goldman:ea:2018)",
+   "wrapper": "?",
+   "context": "\\cite{dong2018coarse,Goldman:ea:2018} uses abstraction as a means of"
+  },
+  {
+   "file": "sample.tex",
+   "line": 2441,
+   "token": "@cite(pasupat2015compositional)",
+   "wrapper": "?",
+   "context": "WikiTableQuestions dataset \\cite{pasupat2015compositional} into"
+  },
+  {
+   "file": "sample.tex",
+   "line": 2458,
+   "token": "@cite(krishnamurthy2017neural,yin2017syntactic)",
+   "wrapper": "?",
+   "context": "\\cite{krishnamurthy2017neural,yin2017syntactic}, but our decoder is"
+  },
+  {
+   "file": "sample.tex",
+   "line": 2468,
+   "token": "@cite(shang2015neural,sordoni2015neural)",
+   "wrapper": "?",
+   "context": "\\cite{shang2015neural,sordoni2015neural}. In the context of"
+  },
+  {
+   "file": "sample.tex",
+   "line": 2474,
+   "token": "@cite(wen2015semantically,su2015learning)",
+   "wrapper": "?",
+   "context": "\\cite{wen2015semantically,su2015learning} for use in reinforcement"
+  },
+  {
+   "file": "sample.tex",
+   "line": 2480,
+   "token": "@cite(iyyer2017search,suhr2018learning)",
+   "wrapper": "?",
+   "context": "domain \\cite{iyyer2017search,suhr2018learning}."
+  },
+  {
+   "file": "sample.tex",
+   "line": 2483,
+   "token": "@cite(harabagiu-EtAl:2005:ACL,Kelly:Lin:2007)",
+   "wrapper": "?",
+   "context": "\\cite{harabagiu-EtAl:2005:ACL,Kelly:Lin:2007}. Importantly, we obtain"
+  },
+  {
+   "file": "sample.tex",
+   "line": 2489,
+   "token": "@cite(harabagiu-EtAl:2005:ACL)",
+   "wrapper": "?",
+   "context": "\\cite{harabagiu-EtAl:2005:ACL}."
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.021678,
+ "bibliography": {
+  "state": "complete",
+  "entries": 65
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

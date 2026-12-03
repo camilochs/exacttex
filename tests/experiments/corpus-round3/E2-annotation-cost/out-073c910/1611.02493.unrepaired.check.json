@@ -1,0 +1,1273 @@
+{
+ "coverage": 0.003341,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "the document declares no bibliography"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 71528,
+    "length": 19,
+    "line": 1279,
+    "column": 29
+   },
+   "message": "`@id(ref-Akmon:2011)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 71936,
+    "length": 20,
+    "line": 1286,
+    "column": 30
+   },
+   "message": "`@id(ref-Alpert:2008)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 72141,
+    "length": 22,
+    "line": 1291,
+    "column": 32
+   },
+   "message": "`@id(ref-Anderson:2011)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 72365,
+    "length": 20,
+    "line": 1296,
+    "column": 30
+   },
+   "message": "`@id(ref-Bailey:2013)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 72760,
+    "length": 21,
+    "line": 1303,
+    "column": 31
+   },
+   "message": "`@id(ref-Bearman:1989)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 72976,
+    "length": 21,
+    "line": 1308,
+    "column": 31
+   },
+   "message": "`@id(ref-Bentley:1997)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 73289,
+    "length": 19,
+    "line": 1314,
+    "column": 29
+   },
+   "message": "`@id(ref-Boles:1985)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 73501,
+    "length": 19,
+    "line": 1319,
+    "column": 29
+   },
+   "message": "`@id(ref-Booms:1987)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 73808,
+    "length": 24,
+    "line": 1325,
+    "column": 34
+   },
+   "message": "`@id(ref-Botticelli:2000)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 73959,
+    "length": 19,
+    "line": 1329,
+    "column": 29
+   },
+   "message": "`@id(ref-Braun:2006)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 74155,
+    "length": 23,
+    "line": 1333,
+    "column": 33
+   },
+   "message": "`@id(ref-Ceglowski:2011)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 74349,
+    "length": 23,
+    "line": 1337,
+    "column": 33
+   },
+   "message": "`@id(ref-Centivany:2016)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 74646,
+    "length": 23,
+    "line": 1343,
+    "column": 33
+   },
+   "message": "`@id(ref-DeCerteau:2011)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 74798,
+    "length": 18,
+    "line": 1347,
+    "column": 28
+   },
+   "message": "`@id(ref-Cook:1993)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 74991,
+    "length": 18,
+    "line": 1352,
+    "column": 28
+   },
+   "message": "`@id(ref-Cook:2011)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 75212,
+    "length": 21,
+    "line": 1357,
+    "column": 31
+   },
+   "message": "`@id(ref-Couture:2005)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 75358,
+    "length": 17,
+    "line": 1361,
+    "column": 27
+   },
+   "message": "`@id(ref-Cox:2010)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 75598,
+    "length": 18,
+    "line": 1366,
+    "column": 28
+   },
+   "message": "`@id(ref-Dijk:2013)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 75877,
+    "length": 23,
+    "line": 1371,
+    "column": 33
+   },
+   "message": "`@id(ref-Dougherty:2014)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 76204,
+    "length": 22,
+    "line": 1377,
+    "column": 32
+   },
+   "message": "`@id(ref-Eastwood:1992)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 76400,
+    "length": 21,
+    "line": 1382,
+    "column": 31
+   },
+   "message": "`@id(ref-Emerson:2011)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 76584,
+    "length": 20,
+    "line": 1386,
+    "column": 30
+   },
+   "message": "`@id(ref-Eslami:2016)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 77037,
+    "length": 21,
+    "line": 1394,
+    "column": 31
+   },
+   "message": "`@id(ref-Geertz:1973a)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 77250,
+    "length": 20,
+    "line": 1399,
+    "column": 30
+   },
+   "message": "`@id(ref-Geiger:2014)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 77535,
+    "length": 20,
+    "line": 1405,
+    "column": 30
+   },
+   "message": "`@id(ref-Geiger:2016)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 77779,
+    "length": 23,
+    "line": 1410,
+    "column": 33
+   },
+   "message": "`@id(ref-Gillespie:2015)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 78024,
+    "length": 23,
+    "line": 1415,
+    "column": 33
+   },
+   "message": "`@id(ref-Gillespie:2010)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 78188,
+    "length": 23,
+    "line": 1419,
+    "column": 33
+   },
+   "message": "`@id(ref-Gillespie:2017)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 78404,
+    "length": 19,
+    "line": 1424,
+    "column": 29
+   },
+   "message": "`@id(ref-Gomes:2006)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 78603,
+    "length": 19,
+    "line": 1429,
+    "column": 29
+   },
+   "message": "`@id(ref-Gomes:2011)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 78780,
+    "length": 20,
+    "line": 1433,
+    "column": 30
+   },
+   "message": "`@id(ref-Greene:1998)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 78943,
+    "length": 20,
+    "line": 1437,
+    "column": 30
+   },
+   "message": "`@id(ref-Grotke:2011)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 79235,
+    "length": 20,
+    "line": 1442,
+    "column": 30
+   },
+   "message": "`@id(ref-Grotke:2012)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 79522,
+    "length": 17,
+    "line": 1447,
+    "column": 27
+   },
+   "message": "`@id(ref-Ham:1993)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 79749,
+    "length": 20,
+    "line": 1452,
+    "column": 30
+   },
+   "message": "`@id(ref-Harris:2002)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 79933,
+    "length": 22,
+    "line": 1456,
+    "column": 32
+   },
+   "message": "`@id(ref-Holstein:2011)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 80109,
+    "length": 21,
+    "line": 1460,
+    "column": 31
+   },
+   "message": "`@id(ref-Houston:2016)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 80393,
+    "length": 23,
+    "line": 1466,
+    "column": 33
+   },
+   "message": "`@id(ref-Huurdeman:2015)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 80689,
+    "length": 22,
+    "line": 1472,
+    "column": 32
+   },
+   "message": "`@id(ref-Jackson:2014c)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 81027,
+    "length": 21,
+    "line": 1478,
+    "column": 31
+   },
+   "message": "`@id(ref-Jackson:2014)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 81363,
+    "length": 22,
+    "line": 1484,
+    "column": 32
+   },
+   "message": "`@id(ref-Jackson:2014a)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 81637,
+    "length": 22,
+    "line": 1489,
+    "column": 32
+   },
+   "message": "`@id(ref-Jackson:2013a)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 81893,
+    "length": 22,
+    "line": 1494,
+    "column": 32
+   },
+   "message": "`@id(ref-Jasanoff:2006)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 82067,
+    "length": 23,
+    "line": 1498,
+    "column": 33
+   },
+   "message": "`@id(ref-Jenkinson:1922)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 82268,
+    "length": 20,
+    "line": 1503,
+    "column": 30
+   },
+   "message": "`@id(ref-Jordan:1996)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 82456,
+    "length": 19,
+    "line": 1507,
+    "column": 29
+   },
+   "message": "`@id(ref-Kahle:2007)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 82614,
+    "length": 21,
+    "line": 1511,
+    "column": 31
+   },
+   "message": "`@id(ref-Karasti:2010)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 82860,
+    "length": 21,
+    "line": 1516,
+    "column": 31
+   },
+   "message": "`@id(ref-Kitchin:2016)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 83043,
+    "length": 20,
+    "line": 1520,
+    "column": 30
+   },
+   "message": "`@id(ref-Kuutti:2014)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 83366,
+    "length": 24,
+    "line": 1526,
+    "column": 34
+   },
+   "message": "`@id(ref-Lasfargues:2012)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 83625,
+    "length": 22,
+    "line": 1531,
+    "column": 32
+   },
+   "message": "`@id(ref-Leetaru:2015a)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 83975,
+    "length": 21,
+    "line": 1537,
+    "column": 31
+   },
+   "message": "`@id(ref-Leetaru:2015)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 84272,
+    "length": 19,
+    "line": 1542,
+    "column": 29
+   },
+   "message": "`@id(ref-Lyons:2016)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 84492,
+    "length": 22,
+    "line": 1547,
+    "column": 32
+   },
+   "message": "`@id(ref-Madhavan:2008)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 84731,
+    "length": 20,
+    "line": 1552,
+    "column": 30
+   },
+   "message": "`@id(ref-Marill:2004)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 85024,
+    "length": 18,
+    "line": 1558,
+    "column": 28
+   },
+   "message": "`@id(ref-Mohr:2004)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 85339,
+    "length": 22,
+    "line": 1564,
+    "column": 32
+   },
+   "message": "`@id(ref-Monteiro:2013)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 85545,
+    "length": 18,
+    "line": 1569,
+    "column": 28
+   },
+   "message": "`@id(ref-NDSA:2012)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 85815,
+    "length": 21,
+    "line": 1574,
+    "column": 31
+   },
+   "message": "`@id(ref-Neubert:2014)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 86127,
+    "length": 18,
+    "line": 1579,
+    "column": 28
+   },
+   "message": "`@id(ref-Niu:2012b)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 86321,
+    "length": 18,
+    "line": 1584,
+    "column": 28
+   },
+   "message": "`@id(ref-Niu:2012a)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 86523,
+    "length": 20,
+    "line": 1589,
+    "column": 30
+   },
+   "message": "`@id(ref-Pendse:2014)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 86784,
+    "length": 22,
+    "line": 1594,
+    "column": 32
+   },
+   "message": "`@id(ref-Phillips:2006)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 86986,
+    "length": 19,
+    "line": 1599,
+    "column": 29
+   },
+   "message": "`@id(ref-Ribes:2009)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 87224,
+    "length": 19,
+    "line": 1604,
+    "column": 29
+   },
+   "message": "`@id(ref-Ribes:2010)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 87579,
+    "length": 20,
+    "line": 1611,
+    "column": 30
+   },
+   "message": "`@id(ref-Rosner:2014)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 87959,
+    "length": 18,
+    "line": 1618,
+    "column": 28
+   },
+   "message": "`@id(ref-Saad:2012)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 88188,
+    "length": 21,
+    "line": 1623,
+    "column": 31
+   },
+   "message": "`@id(ref-Samuels:1986)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 88433,
+    "length": 23,
+    "line": 1628,
+    "column": 33
+   },
+   "message": "`@id(ref-Sanderson:2011)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 88684,
+    "length": 26,
+    "line": 1633,
+    "column": 36
+   },
+   "message": "`@id(ref-Schellenberg:1956)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 88925,
+    "length": 20,
+    "line": 1638,
+    "column": 30
+   },
+   "message": "`@id(ref-Seaver:2013)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 89115,
+    "length": 18,
+    "line": 1642,
+    "column": 28
+   },
+   "message": "`@id(ref-Star:1999)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 89283,
+    "length": 21,
+    "line": 1646,
+    "column": 31
+   },
+   "message": "`@id(ref-Suchman:1986)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 89462,
+    "length": 24,
+    "line": 1650,
+    "column": 34
+   },
+   "message": "`@id(ref-Szydlowski:2010)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 89649,
+    "length": 20,
+    "line": 1654,
+    "column": 30
+   },
+   "message": "`@id(ref-Taylor:1992)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 89831,
+    "length": 19,
+    "line": 1658,
+    "column": 29
+   },
+   "message": "`@id(ref-Trace:2010)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 90009,
+    "length": 20,
+    "line": 1662,
+    "column": 30
+   },
+   "message": "`@id(ref-Tschan:2002)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 90186,
+    "length": 18,
+    "line": 1666,
+    "column": 28
+   },
+   "message": "`@id(ref-Yaco:2015)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "paper.xtex",
+    "offset": 90449,
+    "length": 22,
+    "line": 1672,
+    "column": 32
+   },
+   "message": "`@id(ref-Zittrain:2014)` is inside an argument of `\\hyperdef`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

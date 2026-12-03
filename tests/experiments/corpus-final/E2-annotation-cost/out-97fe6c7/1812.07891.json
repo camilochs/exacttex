@@ -1,0 +1,89 @@
+{
+ "paper": "1812.07891",
+ "main": "dimer.tex",
+ "files": [
+  {
+   "file": "dimer.tex",
+   "chars_before": 57234,
+   "chars_after": 57165,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 57234,
+ "chars_after": 57165,
+ "delta_pct": -0.12055771045182934,
+ "unrepaired": {
+  "chars_after": 57159,
+  "chars_before": 57234,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.017757,
+  "bibliography": {
+   "state": "complete",
+   "entries": 47
+  },
+  "errors": 1,
+  "advisories": 0,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.1310409896215536
+ },
+ "stats": {
+  "cite_cmds_live": 32,
+  "cite_keys_live": 62,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 9,
+  "other_cite_cmds": 0,
+  "labels_live": 25,
+  "labels_outside_grammar": 0,
+  "refs_live": 34,
+  "refs_outside_grammar": 6,
+  "other_ref_cmds": 0,
+  "float_envs": 7,
+  "cite_cmds_annotated": 23,
+  "cite_keys_annotated": 37,
+  "ids_annotated": 23,
+  "refs_annotated": 28,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 2,
+  "leaks_reverted": 0,
+  "revert_rounds": 0,
+  "import_leaks": 0
+ },
+ "leaks": [],
+ "defects": [
+  {
+   "code": "XT1001",
+   "name": "pot1",
+   "file": "dimer.xtex",
+   "line": 72,
+   "message": "identifier `pot1` is already declared",
+   "classification": "real: \\label{pot1} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "pot1",
+   "file": "dimer.xtex",
+   "line": 66,
+   "message": "identifier `pot1` is already declared by a `\\label{pot1}` in the source",
+   "classification": "real: \\label{pot1} appears 2x in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.01744,
+ "bibliography": {
+  "state": "complete",
+  "entries": 47
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,130 @@
+{
+ "paper": "1806.05309",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 8,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "Introduction_and_Notations.tex",
+   "converted": true,
+   "citations": 6,
+   "citation_keys": 6,
+   "ids": 0,
+   "refs": 5,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "Preliminaries.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 7,
+   "refs": 5,
+   "imports": 0,
+   "left": 6,
+   "reason": ""
+  },
+  {
+   "file": "truncationInHahnFields.tex",
+   "converted": true,
+   "citations": 4,
+   "citation_keys": 4,
+   "ids": 11,
+   "refs": 13,
+   "imports": 0,
+   "left": 7,
+   "reason": ""
+  },
+  {
+   "file": "robustNotTame.tex",
+   "converted": true,
+   "citations": 6,
+   "citation_keys": 6,
+   "ids": 14,
+   "refs": 17,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "supportedOperators.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 7,
+   "refs": 12,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "derivationInHahnFields.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 9,
+   "refs": 9,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "directedUnions.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 19,
+   "refs": 43,
+   "imports": 0,
+   "left": 4,
+   "reason": ""
+  },
+  {
+   "file": "LiouvilleClosureinTransseries.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 11,
+   "refs": 27,
+   "imports": 0,
+   "left": 5,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a star or an optional argument keeps the citation as written": 26
+ },
+ "check_exit": 0,
+ "coverage": 0.013424,
+ "bibliography": {
+  "state": "complete",
+  "entries": 14
+ },
+ "errors": [],
+ "advisories": {},
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "Introduction_and_Notations.tex": "identical",
+  "Preliminaries.tex": "identical",
+  "truncationInHahnFields.tex": "identical",
+  "robustNotTame.tex": "identical",
+  "supportedOperators.tex": "identical",
+  "derivationInHahnFields.tex": "identical",
+  "directedUnions.tex": "identical",
+  "LiouvilleClosureinTransseries.tex": "identical"
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "paper": "1806.06409",
+ "main": "arxiv-dp-homoreno.tex",
+ "files": [
+  {
+   "file": "arxiv-dp-homoreno.tex",
+   "chars_before": 147414,
+   "chars_after": 147135,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 147414,
+ "chars_after": 147135,
+ "delta_pct": -0.18926289226260734,
+ "unrepaired": {
+  "chars_after": 147126,
+  "chars_before": 147414,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.023686,
+  "bibliography": {
+   "state": "complete",
+   "entries": 44
+  },
+  "errors": 0,
+  "advisories": 12,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.1953681468517237
+ },
+ "stats": {
+  "cite_cmds_live": 57,
+  "cite_keys_live": 73,
+  "cite_with_optarg_or_star": 9,
+  "cite_keys_outside_grammar": 2,
+  "other_cite_cmds": 0,
+  "labels_live": 96,
+  "labels_outside_grammar": 0,
+  "refs_live": 58,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 88,
+  "float_envs": 4,
+  "cite_cmds_annotated": 45,
+  "cite_keys_annotated": 57,
+  "ids_annotated": 93,
+  "refs_annotated": 50,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 12,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "arxiv-dp-homoreno.tex",
+   "line": 579,
+   "token": "@ref(t.teo1)",
+   "wrapper": "em",
+   "context": "{\\em{The unfolding family in Theorem~\\ref{t.teo1} involves eight parameters."
+  },
+  {
+   "file": "arxiv-dp-homoreno.tex",
+   "line": 588,
+   "token": "@ref(ss.centerunstableblender)",
+   "wrapper": "?",
+   "context": "recalling the observations in Section~\\ref{ss.centerunstableblender}, it follows that"
+  },
+  {
+   "file": "arxiv-dp-homoreno.tex",
+   "line": 591,
+   "token": "@id(e.restrictions)",
+   "wrapper": "?",
+   "context": "\\begin{equation}\\label{e.restrictions}"
+  },
+  {
+   "file": "arxiv-dp-homoreno.tex",
+   "line": 1473,
+   "token": "@ref(fig:Unfolding)",
+   "wrapper": "?",
+   "context": "having a pair  of saddle points $P_{\\bar\\upsilon}=P$ and $Q_{\\bar\\upsilon}=Q$ such that (see Figure~\\ref{fig:Unfolding}):"
+  },
+  {
+   "file": "arxiv-dp-homoreno.tex",
+   "line": 1571,
+   "token": "@cite(DiaKirShi:14)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}[Lemma 5.1 in \\cite{DiaKirShi:14}]\\label{l.neutraldynamics}"
+  },
+  {
+   "file": "arxiv-dp-homoreno.tex",
+   "line": 1603,
+   "token": "@ref(l.neutraldynamics)",
+   "wrapper": "?",
+   "context": "obtained by applying Lemma~\\ref{l.neutraldynamics} to:"
+  },
+  {
+   "file": "arxiv-dp-homoreno.tex",
+   "line": 1619,
+   "token": "@id(e.neutraldynamics)",
+   "wrapper": "?",
+   "context": "\\label{e.neutraldynamics}"
+  },
+  {
+   "file": "arxiv-dp-homoreno.tex",
+   "line": 2032,
+   "token": "@ref(ss.unfoldingperturbation)",
+   "wrapper": "?",
+   "context": "in \\eqref{e.definitionofGa}, of  $\\Gamma^\\q_{\\bar \\mu}$ and $\\Gamma^\\h_{\\bar \\nu}$ in Section~\\ref{ss.unfoldingperturbation},"
+  },
+  {
+   "file": "arxiv-dp-homoreno.tex",
+   "line": 2034,
+   "token": "@ref(ss.rotationperturbations2)",
+   "wrapper": "?",
+   "context": "\\ref{ss.rotationperturbations2},"
+  },
+  {
+   "file": "arxiv-dp-homoreno.tex",
+   "line": 2037,
+   "token": "@id(e.renormitersysfunc)",
+   "wrapper": "?",
+   "context": "\\label{e.renormitersysfunc}"
+  },
+  {
+   "file": "arxiv-dp-homoreno.tex",
+   "line": 2050,
+   "token": "@ref(r.propertiesoftheunfoldingfamily)",
+   "wrapper": "?",
+   "context": "where $V_{f^{-1}(\\widetilde Z)}\\eqdef f^{-1}\\big(\\mathbb{B}_{\\rho}(\\widetilde{Z})\\big)$, $Z=X,Y$. See Remark \\ref{r.propertiesoftheunfoldingfamily}."
+  },
+  {
+   "file": "arxiv-dp-homoreno.tex",
+   "line": 2127,
+   "token": "@ref(ss.adaptedarguments)",
+   "wrapper": "?",
+   "context": "By definition of the arguments adapted to  $\\varphi_P$ and $\\varphi_Q$ (see Subsection \\ref{ss.adaptedarguments})"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.023685,
+ "bibliography": {
+  "state": "complete",
+  "entries": 44
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

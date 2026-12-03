@@ -1,0 +1,1114 @@
+{
+ "paper": "2302.06905",
+ "main": "mixture8.tex",
+ "files": [
+  {
+   "file": "mixture8.tex",
+   "chars_before": 135778,
+   "chars_after": 135772,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 135778,
+ "chars_after": 135772,
+ "delta_pct": -0.004418978037679153,
+ "unrepaired": {
+  "chars_after": 135772,
+  "chars_before": 135778,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.016629,
+  "bibliography": {
+   "state": "complete",
+   "entries": 58
+  },
+  "errors": 108,
+  "advisories": 2,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.004418978037679153
+ },
+ "stats": {
+  "cite_cmds_live": 102,
+  "cite_keys_live": 142,
+  "cite_with_optarg_or_star": 26,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 3,
+  "labels_outside_grammar": 1,
+  "refs_live": 119,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 164,
+  "float_envs": 4,
+  "cite_cmds_annotated": 75,
+  "cite_keys_annotated": 115,
+  "ids_annotated": 2,
+  "refs_annotated": 2,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 108,
+  "leaks_reverted": 10,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "mixture8.tex",
+   "line": 366,
+   "token": "@ref(TTH1)",
+   "wrapper": "?",
+   "context": "The convergence of this algorithm is guaranteed by Theorem \\ref{TTH1}."
+  },
+  {
+   "file": "mixture8.tex",
+   "line": 718,
+   "token": "@ref(AL1)",
+   "wrapper": "?",
+   "context": "Then, Algorithm \\ref{AL1} satisfies the conditions"
+  },
+  {
+   "file": "mixture8.tex",
+   "line": 849,
+   "token": "@ref(L6)",
+   "wrapper": "?",
+   "context": "\\begin{proofof}{Lemma \\ref{L6}}"
+  },
+  {
+   "file": "mixture8.tex",
+   "line": 896,
+   "token": "@cite(RISB)",
+   "wrapper": "?",
+   "context": "The reference \\cite{RISB} considers the same problem setting"
+  },
+  {
+   "file": "mixture8.tex",
+   "line": 903,
+   "token": "@ref(TH1)",
+   "wrapper": "?",
+   "context": "The ideas of Theorems \\ref{TH1} and \\ref{TH2} are quite similar to"
+  },
+  {
+   "file": "mixture8.tex",
+   "line": 903,
+   "token": "@ref(TH2)",
+   "wrapper": "?",
+   "context": "The ideas of Theorems \\ref{TH1} and \\ref{TH2} are quite similar to"
+  },
+  {
+   "file": "mixture8.tex",
+   "line": 972,
+   "token": "@ref(AL2)",
+   "wrapper": "?",
+   "context": "To discuss the first method with error, we consider Algorithm \\ref{AL2} instead of Algorithm \\ref{AL1}."
+  },
+  {
+   "file": "mixture8.tex",
+   "line": 972,
+   "token": "@ref(AL1)",
+   "wrapper": "?",
+   "context": "To discuss the first method with error, we consider Algorithm \\ref{AL2} instead of Algorithm \\ref{AL1}."
+  },
+  {
+   "file": "mixture8.tex",
+   "line": 1131,
+   "token": "@ref(AL1)",
+   "wrapper": "?",
+   "context": "Algorithm \\ref{AL1} satisfies"
+  },
+  {
+   "file": "mixture8.tex",
+   "line": 1140,
+   "token": "@ref(Th5)",
+   "wrapper": "?",
+   "context": "Due to Theorem \\ref{Th5}, even when the condition (A2) does not hold"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "setup",
+   "file": "mixture8.xtex",
+   "line": 250,
+   "message": "identifier `setup` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "S4",
+   "file": "mixture8.xtex",
+   "line": 257,
+   "message": "identifier `S4` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "S5",
+   "file": "mixture8.xtex",
+   "line": 259,
+   "message": "identifier `S5` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "S6",
+   "file": "mixture8.xtex",
+   "line": 261,
+   "message": "identifier `S6` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "S7",
+   "file": "mixture8.xtex",
+   "line": 262,
+   "message": "identifier `S7` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "S7B",
+   "file": "mixture8.xtex",
+   "line": 263,
+   "message": "identifier `S7B` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "setup",
+   "file": "mixture8.xtex",
+   "line": 266,
+   "message": "identifier `setup` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL1",
+   "file": "mixture8.xtex",
+   "line": 345,
+   "message": "identifier `AL1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL1",
+   "file": "mixture8.xtex",
+   "line": 347,
+   "message": "identifier `AL1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL1",
+   "file": "mixture8.xtex",
+   "line": 396,
+   "message": "identifier `AL1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL1",
+   "file": "mixture8.xtex",
+   "line": 499,
+   "message": "identifier `AL1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "L1",
+   "file": "mixture8.xtex",
+   "line": 502,
+   "message": "identifier `L1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "L2",
+   "file": "mixture8.xtex",
+   "line": 502,
+   "message": "identifier `L2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "L1",
+   "file": "mixture8.xtex",
+   "line": 505,
+   "message": "identifier `L1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "L2",
+   "file": "mixture8.xtex",
+   "line": 505,
+   "message": "identifier `L2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL1",
+   "file": "mixture8.xtex",
+   "line": 520,
+   "message": "identifier `AL1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL1",
+   "file": "mixture8.xtex",
+   "line": 526,
+   "message": "identifier `AL1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL1",
+   "file": "mixture8.xtex",
+   "line": 567,
+   "message": "identifier `AL1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL1",
+   "file": "mixture8.xtex",
+   "line": 637,
+   "message": "identifier `AL1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL1",
+   "file": "mixture8.xtex",
+   "line": 646,
+   "message": "identifier `AL1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL1",
+   "file": "mixture8.xtex",
+   "line": 657,
+   "message": "identifier `AL1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "S3-2",
+   "file": "mixture8.xtex",
+   "line": 661,
+   "message": "identifier `S3-2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "TH1",
+   "file": "mixture8.xtex",
+   "line": 669,
+   "message": "identifier `TH1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL1",
+   "file": "mixture8.xtex",
+   "line": 669,
+   "message": "identifier `AL1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "TH1",
+   "file": "mixture8.xtex",
+   "line": 670,
+   "message": "identifier `TH1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "TH1",
+   "file": "mixture8.xtex",
+   "line": 679,
+   "message": "identifier `TH1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL1",
+   "file": "mixture8.xtex",
+   "line": 696,
+   "message": "identifier `AL1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL1",
+   "file": "mixture8.xtex",
+   "line": 705,
+   "message": "identifier `AL1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL1",
+   "file": "mixture8.xtex",
+   "line": 714,
+   "message": "identifier `AL1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "S3-3",
+   "file": "mixture8.xtex",
+   "line": 727,
+   "message": "identifier `S3-3` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "S3-2",
+   "file": "mixture8.xtex",
+   "line": 732,
+   "message": "identifier `S3-2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "TH1",
+   "file": "mixture8.xtex",
+   "line": 732,
+   "message": "identifier `TH1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL1",
+   "file": "mixture8.xtex",
+   "line": 749,
+   "message": "identifier `AL1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL1",
+   "file": "mixture8.xtex",
+   "line": 758,
+   "message": "identifier `AL1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "L6",
+   "file": "mixture8.xtex",
+   "line": 801,
+   "message": "identifier `L6` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL1",
+   "file": "mixture8.xtex",
+   "line": 802,
+   "message": "identifier `AL1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "S2-1",
+   "file": "mixture8.xtex",
+   "line": 804,
+   "message": "identifier `S2-1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "S2-1",
+   "file": "mixture8.xtex",
+   "line": 808,
+   "message": "identifier `S2-1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "TH1",
+   "file": "mixture8.xtex",
+   "line": 880,
+   "message": "identifier `TH1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "TH2",
+   "file": "mixture8.xtex",
+   "line": 880,
+   "message": "identifier `TH2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "RR1",
+   "file": "mixture8.xtex",
+   "line": 881,
+   "message": "identifier `RR1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "TH1",
+   "file": "mixture8.xtex",
+   "line": 891,
+   "message": "identifier `TH1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "TH2",
+   "file": "mixture8.xtex",
+   "line": 891,
+   "message": "identifier `TH2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL3",
+   "file": "mixture8.xtex",
+   "line": 1057,
+   "message": "identifier `AL3` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL3",
+   "file": "mixture8.xtex",
+   "line": 1094,
+   "message": "identifier `AL3` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL3",
+   "file": "mixture8.xtex",
+   "line": 1102,
+   "message": "identifier `AL3` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "S3-4",
+   "file": "mixture8.xtex",
+   "line": 1116,
+   "message": "identifier `S3-4` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL1",
+   "file": "mixture8.xtex",
+   "line": 1117,
+   "message": "identifier `AL1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL3",
+   "file": "mixture8.xtex",
+   "line": 1117,
+   "message": "identifier `AL3` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "S2-2",
+   "file": "mixture8.xtex",
+   "line": 1122,
+   "message": "identifier `S2-2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "S2-2",
+   "file": "mixture8.xtex",
+   "line": 1180,
+   "message": "identifier `S2-2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL1",
+   "file": "mixture8.xtex",
+   "line": 1211,
+   "message": "identifier `AL1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL1",
+   "file": "mixture8.xtex",
+   "line": 1219,
+   "message": "identifier `AL1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL1",
+   "file": "mixture8.xtex",
+   "line": 1313,
+   "message": "identifier `AL1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL4",
+   "file": "mixture8.xtex",
+   "line": 1319,
+   "message": "identifier `AL4` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL4",
+   "file": "mixture8.xtex",
+   "line": 1342,
+   "message": "identifier `AL4` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL1",
+   "file": "mixture8.xtex",
+   "line": 1382,
+   "message": "identifier `AL1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "TH1",
+   "file": "mixture8.xtex",
+   "line": 1393,
+   "message": "identifier `TH1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL1",
+   "file": "mixture8.xtex",
+   "line": 1400,
+   "message": "identifier `AL1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL3",
+   "file": "mixture8.xtex",
+   "line": 1400,
+   "message": "identifier `AL3` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL4",
+   "file": "mixture8.xtex",
+   "line": 1400,
+   "message": "identifier `AL4` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL4",
+   "file": "mixture8.xtex",
+   "line": 1402,
+   "message": "identifier `AL4` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL4",
+   "file": "mixture8.xtex",
+   "line": 1403,
+   "message": "identifier `AL4` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "setup",
+   "file": "mixture8.xtex",
+   "line": 1798,
+   "message": "identifier `setup` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "setup",
+   "file": "mixture8.xtex",
+   "line": 1862,
+   "message": "identifier `setup` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "MXT",
+   "file": "mixture8.xtex",
+   "line": 1863,
+   "message": "identifier `MXT` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL3",
+   "file": "mixture8.xtex",
+   "line": 1895,
+   "message": "identifier `AL3` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL1",
+   "file": "mixture8.xtex",
+   "line": 1895,
+   "message": "identifier `AL1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "TH8",
+   "file": "mixture8.xtex",
+   "line": 1897,
+   "message": "identifier `TH8` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL3",
+   "file": "mixture8.xtex",
+   "line": 1897,
+   "message": "identifier `AL3` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "setup",
+   "file": "mixture8.xtex",
+   "line": 1948,
+   "message": "identifier `setup` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "TTH1",
+   "file": "mixture8.xtex",
+   "line": 1978,
+   "message": "identifier `TTH1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL1",
+   "file": "mixture8.xtex",
+   "line": 1979,
+   "message": "identifier `AL1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL1",
+   "file": "mixture8.xtex",
+   "line": 1988,
+   "message": "identifier `AL1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL3",
+   "file": "mixture8.xtex",
+   "line": 2010,
+   "message": "identifier `AL3` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL1",
+   "file": "mixture8.xtex",
+   "line": 2010,
+   "message": "identifier `AL1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "L6",
+   "file": "mixture8.xtex",
+   "line": 2019,
+   "message": "identifier `L6` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "L9",
+   "file": "mixture8.xtex",
+   "line": 2019,
+   "message": "identifier `L9` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "TH1",
+   "file": "mixture8.xtex",
+   "line": 2020,
+   "message": "identifier `TH1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "TH1",
+   "file": "mixture8.xtex",
+   "line": 2024,
+   "message": "identifier `TH1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "S4",
+   "file": "mixture8.xtex",
+   "line": 2083,
+   "message": "identifier `S4` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL1",
+   "file": "mixture8.xtex",
+   "line": 2219,
+   "message": "identifier `AL1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "con-fig1",
+   "file": "mixture8.xtex",
+   "line": 2260,
+   "message": "identifier `con-fig1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "con-fig2",
+   "file": "mixture8.xtex",
+   "line": 2265,
+   "message": "identifier `con-fig2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "con-fig1",
+   "file": "mixture8.xtex",
+   "line": 2315,
+   "message": "identifier `con-fig1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "S5",
+   "file": "mixture8.xtex",
+   "line": 2334,
+   "message": "identifier `S5` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "setup",
+   "file": "mixture8.xtex",
+   "line": 2342,
+   "message": "identifier `setup` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "L9",
+   "file": "mixture8.xtex",
+   "line": 2354,
+   "message": "identifier `L9` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "S4-5-2",
+   "file": "mixture8.xtex",
+   "line": 2359,
+   "message": "identifier `S4-5-2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL1",
+   "file": "mixture8.xtex",
+   "line": 2466,
+   "message": "identifier `AL1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "TTH1",
+   "file": "mixture8.xtex",
+   "line": 2515,
+   "message": "identifier `TTH1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL1",
+   "file": "mixture8.xtex",
+   "line": 2516,
+   "message": "identifier `AL1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "AL4",
+   "file": "mixture8.xtex",
+   "line": 2566,
+   "message": "identifier `AL4` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "TH1",
+   "file": "mixture8.xtex",
+   "line": 2689,
+   "message": "identifier `TH1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "Cor1",
+   "file": "mixture8.xtex",
+   "line": 2689,
+   "message": "identifier `Cor1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "LLX",
+   "file": "mixture8.xtex",
+   "line": 2703,
+   "message": "identifier `LLX` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "L1",
+   "file": "mixture8.xtex",
+   "line": 2751,
+   "message": "identifier `L1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "L2",
+   "file": "mixture8.xtex",
+   "line": 2751,
+   "message": "identifier `L2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "TH1",
+   "file": "mixture8.xtex",
+   "line": 2780,
+   "message": "identifier `TH1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "Cor1",
+   "file": "mixture8.xtex",
+   "line": 2783,
+   "message": "identifier `Cor1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "TH2",
+   "file": "mixture8.xtex",
+   "line": 2793,
+   "message": "identifier `TH2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "L2",
+   "file": "mixture8.xtex",
+   "line": 2815,
+   "message": "identifier `L2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "LLX",
+   "file": "mixture8.xtex",
+   "line": 2821,
+   "message": "identifier `LLX` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "TH1",
+   "file": "mixture8.xtex",
+   "line": 2876,
+   "message": "identifier `TH1` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "TH8",
+   "file": "mixture8.xtex",
+   "line": 2880,
+   "message": "identifier `TH8` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "LLX",
+   "file": "mixture8.xtex",
+   "line": 2959,
+   "message": "identifier `LLX` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "LLX",
+   "file": "mixture8.xtex",
+   "line": 2988,
+   "message": "identifier `LLX` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "L2",
+   "file": "mixture8.xtex",
+   "line": 3068,
+   "message": "identifier `L2` is not declared",
+   "classification": "real: no \\label with this name anywhere in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.009294,
+ "bibliography": {
+  "state": "complete",
+  "entries": 58
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

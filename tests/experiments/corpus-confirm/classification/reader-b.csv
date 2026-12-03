@@ -1,0 +1,93 @@
+item,verdict,reason
+1,defect,"markovFisherStrutturato.tex:348,1690 write ""table""/""Table"" before a ref to a label set in a figure environment (line 1706)."
+2,not a defect,main.tex:312 and :827 define tab:perakis_tetra and tab:perakis after their captions.
+3,not a defect,main.tex:312 and :827 define tab:perakis_tetra and tab:perakis after their captions.
+4,defect,main.tex:105 and :160 both define sec1:express.
+5,not a defect,swift_notes.tex:154 defines tbl:vieta_accuracy inside the caption.
+6,not a defect,"exp.tex:73-76,119-120 define the label inside \subfigure arguments."
+7,not a defect,\floatconts{label}{caption}{...} in jmlrutils.sty:147-156 emits \label{#1}; label given at the cited line of draft-active-learning.tex.
+8,not a defect,polynomial.tex:178 defines alg-line-7 inside the \proc body of an algorithm2e procedure that main.tex inputs at line 300.
+9,not a defect,"main.tex:236-254 define the label inside \Scaption, which main.tex:66 defines as a caption macro that typesets its argument."
+10,not a defect,"Generalization.tex:65 puts the label in a table caption (capbtabbox) and the reference is written ""Table""."
+11,not a defect,The document inputs interspeech-2018/*.tex (interspeech-2018.tex:95-108) and those .tex files exist; no .xtex file is imported.
+12,not a defect,\floatconts{label}{caption}{...} in jmlrutils.sty:147-156 emits \label{#1}; label given at the cited line of draft-active-learning.tex.
+13,not a defect,The document inputs interspeech-2018/*.tex (interspeech-2018.tex:95-108) and those .tex files exist; no .xtex file is imported.
+14,not a defect,\floatconts{label}{caption}{...} in jmlrutils.sty:147-156 emits \label{#1}; label given at the cited line of draft-active-learning.tex.
+15,not a defect,"lmcs24.tex defines the label inside a \subfloat argument at the line where it is declared (e.g. :633, :875, :1999, :837, :2003, :828)."
+16,not a defect,para.tex:944 and :980 define table2/table3 inside a \scalebox argument closing the table body.
+17,not a defect,"\ref{named}/\ref{named2} place pgfplots ""legend to name"" legends (mod946-yan.tex:993,1088); not LaTeX labels, the document is fine."
+18,defect,"main.tex:355,433,672 each define fig:sub1 and 361,439,678 fig:sub2 in live figures."
+19,not a defect,"\ref{named}/\ref{named2} place pgfplots ""legend to name"" legends (mod946-yan.tex:993,1088); not LaTeX labels, the document is fine."
+20,defect,ranft-lindner-PRE-2022-final.tex:387 and :404 both define eq:EI-1pop-Lambda-ODE in live equations.
+21,not a defect,"exp.tex:73-76,119-120 define the label inside \subfigure arguments."
+22,not a defect,"arb_free_interpolation.tex defines the label inside \subfigure optional argument (lines 375, 474, 476, 406, 343)."
+23,not a defect,ML_BR_optimal.tex:446 and :387 define the labels in live subfigures (the comment block ends at line 443).
+24,not a defect,iosart2x.tex:615 defines fig:results3 inside a \subfigure argument.
+25,defect,lmcs24.tex:2139 and :2608 both define def:binding-free-ctxt.
+26,not a defect,main.tex:1116-1128 define the labels inside \subfloat bodies.
+27,not a defect,"arb_free_interpolation.tex defines the label inside \subfigure optional argument (lines 375, 474, 476, 406, 343)."
+28,not a defect,mod946-yan.tex:602 and :789 define the labels inside algorithm2e \ForEach/\If arguments.
+29,not a defect,"exp.tex:73-76,119-120 define the label inside \subfigure arguments."
+30,not a defect,main.tex:1116-1128 define the labels inside \subfloat bodies.
+31,defect,"manuscript.tex:193 writes ""Fig. \ref{tab2}"" and tab2 is a table label (line 623)."
+32,not a defect,images/images_resampling_igda.tex:56 defines it and ML_BR_optimal.tex:1051 inputs that file.
+33,not a defect,"lmcs24.tex defines the label inside a \subfloat argument at the line where it is declared (e.g. :633, :875, :1999, :837, :2003, :828)."
+34,not a defect,\floatconts{label}{caption}{...} in jmlrutils.sty:147-156 emits \label{#1}; label given at the cited line of draft-active-learning.tex.
+35,not a defect,"omnisolver.tex lstinputlisting label= options (lines 321,333,356,361) define the labels; the listed files exist under dummy-solver/."
+36,defect,"egbib.tex:356,282,306 and results.tex:110,23 / introduction.tex:6 define the same label in live text."
+37,defect,main.tex:244 and :287 both define fig:Fig4.
+38,not a defect,"3_results.tex:48 and 2_methodology.tex:29,33 define the labels in \subfloat arguments; both files are input."
+39,not a defect,"arb_free_interpolation.tex defines the label inside \subfigure optional argument (lines 375, 474, 476, 406, 343)."
+40,defect,main.tex:360 and :1870 define main-symm; :875 and :1897 define n-adm.
+41,defect,"ND_luzhenzhen-submitted_version.tex:175,248 define sec:2 and :145,204 define sec:1."
+42,defect,cascaded-spam-detection.tex:733 references tab:tab15 but the table label is tab:tbl15 (line 724).
+43,defect,cascaded-spam-detection.tex:628 and :630 both define eq:eq8.
+44,not a defect,The document inputs interspeech-2018/*.tex (interspeech-2018.tex:95-108) and those .tex files exist; no .xtex file is imported.
+45,defect,"Manuscript.tex defines fig:constant at lines 473, 485, 490, 521 and 526."
+46,not a defect,"exp.tex:73-76,119-120 define the label inside \subfigure arguments."
+47,defect,"IGpaper5AG.tex:602 writes ""Appendix \ref{table:addsch}"" and the label is on a table (line 1258)."
+48,defect,"ND_luzhenzhen-submitted_version.tex:175,248 define sec:2 and :145,204 define sec:1."
+49,not a defect,"3_results.tex:48 and 2_methodology.tex:29,33 define the labels in \subfloat arguments; both files are input."
+50,defect,qe.tex:85 and appendix.tex:37 both define lem:qe-clocks-int-rat (appendix copy is a plain lemma).
+51,not a defect,"dv2018arxiv.tex:240,701 define t1/t2 inside \tablecaption."
+52,not a defect,"exp.tex:73-76,119-120 define the label inside \subfigure arguments."
+53,not a defect,"dv2018arxiv.tex:240,701 define t1/t2 inside \tablecaption."
+54,not a defect,\floatconts{label}{caption}{...} in jmlrutils.sty:147-156 emits \label{#1}; label given at the cited line of draft-active-learning.tex.
+55,not a defect,main.tex:1116-1128 define the labels inside \subfloat bodies.
+56,not a defect,ML_BR_optimal.tex:446 and :387 define the labels in live subfigures (the comment block ends at line 443).
+57,not a defect,"omnisolver.tex lstinputlisting label= options (lines 321,333,356,361) define the labels; the listed files exist under dummy-solver/."
+58,not a defect,"lmcs24.tex defines the label inside a \subfloat argument at the line where it is declared (e.g. :633, :875, :1999, :837, :2003, :828)."
+59,defect,main.tex:360 and :1870 define main-symm; :875 and :1897 define n-adm.
+60,not a defect,"arb_free_interpolation.tex defines the label inside \subfigure optional argument (lines 375, 474, 476, 406, 343)."
+61,not a defect,"lmcs24.tex defines the label inside a \subfloat argument at the line where it is declared (e.g. :633, :875, :1999, :837, :2003, :828)."
+62,not a defect,"exp.tex:73-76,119-120 define the label inside \subfigure arguments."
+63,not a defect,"features.tex:117,119 define the labels inside \subfigure bodies."
+64,defect,phisher.tex:168 puts label fig:model on a table* and :292 cites it as Table.
+65,not a defect,"lmcs24.tex defines the label inside a \subfloat argument at the line where it is declared (e.g. :633, :875, :1999, :837, :2003, :828)."
+66,defect,"manuscript.tex:102 cites team2018r but the only bibliography (thebibliography, line 287) has no such key; R Core Team is keyed 2018."
+67,defect,"egbib.tex:356,282,306 and results.tex:110,23 / introduction.tex:6 define the same label in live text."
+68,not a defect,"3_results.tex:48 and 2_methodology.tex:29,33 define the labels in \subfloat arguments; both files are input."
+69,not a defect,"approach.tex:67 defines algo:training in an algorithm2e caption and the reference is written ""Algorithm""."
+70,not a defect,"arb_free_interpolation.tex defines the label inside \subfigure optional argument (lines 375, 474, 476, 406, 343)."
+71,not a defect,\floatconts{label}{caption}{...} in jmlrutils.sty:147-156 emits \label{#1}; label given at the cited line of draft-active-learning.tex.
+72,not a defect,"main.tex:236-254 define the label inside \Scaption, which main.tex:66 defines as a caption macro that typesets its argument."
+73,not a defect,"features.tex:117,119 define the labels inside \subfigure bodies."
+74,defect,main.tex:343 cites WilburnEddy_remote20; biblio.bib has the entry as eddy2020 and main.bbl has no such key.
+75,not a defect,para.tex:944 and :980 define table2/table3 inside a \scalebox argument closing the table body.
+76,not a defect,"main.tex:236-254 define the label inside \Scaption, which main.tex:66 defines as a caption macro that typesets its argument."
+77,defect,"main.tex:355,433,672 each define fig:sub1 and 361,439,678 fig:sub2 in live figures."
+78,not a defect,arb_free_interpolation.tex:664 defines tbl:jackel_clamping_1 inside the table.
+79,defect,cascaded-spam-detection.tex:351 and :356 both define fig:fig5.
+80,not a defect,"omnisolver.tex lstinputlisting label= options (lines 321,333,356,361) define the labels; the listed files exist under dummy-solver/."
+81,not a defect,main.tex:1116-1128 define the labels inside \subfloat bodies.
+82,not a defect,"lmcs24.tex defines the label inside a \subfloat argument at the line where it is declared (e.g. :633, :875, :1999, :837, :2003, :828)."
+83,not a defect,\floatconts{label}{caption}{...} in jmlrutils.sty:147-156 emits \label{#1}; label given at the cited line of draft-active-learning.tex.
+84,not a defect,\floatconts{label}{caption}{...} in jmlrutils.sty:147-156 emits \label{#1}; label given at the cited line of draft-active-learning.tex.
+85,not a defect,"omnisolver.tex lstinputlisting label= options (lines 321,333,356,361) define the labels; the listed files exist under dummy-solver/."
+86,defect,"egbib.tex:356,282,306 and results.tex:110,23 / introduction.tex:6 define the same label in live text."
+87,not a defect,"The only cite of TRPOPL2021 (07-...bisimulation.tex:80) is inside SHORT, which main.tex:33 excludes."
+88,not a defect,The document inputs interspeech-2018/*.tex (interspeech-2018.tex:95-108) and those .tex files exist; no .xtex file is imported.
+89,not a defect,mod946-yan.tex:602 and :789 define the labels inside algorithm2e \ForEach/\If arguments.
+90,defect,arxiv_version.tex:121 and :212 both define fig:workflow.
+91,not a defect,"main.tex:236-254 define the label inside \Scaption, which main.tex:66 defines as a caption macro that typesets its argument."
+92,defect,ReHabGame.tex:347 and :352 both define Fig.histogram.

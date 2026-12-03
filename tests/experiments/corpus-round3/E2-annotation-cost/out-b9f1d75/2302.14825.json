@@ -1,0 +1,170 @@
+{
+ "paper": "2302.14825",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 7994,
+   "chars_after": 8086,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 10
+  },
+  {
+   "file": "macros.tex",
+   "chars_before": 10776,
+   "chars_after": 10776,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "conventions.tex",
+   "chars_before": 1743,
+   "chars_after": 1743,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "intro.tex",
+   "chars_before": 11541,
+   "chars_after": 11532,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "mulj.tex",
+   "chars_before": 40955,
+   "chars_after": 40907,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "circ-mulj.tex",
+   "chars_before": 22232,
+   "chars_after": 22193,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "interpretations.tex",
+   "chars_before": 53173,
+   "chars_after": 53125,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "totality.tex",
+   "chars_before": 36680,
+   "chars_after": 36641,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "so-arith.tex",
+   "chars_before": 49162,
+   "chars_after": 49066,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "realisability_new.tex",
+   "chars_before": 58090,
+   "chars_after": 58015,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "concs.tex",
+   "chars_before": 2623,
+   "chars_after": 2620,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "app-simple-types-with-fixed-points.tex",
+   "chars_before": 21913,
+   "chars_after": 21892,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "app-circ-mulj.tex",
+   "chars_before": 22571,
+   "chars_after": 22547,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "app-heyting-peano-double-negation.tex",
+   "chars_before": 7126,
+   "chars_after": 7102,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 14,
+ "chars_before": 346579,
+ "chars_after": 346245,
+ "delta_pct": -0.09637052446916865,
+ "unrepaired": {
+  "chars_after": 346245,
+  "chars_before": 346579,
+  "converted_files": 14,
+  "check_exit": 0,
+  "coverage": 0.02895,
+  "bibliography": {
+   "state": "complete",
+   "entries": 45
+  },
+  "errors": 0,
+  "advisories": 1,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.09637052446916865
+ },
+ "stats": {
+  "cite_cmds_live": 68,
+  "cite_keys_live": 105,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 148,
+  "labels_outside_grammar": 6,
+  "refs_live": 115,
+  "refs_outside_grammar": 9,
+  "other_ref_cmds": 89,
+  "float_envs": 22,
+  "cite_cmds_annotated": 68,
+  "cite_keys_annotated": 105,
+  "ids_annotated": 142,
+  "refs_annotated": 105,
+  "inputs_root": 13,
+  "inputs_imported": 13,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 1,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "app-heyting-peano-double-negation.tex",
+   "line": 84,
+   "token": "@ref(thm:muPA-pi02-cons-muHA)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Proposition~\\ref{thm:muPA-pi02-cons-muHA}]"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.02895,
+ "bibliography": {
+  "state": "complete",
+  "entries": 45
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

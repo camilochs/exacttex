@@ -1,0 +1,291 @@
+{
+ "paper": "2206.06774",
+ "main": "SDL5.tex",
+ "files": [
+  {
+   "file": "SDL5.tex",
+   "chars_before": 302988,
+   "chars_after": 302529,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 302988,
+ "chars_after": 302529,
+ "delta_pct": -0.15149114816428375,
+ "unrepaired": {
+  "chars_after": 302478,
+  "chars_before": 302988,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.04267,
+  "bibliography": {
+   "state": "unavailable",
+   "reason": "the document declares no bibliography"
+  },
+  "errors": 9,
+  "advisories": 8,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.16832349796031526
+ },
+ "stats": {
+  "cite_cmds_live": 103,
+  "cite_keys_live": 165,
+  "cite_with_optarg_or_star": 10,
+  "cite_keys_outside_grammar": 27,
+  "other_cite_cmds": 0,
+  "labels_live": 170,
+  "labels_outside_grammar": 0,
+  "refs_live": 309,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 235,
+  "float_envs": 17,
+  "cite_cmds_annotated": 66,
+  "cite_keys_annotated": 68,
+  "ids_annotated": 153,
+  "refs_annotated": 302,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 17,
+  "leaks_reverted": 7,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "SDL5.tex",
+   "line": 1753,
+   "token": "@ref(thm:CALE_LPGD)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[\\textbf{Proof of Theorem} \\ref{thm:CALE_LPGD}]"
+  },
+  {
+   "file": "SDL5.tex",
+   "line": 1868,
+   "token": "@ref(thm:SDL_LPGD)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[\\textbf{Proof of Theorem} \\ref{thm:SDL_LPGD}]"
+  },
+  {
+   "file": "SDL5.tex",
+   "line": 1909,
+   "token": "@ref(thm:SDL_LPGD_feat)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[\\textbf{Proof of Theorem} \\ref{thm:SDL_LPGD_feat}]"
+  },
+  {
+   "file": "SDL5.tex",
+   "line": 2144,
+   "token": "@ref(thm:SDL_BCD)",
+   "wrapper": "textbf",
+   "context": "\\begin{proof}[\\textbf{Proof of Theorem \\ref{thm:SDL_BCD}}]"
+  },
+  {
+   "file": "SDL5.tex",
+   "line": 2348,
+   "token": "@ref(thm:SDL_LPGD_STAT)",
+   "wrapper": "textbf",
+   "context": "\\begin{proof}[\\textbf{Proof of Theorem \\ref{thm:SDL_LPGD_STAT}}]"
+  },
+  {
+   "file": "SDL5.tex",
+   "line": 2462,
+   "token": "@ref(thm:SDL_LPGD_STAT_feat)",
+   "wrapper": "textbf",
+   "context": "\\begin{proof}[\\textbf{Proof of Theorem \\ref{thm:SDL_LPGD_STAT_feat}}]"
+  },
+  {
+   "file": "SDL5.tex",
+   "line": 2532,
+   "token": "@ref(thm:MLE_local_consistency)",
+   "wrapper": "textbf",
+   "context": "\\begin{proof}[\\textbf{Proof of Theorem \\ref{thm:MLE_local_consistency}}]"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1001",
+   "name": "eq:PSGD_linear_conv2",
+   "file": "SDL5.xtex",
+   "line": 1001,
+   "message": "identifier `eq:PSGD_linear_conv2` is already declared",
+   "classification": "real: \\label{eq:PSGD_linear_conv2} appears 3x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:PSGD_linear_conv2",
+   "file": "SDL5.xtex",
+   "line": 1040,
+   "message": "identifier `eq:PSGD_linear_conv2` is already declared",
+   "classification": "real: \\label{eq:PSGD_linear_conv2} appears 3x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:SDL_conv_feat_MLE_estimate",
+   "file": "SDL5.xtex",
+   "line": 1275,
+   "message": "identifier `eq:SDL_conv_feat_MLE_estimate` is already declared",
+   "classification": "real: \\label{eq:SDL_conv_feat_MLE_estimate} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:def_L_bar_STAT",
+   "file": "SDL5.xtex",
+   "line": 2153,
+   "message": "identifier `eq:def_L_bar_STAT` is already declared",
+   "classification": "real: \\label{eq:def_L_bar_STAT} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "lem:SDL_filt_BCD_STAT_derivatives",
+   "file": "SDL5.xtex",
+   "line": 2206,
+   "message": "identifier `lem:SDL_filt_BCD_STAT_derivatives` is already declared",
+   "classification": "real: \\label{lem:SDL_filt_BCD_STAT_derivatives} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "lem:BCD_STAT_hypothesis",
+   "file": "SDL5.xtex",
+   "line": 2246,
+   "message": "identifier `lem:BCD_STAT_hypothesis` is already declared",
+   "classification": "real: \\label{lem:BCD_STAT_hypothesis} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:pf_sup_T_union_bd",
+   "file": "SDL5.xtex",
+   "line": 2618,
+   "message": "identifier `eq:pf_sup_T_union_bd` is already declared",
+   "classification": "real: \\label{eq:pf_sup_T_union_bd} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:SDL_likelihood_BCD_filter_full",
+   "file": "SDL5.xtex",
+   "line": 2653,
+   "message": "identifier `eq:SDL_likelihood_BCD_filter_full` is already declared",
+   "classification": "real: \\label{eq:SDL_likelihood_BCD_filter_full} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:MNL_evals_bounds",
+   "file": "SDL5.xtex",
+   "line": 2786,
+   "message": "identifier `eq:MNL_evals_bounds` is already declared",
+   "classification": "real: \\label{eq:MNL_evals_bounds} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:MNL_evals_bounds",
+   "file": "SDL5.xtex",
+   "line": 1898,
+   "message": "identifier `eq:MNL_evals_bounds` is already declared by a `\\label{eq:MNL_evals_bounds}` in the source",
+   "classification": "real: \\label{eq:MNL_evals_bounds} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:PSGD_linear_conv2",
+   "file": "SDL5.xtex",
+   "line": 908,
+   "message": "identifier `eq:PSGD_linear_conv2` is already declared by a `\\label{eq:PSGD_linear_conv2}` in the source",
+   "classification": "real: \\label{eq:PSGD_linear_conv2} appears 3x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:SDL_conv_feat_MLE_estimate",
+   "file": "SDL5.xtex",
+   "line": 1202,
+   "message": "identifier `eq:SDL_conv_feat_MLE_estimate` is already declared by a `\\label{eq:SDL_conv_feat_MLE_estimate}` in the source",
+   "classification": "real: \\label{eq:SDL_conv_feat_MLE_estimate} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:SDL_likelihood_BCD_filter_full",
+   "file": "SDL5.xtex",
+   "line": 1263,
+   "message": "identifier `eq:SDL_likelihood_BCD_filter_full` is already declared by a `\\label{eq:SDL_likelihood_BCD_filter_full}` in the source",
+   "classification": "real: \\label{eq:SDL_likelihood_BCD_filter_full} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:def_L_bar_STAT",
+   "file": "SDL5.xtex",
+   "line": 1285,
+   "message": "identifier `eq:def_L_bar_STAT` is already declared by a `\\label{eq:def_L_bar_STAT}` in the source",
+   "classification": "real: \\label{eq:def_L_bar_STAT} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "eq:pf_sup_T_union_bd",
+   "file": "SDL5.xtex",
+   "line": 2610,
+   "message": "identifier `eq:pf_sup_T_union_bd` is already declared by a `\\label{eq:pf_sup_T_union_bd}` in the source",
+   "classification": "real: \\label{eq:pf_sup_T_union_bd} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "lem:BCD_STAT_hypothesis",
+   "file": "SDL5.xtex",
+   "line": 2197,
+   "message": "identifier `lem:BCD_STAT_hypothesis` is already declared by a `\\label{lem:BCD_STAT_hypothesis}` in the source",
+   "classification": "real: \\label{lem:BCD_STAT_hypothesis} appears 2x in the sources",
+   "reverted": true
+  },
+  {
+   "code": "XT1001",
+   "name": "lem:SDL_filt_BCD_STAT_derivatives",
+   "file": "SDL5.xtex",
+   "line": 2158,
+   "message": "identifier `lem:SDL_filt_BCD_STAT_derivatives` is already declared by a `\\label{lem:SDL_filt_BCD_STAT_derivatives}` in the source",
+   "classification": "real: \\label{lem:SDL_filt_BCD_STAT_derivatives} appears 2x in the sources",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.041033,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "the document declares no bibliography"
+ },
+ "diagnostics": [
+  {
+   "code": "XT2001",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "citation",
+   "name": null,
+   "span": {
+    "file": "SDL5.xtex",
+    "offset": 14197,
+    "length": 20,
+    "line": 383,
+    "column": 546
+   },
+   "message": "citation checking unavailable: the document declares no bibliography",
+   "related": []
+  }
+ ],
+ "check_stderr": "",
+ "build_stderr": ""
+}

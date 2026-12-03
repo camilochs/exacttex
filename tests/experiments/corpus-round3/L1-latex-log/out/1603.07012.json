@@ -1,0 +1,40 @@
+{
+ "paper": "1603.07012",
+ "main": "coling2016.tex",
+ "exit": 12,
+ "secs": 2.0,
+ "pdf": true,
+ "log": true,
+ "shipped_bbl": true,
+ "latex_errors": 6,
+ "undefined_references": [],
+ "undefined_citations": [],
+ "labels_defined_twice": [
+  "fig:expander_exp"
+ ],
+ "aux_labels": {
+  "sec:related-work": "section.2",
+  "sec:supervised-wsd": "section.3",
+  "fig:lstm": "figure.1",
+  "tab:LSTM-predictions": "table.1",
+  "sec:semi-supervised-wsd": "section.4",
+  "fig:nneighbor_exp": "subfigure.2.1",
+  "fig:expander_exp": "figure.2",
+  "sec:experiment": "section.5",
+  "tab:sem_eval": "table.2",
+  "tab:sem_eval_2015": "table.3",
+  "sec:noad-evel": "subsection.5.2",
+  "sec:inventory": "subsubsection.5.2.1",
+  "tab:NOAD": "table.4",
+  "tab:data": "table.5",
+  "sec:exp-noad-lstm": "subsubsection.5.2.2",
+  "tab:baseline": "table.6",
+  "tab:baseline-macro": "table.7",
+  "fig:dim_semcor": "subfigure.3.1",
+  "fig:dim_masc": "subfigure.3.2",
+  "fig:dim": "figure.3",
+  "tab:semi-supervised": "table.8",
+  "tab:density": "table.9",
+  "sec:discussion": "section.6"
+ }
+}

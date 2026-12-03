@@ -1,0 +1,121 @@
+{
+ "paper": "2210.11452",
+ "main": "main.tex",
+ "files": [
+  {
+   "file": "main.tex",
+   "chars_before": 59122,
+   "chars_after": 59085,
+   "emitted": true,
+   "identity": "import-ext-only",
+   "lines_differing": 4
+  },
+  {
+   "file": "settings.tex",
+   "chars_before": 18161,
+   "chars_after": 18161,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "math-commands.tex",
+   "chars_before": 12285,
+   "chars_after": 12285,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Sections/softrelu.tex",
+   "chars_before": 3008,
+   "chars_after": 3005,
+   "emitted": true,
+   "identity": "identical"
+  },
+  {
+   "file": "Sections/experiments.tex",
+   "chars_before": 5200,
+   "chars_after": 5185,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 5,
+ "chars_before": 97776,
+ "chars_after": 97721,
+ "delta_pct": -0.05625102274586811,
+ "unrepaired": {
+  "chars_after": 97721,
+  "chars_before": 97776,
+  "converted_files": 5,
+  "check_exit": 0,
+  "coverage": 0.031089,
+  "bibliography": {
+   "state": "complete",
+   "entries": 172
+  },
+  "errors": 0,
+  "advisories": 3,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.05625102274586811
+ },
+ "stats": {
+  "cite_cmds_live": 68,
+  "cite_keys_live": 105,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 6,
+  "other_cite_cmds": 0,
+  "labels_live": 29,
+  "labels_outside_grammar": 0,
+  "refs_live": 95,
+  "refs_outside_grammar": 32,
+  "other_ref_cmds": 1,
+  "float_envs": 6,
+  "cite_cmds_annotated": 60,
+  "cite_keys_annotated": 72,
+  "ids_annotated": 29,
+  "refs_annotated": 62,
+  "inputs_root": 4,
+  "inputs_imported": 4,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 3,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "main.tex",
+   "line": 101,
+   "token": "@ref(thm:sgd-sig)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[Informal Statement of Corollary \\ref{thm:sgd-sig}]\\label{thm:summarymain} If the initial weights are sampled from an appropriate class of distri"
+  },
+  {
+   "file": "main.tex",
+   "line": 320,
+   "token": "@cite(villani2009hypocoercivity,weijie_sde)",
+   "wrapper": "?",
+   "context": "\\begin{definition}[{\\bf Villani Function} (\\cite{villani2009hypocoercivity,weijie_sde})]\\label{def:villani}"
+  },
+  {
+   "file": "main.tex",
+   "line": 334,
+   "token": "@cite(weijie_sde)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[Poincar\\'e--type Inequality (\\cite{weijie_sde})]\\label{def:lambdas}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.031089,
+ "bibliography": {
+  "state": "complete",
+  "entries": 172
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

@@ -1,0 +1,272 @@
+{
+ "coverage": 0.033121,
+ "bibliography": {
+  "state": "complete",
+  "entries": 32
+ },
+ "diagnostics": [
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:forces:normal1",
+   "span": {
+    "file": "3_results.xtex",
+    "offset": 5183,
+    "length": 18,
+    "line": 123,
+    "column": 336
+   },
+   "message": "identifier `fig:forces:normal1` is not declared",
+   "related": []
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:sticks:a",
+   "span": {
+    "file": "2_methodology.xtex",
+    "offset": 1033,
+    "length": 12,
+    "line": 14,
+    "column": 113
+   },
+   "message": "identifier `fig:sticks:a` is not declared \u2014 did you mean `fig:sticks`?",
+   "related": [
+    {
+     "message": "`fig:sticks` is declared here",
+     "span": {
+      "file": "2_methodology.xtex",
+      "offset": 2949,
+      "length": 10,
+      "line": 38,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:sticks:a",
+   "span": {
+    "file": "2_methodology.xtex",
+    "offset": 2076,
+    "length": 12,
+    "line": 19,
+    "column": 475
+   },
+   "message": "identifier `fig:sticks:a` is not declared \u2014 did you mean `fig:sticks`?",
+   "related": [
+    {
+     "message": "`fig:sticks` is declared here",
+     "span": {
+      "file": "2_methodology.xtex",
+      "offset": 2949,
+      "length": 10,
+      "line": 38,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:sticks:b",
+   "span": {
+    "file": "2_methodology.xtex",
+    "offset": 4254,
+    "length": 12,
+    "line": 62,
+    "column": 73
+   },
+   "message": "identifier `fig:sticks:b` is not declared \u2014 did you mean `fig:sticks`?",
+   "related": [
+    {
+     "message": "`fig:sticks` is declared here",
+     "span": {
+      "file": "2_methodology.xtex",
+      "offset": 2949,
+      "length": 10,
+      "line": 38,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:sticks:a",
+   "span": {
+    "file": "2_methodology.xtex",
+    "offset": 14803,
+    "length": 12,
+    "line": 236,
+    "column": 152
+   },
+   "message": "identifier `fig:sticks:a` is not declared \u2014 did you mean `fig:sticks`?",
+   "related": [
+    {
+     "message": "`fig:sticks` is declared here",
+     "span": {
+      "file": "2_methodology.xtex",
+      "offset": 2949,
+      "length": 10,
+      "line": 38,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT1003",
+   "severity": "error",
+   "blame": "xtex-construct",
+   "entity": "figure",
+   "name": "fig:sticks:a",
+   "span": {
+    "file": "2_methodology.xtex",
+    "offset": 19712,
+    "length": 12,
+    "line": 301,
+    "column": 145
+   },
+   "message": "identifier `fig:sticks:a` is not declared \u2014 did you mean `fig:sticks`?",
+   "related": [
+    {
+     "message": "`fig:sticks` is declared here",
+     "span": {
+      "file": "2_methodology.xtex",
+      "offset": 2949,
+      "length": 10,
+      "line": 38,
+      "column": 5
+     }
+    }
+   ]
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "3_results.xtex",
+    "offset": 1110,
+    "length": 19,
+    "line": 38,
+    "column": 46
+   },
+   "message": "`@id(fig:forces:mu1)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "3_results.xtex",
+    "offset": 1276,
+    "length": 19,
+    "line": 42,
+    "column": 46
+   },
+   "message": "`@id(fig:forces:mu2)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "3_results.xtex",
+    "offset": 1449,
+    "length": 23,
+    "line": 48,
+    "column": 31
+   },
+   "message": "`@id(fig:forces:normal1)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "3_results.xtex",
+    "offset": 1611,
+    "length": 23,
+    "line": 52,
+    "column": 35
+   },
+   "message": "`@id(fig:forces:normal2)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "3_results.xtex",
+    "offset": 3105,
+    "length": 19,
+    "line": 98,
+    "column": 15
+   },
+   "message": "`@id(fig:forces:u1L)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "2_methodology.xtex",
+    "offset": 2526,
+    "length": 17,
+    "line": 29,
+    "column": 15
+   },
+   "message": "`@id(fig:sticks:a)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "id",
+   "span": {
+    "file": "2_methodology.xtex",
+    "offset": 2662,
+    "length": 17,
+    "line": 33,
+    "column": 15
+   },
+   "message": "`@id(fig:sticks:b)` is inside an argument of `\\subfloat`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

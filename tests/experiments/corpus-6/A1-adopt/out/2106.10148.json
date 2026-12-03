@@ -1,0 +1,35 @@
+{
+ "paper": "2106.10148",
+ "main": "sample-2col.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "sample-2col.tex",
+   "converted": true,
+   "citations": 81,
+   "citation_keys": 132,
+   "ids": 17,
+   "refs": 0,
+   "imports": 0,
+   "left": 6,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 6
+ },
+ "check_exit": 0,
+ "coverage": 0.043527,
+ "bibliography": {
+  "state": "complete",
+  "entries": 55
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "sample-2col.tex": "identical"
+ }
+}

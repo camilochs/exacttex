@@ -1,0 +1,104 @@
+{
+ "paper": "1612.08642",
+ "main": "Bayesian_nonparametric_models_for_BCI_arXiv.tex",
+ "files": [
+  {
+   "file": "Bayesian_nonparametric_models_for_BCI_arXiv.tex",
+   "chars_before": 52118,
+   "chars_after": 52088,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 52118,
+ "chars_after": 52088,
+ "delta_pct": -0.057561686941171954,
+ "unrepaired": {
+  "chars_after": 52082,
+  "chars_before": 52118,
+  "converted_files": 1,
+  "check_exit": 1,
+  "coverage": 0.017319,
+  "bibliography": {
+   "state": "complete",
+   "entries": 24
+  },
+  "errors": 2,
+  "advisories": 2,
+  "build_exit": 1,
+  "build_emitted": false,
+  "delta_pct": -0.06907402432940635
+ },
+ "stats": {
+  "cite_cmds_live": 27,
+  "cite_keys_live": 36,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 4,
+  "other_cite_cmds": 0,
+  "labels_live": 12,
+  "labels_outside_grammar": 0,
+  "refs_live": 16,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 9,
+  "cite_cmds_annotated": 23,
+  "cite_keys_annotated": 24,
+  "ids_annotated": 10,
+  "refs_annotated": 14,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 2,
+  "leaks_reverted": 2,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "Bayesian_nonparametric_models_for_BCI_arXiv.tex",
+   "line": 631,
+   "token": "@id(fig:EEG_CHANNELS)",
+   "wrapper": "?",
+   "context": "\\subfloat[EEG channels]{\\includegraphics[width=1.0in, keepaspectratio = true]{EEG_CHANNELS.png}\\label{fig:EEG_CHANNELS}}\\qquad"
+  },
+  {
+   "file": "Bayesian_nonparametric_models_for_BCI_arXiv.tex",
+   "line": 632,
+   "token": "@id(fig:EOG_CHANNELS)",
+   "wrapper": "?",
+   "context": "\\subfloat[EOG channels]{\\includegraphics[width=1.0in, keepaspectratio = true]{EOG_CHANNELS.png}\\label{fig:EOG_CHANNELS}}"
+  }
+ ],
+ "defects": [
+  {
+   "code": "XT1003",
+   "name": "fig:EEG_CHANNELS",
+   "file": "Bayesian_nonparametric_models_for_BCI_arXiv.xtex",
+   "line": 625,
+   "message": "identifier `fig:EEG_CHANNELS` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:EEG_CHANNELS} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  },
+  {
+   "code": "XT1003",
+   "name": "fig:EOG_CHANNELS",
+   "file": "Bayesian_nonparametric_models_for_BCI_arXiv.xtex",
+   "line": 649,
+   "message": "identifier `fig:EOG_CHANNELS` is not declared",
+   "classification": "compiler-unreachable: \\label{fig:EOG_CHANNELS} exists (1x) in a region the inventory does not read",
+   "reverted": true
+  }
+ ],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.016472,
+ "bibliography": {
+  "state": "complete",
+  "entries": 24
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

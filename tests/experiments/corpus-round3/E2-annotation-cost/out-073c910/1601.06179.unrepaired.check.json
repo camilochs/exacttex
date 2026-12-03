@@ -1,0 +1,121 @@
+{
+ "coverage": 0.020027,
+ "bibliography": {
+  "state": "complete",
+  "entries": 56
+ },
+ "diagnostics": [
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sigma16-110.xtex",
+    "offset": 16902,
+    "length": 25,
+    "line": 155,
+    "column": 17
+   },
+   "message": "`@cite(Borodin:connection)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sigma16-110.xtex",
+    "offset": 20033,
+    "length": 15,
+    "line": 197,
+    "column": 24
+   },
+   "message": "`@cite(Birkhoff)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "cite",
+   "span": {
+    "file": "sigma16-110.xtex",
+    "offset": 25555,
+    "length": 21,
+    "line": 269,
+    "column": 24
+   },
+   "message": "`@cite(Birkhoffallied)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sigma16-110.xtex",
+    "offset": 95941,
+    "length": 8,
+    "line": 1272,
+    "column": 37
+   },
+   "message": "`@ref(eh)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sigma16-110.xtex",
+    "offset": 95954,
+    "length": 8,
+    "line": 1272,
+    "column": 50
+   },
+   "message": "`@ref(fh)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sigma16-110.xtex",
+    "offset": 108594,
+    "length": 8,
+    "line": 1418,
+    "column": 37
+   },
+   "message": "`@ref(eq)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  },
+  {
+   "code": "XT2002",
+   "severity": "advisory",
+   "blame": "unresolved",
+   "entity": "unknown-open",
+   "name": "ref",
+   "span": {
+    "file": "sigma16-110.xtex",
+    "offset": 108607,
+    "length": 8,
+    "line": 1418,
+    "column": 50
+   },
+   "message": "`@ref(fq)` is inside an argument of `\\begin`, where constructs are not read, and is typeset as literal text",
+   "related": []
+  }
+ ]
+}

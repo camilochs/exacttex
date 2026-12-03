@@ -1,0 +1,218 @@
+{
+ "paper": "1509.06191",
+ "main": "HHM18.tex",
+ "files": [
+  {
+   "file": "HHM18.tex",
+   "chars_before": 208360,
+   "chars_after": 207934,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 208360,
+ "chars_after": 207934,
+ "delta_pct": -0.20445382990977154,
+ "unrepaired": {
+  "chars_after": 207934,
+  "chars_before": 208360,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.045449,
+  "bibliography": {
+   "state": "complete",
+   "entries": 38
+  },
+  "errors": 0,
+  "advisories": 21,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.20445382990977154
+ },
+ "stats": {
+  "cite_cmds_live": 65,
+  "cite_keys_live": 75,
+  "cite_with_optarg_or_star": 2,
+  "cite_keys_outside_grammar": 4,
+  "other_cite_cmds": 0,
+  "labels_live": 142,
+  "labels_outside_grammar": 0,
+  "refs_live": 286,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 1,
+  "cite_cmds_annotated": 50,
+  "cite_keys_annotated": 50,
+  "ids_annotated": 142,
+  "refs_annotated": 274,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 21,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "HHM18.tex",
+   "line": 254,
+   "token": "@cite(RS04)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[\\cite{RS04}, \\cite{RS06}, \\cite{Gow07}, cf.~Theorem 11.27,"
+  },
+  {
+   "file": "HHM18.tex",
+   "line": 254,
+   "token": "@cite(RS06)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[\\cite{RS04}, \\cite{RS06}, \\cite{Gow07}, cf.~Theorem 11.27,"
+  },
+  {
+   "file": "HHM18.tex",
+   "line": 254,
+   "token": "@cite(Gow07)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[\\cite{RS04}, \\cite{RS06}, \\cite{Gow07}, cf.~Theorem 11.27,"
+  },
+  {
+   "file": "HHM18.tex",
+   "line": 255,
+   "token": "@cite(TV06)",
+   "wrapper": "?",
+   "context": "Proposition 11.28 and Exercise 11.6.3 in \\cite{TV06}]"
+  },
+  {
+   "file": "HHM18.tex",
+   "line": 318,
+   "token": "@cite(MOS13)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[\\cite{MOS13}]"
+  },
+  {
+   "file": "HHM18.tex",
+   "line": 397,
+   "token": "@ref(thm:main-two-variables)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[cf.~Theorem~\\ref{thm:main-two-variables}]"
+  },
+  {
+   "file": "HHM18.tex",
+   "line": 440,
+   "token": "@ref(thm:main-multiple)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[cf.~Theorem \\ref{thm:main-multiple}]"
+  },
+  {
+   "file": "HHM18.tex",
+   "line": 466,
+   "token": "@ref(thm:local-variance)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[Informal, cf.~Theorem \\ref{thm:local-variance}]"
+  },
+  {
+   "file": "HHM18.tex",
+   "line": 830,
+   "token": "@ref(thm:two-steps-classification)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorem \\ref{thm:two-steps-classification}]"
+  },
+  {
+   "file": "HHM18.tex",
+   "line": 1055,
+   "token": "@cite(Mos10)",
+   "wrapper": "texorpdfstring",
+   "context": "\\texorpdfstring{\\cite{Mos10}}{[Mos10]}}"
+  },
+  {
+   "file": "HHM18.tex",
+   "line": 1228,
+   "token": "@cite(LevinPW08)",
+   "wrapper": "?",
+   "context": "\\begin{lemma}[Lemma 13.12 in \\cite{LevinPW08}]"
+  },
+  {
+   "file": "HHM18.tex",
+   "line": 1922,
+   "token": "@ref(thm:main-multiple)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorem~\\ref{thm:main-multiple}]"
+  },
+  {
+   "file": "HHM18.tex",
+   "line": 2282,
+   "token": "@ref(thm:main-two-variables)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorem \\ref{thm:main-two-variables}]"
+  },
+  {
+   "file": "HHM18.tex",
+   "line": 2417,
+   "token": "@ref(thm:local-variance)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorem~\\ref{thm:local-variance}]"
+  },
+  {
+   "file": "HHM18.tex",
+   "line": 3508,
+   "token": "@cite(Wol07)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[Special case of Theorem 3.1 in \\cite{Wol07}]"
+  },
+  {
+   "file": "HHM18.tex",
+   "line": 3996,
+   "token": "@ref(thm:invariance-main)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorem \\ref{thm:invariance-main}]"
+  },
+  {
+   "file": "HHM18.tex",
+   "line": 4405,
+   "token": "@ref(thm:invariance-smoothed)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorem \\ref{thm:invariance-smoothed}]"
+  },
+  {
+   "file": "HHM18.tex",
+   "line": 4732,
+   "token": "@ref(thm:smoothing)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorem \\ref{thm:smoothing}]"
+  },
+  {
+   "file": "HHM18.tex",
+   "line": 4788,
+   "token": "@cite(CDP13)",
+   "wrapper": "?",
+   "context": "\\begin{theorem}[\\cite{CDP13}]\\label{thm:gaussian-cdp} Let $p > 0$ and let"
+  },
+  {
+   "file": "HHM18.tex",
+   "line": 4942,
+   "token": "@ref(thm:gaussian-hypercontractivity-main)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorem~\\ref{thm:gaussian-hypercontractivity-main}]"
+  },
+  {
+   "file": "HHM18.tex",
+   "line": 5138,
+   "token": "@ref(thm:low-influence)",
+   "wrapper": "?",
+   "context": "\\begin{proof}[Proof of Theorem \\ref{thm:low-influence}]"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.045449,
+ "bibliography": {
+  "state": "complete",
+  "entries": 38
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}

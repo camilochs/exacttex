@@ -1,0 +1,113 @@
+{
+ "paper": "1611.02181",
+ "main": "skm_nips_2016_e_.tex",
+ "files": [
+  {
+   "file": "skm_nips_2016_e_.tex",
+   "chars_before": 56203,
+   "chars_after": 56182,
+   "emitted": true,
+   "identity": "identical"
+  }
+ ],
+ "converted_files": 1,
+ "chars_before": 56203,
+ "chars_after": 56182,
+ "delta_pct": -0.03736455349358575,
+ "unrepaired": {
+  "chars_after": 56164,
+  "chars_before": 56203,
+  "converted_files": 1,
+  "check_exit": 0,
+  "coverage": 0.021062,
+  "bibliography": {
+   "state": "complete",
+   "entries": 22
+  },
+  "errors": 0,
+  "advisories": 6,
+  "build_exit": 0,
+  "build_emitted": true,
+  "delta_pct": -0.06939131363094497
+ },
+ "stats": {
+  "cite_cmds_live": 21,
+  "cite_keys_live": 26,
+  "cite_with_optarg_or_star": 0,
+  "cite_keys_outside_grammar": 0,
+  "other_cite_cmds": 0,
+  "labels_live": 13,
+  "labels_outside_grammar": 0,
+  "refs_live": 37,
+  "refs_outside_grammar": 0,
+  "other_ref_cmds": 0,
+  "float_envs": 3,
+  "cite_cmds_annotated": 21,
+  "cite_keys_annotated": 26,
+  "ids_annotated": 7,
+  "refs_annotated": 37,
+  "inputs_root": 0,
+  "inputs_imported": 0,
+  "inputs_left": 0,
+  "inputs_nested_or_include_left": 0,
+  "defects_reverted": 0,
+  "leaks_reverted": 6,
+  "revert_rounds": 1,
+  "import_leaks": 0
+ },
+ "leaks": [
+  {
+   "file": "skm_nips_2016_e_.tex",
+   "line": 551,
+   "token": "@id(fig:mit_prediction_comp)",
+   "wrapper": "subfigure",
+   "context": "\\centering \\subfigure[Prediction]{\\label{fig:mit_prediction_comp}\\includegraphics[width=0.3\\textwidth]{Predict_compare}}"
+  },
+  {
+   "file": "skm_nips_2016_e_.tex",
+   "line": 552,
+   "token": "@id(fig:mit_smoothing_comp)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[Smoothing]{\\label{fig:mit_smoothing_comp}\\includegraphics[width=0.3\\textwidth]{Smooth_compare}}"
+  },
+  {
+   "file": "skm_nips_2016_e_.tex",
+   "line": 553,
+   "token": "@id(fig:mit_expansion_comp)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[Expansion]{\\label{fig:mit_expansion_comp}\\includegraphics[width=0.3\\textwidth]{Expansion_compare}}"
+  },
+  {
+   "file": "skm_nips_2016_e_.tex",
+   "line": 554,
+   "token": "@id(fig:dart_three_tasks_comp)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[Dartmouth]{\\label{fig:dart_three_tasks_comp}\\includegraphics[width=0.3\\textwidth]{nips_2016_dart_three_tasks_comp}}"
+  },
+  {
+   "file": "skm_nips_2016_e_.tex",
+   "line": 555,
+   "token": "@id(fig:mit_stat)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[Social Evolution Statistics]{\\label{fig:mit_stat}\\includegraphics[width=0.3\\textwidth]{new_nips_2016_mit_stat}}"
+  },
+  {
+   "file": "skm_nips_2016_e_.tex",
+   "line": 556,
+   "token": "@id(fig:dart_stat)",
+   "wrapper": "subfigure",
+   "context": "\\subfigure[Dartmouth Statistics]{\\label{fig:dart_stat}\\includegraphics[width=0.3\\textwidth]{nips_2016_dart_stat}}"
+  }
+ ],
+ "defects": [],
+ "check_exit": 0,
+ "build_exit": 0,
+ "coverage": 0.021055,
+ "bibliography": {
+  "state": "complete",
+  "entries": 22
+ },
+ "diagnostics": [],
+ "check_stderr": "",
+ "build_stderr": ""
+}
