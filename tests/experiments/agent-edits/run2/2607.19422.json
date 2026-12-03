@@ -1,0 +1,34 @@
+{
+ "paper": "2607.19422",
+ "corpus": "corpus-6",
+ "model": "openai/gpt-oss-120b",
+ "request_kind": "merge",
+ "request": "Merge the section titled \"Leslie-Holling type model with the weak Allee effect\" and the section after it, \"Leslie-Holling type model with the strong Allee effect\", into one section titled \"Leslie-Holling type model with the weak Allee effect\".",
+ "usage": {
+  "prompt_tokens": 10557,
+  "completion_tokens": 886,
+  "total_tokens": 11443,
+  "prompt_tokens_details": {
+   "cached_tokens": 333,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 759,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "edits": 1,
+ "placed": 0,
+ "refused": 1,
+ "refused_items": [
+  {
+   "kind": "sub",
+   "old": "\\section{Strong Allee effect in the Leslie-Holling type model}",
+   "new": "\\subsection{Strong Allee effect in the Leslie-Holling type model}",
+   "why": "Replace the top\u2011level section heading for the strong Allee effect with a subsection heading so that its content becomes part of the preceding section \"Leslie-Holling type model with the weak Allee effect\", effectively merging the two sections under the weak\u2011Allee title."
+  }
+ ],
+ "skipped": "no edit could be placed"
+}

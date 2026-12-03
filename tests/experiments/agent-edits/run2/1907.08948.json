@@ -1,0 +1,39 @@
+{
+ "paper": "1907.08948",
+ "corpus": "corpus-6",
+ "model": "openai/gpt-oss-120b",
+ "request_kind": "merge",
+ "request": "Merge the section titled \"Challenge Test Set Preparations\" and the section after it, \"Analysis and Discussion\", into one section titled \"Challenge Test Set Preparations\".",
+ "usage": {
+  "prompt_tokens": 9936,
+  "completion_tokens": 3601,
+  "total_tokens": 13537,
+  "prompt_tokens_details": {
+   "cached_tokens": 66,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1738,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "edits": 2,
+ "placed": 0,
+ "refused": 2,
+ "refused_items": [
+  {
+   "kind": "del",
+   "old": "% \\section{Analysis and Discussion}\n% \\label{sect:discussion}\n% %\\raggedbottom\n% \n% We have taken a sample of 30 English words and their Hindi clusters and compare\n% with Both BableNet\\footnote{\\url{http://live.babelnet.org/}} and\n% IndoWordNet\\footnote{\\url{http://www.cfilt.iitb.ac.in/indowordnet/}} as shown in\n% the \\cref{fig:bablenet_comp}.  \n% \n% \\begin{figure}[H]\n%   \\centering\n%   \\includegraphics[scale=0.5]{bablenet_comp.png}\n%   \\caption{Number of Matching Words with BableNet and IndoWordNet.}\n% \\label{fig:bablenet_comp}  \n% \\end{figure}\n% \n% The manual cluster analysis results are shown in the \\cref{fig:rating_comp} \n% \n% \\begin{figure*}[!htb]\n% \\centering\n% \\includegraphics[scale=0.6]{Hist_avgrating.png}\n% \\caption{Manual Cluster Analysis and Rating Graph.}\n% \\label{fig:rating_comp}  \n% \\end{figure*}\n% \n% Manually we evaluated a list of 444 ambiguous words along with images and their\n% captions. Our main focus was to find such words which have different senses\n% found in the corresponding images and their captions. For example, ``Penalty''\n% which have two senses such as i) Fine, ii) Football kick and the associated\n% captions for the images in the \\cref{fig:manual_analysis_ambiguity}. \n% \n% \\begin{figure*}[!htb]\n% \\centering\n% \\subfigure[Street Sign Advising of Penalty.]{\n%    \\includegraphics[width=.45\\textwidth]{Penalty_fine.jpg}\n%    \\label{penalty_fine}\n% }\n% \\subfigure[The Penalty Box is White Lined.]{\n%    \\includegraphics[width=.45\\textwidth]{Penalty_kick.jpg}\n%    \\label{penalty_kick}\n% }\n% \\caption{Manual Analysis of Ambiguous Words (senses) with Images and Captions}\n% \\label{fig:manual_analysis_ambiguity}\n% %\\end{center}\n% \\end{figure*}\n% \n% The list of ambiguous words based on the manual evaluation of senses and images are shown in the \\cref{tab:most_ambiguous_words}. \n% \n% \\begin{table}[!htb]\n% \\centering\n% \\begin{tabular}{||l l ||} \n%  \\hline\n%    & Word \\\\ [0.5ex] \n%  \\hline\\hline\n%  1 & Penalty  \\\\ \n%  2 & Block  \\\\\n%  3 & Press \\\\\n%  4 & Characters \\\\\n%  5 & Cross \\\\\n%  6 & Second \\\\\n%  7 & Fine \\\\\n%  8 & English \\\\\n%  9 & Players \\\\\n%  10 & Stand  \\\\\n%  11 & Court \\\\\n%  12 & Stamp \\\\\n%  13 & Fast \\\\\n%  14 & Fair \\\\\n%  15 & Models \\\\\n%  16 & Date \\\\\n%  17 & Forms \\\\\n%  18 & Forces \\\\\n%  19 & Springs \\\\\n%  \\hline\n% \\end{tabular}\n% \\caption{Most Ambiguous Words as per Manual Evaluation where Image may help Disambiguate}\n% \\label{tab:most_ambiguous_words}\n% \\end{table}\n% \n% From the ambiguous words from the \\cref{tab:most_ambiguous_words}, 13 (approx. 70\\%) words appeared in the first 222 (50\\%) and 6 (approx. 30\\%) words in the next 222 (50\\%) of the evaluated list of 444.",
+   "why": "The Analysis and Discussion section is commented out; its content should be merged into the preceding 'Challenge Test Set Preparations' section."
+  },
+  {
+   "kind": "add",
+   "after": "\\end{figure*}\n",
+   "new": "We have taken a sample of 30 English words and their Hindi clusters and compare\nwith both BableNet\\footnote{\\url{http://live.babelnet.org/}} and\nIndoWordNet\\footnote{\\url{http://www.cfilt.iitb.ac.in/indowordnet/}} as shown in\nthe \\cref{fig:bablenet_comp}.\n\n\\begin{figure}[H]\n  \\centering\n  \\includegraphics[scale=0.5]{bablenet_comp.png}\n  \\caption{Number of Matching Words with BableNet and IndoWordNet.}\n\\label{fig:bablenet_comp}\n\\end{figure}\n\nThe manual cluster analysis results are shown in \\cref{fig:rating_comp}.\n\n\\begin{figure*}[!htb]\n\\centering\n\\includegraphics[scale=0.6]{Hist_avgrating.png}\n\\caption{Manual Cluster Analysis and Rating Graph.}\n\\label{fig:rating_comp}\n\\end{figure*}\n\nManually we evaluated a list of 444 ambiguous words along with images and their\ncaptions. Our main focus was to find such words which have different senses\nfound in the corresponding images and their captions. For example, ``Penalty''\nwhich has two senses such as i) Fine, ii) Football kick and the associated\ncaptions for the images in \\cref{fig:manual_analysis_ambiguity}.\n\n\\begin{figure*}[!htb]\n\\centering\n\\subfigure[Street Sign Advising of Penalty.]{\n   \\includegraphics[width=.45\\textwidth]{Penalty_fine.jpg}\n   \\label{penalty_fine}\n}\n\\subfigure[The Penalty Box is White Lined.]{\n   \\includegraphics[width=.45\\textwidth]{Penalty_kick.jpg}\n   \\label{penalty_kick}\n}\n\\caption{Manual Analysis of Ambiguous Words (senses) with Images and Captions}\n\\label{fig:manual_analysis_ambiguity}\n\\end{figure*}\n\nThe list of ambiguous words based on the manual evaluation of senses and images is shown in \\cref{tab:most_ambiguous_words}.\n\n\\begin{table}[!htb]\n\\centering\n\\begin{tabular}{||l l ||} \n \\hline\n   & Word \\\\ [0.5ex] \n \\hline\\hline\n 1 & Penalty  \\\\\n 2 & Block  \\\\\n 3 & Press \\\\\n 4 & Characters \\\\\n 5 & Cross \\\\\n 6 & Second \\\\\n 7 & Fine \\\\\n 8 & English \\\\\n 9 & Players \\\\\n10 & Stand  \\\\\n11 & Court \\\\\n12 & Stamp \\\\\n13 & Fast \\\\\n14 & Fair \\\\\n15 & Models \\\\\n16 & Date \\\\\n17 & Forms \\\\\n18 & Forces \\\\\n19 & Springs \\\\\n \\hline\n\\end{tabular}\n\\caption{Most Ambiguous Words as per Manual Evaluation where Image may help Disambiguate}\n\\label{tab:most_ambiguous_words}\n\\end{table}\n\nFrom the ambiguous words in \\cref{tab:most_ambiguous_words}, 13 (\u224870\\%) appear in the first 222 (50\\%) and 6 (\u224830\\%) appear in the next 222 (50\\%) of the evaluated list of 444.",
+   "why": "Uncomment and integrate the previously commented Analysis and Discussion content into the 'Challenge Test Set Preparations' section, as requested."
+  }
+ ],
+ "skipped": "no edit could be placed"
+}

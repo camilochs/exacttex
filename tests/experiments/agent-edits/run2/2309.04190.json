@@ -1,0 +1,53 @@
+{
+ "paper": "2309.04190",
+ "corpus": "corpus-7",
+ "model": "openai/gpt-oss-120b",
+ "request_kind": "merge",
+ "request": "Merge the section titled \"Method\" and the section after it, \"Results\", into one section titled \"Method\".",
+ "usage": {
+  "prompt_tokens": 3293,
+  "completion_tokens": 354,
+  "total_tokens": 3647,
+  "prompt_tokens_details": {
+   "cached_tokens": 66,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 289,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "edits": 1,
+ "placed": 1,
+ "refused": 0,
+ "refused_items": [],
+ "proposals": 1,
+ "records": 1,
+ "kinds": [
+  "del"
+ ],
+ "pending_exit": 0,
+ "pending_errors": [],
+ "reject_all_restores": true,
+ "sidecar": "version = 1\ndocument = \"main.xtex\"\n\n[[revision]]\nid = \"c1\"\nkind = \"del\"\nauthor = \"assistant:openai/gpt-oss-120b\"\nat = \"2026-12-03T15:00:00Z\"\nmessage = \"Delete the Results heading so that its content merges into the preceding Method section, creating a single combined section titled 'Method'.\"\n",
+ "accept_exit": 0,
+ "final_latex_errors": false,
+ "introduced": {
+  "ref": [],
+  "cite": [],
+  "dup": [],
+  "word": []
+ },
+ "caught": {
+  "ref": [],
+  "cite": [],
+  "dup": [],
+  "word": []
+ },
+ "werror_baseline_fails": false,
+ "werror_signals": false,
+ "false_alarms": [],
+ "other_errors": []
+}

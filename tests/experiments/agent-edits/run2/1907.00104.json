@@ -1,0 +1,55 @@
+{
+ "paper": "1907.00104",
+ "corpus": "corpus-6",
+ "model": "openai/gpt-oss-120b",
+ "request_kind": "merge",
+ "request": "Merge the section titled \"LRI components and design\" and the section after it, \"Link acquisition\", into one section titled \"LRI components and design\".",
+ "usage": {
+  "prompt_tokens": 9550,
+  "completion_tokens": 829,
+  "total_tokens": 10379,
+  "prompt_tokens_details": {
+   "cached_tokens": 66,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 594,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "edits": 3,
+ "placed": 3,
+ "refused": 0,
+ "refused_items": [],
+ "proposals": 3,
+ "records": 3,
+ "kinds": [
+  "sub",
+  "del",
+  "del"
+ ],
+ "pending_exit": 0,
+ "pending_errors": [],
+ "reject_all_restores": true,
+ "sidecar": "version = 1\ndocument = \"LRI-v31rt4.xtex\"\n\n[[revision]]\nid = \"c1\"\nkind = \"sub\"\nauthor = \"assistant:openai/gpt-oss-120b\"\nat = \"2026-12-03T15:00:00Z\"\nmessage = \"The two sections are being merged, so the reference to the separate acquisition section should be removed and the text updated to reflect the combined content.\"\n\n[[revision]]\nid = \"c2\"\nkind = \"del\"\nauthor = \"assistant:openai/gpt-oss-120b\"\nat = \"2026-12-03T15:00:00Z\"\nmessage = \"The 'Link acquisition' section is being merged into the 'LRI components and design' section, so its separate heading should be removed.\"\n\n[[revision]]\nid = \"c3\"\nkind = \"del\"\nauthor = \"assistant:openai/gpt-oss-120b\"\nat = \"2026-12-03T15:00:00Z\"\nmessage = \"The identifier for the now\u2011removed 'Link acquisition' section is no longer needed after merging the sections.\"\n",
+ "accept_exit": 0,
+ "final_latex_errors": false,
+ "introduced": {
+  "ref": [],
+  "cite": [],
+  "dup": [],
+  "word": []
+ },
+ "caught": {
+  "ref": [],
+  "cite": [],
+  "dup": [],
+  "word": []
+ },
+ "werror_baseline_fails": false,
+ "werror_signals": false,
+ "false_alarms": [],
+ "other_errors": []
+}

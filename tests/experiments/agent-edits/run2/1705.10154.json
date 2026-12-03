@@ -1,0 +1,53 @@
+{
+ "paper": "1705.10154",
+ "corpus": "corpus-6",
+ "model": "openai/gpt-oss-120b",
+ "request_kind": "merge",
+ "request": "Merge the section titled \"Jacobians isogenous to hyperelliptic Jacobians and applications\" and the section after it, \"Abelian varieties dominated by hyperelliptic Jacobians\", into one section titled \"Jacobians isogenous to hyperelliptic Jacobians and applications\".",
+ "usage": {
+  "prompt_tokens": 14747,
+  "completion_tokens": 476,
+  "total_tokens": 15223,
+  "prompt_tokens_details": {
+   "cached_tokens": 333,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 392,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "edits": 1,
+ "placed": 1,
+ "refused": 0,
+ "refused_items": [],
+ "proposals": 1,
+ "records": 1,
+ "kinds": [
+  "del"
+ ],
+ "pending_exit": 0,
+ "pending_errors": [],
+ "reject_all_restores": true,
+ "sidecar": "version = 1\ndocument = \"main.xtex\"\n\n[[revision]]\nid = \"c1\"\nkind = \"del\"\nauthor = \"assistant:openai/gpt-oss-120b\"\nat = \"2026-12-03T15:00:00Z\"\nmessage = \"Merging this section with the previous one; the content will now be part of the section 'Jacobians isogenous to hyperelliptic Jacobians and applications'.\"\n",
+ "accept_exit": 0,
+ "final_latex_errors": false,
+ "introduced": {
+  "ref": [],
+  "cite": [],
+  "dup": [],
+  "word": []
+ },
+ "caught": {
+  "ref": [],
+  "cite": [],
+  "dup": [],
+  "word": []
+ },
+ "werror_baseline_fails": false,
+ "werror_signals": false,
+ "false_alarms": [],
+ "other_errors": []
+}

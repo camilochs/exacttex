@@ -37,6 +37,10 @@ Written after both batches had been read; additional, not registered.
 |---|---|---|
 | `adopt-protocol/revisions.py` | `corpus-6|7/E5-revisions/out/`, `corpus-6|7/revisions.log` | proposed changes on every published paper the check accepts: six kinds of change, five properties checked against the change applied by hand |
 | `adopt-protocol/naive_b67.py` | `adopt-protocol/naive_b67.out` | the naive checker of `corpus-200/X4-naive-baseline` on the same papers, judged by LaTeX's own log and `.aux` alone |
+| `adopt-protocol/agent_edits.py` | `agent-edits/run2/`, `adopt-protocol/agent_edits_run2.out` | an open-weight model edits published papers through anchored proposals; what LaTeX finds broken in the edited paper and what the check reported while the proposals were pending (the edited text of each paper is left out) |
+| `adopt-protocol/word_exposure_b67.py` | `adopt-protocol/word_exposure_b67.out` | annotated references written after an entity word to a name with a class |
+| `adopt-protocol/check_time_b67.py` | `adopt-protocol/check_time_b67.out` | the time of one check per paper |
+| (traced by hand from the sources and logs) | `adopt-protocol/silent_b67.csv` | each problem LaTeX reports on an annotated name that the check passes, and each planted defect it missed, with its cause |
 | `adopt-protocol/latex_side_b67.py` | `adopt-protocol/latex_side_b67.out` | the class of every converted declaration against LaTeX's .aux; what the check does with each problem LaTeX's log reports; LaTeX's log on the planted papers where `latexmk -Werror` already fails |
 | `adopt-protocol/extra_b67.py` | `adopt-protocol/extra_b67.out` | names declared twice and never referred to; how references are written; unreadable bibliographies; the fields of the planted-defect sample |
 

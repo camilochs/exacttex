@@ -1,0 +1,54 @@
+{
+ "paper": "2003.12861",
+ "corpus": "corpus-6",
+ "model": "openai/gpt-oss-120b",
+ "request_kind": "merge",
+ "request": "Merge the section titled \"Modernising 's Internal Collections@id(sec:STLCollections)\" and the section after it, \"Faster Models@id(sec:HistFactory)\", into one section titled \"Modernising 's Internal Collections@id(sec:STLCollections)\".",
+ "usage": {
+  "prompt_tokens": 4082,
+  "completion_tokens": 673,
+  "total_tokens": 4755,
+  "prompt_tokens_details": {
+   "cached_tokens": 66,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 485,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "edits": 2,
+ "placed": 2,
+ "refused": 0,
+ "refused_items": [],
+ "proposals": 2,
+ "records": 2,
+ "kinds": [
+  "del",
+  "sub"
+ ],
+ "pending_exit": 0,
+ "pending_errors": [],
+ "reject_all_restores": true,
+ "sidecar": "version = 1\ndocument = \"ACAT19.xtex\"\n\n[[revision]]\nid = \"c1\"\nkind = \"del\"\nauthor = \"assistant:openai/gpt-oss-120b\"\nat = \"2026-12-03T15:00:00Z\"\nmessage = \"Merges the Faster HistFactory Models section into the previous section, removing the separate heading as requested.\"\n\n[[revision]]\nid = \"c2\"\nkind = \"sub\"\nauthor = \"assistant:openai/gpt-oss-120b\"\nat = \"2026-12-03T15:00:00Z\"\nmessage = \"After merging sections, the label sec:HistFactory no longer exists; update the reference to only sec:STLCollections.\"\n",
+ "accept_exit": 0,
+ "final_latex_errors": false,
+ "introduced": {
+  "ref": [],
+  "cite": [],
+  "dup": [],
+  "word": []
+ },
+ "caught": {
+  "ref": [],
+  "cite": [],
+  "dup": [],
+  "word": []
+ },
+ "werror_baseline_fails": false,
+ "werror_signals": false,
+ "false_alarms": [],
+ "other_errors": []
+}

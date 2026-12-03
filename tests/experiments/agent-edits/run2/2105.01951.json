@@ -1,0 +1,33 @@
+{
+ "paper": "2105.01951",
+ "corpus": "corpus-6",
+ "model": "openai/gpt-oss-120b",
+ "request_kind": "remove",
+ "request": "Shorten the paper by removing the section titled \"Applications and Discussions\" entirely; keep the rest of the paper consistent.",
+ "usage": {
+  "prompt_tokens": 12769,
+  "completion_tokens": 1420,
+  "total_tokens": 14189,
+  "prompt_tokens_details": {
+   "cached_tokens": 66,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 166,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "edits": 1,
+ "placed": 0,
+ "refused": 1,
+ "refused_items": [
+  {
+   "kind": "del",
+   "old": "\\section{Applications and Discussions}\n\\subsection{Interactive Multi-scale Detail Manipulation}\nUnlike most previous methods which require pre-computation of the decomposition; our method allows the decomposition stage to run at interactive rate.  We have implemented a simple GPU application using the GLSL shading language, and this application runs on a modest nVIDIA GTX760 GPU.  It is able to decompose one single 1024$\\times$1024 RGB floating point image in 20ms using our method, and a three-scale decomposition can run at interactive rate.  We believe that a multi-scale image detail manipulation process is often based on subjective creative decisions, so the possibility to adjust all the decomposition parameters interactively should offer a good manipulation experience.\n\\\\\n%%\n%%\tbokeh extraction\n%%\n\\begin{figure}\n\t\\begin{center}    \n\t\t\\begin{subfigure}[t]{1.0\\linewidth}\n\t\t\t\\centering\n\t\t\t\\includegraphics[width=1.0\\linewidth]{images/fig_14/dew2_BW.jpg}\n\t\t\t\\caption{Original image}\n\t\t\t@id(fig_hp_org)            \n\t\t\\end{subfigure}\n\t\t\\begin{subfigure}[t]{1.0\\linewidth}\n\t\t\t\\centering\n\t\t\t\\includegraphics[width=1.0\\linewidth]{images/fig_14/dew2_WLS.jpg}\n\t\t\t\\caption{WLS suppression result\\\\$\\alpha=2.0, \\lambda=0.4$}\n\t\t\t@id(fig_hp_wls_b)            \n\t\t\\end{subfigure}\t\t\n\t\t\\begin{subfigure}[t]{1.0\\linewidth}\n\t\t\t\\centering\n\t\t\t\\includegraphics[width=1.0\\linewidth]{images/fig_14/dew2_BF.jpg}\n\t\t\t\\caption{The bilateral filter suppression result\\\\$\\sigma_d=\\{10,20\\}, \\sigma_r = \\sqrt{0.03}$}\n\t\t\t@id(fig_hp_bf_base)            \n\t\t\\end{subfigure}\t\t\n\t\t\\begin{subfigure}[t]{1.0\\linewidth}\n\t\t\t\\centering\n\t\t\t\\includegraphics[width=1.0\\linewidth]{images/fig_14/dew2_SVF.jpg}\n\t\t\t\\caption{Our suppression result\\\\$radius=\\{10,20\\}, \\epsilon = 0.03$}\n\t\t\t@id(fig_hp_svf_base)            \n\t\t\\end{subfigure}\n\t\t\\caption{Uniform multi-scale details suppression}\n\t\t@id(fig_hp)\n\t\\end{center}\n\\end{figure}\n\n\\subsection{Uniform Image Details Suppression}\n\nThe ability to extract uniformly same-scale details by our method becomes an important feature which allows us to handle some difficult detail extraction problem as shown in Fig.~@ref(fig_hp).  The image shown in Fig.~@ref(fig_hp_org) possesses details of different scales, and our goal is to remove the bokehs and the raindrop trails while keeping all other elements intact.\n\nThe WLS method's approach makes it difficult to relate its filter's parameters with this task.  It is almost impossible to isolate the target details from the main subject.  We attempted to apply iterative filtering tactics filter but it delivered no improved results.  Fig.~@ref(fig_hp_wls_b) shows its best result with our best effort.  The detail layer (the block on the right hand side of Fig.~@ref(fig_hp_wls_b)) extracted by the WLS approach shows that under the WLS filtering logic, it is fairly difficult to isolate uniformly the details of similar scales.  As a result, its suppression becomes blurry and abstracted.\n\nWe apply the bilateral filter to this task, and we use iterated filtering in order to obtain the two desired detail layers.  The filter support size is chosen to remove the thin and small features.  Unfortunately, the detail layers extracted (the blocks on the right side of Fig. @ref(fig_hp_bf_base)) by the bilateral filter contain details of both scales, and we believe it is a consequence of the filter's edge-preservation strategy.  The suppression result (Fig. @ref(fig_hp_bf_base)) by the bilateral filter looks abstracted as expected.\n\nOur filter delivers satisfactory results.  The two detail layers (the blocks on the right side of Fig. @ref(fig_hp_svf_base))) extracted possess uniform variations and share similar spatial scales.  The final base layer (Fig. @ref(fig_hp_svf_base)) also fulfils the goal, and the result is significantly better than the other two leading methods.  The high sensitivity of structure by the sub-window variance filter enables a lot of fine edge-like features to be well preserved on the base layer.  This uniform extraction capability makes our proposed method particularly suitable for refined detail manipulation tasks which demand separation of details.\n\n\\subsection{Limitations}\nThere exist certain situations where the users may want to extract or suppress image details of a limited range of tone only.  Our current formulation preserves edge-alike features based on a constant threshold variance value, i.e. the parameter $\\epsilon$.  This tone selective suppression may become challenging to our method, one possibility is to make the parameter $\\epsilon$ tone adaptive, such as to extend this parameter into a function of mean pixel intensity of the filter window.\n\\\\\n",
+   "why": "Removing the entire 'Applications and Discussions' section shortens the paper as requested, while preserving the remaining content and its logical flow."
+  }
+ ],
+ "skipped": "no edit could be placed"
+}

@@ -1,0 +1,54 @@
+{
+ "paper": "1706.06615",
+ "corpus": "corpus-6",
+ "model": "openai/gpt-oss-120b",
+ "request_kind": "merge",
+ "request": "Merge the section titled \"Explicit family with F-term breaking\" and the section after it, \"The case of `almost-even' superpotentials\", into one section titled \"Explicit family with F-term breaking\".",
+ "usage": {
+  "prompt_tokens": 12378,
+  "completion_tokens": 989,
+  "total_tokens": 13367,
+  "prompt_tokens_details": {
+   "cached_tokens": 338,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 818,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "edits": 2,
+ "placed": 2,
+ "refused": 0,
+ "refused_items": [],
+ "proposals": 2,
+ "records": 2,
+ "kinds": [
+  "sub",
+  "del"
+ ],
+ "pending_exit": 0,
+ "pending_errors": [],
+ "reject_all_restores": true,
+ "sidecar": "version = 1\ndocument = \"main.xtex\"\n\n[[revision]]\nid = \"c1\"\nkind = \"sub\"\nauthor = \"assistant:openai/gpt-oss-120b\"\nat = \"2026-12-03T15:00:00Z\"\nmessage = \"Update the reference after merging the two sections so it points to the combined section.\"\n\n[[revision]]\nid = \"c2\"\nkind = \"del\"\nauthor = \"assistant:openai/gpt-oss-120b\"\nat = \"2026-12-03T15:00:00Z\"\nmessage = \"Merging this section into the previous one; the content will become part of the 'Explicit family with F-term breaking' section.\"\n",
+ "accept_exit": 0,
+ "final_latex_errors": false,
+ "introduced": {
+  "ref": [],
+  "cite": [],
+  "dup": [],
+  "word": []
+ },
+ "caught": {
+  "ref": [],
+  "cite": [],
+  "dup": [],
+  "word": []
+ },
+ "werror_baseline_fails": false,
+ "werror_signals": false,
+ "false_alarms": [],
+ "other_errors": []
+}

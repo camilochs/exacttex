@@ -1,0 +1,54 @@
+{
+ "paper": "1807.08142",
+ "corpus": "corpus-6",
+ "model": "openai/gpt-oss-120b",
+ "request_kind": "rename",
+ "request": "Rename the label `fig:MT` to a clearer name, and update every place that refers to it.",
+ "usage": {
+  "prompt_tokens": 7868,
+  "completion_tokens": 352,
+  "total_tokens": 8220,
+  "prompt_tokens_details": {
+   "cached_tokens": 7867,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 233,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "edits": 2,
+ "placed": 2,
+ "refused": 0,
+ "refused_items": [],
+ "proposals": 2,
+ "records": 2,
+ "kinds": [
+  "sub",
+  "sub"
+ ],
+ "pending_exit": 0,
+ "pending_errors": [],
+ "reject_all_restores": true,
+ "sidecar": "version = 1\ndocument = \"Battleships.xtex\"\n\n[[revision]]\nid = \"c1\"\nkind = \"sub\"\nauthor = \"assistant:openai/gpt-oss-120b\"\nat = \"2026-12-03T15:00:00Z\"\nmessage = \"Update the reference to match the renamed figure label.\"\n\n[[revision]]\nid = \"c2\"\nkind = \"sub\"\nauthor = \"assistant:openai/gpt-oss-120b\"\nat = \"2026-12-03T15:00:00Z\"\nmessage = \"Rename the figure label to a clearer, more descriptive name.\"\n",
+ "accept_exit": 0,
+ "final_latex_errors": false,
+ "introduced": {
+  "ref": [],
+  "cite": [],
+  "dup": [],
+  "word": []
+ },
+ "caught": {
+  "ref": [],
+  "cite": [],
+  "dup": [],
+  "word": []
+ },
+ "werror_baseline_fails": false,
+ "werror_signals": false,
+ "false_alarms": [],
+ "other_errors": []
+}

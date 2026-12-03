@@ -1,0 +1,53 @@
+{
+ "paper": "1604.01426",
+ "corpus": "corpus-7",
+ "model": "openai/gpt-oss-120b",
+ "request_kind": "merge",
+ "request": "Merge the section titled \"Experimental\" and the section after it, \"Results and discussion\", into one section titled \"Experimental\".",
+ "usage": {
+  "prompt_tokens": 12596,
+  "completion_tokens": 389,
+  "total_tokens": 12985,
+  "prompt_tokens_details": {
+   "cached_tokens": 338,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 297,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "edits": 1,
+ "placed": 1,
+ "refused": 0,
+ "refused_items": [],
+ "proposals": 1,
+ "records": 1,
+ "kinds": [
+  "sub"
+ ],
+ "pending_exit": 0,
+ "pending_errors": [],
+ "reject_all_restores": true,
+ "sidecar": "version = 1\ndocument = \"uv1.xtex\"\n\n[[revision]]\nid = \"c1\"\nkind = \"sub\"\nauthor = \"assistant:openai/gpt-oss-120b\"\nat = \"2026-12-03T15:00:00Z\"\nmessage = \"Merges the separate 'Results and discussion' section into the preceding 'Experimental' section by demoting it to a subsection, resulting in a single top\u2011level section titled 'Experimental'.\"\n",
+ "accept_exit": 0,
+ "final_latex_errors": false,
+ "introduced": {
+  "ref": [],
+  "cite": [],
+  "dup": [],
+  "word": []
+ },
+ "caught": {
+  "ref": [],
+  "cite": [],
+  "dup": [],
+  "word": []
+ },
+ "werror_baseline_fails": true,
+ "werror_signals": false,
+ "false_alarms": [],
+ "other_errors": []
+}
