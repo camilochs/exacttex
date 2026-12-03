@@ -1,0 +1,70 @@
+{
+ "paper": "1805.02769",
+ "main": "2018-RE-TReqs.tex",
+ "sequences": {
+  "accept c1, accept c2": {
+   "holds": true,
+   "trace": [
+    {
+     "decision": "accept c1",
+     "expected": "written",
+     "got": "written",
+     "accepted_after": true
+    },
+    {
+     "decision": "accept c2",
+     "expected": "written",
+     "got": "written",
+     "accepted_after": true
+    }
+   ]
+  },
+  "accept c2, reject c1": {
+   "holds": true,
+   "trace": [
+    {
+     "decision": "accept c2",
+     "expected": "written",
+     "got": "written",
+     "accepted_after": true
+    },
+    {
+     "decision": "reject c1",
+     "expected": "written",
+     "got": "written",
+     "accepted_after": true
+    }
+   ]
+  },
+  "reject c2": {
+   "holds": true,
+   "trace": [
+    {
+     "decision": "reject c2",
+     "expected": "refused",
+     "got": "refused",
+     "accepted_after": true
+    }
+   ]
+  },
+  "accept c1, reject c2": {
+   "holds": true,
+   "trace": [
+    {
+     "decision": "accept c1",
+     "expected": "written",
+     "got": "written",
+     "accepted_after": true
+    },
+    {
+     "decision": "reject c2",
+     "expected": "refused",
+     "got": "refused",
+     "accepted_after": true
+    }
+   ]
+  }
+ },
+ "pending_accepted": true,
+ "original_view_accepted": true
+}
