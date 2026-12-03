@@ -272,6 +272,7 @@ The class of things that are advisory and not errors:
 | `XT2006` | A `@ref` to a name no `\label` declares, in a document that imports the labels of another with `\externaldocument{file}` (`xr`, `xr-hyper`) or `\zexternaldocument{file}` (`zref-xr`), when `file.aux` is not among the files. The name may be declared there, and the check cannot tell. With the `.aux` present its `\newlabel` names are declared and nothing is reported | by default |
 | `XT2007` | `@ref(x)` whose prefix demands class A on a target of known class B, A ≠ B: `@ref(fig:main)` on a table. The page LaTeX prints is the same with either prefix, so the report is advisory; the word before the reference prints, and a wrong one is `XT1020`. Until #267 this was hard error `XT1004` | both known |
 | `XT2008` | Recognition stops before the end of a file: a `\catcode` assignment, a group that never closes, or a region whose end is not found, such as a conditional with no `\fi`. The advisory is at the place and names the cause. No construct after it is read, and no `\label` after it is in the inventory, so a check a construct asked for runs on part of the file. Printed when the project holds at least one construct; without one, it is the `--strict-tex` row below | by default |
+| `XT2009` | A `@ref` to a name that no `@id` declares, when the label inventory is unavailable (§8): recognition stopped before the end of a file (`XT2008`), the `label` option of a listing could not be read, or a file named by `\input` or `\include` could not be opened or has a computed name. A `\label` the inventory could not read may declare the name, so it is called neither absent nor present; the advisory names the cause, so that every annotated reference is either checked or reported as unchecked | by default |
 | `XT1015` | Under `--verified`: the record itself cannot be read, so nothing in it is replayed | by default |
 | `XT1016` | Under `--verified`: the claim was edited after it was verified, so the recorded verdict no longer speaks for it | by default |
 | `XT1017` | Under `--verified`: the verdict is older than the window, or carries a date that cannot be read | by default |
@@ -486,7 +487,8 @@ completely inventoried source `\label` declares is `XT1003`. A `@cref` list is c
 time. The symbol scope is the document root — its root file plus everything reached through `@import`.
 The label inventory additionally follows literal `\include` and `\input` paths in readable content, matching
 the assembly the author already wrote without changing emission. If any such file cannot be resolved, read or
-parsed through the end, the whole inventory is unavailable and `XT1003` is silent.
+parsed through the end, the whole inventory is unavailable: no name is called absent, and each `@ref` to a name
+no `@id` declares is advisory `XT2009`, which names the cause.
 
 A macro the document defines with at least one parameter and a body that uses none throws its arguments
 away: `\newcommand{\hide}[1]{}` is how an author switches a passage off. LaTeX never sees a `\label` inside

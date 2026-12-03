@@ -147,6 +147,7 @@ pub fn check_with_labels(
     }
     label_collision_diagnostics(table, labels, &mut diagnostics);
     unresolved_reference_diagnostics(table, labels, &mut diagnostics);
+    unchecked_reference_diagnostics(table, labels, &mut diagnostics);
     // A prefix that disagrees with the class changes nothing on the page:
     // advisory since #267. The word before the reference prints, and stays
     // the error below.
@@ -405,6 +406,51 @@ fn unresolved_reference_diagnostics(
             related,
             severity: Severity::Error,
             blame: Blame::XtexConstruct,
+        });
+    }
+}
+
+/// XT2009 for each `@ref` whose name no `@id` declares, when the label
+/// inventory is unavailable (#323).
+///
+/// Such a name may be declared by a `\\label` the inventory could not read,
+/// so it is called neither absent nor present. The reference asked for a
+/// check, and the author is told it did not run and why.
+fn unchecked_reference_diagnostics(
+    table: &SymbolTable,
+    labels: &crate::labels::Inventory,
+    diagnostics: &mut Vec<Diagnostic>,
+) {
+    let crate::labels::Inventory::Unavailable(reason) = labels else {
+        return;
+    };
+    let because = match reason {
+        crate::labels::Unavailable::Quarantined => {
+            "recognition stops before the end of a file (advisory XT2008), and no `\\label` after that point is in the inventory"
+        }
+        crate::labels::Unavailable::UnreadableLabelOption => {
+            "the `label` option of a listing could not be read"
+        }
+        crate::labels::Unavailable::UnreadableEdge => {
+            "a file named by `\\input` or `\\include` could not be opened, or its name is computed"
+        }
+    };
+    // The references unresolved against an inventory that holds no label are
+    // exactly those no `@id` declares.
+    let empty = crate::labels::Inventory::Complete(BTreeMap::new());
+    for (name, reference) in table.unresolved_against(&empty) {
+        diagnostics.push(Diagnostic {
+            code: "XT2009",
+            entity: table.demand_of(name),
+            name: Some(name.to_owned()),
+            source: reference.payload.source,
+            span: reference.payload.span,
+            message: format!(
+                "identifier `{name}` is declared by no `@id`, and the check cannot tell whether a `\\label` declares it: {because}"
+            ),
+            related: Vec::new(),
+            severity: Severity::Advisory,
+            blame: Blame::Unresolved,
         });
     }
 }
