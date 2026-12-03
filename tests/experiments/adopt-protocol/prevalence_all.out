@@ -1,0 +1,65 @@
+batch  papers built  word-uses  wrong-words papers-with stopped artefacts | LaTeX warns and builds: ref cite dup any
+one       200   153      2428           9          8       4         1 |    4    6   17   26
+two       200   156      2796           2          2       1         0 |    1    3   12   16
+three     200   157      2609           8          6       5         0 |    2    4   13   19
+four      200   156      2378           9          7       5         2 |    3    1   13   16
+five      200   161      2877           7          7       2         9 |    1    6   16   21
+six       200   166      3262           5          5       3        17 |    4    5   13   21
+seven     200   170      2799           3          2       3         0 |    2    3   20   25
+all      1400  1119     19149          43         37      23        29 |   17   28  104  144
+papers LaTeX builds without error: 1119 of 1400
+papers with at least one wrong word, by LaTeX's counter: 37 of 1119 (3.3%, Wilson 2.4% to 4.5%)
+papers LaTeX warns about and builds (an unresolved reference or citation, or a label defined twice): 144 of 1119 (12.9%, Wilson 11.0% to 15.0%)
+   an unresolved reference: 17; an unresolved citation: 28; a label defined twice: 104
+words that disagree with LaTeX's counter: 43; set apart as artefacts of the anchor: 29
+wrong word: 27 in 23 papers (2.1% of the built papers, Wilson 1.4% to 3.1%); the measured build stops 23
+   not stopped, the name is left as LaTeX by the converter: 3
+   not stopped, accepted by the check: 1
+   in batches six and seven: 7, stopped 6
+wrong number: 16 in 14 papers (1.3% of the built papers, Wilson 0.7% to 2.1%); the measured build stops 0
+   not stopped, the word is that of the object the label stands in: 11
+   not stopped, the check holds no class for the name: 5
+   in batches six and seven: 1, stopped 0
+   one   1603.03014 pic: "Figure" before a label LaTeX anchors at section.1; wrong number; the word is that of the object the label stands in
+   one   1803.00985 Eq_bayesLamdas: "Figure" before a label LaTeX anchors at equation.7; wrong word; stopped
+   one   1803.01580 tab:CentralityRankIntS: "Table" before a label LaTeX anchors at ALC@unique.9; wrong number; the word is that of the object the label stands in
+   one   1803.01580 tab:IntSEmpty: "Table" before a label LaTeX anchors at section.4; wrong number; the word is that of the object the label stands in
+   one   1903.02147 OptimEq: "Eq." before a label LaTeX anchors at figure.18; wrong number; the word is that of the object the label stands in
+   one   2101.00027 table:pile_perplexity_utf8: "Figure" before a label LaTeX anchors at table.caption.4; wrong word; stopped
+   one   2203.02151 figattractor: "Fig." before a label LaTeX anchors at section*.37; wrong number; the check holds no class for the name
+   one   2212.13570 tab:03_challenges: "Section" before a label LaTeX anchors at table.3; wrong word; stopped
+   one   2401.00582 tab:Carbon: "Figure" before a label LaTeX anchors at table.2; wrong word; stopped
+   two   2407.08364 sec:cubical_complex: "Algorithm" before a label LaTeX anchors at subsection.4.2; wrong word; accepted by the check
+   two   2412.16317 fig:perfacc: "Figure" before a label LaTeX anchors at table.caption.10; wrong word; stopped
+   three 1608.05327 fig:st: "Figure" before a label LaTeX anchors at section.1; wrong word; the name is left as LaTeX by the converter
+   three 1611.02181 CHMMvsSKM: "Figure" before a label LaTeX anchors at equation.1; wrong number; the word is that of the object the label stands in
+   three 2010.09932 S5: "Figure" before a label LaTeX anchors at subsection.5.5; wrong word; stopped
+   three 2201.12048 fig:pipeline: "Section" before a label LaTeX anchors at figure.1; wrong word; stopped
+   three 2207.03384 sec:tile_shapes: "Section" before a label LaTeX anchors at figure.6; wrong number; the check holds no class for the name
+   three 2301.00823 code:polygon: "Appendix" before a label LaTeX anchors at figure.caption.16; wrong word; stopped
+   three 2301.00823 code:modulo: "Appendix" before a label LaTeX anchors at figure.caption.14; wrong word; stopped
+   three 2301.00823 code:extractKthBit: "Appendix" before a label LaTeX anchors at figure.caption.15; wrong word; stopped
+   four  1710.09599 tbl:datasets: "Table" before a label LaTeX anchors at figure.caption.2; wrong word; the name is left as LaTeX by the converter
+   four  1710.09599 table:classification: "Table" before a label LaTeX anchors at figure.caption.5; wrong word; stopped
+   four  1807.05986 fig:age_hist: "Fig." before a label LaTeX anchors at section.1; wrong number; the word is that of the object the label stands in
+   four  1909.04525 fig:train_samples: "Table" before a label LaTeX anchors at figure.caption.1; wrong word; stopped
+   four  2112.12205 fig:avg-results-exp3: "Table" before a label LaTeX anchors at figure.caption.47; wrong word; stopped
+   four  2301.09397 eq:interactive: "Section" before a label LaTeX anchors at equation.1.6; wrong word; stopped
+   four  2501.11760 fig:CoMem_HumanPancreas: "Table" before a label LaTeX anchors at figure.caption.29; wrong word; stopped
+   four  2505.01433 sec:mhca: "Section" before a label LaTeX anchors at figure.caption.1; wrong number; the check holds no class for the name
+   four  2505.01433 sec:objective: "Section" before a label LaTeX anchors at equation.18; wrong number; the check holds no class for the name
+   five  1605.01554 fig:junction: "Figure" before a label LaTeX anchors at equation.2; wrong number; the word is that of the object the label stands in
+   five  1911.07831 fig:vgg: "Figure" before a label LaTeX anchors at equation.1; wrong number; the word is that of the object the label stands in
+   five  2005.02302 tab2: "Fig." before a label LaTeX anchors at table.2; wrong word; stopped
+   five  2102.07543 tab:ob: "Table" before a label LaTeX anchors at equation.13; wrong number; the word is that of the object the label stands in
+   five  2208.01397 t1: "Table" before a label LaTeX anchors at section.4; wrong number; the word is that of the object the label stands in
+   five  2302.07363 sec03:agent: "Section" before a label LaTeX anchors at figure.caption.6; wrong number; the check holds no class for the name
+   five  2304.14984 cf:fig:figstandardmonotones: "Table" before a label LaTeX anchors at figure.4; wrong word; stopped
+   six   1807.10380 tab:continued: "Table" before a label LaTeX anchors at subsection.8.2; wrong number; the word is that of the object the label stands in
+   six   2008.07298 fig:reversedtriggers: "Table" before a label LaTeX anchors at figure.4; wrong word; stopped
+   six   2301.12318 tab:trigger_accuracy_1: "Fig." before a label LaTeX anchors at table.caption.50; wrong word; stopped
+   six   2308.09833 10: "Fig." before a label LaTeX anchors at equation.11; wrong word; the name is left as LaTeX by the converter
+   six   2402.03565 alg:generalise-sbad: "Section" before a label LaTeX anchors at algorithm.1; wrong word; stopped
+   seven 1904.00117 table:target_lam_correlation: "Table" before a label LaTeX anchors at figure.caption.13; wrong word; stopped
+   seven 1904.00117 table:specialization: "Table" before a label LaTeX anchors at figure.caption.16; wrong word; stopped
+   seven 2110.12033 fig:cat_dist: "Figure" before a label LaTeX anchors at table.caption.8; wrong word; stopped
