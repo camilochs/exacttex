@@ -309,7 +309,8 @@ pub fn definition_site(
     Some((declaration.payload.source, declaration.construct))
 }
 
-/// A citation's definition site: the key's own line in the `.bib`.
+/// A citation's definition site: the key's own line in the `.bib`, or its
+/// `\bibitem`.
 ///
 /// The symbol table holds constructs, and a citation's declaration is not a
 /// construct — it is the `@entry{key,` line of a resource the document
@@ -317,8 +318,12 @@ pub fn definition_site(
 /// through the same loader the checker uses, and interned into `sources` so
 /// the ordinary definition JSON path speaks for the answer too.
 ///
-/// `None` when the position is not a citation, or no declared resource
-/// holds the key — the same silence as an unknown identifier.
+/// When no declared resource holds the key, the answer is its `\bibitem` in
+/// the document's own `thebibliography`, if it has one (#327).
+///
+/// `None` when the position is not a citation, or neither a declared resource
+/// nor the document's list holds the key — the same silence as an unknown
+/// identifier.
 ///
 /// [`declared_in`]: crate::bibliography::declared_in
 pub fn citation_definition_site(
@@ -357,7 +362,9 @@ pub fn citation_definition_site(
             return Some((bib, shifted));
         }
     }
-    None
+    // No `.bib` holds it: the document may list its references itself.
+    let span = crate::bibliography::bibitem_key_span(sources.get(id)?.bytes(), &key)?;
+    Some((id, span))
 }
 
 /// The text between a construct's parentheses.

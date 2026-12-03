@@ -147,3 +147,104 @@ fn an_unknown_key_stays_silent() {
     assert!(citation_definition_site(&mut sources2, &memory2, &document2, id2, offset).is_none());
     let _ = (memory, sources, document, id);
 }
+
+/// A paper with its references inline: natbib, `thebibliography`, no `.bib`.
+const INLINE: &str = "\\documentclass{article}\n\\usepackage{natbib}\n\\begin{document}\n\
+See \\citet{weiner2021} and \\citep{altarelli2015, knuth1984}.\n\
+\\begin{thebibliography}{99}\n\
+% \\bibitem{weiner2021} an old draft of the entry\n\
+\\bibitem[Altarelli et al.(2015)]{altarelli2015}\nF.~Altarelli. Message passing.\n\n\
+\\bibitem[{Weiner et al.(2021)}]%\n  {weiner2021}\nJ.~Weiner. Lagrangian PSO.\n\n\
+\\bibitem {knuth1984} D.~Knuth. The TeXbook.\n\
+\\end{thebibliography}\n\\end{document}\n";
+
+fn inline_project(
+    doc: &str,
+) -> (
+    Memory,
+    Sources,
+    xtex_core::document::Document,
+    xtex_core::source::SourceId,
+) {
+    let memory = Memory::new().with_input("paper.tex", doc.as_bytes().to_vec());
+    let mut sources = Sources::new();
+    let id = memory
+        .load("paper.tex", None, &mut sources)
+        .expect("root loads");
+    let document = parse(&sources, id);
+    (memory, sources, document, id)
+}
+
+/// The key a definition lands on, and the line it sits on.
+fn landing(doc: &str, cursor: usize) -> Option<(String, String)> {
+    let (memory, mut sources, document, id) = inline_project(doc);
+    let (source, span) = citation_definition_site(&mut sources, &memory, &document, id, cursor)?;
+    let bytes = sources.get(source).expect("source interned").bytes();
+    let key = String::from_utf8_lossy(&bytes[span.start()..span.end()]).into_owned();
+    let line_start = bytes[..span.start()]
+        .iter()
+        .rposition(|b| *b == b'\n')
+        .map_or(0, |at| at + 1);
+    let line_end = bytes[span.start()..]
+        .iter()
+        .position(|b| *b == b'\n')
+        .map_or(bytes.len(), |at| span.start() + at);
+    let line = String::from_utf8_lossy(&bytes[line_start..line_end]).into_owned();
+    Some((key, line))
+}
+
+#[test]
+fn a_cite_without_a_bib_lands_on_its_bibitem() {
+    let cursor = INLINE.find("altarelli2015").expect("key is cited") + 2;
+    assert_eq!(
+        landing(INLINE, cursor),
+        Some((
+            "altarelli2015".to_owned(),
+            "\\bibitem[Altarelli et al.(2015)]{altarelli2015}".to_owned()
+        ))
+    );
+}
+
+#[test]
+fn a_bibitem_key_after_a_commented_line_end_is_found() {
+    // ACM's style: `\bibitem[label]%` with the key on the next line. The
+    // commented `\bibitem{weiner2021}` at the top of the list is not the entry.
+    let cursor = INLINE.find("weiner2021").expect("key is cited") + 1;
+    assert_eq!(
+        landing(INLINE, cursor),
+        Some(("weiner2021".to_owned(), "  {weiner2021}".to_owned()))
+    );
+}
+
+#[test]
+fn a_bibitem_with_a_space_before_its_key_is_found() {
+    let cursor = INLINE.find("knuth1984").expect("key is cited");
+    assert_eq!(
+        landing(INLINE, cursor).map(|(key, _)| key),
+        Some("knuth1984".to_owned())
+    );
+}
+
+#[test]
+fn a_key_no_bibitem_holds_stays_silent() {
+    let doc = INLINE.replace("{knuth1984}", "{knuth1986}");
+    let cursor = doc.find("knuth1984").expect("key is cited");
+    assert_eq!(landing(&doc, cursor), None);
+}
+
+#[test]
+fn a_harvarditem_key_is_found() {
+    // `harvard`'s entry form: the key is the third argument.
+    let doc = INLINE.replace(
+        "\\bibitem {knuth1984} D.~Knuth.",
+        "\\harvarditem[Knuth]{Knuth}{1984}{knuth1984} D.~Knuth.",
+    );
+    let cursor = doc.find("knuth1984").expect("key is cited");
+    assert_eq!(
+        landing(&doc, cursor),
+        Some((
+            "knuth1984".to_owned(),
+            "\\harvarditem[Knuth]{Knuth}{1984}{knuth1984} D.~Knuth. The TeXbook.".to_owned()
+        ))
+    );
+}

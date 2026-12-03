@@ -402,6 +402,90 @@ fn collect_bibitems(region: &[u8], found: &mut Declared) {
     }
 }
 
+/// Where `key` is declared by a `\bibitem` of a `thebibliography` in
+/// `bytes`: the span of the key itself, as [`entry_span_in_bib`] gives for a
+/// `.bib`.
+///
+/// It reads the forms [`declared_in`] reads, so a key the checker accepts
+/// from the list is a key a definition reaches: an optional label (braces
+/// and all), spaces before the key, a `%` ending the label's line with the
+/// key on the next one, and `harvard`'s `\harvarditem`, whose key is its
+/// third argument (#327). A commented-out entry is skipped.
+#[must_use]
+pub fn bibitem_key_span(bytes: &[u8], key: &str) -> Option<Span> {
+    // The entry command, and which of its mandatory arguments is the key.
+    const ENTRIES: [(&[u8], usize); 2] = [(b"\\bibitem", 1), (b"\\harvarditem", 3)];
+    for (name, body) in crate::scanner::closed_environments(bytes) {
+        if &bytes[name.start()..name.end()] != b"thebibliography" {
+            continue;
+        }
+        for (keyword, arguments) in ENTRIES {
+            let mut at = body.start();
+            while let Some(hit) = find(&bytes[..body.end()], at, keyword) {
+                at = hit + keyword.len();
+                if bytes.get(at).is_some_and(u8::is_ascii_alphabetic) || in_comment(bytes, hit) {
+                    continue;
+                }
+                let Some((open, close)) = key_group(bytes, at, arguments) else {
+                    continue;
+                };
+                let raw = &bytes[open + 1..close];
+                if trim(raw) == key.as_bytes() {
+                    let start =
+                        open + 1 + raw.iter().take_while(|b| b.is_ascii_whitespace()).count();
+                    return Some(Span::new(
+                        u32::try_from(start).ok()?,
+                        u32::try_from(start + key.len()).ok()?,
+                    ));
+                }
+                at = close + 1;
+            }
+        }
+    }
+    None
+}
+
+/// The braces of the `arguments`-th mandatory argument of the command whose
+/// name ends at `at`, after an optional `[label]`.
+fn key_group(bytes: &[u8], at: usize, arguments: usize) -> Option<(usize, usize)> {
+    let mut cursor = skip_filler(bytes, at);
+    if bytes.get(cursor) == Some(&b'[') {
+        cursor = skip_filler(bytes, optional_end(bytes, cursor)? + 1);
+    }
+    let mut group = None;
+    for _ in 0..arguments {
+        let close = group_end(bytes, cursor)?;
+        group = Some((cursor, close));
+        cursor = skip_filler(bytes, close + 1);
+    }
+    group
+}
+
+/// Whether an unescaped `%` earlier on the line of `at` comments it out.
+fn in_comment(bytes: &[u8], at: usize) -> bool {
+    let line = bytes[..at]
+        .iter()
+        .rposition(|b| *b == b'\n')
+        .map_or(0, |newline| newline + 1);
+    (line..at).any(|i| bytes[i] == b'%' && (i == 0 || bytes[i - 1] != b'\\'))
+}
+
+/// The offset after what TeX skips between a `\bibitem`'s arguments:
+/// spaces, line ends, and comments to the end of their line.
+fn skip_filler(bytes: &[u8], mut at: usize) -> usize {
+    loop {
+        match bytes.get(at) {
+            Some(b' ' | b'\t' | b'\r' | b'\n') => at += 1,
+            Some(b'%') => {
+                while bytes.get(at).is_some_and(|b| *b != b'\n') {
+                    at += 1;
+                }
+            }
+            _ => return at,
+        }
+    }
+}
+
 /// Finds `\harvarditem[abbr]{authors}{year}{key}` in one region.
 ///
 /// The entry form of the `harvard` package, which `natbib` reads as a
