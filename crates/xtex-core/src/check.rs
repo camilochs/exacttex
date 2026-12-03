@@ -222,6 +222,7 @@ pub fn check_documents(
     let mut diagnostics = Vec::new();
     for document in documents {
         construct_shaped_text_diagnostics(sources, document.source(), &mut diagnostics);
+        unread_construct_diagnostics(sources, documents, document.source(), &mut diagnostics);
         document.walk(|node| {
             let (source, span, kind, malformed) = match node {
                 Node::Construct {
@@ -598,6 +599,182 @@ fn construct_shaped_text_diagnostics(
             blame: Blame::XtexConstruct,
         });
     }
+}
+
+/// XT1023 for every construct written where the scanner reads none, and
+/// XT2008 where recognition stops for the rest of the file (#287).
+///
+/// The construct is transported and reaches the page as text, which is what
+/// `XT1022` refuses inside a command's argument; this is the same refusal
+/// everywhere else. The message names what hides it, because that is what
+/// the author has to move it out of.
+fn unread_construct_diagnostics(
+    sources: &Sources,
+    documents: &[Document],
+    source: SourceId,
+    diagnostics: &mut Vec<Diagnostic>,
+) {
+    use crate::scanner::Hiding;
+    let Some(bytes) = sources.get(source).map(crate::source::Source::bytes) else {
+        return;
+    };
+    // Recognition stopping is reported where a construct asked for a check
+    // that now runs on part of a file (PHILOSOPHY.md §6).
+    let annotated = documents.iter().any(|document| {
+        document
+            .iter()
+            .any(|node| matches!(node, Node::Construct { .. } | Node::Malformed { .. }))
+    });
+    for unread in crate::scanner::unread_constructs(bytes) {
+        let opener =
+            String::from_utf8_lossy(&bytes[unread.opener.span.start()..unread.opener.span.end()]);
+        let (place, here) = match unread.hiding {
+            Hiding::Mathematics => (
+                "inside mathematics, where constructs are not read".to_owned(),
+                None,
+            ),
+            Hiding::Conditional => (
+                format!("inside the conditional `{opener}`, where constructs are not read"),
+                Some("the conditional opens here"),
+            ),
+            Hiding::InternalMacros => (
+                "between `\\makeatletter` and `\\makeatother`, where constructs are not read"
+                    .to_owned(),
+                Some("`\\makeatletter` is here"),
+            ),
+            Hiding::Stopped => {
+                let (what, because) = stop_cause(bytes, unread.opener);
+                (
+                    format!("after {what}, where recognition stopped because {because}"),
+                    Some("recognition stops here"),
+                )
+            }
+        };
+        let related = here
+            .map(|message| Related {
+                source,
+                span: unread.opener.span,
+                message: message.to_owned(),
+            })
+            .into_iter()
+            .collect();
+        diagnostics.push(unread_construct(
+            bytes,
+            source,
+            unread.span,
+            &place,
+            unread.hiding == Hiding::Conditional,
+            related,
+        ));
+    }
+    if annotated && let Some(stop) = crate::scanner::recognition_stop(bytes) {
+        let (what, because) = stop_cause(bytes, stop);
+        diagnostics.push(Diagnostic {
+            code: "XT2008",
+            entity: EntityClass::UnknownOpen,
+            name: None,
+            source,
+            span: stop.span,
+            message: format!(
+                "recognition stops at {what} for the rest of the file, because {because}: no construct after it is read, and no `\\label` after it is in the inventory"
+            ),
+            related: Vec::new(),
+            severity: Severity::Advisory,
+            blame: Blame::Unresolved,
+        });
+    }
+}
+
+/// XT1023 for every construct in a `.tex` file that `xtex build` copies
+/// without lowering: one the check reaches through `\\input` or
+/// `\\include`, and no `@import` names. Its constructs are recognised like
+/// any others, and none of them is ever lowered, so each reaches the page
+/// as text.
+pub(crate) fn unlowered_file_diagnostics(
+    sources: &Sources,
+    document: &Document,
+    diagnostics: &mut Vec<Diagnostic>,
+) {
+    let Some(file) = sources.get(document.source()) else {
+        return;
+    };
+    let place = format!(
+        "in `{}`, a `.tex` file the build copies without lowering",
+        file.name()
+    );
+    for node in document.iter() {
+        if let Node::Construct { span, .. } | Node::Malformed { span, .. } = node {
+            diagnostics.push(unread_construct(
+                file.bytes(),
+                document.source(),
+                *span,
+                &place,
+                false,
+                Vec::new(),
+            ));
+        }
+    }
+}
+
+/// One XT1023: `span` is a construct, `place` says where it stands.
+fn unread_construct(
+    bytes: &[u8],
+    source: SourceId,
+    span: Span,
+    place: &str,
+    in_a_branch: bool,
+    related: Vec<Related>,
+) -> Diagnostic {
+    let shape = &bytes[span.start()..span.end()];
+    // The entry token and its payload, not a whole typed block: up to the
+    // first `)`, or the `{` of a raw escape, and never past a line.
+    let line = shape.split(|byte| *byte == b'\n').next().unwrap_or(shape);
+    let shown = match line.iter().position(|byte| matches!(byte, b')' | b'{')) {
+        Some(close) => &line[..=close],
+        None => line,
+    };
+    let word = if shape.starts_with(b"latex") {
+        b"latex".as_slice()
+    } else {
+        crate::scanner::at_command(shape)
+    };
+    let effect = if in_a_branch {
+        "if TeX typesets this branch, it prints as literal text"
+    } else {
+        "it would be typeset as literal text"
+    };
+    Diagnostic {
+        code: "XT1023",
+        entity: EntityClass::UnknownOpen,
+        name: Some(String::from_utf8_lossy(word).into_owned()),
+        source,
+        span,
+        message: format!("`{}` is {place}: {effect}", String::from_utf8_lossy(shown)),
+        related,
+        severity: Severity::Error,
+        blame: Blame::XtexConstruct,
+    }
+}
+
+/// Where recognition stopped and why, in words: the bytes that opened a
+/// region, and why its end was not found.
+fn stop_cause(bytes: &[u8], opener: crate::scanner::Opener) -> (String, &'static str) {
+    use crate::scanner::RegionKind;
+    let shown = String::from_utf8_lossy(&bytes[opener.span.start()..opener.span.end()]);
+    if shown.is_empty() {
+        return ("a display environment".to_owned(), "it never ends");
+    }
+    let because = match opener.kind {
+        RegionKind::Hazard if shown == "\\catcode" => "it changes what the bytes after it mean",
+        RegionKind::Hazard => "the group after it never closes",
+        RegionKind::Conditional => "the conditional has no `\\fi`",
+        RegionKind::Math => "the mathematics never closes",
+        RegionKind::Verbatim => "the verbatim text never ends",
+        RegionKind::InternalMacros => "it has no `\\makeatother`",
+        RegionKind::ControlName => "it has no `\\endcsname`",
+        RegionKind::Comment | RegionKind::AfterDocument => "the region never closes",
+    };
+    (format!("`{shown}`"), because)
 }
 
 fn block_kind(kind: EntryToken) -> Option<BlockKind> {
@@ -1140,6 +1317,25 @@ mod tests {
             "{said:?}"
         );
         assert_eq!(found[0].span.start(), "\\subfloat[".len());
+    }
+
+    #[test]
+    fn a_construct_hidden_inside_an_argument_a_revision_or_a_field_is_an_error() {
+        // #287: mathematics hides a construct wherever it stands, including
+        // inside the places that are read or are `XT1022`'s.
+        let found = document_diagnostics(
+            "\\centerline{$@ref(a)$}\n@add(r) {cost $@ref(b)$}\n\\figure(f) { caption = {see $@ref(c)$} }",
+        );
+        let said: Vec<_> = found
+            .iter()
+            .map(|d| (d.code, d.severity, d.name.as_deref()))
+            .collect();
+        assert_eq!(
+            said,
+            [("XT1023", Severity::Error, Some("ref")); 3],
+            "{found:?}"
+        );
+        assert_eq!(found[0].span.start(), "\\centerline{$".len());
     }
 
     #[test]

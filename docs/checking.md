@@ -158,6 +158,7 @@ error.
 | `XT1002` | An identifier is empty or contains bytes an identifier may not | any |
 | `XT1003` | `@ref(x)` where no `@id` and no `\label` the check reads declares `x`, and `x` is written nowhere else in the sources (§8); where it is written elsewhere the report is advisory `XT2004` | any |
 | `XT1022` | A construct written inside a command's argument, where constructs are not read: `\subfigure[A @id(fig:a)]{…}`. The bytes would reach the PDF as text, so the document is refused and the message names the command | always |
+| `XT1023` | A construct written anywhere else constructs are not read ([`grammar.md`](grammar.md) §8): inside a conditional, inside mathematics, between `\makeatletter` and `\makeatother`, or after the place where recognition stopped for the rest of the file. The bytes would reach the PDF as text, so the document is refused and the message names what hides the construct. Also every construct in a `.tex` file the check reaches through `\input` or `\include` and no `@import` names: `xtex build` copies that file without lowering it. Not reported: a comment, verbatim material, a `\csname` name, the text after `\end{document}`, the raw escape, a definition's body and `\texttt`, which print nothing or print the bytes on purpose; and an `@` directly after a letter, a digit, `@` or `\`, which is part of a word or a control sequence | always |
 | `XT1005` | `@cite(k)` where `k` is absent from a bibliography read completely | `Citation` |
 | `XT1006` | A `\figure` block whose image file does not resolve | `Figure` |
 | `XT1007` | A length with an unsupported unit, a `trim` that is not four lengths, or a percentage outside 0–100 | `Length` |
@@ -171,6 +172,11 @@ error.
 | `XT1018` | Under `--verified` only: a recorded verdict of `mismatch`, or a `partial` whose difference is high severity, on an entry that an `@cite(k)` demands — and only when the record was reached through an identifier the entry declares (a DOI), never through a text search | `Citation` |
 | `XT1020` | An entity-kind word immediately before a reference construct names class A, and the target's known class is B, A ≠ B | both known |
 | `XT1021` | A revision construct (`@add`, `@del`, `@sub`, `@note`) that closed its `(` and opened no body, or a `@sub` whose body has no `->` at the top level, or more than one; the message says which | any |
+
+`XT1022` and `XT1023` do not check what the construct says. Its identifier is not resolved, and it declares
+and demands nothing. What they report is that ExactTeX syntax stands where the compiler does not read it, so
+the page would show it. A construct in a conditional is reported whichever branch TeX takes, since the
+compiler does not evaluate the condition; the message says that it prints if that branch is typeset.
 
 Two properties hold across the whole table and are tested as properties, not as examples:
 
@@ -254,6 +260,7 @@ The class of things that are advisory and not errors:
 | `XT2005` | A `@cite` key that equals a key of a `.bib` database except for letter case, in a document that declares it with `\bibliography{…}` and has no `\addbibresource`. BibTeX matches keys without regard to case, so the citation prints; Biber would not match them. The advisory names both spellings. With `\addbibresource` the report is `XT1005` | by default |
 | `XT2006` | A `@ref` to a name no `\label` declares, in a document that imports the labels of another with `\externaldocument{file}` (`xr`, `xr-hyper`) or `\zexternaldocument{file}` (`zref-xr`), when `file.aux` is not among the files. The name may be declared there, and the check cannot tell. With the `.aux` present its `\newlabel` names are declared and nothing is reported | by default |
 | `XT2007` | `@ref(x)` whose prefix demands class A on a target of known class B, A ≠ B: `@ref(fig:main)` on a table. The page LaTeX prints is the same with either prefix, so the report is advisory; the word before the reference prints, and a wrong one is `XT1020`. Until #267 this was hard error `XT1004` | both known |
+| `XT2008` | Recognition stops before the end of a file: a `\catcode` assignment, a group that never closes, or a region whose end is not found, such as a conditional with no `\fi`. The advisory is at the place and names the cause. No construct after it is read, and no `\label` after it is in the inventory, so a check a construct asked for runs on part of the file. Printed when the project holds at least one construct; without one, it is the `--strict-tex` row below | by default |
 | `XT1015` | Under `--verified`: the record itself cannot be read, so nothing in it is replayed | by default |
 | `XT1016` | Under `--verified`: the claim was edited after it was verified, so the recorded verdict no longer speaks for it | by default |
 | `XT1017` | Under `--verified`: the verdict is older than the window, or carries a date that cannot be read | by default |
@@ -261,7 +268,7 @@ The class of things that are advisory and not errors:
 | `XT1019` | Under `--verified`: the verifier could not settle the entry, an address did not answer, or an address answered from somewhere else | by default |
 | — | An unresolved `\ref` or `\cite` written in plain LaTeX | `--strict-tex` |
 | — | A `\label` in an opaque region that appears to collide with an `@id` | `--strict-tex` |
-| — | A region that entered quarantine early, which is a coverage signal rather than a defect | `--strict-tex` |
+| — | A region that entered quarantine early, in a project that holds no construct, which is a coverage signal rather than a defect | `--strict-tex` |
 
 Codes are assigned in two ranges: `XT2nnn` is always an advisory, and `XT1nnn` is a hard error **except in
 the record family**, `XT1015`–`XT1019`, where the severity is stated per row above and only `XT1018` can
@@ -608,7 +615,8 @@ the table above first.
 
 - An unresolved `\ref` or `\cite` written in plain LaTeX.
 - An unknown control sequence, environment, or package.
-- Anything inside an excluded or quarantined region.
+- Anything inside an excluded or quarantined region, except a construct that would reach the page there
+  (`XT1023`, §3).
 - Anything where one side of a comparison is `?O`.
 - A low coverage figure.
 - A bibliography that could not be read — the advisory is about the file.

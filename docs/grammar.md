@@ -920,7 +920,9 @@ Fixtures must include:
 ## 8 · Where constructs are not recognized
 
 This section separates a language from text substitution. In each region below, `@ref(` and every other
-entry token are ordinary bytes.
+entry token are ordinary bytes: they are transported as they stand. Where they would reach the page, the
+checker reports them, so that an annotation the compiler does not read is never typeset in silence (see
+below and [`checking.md`](checking.md) §3).
 
 | Region | Begins at | Ends at |
 |---|---|---|
@@ -969,6 +971,15 @@ gap 3, where a construct in a caption was emitted literally into the PDF with ex
 A construct written inside a data argument is transported like the rest of the argument, and the checker says
 so with error `XT1022`, naming the command ([`checking.md`](checking.md) §3). A definition's body and
 `\texttt` are exempt: nothing in the first has been typeset, and the second is how prose shows the token.
+
+A construct written in any other region where constructs are not read is error `XT1023`, naming what hides
+it: a conditional, mathematics, the region between `\makeatletter` and `\makeatother`, or the rest of a file
+after recognition stops. The region's content is read as prose would be, and whatever would have been a
+construct there is reported; so a comment or a `\verb` inside a conditional still hides its bytes. A comment,
+verbatim material, a `\csname` name, the text after `\end{document}` and the raw escape are not reported:
+they print nothing, or print the bytes on purpose. An `@` directly after a letter, a digit, `@` or `\` is
+part of a word or a control sequence (under `\makeatletter`, `\pgf@ref(` is one control word) and is not
+reported either. Fixture `checking/13`.
 
 The default verbatim environment set is `verbatim`, `verbatim*`, `verbatimtab`, `Verbatim`, `listing`,
 `lstlisting`, `minted`, the `comment` package's `comment`, whose documentation says that everything
@@ -1101,7 +1112,9 @@ ParseConfidence = Structured | OpaqueBalanced | OpaqueToEof
 - a configured resource bound that requires preservation rather than rejection.
 
 Quarantine is monotonic within the file: after `OpaqueToEof` begins, no later ExactTeX construct is
-recognized. The remaining bytes are transported.
+recognized. The remaining bytes are transported. A construct written after that point is error `XT1023`, and
+the place where recognition stopped is advisory `XT2008` in a project that holds a construct
+([`checking.md`](checking.md) §3, §4).
 
 ### Exclusion fixtures
 

@@ -88,7 +88,7 @@ fn is_display_math_name(name: &[u8]) -> bool {
 /// `@add` keeps its body. `@del` and `@note` keep nothing. `@sub` drops its
 /// old half and keeps the new one. `None` for a construct that is not a
 /// revision, or a substitution with no separator.
-fn revision_halves(
+pub(super) fn revision_halves(
     bytes: &[u8],
     kind: EntryToken,
     construct: Span,
@@ -211,7 +211,11 @@ pub fn calls_of(bytes: &[u8], macros: &[Vec<u8>]) -> Vec<Span> {
 /// `caption = {…}` lowers to `\\caption{…}`, and what an author writes in
 /// one is what they would write in the other. Nothing for a construct that
 /// is not a typed block, or a block that does not parse.
-fn block_fields(bytes: &[u8], kind: EntryToken, construct: Span) -> Vec<std::ops::Range<usize>> {
+pub(super) fn block_fields(
+    bytes: &[u8],
+    kind: EntryToken,
+    construct: Span,
+) -> Vec<std::ops::Range<usize>> {
     let (block, entry) = match kind {
         EntryToken::Figure => (crate::blocks::BlockKind::Figure, b"\\figure(".len()),
         EntryToken::Table => (crate::blocks::BlockKind::Table, b"\\table(".len()),
@@ -621,20 +625,28 @@ pub fn constructs_in_arguments(bytes: &[u8]) -> Vec<(Span, Span)> {
     found
 }
 
-fn constructs_in_argument(bytes: &[u8], start: usize, end: usize, found: &mut Vec<(Span, Span)>) {
+/// Where the arguments of the command at `start` begin, past its name, or
+/// `None` for the commands whose arguments are never searched for a
+/// construct: a definition, whose body has not been typeset, and
+/// `\\texttt`, which grammar §8 names as how prose shows a literal token.
+pub(super) fn argument_content(bytes: &[u8], start: usize, end: usize) -> Option<usize> {
     let name_start = start + 1;
     let mut name_end = name_start;
     while name_end < end && bytes[name_end].is_ascii_alphabetic() {
         name_end += 1;
     }
     let name = &bytes[name_start..name_end];
-    if name == b"texttt"
+    let exempt = name == b"texttt"
         || DEFINITION_COMMANDS
             .iter()
-            .any(|command| command.as_bytes() == name)
-    {
+            .any(|command| command.as_bytes() == name);
+    (!exempt).then_some(name_end)
+}
+
+fn constructs_in_argument(bytes: &[u8], start: usize, end: usize, found: &mut Vec<(Span, Span)>) {
+    let Some(name_end) = argument_content(bytes, start, end) else {
         return;
-    }
+    };
     let command = Span::new(
         u32::try_from(start).unwrap_or(u32::MAX),
         u32::try_from(name_end).unwrap_or(u32::MAX),
