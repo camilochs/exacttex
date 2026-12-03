@@ -1,0 +1,13 @@
+\documentclass{article}
+\usepackage{algorithm}
+\begin{document}
+\table(tab:inner) { caption = {Runs} body = {\begin{algorithm}[H]
+  \caption{Search} @id(alg:inner) \end{algorithm}} }
+\table(tab:plain) { caption = {Times} body = {\begin{tabular}{ll}
+  a & b \end{tabular} @id(tab:through)} }
+\table(tab:row) { caption = {Pair} body = {\begin{floatrow}
+  \caption{Left} @id(row:left) \end{floatrow}} }
+Table~@ref(alg:inner) and Algorithm~@ref(alg:inner).
+Figure~@ref(tab:through) and Table~@ref(tab:through).
+Figure~@ref(row:left) and Table~@ref(row:left).
+\end{document}

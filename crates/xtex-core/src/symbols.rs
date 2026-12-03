@@ -847,7 +847,16 @@ const TRANSPARENT_ENVIRONMENTS: &[&str] = &[
 /// inside one `figure` environment (arXiv 2011.10616), and an unlisted
 /// algorithm environment inside a `figure` carries the algorithm's number
 /// (arXiv 2011.14965). Both were refused for a word that was right.
-fn float_bodies(bytes: &[u8]) -> Vec<(EntityClass, Span)> {
+///
+/// `bytes` starts at offset `from` of its source, and the spans returned are
+/// the source's.
+fn float_bodies(bytes: &[u8], from: usize) -> Vec<(EntityClass, Span)> {
+    let shift = |span: Span| {
+        Span::new(
+            u32::try_from(from + span.start()).unwrap_or(u32::MAX),
+            u32::try_from(from + span.end()).unwrap_or(u32::MAX),
+        )
+    };
     crate::scanner::closed_environments(bytes)
         .into_iter()
         .filter_map(|(name, body)| {
@@ -856,12 +865,12 @@ fn float_bodies(bytes: &[u8]) -> Vec<(EntityClass, Span)> {
                 .iter()
                 .find(|(known, _)| known.as_bytes() == name)
             {
-                return Some((*class, body));
+                return Some((*class, shift(body)));
             }
             (!TRANSPARENT_ENVIRONMENTS
                 .iter()
                 .any(|known| known.as_bytes() == name))
-            .then_some((EntityClass::UnknownOpen, body))
+            .then_some((EntityClass::UnknownOpen, shift(body)))
         })
         .collect()
 }
@@ -872,22 +881,29 @@ fn float_bodies(bytes: &[u8]) -> Vec<(EntityClass, Span)> {
 /// A typed block lowers to a float, so an `@id` in one of its fields is in
 /// that float as it would be in the environment. Read as the environment
 /// only, the block and the LaTeX it lowers to got two answers (#250).
+///
+/// The environments inside a field are read as they are inside the float:
+/// the scanner reads a block as one construct, so an algorithm in a table's
+/// `body` gave its name the class Table while the LaTeX the block lowers to
+/// numbers it as an algorithm (#279).
 fn floats_in(sources: &Sources, document: &Document) -> Vec<(EntityClass, Span)> {
-    let mut floats = sources
+    let bytes = sources
         .get(document.source())
-        .map_or_else(Vec::new, |source| float_bodies(source.bytes()));
-    document.walk(|node| match node {
-        Node::Construct {
-            kind: EntryToken::Figure,
-            span,
-            ..
-        } => floats.push((EntityClass::Figure, *span)),
-        Node::Construct {
-            kind: EntryToken::Table,
-            span,
-            ..
-        } => floats.push((EntityClass::Table, *span)),
-        _ => {}
+        .map_or(&[][..], crate::source::Source::bytes);
+    let mut floats = float_bodies(bytes, 0);
+    document.walk(|node| {
+        let Node::Construct { kind, span, .. } = node else {
+            return;
+        };
+        let class = match kind {
+            EntryToken::Figure => EntityClass::Figure,
+            EntryToken::Table => EntityClass::Table,
+            _ => return,
+        };
+        floats.push((class, *span));
+        for field in crate::scanner::block_fields(bytes, *kind, *span) {
+            floats.extend(float_bodies(&bytes[field.clone()], field.start));
+        }
     });
     floats
 }
