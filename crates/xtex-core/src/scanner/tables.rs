@@ -228,82 +228,24 @@ pub(crate) const TEXT_MANDATORY_COMMANDS: &[&[u8]] = &[
 /// Known commands whose optional argument is prose.
 pub(crate) const TEXT_OPTIONAL_COMMANDS: &[&[u8]] = &[b"item"];
 
-/// The conditionals of TeX and of the engines built on it, each named by the
-/// letters after `\if`: `""` is `\if` itself, `"x"` is `\ifx`.
-///
-/// Transcribed from `l3names.dtx` of the LaTeX Project (released 2026-01-19,
-/// TeX Live 2026, `source/latex/l3kernel/l3names.dtx`), which gives every
-/// primitive of every engine a name of its own: TeX's at its lines 242–258,
-/// e-TeX's at 485–487, pdfTeX's at 620–622 and 676, XeTeX's `\ifprimitive`
-/// at 800, LuaTeX's at 867 and 969–970, pTeX's at 1187–1196. LaTeX's own
-/// conditionals are made with `\newif` and all carry an `@` (`latex.ltx` of
-/// 2025-11-01, read for this list: 42 `\newif\if…`, none without one), so the letters stop
-/// at the `@` and `\if@twocolumn` reads as `\if`, which opens a region and
-/// is closed by the same `\fi`.
-///
-/// Before #288 every `\if…` opened a region but `\ifthenelse` and `\iff`,
-/// and etoolbox's `\iftoggle{…}{…}{…}`, which has no `\fi`, sent the rest
-/// of the file to quarantine.
-const PRIMITIVE_CONDITIONALS: &[&str] = &[
-    // TeX
-    "",
-    "case",
-    "cat",
-    "dim",
-    "eof",
-    "false",
-    "hbox",
-    "hmode",
-    "inner",
-    "mmode",
-    "num",
-    "odd",
-    "true",
-    "vbox",
-    "vmode",
-    "void",
-    "x",
-    // e-TeX
-    "csname",
-    "defined",
-    "fontchar",
-    // pdfTeX
-    "pdfabsdim",
-    "pdfabsnum",
-    "pdfprimitive",
-    "incsname",
-    // XeTeX and LuaTeX
-    "primitive",
-    "condition",
-    "absdim",
-    "absnum",
-    // pTeX
-    "dbox",
-    "ddir",
-    "jfont",
-    "mbox",
-    "mdir",
-    "tbox",
-    "tfont",
-    "tdir",
-    "ybox",
-    "ydir",
-];
-
-/// Whether `\if<name>` opens a conditional: a primitive, or a name the
-/// file declares with `\newif` (`declared`, from
-/// [`super::regions::declared_conditionals`]). Any other `\if…` control word
-/// is an ordinary command, read by the signature table like any other.
+/// Control words beginning with `if` that are not conditionals.
 ///
 /// The name is everything after `\if`, and the comparison is against the
-/// complete name, so `\iffalse` is not `\iff`. One rule, called from the
-/// opening site, the nested-count site and the `\else` search, so they
-/// cannot drift apart.
-pub(crate) fn opens_a_conditional(name: &[u8], declared: &[Vec<u8>]) -> bool {
-    PRIMITIVE_CONDITIONALS
-        .iter()
-        .any(|primitive| primitive.as_bytes() == name)
-        || declared.iter().any(|known| known == name)
+/// complete name: `\iffalse` is a real kernel conditional whose name also
+/// begins with `f`, so a prefix match is exactly the wrong implementation.
+/// One rule, called from both the opening site and the nested-count site, so
+/// the two cannot drift apart.
+///
+/// - `thenelse` — `\ifthenelse` takes braced arguments and has no `\fi`; the
+///   signature path handles it as a command.
+/// - `f` — `\iff` is the kernel's ⟺ symbol, transcribed from `fontmath.ltx`
+///   (TeX Live 2026-03-01): `\DeclareRobustCommand \iff{\;\Longleftrightarrow\;}`.
+///   No `\fi` exists. Found quarantining real papers by the external corpus
+///   (issue #79); package-defined braced conditionals such as `etoolbox`'s
+///   `\ifblank` are deliberately not listed — extending this by configuration
+///   is a policy decision recorded in the issue, not made here.
+pub(crate) fn if_name_is_not_a_conditional(name: &[u8]) -> bool {
+    matches!(name, b"thenelse" | b"f")
 }
 
 /// Whether `bytes` begins with the `\fi` that closes a conditional: the

@@ -1,8 +1,0 @@
-transport: lowered, since the file holds constructs
-scanner: id ref cite
-constructs: only TeX's own conditionals and the names the file declares with
-  `\newif` open a region (#288). `\iftoggle` and `\ifstrequal` from etoolbox are
-  commands with braced arguments and no `\fi`, so the reference and the citation
-  after them are recognised. `\ifanonymous`, declared between `\makeatletter` and
-  `\makeatother`, is a conditional and hides its reference; so do the primitive
-  `\ifx` and LaTeX's `\if@twocolumn`, which reads as `\if`.

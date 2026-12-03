@@ -45,7 +45,7 @@ use regions::{
     Extent, Region, command_extent, display_math_environment_opening, entry_token_at,
     environment_end, region_opening_at, text_argument_interior,
 };
-use tables::{closes_a_conditional, opens_a_conditional};
+use tables::{closes_a_conditional, if_name_is_not_a_conditional};
 pub(crate) use unread::{Hiding, Opener, recognition_stop, unread_constructs};
 
 /// A stretch of the source, classified.
@@ -255,7 +255,6 @@ impl RegionKind {
 /// and the pieces it is cut into.
 #[allow(clippy::too_many_lines)]
 pub(crate) fn scan_recording(bytes: &[u8], openings: &mut Vec<Opening>) -> Vec<Piece> {
-    let conditionals = regions::declared_conditionals(bytes);
     let mut pieces = Vec::new();
     let mut region = Region::Prose;
     let mut text_start = 0usize;
@@ -423,7 +422,7 @@ pub(crate) fn scan_recording(bytes: &[u8], openings: &mut Vec<Opening>) -> Vec<P
                     text_start = at;
                     continue;
                 }
-                if let Some((new_region, resume)) = region_opening_at(bytes, at, &conditionals) {
+                if let Some((new_region, resume)) = region_opening_at(bytes, at) {
                     enter!(at);
                     region = new_region;
                     opened!(at, resume);
@@ -606,7 +605,7 @@ pub(crate) fn scan_recording(bytes: &[u8], openings: &mut Vec<Opening>) -> Vec<P
                     // first `\fi` of an inner one from closing the outer.
                     let rest = &bytes[at + 3..];
                     let name_len = rest.iter().take_while(|b| b.is_ascii_alphabetic()).count();
-                    if opens_a_conditional(&rest[..name_len], &conditionals) {
+                    if !if_name_is_not_a_conditional(&rest[..name_len]) {
                         depth += 1;
                     }
                     at += 3 + name_len;
