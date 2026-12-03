@@ -4,8 +4,8 @@
    papers refused: 42
    errors: 62
    errors: defect: 59
-   defects: a duplicate never referred to: 25
-   defects: a duplicate the paper refers to: 15
+   defects: a duplicate never referred to: 26
+   defects: a duplicate the paper refers to: 14
    errors: not a defect: 3
    defects: on the page: 19
 == floats
@@ -14,9 +14,15 @@
    papers refused: 20
    errors the full annotation does not raise: 0
    errors of the full annotation on kept names not raised: 0
+   not raised: a duplicate never referred to: 15
+   papers refused in full and accepted here: 22
+   papers refused in full and accepted here: for duplicates never referred to alone: 8
+   not raised: a duplicate the paper refers to: 9
+   not raised: not a defect: 2
    errors: 25
    errors: defect: 24
    defects: a duplicate never referred to: 11
+   not raised: on the page: 11
    defects: on the page: 8
    defects: a duplicate the paper refers to: 5
    errors: not a defect: 1
@@ -26,8 +32,12 @@
    papers refused: 25
    errors the full annotation does not raise: 0
    errors of the full annotation on kept names not raised: 0
+   not raised: a duplicate never referred to: 26
+   papers refused in full and accepted here: 17
+   papers refused in full and accepted here: for duplicates never referred to alone: 15
    errors: 33
    errors: defect: 30
    defects: a duplicate the paper refers to: 11
    errors: not a defect: 3
    defects: on the page: 19
+   not raised: a duplicate the paper refers to: 3

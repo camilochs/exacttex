@@ -7,7 +7,10 @@ as score_batch.py reads them) is put in one of three groups by its check:
                     that names another kind of object than the number printed after it;
   at risk           a name declared twice that the paper refers to: the reference prints the number of the last
                     declaration, which may or may not be the one meant;
-  not on the page   a name declared twice that the paper never refers to outside a \\label.
+  not on the page   a name declared twice that the paper never refers to.
+A paper refers to a name when some command other than \\label carries it in a braced or bracketed argument, whatever
+the command (\\ref, \\eqref, a macro of the paper). The name standing in the text as a word is not a reference: a
+label called `key` is not referred to by a sentence that says "the key".
 
 Usage: python3 visible_b67.py > visible_b67.out
 """
@@ -16,6 +19,15 @@ from pathlib import Path
 
 X = Path(__file__).resolve().parents[1]
 nocomment = lambda s: re.sub(r"(?<!\\)%.*", "", s)
+RX_BRACED = re.compile(r"\\([A-Za-z@]+)\*?(?:\s*\[[^\]]*\])*\s*\{([^{}]*)\}"); RX_BRACKET = re.compile(r"\\([A-Za-z@]+)\*?\s*\[([^\]]*)\]")
+
+
+def refers(line, name):
+    """Whether a command other than \\label carries the name in an argument on this line."""
+    s = nocomment(line)
+    return any(m.group(1) != "label" and name in [x.strip() for x in m.group(2).split(",")] for rx in (RX_BRACED, RX_BRACKET) for m in rx.finditer(s))
+
+
 n = collections.Counter(); papers = collections.defaultdict(set); per_paper = collections.defaultdict(set)
 for corpus in ("corpus-6", "corpus-7"):
     C = X / corpus / "classification"
@@ -31,8 +43,7 @@ for corpus in ("corpus-6", "corpus-7"):
                 for f in files:
                     if not f.endswith((".tex", ".sty", ".cls", ".ltx")): continue
                     for line in open(os.path.join(root, f), errors="ignore"):
-                        s = re.sub(r"\\label\s*(\[[^\]]*\])?\s*\{[^}]*\}", "", nocomment(line))
-                        if re.search(r"(?<![\w:.-])" + re.escape(name) + r"(?![\w:.-])", s): other += 1
+                        other += refers(line, name)
             group = "at risk" if other else "not on the page"
         else: group = "on the page"
         n[group] += 1; n[(group, code)] += 1; papers[group].add(pid); papers["any"].add(pid); per_paper[pid].add(group)
