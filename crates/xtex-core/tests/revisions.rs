@@ -111,7 +111,7 @@ fn the_reader_skips_history_blocks_of_either_shape() {
     let parsed = parse_sidecar(sidecar).unwrap();
     let ids: Vec<&str> = parsed.revisions.iter().map(|r| r.id.as_str()).collect();
     assert_eq!(ids, ["c2"]);
-    assert!(validate(b"@add(c2) {x}", &parsed).unwrap().is_empty());
+    assert_eq!(validate(b"@add(c2) {x}", &parsed).unwrap(), []);
 }
 
 #[test]
