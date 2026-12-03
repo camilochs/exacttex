@@ -1,0 +1,62 @@
+papers: 400
+papers with more than one version: 232
+papers compared: 231
+revisions between the first and the latest version: 385
+errors of the first version: 29
+papers the check refuses in the first version: 18
+errors of the latest version: 31
+papers the check refuses in the latest version: 23
+errors in both: 15
+errors the revisions brought in: 16
+papers where the revisions brought in an error: 13
+errors the revisions took out: 14
+papers where the revisions took out an error: 9
+names in use: errors of the first version: 11
+names in use: errors of the latest version: 17
+names in use: errors the revisions brought in: 14
+names in use: errors the revisions took out: 8
+papers with one version: 168
+registered defects in the papers compared: 30
+  already in the first version: 15
+  brought in by a revision: 15
+papers set apart: 1
+  no source: 1
+registered false positives in the papers compared: 1
+by check, brought in XT1001: 4
+by check, brought in XT1003: 2
+by check, brought in XT1005: 6
+by check, brought in XT1020: 4
+by check, taken out XT1001: 7
+by check, taken out XT1003: 1
+by check, taken out XT1005: 4
+by check, taken out XT1020: 2
+   1904.00784 v1->v3 taken out XT1005 adel2013combining 
+   1904.00784 v1->v3 taken out XT1005 gebhartd2011speech 
+   2008.07298 v1->v3 brought in XT1020 fig:reversedtriggers defect
+   2302.04031 v1->v3 brought in XT1005 he2023point defect
+   2302.04031 v1->v3 taken out XT1001 FIG:1 
+   2302.04031 v1->v3 taken out XT1001 FIG:2 
+   2302.04031 v1->v3 taken out XT1001 tab:addlabel 
+   2301.12318 v1->v2 brought in XT1020 tab:trigger_accuracy_1 defect
+   2106.00385 v1->v2 taken out XT1003 sec:EXAMPLES 
+   2106.00385 v1->v2 taken out XT1005 QUA 
+   2106.00385 v1->v2 taken out XT1005 Soto 
+   2402.03565 v1->v2 brought in XT1020 alg:generalise-sbad defect
+   2402.03565 v1->v2 taken out XT1020 sec:robust-efficient-socre-exp 
+   2108.06686 v1->v2 taken out XT1001 SI_fig:14 
+   2012.08548 v1->v2 brought in XT1001 tab:hyper_mu_gamma defect
+   1905.12019 v1->v5 brought in XT1001 tab:incremental_MNIST_all defect
+   2106.09011 v1->v2 taken out XT1001 fig:fig_search_performance 
+   2110.12033 v1->v2 brought in XT1020 fig:cat_dist defect
+   2104.01140 v1->v2 taken out XT1020 fig:navgpol 
+   2204.09596 v1->v2 taken out XT1001 eq:controlLaw 
+   2203.03906 v1->v3 brought in XT1003 outline not a defect
+   2404.14332 v1->v3 brought in XT1001 fig:corner_pred_had defect
+   1906.04939 v1->v3 taken out XT1001 h1 
+   1910.02464 v1->v4 brought in XT1005 App:Well-defined defect
+   1806.06403 v1->v2 brought in XT1005 el_setouhy_randomized_2004 defect
+   1806.06403 v1->v2 brought in XT1005 kirkwood_geometric_1979 defect
+   1806.06403 v1->v2 brought in XT1005 williams_time_1935 defect
+   1806.06403 v1->v2 brought in XT1005 williams_use_1937 defect
+   1506.02076 v1->v3 brought in XT1003 fig:top17A defect
+   2206.03026 v1->v4 brought in XT1001 overallfidelity defect
