@@ -235,6 +235,11 @@ error: paper.xtex does not pass the check (1 error above); nothing was written
 A name the author wants built as it stands goes back to LaTeX: `\ref{sec:nowhere}` is not checked, and the
 file is emitted byte for byte.
 
+`xtex revise` runs this check twice, on the source as it is and on the source a decision would leave, and
+writes nothing when the second holds an error, by code and name, that the first does not. It then exits `1`,
+prints the new errors and a last line naming the decision
+([`revisions.md`](revisions.md) §4).
+
 Exit `2` is never reachable from unknown LaTeX. Unknown LaTeX downgrades confidence and is preserved; see
 [`grammar.md`](grammar.md) §8.
 

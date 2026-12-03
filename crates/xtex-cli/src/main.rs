@@ -41,6 +41,15 @@ impl FileSystem {
             None => self.root.join(name),
         }
     }
+
+    /// The name the core sees for `name` loaded beside `base`. It stays
+    /// root-relative so that a diagnostic never leaks an absolute host path.
+    fn logical(name: &str, base: Option<&str>) -> String {
+        base.and_then(|b| Path::new(b).parent().map(|d| d.join(name)))
+            .unwrap_or_else(|| PathBuf::from(name))
+            .to_string_lossy()
+            .into_owned()
+    }
 }
 
 impl SourceLoader for FileSystem {
@@ -74,12 +83,7 @@ impl SourceLoader for FileSystem {
             detail: e.to_string(),
         })?;
 
-        // The logical name is what the core sees, and it stays root-relative so
-        // that a diagnostic never leaks an absolute host path.
-        let logical = base
-            .and_then(|b| Path::new(&b).parent().map(|d| d.join(name)))
-            .unwrap_or_else(|| PathBuf::from(name));
-        Ok(sources.add(logical.to_string_lossy().into_owned(), bytes))
+        Ok(sources.add(Self::logical(name, base.as_deref()), bytes))
     }
 
     fn canonical(&self, name: &str) -> String {
@@ -99,13 +103,50 @@ impl SourceLoader for FileSystem {
     }
 }
 
+/// The filesystem with one file replaced by the bytes a decision would leave
+/// in it, so that the state after a decision is checked before anything is
+/// written (#301).
+struct Decided<'a> {
+    files: FileSystem,
+    revised: PathBuf,
+    bytes: &'a [u8],
+}
+
+impl SourceLoader for Decided<'_> {
+    fn load(
+        &self,
+        name: &str,
+        relative_to: Option<SourceId>,
+        sources: &mut Sources,
+    ) -> Result<SourceId, IoError> {
+        let base = relative_to.and_then(|id| sources.get(id).map(|s| s.name().to_owned()));
+        let path = self.files.resolve(name, base.as_deref());
+        if fs::canonicalize(path).is_ok_and(|path| path == self.revised) {
+            let logical = FileSystem::logical(name, base.as_deref());
+            return Ok(sources.add(logical, self.bytes.to_vec()));
+        }
+        self.files.load(name, relative_to, sources)
+    }
+
+    fn canonical(&self, name: &str) -> String {
+        self.files.canonical(name)
+    }
+
+    fn read_aux(&self, beside: &str, name: &str) -> Option<Vec<u8>> {
+        self.files.read_aux(beside, name)
+    }
+
+    fn file_exists(&self, relative_to: &str, name: &str) -> bool {
+        self.files.file_exists(relative_to, name)
+    }
+}
+
 /// Writes emitted bytes under a build directory.
 struct BuildDirectory {
     root: PathBuf,
 }
 
 type ResolutionEvent = (String, Resolution, Vec<u8>);
-type ResolutionResult = Result<(Vec<u8>, Vec<ResolutionEvent>), String>;
 
 impl OutputSink for BuildDirectory {
     fn write(&mut self, name: &str, bytes: &[u8]) -> Result<(), IoError> {
@@ -878,7 +919,7 @@ fn revise(args: &[String]) -> ExitCode {
     };
     let mut sidecar_path = path.to_path_buf();
     sidecar_path.set_extension("xtexrev");
-    let mut sidecar_bytes = fs::read(&sidecar_path).ok();
+    let sidecar_bytes = fs::read(&sidecar_path).ok();
     if args.get(1).is_some_and(|option| option == "--prune") {
         return prune(&sidecar_path, sidecar_bytes.as_deref(), &bytes);
     }
@@ -902,59 +943,137 @@ fn revise(args: &[String]) -> ExitCode {
             }
         }
     }
-    let result: ResolutionResult = match args.get(1).map(String::as_str) {
-        Some("--accept") => args
-            .get(2)
-            .ok_or_else(|| "--accept requires an identifier".to_owned())
-            .and_then(|id| {
-                resolve(&bytes, id, Resolution::Accept)
-                    .map(|(source, removed)| {
-                        (source, vec![(id.clone(), Resolution::Accept, removed)])
-                    })
-                    .map_err(|error| error.to_string())
-            }),
-        Some("--reject") => args
-            .get(2)
-            .ok_or_else(|| "--reject requires an identifier".to_owned())
-            .and_then(|id| {
-                resolve(&bytes, id, Resolution::Reject)
-                    .map(|(source, removed)| {
-                        (source, vec![(id.clone(), Resolution::Reject, removed)])
-                    })
-                    .map_err(|error| error.to_string())
-            }),
-        Some("--accept-all") => resolve_all(&bytes),
-        _ => Err("expected --accept, --reject, or --accept-all".to_owned()),
-    };
-    let (rewritten, events) = match result {
+    let (decision, rewritten, events) = match decide(args, &bytes) {
         Ok(value) => value,
         Err(error) => {
             eprintln!("error: {error}");
             return ExitCode::from(2);
         }
     };
-    if let Some(mut records) = sidecar_bytes.take() {
-        let by = review_author();
-        let at = review_timestamp();
-        for (id, resolution, removed) in events {
-            records = match resolve_sidecar(&records, &id, resolution, &by, &at, &removed) {
-                Ok(records) => records,
-                Err(error) => {
-                    eprintln!("error: {error}");
-                    return ExitCode::FAILURE;
-                }
-            };
-        }
-        if let Err(error) = atomic_replace(&sidecar_path, &records) {
+    let records = match sidecar_bytes.map(|records| resolve_records(records, events)) {
+        Some(Err(error)) => {
             eprintln!("error: {error}");
             return ExitCode::FAILURE;
         }
+        Some(Ok(records)) => Some(records),
+        None => None,
+    };
+    if let Some(refusal) = refused_decision(input, &rewritten, &decision) {
+        return refusal;
+    }
+    if let Some(records) = records
+        && let Err(error) = atomic_replace(&sidecar_path, &records)
+    {
+        eprintln!("error: {error}");
+        return ExitCode::FAILURE;
     }
     if let Err(error) = atomic_replace(path, &rewritten) {
         eprintln!("error: {error}");
         return ExitCode::FAILURE;
     }
     ExitCode::SUCCESS
+}
+
+/// The decision `args` name, said as the refusal says it, with the source
+/// it leaves and its resolution events.
+fn decide(
+    args: &[String],
+    bytes: &[u8],
+) -> Result<(String, Vec<u8>, Vec<ResolutionEvent>), String> {
+    let one = |resolution: Resolution, verb: &str| {
+        let id = args
+            .get(2)
+            .ok_or_else(|| format!("--{verb} requires an identifier"))?;
+        let (source, removed) =
+            resolve(bytes, id, resolution).map_err(|error| error.to_string())?;
+        let doing = if resolution == Resolution::Accept {
+            "accepting"
+        } else {
+            "rejecting"
+        };
+        Ok((
+            format!("{doing} {id}"),
+            source,
+            vec![(id.clone(), resolution, removed)],
+        ))
+    };
+    match args.get(1).map(String::as_str) {
+        Some("--accept") => one(Resolution::Accept, "accept"),
+        Some("--reject") => one(Resolution::Reject, "reject"),
+        Some("--accept-all") => resolve_all(bytes)
+            .map(|(source, events)| ("accepting every revision".to_owned(), source, events)),
+        _ => Err("expected --accept, --reject, or --accept-all".to_owned()),
+    }
+}
+
+/// The sidecar after `events`: each resolved record moved to the history.
+fn resolve_records(mut records: Vec<u8>, events: Vec<ResolutionEvent>) -> Result<Vec<u8>, String> {
+    let by = review_author();
+    let at = review_timestamp();
+    for (id, resolution, removed) in events {
+        records = resolve_sidecar(&records, &id, resolution, &by, &at, &removed)
+            .map_err(|error| error.to_string())?;
+    }
+    Ok(records)
+}
+
+/// The exit code of a decision whose result holds an error the document does
+/// not hold now, and `None` when the decision may be written (#301).
+///
+/// `xtex revise` rewrote the source without checking what it left, so a
+/// sequence of decisions, each harmless in its own state, could leave a
+/// document the check rejects. The source the decision would leave is
+/// checked as `xtex check` checks it, with the revised file as its root, and
+/// its errors are compared by code and name with the errors of the source as
+/// it is: a document that already has errors can still be repaired by
+/// decisions that add none. The sidecar is not read by the check, so the
+/// source is the whole of the state compared.
+fn refused_decision(root: &str, after: &[u8], decision: &str) -> Option<ExitCode> {
+    let files = || FileSystem {
+        root: PathBuf::from("."),
+    };
+    let decided = Decided {
+        revised: fs::canonicalize(files().resolve(root, None)).unwrap_or_default(),
+        files: files(),
+        bytes: after,
+    };
+    let prefixes = || read_prefixes(Path::new(root));
+    let checked = xtex_core::project::check_project(&files(), root, prefixes()).and_then(
+        |(_, before, ..)| {
+            xtex_core::project::check_project(&decided, root, prefixes())
+                .map(|(sources, after, ..)| (before, sources, after))
+        },
+    );
+    let (before, sources, after) = match checked {
+        Ok(checked) => checked,
+        Err(error) => {
+            eprintln!("fatal: {error}");
+            return Some(ExitCode::from(2));
+        }
+    };
+    let is_error = |diagnostic: &&Diagnostic| diagnostic.severity == Severity::Error;
+    let key = |diagnostic: &Diagnostic| (diagnostic.code, diagnostic.name.clone());
+    let known: BTreeSet<_> = before.iter().filter(is_error).map(key).collect();
+    let added: Vec<&Diagnostic> = after
+        .iter()
+        .filter(is_error)
+        .filter(|diagnostic| !known.contains(&key(diagnostic)))
+        .collect();
+    if added.is_empty() {
+        return None;
+    }
+    for diagnostic in added.iter().copied() {
+        print_human(&sources, diagnostic);
+    }
+    eprintln!(
+        "error: {decision} would leave {root} with {} it does not have now (above); nothing was written",
+        if added.len() == 1 {
+            "1 error".to_owned()
+        } else {
+            format!("{} errors", added.len())
+        }
+    );
+    Some(ExitCode::from(1))
 }
 
 fn prune(sidecar_path: &Path, records: Option<&[u8]>, source: &[u8]) -> ExitCode {
