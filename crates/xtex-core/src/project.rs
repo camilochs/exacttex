@@ -1639,12 +1639,12 @@ mod appendix_tests {
             ["XT1003 sec:elsewhere"]
         );
         // A name the included file declares with `\\label` is declared.
-        assert!(
+        assert_eq!(
             codes(&[
                 ("main.xtex", main),
                 ("missing.tex", "\\section{E}\\label{sec:elsewhere}\n")
-            ])
-            .is_empty()
+            ]),
+            Vec::<String>::new()
         );
     }
 
