@@ -422,7 +422,8 @@ fn replies_to(bytes: &[u8], id: &str) -> Vec<RevisionConstruct> {
 }
 
 /// Moves a resolved live record to sidecar history, every field it held kept,
-/// with the decision: `by` and `at` are who decided and when.
+/// with the decision: `by` and `at` are who decided and when. The records of
+/// the notes on a decided change move with it, under the same decision.
 ///
 /// # Errors
 ///
@@ -442,17 +443,25 @@ pub fn resolve_sidecar(
         .iter()
         .find(|record| record.id == id)
         .ok_or_else(|| error("XT1002", format!("sidecar record '{id}' was not found")))?;
-    move_record(
-        bytes,
-        record,
-        match resolution {
-            Resolution::Accept => "accepted",
-            Resolution::Reject => "rejected",
-        },
-        by,
-        at,
-        removed,
-    )
+    let resolution = match resolution {
+        Resolution::Accept => "accepted",
+        Resolution::Reject => "rejected",
+    };
+    let mut output = move_record(bytes, record, resolution, by, at, removed)?;
+    // `resolve` takes the notes on a decided change out of the source, their
+    // text into the change's `removed`. A note's record left live has no
+    // construct, and the next build stops on it (XT1012, #313). Deciding a
+    // note takes no other note with it, in the source or here.
+    if record.kind != "note" {
+        for note in sidecar
+            .revisions
+            .iter()
+            .filter(|note| note.kind == "note" && note.on.as_deref() == Some(id))
+        {
+            output = move_record(&output, note, resolution, by, at, b"")?;
+        }
+    }
+    Ok(output)
 }
 
 /// Moves records whose constructs are gone to history.

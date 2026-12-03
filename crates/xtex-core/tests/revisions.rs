@@ -1,5 +1,6 @@
 //! Revision views and identity behavior against the handwritten artifacts.
 
+use std::fmt::Write;
 use std::fs;
 use std::path::Path;
 
@@ -102,6 +103,51 @@ fn a_note_in_the_history_keeps_what_it_is_about() {
     assert!(String::from_utf8(history).unwrap().ends_with(
         "[[history]]\nid = \"n1\"\nkind = \"note\"\non = \"c1\"\nauthor = \"r\"\nat = \"2026-08-28T00:00:00Z\"\nresolution = \"accepted\"\ndecided_by = \"editor\"\ndecided_at = \"2026-08-29T00:00:00Z\"\nremoved = \"why\"\n"
     ));
+}
+
+/// After any decision the records match the source one to one: no record
+/// without its construct, on which `xtex build` stops (XT1012), and no
+/// construct without its record (#313).
+#[test]
+fn after_any_decision_every_record_has_its_construct_and_every_construct_its_record() {
+    let source: &[u8] = b"A@add(c1) { b}@note(n1, on = c1) {why}@note(n2, on = n1) {so}. @del(c2) {x}@note(n3, on = c2) {y}";
+    let mut records = String::from("version = 1\ndocument = \"paper.xtex\"\n");
+    for (id, kind, on) in [
+        ("c1", "add", ""),
+        ("n1", "note", "c1"),
+        ("n2", "note", "n1"),
+        ("c2", "del", ""),
+        ("n3", "note", "c2"),
+    ] {
+        write!(records, "[[revision]]\nid = \"{id}\"\nkind = \"{kind}\"\nauthor = \"r\"\nat = \"2026-08-28T00:00:00Z\"\n").unwrap();
+        if !on.is_empty() {
+            writeln!(records, "on = \"{on}\"").unwrap();
+        }
+    }
+    let records = records.into_bytes();
+    assert_eq!(
+        validate(source, &parse_sidecar(&records).unwrap()),
+        Ok(vec![])
+    );
+    for id in xtex_core::review::revision_ids(source) {
+        for resolution in [Resolution::Accept, Resolution::Reject] {
+            let (after, removed) = resolve(source, &id, resolution).unwrap();
+            let decided = resolve_sidecar(
+                &records,
+                &id,
+                resolution,
+                "editor",
+                "2026-08-29T00:00:00Z",
+                &removed,
+            )
+            .unwrap();
+            assert_eq!(
+                validate(&after, &parse_sidecar(&decided).unwrap()),
+                Ok(vec![]),
+                "{id} {resolution:?}"
+            );
+        }
+    }
 }
 
 #[test]

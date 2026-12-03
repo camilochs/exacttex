@@ -169,6 +169,11 @@ removed    = "statistically significant"
 Word keeps the accepted text and loses the rejected text. Here both survive, one in the document and one in
 the record.
 
+**A note leaves with the change it is about.** Deciding a change, accepted or rejected, takes every
+`@note(…, on = c)` on it out of the source, and each note, as written, goes into the change's `removed`. The
+note's record moves to the history with the same decision, so no record is left without its construct for
+the next `xtex build` to stop on (`XT1012`, §5). Deciding a note takes no other note with it.
+
 ### A decision that adds an error is refused
 
 Each proposal is checked in the state it was proposed in, so a sequence of decisions can still go wrong.
@@ -259,7 +264,7 @@ A decision (`--accept`, `--reject`, `--accept-all`) and `--prune` move a record 
 | `resolution` | `accepted` or `rejected`; `pruned` for a record that `--prune` moved. |
 | `decided_by` | Who decided. Free text, like `author`. |
 | `decided_at` | When, as an RFC 3339 timestamp. `at` stays the time of the proposal. |
-| `removed` | The text the decision took out of the document: what a rejection threw away, what an accepted deletion removed, the half of a substitution that lost. Empty when it took nothing out. |
+| `removed` | The text the decision took out of the document: what a rejection threw away, what an accepted deletion removed, the half of a substitution that lost, and the notes that left with the change. Empty when it took nothing out, and for a note that left with its change, whose text is in the change's `removed`. |
 
 Sidecars written before #311 hold the decision as `by` and `at`, and no proposer or message. They still
 parse: the reader checks the `[[revision]]` records and skips the history.
