@@ -9,7 +9,7 @@ use super::tables::AT_TOKENS;
 use super::tables::{
     ARGUMENT_OPENERS, DEFAULT_VERBATIM_ENVIRONMENTS, DISPLAY_MATH_ENVIRONMENTS,
     MAX_UNKNOWN_COMMAND_GROUPS, TEXT_MANDATORY_COMMANDS, TEXT_OPTIONAL_COMMANDS,
-    if_name_is_not_a_conditional,
+    opens_a_conditional,
 };
 use super::tables::{DEFAULT_CITE_COMMANDS, DEFAULT_REF_COMMANDS};
 use crate::signatures::{Argument, is_known, signature_of};
@@ -398,8 +398,46 @@ fn signature_extent(bytes: &[u8], at: usize) -> Extent {
     Extent::Through(cursor)
 }
 
-/// A region beginning at `at`, and where scanning resumes.
-pub(crate) fn region_opening_at(bytes: &[u8], at: usize) -> Option<(Region, usize)> {
+/// The names `bytes` declares as conditionals with `\newif\if<name>`,
+/// wherever it writes one outside a comment.
+///
+/// Read from the whole file before it is scanned, because a declaration
+/// sits where the scanner reads nothing — between `\makeatletter` and
+/// `\makeatother`, inside another conditional — as often as in a preamble's
+/// prose, and TeX declares the name wherever it meets one. A name declared
+/// in another file of the project is not here: each file is scanned alone,
+/// and an `\if…` that file does not declare is an ordinary command in it.
+pub(crate) fn declared_conditionals(bytes: &[u8]) -> Vec<Vec<u8>> {
+    let mut declared = Vec::new();
+    let mut at = 0usize;
+    while at < bytes.len() {
+        if bytes[at] == b'%' && !is_escaped(bytes, at) {
+            while at < bytes.len() && bytes[at] != b'\n' {
+                at += 1;
+            }
+        } else if bytes[at..].starts_with(b"\\newif") {
+            at += b"\\newif".len();
+            let next = skip_ascii_whitespace(bytes, at);
+            if let Some(rest) = bytes[next..].strip_prefix(b"\\if") {
+                let name = rest.iter().take_while(|b| b.is_ascii_alphabetic()).count();
+                if name > 0 {
+                    declared.push(rest[..name].to_vec());
+                }
+            }
+        } else {
+            at += 1;
+        }
+    }
+    declared
+}
+
+/// A region beginning at `at`, and where scanning resumes. `declared` is
+/// what [`declared_conditionals`] returns for the same bytes.
+pub(crate) fn region_opening_at(
+    bytes: &[u8],
+    at: usize,
+    declared: &[Vec<u8>],
+) -> Option<(Region, usize)> {
     match bytes[at] {
         b'%' if !is_escaped(bytes, at) => Some((Region::Comment, at + 1)),
         b'$' if !is_escaped(bytes, at) => {
@@ -429,7 +467,7 @@ pub(crate) fn region_opening_at(bytes: &[u8], at: usize) -> Option<(Region, usiz
             }
             if let Some(rest) = bytes[at..].strip_prefix(b"\\if") {
                 let name_len = rest.iter().take_while(|b| b.is_ascii_alphabetic()).count();
-                if !if_name_is_not_a_conditional(&rest[..name_len]) {
+                if opens_a_conditional(&rest[..name_len], declared) {
                     return Some((
                         Region::Conditional { depth: 1 },
                         at + b"\\if".len() + name_len,
