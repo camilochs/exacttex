@@ -1,0 +1,121 @@
+== all kinds
+   trials: 1064
+   the gate can act: 866
+   the check reports an error: 634
+     the gate can act: 523
+     the gate signals: 509
+     the log reports it: 602
+     the log reports it, where the gate cannot act: 95
+     neither the gate nor the log: 30
+     the patched copy does not build without error: 88
+   the check reports no error: 430
+     a harmless proposal: 396
+     a harmless proposal: the gate signals (a false alarm): 2
+     a harmless proposal: the log holds a new warning (a false alarm): 2
+     a proposed defect the check lets pass: 34
+     a proposed defect the check lets pass: the log reports a new warning: 33
+     a proposed defect the check lets pass: the gate signals: 21
+== del
+   trials: 122
+   the gate can act: 99
+   the check reports an error: 111
+     the gate can act: 92
+     the gate signals: 91
+     the log reports it: 107
+     the log reports it, where the gate cannot act: 16
+     neither the gate nor the log: 4
+     the patched copy does not build without error: 14
+   the check reports no error: 11
+     a harmless proposal: 0
+     a harmless proposal: the gate signals (a false alarm): 0
+     a harmless proposal: the log holds a new warning (a false alarm): 0
+     a proposed defect the check lets pass: 11
+     a proposed defect the check lets pass: the log reports a new warning: 11
+     a proposed defect the check lets pass: the gate signals: 7
+== rename
+   trials: 122
+   the gate can act: 99
+   the check reports an error: 111
+     the gate can act: 92
+     the gate signals: 91
+     the log reports it: 107
+     the log reports it, where the gate cannot act: 16
+     neither the gate nor the log: 4
+     the patched copy does not build without error: 14
+   the check reports no error: 11
+     a harmless proposal: 0
+     a harmless proposal: the gate signals (a false alarm): 0
+     a harmless proposal: the log holds a new warning (a false alarm): 0
+     a proposed defect the check lets pass: 11
+     a proposed defect the check lets pass: the log reports a new warning: 11
+     a proposed defect the check lets pass: the gate signals: 7
+== dangle
+   trials: 265
+   the gate can act: 215
+   the check reports an error: 253
+     the gate can act: 208
+     the gate signals: 208
+     the log reports it: 248
+     the log reports it, where the gate cannot act: 42
+     neither the gate nor the log: 3
+     the patched copy does not build without error: 37
+   the check reports no error: 12
+     a harmless proposal: 0
+     a harmless proposal: the gate signals (a false alarm): 0
+     a harmless proposal: the log holds a new warning (a false alarm): 0
+     a proposed defect the check lets pass: 12
+     a proposed defect the check lets pass: the log reports a new warning: 11
+     a proposed defect the check lets pass: the gate signals: 7
+== dup
+   trials: 145
+   the gate can act: 119
+   the check reports an error: 145
+     the gate can act: 119
+     the gate signals: 119
+     the log reports it: 140
+     the log reports it, where the gate cannot act: 21
+     neither the gate nor the log: 5
+     the patched copy does not build without error: 22
+   the check reports no error: 0
+     a harmless proposal: 0
+     a harmless proposal: the gate signals (a false alarm): 0
+     a harmless proposal: the log holds a new warning (a false alarm): 0
+     a proposed defect the check lets pass: 0
+     a proposed defect the check lets pass: the log reports a new warning: 0
+     a proposed defect the check lets pass: the gate signals: 0
+== ref
+   trials: 265
+   the gate can act: 215
+   the check reports an error: 0
+     the gate can act: 0
+     the gate signals: 0
+     the log reports it: 0
+     the log reports it, where the gate cannot act: 0
+     neither the gate nor the log: 0
+     the patched copy does not build without error: 0
+   the check reports no error: 265
+     a harmless proposal: 265
+     a harmless proposal: the gate signals (a false alarm): 2
+     a harmless proposal: the log holds a new warning (a false alarm): 2
+     a proposed defect the check lets pass: 0
+     a proposed defect the check lets pass: the log reports a new warning: 0
+     a proposed defect the check lets pass: the gate signals: 0
+== move
+   trials: 145
+   the gate can act: 119
+   the check reports an error: 14
+     the gate can act: 12
+     the gate signals: 0
+     the log reports it: 0
+     the log reports it, where the gate cannot act: 0
+     neither the gate nor the log: 14
+     the patched copy does not build without error: 1
+   the check reports no error: 131
+     a harmless proposal: 131
+     a harmless proposal: the gate signals (a false alarm): 0
+     a harmless proposal: the log holds a new warning (a false alarm): 0
+     a proposed defect the check lets pass: 0
+     a proposed defect the check lets pass: the log reports a new warning: 0
+     a proposed defect the check lets pass: the gate signals: 0
+trials with no build result: 0
+seconds of one patched build (latexmk, copies with a PDF): median 3.3, mean 6.0, n 1044

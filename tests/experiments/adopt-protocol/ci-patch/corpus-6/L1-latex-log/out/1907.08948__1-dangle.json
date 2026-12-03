@@ -1,0 +1,32 @@
+{
+ "paper": "1907.08948__1-dangle",
+ "main": "main.tex",
+ "exit": 0,
+ "secs": 1.7,
+ "pdf": true,
+ "log": true,
+ "shipped_bbl": true,
+ "latex_errors": 0,
+ "undefined_references": [
+  "nowhere__planted"
+ ],
+ "undefined_citations": [],
+ "labels_defined_twice": [],
+ "aux_labels": {
+  "sect:introduction": "section.1",
+  "tab1": "table.1",
+  "tab:corp_details": "table.1",
+  "sect:related_work": "section.2",
+  "sec:trainset": "section.3",
+  "fig:overal_experiment": "figure.caption.1",
+  "sec:testset": "section.4",
+  "stepDict": "Item.7",
+  "stepEmbs": "Item.8",
+  "tab:test_data_distribution": "table.2",
+  "stepSort": "Item.12",
+  "penalty_fine": "subfigure.2.1",
+  "penalty_kick": "subfigure.2.2",
+  "fig:manual_analysis_ambiguity": "figure.caption.2",
+  "sect:conclusion": "section.5"
+ }
+}

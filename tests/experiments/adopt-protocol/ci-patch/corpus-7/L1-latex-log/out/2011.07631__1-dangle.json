@@ -1,0 +1,51 @@
+{
+ "paper": "2011.07631__1-dangle",
+ "main": "main.tex",
+ "exit": 0,
+ "secs": 6.7,
+ "pdf": true,
+ "log": true,
+ "shipped_bbl": true,
+ "latex_errors": 0,
+ "undefined_references": [
+  "nowhere__planted"
+ ],
+ "undefined_citations": [],
+ "labels_defined_twice": [
+  "eq:1"
+ ],
+ "aux_labels": {
+  "sec:introduction": "section.1",
+  "acro:CRC": "section.1",
+  "acro:GI": "section.1",
+  "acro:CADx": "section.1",
+  "acro:DL": "section.1",
+  "sec:relatedwork": "section.2",
+  "acro:CNN": "table.caption.1",
+  "tab:datasetsummary": "table.caption.1",
+  "acro:SOTA": "table.caption.1",
+  "fig:kvasir_sample": "figure.caption.2",
+  "sec:materials": "section.3",
+  "fig:baseline": "figure.caption.3",
+  "method": "section.4",
+  "acro:IoU": "subsection.4.1",
+  "acro:FCN": "subsection.4.2",
+  "acro:ASPP": "subsection.4.2",
+  "fig:colonsegnet_diagram": "figure.caption.4",
+  "sec:results": "section.5",
+  "acro:DSC": "subsubsection.5.1.2",
+  "acro:FPS": "subsubsection.5.1.2",
+  "eq:1": "equation.7",
+  "eq:3": "equation.6",
+  "eq:4": "equation.8",
+  "eq:7": "equation.9",
+  "fig:detection": "figure.caption.5",
+  "table:parametersuseddetection": "table.caption.6",
+  "tab:quantitative result": "table.caption.7",
+  "fig:bestandworst": "figure.caption.10",
+  "table:parametersusedsegmentation": "table.caption.8",
+  "res:polypsegmentation": "table.caption.9",
+  "sec:discussion": "section.6",
+  "sec:conclusion": "section.7"
+ }
+}

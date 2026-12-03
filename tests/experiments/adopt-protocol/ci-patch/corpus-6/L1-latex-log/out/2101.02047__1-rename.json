@@ -1,0 +1,39 @@
+{
+ "paper": "2101.02047__1-rename",
+ "main": "Manuscript.tex",
+ "exit": 0,
+ "secs": 7.0,
+ "pdf": true,
+ "log": true,
+ "shipped_bbl": false,
+ "latex_errors": 0,
+ "undefined_references": [
+  "sec:exps"
+ ],
+ "undefined_citations": [],
+ "labels_defined_twice": [],
+ "aux_labels": {
+  "sec:prop_method": "section.2",
+  "exampleImages": "figure.1",
+  "network": "figure.2",
+  "matrix": "equation.4",
+  "algo": "algocfline.1",
+  "sec:exps__renamed": "section.3",
+  "dataset": "table.1",
+  "fig:dataset": "figure.3",
+  "fig:prob_loss": "subfigure.4.1",
+  "fig:pos_loss": "subfigure.4.2",
+  "fig:total_loss": "subfigure.4.3",
+  "fig:loss_curve": "figure.4",
+  "tab:classification": "table.2",
+  "tab:regression": "table.3",
+  "tab:time": "table.4",
+  "fig:conf_mat": "figure.5",
+  "fig:output": "figure.6",
+  "tab:ablation": "table.5",
+  "wild": "section.4",
+  "sec:conclusions": "section.5",
+  "fig:wild": "figure.7",
+  "fig:vr": "figure.8"
+ }
+}

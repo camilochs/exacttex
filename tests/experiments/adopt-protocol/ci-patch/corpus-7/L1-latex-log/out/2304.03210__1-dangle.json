@@ -1,0 +1,41 @@
+{
+ "paper": "2304.03210__1-dangle",
+ "main": "main.tex",
+ "exit": 12,
+ "secs": 15.0,
+ "pdf": true,
+ "log": true,
+ "shipped_bbl": true,
+ "latex_errors": 1,
+ "undefined_references": [
+  "nowhere__planted"
+ ],
+ "undefined_citations": [],
+ "labels_defined_twice": [],
+ "aux_labels": {
+  "fig:hierarchy": "figure.caption.4",
+  "sec:prelim": "section.2",
+  "fig:stat_to_causal": "figure.caption.5",
+  "eq:inter_dist": "theorem.2.3",
+  "tab:refsummary": "table.caption.6",
+  "tab:refsummary_oed": "table.caption.7",
+  "sec:related_work": "section.3",
+  "sec:oed": "subsection.3.2",
+  "sec:method": "section.4",
+  "fig:scaling": "figure.caption.8",
+  "tab:randomsl": "table.caption.10",
+  "fig:bottleneck": "figure.caption.9",
+  "sec:evaluation": "table.caption.11",
+  "tab:dream4sl": "table.caption.11",
+  "tab:genomesl": "table.caption.12",
+  "fig:subnetworks": "figure.caption.13",
+  "sec:discussion": "section.7",
+  "fig:dream4oed_3": "figure.caption.14",
+  "tocindent-1": "",
+  "tocindent0": "",
+  "tocindent1": "",
+  "tocindent2": "",
+  "tocindent3": "",
+  "TotPages": "page.10"
+ }
+}
