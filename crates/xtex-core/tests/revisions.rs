@@ -70,7 +70,7 @@ fn sidecar_identity_is_asymmetric() {
 
 #[test]
 fn rejection_moves_attribution_and_removed_text_to_history() {
-    let sidecar = b"version = 1\ndocument = \"paper.xtex\"\n\n[[revision]]\nid = \"change:x\"\nkind = \"add\"\nauthor = \"r\"\nat = \"2026-08-28T00:00:00Z\"\n";
+    let sidecar = b"version = 1\ndocument = \"paper.xtex\"\n\n[[revision]]\nid = \"change:x\"\nkind = \"add\"\nauthor = \"r\"\nat = \"2026-08-28T00:00:00Z\"\nmessage = \"Say \\\"why\\\".\"\n";
     let history = resolve_sidecar(
         sidecar,
         "change:x",
@@ -80,10 +80,38 @@ fn rejection_moves_attribution_and_removed_text_to_history() {
         b"discarded",
     )
     .unwrap();
-    let text = String::from_utf8(history).unwrap();
-    assert!(!text.contains("[[revision]]"));
-    assert!(text.contains("resolution = \"rejected\""));
-    assert!(text.contains("removed = \"discarded\""));
+    // The record whole, then the decision under names of its own (#311).
+    assert_eq!(
+        String::from_utf8(history).unwrap(),
+        "version = 1\ndocument = \"paper.xtex\"\n\n\n[[history]]\nid = \"change:x\"\nkind = \"add\"\nauthor = \"r\"\nat = \"2026-08-28T00:00:00Z\"\nmessage = \"Say \\\"why\\\".\"\nresolution = \"rejected\"\ndecided_by = \"editor\"\ndecided_at = \"2026-08-29T00:00:00Z\"\nremoved = \"discarded\"\n"
+    );
+}
+
+#[test]
+fn a_note_in_the_history_keeps_what_it_is_about() {
+    let sidecar = b"version = 1\ndocument = \"paper.xtex\"\n[[revision]]\nid = \"n1\"\nkind = \"note\"\non = \"c1\"\nauthor = \"r\"\nat = \"2026-08-28T00:00:00Z\"\n";
+    let history = resolve_sidecar(
+        sidecar,
+        "n1",
+        Resolution::Accept,
+        "editor",
+        "2026-08-29T00:00:00Z",
+        b"why",
+    )
+    .unwrap();
+    assert!(String::from_utf8(history).unwrap().ends_with(
+        "[[history]]\nid = \"n1\"\nkind = \"note\"\non = \"c1\"\nauthor = \"r\"\nat = \"2026-08-28T00:00:00Z\"\nresolution = \"accepted\"\ndecided_by = \"editor\"\ndecided_at = \"2026-08-29T00:00:00Z\"\nremoved = \"why\"\n"
+    ));
+}
+
+#[test]
+fn the_reader_skips_history_blocks_of_either_shape() {
+    // Before #311 the decision was written as `by` and `at`.
+    let sidecar = b"version = 1\ndocument = \"paper.xtex\"\n\n[[history]]\nid = \"c0\"\nkind = \"add\"\nresolution = \"accepted\"\nby = \"r\"\nat = \"2026-08-28T00:00:00Z\"\nremoved = \"\"\n\n[[history]]\nid = \"c1\"\nkind = \"note\"\non = \"c0\"\nauthor = \"r\"\nat = \"2026-08-28T00:00:00Z\"\nresolution = \"rejected\"\ndecided_by = \"e\"\ndecided_at = \"2026-08-29T00:00:00Z\"\nremoved = \"x\"\n\n[[revision]]\nid = \"c2\"\nkind = \"add\"\nauthor = \"r\"\nat = \"2026-08-28T00:00:00Z\"\n";
+    let parsed = parse_sidecar(sidecar).unwrap();
+    let ids: Vec<&str> = parsed.revisions.iter().map(|r| r.id.as_str()).collect();
+    assert_eq!(ids, ["c2"]);
+    assert_eq!(validate(b"@add(c2) {x}", &parsed).unwrap(), []);
 }
 
 #[test]
@@ -107,7 +135,10 @@ fn pruning_moves_only_orphan_records_to_history() {
     let output = prune_sidecar(sidecar, b"plain", "editor", "2026-08-29T00:00:00Z").unwrap();
     let text = String::from_utf8(output).unwrap();
     assert!(!text.contains("[[revision]]"));
-    assert!(text.contains("resolution = \"pruned\""));
+    assert!(
+        text.contains("author = \"r\"\nat = \"2026-08-28T00:00:00Z\"\nresolution = \"pruned\""),
+        "{text}"
+    );
 }
 
 #[test]

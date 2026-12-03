@@ -421,7 +421,8 @@ fn replies_to(bytes: &[u8], id: &str) -> Vec<RevisionConstruct> {
     replies
 }
 
-/// Moves a resolved live record to sidecar history.
+/// Moves a resolved live record to sidecar history, every field it held kept,
+/// with the decision: `by` and `at` are who decided and when.
 ///
 /// # Errors
 ///
@@ -443,8 +444,7 @@ pub fn resolve_sidecar(
         .ok_or_else(|| error("XT1002", format!("sidecar record '{id}' was not found")))?;
     move_record(
         bytes,
-        id,
-        &record.kind,
+        record,
         match resolution {
             Resolution::Accept => "accepted",
             Resolution::Reject => "rejected",
@@ -477,18 +477,21 @@ pub fn prune_sidecar(
         .iter()
         .filter(|record| !live.contains(&record.id))
     {
-        output = move_record(&output, &record.id, &record.kind, "pruned", by, at, b"")?;
+        output = move_record(&output, record, "pruned", by, at, b"")?;
     }
     Ok(output)
 }
 
+/// Replaces `record`'s `[[revision]]` block with a `[[history]]` block that
+/// holds every field of the record as it was, then the decision. The decision
+/// has names of its own: written as `by` and `at`, it took the place of the
+/// record's `at`, and the proposer and the message were dropped (#311).
 fn move_record(
     bytes: &[u8],
-    id: &str,
-    kind: &str,
+    record: &RevisionRecord,
     resolution: &str,
-    by: &str,
-    at: &str,
+    decided_by: &str,
+    decided_at: &str,
     removed: &[u8],
 ) -> Result<Vec<u8>, ReviewError> {
     let removed = std::str::from_utf8(removed).map_err(|_| {
@@ -504,7 +507,7 @@ fn move_record(
     for (index, start) in starts.iter().copied().enumerate() {
         let end = starts.get(index + 1).copied().unwrap_or(text.len());
         let block = &text[start..end];
-        if !block.starts_with("[[revision]]") || !block_has_id(block, id) {
+        if !block.starts_with("[[revision]]") || !block_has_id(block, &record.id) {
             output.push_str(block);
         }
     }
@@ -512,11 +515,19 @@ fn move_record(
         output.push('\n');
     }
     output.push_str("\n[[history]]\n");
-    write_field(&mut output, "id", id);
-    write_field(&mut output, "kind", kind);
+    write_field(&mut output, "id", &record.id);
+    write_field(&mut output, "kind", &record.kind);
+    if let Some(on) = &record.on {
+        write_field(&mut output, "on", on);
+    }
+    write_field(&mut output, "author", &record.author);
+    write_field(&mut output, "at", &record.at);
+    if let Some(message) = &record.message {
+        write_field(&mut output, "message", message);
+    }
     write_field(&mut output, "resolution", resolution);
-    write_field(&mut output, "by", by);
-    write_field(&mut output, "at", at);
+    write_field(&mut output, "decided_by", decided_by);
+    write_field(&mut output, "decided_at", decided_at);
     write_field(&mut output, "removed", removed);
     Ok(output.into_bytes())
 }

@@ -164,6 +164,32 @@ fn accepting_every_revision_of_a_document_the_check_accepts_is_written() {
     assert!(written >= 3, "only {written} fixtures pass the check");
 }
 
+const WORKED_EXAMPLE: &str = "\\begin{table}[h]\n\\caption{Runs}@id(tab:runs)\n\\begin{tabular}{l}x\\end{tabular}\n\\end{table}\nThe method converges@add(c1) {, as Figure~@ref(tab:runs) shows}.";
+
+const WORKED_RECORDS: &str = "version = 1\ndocument = \"paper.xtex\"\n\n[[revision]]\nid = \"c1\"\nkind = \"add\"\nauthor = \"assistant\"\nat = \"2026-12-03T12:00:00Z\"\nmessage = \"Point to the table of runs.\"\n";
+
+/// A decision keeps who proposed the change, when and why, beside who decided
+/// it and when (#311).
+#[test]
+fn the_history_keeps_the_proposal_beside_the_decision() {
+    for (option, resolution, removed) in [
+        ("--reject", "rejected", ", as Figure~@ref(tab:runs) shows"),
+        ("--accept", "accepted", ""),
+    ] {
+        let project = Project::new(WORKED_EXAMPLE, &[]);
+        fs::write(project.0.join("paper.xtexrev"), WORKED_RECORDS).unwrap();
+        let decided = project.run(&["revise", "paper.xtex", option, "c1"]);
+        assert!(decided.status.success(), "{option}: {}", said(&decided));
+        assert_eq!(
+            String::from_utf8(project.state().1).unwrap(),
+            format!(
+                "version = 1\ndocument = \"paper.xtex\"\n\n\n[[history]]\nid = \"c1\"\nkind = \"add\"\nauthor = \"assistant\"\nat = \"2026-12-03T12:00:00Z\"\nmessage = \"Point to the table of runs.\"\nresolution = \"{resolution}\"\ndecided_by = \"camilochs\"\ndecided_at = \"2026-12-03T00:00:00Z\"\nremoved = \"{removed}\"\n"
+            ),
+            "{option}"
+        );
+    }
+}
+
 /// The check reads a revision through its construct; accepting rewrites the
 /// bytes. They differ where the bytes joined across a construct's edge form a
 /// construct the check never read: here `@` proposed before `ref(…)` makes a

@@ -150,15 +150,19 @@ directory, then renamed over the original. A crash leaves the source untouched.
 
 **Rejection is recorded, not discarded.** This is the one place the model beats Word. Rejecting appends the
 removed text to the sidecar's history, so a review that threw away a paragraph can still produce it six
-months later:
+months later. The change's record moves to the history whole, so who proposed it, when and why stay there,
+and the decision is written beside it (§5):
 
 ```toml
 [[history]]
 id         = "change:qualified"
 kind       = "add"
+author     = "reviewer-2"
+at         = "2026-08-28T09:12:00Z"
+message    = "The unqualified claim overstates the CI."
 resolution = "rejected"
-by         = "camilochs"
-at         = "2026-08-29T11:04:00Z"
+decided_by = "camilochs"
+decided_at = "2026-08-29T11:04:00Z"
 removed    = "statistically significant"
 ```
 
@@ -244,6 +248,21 @@ message = "Agreed. Rewriting with the interval."
 | `at` | yes | RFC 3339 timestamp. |
 | `message` | no | Why. |
 | `on` | notes only | The `id` this note is about. |
+
+### The history
+
+A decision (`--accept`, `--reject`, `--accept-all`) and `--prune` move a record from `[[revision]]` to
+`[[history]]`. The history block keeps every field the record held, with the meaning it had, and adds four:
+
+| Field | Meaning |
+|---|---|
+| `resolution` | `accepted` or `rejected`; `pruned` for a record that `--prune` moved. |
+| `decided_by` | Who decided. Free text, like `author`. |
+| `decided_at` | When, as an RFC 3339 timestamp. `at` stays the time of the proposal. |
+| `removed` | The text the decision took out of the document: what a rejection threw away, what an accepted deletion removed, the half of a substitution that lost. Empty when it took nothing out. |
+
+Sidecars written before #311 hold the decision as `by` and `at`, and no proposer or message. They still
+parse: the reader checks the `[[revision]]` records and skips the history.
 
 ### Identity is by `id`, and it is one-to-one
 
