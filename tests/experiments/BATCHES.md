@@ -41,6 +41,10 @@ Written after both batches had been read; additional, not registered.
 | `adopt-protocol/word_exposure_b67.py` | `adopt-protocol/word_exposure_b67.out` | annotated references written after an entity word to a name with a class |
 | `adopt-protocol/check_time_b67.py` | `adopt-protocol/check_time_b67.out` | the time of one check per paper |
 | (traced by hand from the sources and logs) | `adopt-protocol/silent_b67.csv` | each problem LaTeX reports on an annotated name that the check passes, and each planted defect it missed, with its cause |
+| `adopt-protocol/class_diff_b67.py` | `adopt-protocol/class_diff_b67.out` | the declarations whose class differs from LaTeX's counter, one by one: where the label sits, and how the paper refers to it |
+| `adopt-protocol/visible_b67.py` | `adopt-protocol/visible_b67.out` | the defects by what the reader sees: on the page, a duplicate that is referred to, a duplicate never referred to |
+| `adopt-protocol/aux_script_b67.py` | `adopt-protocol/aux_script_b67.out` | a post-build script that pairs each entity word with the counter in LaTeX's `.aux`, on the same papers: what it reports, what the check stops, what neither can see |
+| `adopt-protocol/decisions.py` | `corpus-6|7/E6-decisions/out-135b00f/`, `corpus-6|7/decisions-135b00f.log` | four sequences of decisions on two dependent proposals in every accepted paper, with the build of #302 |
 | `adopt-protocol/latex_side_b67.py` | `adopt-protocol/latex_side_b67.out` | the class of every converted declaration against LaTeX's .aux; what the check does with each problem LaTeX's log reports; LaTeX's log on the planted papers where `latexmk -Werror` already fails |
 | `adopt-protocol/extra_b67.py` | `adopt-protocol/extra_b67.out` | names declared twice and never referred to; how references are written; unreadable bibliographies; the fields of the planted-defect sample |
 
