@@ -1,0 +1,46 @@
+papers: 400; failed runs: 0
+papers texlab answered for: 400; papers with a texlab diagnostic: 212; texlab diagnostics: 6810
+texlab diagnostics in files the root does not include (not counted): 866
+seconds per paper, median: 3.8 (includes 3.0 s of waiting for texlab to fall quiet; not a measure of its speed)
+== registered defects of the check (400 papers) that texlab also reports
+   XT1001: 39 of 40
+   XT1003: 1 of 1
+   XT1005: 10 of 10
+== judged by LaTeX's log and .aux, on the 338 papers LaTeX builds to a PDF without errors
+   texlab, declared twice: defect 44, not a defect 33, not judged 0
+   texlab, declared nowhere: defect 2, not a defect 29, not judged 37
+   texlab, key in no bibliography: defect 11, not a defect 5189, not judged 0
+   texlab, all three kinds: defect 57, not a defect 5251, not judged 37
+   texlab, key in no bibliography, the named .bib files ship: defect 1, not a defect 18, not judged 0
+   texlab, key in no bibliography, a named .bib file does not ship: defect 3, not a defect 4937, not judged 0
+   texlab, key in no bibliography, no .bib file named: defect 7, not a defect 234, not judged 0
+   check, declared twice: defect 37, not a defect 0, not judged 0
+   check, declared nowhere: defect 1, not a defect 0, not judged 0
+   check, key in no bibliography: defect 9, not a defect 0, not judged 0
+   check, all three kinds: defect 47, not a defect 0, not judged 0
+   check, key in no bibliography, the named .bib files ship: defect 0, not a defect 0, not judged 0
+   check, key in no bibliography, a named .bib file does not ship: defect 3, not a defect 0, not judged 0
+   check, key in no bibliography, no .bib file named: defect 6, not a defect 0, not judged 0
+   defects texlab reports and the check does not, declared twice: 8
+   defects the check reports and texlab does not, declared twice: 1
+   defects texlab reports and the check does not, declared nowhere: 1
+   defects the check reports and texlab does not, declared nowhere: 0
+   defects texlab reports and the check does not, key in no bibliography: 2
+   defects the check reports and texlab does not, key in no bibliography: 0
+papers whose planting run failed: 0 []
+== planted defects of batch six (out): papers 70, plants 286, planted again as stored 286
+A1-broken-ref: plants 60; texlab reports 60; the check stops 58 | where the clean source builds to a PDF: plants 59; texlab reports 59; latexmk -Werror signals 57
+A2-missing-cite: plants 70; texlab reports 70; the check stops 70 | where the clean source builds to a PDF: plants 68; texlab reports 68; latexmk -Werror signals 67
+A3-duplicate-id: plants 62; texlab reports 62; the check stops 62 | where the clean source builds to a PDF: plants 60; texlab reports 60; latexmk -Werror signals 60
+A4-wrong-class: plants 38; texlab reports 0; the check stops 0 | where the clean source builds to a PDF: plants 38; texlab reports 0; latexmk -Werror signals 0
+A7-wrong-word: plants 56; texlab reports 0; the check stops 52 | where the clean source builds to a PDF: plants 55; texlab reports 0; latexmk -Werror signals 0
+papers whose unpatched copy texlab could not read: 0
+== texlab on the patched copies of the proposals: trials 1064, failed runs 0, trials without a base 0
+   the check reports an error: 634
+     texlab reports it: 619
+     of which a wrong word alone: 14
+   a proposed defect the check lets pass: 34
+     the log reports it: 33
+     the log reports it, and texlab too: 33
+   a harmless proposal: 396
+     texlab: a new diagnostic (a false alarm): 0

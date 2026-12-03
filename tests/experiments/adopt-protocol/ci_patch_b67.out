@@ -8,6 +8,9 @@
      the log reports it, where the gate cannot act: 95
      neither the gate nor the log: 30
      the patched copy does not build without error: 88
+     not in the log: a wrong word alone: 14
+     not in the log: the patched copy does not build without error: 16
+     not in the log: other: 2
    the check reports no error: 430
      a harmless proposal: 396
      a harmless proposal: the gate signals (a false alarm): 2
@@ -25,6 +28,9 @@
      the log reports it, where the gate cannot act: 16
      neither the gate nor the log: 4
      the patched copy does not build without error: 14
+     not in the log: a wrong word alone: 0
+     not in the log: the patched copy does not build without error: 3
+     not in the log: other: 1
    the check reports no error: 11
      a harmless proposal: 0
      a harmless proposal: the gate signals (a false alarm): 0
@@ -42,6 +48,9 @@
      the log reports it, where the gate cannot act: 16
      neither the gate nor the log: 4
      the patched copy does not build without error: 14
+     not in the log: a wrong word alone: 0
+     not in the log: the patched copy does not build without error: 3
+     not in the log: other: 1
    the check reports no error: 11
      a harmless proposal: 0
      a harmless proposal: the gate signals (a false alarm): 0
@@ -59,6 +68,9 @@
      the log reports it, where the gate cannot act: 42
      neither the gate nor the log: 3
      the patched copy does not build without error: 37
+     not in the log: a wrong word alone: 0
+     not in the log: the patched copy does not build without error: 5
+     not in the log: other: 0
    the check reports no error: 12
      a harmless proposal: 0
      a harmless proposal: the gate signals (a false alarm): 0
@@ -76,6 +88,9 @@
      the log reports it, where the gate cannot act: 21
      neither the gate nor the log: 5
      the patched copy does not build without error: 22
+     not in the log: a wrong word alone: 0
+     not in the log: the patched copy does not build without error: 5
+     not in the log: other: 0
    the check reports no error: 0
      a harmless proposal: 0
      a harmless proposal: the gate signals (a false alarm): 0
@@ -93,6 +108,9 @@
      the log reports it, where the gate cannot act: 0
      neither the gate nor the log: 0
      the patched copy does not build without error: 0
+     not in the log: a wrong word alone: 0
+     not in the log: the patched copy does not build without error: 0
+     not in the log: other: 0
    the check reports no error: 265
      a harmless proposal: 265
      a harmless proposal: the gate signals (a false alarm): 2
@@ -110,6 +128,9 @@
      the log reports it, where the gate cannot act: 0
      neither the gate nor the log: 14
      the patched copy does not build without error: 1
+     not in the log: a wrong word alone: 14
+     not in the log: the patched copy does not build without error: 0
+     not in the log: other: 0
    the check reports no error: 131
      a harmless proposal: 131
      a harmless proposal: the gate signals (a false alarm): 0
@@ -117,5 +138,15 @@
      a proposed defect the check lets pass: 0
      a proposed defect the check lets pass: the log reports a new warning: 0
      a proposed defect the check lets pass: the gate signals: 0
+== wrong words, move
+   wrong words the check reports: 14
+     the script after a build of the copy finds it: 12
+     the script does not find it: 0
+     the copy does not build without error, or its .aux holds no counter for the name: 2
+== wrong words, dup
+   wrong words the check reports: 10
+     the script after a build of the copy finds it: 0
+     the script does not find it: 8
+     the copy does not build without error, or its .aux holds no counter for the name: 2
 trials with no build result: 0
 seconds of one patched build (latexmk, copies with a PDF): median 3.3, mean 6.0, n 1044

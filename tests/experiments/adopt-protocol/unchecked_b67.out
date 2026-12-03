@@ -1,0 +1,18 @@
+papers converted and checked: 400 of 400; failed: 0; skipped: 0
+papers with an annotated reference left unchecked (XT2009): 13
+annotated references left unchecked: 93
+  cause, in 7 papers: recognition stops before the end of a file (advisory XT2008), and no `\label` after that point is in the inventory
+  cause, in 6 papers: a file named by `\input` or `\include` could not be opened, or its name is computed
+   corpus-6 1804.08253 10 ['Tfit1', 'Tfit2', 'auto1', 'barxxz']
+   corpus-6 2101.05022 4 ['sec:exp_imagenet_cls', 'sec:exp_multilabel_cls', 'sec:exp_transfer', 'tab:checkbox']
+   corpus-6 2106.13900 8 ['Table:Cites_by_Article.', 'Table:Data_Extraction_Form', 'Table:OpenIssue', 'Table:Publication_Sources']
+   corpus-6 2505.14515 32 ['eq:X-dot', 'eq:Y', 'eq:constraint', 'eq:mat1']
+   corpus-7 1712.02161 7 ['eq:CNT_fit', 'eq:G_balance', 'eq:conc', 'eq:deltaG']
+   corpus-7 1803.01616 2 ['eq:link-model', 'eq:node-model']
+   corpus-7 2103.16041 1 ['subsec:model']
+   corpus-7 2109.11406 6 ['tab:DL-exp', 'tab:challenges', 'tab:corpora', 'tab:lexical-resources2']
+   corpus-7 2210.10094 2 ['tab:commonops', 'tab:workloads']
+   corpus-7 2303.17762 3 ['eq:I_q_ty', 'eq:I_q_ty_w', 'eq:J_ty']
+   corpus-7 2306.14052 12 ['eq:message_passing', 'eq:message_passing_dynamic', 'subsec:background_graph_data', 'subsubsec:node-wise']
+   corpus-7 2404.03275 5 ['alg:concat', 'alg:for_start', 'alg:plan', 'lst:pddl_act']
+   corpus-7 2604.00153 1 ['inmune']
