@@ -1,0 +1,6 @@
+\documentclass{article}
+\begin{document}
+@add(c1) {\section{Method}@id(sec:method)
+The method, as proposed.}
+As Section~@ref(sec:method) shows, it works.
+\end{document}

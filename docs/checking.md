@@ -26,7 +26,9 @@ Concretely: `@cite(invented2026)` is checked. `\cite{invented2026}` on the line 
 
 A construct inside a proposed change is checked as the final view carries it: one in the body of a `@del`,
 in the old half of a `@sub` or in a `@note` is in no built document, and declares and demands nothing
-([`revisions.md`](revisions.md) §2).
+([`revisions.md`](revisions.md) §2). `xtex check --original` checks the original view instead, every
+proposal rejected, and reports each error at the line of the source it came from ([`revisions.md`](revisions.md)
+§3).
 
 The same holds for a construct inside an environment the document switches off. `\excludeversion{LONG}`
 of the `version` package and `\excludecomment{LONG}` of `comment` make LaTeX skip everything between
@@ -216,7 +218,8 @@ finding of the record stops the PDF.
 | `2` | Fatal: I/O failure, invalid annotation encoding, resource limit, broken internal invariant. |
 
 `xtex build` and `xtex compile` run this check before they write, without `--verified`, and exit with the
-same codes. On `1` or `2` no file is written:
+same codes. `xtex build --original` runs it on the original view, the one it writes, as `xtex check
+--original` does ([`revisions.md`](revisions.md) §3). On `1` or `2` no file is written:
 
 ```
 $ xtex build paper.xtex

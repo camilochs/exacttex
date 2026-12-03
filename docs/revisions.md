@@ -61,7 +61,8 @@ of a `@del`, the old half of a `@sub` and a `@note` declare nothing and demand n
 | `@add(c1) {see Section~@ref(sec:nowhere)}` | XT1003 |
 
 So a proposal that would break a reference says so while it is still pending, and one that moves or rewrites
-a named passage does not raise a duplicate.
+a named passage does not raise a duplicate. `xtex check --original` reads the other side, the document with
+every proposal rejected (§3).
 
 ---
 
@@ -89,6 +90,38 @@ ways. This is deliberate and it is why accepting is a source rewrite rather than
 answer gives the same file two final forms.
 
 `--original` and `--final` are ordinary builds and property B holds for both. `--marked` is not — see §6.
+
+### What each build checks
+
+`xtex build` writes a view only when a check passes, and writes nothing when it reports an error
+([`checking.md`](checking.md) §3). Which check depends on the view:
+
+| View | The check it must pass | Same check by hand |
+|---|---|---|
+| `--final` (the default) | the source read as the final view, every proposal accepted | `xtex check` |
+| `--original` | the original view itself: every file of the document read with every proposal rejected | `xtex check --original` |
+| `--marked` | the same as `--final`; the original view is not checked for it | `xtex check` |
+
+The original view is checked as a document of its own because the two views can disagree. A declaration that
+only a pending `@add` supplies is in the final view and not in the original one:
+
+```
+$ xtex check paper.xtex          # passes
+$ xtex build paper.xtex --original
+error[XT1003]: identifier `sec:method` is not declared
+  --> paper.xtex:5:17
+  entity: section
+  name: sec:method
+  span: offset 125, length 10
+  blame: xtex-construct
+error: paper.xtex (original view) does not pass the check (1 error above); nothing was written
+```
+
+The mirror holds too: a declaration that a pending `@del` withdraws refuses `xtex build` and lets
+`xtex build --original` write. An error of the original view is reported at the line and column of the source
+the author edits, not of the view. Both documents are fixtures:
+`tests/fixtures/revisions/09-a-declaration-only-a-pending-addition-supplies` and
+`10-a-declaration-a-pending-deletion-withdraws`.
 
 ---
 
