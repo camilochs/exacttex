@@ -1,9 +1,11 @@
 # Adopting a LaTeX project
 
 `xtex adopt` turns a `.tex` project into an ExactTeX one, mechanically, and checks its own work before
-writing a byte. It is the ramp the corpus experiment measured by hand over 50 arXiv papers — 221 files,
-emission identical to the original except the `.tex` an import writes back — moved into the compiler, so
-the CLI, the browser and an editor run one implementation.
+writing a byte. It is the ramp an earlier experiment ran by hand, moved into the compiler, so the CLI, the
+browser and an editor run one implementation. On the 400 papers of batches six and seven it converted 405
+and 476 files, writing 11,262 declarations, 14,210 references, 18,925 citation commands and 481 imports. Of
+the 730 files emitted from the papers the check accepts, 679 equal the published source and 51 differ only
+in an import's file extension.
 
 ```sh
 xtex adopt paper.tex               # writes paper.xtex beside paper.tex, and one .xtex per \input it converts
@@ -62,8 +64,8 @@ original.
 ## The sequences the language reserves
 
 Renaming a `.tex` to `.xtex` changes nothing for almost every document, and the corpus measures how
-close to every: 647 files of 200 arXiv papers came out byte-identical, 18,231,655 bytes with no
-difference. The exception is a document that already writes one of the reserved sequences itself.
+close to every: all 3,639 source files of batches one to five and all 1,251 of batches six and seven,
+1,400 arXiv papers, came out byte-identical. The exception is a document that already writes one of the reserved sequences itself.
 
 A sequence is reserved only in **live text** — the regions [`grammar.md`](grammar.md) §8 does not
 exclude — and only in the exact shape below: the name immediately followed by its opener. Nothing else

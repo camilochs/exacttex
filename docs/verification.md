@@ -67,8 +67,8 @@ claim the network failed to answer — a timeout, a refusal, a malformed reply �
 **with the failure note** and is retried on the next run, always. A registry that answered "nothing
 matched", or a server that answered 404, has answered: that negative is recorded with its note and carried
 over like any verdict while the entry is unchanged and inside the freshness window, and re-asked only
-after it. On ten real bibliographies (corpus E6) 39% of entries are absent from Crossref and OpenAlex;
-re-asking them every run had cost half of a full run, forever.
+after it. On the 3,843 entries of 40 bibliographies, the registries leave 28% unsettled. A second run right
+after the first made 15 requests where the first made 3,163, since a recorded answer is reused.
 
 Author lists are compared by family name after folding what formatting varies and truth does not: TeX
 accent macros and diacritics (`Gr\'{e}goire`, `Grégoire`), `Family, Given` against `Given Family`,
@@ -76,8 +76,10 @@ particles (`van de Wetering`), suffixes, hyphens and typographic apostrophes, an
 others` or `et al.`, which must be contained in the other. Initials against full given names never
 differ, because given names are not compared. A diff that survives that folding is a diff in a family
 name or in the count, and it stays high severity — the fabricated author list behind a valid DOI is the
-failure verification exists to catch. Measured on the same ten bibliographies, the blunt comparison had
-flagged 229 author lists of which about 43 differed in substance.
+failure verification exists to catch. On the 40 bibliographies, the verifier recorded 144 author-list
+differences, and a rule over the two lists attributes 59 of them to the registry: a list it cut short, a
+corporate author it does not keep, a spelling one or two letters apart, a difference of format, the same
+names in another order.
 
 ## 3 · The record
 
@@ -124,7 +126,7 @@ status 2. The freshness window is 30 days, or the length `--verify-max-age=90d` 
 document, record, date and window the diagnostics are the same on any machine, so passing `--now` makes
 a replay repeatable on another day.
 
-Severity follows the gradual policy of the rest of the language, with the codes named so a reader can find
+Severity follows the checking policy of the rest of the language, with the codes named so a reader can find
 them: `XT1018` for a verdict about the entry itself, `XT1019` for one about reaching an address, `XT1017`
 for a verdict older than the window, `XT1016` for a claim edited since it was verified. Of those only
 `XT1018` can reach the exit code, and only when the author opted in twice — the record passed with

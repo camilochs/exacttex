@@ -3,8 +3,10 @@
 A change model inside the file, rather than an editor feature bolted on beside it.
 
 Word and Google Docs both track changes, and both keep them in a format no human reads and no version
-control can diff. LaTeX has nothing at all, so every tool that wants the feature — `changes.sty`,
-`latexdiff`, a journal's own portal — invents a layer of its own and none of them agree.
+control can diff. LaTeX has packages that mark changes in the source: `changes` and `trackchanges` record
+attributed additions, deletions and replacements, with tools to accept or reject each, and `latexdiff` marks
+the differences between two versions. None of them checks the document a proposal would leave, and none
+keeps who decided.
 
 Here the change is part of the document, and this document says what it means.
 
@@ -132,6 +134,9 @@ xtex revise --accept change:qualified
 xtex revise --reject change:qualified
 xtex revise --accept-all
 ```
+
+A decision on a change the document does not hold is `XT1002`, and the command exits 2:
+`error: XT1002: revision 'nope' was not found`.
 
 Accepting **rewrites the source**. The construct disappears and the text it argued for stays:
 
@@ -273,14 +278,18 @@ parse: the reader checks the `[[revision]]` records and skips the history.
 
 Three rules make the mapping deterministic, which is what the issue's exit criterion asks for:
 
-1. Two `@add(c1)` in one document root is `XT1001`, the same duplicate-identifier error as two `@id`. So one
-   identifier names at most one construct.
+1. A change whose identifier is that of an `@id` or of another change is `XT1001` in `xtex build` and
+   `xtex revise`; `xtex check` does not compare change identifiers. So one identifier names at most one
+   construct.
 2. Two `[[revision]]` blocks with the same `id` is `XT1010`. So one identifier names at most one record.
 3. `kind` in the record must match the construct's keyword, `XT1011`. A record that says `add` against a
    `@del` is a corrupted pairing rather than a rename.
 4. The sidecar's `document` must name the file it sits beside, `XT1013`. One naming a different file is
    paired with the wrong source, and every record in it would be judged against constructs it was never
    about. The same code covers a sidecar that cannot be read at all.
+
+`xtex build` raises `XT1010`–`XT1013`, `xtex revise` raises all but `XT1013`, and `xtex check` raises none
+of them.
 
 ### Orphans, in the two directions that are not the same
 

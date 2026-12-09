@@ -74,9 +74,9 @@ completion answer for.
 Inside `@ref(`, the prefix already typed **is** the filter. `@ref(tab:` is offered tables and nothing else,
 because offering a figure there is offering an error.
 
-This is the type system paying for itself in the editor rather than only in the exit code. An identifier
-whose class is `?O` is always offered, because `?O` is consistent with everything and the compiler has no
-grounds to exclude it.
+This is the class check paying for itself in the editor rather than only in the exit code. An identifier
+of the unknown type `?` is always offered, because `?` is consistent with every class and the compiler has
+no grounds to exclude it.
 
 Outside a construct, nothing is offered. Outside a construct, suggesting every identifier in the document turns completion into noise.
 

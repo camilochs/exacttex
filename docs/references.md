@@ -26,7 +26,7 @@ word-for-word, rules this project derived independently:
 | "Emit clean, idiomatic, recognizable JavaScript code" | the emitted `.tex` is meant to be read and submitted |
 | "Preserve runtime behavior of all JavaScript code" | typesetting equivalence, property B |
 | "Use a consistent, fully erasable, structural type system" | annotations erase to nothing |
-| *Non-goal:* "Apply a sound or 'provably correct' type system" | the TypeScript side of the gradual fork, not Typed Racket |
+| *Non-goal:* "Apply a sound or 'provably correct' type system" | an optional check, erased before TeX runs, with nothing added to the TeX run |
 | *Non-goal:* "Add or rely on run-time type information" | no support package, no assertions in output |
 
 **Bearing.** Use this wording when specifying erasure. It is settled prior art, and matching it makes the
@@ -34,10 +34,13 @@ design legible to anyone who knows TypeScript.
 
 ### Gradual typing — the theory
 
-- Siek, Vitousek, Cimini, Boyland, *Refined Criteria for Gradual Typing*, SNAPL 2015 — the gradual guarantee,
-  which is the correctness specification in `ROADMAP.md`.
-- Malewski, Greenberg, Tanter, *Gradually Structured Data*, OOPSLA 2021 — `?O`, the unknown **open** datatype.
-  LaTeX's macro universe is open: any package defines new constructors, so ordinary LaTeX is `?O`, not `?`.
+- Siek and Taha, *Gradual Typing for Functional Languages*, Scheme and Functional Programming Workshop 2006 —
+  the unknown type, consistent with every type, which a name declared by a plain `\label` has.
+- Siek, Vitousek, Cimini, Boyland, *Refined Criteria for Gradual Typing*, SNAPL 2015 — the static gradual
+  guarantee, after which the adoption property is stated. ExactTeX adds no cast or check to the TeX run, so it
+  takes the static part alone.
+- Bracha, *Pluggable Type Systems*, OOPSLA 2004 workshop, and Greenman and Felleisen, *A Spectrum of Type
+  Soundness and Performance*, ICFP 2018 — an optional check that does not affect the run.
 - Crichton & Krishnamurthi, *A Core Calculus for Documents*, POPL 2024 (arXiv 2310.04368) — the boundary
   between document content and computation. **Abstract and metadata only; the body has not been read.** No
   theorem is attributed to it.

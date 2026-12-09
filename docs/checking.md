@@ -36,32 +36,33 @@ of the `version` package and `\excludecomment{LONG}` of `comment` make LaTeX ski
 switch on, with `\includeversion` or `\includecomment`, is read as content: which of the two wins depends
 on the order TeX meets them in, and the check does not follow it.
 
-This is what makes renaming a `.tex` to `.xtex` and changing nothing check clean. It follows by
-construction, not from care taken case by case.
+This is what makes renaming a `.tex` to `.xtex` and changing nothing check clean, for a file that writes no
+reserved sequence in live text ([`grammar.md`](grammar.md) §3). It follows by construction, not from care
+taken case by case.
 
 ---
 
-## 2 · Entity classes and the unknown open type
+## 2 · Classes and the unknown type
 
-Every checked thing has a class:
+A name has one of six classes:
 
 ```
-Figure  Table  Section  Appendix  Algorithm  Equation  Citation  Length
+Figure  Table  Section  Appendix  Algorithm  Equation
 ```
+
+A diagnostic's `entity` field also says `citation` for a key and `length` for a field value; those are not
+classes of names.
 
 Everything else — every unknown control sequence, every environment the compiler does not model, every
-region it quarantined — is `?O`: the unknown **open** datatype.
-
-The word *open* is doing work. `?` in a gradual type system means "unknown among a fixed set of types". LaTeX
-has no fixed set: any package may define new constructors at any time, so the unknown here is unbounded.
-The term is from Malewski, Greenberg and Tanter, *Gradually Structured Data* (OOPSLA 2021).
+region it quarantined — has the unknown type `?`, printed `unknown-open`. The unknown type is borrowed from
+gradual typing (Siek and Taha, 2006).
 
 Comparison is **consistency**, not equality:
 
 ```
-Known(A) ~ Known(B)   if and only if A == B, or both are Section or Appendix
-?O       ~ T          for every T
-T        ~ ?O         for every T
+A ~ B   if and only if A == B, or both are Section or Appendix
+? ~ T   for every T
+T ~ ?   for every T
 ```
 
 Section and Appendix are one family. An appendix is what LaTeX makes of the same `\section` command after
@@ -70,9 +71,9 @@ the `\appendix` switch, so `sec:` on an appendix, `app:` on a section after the 
 family stay errors. Reading the two as distinct rejected 14 correct references in 3 corpus papers the day
 after reading them as one had rejected 98.
 
-The second and third lines are the whole checking policy in two symbols. `?O` is consistent with
-everything, so nothing involving unmodelled LaTeX can ever be inconsistent, so nothing involving unmodelled
-LaTeX can ever fail. `?O` does not mean *invalid*. It means *the compiler has no grounds*.
+The second and third lines are the whole checking policy in two symbols. `?` is consistent with every
+class, so a name of the unknown type is never compared by kind. `?` does not mean *invalid*. It means *the
+compiler has no grounds*.
 
 `xtex inventory [--json] <root.xtex>` lists what a project declares — every identifier with its class, the
 number of references that demand it, and the file, line and column it was declared at — through the same
@@ -82,22 +83,26 @@ count the browser holds for the same project. Listing is not checking: the comma
 ### How a reference states what it wants
 
 A comparison needs two sides. The declaration supplies one: `\figure(fig:main)` is a `Figure` by its
-keyword, and an `@id` takes the class of the construct it attached to — `\section` gives `Section`, or
-`Appendix` after the `\appendix` switch; an `@id` anywhere inside a `figure`, `table` or `algorithm`
+keyword, and an `@id` takes the class of the construct it attached to — an unstarred sectioning command from
+`\part` to `\subsubsection`, written with its title alone, gives `Section`, or `Appendix` after the
+`\appendix` switch; `\paragraph`, a starred heading or a short title, as `\section[Short]{Long}`, gives `?`;
+an `@id` anywhere inside a `figure`, `table` or `algorithm`
 environment (starred or not, nested `subfigure`, `minipage` and `tabular` included) gives that float's
 class, and so do the floats packages add — `sidewaysfigure`, `sidewaystable`, `wrapfigure`, `wraptable`
-and `longtable`; an `@id` after `\captionof{figure}{…}` or `\captionof{table}{…}` gives the kind named in
-the first argument; an `@id` inside a display-math body gives `Equation`; anything unmodelled gives `?O`.
+and `longtable`; an `@id` directly after a `\captionof{figure}{…}` or `\captionof{table}{…}` with no short
+caption gives the kind named in the first argument; an `@id` inside a display-math body gives `Equation`;
+anything unmodelled gives `?`.
 Between an `@id` and the float that gives it a class, only an environment known to leave the float's
-counter in charge may stand: `subfigure`, `subtable`, `center`, `minipage`, `tabular` and its relatives,
-`threeparttable`, `adjustbox`, and the size environments `small`, `footnotesize`, `scriptsize` and `tiny`. Under any other environment the name is `?O`:
+counter in charge may stand: `subfigure` and `subtable`, starred or not, `minipage`, `center`, `centering`,
+`flushleft`, `flushright`, `adjustwidth`, `adjustbox`, `threeparttable`, `tabular`, `tabular*`, `tabularx`,
+`tabulary`, and the size environments `small`, `footnotesize`, `scriptsize` and `tiny`. Under any other environment the name is `?`:
 `floatrow` sets a table beside a figure inside one `figure`, and a package's own float inside a `figure`
 carries its own number. `algorithm2e` and `algorithm2e*` are floats of class `Algorithm`.
 A typed block is the float it lowers to: an `@id` in one of its fields gives the block's class, and a
 `\label` written there declares its name as it would inside `\caption{…}`. The environments inside a field
 are read as they are inside that float: a float environment in a table's `body` gives its own class (an
 `algorithm` there makes the name an `Algorithm`, which is how the LaTeX the block lowers to numbers it),
-the environments listed above pass the block's class through, and any other environment gives `?O`.
+the environments listed above pass the block's class through, and any other environment gives `?`.
 [`grammar.md`](grammar.md) §4 has the switch, the two body rules and the caption written by hand.
 
 The reference supplies the other, and **it does so through the prefix before the first `:`**.
@@ -124,7 +129,7 @@ fixed map would have called every one a type error.
 
 Three ways the demand is absent, and all are silence rather than error:
 
-- **An unmapped prefix demands nothing.** `def:sixtuple` is not in the map, so the reference is `?O`. Adding a
+- **An unmapped prefix demands nothing.** `def:sixtuple` is not in the map, so the reference is `?`. Adding a
   prefix is how a class opts into checking; never adding one is a valid permanent state.
 - **No prefix demands nothing.** The 30 unprefixed labels keep working.
 - **A compound prefix of two classes demands nothing.** `app:tab:answers` is a table in the appendix: when the
@@ -178,6 +183,9 @@ error.
 | `XT1020` | An entity-kind word immediately before a reference construct names class A, and the target's known class is B, A ≠ B | both known |
 | `XT1021` | A revision construct (`@add`, `@del`, `@sub`, `@note`) that closed its `(` and opened no body, or a `@sub` whose body has no `->` at the top level, or more than one; the message says which | any |
 
+`XT1010`–`XT1013`, and `XT1001` for a change whose identifier is that of an `@id` or of another change, are
+raised by `xtex build` and `xtex revise`, not by `xtex check`; `xtex revise` does not raise `XT1013`.
+
 `XT1022` and `XT1023` do not check what the construct says. Its identifier is not resolved, and it declares
 and demands nothing. What they report is that ExactTeX syntax stands where the compiler does not read it, so
 the page would show it. A construct in a conditional is reported whichever branch TeX takes, since the
@@ -188,7 +196,7 @@ Two properties hold across the whole table and are tested as properties, not as 
 1. **Every row requires an explicit construct, or ExactTeX's own sidecar.** There is no row that ordinary
    LaTeX can reach. `XT1010`–`XT1013` are about a `.xtexrev` file, which ExactTeX writes and owns; a renamed
    `.tex` has none, so they cannot fire on one. See [`revisions.md`](revisions.md) §5.
-2. **Every row requires both sides known.** `XT1020`, and the advisory `XT2007`, cannot fire when either side is `?O`,
+2. **Every row requires both sides known.** `XT1020`, and the advisory `XT2007`, cannot fire when either side is `?`,
    and `XT1005` cannot fire when the bibliography is `Unavailable`. Uncertainty on either side means
    silence.
 
@@ -210,7 +218,7 @@ that answered from elsewhere, an entry the verifier could not settle, a verdict 
 whatever it says, an entry edited since it was verified, and a `partial` whose differences are all medium
 (year, pages, venue). The same is true of a `mismatch` on an entry no `@cite` demands.
 
-This is the gradual policy applied to the world outside the document, and it is deliberate: a `.tex` file
+This is the checking policy applied to the world outside the document, and it is deliberate: a `.tex` file
 renamed to `.xtex` can never fail because of the network, and the hard error is reserved for the case
 verification exists to catch — an entry that names a work the source does not have. It is also
 `xtex check --verified` that fails, never `xtex build`: the build runs the check without the record, so no
@@ -264,6 +272,11 @@ Whether it is printed by default depends on who asked for the check.
 | An explicit construct asked for a check we could not perform | **by default** | staying quiet reports the document as checked when it was not |
 | We merely observed something in plain LaTeX | behind `--strict-tex` | nobody asked, and the observation may be about text TeX never reads |
 
+A check ends in one of three states: rejected, when an annotated name raises an error; accepted and
+verified, when the label inventory and the bibliography were read in full and no reference drew an
+advisory; accepted but not verified, when an advisory names what the check could not settle (`XT2001`,
+`XT2004`, `XT2006`, `XT2009`).
+
 The class of things that are advisory and not errors:
 
 | Code | Condition | Printed |
@@ -296,7 +309,7 @@ ExactTeX's own entry-token shape, not plain LaTeX. Measured on 2026-09-01 with
 maintainer's workspace: every hit was `@ref(`, `@cite(` or `@id(` in an ExactTeX example, and none was prose.
 One author's files, so it is an existence claim about the shape's rarity and not a measurement of LaTeX;
 the command runs on any corpus. It stays an advisory because a rule that cannot see inside a
-package cannot prove the word is not a command that package defines, and the gradual guarantee admits no hard
+package cannot prove the word is not a command that package defines, and §1 admits no hard
 error from bytes the author did not write as a construct. What it never does is fire on an address, a control
 symbol, a tabular column specification, or an `@word` with no `(` — [`grammar.md`](grammar.md) §4 lists the
 shapes, and `checking/05` pins them.
@@ -340,6 +353,15 @@ Erasure emits **no** assertion, wrapper environment, or support package. This is
 ([`AGENTS.md`](../AGENTS.md) §4) and it is what makes property B testable at all: annotated and erased builds
 are compared by rendering both and diffing the rasters. If emission injected anything, the two builds would
 differ by construction and the property would be untestable rather than merely violated.
+
+**The adoption property.** Removing annotations from a document the check accepts, each replaced by the
+LaTeX it stands for, keeps it accepted. It rests on two premises about the scanner: every erased name is
+still in scope as a plain label or an open name, and erasing one annotation changes nothing read at another.
+The converse fails: annotating a name can add an error. Probe documents test it
+(`tests/experiments/adopt-protocol/probes/run.sh`), and so does every paper the check accepts after
+conversion, in the seven batches of `tests/experiments/`: none of 27,038 erasures in 1,229 papers was
+refused (`E4-erasure/` of each batch; the counts are in
+[`numbers.json`](../tests/experiments/numbers/numbers.json)).
 
 Practical consequence for anyone extending the emitter: a typed block lowers to the LaTeX its fields
 describe, plus `\centering` and nothing more. A block that "helpfully" adds a `\FloatBarrier`, or loads a
@@ -634,12 +656,12 @@ the table above first.
 - An unknown control sequence, environment, or package.
 - Anything inside an excluded or quarantined region, except a construct that would reach the page there
   (`XT1023`, §3).
-- Anything where one side of a comparison is `?O`.
+- Anything where one side of a comparison is `?`.
 - A low coverage figure.
 - A bibliography that could not be read — the advisory is about the file.
 
 The invariant this protects is in [`AGENTS.md`](../AGENTS.md) §4: renaming a `.tex` to `.xtex` and changing
-nothing must check clean. It follows by construction from §1 and §3, not from care taken case by case.
+nothing must check clean, for a file that writes no reserved sequence in live text. It follows by construction from §1 and §3, not from care taken case by case.
 
 The test that holds it is a property over the transport corpus, not a list of examples: for every file in
 it, `check` on the renamed file must exit `0` and emit zero diagnostics of severity `error`.

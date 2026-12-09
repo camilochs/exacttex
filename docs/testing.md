@@ -82,6 +82,19 @@ variants, compare.
 unchanged document repeatedly and record how much its rasters differ. A tolerance chosen before that
 measurement is a number invented to make the suite pass.
 
+### Adoption
+
+```
+for any document d the check accepts, and any partial erasure d' of d:
+    check(d') accepts
+```
+
+Run on probe documents by `tests/experiments/adopt-protocol/probes/run.sh`, and on every paper the check
+accepts after conversion, in the seven batches of `tests/experiments/` (`E4-erasure/` of each batch): none
+of 27,038 erasures in 1,229 papers was refused. The test can fail: an eraser that deletes `@id(x)` instead
+of writing `\label{x}` is refused in 41 of 44 trials. The counts are in
+[`numbers.json`](../tests/experiments/numbers/numbers.json).
+
 ### Sequencing — a correction to the phase plan
 
 `ROADMAP.md` currently places property testing in Phase 5. **The transport property test must exist as soon
