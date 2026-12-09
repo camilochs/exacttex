@@ -1,0 +1,83 @@
+{
+ "paper": "2507.18643",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 13,
+   "citation_keys": 13,
+   "ids": 17,
+   "refs": 13,
+   "imports": 4,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "table.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sig_table.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "exp_table.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sig_table_pca.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "the identifier is outside the grammar's ident": 1
+ },
+ "check_exit": 1,
+ "coverage": 0.02381,
+ "bibliography": {
+  "state": "complete",
+  "entries": 39
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "cor2",
+   "file": "main.xtex",
+   "line": 204,
+   "message": "identifier `cor2` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

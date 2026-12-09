@@ -1,0 +1,79 @@
+{
+ "paper": "2109.02095",
+ "main": "WH.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "WH.tex",
+   "converted": true,
+   "citations": 29,
+   "citation_keys": 29,
+   "ids": 11,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 1,
+ "coverage": 0.005682,
+ "bibliography": {
+  "state": "complete",
+  "entries": 23
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "sec:2",
+   "file": "WH.xtex",
+   "line": 223,
+   "message": "identifier `sec:2` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "sec:2",
+   "file": "WH.xtex",
+   "line": 246,
+   "message": "identifier `sec:2` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "sec:2",
+   "file": "WH.xtex",
+   "line": 261,
+   "message": "identifier `sec:2` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "sec:2",
+   "file": "WH.xtex",
+   "line": 273,
+   "message": "identifier `sec:2` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "sec:1",
+   "file": "WH.xtex",
+   "line": 294,
+   "message": "identifier `sec:1` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "sec:1",
+   "file": "WH.xtex",
+   "line": 675,
+   "message": "identifier `sec:1` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "sec:1",
+   "file": "WH.xtex",
+   "line": 852,
+   "message": "identifier `sec:1` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

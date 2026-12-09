@@ -1,0 +1,37 @@
+{
+ "paper": "2012.12374",
+ "main": "LYZ20.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "LYZ20.tex",
+   "converted": true,
+   "citations": 14,
+   "citation_keys": 17,
+   "ids": 72,
+   "refs": 204,
+   "imports": 0,
+   "left": 15,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 6,
+  "the identifier is outside the grammar's ident": 7,
+  "a star or an optional argument keeps the citation as written": 2
+ },
+ "check_exit": 0,
+ "coverage": 0.038691,
+ "bibliography": {
+  "state": "complete",
+  "entries": 62
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "LYZ20.tex": "identical"
+ }
+}

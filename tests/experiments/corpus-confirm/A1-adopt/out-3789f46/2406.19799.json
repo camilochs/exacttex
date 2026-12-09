@@ -1,0 +1,61 @@
+{
+ "paper": "2406.19799",
+ "main": "Manuscript.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "Manuscript.tex",
+   "converted": true,
+   "citations": 20,
+   "citation_keys": 20,
+   "ids": 51,
+   "refs": 138,
+   "imports": 0,
+   "left": 18,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 7,
+  "a star or an optional argument keeps the citation as written": 11
+ },
+ "check_exit": 1,
+ "coverage": 0.058716,
+ "bibliography": {
+  "state": "complete",
+  "entries": 50
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "fig:constant",
+   "file": "Manuscript.xtex",
+   "line": 485,
+   "message": "identifier `fig:constant` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:constant",
+   "file": "Manuscript.xtex",
+   "line": 490,
+   "message": "identifier `fig:constant` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:constant",
+   "file": "Manuscript.xtex",
+   "line": 521,
+   "message": "identifier `fig:constant` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "fig:constant",
+   "file": "Manuscript.xtex",
+   "line": 526,
+   "message": "identifier `fig:constant` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

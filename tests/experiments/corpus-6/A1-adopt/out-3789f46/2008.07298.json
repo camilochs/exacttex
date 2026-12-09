@@ -1,0 +1,147 @@
+{
+ "paper": "2008.07298",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 10,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "macros.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "introduction.tex",
+   "converted": true,
+   "citations": 12,
+   "citation_keys": 20,
+   "ids": 1,
+   "refs": 7,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "background.tex",
+   "converted": true,
+   "citations": 10,
+   "citation_keys": 20,
+   "ids": 3,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "problem.tex",
+   "converted": true,
+   "citations": 8,
+   "citation_keys": 13,
+   "ids": 10,
+   "refs": 2,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "method.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 9,
+   "ids": 4,
+   "refs": 13,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "experiment.tex",
+   "converted": true,
+   "citations": 13,
+   "citation_keys": 17,
+   "ids": 4,
+   "refs": 3,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "evaluation.tex",
+   "converted": true,
+   "citations": 17,
+   "citation_keys": 21,
+   "ids": 16,
+   "refs": 41,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "discussion.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 5,
+   "ids": 3,
+   "refs": 2,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "related.tex",
+   "converted": true,
+   "citations": 15,
+   "citation_keys": 17,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "appendix.tex",
+   "converted": true,
+   "citations": 12,
+   "citation_keys": 13,
+   "ids": 19,
+   "refs": 7,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 1,
+ "coverage": 0.042024,
+ "bibliography": {
+  "state": "complete",
+  "entries": 134
+ },
+ "errors": [
+  {
+   "code": "XT1020",
+   "name": "fig:reversedtriggers",
+   "file": "evaluation.xtex",
+   "line": 159,
+   "message": "prose says `Table` but `fig:reversedtriggers` is a figure"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

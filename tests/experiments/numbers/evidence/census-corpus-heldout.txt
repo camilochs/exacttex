@@ -1,0 +1,33 @@
+corpus: corpus-heldout  papers: 200  .tex files: 836  bytes: 22461554
+
+reserved sequences: occurrences / files holding one
+  @id(                                                                 1 / 1
+  @import(                                                             0 / 0
+  @add(                                                                0 / 0
+  @del(                                                                0 / 0
+  @sub(                                                                0 / 0
+  @note(                                                               0 / 0
+  @ref(                                                                0 / 0
+  @cref(                                                               0 / 0
+  @Cref(                                                               0 / 0
+  @autoref(                                                            0 / 0
+  @pageref(                                                            0 / 0
+  @cite(                                                               0 / 0
+  @citep(                                                              0 / 0
+  @citet(                                                              0 / 0
+  @textcite(                                                           0 / 0
+  @parencite(                                                          0 / 0
+  \figure(                                                             0 / 0
+  \table(                                                              0 / 0
+  latex {  (reserved: no letter, digit or backslash before)            0 / 0
+  all reserved sequences                                               1 / 1
+    in papers/1606.05916/pgfmoduleoo.code.tex
+
+near shapes, not reserved: occurrences / files holding one
+  @{                                                                1133 / 94
+  @ followed by a letter                                           94284 / 368
+  @ + letters + (  (any word)                                        107 / 15
+  \figure not followed by (                                            0 / 0
+  \table not followed by (                                             0 / 0
+  latex + space + {  after a letter, digit or backslash                1 / 1
+  the word latex, any case                                           761 / 321

@@ -1,0 +1,47 @@
+{
+ "paper": "2601.02404",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 24,
+   "citation_keys": 44,
+   "ids": 34,
+   "refs": 35,
+   "imports": 1,
+   "left": 9,
+   "reason": ""
+  },
+  {
+   "file": "math_commands.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "the identifier is outside the grammar's ident": 9
+ },
+ "check_exit": 0,
+ "coverage": 0.01764,
+ "bibliography": {
+  "state": "complete",
+  "entries": 67
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical",
+  "math_commands.tex": "identical"
+ }
+}

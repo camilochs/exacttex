@@ -1,0 +1,36 @@
+{
+ "paper": "1911.02409",
+ "main": "sensitivity-analysis.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "sensitivity-analysis.tex",
+   "converted": true,
+   "citations": 37,
+   "citation_keys": 48,
+   "ids": 105,
+   "refs": 10,
+   "imports": 0,
+   "left": 11,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 7,
+  "a star or an optional argument keeps the citation as written": 4
+ },
+ "check_exit": 0,
+ "coverage": 0.024538,
+ "bibliography": {
+  "state": "complete",
+  "entries": 52
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "sensitivity-analysis.tex": "identical"
+ }
+}

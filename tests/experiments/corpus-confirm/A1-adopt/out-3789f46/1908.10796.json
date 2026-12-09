@@ -1,0 +1,39 @@
+{
+ "paper": "1908.10796",
+ "main": "arxiv_version.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "arxiv_version.tex",
+   "converted": true,
+   "citations": 56,
+   "citation_keys": 56,
+   "ids": 10,
+   "refs": 9,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 2
+ },
+ "check_exit": 1,
+ "coverage": 0.038198,
+ "bibliography": {
+  "state": "complete",
+  "entries": 116
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "fig:workflow",
+   "file": "arxiv_version.xtex",
+   "line": 212,
+   "message": "identifier `fig:workflow` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

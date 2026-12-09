@@ -1,0 +1,36 @@
+{
+ "paper": "1803.10996",
+ "main": "thesis_arxiv.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "thesis_arxiv.tex",
+   "converted": true,
+   "citations": 125,
+   "citation_keys": 125,
+   "ids": 9,
+   "refs": 7,
+   "imports": 0,
+   "left": 142,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "the identifier is outside the grammar's ident": 126,
+  "a key is outside the grammar's bibkey, or the list carries spaces": 16
+ },
+ "check_exit": 0,
+ "coverage": 0.021626,
+ "bibliography": {
+  "state": "complete",
+  "entries": 69
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "thesis_arxiv.tex": "identical"
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "paper": "1902.00629",
+ "main": "colt_CamReadyNew.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "colt_CamReadyNew.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 7,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "intro.tex",
+   "converted": true,
+   "citations": 20,
+   "citation_keys": 25,
+   "ids": 3,
+   "refs": 2,
+   "imports": 0,
+   "left": 6,
+   "reason": ""
+  },
+  {
+   "file": "sa.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 17,
+   "refs": 39,
+   "imports": 0,
+   "left": 5,
+   "reason": ""
+  },
+  {
+   "file": "analysis.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 6,
+   "refs": 18,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "exampleNew.tex",
+   "converted": true,
+   "citations": 21,
+   "citation_keys": 23,
+   "ids": 43,
+   "refs": 44,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "appendixNew.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 20,
+   "refs": 79,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "poisson.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 9,
+   "refs": 8,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a star or an optional argument keeps the citation as written": 14,
+  "a key is outside the grammar's bibkey, or the list carries spaces": 5
+ },
+ "check_exit": 1,
+ "coverage": 0.044331,
+ "bibliography": {
+  "state": "complete",
+  "entries": 39
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "eq:also_imply",
+   "file": "appendixNew.xtex",
+   "line": 33,
+   "message": "identifier `eq:also_imply` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

@@ -1,0 +1,40 @@
+{
+ "paper": "1906.09490",
+ "main": "access_Arxiv.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "access_Arxiv.tex",
+   "converted": true,
+   "citations": 151,
+   "citation_keys": 208,
+   "ids": 30,
+   "refs": 20,
+   "imports": 0,
+   "left": 11,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "the identifier is outside the grammar's ident": 3,
+  "a star or an optional argument keeps the citation as written": 8
+ },
+ "check_exit": 1,
+ "coverage": 0.032076,
+ "bibliography": {
+  "state": "complete",
+  "entries": 104
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "key",
+   "file": "access_Arxiv.xtex",
+   "line": 458,
+   "message": "identifier `key` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

@@ -1,0 +1,107 @@
+{
+ "paper": "2009.04395",
+ "main": "kdd_workshop_tsad.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "kdd_workshop_tsad.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 6,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tex/Introduction.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 1,
+   "refs": 3,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tex/Methodology.tex",
+   "converted": true,
+   "citations": 4,
+   "citation_keys": 4,
+   "ids": 6,
+   "refs": 6,
+   "imports": 0,
+   "left": 6,
+   "reason": ""
+  },
+  {
+   "file": "tex/Experiments.tex",
+   "converted": true,
+   "citations": 4,
+   "citation_keys": 4,
+   "ids": 3,
+   "refs": 3,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tex/Online_Serving.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 4,
+   "refs": 7,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tex/Related_work.tex",
+   "converted": true,
+   "citations": 17,
+   "citation_keys": 17,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tex/Conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "the identifier is outside the grammar's ident": 6
+ },
+ "check_exit": 0,
+ "coverage": 0.031877,
+ "bibliography": {
+  "state": "complete",
+  "entries": 21
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "kdd_workshop_tsad.tex": "identical but for the extension an import writes",
+  "tex/Introduction.tex": "identical",
+  "tex/Methodology.tex": "identical",
+  "tex/Experiments.tex": "identical",
+  "tex/Online_Serving.tex": "identical",
+  "tex/Related_work.tex": "identical",
+  "tex/Conclusion.tex": "identical"
+ }
+}

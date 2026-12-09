@@ -1,0 +1,96 @@
+{
+ "paper": "2404.17104",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 5,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "files/1_intro.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 1,
+   "refs": 1,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "files/2_relatedworks.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 5,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 4,
+   "reason": ""
+  },
+  {
+   "file": "files/3_study.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 11,
+   "reason": ""
+  },
+  {
+   "file": "files/4_discussion.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 5,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "files/5_conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 7,
+  "the identifier is outside the grammar's ident": 11
+ },
+ "check_exit": 0,
+ "coverage": 0.014907,
+ "bibliography": {
+  "state": "complete",
+  "entries": 52
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "files/1_intro.tex": "identical",
+  "files/2_relatedworks.tex": "identical",
+  "files/3_study.tex": "identical",
+  "files/4_discussion.tex": "identical",
+  "files/5_conclusion.tex": "identical"
+ }
+}

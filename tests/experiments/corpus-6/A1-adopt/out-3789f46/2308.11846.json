@@ -1,0 +1,37 @@
+{
+ "paper": "2308.11846",
+ "main": "main_text.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main_text.tex",
+   "converted": true,
+   "citations": 64,
+   "citation_keys": 123,
+   "ids": 8,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 1,
+ "coverage": 0.072626,
+ "bibliography": {
+  "state": "complete",
+  "entries": 70
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "eq4",
+   "file": "main_text.xtex",
+   "line": 251,
+   "message": "identifier `eq4` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

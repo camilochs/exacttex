@@ -1,0 +1,35 @@
+{
+ "paper": "1803.02179",
+ "main": "document.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "document.tex",
+   "converted": true,
+   "citations": 11,
+   "citation_keys": 12,
+   "ids": 2,
+   "refs": 5,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "no .tex file exists at that path beside the root": 1
+ },
+ "check_exit": 0,
+ "coverage": 0.017439,
+ "bibliography": {
+  "state": "complete",
+  "entries": 6
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "document.tex": "identical"
+ }
+}

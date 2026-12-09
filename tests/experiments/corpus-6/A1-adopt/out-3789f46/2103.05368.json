@@ -1,0 +1,95 @@
+{
+ "paper": "2103.05368",
+ "main": "root.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "root.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 5,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "0_Intro.tex",
+   "converted": true,
+   "citations": 14,
+   "citation_keys": 18,
+   "ids": 5,
+   "refs": 2,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "1_DatasetFeatures.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 5,
+   "refs": 6,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "2_Method.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 2,
+   "refs": 5,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "3_Experiments.tex",
+   "converted": true,
+   "citations": 12,
+   "citation_keys": 12,
+   "ids": 8,
+   "refs": 11,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "4_Conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 2,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 2
+ },
+ "check_exit": 0,
+ "coverage": 0.022644,
+ "bibliography": {
+  "state": "complete",
+  "entries": 30
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "root.tex": "identical but for the extension an import writes",
+  "0_Intro.tex": "identical",
+  "1_DatasetFeatures.tex": "identical",
+  "2_Method.tex": "identical",
+  "3_Experiments.tex": "identical",
+  "4_Conclusion.tex": "identical"
+ }
+}

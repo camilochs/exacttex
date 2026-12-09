@@ -1,0 +1,39 @@
+{
+ "paper": "1803.05651",
+ "main": "word2bits.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "word2bits.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 4,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 1,
+ "coverage": 0.002347,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "the document declares no bibliography"
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "intrinsic-table",
+   "file": "word2bits.xtex",
+   "line": 405,
+   "message": "identifier `intrinsic-table` is already declared"
+  }
+ ],
+ "advisories": {
+  "XT2008": 1
+ },
+ "advisory_items": []
+}

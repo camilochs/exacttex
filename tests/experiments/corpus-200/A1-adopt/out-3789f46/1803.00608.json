@@ -1,0 +1,48 @@
+{
+ "paper": "1803.00608",
+ "main": "CTR-Spectr-arXive.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "CTR-Spectr-arXive.tex",
+   "converted": true,
+   "citations": 49,
+   "citation_keys": 51,
+   "ids": 91,
+   "refs": 169,
+   "imports": 1,
+   "left": 67,
+   "reason": ""
+  },
+  {
+   "file": "reference-CTR.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 6,
+  "the identifier is outside the grammar's ident": 61
+ },
+ "check_exit": 0,
+ "coverage": 0.026491,
+ "bibliography": {
+  "state": "complete",
+  "entries": 40
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "CTR-Spectr-arXive.tex": "identical but for the extension an import writes",
+  "reference-CTR.tex": "identical"
+ }
+}

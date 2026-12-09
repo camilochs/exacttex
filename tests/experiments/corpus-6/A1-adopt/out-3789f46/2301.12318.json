@@ -1,0 +1,185 @@
+{
+ "paper": "2301.12318",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 13,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "packages.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "0-abstract.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "1-introduction.tex",
+   "converted": true,
+   "citations": 25,
+   "citation_keys": 25,
+   "ids": 1,
+   "refs": 2,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "2-background.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 7,
+   "ids": 2,
+   "refs": 0,
+   "imports": 0,
+   "left": 11,
+   "reason": ""
+  },
+  {
+   "file": "3-observation.tex",
+   "converted": true,
+   "citations": 16,
+   "citation_keys": 17,
+   "ids": 2,
+   "refs": 6,
+   "imports": 0,
+   "left": 8,
+   "reason": ""
+  },
+  {
+   "file": "4-gradient-grasp.tex",
+   "converted": true,
+   "citations": 13,
+   "citation_keys": 15,
+   "ids": 8,
+   "refs": 15,
+   "imports": 0,
+   "left": 32,
+   "reason": ""
+  },
+  {
+   "file": "5-Against-Backdoor-detection.tex",
+   "converted": true,
+   "citations": 37,
+   "citation_keys": 39,
+   "ids": 3,
+   "refs": 9,
+   "imports": 0,
+   "left": 11,
+   "reason": ""
+  },
+  {
+   "file": "6-Resilience-to-Backdoor-Mitigation.tex",
+   "converted": true,
+   "citations": 22,
+   "citation_keys": 22,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 12,
+   "reason": ""
+  },
+  {
+   "file": "7-mitigation-and-limitaion.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 1,
+   "refs": 2,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "8-Related-work.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "9-Discussion.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "10-Conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "99_appendix.tex",
+   "converted": true,
+   "citations": 15,
+   "citation_keys": 17,
+   "ids": 33,
+   "refs": 32,
+   "imports": 0,
+   "left": 43,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "the identifier is outside the grammar's ident": 114,
+  "a key is outside the grammar's bibkey, or the list carries spaces": 5
+ },
+ "check_exit": 1,
+ "coverage": 0.02725,
+ "bibliography": {
+  "state": "complete",
+  "entries": 97
+ },
+ "errors": [
+  {
+   "code": "XT1020",
+   "name": "tab:trigger_accuracy_1",
+   "file": "99_appendix.xtex",
+   "line": 836,
+   "message": "prose says `Fig.` but `tab:trigger_accuracy_1` is a table"
+  }
+ ],
+ "advisories": {
+  "XT2008": 1
+ },
+ "advisory_items": []
+}

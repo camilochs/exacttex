@@ -1,0 +1,82 @@
+{
+ "paper": "2504.04375",
+ "main": "sample-sigconf.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "sample-sigconf.tex",
+   "converted": true,
+   "citations": 58,
+   "citation_keys": 59,
+   "ids": 41,
+   "refs": 34,
+   "imports": 0,
+   "left": 13,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 11,
+  "the identifier is outside the grammar's ident": 2
+ },
+ "check_exit": 1,
+ "coverage": 0.031472,
+ "bibliography": {
+  "state": "complete",
+  "entries": 106
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "tab:kolmogorov_u64",
+   "file": "sample-sigconf.xtex",
+   "line": 861,
+   "message": "identifier `tab:kolmogorov_u64` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "tab:kolmogorov_u64",
+   "file": "sample-sigconf.xtex",
+   "line": 882,
+   "message": "identifier `tab:kolmogorov_u64` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "tab:kolmogorov_u64",
+   "file": "sample-sigconf.xtex",
+   "line": 903,
+   "message": "identifier `tab:kolmogorov_u64` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "tab:kolmogorov_u64",
+   "file": "sample-sigconf.xtex",
+   "line": 924,
+   "message": "identifier `tab:kolmogorov_u64` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "tab:kolmogorov_u64",
+   "file": "sample-sigconf.xtex",
+   "line": 944,
+   "message": "identifier `tab:kolmogorov_u64` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "tab:kolmogorov_u64",
+   "file": "sample-sigconf.xtex",
+   "line": 965,
+   "message": "identifier `tab:kolmogorov_u64` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "tab:kolmogorov_u64",
+   "file": "sample-sigconf.xtex",
+   "line": 986,
+   "message": "identifier `tab:kolmogorov_u64` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

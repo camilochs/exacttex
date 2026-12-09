@@ -1,0 +1,39 @@
+{
+ "paper": "2211.10671",
+ "main": "ranft-lindner-PRE-2022-final.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "ranft-lindner-PRE-2022-final.tex",
+   "converted": true,
+   "citations": 32,
+   "citation_keys": 58,
+   "ids": 21,
+   "refs": 0,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 2
+ },
+ "check_exit": 1,
+ "coverage": 0.019712,
+ "bibliography": {
+  "state": "complete",
+  "entries": 36
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "eq:EI-1pop-Lambda-ODE",
+   "file": "ranft-lindner-PRE-2022-final.xtex",
+   "line": 404,
+   "message": "identifier `eq:EI-1pop-Lambda-ODE` is already declared by a `\\label{eq:EI-1pop-Lambda-ODE}` in the source"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

@@ -1,0 +1,45 @@
+{
+ "paper": "2012.15681",
+ "main": "alba+al_201231.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "alba+al_201231.tex",
+   "converted": true,
+   "citations": 29,
+   "citation_keys": 42,
+   "ids": 6,
+   "refs": 20,
+   "imports": 1,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "def.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 0,
+ "coverage": 0.030394,
+ "bibliography": {
+  "state": "complete",
+  "entries": 28
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "alba+al_201231.tex": "identical but for the extension an import writes",
+  "def.tex": "identical"
+ }
+}

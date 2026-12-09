@@ -1,0 +1,39 @@
+{
+ "paper": "2402.03565",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 64,
+   "citation_keys": 65,
+   "ids": 80,
+   "refs": 204,
+   "imports": 0,
+   "left": 10,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 10
+ },
+ "check_exit": 1,
+ "coverage": 0.05212,
+ "bibliography": {
+  "state": "complete",
+  "entries": 69
+ },
+ "errors": [
+  {
+   "code": "XT1020",
+   "name": "alg:generalise-sbad",
+   "file": "main.xtex",
+   "line": 1587,
+   "message": "prose says `Section` but `alg:generalise-sbad` is an algorithm"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

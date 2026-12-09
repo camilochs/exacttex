@@ -1,0 +1,39 @@
+{
+ "paper": "1905.12019",
+ "main": "jimaging-1588447.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "jimaging-1588447.tex",
+   "converted": true,
+   "citations": 93,
+   "citation_keys": 94,
+   "ids": 34,
+   "refs": 43,
+   "imports": 0,
+   "left": 33,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 33
+ },
+ "check_exit": 1,
+ "coverage": 0.019253,
+ "bibliography": {
+  "state": "complete",
+  "entries": 75
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "tab:incremental_MNIST_all",
+   "file": "jimaging-1588447.xtex",
+   "line": 965,
+   "message": "identifier `tab:incremental_MNIST_all` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

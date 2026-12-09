@@ -1,0 +1,37 @@
+{
+ "paper": "2007.11735",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 26,
+   "citation_keys": 34,
+   "ids": 15,
+   "refs": 14,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 1,
+ "coverage": 0.025042,
+ "bibliography": {
+  "state": "complete",
+  "entries": 30
+ },
+ "errors": [
+  {
+   "code": "XT1020",
+   "name": "model",
+   "file": "main.xtex",
+   "line": 211,
+   "message": "prose says `Section` but `model` is a figure"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

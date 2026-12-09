@@ -1,0 +1,39 @@
+{
+ "paper": "1903.08779",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 19,
+   "citation_keys": 19,
+   "ids": 2,
+   "refs": 0,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 1
+ },
+ "check_exit": 1,
+ "coverage": 0.00621,
+ "bibliography": {
+  "state": "complete",
+  "entries": 76
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "def",
+   "file": "main.xtex",
+   "line": 282,
+   "message": "identifier `def` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

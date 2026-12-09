@@ -1,0 +1,35 @@
+{
+ "paper": "2204.10727",
+ "main": "ms.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "ms.tex",
+   "converted": true,
+   "citations": 58,
+   "citation_keys": 64,
+   "ids": 11,
+   "refs": 30,
+   "imports": 0,
+   "left": 11,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 11
+ },
+ "check_exit": 0,
+ "coverage": 0.061383,
+ "bibliography": {
+  "state": "complete",
+  "entries": 41
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "ms.tex": "identical"
+ }
+}

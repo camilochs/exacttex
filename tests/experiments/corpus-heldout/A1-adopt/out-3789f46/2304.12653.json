@@ -1,0 +1,37 @@
+{
+ "paper": "2304.12653",
+ "main": "wileyNJD-AMS.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "wileyNJD-AMS.tex",
+   "converted": true,
+   "citations": 58,
+   "citation_keys": 66,
+   "ids": 25,
+   "refs": 63,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 1,
+ "coverage": 0.035911,
+ "bibliography": {
+  "state": "complete",
+  "entries": 38
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "theorem4",
+   "file": "wileyNJD-AMS.xtex",
+   "line": 309,
+   "message": "identifier `theorem4` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

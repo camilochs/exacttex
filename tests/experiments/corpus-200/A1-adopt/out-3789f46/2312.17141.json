@@ -1,0 +1,122 @@
+{
+ "paper": "2312.17141",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 7,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "macros.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "intronew.tex",
+   "converted": true,
+   "citations": 12,
+   "citation_keys": 12,
+   "ids": 7,
+   "refs": 2,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "gaussian_language.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 8,
+   "refs": 2,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "synthetic_probability.tex",
+   "converted": true,
+   "citations": 18,
+   "citation_keys": 24,
+   "ids": 41,
+   "refs": 18,
+   "imports": 0,
+   "left": 9,
+   "reason": ""
+  },
+  {
+   "file": "cond.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 24,
+   "refs": 2,
+   "imports": 0,
+   "left": 5,
+   "reason": ""
+  },
+  {
+   "file": "finstoch.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 2,
+   "ids": 8,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "conclusion.tex",
+   "converted": true,
+   "citations": 18,
+   "citation_keys": 23,
+   "ids": 3,
+   "refs": 0,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "\\include is never converted": 1,
+  "\\input is converted in the root file only": 4,
+  "a key is outside the grammar's bibkey, or the list carries spaces": 1,
+  "a star or an optional argument keeps the citation as written": 17
+ },
+ "check_exit": 0,
+ "coverage": 0.021269,
+ "bibliography": {
+  "state": "complete",
+  "entries": 215
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "macros.tex": "identical",
+  "intronew.tex": "identical",
+  "gaussian_language.tex": "identical",
+  "synthetic_probability.tex": "identical",
+  "cond.tex": "identical",
+  "finstoch.tex": "identical",
+  "conclusion.tex": "identical"
+ }
+}

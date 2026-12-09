@@ -1,0 +1,108 @@
+{
+ "paper": "2011.09982",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 6,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "1-intro.tex",
+   "converted": true,
+   "citations": 36,
+   "citation_keys": 36,
+   "ids": 2,
+   "refs": 8,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "2-covid19data.tex",
+   "converted": true,
+   "citations": 6,
+   "citation_keys": 6,
+   "ids": 12,
+   "refs": 11,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "2-threatmodel.tex",
+   "converted": true,
+   "citations": 11,
+   "citation_keys": 11,
+   "ids": 12,
+   "refs": 10,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "3-methodology.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 9,
+   "refs": 17,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "5-conclusions.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "Biography.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 3,
+  "the identifier is outside the grammar's ident": 1
+ },
+ "check_exit": 0,
+ "coverage": 0.033289,
+ "bibliography": {
+  "state": "complete",
+  "entries": 49
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "1-intro.tex": "identical",
+  "2-covid19data.tex": "identical",
+  "2-threatmodel.tex": "identical",
+  "3-methodology.tex": "identical",
+  "5-conclusions.tex": "identical",
+  "Biography.tex": "identical"
+ }
+}

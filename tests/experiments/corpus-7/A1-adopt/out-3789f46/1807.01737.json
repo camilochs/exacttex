@@ -1,0 +1,60 @@
+{
+ "paper": "1807.01737",
+ "main": "GRB171010A.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "GRB171010A.tex",
+   "converted": true,
+   "citations": 40,
+   "citation_keys": 46,
+   "ids": 35,
+   "refs": 41,
+   "imports": 0,
+   "left": 15,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 15
+ },
+ "check_exit": 1,
+ "coverage": 0.023346,
+ "bibliography": {
+  "state": "complete",
+  "entries": 69
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "tab:specfitting",
+   "file": "GRB171010A.xtex",
+   "line": 1044,
+   "message": "identifier `tab:specfitting` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "tab:specfitting",
+   "file": "GRB171010A.xtex",
+   "line": 1118,
+   "message": "identifier `tab:specfitting` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "tab:specfitting",
+   "file": "GRB171010A.xtex",
+   "line": 1204,
+   "message": "identifier `tab:specfitting` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "tab:specfitting",
+   "file": "GRB171010A.xtex",
+   "line": 1281,
+   "message": "identifier `tab:specfitting` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

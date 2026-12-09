@@ -1,0 +1,39 @@
+{
+ "paper": "1811.12268",
+ "main": "CDW.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "CDW.tex",
+   "converted": true,
+   "citations": 51,
+   "citation_keys": 66,
+   "ids": 6,
+   "refs": 26,
+   "imports": 0,
+   "left": 4,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 3,
+  "the identifier is outside the grammar's ident": 1
+ },
+ "check_exit": 0,
+ "coverage": 0.023993,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "the document declares no bibliography"
+ },
+ "errors": [],
+ "advisories": {
+  "XT2001": 1,
+  "XT2008": 1
+ },
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "CDW.tex": "identical"
+ }
+}

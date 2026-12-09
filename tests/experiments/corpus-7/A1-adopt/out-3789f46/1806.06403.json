@@ -1,0 +1,58 @@
+{
+ "paper": "1806.06403",
+ "main": "delaCruz_Kreft_geometricmeanextension.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "delaCruz_Kreft_geometricmeanextension.tex",
+   "converted": true,
+   "citations": 17,
+   "citation_keys": 24,
+   "ids": 10,
+   "refs": 18,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 1,
+ "coverage": 0.050509,
+ "bibliography": {
+  "state": "complete",
+  "entries": 19
+ },
+ "errors": [
+  {
+   "code": "XT1005",
+   "name": "el_setouhy_randomized_2004",
+   "file": "delaCruz_Kreft_geometricmeanextension.xtex",
+   "line": 137,
+   "message": "citation key `el_setouhy_randomized_2004` is not in the bibliography"
+  },
+  {
+   "code": "XT1005",
+   "name": "williams_time_1935",
+   "file": "delaCruz_Kreft_geometricmeanextension.xtex",
+   "line": 137,
+   "message": "citation key `williams_time_1935` is not in the bibliography"
+  },
+  {
+   "code": "XT1005",
+   "name": "williams_use_1937",
+   "file": "delaCruz_Kreft_geometricmeanextension.xtex",
+   "line": 137,
+   "message": "citation key `williams_use_1937` is not in the bibliography"
+  },
+  {
+   "code": "XT1005",
+   "name": "kirkwood_geometric_1979",
+   "file": "delaCruz_Kreft_geometricmeanextension.xtex",
+   "line": 181,
+   "message": "citation key `kirkwood_geometric_1979` is not in the bibliography"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

@@ -1,0 +1,35 @@
+{
+ "paper": "1907.08898",
+ "main": "MainDoc.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "MainDoc.tex",
+   "converted": true,
+   "citations": 31,
+   "citation_keys": 31,
+   "ids": 13,
+   "refs": 14,
+   "imports": 0,
+   "left": 8,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 8
+ },
+ "check_exit": 0,
+ "coverage": 0.037682,
+ "bibliography": {
+  "state": "complete",
+  "entries": 24
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "MainDoc.tex": "identical"
+ }
+}

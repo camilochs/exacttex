@@ -1,0 +1,72 @@
+{
+ "paper": "1802.09598",
+ "main": "icalp18_arxiv.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "icalp18_arxiv.tex",
+   "converted": true,
+   "citations": 24,
+   "citation_keys": 34,
+   "ids": 22,
+   "refs": 37,
+   "imports": 3,
+   "left": 7,
+   "reason": ""
+  },
+  {
+   "file": "prooftree.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "beta-bern.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "appendix.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 2,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a star or an optional argument keeps the citation as written": 5,
+  "a key is outside the grammar's bibkey, or the list carries spaces": 2
+ },
+ "check_exit": 0,
+ "coverage": 0.02689,
+ "bibliography": {
+  "state": "complete",
+  "entries": 33
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "icalp18_arxiv.tex": "identical but for the extension an import writes",
+  "prooftree.tex": "identical",
+  "beta-bern.tex": "identical",
+  "appendix.tex": "identical"
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "paper": "2312.08363",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 9,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "macros.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "abstract.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "introduction.tex",
+   "converted": true,
+   "citations": 32,
+   "citation_keys": 44,
+   "ids": 6,
+   "refs": 1,
+   "imports": 0,
+   "left": 4,
+   "reason": ""
+  },
+  {
+   "file": "techoverview.tex",
+   "converted": true,
+   "citations": 8,
+   "citation_keys": 8,
+   "ids": 1,
+   "refs": 5,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "conclusion.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "relatedwork.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 5,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "prelims.tex",
+   "converted": true,
+   "citations": 15,
+   "citation_keys": 15,
+   "ids": 9,
+   "refs": 0,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "prs-owsg.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 3,
+   "refs": 2,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "break-owsg-pp-oracle.tex",
+   "converted": true,
+   "citations": 4,
+   "citation_keys": 4,
+   "ids": 7,
+   "refs": 2,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 5,
+  "a star or an optional argument keeps the citation as written": 2,
+  "\\input is converted in the root file only": 1
+ },
+ "check_exit": 0,
+ "coverage": 0.032303,
+ "bibliography": {
+  "state": "complete",
+  "entries": 32
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "macros.tex": "identical",
+  "abstract.tex": "identical",
+  "introduction.tex": "identical",
+  "techoverview.tex": "identical",
+  "conclusion.tex": "identical",
+  "relatedwork.tex": "identical",
+  "prelims.tex": "identical",
+  "prs-owsg.tex": "identical",
+  "break-owsg-pp-oracle.tex": "identical"
+ }
+}

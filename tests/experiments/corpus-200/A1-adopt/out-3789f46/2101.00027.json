@@ -1,0 +1,41 @@
+{
+ "paper": "2101.00027",
+ "main": "the-pile.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "the-pile.tex",
+   "converted": true,
+   "citations": 102,
+   "citation_keys": 150,
+   "ids": 40,
+   "refs": 32,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 3
+ },
+ "check_exit": 1,
+ "coverage": 0.023567,
+ "bibliography": {
+  "state": "complete",
+  "entries": 129
+ },
+ "errors": [
+  {
+   "code": "XT1020",
+   "name": "table:pile_perplexity_utf8",
+   "file": "the-pile.xtex",
+   "line": 262,
+   "message": "prose says `Figure` but `table:pile_perplexity_utf8` is a table"
+  }
+ ],
+ "advisories": {
+  "XT2003": 2
+ },
+ "advisory_items": []
+}

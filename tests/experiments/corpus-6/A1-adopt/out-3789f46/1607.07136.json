@@ -1,0 +1,39 @@
+{
+ "paper": "1607.07136",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 19,
+   "citation_keys": 19,
+   "ids": 2,
+   "refs": 0,
+   "imports": 0,
+   "left": 4,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 4
+ },
+ "check_exit": 1,
+ "coverage": 0.004827,
+ "bibliography": {
+  "state": "complete",
+  "entries": 20
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "gt621",
+   "file": "main.xtex",
+   "line": 195,
+   "message": "identifier `gt621` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

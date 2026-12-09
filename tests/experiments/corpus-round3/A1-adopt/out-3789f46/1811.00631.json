@@ -1,0 +1,47 @@
+{
+ "paper": "1811.00631",
+ "main": "RJwrapper.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "RJwrapper.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 1,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "piliszek-et-al.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 6,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "\\input is converted in the root file only": 6
+ },
+ "check_exit": 0,
+ "coverage": 0.002152,
+ "bibliography": {
+  "state": "complete",
+  "entries": 22
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "RJwrapper.tex": "identical but for the extension an import writes",
+  "piliszek-et-al.tex": "identical"
+ }
+}

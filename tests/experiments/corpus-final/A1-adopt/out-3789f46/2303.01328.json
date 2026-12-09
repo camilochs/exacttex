@@ -1,0 +1,157 @@
+{
+ "paper": "2303.01328",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 10,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "tex/packages.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tex/macros.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tex/lstsets.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sec/abstract.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sec/introduction.tex",
+   "converted": true,
+   "citations": 16,
+   "citation_keys": 16,
+   "ids": 11,
+   "refs": 0,
+   "imports": 0,
+   "left": 5,
+   "reason": ""
+  },
+  {
+   "file": "sec/metropolis.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 6,
+   "refs": 0,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "sec/particle.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 5,
+   "ids": 8,
+   "refs": 0,
+   "imports": 0,
+   "left": 4,
+   "reason": ""
+  },
+  {
+   "file": "sec/performance.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 3,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sec/qualitative.tex",
+   "converted": true,
+   "citations": 8,
+   "citation_keys": 8,
+   "ids": 10,
+   "refs": 0,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "sec/conclusion.tex",
+   "converted": true,
+   "citations": 6,
+   "citation_keys": 6,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "no .tex file exists at that path beside the root": 1,
+  "\\input is converted in the root file only": 14,
+  "a key is outside the grammar's bibkey, or the list carries spaces": 2
+ },
+ "check_exit": 0,
+ "coverage": 0.025055,
+ "bibliography": {
+  "state": "complete",
+  "entries": 85
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "tex/packages.tex": "identical",
+  "tex/macros.tex": "identical",
+  "tex/lstsets.tex": "identical",
+  "sec/abstract.tex": "identical",
+  "sec/introduction.tex": "identical",
+  "sec/metropolis.tex": "identical",
+  "sec/particle.tex": "identical",
+  "sec/performance.tex": "identical",
+  "sec/qualitative.tex": "identical",
+  "sec/conclusion.tex": "identical"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "paper": "2003.02567",
+ "main": "eccv2020submission.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "eccv2020submission.tex",
+   "converted": true,
+   "citations": 46,
+   "citation_keys": 64,
+   "ids": 15,
+   "refs": 20,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 0,
+ "coverage": 0.027488,
+ "bibliography": {
+  "state": "complete",
+  "entries": 48
+ },
+ "errors": [],
+ "advisories": {
+  "XT2007": 1
+ },
+ "advisory_items": [
+  {
+   "code": "XT2007",
+   "name": "tab:funit",
+   "file": "eccv2020submission.xtex",
+   "line": 409,
+   "message": "reference `tab:funit` requires table, but its target is figure"
+  }
+ ],
+ "build_exit": 0,
+ "identity": {
+  "eccv2020submission.tex": "identical"
+ }
+}

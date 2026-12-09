@@ -1,0 +1,60 @@
+{
+ "paper": "2307.06894",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 34,
+   "citation_keys": 34,
+   "ids": 3,
+   "refs": 3,
+   "imports": 2,
+   "left": 119,
+   "reason": ""
+  },
+  {
+   "file": "note_def.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "mannyorg_defs.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "the identifier is outside the grammar's ident": 115,
+  "a key is outside the grammar's bibkey, or the list carries spaces": 4
+ },
+ "check_exit": 0,
+ "coverage": 0.008391,
+ "bibliography": {
+  "state": "complete",
+  "entries": 30
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical",
+  "note_def.tex": "identical",
+  "mannyorg_defs.tex": "identical"
+ }
+}

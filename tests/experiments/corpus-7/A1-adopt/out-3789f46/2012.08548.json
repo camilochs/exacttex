@@ -1,0 +1,39 @@
+{
+ "paper": "2012.08548",
+ "main": "cvpr.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "cvpr.tex",
+   "converted": true,
+   "citations": 59,
+   "citation_keys": 59,
+   "ids": 20,
+   "refs": 34,
+   "imports": 0,
+   "left": 11,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 11
+ },
+ "check_exit": 1,
+ "coverage": 0.040007,
+ "bibliography": {
+  "state": "complete",
+  "entries": 51
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "tab:hyper_mu_gamma",
+   "file": "cvpr.xtex",
+   "line": 629,
+   "message": "identifier `tab:hyper_mu_gamma` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

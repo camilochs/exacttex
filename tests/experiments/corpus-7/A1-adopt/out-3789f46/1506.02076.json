@@ -1,0 +1,37 @@
+{
+ "paper": "1506.02076",
+ "main": "lattice-gas.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "lattice-gas.tex",
+   "converted": true,
+   "citations": 37,
+   "citation_keys": 53,
+   "ids": 48,
+   "refs": 127,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 1,
+ "coverage": 0.044482,
+ "bibliography": {
+  "state": "complete",
+  "entries": 32
+ },
+ "errors": [
+  {
+   "code": "XT1003",
+   "name": "fig:top17A",
+   "file": "lattice-gas.xtex",
+   "line": 724,
+   "message": "identifier `fig:top17A` is not declared \u2014 did you mean `fig:top17`?"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

@@ -1,0 +1,143 @@
+{
+ "paper": "2603.02873",
+ "main": "main_en.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main_en.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 9,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sec/00_abstract.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sec/01_intro.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "sec/01_related_work.tex",
+   "converted": true,
+   "citations": 18,
+   "citation_keys": 18,
+   "ids": 0,
+   "refs": 2,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sec/02_compilation.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 2,
+   "refs": 4,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sec/03_fundamental_defects.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 3,
+   "refs": 11,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sec/04_ux_limitations.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 4,
+   "refs": 4,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sec/05_mogan.tex",
+   "converted": true,
+   "citations": 7,
+   "citation_keys": 7,
+   "ids": 10,
+   "refs": 6,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sec/06_experiments.tex",
+   "converted": true,
+   "citations": 6,
+   "citation_keys": 6,
+   "ids": 10,
+   "refs": 14,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sec/07_appendix.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 4,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 1
+ },
+ "check_exit": 0,
+ "coverage": 0.027282,
+ "bibliography": {
+  "state": "complete",
+  "entries": 31
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "main_en.tex": "identical",
+  "sec/00_abstract.tex": "identical",
+  "sec/01_intro.tex": "identical",
+  "sec/01_related_work.tex": "identical",
+  "sec/02_compilation.tex": "identical",
+  "sec/03_fundamental_defects.tex": "identical",
+  "sec/04_ux_limitations.tex": "identical",
+  "sec/05_mogan.tex": "identical",
+  "sec/06_experiments.tex": "identical",
+  "sec/07_appendix.tex": "identical"
+ }
+}

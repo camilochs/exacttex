@@ -1,0 +1,59 @@
+{
+ "paper": "2508.07708",
+ "main": "sn-article.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "sn-article.tex",
+   "converted": true,
+   "citations": 67,
+   "citation_keys": 77,
+   "ids": 32,
+   "refs": 1,
+   "imports": 0,
+   "left": 5,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 5
+ },
+ "check_exit": 0,
+ "coverage": 0.022218,
+ "bibliography": {
+  "state": "complete",
+  "entries": 108
+ },
+ "errors": [],
+ "advisories": {
+  "XT2005": 3
+ },
+ "advisory_items": [
+  {
+   "code": "XT2005",
+   "name": "Zhang2013",
+   "file": "sn-article.xtex",
+   "line": 133,
+   "message": "citation key `Zhang2013` is defined as `zhang2013`: BibTeX matches the two, and Biber would not"
+  },
+  {
+   "code": "XT2005",
+   "name": "Wadoux2021",
+   "file": "sn-article.xtex",
+   "line": 150,
+   "message": "citation key `Wadoux2021` is defined as `wadoux2021`: BibTeX matches the two, and Biber would not"
+  },
+  {
+   "code": "XT2005",
+   "name": "Zhang2013",
+   "file": "sn-article.xtex",
+   "line": 152,
+   "message": "citation key `Zhang2013` is defined as `zhang2013`: BibTeX matches the two, and Biber would not"
+  }
+ ],
+ "build_exit": 0,
+ "identity": {
+  "sn-article.tex": "identical"
+ }
+}

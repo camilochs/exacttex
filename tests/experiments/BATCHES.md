@@ -76,6 +76,11 @@ Written after both batches had been read; additional, not registered.
 The scripts of the adoption protocol are in `adopt-protocol/`; each result file names the script and the
 build that produced it.
 
+## The counts
+
+`numbers/numbers.py` reads the result files of every batch and writes `numbers/numbers.json`, the file of
+every count the paper prints. `numbers/README.md` says what it needs and how to run it.
+
 ## What is not here
 
 The papers. Each manifest names them by arXiv identifier and licence, and the column `main_file` names

@@ -1,0 +1,36 @@
+{
+ "paper": "2110.09202",
+ "main": "Revised.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "Revised.tex",
+   "converted": true,
+   "citations": 62,
+   "citation_keys": 73,
+   "ids": 24,
+   "refs": 33,
+   "imports": 0,
+   "left": 22,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 17,
+  "the identifier is outside the grammar's ident": 5
+ },
+ "check_exit": 0,
+ "coverage": 0.032498,
+ "bibliography": {
+  "state": "complete",
+  "entries": 91
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "Revised.tex": "identical"
+ }
+}

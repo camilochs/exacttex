@@ -1,0 +1,57 @@
+{
+ "paper": "2310.07884",
+ "main": "supplement_content.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "supplement_content.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 7,
+   "ids": 8,
+   "refs": 0,
+   "imports": 2,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "computational_results_eps010/plots/mean_gap_table.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "computational_results_eps010/plots/epsilon_success_table.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 0,
+ "coverage": 0.010196,
+ "bibliography": {
+  "state": "complete",
+  "entries": 64
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "supplement_content.tex": "identical",
+  "computational_results_eps010/plots/mean_gap_table.tex": "identical",
+  "computational_results_eps010/plots/epsilon_success_table.tex": "identical"
+ }
+}

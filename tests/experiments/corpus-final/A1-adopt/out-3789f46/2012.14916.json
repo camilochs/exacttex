@@ -1,0 +1,39 @@
+{
+ "paper": "2012.14916",
+ "main": "CKGHM_fv.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "CKGHM_fv.tex",
+   "converted": true,
+   "citations": 32,
+   "citation_keys": 51,
+   "ids": 22,
+   "refs": 49,
+   "imports": 0,
+   "left": 17,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 1,
+  "the identifier is outside the grammar's ident": 16
+ },
+ "check_exit": 0,
+ "coverage": 0.024891,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "the document declares no bibliography"
+ },
+ "errors": [],
+ "advisories": {
+  "XT2001": 1,
+  "XT2008": 1
+ },
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "CKGHM_fv.tex": "identical"
+ }
+}

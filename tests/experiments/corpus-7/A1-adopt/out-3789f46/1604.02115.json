@@ -1,0 +1,119 @@
+{
+ "paper": "1604.02115",
+ "main": "ego_action_PRjournal.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "ego_action_PRjournal.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 7,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/abstract.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/introduction.tex",
+   "converted": true,
+   "citations": 14,
+   "citation_keys": 14,
+   "ids": 2,
+   "refs": 1,
+   "imports": 0,
+   "left": 8,
+   "reason": ""
+  },
+  {
+   "file": "sections/related.tex",
+   "converted": true,
+   "citations": 16,
+   "citation_keys": 18,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "sections/method.tex",
+   "converted": true,
+   "citations": 7,
+   "citation_keys": 7,
+   "ids": 4,
+   "refs": 3,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/datasets.tex",
+   "converted": true,
+   "citations": 18,
+   "citation_keys": 18,
+   "ids": 3,
+   "refs": 2,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/experiments.tex",
+   "converted": true,
+   "citations": 11,
+   "citation_keys": 11,
+   "ids": 6,
+   "refs": 7,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 10
+ },
+ "check_exit": 0,
+ "coverage": 0.033298,
+ "bibliography": {
+  "state": "complete",
+  "entries": 45
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "ego_action_PRjournal.tex": "identical",
+  "sections/abstract.tex": "identical",
+  "sections/introduction.tex": "identical",
+  "sections/related.tex": "identical",
+  "sections/method.tex": "identical",
+  "sections/datasets.tex": "identical",
+  "sections/experiments.tex": "identical",
+  "sections/conclusion.tex": "identical"
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "paper": "1911.00548",
+ "main": "cal19a.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "cal19a.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 5,
+   "refs": 0,
+   "imports": 5,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/introduction.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 5,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/background.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 3,
+   "refs": 10,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/reliability.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 5,
+   "ids": 7,
+   "refs": 2,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/evaluation.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 6,
+   "ids": 2,
+   "refs": 2,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/conclusions.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 1,
+ "coverage": 0.019991,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`neuromorphic_computing.bib` did not parse \u2014 an entry delimiter `{` opened at line 6587 is never closed"
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "eq:placement",
+   "file": "sections/reliability.xtex",
+   "line": 62,
+   "message": "identifier `eq:placement` is already declared"
+  }
+ ],
+ "advisories": {
+  "XT2001": 1
+ },
+ "advisory_items": []
+}

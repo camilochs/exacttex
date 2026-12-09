@@ -1,0 +1,40 @@
+{
+ "paper": "1808.03273",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 15,
+   "citation_keys": 15,
+   "ids": 7,
+   "refs": 8,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "\\include is never converted": 1,
+  "a star or an optional argument keeps the citation as written": 2
+ },
+ "check_exit": 1,
+ "coverage": 0.013958,
+ "bibliography": {
+  "state": "complete",
+  "entries": 15
+ },
+ "errors": [
+  {
+   "code": "XT1020",
+   "name": "tab:matched_set",
+   "file": "main.xtex",
+   "line": 208,
+   "message": "prose says `Figure` but `tab:matched_set` is a table"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}
