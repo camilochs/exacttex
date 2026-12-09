@@ -13,9 +13,10 @@
   <a href="https://camilochs.github.io/exacttex/"><img src="https://github.com/camilochs/exacttex/actions/workflows/docs.yml/badge.svg" alt="docs"></a>
 </p>
 
-ExactTeX is LaTeX with gradual annotation. You name the objects you want checked; everything else stays
-ordinary LaTeX and comes out unchanged. Rename a `.tex` file to `.xtex` and it still compiles. Annotate as
-much or as little as you want. What you annotate is checked.
+ExactTeX is LaTeX with optional, checked declarations. You name the objects you want checked; everything
+else stays ordinary LaTeX and comes out unchanged. Rename a `.tex` file to `.xtex` and it still compiles,
+unless it already writes one of the language's reserved sequences, such as `@ref(`. Annotate as much or as
+little as you want. What you annotate is checked.
 
 
 The article I had in mind when creating ExactTeX contains many elements (figures, tables, algorithms, etc.). If you write `\ref{tab:runtime}` in a table (`\label{tab:runtime_1}`), the compiler will flag an error before the PDF prints the incorrect word and no one notices, since the reference `tab:runtime` does not exist. That’s what I expected, but LaTeX doesn’t work that way. Instead, it would display the PDF with a silent `??` symbol, along with cryptic log messages. That’s exactly what I wanted to fix.
@@ -52,7 +53,8 @@ Same fact, with the name you gave the table. That is what the annotations are fo
 names to use.
 
 **Revisions inside the file.** Word keeps tracked changes inside the `.docx`, so other tools can propose
-edits you accept or reject. LaTeX has nothing like it, and every tool builds its own incompatible layer.
+edits you accept or reject. LaTeX has packages that mark changes in the source, such as `changes`, but
+nothing checks the document a proposal would leave.
 ExactTeX puts the change model in the file format. A proposed change is text in the document:
 
 ```latex
@@ -194,56 +196,55 @@ Ordinary LaTeX keeps working: \emph{emphasis}, $E = mc^2$, \citep{blum2020}.
 
 There are two levels of annotation. `@id(x)` attaches to any LaTeX construct and gives you checked
 references and `xtex rename`; theorems and algorithms work without ExactTeX knowing what they are. A typed
-block such as `\figure(x)` also gives the compiler fields to check: the image exists, the caption is
-present, the column count matches the `tabular`.
+block such as `\figure(x)` also gives the compiler fields to check: the image exists, a length has a valid
+unit, and every field is well formed.
 
 ---
 
-## The type system is gradual
+## Checked names and the unknown type
 
 Most of a document is LaTeX the compiler does not model. That is the normal state, and the language is
 built for it.
 
-Every entity is either a class the compiler knows or `?O`, the unknown open type:
+Every name has one of six classes, or the unknown type `?` (printed `unknown-open`):
 
 | Class | Where it comes from |
 |---|---|
-| `Figure`, `Table` | a typed block: `\figure(fig:x)`, `\table(tab:x)` |
+| `Figure`, `Table` | `@id` inside a `figure` or `table` float or after a `\captionof`, or a typed block: `\figure(fig:x)`, `\table(tab:x)` |
 | `Section`, `Appendix`, `Algorithm`, `Equation` | `@id` attached to the LaTeX construct |
-| `Citation` | `@cite`, checked against the bibliography |
-| `?O` | everything else |
+| `?` | a plain `\label`, and an `@id` anywhere else |
 
 `xtex inventory paper.xtex` prints this table for your document: one line per identifier, with its class,
 how many references use it, and where it was declared.
 
-"Open" matters. In a gradual type system `?` means "unknown among a fixed set of types". LaTeX has no fixed
-set, because any package can define new constructors, so the unknown here is unbounded. The term comes from
-Malewski, Greenberg and Tanter, *Gradually Structured Data* (OOPSLA 2021).
+The unknown type comes from gradual typing (Siek and Taha, 2006). It is consistent with every class, so a
+name declared by a plain `\label` is checked only for existence.
 
 Comparison is consistency rather than equality. The whole checking policy is two lines:
 
 ```
-Known(A) ~ Known(B)   if and only if A == B     <- this can fail
-?O       ~ T          for every T               <- this never fails
+A ~ B   if and only if A == B, or both are Section or Appendix   <- this can fail
+? ~ T   for every T                                         <- this never fails
 ```
 
-`?O` is consistent with everything, so nothing that involves unmodelled LaTeX can fail. `?O` means the
-compiler has no grounds to judge, and nothing more.
+`?` is consistent with every class, so a name declared in plain LaTeX is never compared by kind. `?` means
+the compiler has no grounds to judge, and nothing more.
 
 Two consequences follow.
 
-Renaming a `.tex` to `.xtex` and changing nothing checks clean, because every entity in it is `?O`. This is
-the gradual guarantee (Siek, Vitousek, Cimini and Boyland, SNAPL 2015) applied to documents, and it is why
-the on-ramp works.
+Renaming a `.tex` to `.xtex` and changing nothing checks clean unless the file writes a reserved sequence in
+live text. Removing annotations from a document the check accepts keeps it accepted. That is the adoption
+property, after the gradual guarantee (Siek, Vitousek, Cimini and Boyland, SNAPL 2015), and it is why the
+on-ramp works.
 
 You choose how much to annotate, and the compiler reports how much you chose. `xtex check` prints coverage,
 the fraction of the document it checked. It is the analogue of `any` and `noImplicitAny`. The trend
 matters more than the number: a file that went from 60% to 30% gained something the parser cannot model.
 
-One check that types make possible and no LaTeX tool performs: `@ref(fig:main)` pointing at a
-`\table(fig:main)`. The prefix says figure; the declaration says table. Likewise `Figure~@ref(tab:main)`
-on a table: the sentence says figure, the declaration says table. LaTeX compiles both and prints the wrong
-word. See [`docs/checking.md`](docs/checking.md) and
+One check that no other tool I ran performs: `Figure~@ref(tab:main)` on a table. The sentence says figure
+and the declaration says table. LaTeX compiles it and prints the wrong word; ExactTeX rejects it (XT1020).
+The prefix is compared too: `@ref(fig:main)` pointing at a `\table(fig:main)` draws the advisory XT2007,
+since the printed page is the same. See [`docs/checking.md`](docs/checking.md) and
 [`docs/decisions/0019`](docs/decisions/0019-prose-is-a-checked-side.md).
 
 ---

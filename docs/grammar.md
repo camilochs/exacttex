@@ -132,15 +132,17 @@ Fixtures must pin these decisions:
 at-construct = id-decl | reference | citation | import
 
 id-decl      = "@id"     "(" ident ")"
-reference    = "@" ref-command  "(" ident ( "," ws* ident )* ")"
-citation     = "@" cite-command "(" bibkey ( "," ws* bibkey )* ")"
+reference    = "@" ( "ref" | "autoref" | "pageref" ) "(" name ")"
+             | "@" ( "cref" | "Cref" ) "(" name ( "," ws* name )* ")"
+citation     = "@" cite-command "(" key ( "," ws* key )* ")"
 import       = "@import" "(" string ")"
 
 ref-command  = "ref" | "cref" | "Cref" | "autoref" | "pageref"
 cite-command = "cite" | "citep" | "citet" | "textcite" | "parencite"
 
-ident        = [A-Za-z] [A-Za-z0-9_:.-]*
-bibkey       = [A-Za-z0-9] [A-Za-z0-9_:.+/-]*
+ident        = [A-Za-z] [A-Za-z0-9_:.-]*          the name of an @id
+name, key    = bytes other than ")" and a line end; in a list, also not ","
+bibkey       = [A-Za-z0-9] [A-Za-z0-9_:.+/-]*     the keys xtex adopt converts
 ```
 
 The prefix before the first `:` in an identifier is not decoration: it is the class the reference demands,
@@ -233,13 +235,8 @@ Nothing else is emitted — no brackets, no `~`, no package. Checking the keys a
 [`checking.md`](checking.md) §7 is the only thing the construct buys over writing the command directly.
 
 The default set covers the LaTeX kernel (`\cite`), `natbib` (`\citep`, `\citet`) and `biblatex`
-(`\textcite`, `\parencite`). A project using another command adds it in `xtex.toml`:
-
-```toml
-cite_commands = ["cite", "citep", "citet", "citealp"]
-```
-
-The list replaces the default rather than extending it, like every other map here.
+(`\textcite`, `\parencite`). The set is fixed. Another citation command, such as `\citealp`, stays LaTeX
+and is not checked; written with `@` it is advisory `XT2002`.
 
 #### Why a construct per command, and not one construct with a style field
 
@@ -287,8 +284,8 @@ The first limit reached ends the search. A line that is wholly a comment — bla
 the line — is skipped together with its line ending and counts toward neither limit, since TeX does not
 read it and it separates nothing; a commented-out command is still not a command (fixture `checking/12`).
 Other comments, commands and non-whitespace bytes are not skipped. If no attachable construct occurs within
-the bounded region, `@id` is an explicit but unattached annotation and produces a hard error blamed on
-that annotation.
+the bounded region, `@id` still declares its name, with the unknown type: a reference to it is checked for
+existence and never for its word.
 
 The two-line, 256-byte bound is a locality decision. The corpus establishes that same-line attachment is
 insufficient: 442 of 479 measured labels follow their captions on the next line, while 9 share the caption
@@ -313,8 +310,9 @@ Examples:
 
 In the theorem example, `@id` attaches to the completed `\begin{theorem}[Bound]` header.
 
-For an environment whose signature marks its body as display math — `equation`, `equation*`, `align`,
-`align*`, `gather`, `gather*`, `multline` and their configured equivalents — the math exclusion region does
+For an environment whose signature marks its body as display math — `equation`, `align`, `gather`,
+`multline`, `flalign`, `alignat`, `xalignat`, `eqnarray`, `displaymath` and `xxalignat`, with the starred
+forms of all but the last two — the math exclusion region does
 not begin at the end of the `\begin` token. It begins after:
 
 1. the complete `\begin{name}` header and every argument selected by the environment signature;
@@ -323,8 +321,8 @@ not begin at the end of the `\begin` token. It begins after:
    each annotation.
 
 A non-whitespace byte other than `@id(` closes this header slot and begins the math exclusion region at that
-byte. Once the math exclusion has begun, entry tokens remain ordinary math bytes until the matching
-`\end{name}`. A malformed `@id(` that starts within the header slot is a hard error and does not cause the
+byte. Once the math exclusion has begun, every entry token other than `@id(` remains ordinary math bytes
+until the matching `\end{name}`; an `@id` in the body declares an `Equation`. A malformed `@id(` that starts within the header slot is a hard error and does not cause the
 parser to search farther into the equation.
 
 ```latex
@@ -344,8 +342,8 @@ a completed attachable construct:
 @id(eq:energy)
 ```
 
-An `@id` between the opening and closing delimiter is inside the math exclusion region and remains ordinary
-bytes.
+An `@id` inside `\[ … \]` declares an `Equation`; one between `$$` delimiters declares its name with the
+unknown type.
 
 ### Identifier scope and emission
 
@@ -357,7 +355,7 @@ Two declarations of one identifier in one root are a hard error blamed on the la
 Importing the same physical file twice does not redeclare its entities: a canonical path merges once per
 root. Two different files declaring the same identifier do conflict when both belong to the same root.
 
-Separate roots under one `xtex.toml` have separate symbol tables and may reuse an identifier, provided
+Separate roots have separate symbol tables and may reuse an identifier, provided
 neither imports the other's declaring file. This matches LaTeX's document-wide label namespace without
 imposing a project-wide one on separately emitted documents.
 
@@ -380,7 +378,8 @@ appendix sections `app:x`, and reading them as sections reported 98 false `XT100
 (corpus E2).
 
 **A display-math body declares.** `@id(eq:x)` inside `\begin{equation}…\end{equation}`, the other display
-environments of §8, `\[ … \]` or `$$ … $$` is recognised and declares an `Equation`; every other entry
+environments of §8 or `\[ … \]` is recognised and declares an `Equation`, and one between `$$` delimiters
+is recognised and declares its name with the unknown type; every other entry
 token inside a formula stays formula. The label inventory reads `\label` in the same bodies. An equation
 is labelled from inside its own body far more often than from the header slot — 17 references to such
 labels were reported undeclared across 6 papers in corpus E2.
@@ -406,8 +405,9 @@ a `\captionof` inside a float keeps its own kind. Fixture `checking/11`.
 
 Before checking each root builds a **label inventory**. `\label` is a built-in known command with signature
 `m`, so its mandatory argument is selectable under §8 even though its bytes are otherwise opaque. A label
-enters the inventory only when it is tokenized as `\label` under default category codes, occurs outside every
-§8 exclusion region except a display-math body or an inline-math body, has one balanced braced argument, and that argument is an
+enters the inventory only when it is tokenized as `\label` under default category codes, occurs in readable
+content — running text, mathematics, the arguments of commands other than definitions, the fields of typed
+blocks and the text an accepted proposal keeps — has one balanced braced argument, and that argument is an
 `ident` after trimming ASCII whitespace.
 
 The inventory also reads `label` from the header options of a `lstlisting` environment, because `listings`
@@ -431,9 +431,8 @@ limit remains fatal rather than being treated as evidence about the document.
 When `Complete`, an `@id(x)` colliding with another `@id(x)` or with a source `\label{x}` is a hard error
 blamed on the `@id`; nothing is emitted. The source `\label{x}` is never itself an error.
 
-When `Unavailable`, an `@id` whose emitted label could not be checked is a hard error blamed on that
-annotation, reported as *label inventory unavailable*, and no `\label` is emitted. This distinguishes lack of
-evidence from absence, and stops a passing build from silently acquiring a duplicate label.
+When `Unavailable`, an `@id` is compared with no plain label and its `\label` is emitted. Every name is
+open, and an `@ref` to a name no `@id` declares is advisory `XT2009`, which names the cause.
 
 ### Boundaries
 
@@ -492,14 +491,8 @@ Fixtures must include:
 
 ### Bibliography discovery and citation checking
 
-Bibliography resources are discovered per document root, from configuration and from recognized LaTeX
-declarations. Both contribute; neither overrides the other.
-
-```toml
-bibliographies = ["refs.bib", "sources/extra.bib"]
-```
-
-Paths are relative to the maintainery holding `xtex.toml`; an absolute path is invalid configuration.
+Bibliography resources are discovered per document root from recognized LaTeX declarations; `xtex.toml`
+declares none.
 
 The built-in signature set includes:
 
@@ -660,17 +653,8 @@ These measurements contradict the draft rule that made captions bare, to-end-of-
 
 ### Column count
 
-`columns` is not a v0.1 table field. The count is derived from the first top-level `tabular`, `tabularx`, or
-other configured tabular environment in `body`.
-
-The parser reads that environment's column-specification argument using its §8 signature. It then counts
-columns from the specification, including repeated specifications and excluding `@{...}` insertions.
-Structural checks must account for constructs such as `\multicolumn`; they must not compare a declared
-number with another annotation.
-
-If the environment or column specification cannot be bounded, the count is unavailable and the corresponding
-check is advisory. It is not a hard error. A hard error may still arise from a malformed explicit `body`
-field.
+`columns` is not a table field, and writing it is `XT1008`. The compiler does not count the columns of a
+`body`.
 
 This decision removes duplicated information. The hand annotation restated
 `\begin{tabular}{@{}lcccccc@{}}` as `columns = 7`, allowing the two annotations to disagree.
@@ -786,12 +770,10 @@ Fixtures must include:
 3. Odd and even runs of backslashes before `%`, `{` and `}`.
 4. A `trailing` field containing both a spacing command and a braced font-size group.
 5. `@{}` inside a tabular column specification.
-6. A derived column count with `@{...}`, `*{n}{...}` and `\multicolumn`.
-7. An unknown tabular environment, for which column checking becomes advisory.
-8. `caption = unbraced text`, `columns = 7` and `needs = booktabs`, each rejected as a malformed explicit
+6. `caption = unbraced text`, `columns = 7` and `needs = booktabs`, each rejected as a malformed explicit
    block.
-9. An unmatched block opening whose boundary is end of file.
-10. `angle` before `width`, and `trim`, `clip` and `scale` passed through, emitted in field order
+7. An unmatched block opening whose boundary is end of file.
+8. `angle` before `width`, and `trim`, `clip` and `scale` passed through, emitted in field order
     (`emission/09`); a three-length `trim` and a `clip` that is not a boolean, each rejected at its key
     (`checking/06`).
 
@@ -936,10 +918,11 @@ below and [`checking.md`](checking.md) §3).
 | Inline math | unescaped `$` not followed by `$` | next corresponding unescaped `$` |
 | Display math | `$$` or `\[`; for a display-math environment, the first byte after the header slot in §4 | corresponding `$$`, `\]` or matching `\end{name}` — `@id(` alone is recognised inside (§4) |
 | Verbatim command | a known verbatim command and its delimiter byte | next occurrence of that delimiter |
-| Verbatim environment | a configured verbatim `\begin{name}` | its line-exact `\end{name}` |
+| Verbatim environment | the `\begin{name}` of a verbatim environment of the set below | its line-exact `\end{name}` |
 | Address of a URL | the `{` after `\url`, `\nolinkurl`, or `\href` and its optional argument | its balancing `}`, with `%` read as an ordinary character |
-| Listing | `\begin{lstlisting}` or a configured listing name | its line-exact terminator |
-| Internal-macro region | `\makeatletter` | `\makeatother` |
+| Listing | `\begin{lstlisting}` | its line-exact terminator |
+| Internal-macro region | `\makeatletter`; `\csname` | `\makeatother`; `\endcsname` |
+| Conditional | a control word that begins with `\if`, other than `\ifthenelse` and `\iff` | the matching `\fi`; both branches are inert |
 | Raw escape | complete `latex` entry through its opening `{` | matching `}` |
 | Command argument | an argument start selected by a known signature — except a text-bearing argument, whose interior is prose (see below) | that argument's specified boundary |
 | Definition primitive | `\def`, `\edef`, `\gdef` or `\xdef` followed by a control sequence | the `}` closing the body: the parameter text between the control sequence and the body's `{` is excluded with it |
@@ -990,8 +973,8 @@ reported either. Fixture `checking/13`.
 The default verbatim environment set is `verbatim`, `verbatim*`, `verbatimtab`, `Verbatim`, `listing`,
 `lstlisting`, `minted`, the `comment` package's `comment`, whose documentation says that everything
 between `\begin{comment}` and `\end{comment}` is discarded (fixture `exclusions/20`), and Sweave's `Sinput`,
-`Soutput` and `Scode`, which `Sweave.sty` defines as `fancyvrb` verbatim environments. Extended by
-`xtex.toml`.
+`Soutput` and `Scode`, which `Sweave.sty` defines as `fancyvrb` verbatim environments. The set is
+fixed.
 
 An environment the document switches off with `\excludeversion{name}` or `\excludecomment{name}` is not
 in this set: its body is transported and lowered like any other text, and the checker leaves its constructs
@@ -1130,7 +1113,7 @@ end byte. Additional fixtures must include:
 1. `\%` outside a comment and `%` beginning a comment.
 2. An entry token immediately after the closing math delimiter.
 3. An entry token equal to or containing a verbatim delimiter.
-4. Mixed-case and configured verbatim environment names.
+4. Mixed-case verbatim environment names.
 5. A known `o m m m` command with entry tokens in every argument and one immediately after the last.
 6. An unknown command followed by 1, 16 and 17 adjacent groups.
 7. A known environment optional title containing `@ref(` and a body containing a valid `@ref`.

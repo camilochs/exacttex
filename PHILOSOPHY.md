@@ -10,7 +10,8 @@ was proposed three times during design, each time plausibly.
 
 **ExactTeX gives a writer information about the reliability of their document before they look at the PDF.**
 
-It is a one-directional superset of LaTeX. Every valid `.tex` file is valid ExactTeX input. A `.xtex` file does
+It is a language of checked declarations for existing LaTeX documents. A `.tex` file is valid ExactTeX input
+unless it writes one of the nineteen reserved sequences in live text (`docs/grammar.md` §3). A `.xtex` file does
 not have to compile under plain TeX — a `.ts` file does not run in node either.
 
 LaTeX remains the backend and the artifact of record. ExactTeX does not typeset, does not replace TeX, and
@@ -40,7 +41,7 @@ A novelty check on 2026-08-28 found that three things this project might have cl
 | Semantic annotation layered on a LaTeX superset, with IDE validation | **sTeX / sTeXIDE** (2010) |
 | A language server over LaTeX with completion and navigation | **texlab**, **digestif** |
 
-Two things were not found anywhere, and they are the reason this project exists.
+Two things were not found assembled anywhere, and they are the reason this project exists.
 
 ### 3.1 Errors stated in the author's own words
 
@@ -69,8 +70,9 @@ complains; an agent edits the wrong place and loops without converging.
 Word stores tracked changes inside the `.docx`. That is why AI tools can propose edits a human accepts or
 rejects — the data structure is already in the format.
 
-LaTeX has nothing equivalent. So every tool builds its own layer around the file, and none of them
-interoperate. ExactTeX puts the model in the format: any tool — an editor, an agent, a review UI — reads the
+In LaTeX, the `changes` package and `trackchanges` mark attributed additions, deletions and replacements in
+the source, and CriticMarkup writes them in plain text. None checks the document a proposal would leave, or
+records who decided. ExactTeX puts the model in the format: any tool — an editor, an agent, a review UI — reads the
 same anchored changes.
 
 Consequence that matters more than the Word comparison: **an agent emits suggestions instead of edits.** The
@@ -78,7 +80,7 @@ human accepts or rejects. That is the supervision layer for machine-written text
 
 ### 3.3 The enabler: faithful transport
 
-An existing `.tex` passes through byte for byte. Untouched.
+An existing `.tex` that writes no reserved sequence in live text passes through byte for byte. Untouched.
 
 This is what separates ExactTeX from converters. MyST *converts* LaTeX into its own format; its own
 documentation calls that "a transitional solution" and states it is not a full LaTeX renderer. Converting is
@@ -105,7 +107,9 @@ product in itself.
 
 ## 5. Binding correctness properties
 
-These are the gradual guarantee (Siek, Vitousek, Cimini, Boyland, SNAPL 2015) instantiated for documents.
+These are properties of transport and of the emitted page. The property of the check itself is the adoption
+property (`docs/checking.md` §6): removing annotations from an accepted document keeps it accepted, after the
+static gradual guarantee (Siek, Vitousek, Cimini, Boyland, SNAPL 2015).
 **They cover two different regions of the file, and confusing them destroys the syntax.**
 
 **A — Transport.** For input `u` containing no ExactTeX constructs:
@@ -121,7 +125,9 @@ check(parse(u)) has no errors
 render(tex(emit(d).tex)) == render(tex(emit(erase(d)).tex))
 ```
 
-Annotating must never change a pixel of the PDF, and must never turn a passing build into a failing one.
+Annotating must never change a pixel of the PDF. It may turn an accepted document into a rejected one, which
+is what an annotation is for: `Figure~@ref(fig:runs)` before a table labelled `\label{fig:runs}` is accepted
+until the label is annotated.
 Test it by fuzzing: add valid annotations at random positions, rebuild, compare rasters.
 
 **Erasure, never injection.** ExactTeX emits no assertions, wrapper environments, or support packages into the
@@ -131,9 +137,9 @@ output. Injection violates property B and collides with packages and catcodes.
 
 A hard error — non-zero exit — is produced **only inside explicit ExactTeX constructs**.
 
-Ordinary LaTeX is `?O`, the unknown *open* datatype: any package may define new constructors, so its type is
-not merely unknown, it is unbounded. `?O` is consistent with every type. Therefore an unannotated `\ref{x}`
-can never produce a hard error, and a renamed `.tex` checks clean by construction.
+A name declared in ordinary LaTeX has the unknown type `?`, consistent with every class. Therefore an
+unannotated `\ref{x}` can never produce a hard error, and a renamed `.tex` that writes no reserved sequence in
+live text checks clean.
 
 Everything else is `advisory` and never affects the exit code. Which advisories are printed depends on who
 asked. An observation about plain LaTeX that nobody asked us to check is printed only behind `--strict-tex`.
@@ -152,8 +158,10 @@ analogue of `any` and `noImplicitAny`. It is the signal for supervising an agent
 The admissible phrasing is **"this combination is not assembled"**. Never "we are the first", "the only", or
 "novel".
 
-Do not describe ExactTeX as "a typed document language that compiles to LaTeX", or claim static reference and
-citation checking as the contribution. Those are occupied. Lead with 3.1 and 3.2.
+Describe ExactTeX as a language of checked declarations for existing LaTeX documents. Do not describe it as
+gradual typing or as a gradually typed superset: from gradual typing it keeps only the unknown type and the
+direction of erasure. Lead with what the check does before TeX runs, with the word before a reference
+compared with the object, and with proposed changes checked before they are accepted.
 
 Any priority or superiority claim requires a fresh novelty check against live sources before it ships.
 
