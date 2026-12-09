@@ -442,15 +442,18 @@ pub struct RecordCheck<'a> {
 /// - the claim was **edited since its verification** (the document's fields
 ///   no longer match the record's), which retires the old verdict — the
 ///   drift is reported and the verdict is not replayed;
-/// - the verification **expired** (older than the window);
+/// - the verification **expired** (older than the window, or dated in a
+///   way that cannot be read), which is reported and leaves the verdict
+///   replayed as an advisory — what a source said then cannot stop the
+///   check now;
 /// - the recorded verdict itself: `partial`/`mismatch` replayed with their
 ///   diffs, `unverified`/`unreachable` with their notes.
 ///
 /// Severity follows the standing policy: a bibliographic finding is a hard
 /// error only when an explicit `@cite` demands the key AND the finding is a
-/// mismatch or a high-severity diff (the author list). Everything else —
-/// every reachability finding included, because a plain `\url` is not a
-/// construct — is advisory.
+/// mismatch or a high-severity diff (the author list) AND the verification
+/// is inside the window. Everything else — every reachability finding
+/// included, because a plain `\url` is not a construct — is advisory.
 #[must_use]
 pub fn check_against_record(input: &RecordCheck<'_>) -> Vec<crate::check::Diagnostic> {
     use crate::check::{Blame, Diagnostic, Severity};
@@ -505,30 +508,34 @@ pub fn check_against_record(input: &RecordCheck<'_>) -> Vec<crate::check::Diagno
             continue;
         }
 
-        match (today, civil_days(&recorded.fetched_at)) {
-            (Some(now), Some(then)) => {
-                let age = now - then;
-                if age > input.max_age_days {
-                    push(
-                        "XT1017",
-                        Severity::Advisory,
-                        format!(
-                            "`{}` was last verified {age} days ago ({date}) — older than the {}-day window",
-                            claim.target, input.max_age_days
-                        ),
-                    );
-                }
-            }
-            _ => {
+        // An answer older than the window, or one that does not say when
+        // it was given, is still replayed and cannot stop the check
+        // (issue #329).
+        let inside_window = if let (Some(now), Some(then)) =
+            (today, civil_days(&recorded.fetched_at))
+        {
+            let age = now - then;
+            if age > input.max_age_days {
                 push(
                     "XT1017",
                     Severity::Advisory,
-                    format!("`{}` carries an unreadable verification date", claim.target),
+                    format!(
+                        "`{}` was last verified {age} days ago ({date}) — older than the {}-day window",
+                        claim.target, input.max_age_days
+                    ),
                 );
             }
-        }
+            age <= input.max_age_days
+        } else {
+            push(
+                "XT1017",
+                Severity::Advisory,
+                format!("`{}` carries an unreadable verification date", claim.target),
+            );
+            false
+        };
 
-        replay_verdict(recorded, &demanded, claim, date, &mut push);
+        replay_verdict(recorded, &demanded, claim, date, inside_window, &mut push);
     }
     findings
 }
@@ -547,12 +554,15 @@ fn located_by_identifier(source: &str) -> bool {
 }
 
 /// Replays one recorded verdict as its finding, dated. Split from
-/// [`check_against_record`] to keep each half readable on one screen.
+/// [`check_against_record`] to keep each half readable on one screen. A
+/// verdict outside the freshness window is replayed like any other and is
+/// never a hard error.
 fn replay_verdict(
     recorded: &VerifiedClaim,
     demanded: &std::collections::BTreeSet<&str>,
     claim: &crate::claims::Claim,
     date: &str,
+    inside_window: bool,
     push: &mut impl FnMut(&'static str, crate::check::Severity, String),
 ) {
     use crate::check::Severity;
@@ -584,7 +594,8 @@ fn replay_verdict(
                     " — found by search, not by an identifier this entry declares, so the row may be another work"
                 );
             }
-            let hard = demanded.contains(claim.target.as_str())
+            let hard = inside_window
+                && demanded.contains(claim.target.as_str())
                 && located_by_identifier(&recorded.source)
                 && recorded
                     .diffs
@@ -601,8 +612,9 @@ fn replay_verdict(
             );
         }
         Verdict::Bibliographic(BibVerdict::Mismatch) => {
-            let hard =
-                demanded.contains(claim.target.as_str()) && located_by_identifier(&recorded.source);
+            let hard = inside_window
+                && demanded.contains(claim.target.as_str())
+                && located_by_identifier(&recorded.source);
             push(
                 "XT1018",
                 if hard {

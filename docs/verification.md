@@ -118,12 +118,20 @@ its findings as ordinary diagnostics at the claim's own span — a mismatch on t
 on the URL's line, each wording dated. Without `--verified`, the check is byte-for-byte what it always
 was.
 
+The replay reads the document, the record and the date, and asks nothing else. The date is the system
+clock's day in UTC, or the one `--now=2026-09-01` gives; a `--now` that is no date is refused with exit
+status 2. The freshness window is 30 days, or the length `--verify-max-age=90d` gives. With the same
+document, record, date and window the diagnostics are the same on any machine, so passing `--now` makes
+a replay repeatable on another day.
+
 Severity follows the gradual policy of the rest of the language, with the codes named so a reader can find
 them: `XT1018` for a verdict about the entry itself, `XT1019` for one about reaching an address, `XT1017`
 for a verdict older than the window, `XT1016` for a claim edited since it was verified. Of those only
 `XT1018` can reach the exit code, and only when the author opted in twice — the record passed with
 `--verified`, and the entry demanded by an explicit `@cite(k)` — and the verdict is `mismatch` or a
-`partial` whose difference is high severity, which today means the author list. Everything else —
+`partial` whose difference is high severity, which today means the author list, and the verdict is
+inside the freshness window. A verdict older than the window is still reported, as an advisory after the
+`XT1017` that gives its age: what a source said then does not stop the check now. Everything else —
 reachability, expiry, drift, a medium difference in year or pages, a mismatch on an entry no `@cite`
 demands — is advisory, and no advisory changes the exit code. `xtex build` never reads the record:
 the failure, when there is one, belongs to `xtex check --verified`. [`checking.md`](checking.md) §3 carries the rows. The WebAssembly surface exposes the same two calls

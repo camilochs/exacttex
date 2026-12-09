@@ -134,6 +134,99 @@ fn an_expired_verification_says_its_age_in_days() {
     );
 }
 
+/// A demanded key whose record was reached through its own DOI and whose
+/// author list differs: the finding that is a hard error when it is fresh.
+fn hard_partial(fetched_at: &str) -> VerificationRecord {
+    let mut partial = recorded(
+        "knuth1984",
+        "The TeXbook",
+        Verdict::Bibliographic(BibVerdict::Partial),
+        fetched_at,
+    );
+    partial.diffs.push(FieldDiff {
+        field: "authors".to_owned(),
+        in_document: "D. Knuth and A. Nobody".to_owned(),
+        in_source: "Donald E. Knuth".to_owned(),
+        severity: DiffSeverity::High,
+    });
+    VerificationRecord {
+        claims: vec![partial],
+    }
+}
+
+#[test]
+fn a_verdict_older_than_the_window_is_replayed_as_an_advisory() {
+    // Issue #329: the age was reported and the verdict still stopped the
+    // check, 123 days after the source had answered.
+    let (_, table, id) = table_and_sources();
+    let claims = [bib_claim(id, "knuth1984", "The TeXbook")];
+    let findings = run(&claims, &hard_partial(OLD), &table);
+    let codes: Vec<&str> = findings.iter().map(|f| f.code).collect();
+    assert_eq!(codes, ["XT1017", "XT1018"], "{findings:?}");
+    assert!(
+        findings.iter().all(|f| f.severity == Severity::Advisory),
+        "an old answer cannot stop the check: {findings:?}"
+    );
+    assert!(
+        findings[1].message.contains("authors differs"),
+        "the verdict still speaks: {}",
+        findings[1].message
+    );
+}
+
+#[test]
+fn an_old_mismatch_is_replayed_as_an_advisory() {
+    let (_, table, id) = table_and_sources();
+    let claims = [bib_claim(id, "knuth1984", "The TeXbook")];
+    let record = VerificationRecord {
+        claims: vec![recorded(
+            "knuth1984",
+            "The TeXbook",
+            Verdict::Bibliographic(BibVerdict::Mismatch),
+            OLD,
+        )],
+    };
+    let findings = run(&claims, &record, &table);
+    let codes: Vec<&str> = findings.iter().map(|f| f.code).collect();
+    assert_eq!(codes, ["XT1017", "XT1018"], "{findings:?}");
+    assert!(
+        findings.iter().all(|f| f.severity == Severity::Advisory),
+        "{findings:?}"
+    );
+}
+
+#[test]
+fn the_window_ends_after_its_last_day() {
+    // NOW is 2026-09-01 and the window is 30 days: a verdict of 2026-08-02
+    // is 30 days old and inside it, one of 2026-08-01 is 31 days old.
+    let (_, table, id) = table_and_sources();
+    let claims = [bib_claim(id, "knuth1984", "The TeXbook")];
+    let inside = run(&claims, &hard_partial("2026-08-02T12:00:00Z"), &table);
+    assert_eq!(inside.len(), 1, "{inside:?}");
+    assert_eq!(inside[0].code, "XT1018", "{inside:?}");
+    assert_eq!(inside[0].severity, Severity::Error, "{inside:?}");
+    let outside = run(&claims, &hard_partial("2026-08-01T12:00:00Z"), &table);
+    let codes: Vec<&str> = outside.iter().map(|f| f.code).collect();
+    assert_eq!(codes, ["XT1017", "XT1018"], "{outside:?}");
+    assert!(
+        outside.iter().all(|f| f.severity == Severity::Advisory),
+        "{outside:?}"
+    );
+}
+
+#[test]
+fn a_verdict_whose_date_cannot_be_read_cannot_stop_the_check() {
+    let (_, table, id) = table_and_sources();
+    let claims = [bib_claim(id, "knuth1984", "The TeXbook")];
+    let findings = run(&claims, &hard_partial("last Tuesday"), &table);
+    let codes: Vec<&str> = findings.iter().map(|f| f.code).collect();
+    assert_eq!(codes, ["XT1017", "XT1018"], "{findings:?}");
+    assert!(
+        findings.iter().all(|f| f.severity == Severity::Advisory),
+        "{findings:?}"
+    );
+}
+
 #[test]
 fn a_high_severity_diff_on_a_demanded_key_is_a_hard_error() {
     let (_, table, id) = table_and_sources();

@@ -100,6 +100,53 @@ fn the_record_aware_check_appends_dated_findings() {
 }
 
 #[test]
+fn a_record_older_than_the_window_replays_without_an_error() {
+    // Issue #329: the same record, replayed two days and 101 days after the
+    // source answered. Only the first can stop the check.
+    let record = VerificationRecord {
+        claims: vec![VerifiedClaim {
+            kind: ClaimKind::BibEntry,
+            target: "knuth1984".to_owned(),
+            fields: vec![
+                ("title".to_owned(), "The TeXbook".to_owned()),
+                ("author".to_owned(), "Donald E. Knuth".to_owned()),
+            ],
+            response_hash: "cafe".to_owned(),
+            source: "crossref-doi".to_owned(),
+            fetched_at: "2026-08-30T00:00:00Z".to_owned(),
+            verdict: Verdict::Bibliographic(BibVerdict::Mismatch),
+            diffs: Vec::new(),
+            failure_note: None,
+        }],
+    };
+    let written = write_record(&record);
+    let replayed_on = |now: &str| {
+        let mut input = Vec::new();
+        push_text(&mut input, now);
+        input.extend_from_slice(&30u32.to_le_bytes());
+        input.extend_from_slice(&u32::try_from(written.len()).expect("fits").to_le_bytes());
+        input.extend_from_slice(written.as_bytes());
+        input.extend_from_slice(&bundle(
+            "main.tex",
+            &[("main.tex", MAIN), ("refs.bib", BIB)],
+        ));
+        call(xtex_check_with_record, &input)
+    };
+
+    let fresh = replayed_on("2026-09-01T00:00:00Z");
+    assert!(fresh.contains("XT1018"), "{fresh}");
+    assert!(fresh.contains("\"error\""), "inside the window: {fresh}");
+    assert!(!fresh.contains("XT1017"), "{fresh}");
+
+    let old = replayed_on("2026-12-09T00:00:00Z");
+    assert!(old.contains("XT1017"), "the age is reported: {old}");
+    assert!(old.contains("101 days ago"), "{old}");
+    assert!(old.contains("XT1018"), "the verdict still replays: {old}");
+    assert!(old.contains("\"advisory\""), "as an advisory: {old}");
+    assert!(!old.contains("\"error\""), "and stops nothing: {old}");
+}
+
+#[test]
 fn an_empty_record_length_is_the_plain_check() {
     let mut input = Vec::new();
     push_text(&mut input, "2026-09-01T00:00:00Z");

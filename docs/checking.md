@@ -174,7 +174,7 @@ error.
 | `XT1012` | A sidecar record whose revision construct no longer exists | any |
 | `XT1013` | A sidecar that cannot be read, or that names a different document | any |
 | `XT1014` | An explicit inline construct (`@id`, a reference or citation command, `@import`) whose closing `)` is not found before line end | any |
-| `XT1018` | Under `--verified` only: a recorded verdict of `mismatch`, or a `partial` whose difference is high severity, on an entry that an `@cite(k)` demands — and only when the record was reached through an identifier the entry declares (a DOI), never through a text search | `Citation` |
+| `XT1018` | Under `--verified` only: a recorded verdict of `mismatch`, or a `partial` whose difference is high severity, on an entry that an `@cite(k)` demands — and only when the record was reached through an identifier the entry declares (a DOI), never through a text search, and while the verdict is inside the freshness window | `Citation` |
 | `XT1020` | An entity-kind word immediately before a reference construct names class A, and the target's known class is B, A ≠ B | both known |
 | `XT1021` | A revision construct (`@add`, `@del`, `@sub`, `@note`) that closed its `(` and opened no body, or a `@sub` whose body has no `->` at the top level, or more than one; the message says which | any |
 
@@ -193,18 +193,22 @@ Two properties hold across the whole table and are tested as properties, not as 
    silence.
 
 `XT1018` is the only row that depends on a file outside the document, and it is the one row with a double
-opt-in. All three conditions must hold together:
+opt-in. Every one of these conditions must hold:
 
 - the record exists and the author passed `--verified` (without the flag the check is byte-for-byte what it
   always was);
 - the entry is demanded by an explicit `@cite(k)`, never by a plain `\cite{k}`;
 - the recorded verdict is `mismatch` — the source answers with a different work — or `partial` with a
-  high-severity difference, which today means the author list.
+  high-severity difference, which today means the author list;
+- the record was reached through an identifier the entry declares (a DOI), not through a search by title;
+- the verdict is inside the freshness window: 30 days counted from the day the source answered, or the
+  length `--verify-max-age` gives. Past it the verdict is still reported, as an advisory, because what a
+  source said then does not stop the check now.
 
 Everything else the record can say is advisory and cannot change the exit code: a dead address, an address
-that answered from elsewhere, an entry the verifier could not settle, a verdict older than the window, an
-entry edited since it was verified, and a `partial` whose differences are all medium (year, pages, venue).
-The same is true of a `mismatch` on an entry no `@cite` demands.
+that answered from elsewhere, an entry the verifier could not settle, a verdict older than the window
+whatever it says, an entry edited since it was verified, and a `partial` whose differences are all medium
+(year, pages, venue). The same is true of a `mismatch` on an entry no `@cite` demands.
 
 This is the gradual policy applied to the world outside the document, and it is deliberate: a `.tex` file
 renamed to `.xtex` can never fail because of the network, and the hard error is reserved for the case
@@ -275,8 +279,8 @@ The class of things that are advisory and not errors:
 | `XT2009` | A `@ref` to a name that no `@id` declares, when the label inventory is unavailable (§8): recognition stopped before the end of a file (`XT2008`), the `label` option of a listing could not be read, or a file named by `\input` or `\include` could not be opened or has a computed name. A `\label` the inventory could not read may declare the name, so it is called neither absent nor present; the advisory names the cause, so that every annotated reference is either checked or reported as unchecked | by default |
 | `XT1015` | Under `--verified`: the record itself cannot be read, so nothing in it is replayed | by default |
 | `XT1016` | Under `--verified`: the claim was edited after it was verified, so the recorded verdict no longer speaks for it | by default |
-| `XT1017` | Under `--verified`: the verdict is older than the window, or carries a date that cannot be read | by default |
-| `XT1018` | Under `--verified`: the verdicts of the hard-error row, where no `@cite` demands the entry, where the differences are all medium — a year, a page range, a venue — or where the row was found by search (`crossref-query`): a row the verifier guessed at may be another work, and the message says so | by default |
+| `XT1017` | Under `--verified`: the verdict is older than the window, or carries a date that cannot be read. What the verdict says is reported after it as it would be inside the window, except that it cannot be a hard error | by default |
+| `XT1018` | Under `--verified`: the verdicts of the hard-error row, where no `@cite` demands the entry, where the differences are all medium — a year, a page range, a venue — or where the row was found by search (`crossref-query`): a row the verifier guessed at may be another work, and the message says so. A verdict of the hard-error row that is older than the window, or whose date cannot be read, is here too, with `XT1017` on the same entry saying which | by default |
 | `XT1019` | Under `--verified`: the verifier could not settle the entry, an address did not answer, or an address answered from somewhere else | by default |
 | — | An unresolved `\ref` or `\cite` written in plain LaTeX | `--strict-tex` |
 | — | A `\label` in an opaque region that appears to collide with an `@id` | `--strict-tex` |

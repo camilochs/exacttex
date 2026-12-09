@@ -567,8 +567,15 @@ fn check_command(args: &[String]) -> ExitCode {
         .collect();
     if inputs.len() != 1 {
         eprintln!(
-            "usage: xtex check [--json] [--strict-tex] [--original] [--verified[=record]] [--verify-max-age=30d] <file.xtex>"
+            "usage: xtex check [--json] [--strict-tex] [--original] [--verified[=record]] [--verify-max-age=30d] [--now=2026-09-01] <file.xtex>"
         );
+        return ExitCode::from(2);
+    }
+    // The date decides whether a verdict is inside the window. One that
+    // cannot be read would put every verdict outside it, and a mistyped
+    // `--now` would then stop nothing, so it is refused here (#329).
+    if xtex_core::verification::civil_days(&now).is_none() {
+        eprintln!("error: `--now` takes a date such as 2026-09-01, and `{now}` is not one");
         return ExitCode::from(2);
     }
     let record_bytes = if verified {
