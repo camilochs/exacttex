@@ -2,13 +2,16 @@
 
 `numbers.py` computes every count the paper prints, from the result files in the folders beside this
 one, and writes `numbers.json`: one entry per count, with its value, the text that is printed and the
-files it was computed from. The `numbers.json` in this folder is the file the paper was built from.
+files it was computed from. It writes the same counts as LaTeX definitions in `numbers.tex`. The
+`numbers.json` in this folder is the file the paper was built from.
 
 ## Running it
 
+From the root of the repository:
+
 ```sh
 git fetch origin '+refs/pull/*/head:refs/remotes/pull/*'
-python3 tests/experiments/numbers/numbers.py
+python3 tests/experiments/numbers/numbers.py                  # ends with: 3033 keys, 0 pending
 git status --short tests/experiments/numbers/numbers.json     # prints nothing: the file is unchanged
 ```
 
@@ -36,7 +39,7 @@ commit is the head of its pull request, and the script reads the time from there
 | `evidence/` | three censuses of the reserved sequences in the papers of batches one to three, the script that wrote them, and the log of the erasure probes |
 
 `corpus-200/bin/` holds the five binaries whose hashes the script reads, each built from the commit
-its name carries; `corpus-200/bin/README.md` says how.
+its name carries; [`../corpus-200/bin/README.md`](../corpus-200/bin/README.md) says how.
 
 ## Checked
 
