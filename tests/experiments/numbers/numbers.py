@@ -961,9 +961,9 @@ if "arb.b67.err.latex.confirms" in K and "b67.error.all" in K:
     put_share("b67.precision.latexonly", K["arb.b67.err.latex.confirms"]["value"], K["b67.error.all"]["value"], K["arb.b67.err.latex.confirms"]["source"])
 
 # ------------------------------------------------------------------ write
-json.dump(dict(keys=K, pending=PENDING), open(OUT / "numbers.json", "w"), indent=1, sort_keys=True, ensure_ascii=False)
+json.dump(dict(keys=K, pending=PENDING), open(OUT / "numbers.json", "w", encoding="utf-8", newline="\n"), indent=1, sort_keys=True, ensure_ascii=False)
 esc = lambda s: str(s).replace("\\", r"\textbackslash{}").replace("_", r"\_").replace("%", r"\%").replace("&", r"\&").replace("#", r"\#")
-with open(OUT / "numbers.tex", "w") as f:
+with open(OUT / "numbers.tex", "w", encoding="utf-8", newline="\n") as f:
     f.write("% Written by numbers.py for a test build; \\result{key} prints the text of the key.\n")
     for k in sorted(K): f.write("\\expandafter\\def\\csname R@%s\\endcsname{%s}\n" % (k, esc(K[k]["text"]).replace(",", "{,}") if isinstance(K[k]["value"], int) and not isinstance(K[k]["value"], bool) else esc(K[k]["text"])))
 print(f"{len(K)} keys, {len(PENDING)} pending -> numbers.json, numbers.tex")
