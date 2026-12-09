@@ -1,0 +1,578 @@
+paper,cls,planted,sites,note,skip,xtex_stopped,xtex_reported,xtex_codes,naive,naive_kinds,latexmk,latexmk_exit,latexmk_pdf,latexmk_named
+1607.08116,*,,,,the check refuses the adopted paper,,,,,,,,,
+1602.02296,clean,,,,,,,,,,,0,True,
+1602.02296,A1-broken-ref,sec:preworkshop__ghost,WSSSPE3_review.xtex:230,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: sec:preworkshop__ghost
+1602.02296,A2-missing-cite,WSSSPE1-pre-report__ghost,WSSSPE3_review.xtex:182,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: WSSSPE1-pre-report__ghost
+1602.02296,A3-duplicate-id,sec:intro,WSSSPE3_review.xtex:175;WSSSPE3_review.xtex:242,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: sec:intro
+1602.02296,A4-wrong-class,,,no plant site,no plant site,,,,,,,,,
+1602.02296,A5-missing-figure,fig:planted_missing,WSSSPE3_review.xtex:176,,,True,True,XT1006,False,,True,12,,
+1602.02296,A6-invalid-unit,,,no image file in the paper,no image file in the paper,,,,,,,,,
+1602.02296,A7-wrong-word,sec:orgcom,WSSSPE3_review.xtex:234,Appendix->Figure,,True,True,XT1020,True,prose word against class,False,0,,
+1510.06480,clean,,,,,,,,,,,12,True,
+1510.06480,A1-broken-ref,structure__ghost,ICC_Final.xtex:93,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: structure__ghost
+1510.06480,A2-missing-cite,jsacd2d__ghost,ICC_Final.xtex:72,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: jsacd2d__ghost
+1510.06480,A3-duplicate-id,sec:system,ICC_Final.xtex:90;ICC_Final.xtex:71,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: sec:system
+1510.06480,A4-wrong-class,,,no plant site,no plant site,,,,,,,,,
+1510.06480,A5-missing-figure,fig:planted_missing,ICC_Final.xtex:72,,,True,True,XT1006,False,,True,12,,
+1510.06480,A6-invalid-unit,fig:planted_unit,ICC_Final.xtex:72,,,True,True,XT1007,False,,True,12,,
+1510.06480,A7-wrong-word,structure,ICC_Final.xtex:93,Fig.->Tab.,,True,True,XT1020,True,prose word against class,False,12,,
+1807.02299,clean,,,,,,,,,,,0,True,
+1807.02299,A1-broken-ref,,,no plant site,no plant site,,,,,,,,,
+1807.02299,A2-missing-cite,,,no plant site,no plant site,,,,,,,,,
+1807.02299,A3-duplicate-id,,,no plant site,no plant site,,,,,,,,,
+1807.02299,A4-wrong-class,,,no plant site,no plant site,,,,,,,,,
+1807.02299,A5-missing-figure,,,no plant site,no plant site,,,,,,,,,
+1807.02299,A6-invalid-unit,,,no plant site,no plant site,,,,,,,,,
+1807.02299,A7-wrong-word,,,no plant site,no plant site,,,,,,,,,
+1805.02769,clean,,,,,,,,,,,0,True,
+1805.02769,A1-broken-ref,tab:chlg-reqt__ghost,2018-RE-TReqs.xtex:161,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: tab:chlg-reqt__ghost
+1805.02769,A2-missing-cite,heikkila2015mapping__ghost,2018-RE-TReqs.xtex:54,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: heikkila2015mapping__ghost
+1805.02769,A3-duplicate-id,,,no plant site,no plant site,,,,,,,,,
+1805.02769,A4-wrong-class,fig:planted_wrongclass,tab-chlg-reqt.xtex:2,table float at lines 2-113 converted to a \table block; original id tab:chlg-reqt; references renamed: 2,,False,True,XT2007,True,prefix against class,False,0,,
+1805.02769,A5-missing-figure,fig:planted_missing,2018-RE-TReqs.xtex:53,,,True,True,XT1006,False,,True,12,,
+1805.02769,A6-invalid-unit,,,no image file in the paper,no image file in the paper,,,,,,,,,
+1805.02769,A7-wrong-word,tab:chlg-reqt,2018-RE-TReqs.xtex:161,Table->Figure,,True,True,XT1020,True,prose word against class,False,0,,
+1605.04477,clean,,,,,,,,,,,0,True,
+1605.04477,A1-broken-ref,sec:preliminaries__ghost,introduction.xtex:26,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: sec:preliminaries__ghost
+1605.04477,A2-missing-cite,DBLP:conf/icse/GordonHNR14__ghost,introduction.xtex:3,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: DBLP:conf/icse/GordonHNR14__ghost
+1605.04477,A3-duplicate-id,sec:preliminaries,main.xtex:28;main.xtex:25,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: sec:preliminaries
+1605.04477,A4-wrong-class,,,no plant site,no plant site,,,,,,,,,
+1605.04477,A5-missing-figure,fig:planted_missing,main.xtex:26,graphicx not loaded explicitly in the root,,True,True,XT1006,False,,True,12,,
+1605.04477,A6-invalid-unit,fig:planted_unit,main.xtex:26,graphicx not loaded explicitly in the root,,True,True,XT1007,False,,True,12,,
+1605.04477,A7-wrong-word,sec:preliminaries,introduction.xtex:26,Section->Figure,,True,True,XT1020,True,prose word against class,False,0,,
+1806.08741,*,,,,the check refuses the adopted paper,,,,,,,,,
+1705.02607,clean,,,,,,,,,,,0,True,
+1705.02607,A1-broken-ref,sec:preworkshop__ghost,WSSSPE4_report.xtex:294,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: sec:preworkshop__ghost
+1705.02607,A2-missing-cite,WSSSPE1-pre-report__ghost,WSSSPE4_report.xtex:199,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: WSSSPE1-pre-report__ghost
+1705.02607,A3-duplicate-id,sec:intro,WSSSPE4_report.xtex:190;WSSSPE4_report.xtex:305,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: sec:intro
+1705.02607,A4-wrong-class,fig:planted_wrongclass,survey_details.xtex:7,table float at lines 7-44 converted to a \table block; original id tab:survey_program; references renamed: 1,,False,True,XT2007,True,prefix against class,False,0,,
+1705.02607,A5-missing-figure,fig:planted_missing,WSSSPE4_report.xtex:191,,,True,True,XT1006,False,,True,12,,
+1705.02607,A6-invalid-unit,fig:planted_unit,WSSSPE4_report.xtex:191,,,True,True,XT1007,False,,True,12,,
+1705.02607,A7-wrong-word,sec:papers,WSSSPE4_report.xtex:426,Section->Figure,,True,True,XT1020,True,prose word against class,False,0,,
+1701.08676,clean,,,,,,,,,,,12,True,
+1701.08676,A1-broken-ref,sec:model__ghost,intro.xtex:20,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: sec:model__ghost
+1701.08676,A2-missing-cite,tc__ghost,intro.xtex:4,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: tc__ghost
+1701.08676,A3-duplicate-id,sec:model,model.xtex:1;model.xtex:28,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: sec:model
+1701.08676,A4-wrong-class,,,no plant site,no plant site,,,,,,,,,
+1701.08676,A5-missing-figure,fig:planted_missing,intro.xtex:2,,,True,True,XT1006,False,,True,12,,
+1701.08676,A6-invalid-unit,fig:planted_unit,intro.xtex:2,,,True,True,XT1007,False,,True,12,,
+1701.08676,A7-wrong-word,fig:eq-set,model.xtex:147,Fig.->Tab.,,True,True,XT1020,True,prose word against class,False,12,,
+1807.07676,clean,,,,,,,,,,,0,True,
+1807.07676,A1-broken-ref,fig:mapkrq1__ghost,BLIZZARD-ICSE2018-Poster.xtex:385,,,True,True,XT1003,True,declared nowhere,False,12,,
+1807.07676,A2-missing-cite,buglocator__ghost,BLIZZARD-ICSE2018-Poster.xtex:294,,,True,True,XT1005,True,key in no bibliography,False,12,,
+1807.07676,A3-duplicate-id,fig:mapkrq1,BLIZZARD-ICSE2018-Poster.xtex:334;BLIZZARD-ICSE2018-Poster.xtex:293,,,True,True,XT1001;XT1020;XT2007,True,declared twice;prefix against class;prose word against class,True,12,,duplicate label: fig:mapkrq1
+1807.07676,A4-wrong-class,,,no plant site,no plant site,,,,,,,,,
+1807.07676,A5-missing-figure,fig:planted_missing,BLIZZARD-ICSE2018-Poster.xtex:294,,,True,True,XT1006,False,,True,12,,
+1807.07676,A6-invalid-unit,fig:planted_unit,BLIZZARD-ICSE2018-Poster.xtex:294,,,True,True,XT1007,False,,True,12,,
+1807.07676,A7-wrong-word,fig:mapkrq1,BLIZZARD-ICSE2018-Poster.xtex:385,Fig.->Tab.,,True,True,XT1020,True,prose word against class,False,0,,
+1807.08137,*,,,,the check refuses the adopted paper,,,,,,,,,
+1807.08142,clean,,,,,,,,,,,0,True,
+1807.08142,A1-broken-ref,attacks__ghost,Battleships.xtex:74,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: attacks__ghost
+1807.08142,A2-missing-cite,wiki:battleships__ghost,Battleships.xtex:61,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: wiki:battleships__ghost
+1807.08142,A3-duplicate-id,Intro,Battleships.xtex:60;Battleships.xtex:115,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: Intro
+1807.08142,A4-wrong-class,fig:planted_wrongclass,Battleships.xtex:415,table float at lines 415-430 converted to a \table block; original id Types; references renamed: 1,,False,True,XT2007,True,prefix against class,False,0,,
+1807.08142,A5-missing-figure,fig:planted_missing,Battleships.xtex:61,graphicx not loaded explicitly in the root,,True,True,XT1006,False,,True,12,,
+1807.08142,A6-invalid-unit,fig:planted_unit,Battleships.xtex:61,graphicx not loaded explicitly in the root,,True,True,XT1007,False,,True,12,,
+1807.08142,A7-wrong-word,attacks,Battleships.xtex:74,Section->Figure,,True,True,XT1020,True,prose word against class,False,0,,
+1807.01961,clean,,,,,,,,,,,0,True,
+1807.01961,A1-broken-ref,sec:experiments__ghost,Bajgar2018_ABoonForEvaluatingArchitecturePerformance_ICML2018.xtex:237,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: sec:experiments__ghost
+1807.01961,A2-missing-cite,popper1959logic__ghost,Bajgar2018_ABoonForEvaluatingArchitecturePerformance_ICML2018.xtex:248,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: popper1959logic__ghost
+1807.01961,A3-duplicate-id,sec:intro-bestsinglemodel,Bajgar2018_ABoonForEvaluatingArchitecturePerformance_ICML2018.xtex:228;Bajgar2018_ABoonForEvaluatingArchitecturePerformance_ICML2018.xtex:165,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: sec:intro-bestsinglemodel
+1807.01961,A4-wrong-class,,,no plant site,no plant site,,,,,,,,,
+1807.01961,A5-missing-figure,fig:planted_missing,Bajgar2018_ABoonForEvaluatingArchitecturePerformance_ICML2018.xtex:166,,,True,True,XT1006,False,,True,12,,
+1807.01961,A6-invalid-unit,fig:planted_unit,Bajgar2018_ABoonForEvaluatingArchitecturePerformance_ICML2018.xtex:166,,,True,True,XT1007,False,,True,12,,
+1807.01961,A7-wrong-word,sec:experiments,Bajgar2018_ABoonForEvaluatingArchitecturePerformance_ICML2018.xtex:237,Section->Figure,,True,True,XT1020,True,prose word against class,False,0,,
+1807.08149,clean,,,,,,,,,,,12,True,
+1807.08149,A1-broken-ref,,,no plant site,no plant site,,,,,,,,,
+1807.08149,A2-missing-cite,uk-survey__ghost,citation.xtex:75,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: uk-survey__ghost
+1807.08149,A3-duplicate-id,,,no plant site,no plant site,,,,,,,,,
+1807.08149,A4-wrong-class,,,no plant site,no plant site,,,,,,,,,
+1807.08149,A5-missing-figure,fig:planted_missing,citation.xtex:72,,,True,True,XT1006,False,,True,12,,
+1807.08149,A6-invalid-unit,,,no image file in the paper,no image file in the paper,,,,,,,,,
+1807.08149,A7-wrong-word,,,no plant site,no plant site,,,,,,,,,
+1807.02257,clean,,,,,,,,,,,0,True,
+1807.02257,A1-broken-ref,fig:query__ghost,eccv2018submission.xtex:84,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: fig:query__ghost
+1807.02257,A2-missing-cite,DBLP:journals/corr/LinMBHPRDZ14__ghost,eccv2018submission.xtex:84,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: DBLP:journals/corr/LinMBHPRDZ14__ghost
+1807.02257,A3-duplicate-id,fig:query,eccv2018submission.xtex:81;eccv2018submission.xtex:72,,,True,True,XT1001;XT1020;XT2007,True,declared twice;prefix against class;prose word against class,True,12,,duplicate label: fig:query
+1807.02257,A4-wrong-class,,,no plant site,no plant site,,,,,,,,,
+1807.02257,A5-missing-figure,fig:planted_missing,eccv2018submission.xtex:73,,,True,True,XT1006,False,,True,12,,
+1807.02257,A6-invalid-unit,fig:planted_unit,eccv2018submission.xtex:73,,,True,True,XT1007,False,,True,12,,
+1807.02257,A7-wrong-word,fig:query,eccv2018submission.xtex:84,Fig.->Tab.,,True,True,XT1020,True,prose word against class,False,0,,
+1807.07964,clean,,,,,,,,,,,0,True,
+1807.07964,A1-broken-ref,fig:sample_squad__ghost,Sentence_gate.xtex:75,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: fig:sample_squad__ghost
+1807.07964,A2-missing-cite,xiong2017dynamic__ghost,Sentence_gate.xtex:81,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: xiong2017dynamic__ghost
+1807.07964,A3-duplicate-id,fig:sample_squad,Sentence_gate.xtex:79;Sentence_gate.xtex:74,,,True,True,XT1001;XT1020;XT2007,True,declared twice;prefix against class;prose word against class,True,12,,duplicate label: fig:sample_squad
+1807.07964,A4-wrong-class,,,no plant site,no plant site,,,,,,,,,
+1807.07964,A5-missing-figure,fig:planted_missing,Sentence_gate.xtex:75,,,True,True,XT1006,False,,True,12,,
+1807.07964,A6-invalid-unit,fig:planted_unit,Sentence_gate.xtex:75,,,True,True,XT1007,False,,True,12,,
+1807.07964,A7-wrong-word,fig:sample_squad,Sentence_gate.xtex:75,Figure->Table,,True,True,XT1020,True,prose word against class,False,0,,
+1810.02683,clean,,,,,,,,,,,0,True,
+1810.02683,A1-broken-ref,eq:cycle__ghost,samplepaper3.xtex:103,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: eq:cycle__ghost
+1810.02683,A2-missing-cite,ozarslan2013mean__ghost,samplepaper3.xtex:53,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: ozarslan2013mean__ghost
+1810.02683,A3-duplicate-id,sec:pagestyle,samplepaper3.xtex:118;samplepaper3.xtex:51,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: sec:pagestyle
+1810.02683,A4-wrong-class,fig:planted_wrongclass,samplepaper3.xtex:132,table float at lines 132-144 converted to a \table block; original id experiments; references renamed: 1,,False,True,XT2007,True,prefix against class,False,0,,
+1810.02683,A5-missing-figure,fig:planted_missing,samplepaper3.xtex:52,,,True,True,XT1006,False,,True,12,,
+1810.02683,A6-invalid-unit,fig:planted_unit,samplepaper3.xtex:52,,,True,True,XT1007,False,,True,12,,
+1810.02683,A7-wrong-word,eq:cycle,samplepaper3.xtex:103,Equation->Figure,,False,False,,True,prose word against class,False,0,,
+1802.06271,clean,,,,,,,,,,,0,True,
+1802.06271,A1-broken-ref,tab:shortcut__ghost,sample-acmsmall.xtex:177,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: tab:shortcut__ghost
+1802.06271,A2-missing-cite,Hesse03__ghost,sample-acmsmall.xtex:94,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: Hesse03__ghost
+1802.06271,A3-duplicate-id,tab:shortcut,sample-acmsmall.xtex:193;sample-acmsmall.xtex:137,,,True,True,XT1001;XT1020;XT2007,True,declared twice;prefix against class;prose word against class,True,12,,duplicate label: tab:shortcut
+1802.06271,A4-wrong-class,,,no plant site,no plant site,,,,,,,,,
+1802.06271,A5-missing-figure,fig:planted_missing,sample-acmsmall.xtex:138,graphicx not loaded explicitly in the root,,True,True,XT1006,False,,True,12,,
+1802.06271,A6-invalid-unit,,,no image file in the paper,no image file in the paper,,,,,,,,,
+1802.06271,A7-wrong-word,tab:shortcut,sample-acmsmall.xtex:177,Table->Figure,,True,True,XT1020,True,prose word against class,False,0,,
+1807.08242,clean,,,,,,,,,,,0,True,
+1807.08242,A1-broken-ref,Primer__ghost,arxiv.xtex:132,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: Primer__ghost
+1807.08242,A2-missing-cite,HofmannJ03__ghost,arxiv.xtex:89,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: HofmannJ03__ghost
+1807.08242,A3-duplicate-id,Splaying,arxiv.xtex:139;arxiv.xtex:87,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: Splaying
+1807.08242,A4-wrong-class,,,no plant site,no plant site,,,,,,,,,
+1807.08242,A5-missing-figure,fig:planted_missing,arxiv.xtex:88,,,True,True,XT1006,False,,True,12,,
+1807.08242,A6-invalid-unit,fig:planted_unit,arxiv.xtex:88,,,True,True,XT1007,False,,True,12,,
+1807.08242,A7-wrong-word,Primer,arxiv.xtex:132,Section->Figure,,True,True,XT1020,True,prose word against class,False,0,,
+1905.07581,*,,,,the check refuses the adopted paper,,,,,,,,,
+1702.04164,clean,,,,,,,,,,,12,True,
+1702.04164,A1-broken-ref,s:main__ghost,paper.xtex:142,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: s:main__ghost
+1702.04164,A2-missing-cite,SahniG76__ghost,paper.xtex:134,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: SahniG76__ghost
+1702.04164,A3-duplicate-id,s:preliminaries,paper.xtex:170;paper.xtex:118,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: s:preliminaries
+1702.04164,A4-wrong-class,fig:planted_wrongclass,paper.xtex:652,table float at lines 652-680 converted to a \table block; original id fig:detailedlocalsearch; references renamed: 1,,False,True,XT2007,True,prefix against class,False,12,,
+1702.04164,A5-missing-figure,fig:planted_missing,paper.xtex:119,,,True,True,XT1006,False,,True,12,,
+1702.04164,A6-invalid-unit,fig:planted_unit,paper.xtex:119,,,True,True,XT1007,False,,True,12,,
+1702.04164,A7-wrong-word,s:main,paper.xtex:142,Section->Figure,,False,False,,True,prose word against class,False,12,,
+1906.09490,*,,,,the check refuses the adopted paper,,,,,,,,,
+1810.06455,clean,,,,,,,,,,,0,True,
+1810.06455,A1-broken-ref,tab:IXI__ghost,root.xtex:59,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: tab:IXI__ghost
+1810.06455,A2-missing-cite,Poldrack2014__ghost,root.xtex:51,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: Poldrack2014__ghost
+1810.06455,A3-duplicate-id,tab:IXI,root.xtex:74;root.xtex:50,,,True,True,XT1001;XT1020;XT2007,True,declared twice;prefix against class;prose word against class,True,12,,duplicate label: tab:IXI
+1810.06455,A4-wrong-class,fig:planted_wrongclass,root.xtex:62,table float at lines 62-75 converted to a \table block; original id tab:IXI; references renamed: 1,,False,True,XT2007,True,prefix against class,False,0,,
+1810.06455,A5-missing-figure,fig:planted_missing,root.xtex:51,,,True,True,XT1006,False,,True,12,,
+1810.06455,A6-invalid-unit,fig:planted_unit,root.xtex:51,,,True,True,XT1007,False,,True,12,,
+1810.06455,A7-wrong-word,tab:IXI,root.xtex:59,Table->Figure,,True,True,XT1020,True,prose word against class,False,0,,
+1903.00087,clean,,,,,,,,,,,0,True,
+1903.00087,A1-broken-ref,mu__ghost,main.xtex:82,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: mu__ghost
+1903.00087,A2-missing-cite,bls__ghost,main.xtex:41,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: bls__ghost
+1903.00087,A3-duplicate-id,mu,main.xtex:83;main.xtex:27,,,True,True,XT1001;XT1020,True,declared twice;prose word against class,True,12,,duplicate label: mu
+1903.00087,A4-wrong-class,fig:planted_wrongclass,main.xtex:146,table float at lines 146-212 converted to a \table block; original id BL; references renamed: 1,,False,True,XT2007,True,prefix against class,False,0,,
+1903.00087,A5-missing-figure,fig:planted_missing,main.xtex:28,,,True,True,XT1006,False,,True,12,,
+1903.00087,A6-invalid-unit,fig:planted_unit,main.xtex:28,,,True,True,XT1007,False,,True,12,,
+1903.00087,A7-wrong-word,mu,main.xtex:82,Equation->Figure,,True,True,XT1020,True,prose word against class,False,0,,
+1905.10101,clean,,,,,,,,,,,0,True,
+1905.10101,A1-broken-ref,PI__ghost,ijcai19-lin-exp-11.xtex:144,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: PI__ghost
+1905.10101,A2-missing-cite,khosravi2011lower__ghost,ijcai19-lin-exp-11.xtex:135,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: khosravi2011lower__ghost
+1905.10101,A3-duplicate-id,PI,ijcai19-lin-exp-11.xtex:139;ijcai19-lin-exp-11.xtex:133,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: PI
+1905.10101,A4-wrong-class,fig:planted_wrongclass,ijcai19-lin-exp-11.xtex:391,table float at lines 391-426 converted to a \table block; original id tab:data; references renamed: 1,,False,True,XT2007,True,prefix against class,False,0,,
+1905.10101,A5-missing-figure,fig:planted_missing,ijcai19-lin-exp-11.xtex:134,,,True,True,XT1006,False,,True,12,,
+1905.10101,A6-invalid-unit,fig:planted_unit,ijcai19-lin-exp-11.xtex:134,,,True,True,XT1007,False,,True,12,,
+1905.10101,A7-wrong-word,,,no plant site,no plant site,,,,,,,,,
+1907.08687,clean,,,,,,,,,,,0,True,
+1907.08687,A1-broken-ref,fig:longtail__ghost,ISMIR2019_LocalMusicPlaylists.xtex:127,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: fig:longtail__ghost
+1907.08687,A2-missing-cite,schedl2018current__ghost,ISMIR2019_LocalMusicPlaylists.xtex:109,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: schedl2018current__ghost
+1907.08687,A3-duplicate-id,sec:intro,ISMIR2019_LocalMusicPlaylists.xtex:105;ISMIR2019_LocalMusicPlaylists.xtex:126,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: sec:intro
+1907.08687,A4-wrong-class,fig:planted_wrongclass,ISMIR2019_LocalMusicPlaylists.xtex:243,table float at lines 243-264 converted to a \table block; original id table::summary; references renamed: 1,,False,True,XT2007,True,prefix against class,False,0,,
+1907.08687,A5-missing-figure,fig:planted_missing,ISMIR2019_LocalMusicPlaylists.xtex:106,,,True,True,XT1006,False,,True,12,,
+1907.08687,A6-invalid-unit,fig:planted_unit,ISMIR2019_LocalMusicPlaylists.xtex:106,,,True,True,XT1007,False,,True,12,,
+1907.08687,A7-wrong-word,fig:longtail,ISMIR2019_LocalMusicPlaylists.xtex:127,Figure->Table,,True,True,XT1020,True,prose word against class,False,0,,
+1907.08657,clean,,,,,,,,,,,12,True,
+1907.08657,A1-broken-ref,eq:rat__ghost,ms.xtex:299,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: eq:rat__ghost
+1907.08657,A2-missing-cite,Ai:2018__ghost,ms.xtex:118,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: Ai:2018__ghost
+1907.08657,A3-duplicate-id,sec:na,ms.xtex:262;ms.xtex:110,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: sec:na
+1907.08657,A4-wrong-class,fig:planted_wrongclass,ms.xtex:421,table float at lines 421-431 converted to a \table block; original id tab:smooth; references renamed: 1,,False,True,XT2007,True,prefix against class,False,12,,
+1907.08657,A5-missing-figure,fig:planted_missing,ms.xtex:111,graphicx not loaded explicitly in the root,,True,True,XT1006,False,,True,12,,
+1907.08657,A6-invalid-unit,fig:planted_unit,ms.xtex:111,graphicx not loaded explicitly in the root,,True,True,XT1007,False,,True,12,,
+1907.08657,A7-wrong-word,,,no plant site,no plant site,,,,,,,,,
+1907.08820,clean,,,,,,,,,,,12,True,
+1907.08820,A1-broken-ref,,,no plant site,no plant site,,,,,,,,,
+1907.08820,A2-missing-cite,church1936some__ghost,01-introduction.xtex:32,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: church1936some__ghost
+1907.08820,A3-duplicate-id,,,no plant site,no plant site,,,,,,,,,
+1907.08820,A4-wrong-class,,,no plant site,no plant site,,,,,,,,,
+1907.08820,A5-missing-figure,fig:planted_missing,ms.xtex:84,graphicx not loaded explicitly in the root,,True,True,XT1006,False,,True,12,,
+1907.08820,A6-invalid-unit,,,no image file in the paper,no image file in the paper,,,,,,,,,
+1907.08820,A7-wrong-word,,,no plant site,no plant site,,,,,,,,,
+1907.08896,clean,,,,,,,,,,,0,True,
+1907.08896,A1-broken-ref,sec:SystemModel__ghost,MainDoc.xtex:107,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: sec:SystemModel__ghost
+1907.08896,A2-missing-cite,kaur2018edge__ghost,MainDoc.xtex:86,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: kaur2018edge__ghost
+1907.08896,A3-duplicate-id,sec:SystemModel,MainDoc.xtex:109;MainDoc.xtex:84,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: sec:SystemModel
+1907.08896,A4-wrong-class,fig:planted_wrongclass,MainDoc.xtex:348,table float at lines 348-371 converted to a \table block; original id tb:ComparisionAuthentication; references renamed: ,,False,True,XT2007,True,prefix against class,False,0,,
+1907.08896,A5-missing-figure,fig:planted_missing,MainDoc.xtex:85,,,True,True,XT1006,False,,True,12,,
+1907.08896,A6-invalid-unit,fig:planted_unit,MainDoc.xtex:85,,,True,True,XT1007,False,,True,12,,
+1907.08896,A7-wrong-word,sec:SystemModel,MainDoc.xtex:107,Section->Figure,,True,True,XT1020,True,prose word against class,False,0,,
+1907.08898,clean,,,,,,,,,,,0,True,
+1907.08898,A1-broken-ref,sec:SystemModel__ghost,MainDoc.xtex:95,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: sec:SystemModel__ghost
+1907.08898,A2-missing-cite,diao2015privacy__ghost,MainDoc.xtex:77,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: diao2015privacy__ghost
+1907.08898,A3-duplicate-id,sec:SystemModel,MainDoc.xtex:98;MainDoc.xtex:73,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: sec:SystemModel
+1907.08898,A4-wrong-class,fig:planted_wrongclass,MainDoc.xtex:282,table float at lines 282-305 converted to a \table block; original id tb:ComparisionAuthentication; references renamed: ,,False,True,XT2007,True,prefix against class,False,0,,
+1907.08898,A5-missing-figure,fig:planted_missing,MainDoc.xtex:74,,,True,True,XT1006,False,,True,12,,
+1907.08898,A6-invalid-unit,fig:planted_unit,MainDoc.xtex:74,,,True,True,XT1007,False,,True,12,,
+1907.08898,A7-wrong-word,sec:SystemModel,MainDoc.xtex:95,Section->Figure,,True,True,XT1020,True,prose word against class,False,0,,
+1907.08874,clean,,,,,,,,,,,0,True,
+1907.08874,A1-broken-ref,sec:app-proofs__ghost,sections/3-prelim.xtex:26,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: sec:app-proofs__ghost
+1907.08874,A2-missing-cite,ross2011reduction__ghost,root.xtex:82,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: ross2011reduction__ghost
+1907.08874,A3-duplicate-id,sec:intro,sections/1-intro.xtex:2;sections/1-intro.xtex:1,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: sec:intro
+1907.08874,A4-wrong-class,fig:planted_wrongclass,sections/7-exp.xtex:111,table float at lines 111-135 converted to a \table block; original id tb:acc; references renamed: 1,,False,True,XT2007,True,prefix against class,False,0,,
+1907.08874,A5-missing-figure,fig:planted_missing,sections/1-intro.xtex:2,,,True,True,XT1006,False,,True,12,,
+1907.08874,A6-invalid-unit,fig:planted_unit,sections/1-intro.xtex:2,,,True,True,XT1007,False,,True,12,,
+1907.08874,A7-wrong-word,sec:app-proofs,sections/3-prelim.xtex:26,Appendix->Figure,,True,True,XT1020,False,,False,0,,
+1907.08863,clean,,,,,,,,,,,0,True,
+1907.08863,A1-broken-ref,fig:defese_in_depth__ghost,main.xtex:143,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: fig:defese_in_depth__ghost
+1907.08863,A2-missing-cite,EPIC__ghost,main.xtex:120,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: EPIC__ghost
+1907.08863,A3-duplicate-id,fig:defese_in_depth,main.xtex:162;main.xtex:105,,,True,True,XT1001;XT1020;XT2007,True,declared twice;prefix against class;prose word against class,True,12,,duplicate label: fig:defese_in_depth
+1907.08863,A4-wrong-class,fig:planted_wrongclass,main.xtex:927,table float at lines 927-941 converted to a \table block; original id scan_table; references renamed: 1,,False,True,XT2007,True,prefix against class,False,0,,
+1907.08863,A5-missing-figure,fig:planted_missing,main.xtex:106,,,True,True,XT1006,False,,True,12,,
+1907.08863,A6-invalid-unit,fig:planted_unit,main.xtex:106,,,True,True,XT1007,False,,True,12,,
+1907.08863,A7-wrong-word,fig:defese_in_depth,main.xtex:143,Fig.->Tab.,,True,True,XT1020,True,prose word against class,False,0,,
+1907.08948,clean,,,,,,,,,,,0,True,
+1907.08948,A1-broken-ref,stepDict__ghost,main.xtex:255,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: stepDict__ghost
+1907.08948,A2-missing-cite,multimodal:lala:et:al__ghost,main.xtex:103,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: multimodal:lala:et:al__ghost
+1907.08948,A3-duplicate-id,sect:introduction,main.xtex:102;main.xtex:101,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: sect:introduction
+1907.08948,A4-wrong-class,fig:planted_wrongclass,main.xtex:456,table float at lines 456-487 converted to a \table block; original id tab:test_data_distribution; references renamed: 1,,False,True,XT2007,True,prefix against class,False,0,,
+1907.08948,A5-missing-figure,fig:planted_missing,main.xtex:102,,,True,True,XT1006,False,,True,12,,
+1907.08948,A6-invalid-unit,fig:planted_unit,main.xtex:102,,,True,True,XT1007,False,,True,12,,
+1907.08948,A7-wrong-word,,,no plant site,no plant site,,,,,,,,,
+1907.08906,clean,,,,,,,,,,,12,True,
+1907.08906,A1-broken-ref,ex:fractional__ghost,colorful_kcenter.xtex:101,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: ex:fractional__ghost
+1907.08906,A2-missing-cite,hsu1979easy__ghost,colorful_kcenter.xtex:93,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: hsu1979easy__ghost
+1907.08906,A3-duplicate-id,sec:pseudo-appx,colorful_kcenter.xtex:141;colorful_kcenter.xtex:89,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: sec:pseudo-appx
+1907.08906,A4-wrong-class,,,no plant site,no plant site,,,,,,,,,
+1907.08906,A5-missing-figure,fig:planted_missing,colorful_kcenter.xtex:90,,,True,True,XT1006,False,,True,12,,
+1907.08906,A6-invalid-unit,fig:planted_unit,colorful_kcenter.xtex:90,,,True,True,XT1007,False,,True,12,,
+1907.08906,A7-wrong-word,sec:pseudo-appx,colorful_kcenter.xtex:134,Section->Figure,,True,True,XT1020,True,prose word against class,False,12,,
+1907.08969,clean,,,,,,,,,,,0,True,
+1907.08969,A1-broken-ref,admm-architecture-fig__ghost,DISCADMM.xtex:334,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: admm-architecture-fig__ghost
+1907.08969,A2-missing-cite,jain2017non__ghost,DISCADMM.xtex:260,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: jain2017non__ghost
+1907.08969,A3-duplicate-id,admm-architecture-fig,DISCADMM.xtex:343;DISCADMM.xtex:253,,,True,True,XT1001;XT1020,True,declared twice;prose word against class,True,12,,duplicate label: admm-architecture-fig
+1907.08969,A4-wrong-class,,,no plant site,no plant site,,,,,,,,,
+1907.08969,A5-missing-figure,fig:planted_missing,DISCADMM.xtex:254,,,True,True,XT1006,False,,True,12,,
+1907.08969,A6-invalid-unit,fig:planted_unit,DISCADMM.xtex:254,,,True,True,XT1007,False,,True,12,,
+1907.08969,A7-wrong-word,admm-architecture-fig,DISCADMM.xtex:334,Fig.->Tab.,,True,True,XT1020,True,prose word against class,False,0,,
+1907.08977,clean,,,,,,,,,,,0,True,
+1907.08977,A1-broken-ref,fig_scheme__ghost,draft.xtex:72,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: fig_scheme__ghost
+1907.08977,A2-missing-cite,sood2016__ghost,draft.xtex:51,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: sood2016__ghost
+1907.08977,A3-duplicate-id,fig_scheme,draft.xtex:67;draft.xtex:49,,,True,True,XT1001;XT1020,True,declared twice;prose word against class,True,12,,duplicate label: fig_scheme
+1907.08977,A4-wrong-class,fig:planted_wrongclass,draft.xtex:200,table float at lines 200-239 converted to a \table block; original id table_train_err; references renamed: 2,,False,True,XT2007,True,prefix against class,False,0,,
+1907.08977,A5-missing-figure,fig:planted_missing,draft.xtex:50,,,True,True,XT1006,False,,True,12,,
+1907.08977,A6-invalid-unit,fig:planted_unit,draft.xtex:50,,,True,True,XT1007,False,,True,12,,
+1907.08977,A7-wrong-word,fig_scheme,draft.xtex:72,Fig.->Tab.,,True,True,XT1020,True,prose word against class,False,0,,
+1907.09038,clean,,,,,,,,,,,12,True,
+1907.09038,A1-broken-ref,sec:data__ghost,ranlp.xtex:103,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: sec:data__ghost
+1907.09038,A2-missing-cite,DBLP:journals/corr/LingLMAADBT15__ghost,ranlp.xtex:89,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: DBLP:journals/corr/LingLMAADBT15__ghost
+1907.09038,A3-duplicate-id,sec:data,ranlp.xtex:106;ranlp.xtex:87,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: sec:data
+1907.09038,A4-wrong-class,fig:planted_wrongclass,ranlp.xtex:205,table float at lines 205-224 converted to a \table block; original id tab:results; references renamed: 3,,False,True,XT2007,True,prefix against class,False,12,,
+1907.09038,A5-missing-figure,fig:planted_missing,ranlp.xtex:88,,,True,True,XT1006,False,,True,12,,
+1907.09038,A6-invalid-unit,fig:planted_unit,ranlp.xtex:88,,,True,True,XT1007,False,,True,12,,
+1907.09038,A7-wrong-word,sec:data,ranlp.xtex:103,Section->Figure,,True,True,XT1020,True,prose word against class,False,12,,
+2007.09461,clean,,,,,,,,,,,12,False,
+2007.09461,A1-broken-ref,sec:preliminaries__ghost,introduction.xtex:65,,,True,True,XT1003,True,declared nowhere,,,,
+2007.09461,A2-missing-cite,Ehrenfeucht:2007aa__ghost,introduction.xtex:3,,,True,True,XT1005,True,key in no bibliography,,,,
+2007.09461,A3-duplicate-id,sec:preliminaries,preliminaries.xtex:3;preliminaries.xtex:5,,,True,True,XT1001,True,declared twice,,,,
+2007.09461,A4-wrong-class,,,no plant site,no plant site,,,,,,,,,
+2007.09461,A5-missing-figure,fig:planted_missing,rs-control.xtex:92,graphicx not loaded explicitly in the root,,True,True,XT1006,False,,,,,
+2007.09461,A6-invalid-unit,fig:planted_unit,rs-control.xtex:92,graphicx not loaded explicitly in the root,,True,True,XT1007,False,,,,,
+2007.09461,A7-wrong-word,sec:preliminaries,introduction.xtex:65,Section->Figure,,True,True,XT1020,True,prose word against class,,,,
+1907.08937,clean,,,,,,,,,,,12,True,
+1907.08937,A1-broken-ref,fig:correlation__ghost,acl2019.xtex:500,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: fig:correlation__ghost
+1907.08937,A2-missing-cite,suchanek2007yago__ghost,acl2019.xtex:247,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: suchanek2007yago__ghost
+1907.08937,A3-duplicate-id,sec:introduction,acl2019.xtex:243;acl2019.xtex:242,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: sec:introduction
+1907.08937,A4-wrong-class,fig:planted_wrongclass,acl2019.xtex:249,table float at lines 249-269 converted to a \table block; original id tab:similarity_example; references renamed: 1,,False,True,XT2007,True,prefix against class,False,12,,
+1907.08937,A5-missing-figure,fig:planted_missing,acl2019.xtex:243,,,True,True,XT1006,False,,True,12,,
+1907.08937,A6-invalid-unit,fig:planted_unit,acl2019.xtex:243,,,True,True,XT1007,False,,True,12,,
+1907.08937,A7-wrong-word,fig:correlation,acl2019.xtex:500,Figure->Table,,True,True,XT1020,True,prose word against class,False,12,,
+2007.11240,clean,,,,,,,,,,,0,True,
+2007.11240,A1-broken-ref,fig:framework__ghost,main.xtex:243,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: fig:framework__ghost
+2007.11240,A2-missing-cite,CelebAMask-HQ__ghost,main.xtex:93,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: CelebAMask-HQ__ghost
+2007.11240,A3-duplicate-id,fig:framework,main.xtex:238;main.xtex:87,,,True,True,XT1001;XT1020;XT2007,True,declared twice;prefix against class;prose word against class,True,12,,duplicate label: fig:framework
+2007.11240,A4-wrong-class,fig:planted_wrongclass,main.xtex:445,table float at lines 445-463 converted to a \table block; original id table:ablation; references renamed: 1,,False,True,XT2007,True,prefix against class,False,0,,
+2007.11240,A5-missing-figure,fig:planted_missing,main.xtex:88,,,True,True,XT1006,False,,True,12,,
+2007.11240,A6-invalid-unit,fig:planted_unit,main.xtex:88,,,True,True,XT1007,False,,True,12,,
+2007.11240,A7-wrong-word,fig:framework,main.xtex:243,Fig.->Tab.,,True,True,XT1020,True,prose word against class,False,0,,
+2003.02567,clean,,,,,,,,,,,0,True,
+2003.02567,A1-broken-ref,fig:turinggame__ghost,eccv2020submission.xtex:132,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: fig:turinggame__ghost
+2003.02567,A2-missing-cite,goodfellow2014generative__ghost,eccv2020submission.xtex:99,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: goodfellow2014generative__ghost
+2003.02567,A3-duplicate-id,fig:turinggame,eccv2020submission.xtex:124;eccv2020submission.xtex:98,,,True,True,XT1001;XT1020;XT2007,True,declared twice;prefix against class;prose word against class,True,12,,duplicate label: fig:turinggame
+2003.02567,A4-wrong-class,fig:planted_wrongclass,eccv2020submission.xtex:315,table float at lines 315-326 converted to a \table block; original id tab:4_scenario; references renamed: 1,,False,True,XT2007,True,prefix against class,False,0,,
+2003.02567,A5-missing-figure,fig:planted_missing,eccv2020submission.xtex:99,,,True,True,XT1006,False,,True,12,,
+2003.02567,A6-invalid-unit,fig:planted_unit,eccv2020submission.xtex:99,,,True,True,XT1007,False,,True,12,,
+2003.02567,A7-wrong-word,fig:turinggame,eccv2020submission.xtex:132,Fig.->Tab.,,True,True,XT1020,True,prose word against class,False,0,,
+2004.02693,clean,,,,,,,,,,,12,True,
+2004.02693,A1-broken-ref,training_alg__ghost,ms.xtex:343,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: training_alg__ghost
+2004.02693,A2-missing-cite,redmon2016you__ghost,ms.xtex:131,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: redmon2016you__ghost
+2004.02693,A3-duplicate-id,,,no plant site,no plant site,,,,,,,,,
+2004.02693,A4-wrong-class,,,no plant site,no plant site,,,,,,,,,
+2004.02693,A5-missing-figure,fig:planted_missing,commands.xtex:71,,,True,True,XT1006,False,,True,12,,
+2004.02693,A6-invalid-unit,fig:planted_unit,commands.xtex:71,,,True,True,XT1007,False,,True,12,,
+2004.02693,A7-wrong-word,training_alg,ms.xtex:343,Alg.->Tab.,,True,True,XT1020,True,prose word against class,False,12,,
+1904.00784,clean,,,,,,,,,,,0,True,
+1904.00784,A1-broken-ref,,,no plant site,no plant site,,,,,,,,,
+1904.00784,A2-missing-cite,handbook_languagecontact__ghost,elsarticle-template.xtex:89,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: handbook_languagecontact__ghost
+1904.00784,A3-duplicate-id,,,no plant site,no plant site,,,,,,,,,
+1904.00784,A4-wrong-class,,,no plant site,no plant site,,,,,,,,,
+1904.00784,A5-missing-figure,fig:planted_missing,elsarticle-template.xtex:81,graphicx not loaded explicitly in the root,,True,True,XT1006,False,,True,12,,
+1904.00784,A6-invalid-unit,,,no image file in the paper,no image file in the paper,,,,,,,,,
+1904.00784,A7-wrong-word,,,no plant site,no plant site,,,,,,,,,
+2007.11735,*,,,,the check refuses the adopted paper,,,,,,,,,
+2007.07979,clean,,,,,,,,,,,0,True,
+2007.07979,A1-broken-ref,fig:map__ghost,Body/Introduction.xtex:4,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: fig:map__ghost
+2007.07979,A2-missing-cite,machadosilva2020drought__ghost,Body/Introduction.xtex:14,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: machadosilva2020drought__ghost
+2007.07979,A3-duplicate-id,,,no plant site,no plant site,,,,,,,,,
+2007.07979,A4-wrong-class,fig:planted_wrongclass,Body/Methodology.xtex:5,table float at lines 5-18 converted to a \table block; original id tab:summary; references renamed: 1,,False,True,XT2007,True,prefix against class,False,0,,
+2007.07979,A5-missing-figure,fig:planted_missing,Body/Introduction.xtex:2,,,True,True,XT1006,False,,True,12,,
+2007.07979,A6-invalid-unit,fig:planted_unit,Body/Introduction.xtex:2,,,True,True,XT1007,False,,True,12,,
+2007.07979,A7-wrong-word,fig:map,Body/Introduction.xtex:4,Figure->Table,,True,True,XT1020,True,prose word against class,False,0,,
+2007.11949,clean,,,,,,,,,,,0,True,
+2007.11949,A1-broken-ref,table:results__ghost,main.xtex:612,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: table:results__ghost
+2007.11949,A2-missing-cite,steen2010metaphor__ghost,main.xtex:524,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: steen2010metaphor__ghost
+2007.11949,A3-duplicate-id,table:results,main.xtex:654;main.xtex:521,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: table:results
+2007.11949,A4-wrong-class,fig:planted_wrongclass,main.xtex:626,table float at lines 626-656 converted to a \table block; original id table:results; references renamed: 1,,False,True,XT2007,True,prefix against class,False,0,,
+2007.11949,A5-missing-figure,fig:planted_missing,main.xtex:522,,,True,True,XT1006,False,,True,12,,
+2007.11949,A6-invalid-unit,fig:planted_unit,main.xtex:522,,,True,True,XT1007,False,,True,12,,
+2007.11949,A7-wrong-word,,,no plant site,no plant site,,,,,,,,,
+2007.11431,clean,,,,,,,,,,,0,True,
+2007.11431,A1-broken-ref,fig:inner_product__ghost,0872-preprint.xtex:203,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: fig:inner_product__ghost
+2007.11431,A2-missing-cite,DAIN__ghost,0872-preprint.xtex:167,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: DAIN__ghost
+2007.11431,A3-duplicate-id,sec:introduction,0872-preprint.xtex:163;0872-preprint.xtex:285,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: sec:introduction
+2007.11431,A4-wrong-class,,,no plant site,no plant site,,,,,,,,,
+2007.11431,A5-missing-figure,fig:planted_missing,0872-preprint.xtex:164,,,True,True,XT1006,False,,True,12,,
+2007.11431,A6-invalid-unit,fig:planted_unit,0872-preprint.xtex:164,,,True,True,XT1007,False,,True,12,,
+2007.11431,A7-wrong-word,fig:inner_product,0872-preprint.xtex:203,Fig.->Tab.,,True,True,XT1020,True,prose word against class,False,0,,
+2007.11346,clean,,,,,,,,,,,0,True,
+2007.11346,A1-broken-ref,methodology__ghost,bare_jrnl.xtex:495,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: methodology__ghost
+2007.11346,A2-missing-cite,curenton2010narratives__ghost,bare_jrnl.xtex:485,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: curenton2010narratives__ghost
+2007.11346,A3-duplicate-id,relatedwork,bare_jrnl.xtex:498;bare_jrnl.xtex:483,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: relatedwork
+2007.11346,A4-wrong-class,fig:planted_wrongclass,bare_jrnl.xtex:555,table float at lines 555-582 converted to a \table block; original id openfacefeatures; references renamed: 2,,False,True,XT2007,True,prefix against class,False,0,,
+2007.11346,A5-missing-figure,fig:planted_missing,bare_jrnl.xtex:484,,,True,True,XT1006,False,,True,12,,
+2007.11346,A6-invalid-unit,fig:planted_unit,bare_jrnl.xtex:484,,,True,True,XT1007,False,,True,12,,
+2007.11346,A7-wrong-word,methodology,bare_jrnl.xtex:495,Section->Figure,,True,True,XT1020,True,prose word against class,False,0,,
+2007.11993,clean,,,,,,,,,,,12,True,
+2007.11993,A1-broken-ref,tab:dataset__ghost,elsarticle-template.xtex:229,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: tab:dataset__ghost
+2007.11993,A2-missing-cite,wang2020detection__ghost,elsarticle-template.xtex:169,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: wang2020detection__ghost
+2007.11993,A3-duplicate-id,introduction,elsarticle-template.xtex:153;elsarticle-template.xtex:122,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: introduction
+2007.11993,A4-wrong-class,fig:planted_wrongclass,elsarticle-template.xtex:258,table float at lines 258-282 converted to a \table block; original id tab:dataset; references renamed: 7,,False,True,XT2007,True,prefix against class,False,12,,
+2007.11993,A5-missing-figure,fig:planted_missing,elsarticle-template.xtex:123,,,True,True,XT1006,False,,True,12,,
+2007.11993,A6-invalid-unit,fig:planted_unit,elsarticle-template.xtex:123,,,True,True,XT1007,False,,True,12,,
+2007.11993,A7-wrong-word,tab:dataset,elsarticle-template.xtex:229,Table->Figure,,True,True,XT1020,True,prose word against class,False,12,,
+2008.07298,*,,,,the check refuses the adopted paper,,,,,,,,,
+2003.12861,clean,,,,,,,,,,,0,True,
+2003.12861,A1-broken-ref,,,no plant site,no plant site,,,,,,,,,
+2003.12861,A2-missing-cite,RooFit__ghost,ACAT19.xtex:30,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: RooFit__ghost
+2003.12861,A3-duplicate-id,sec:STLCollections,ACAT19.xtex:45;ACAT19.xtex:29,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: sec:STLCollections
+2003.12861,A4-wrong-class,,,no plant site,no plant site,,,,,,,,,
+2003.12861,A5-missing-figure,fig:planted_missing,ACAT19.xtex:30,,,True,True,XT1006,False,,True,12,,
+2003.12861,A6-invalid-unit,fig:planted_unit,ACAT19.xtex:30,,,True,True,XT1007,False,,True,12,,
+2003.12861,A7-wrong-word,,,no plant site,no plant site,,,,,,,,,
+2012.05954,clean,,,,,,,,,,,0,True,
+2012.05954,A1-broken-ref,sec:modeq__ghost,dg_laguerre_1d_parabolic_jsc.xtex:164,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: sec:modeq__ghost
+2012.05954,A2-missing-cite,benacchio:2019__ghost,dg_laguerre_1d_parabolic_jsc.xtex:152,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: benacchio:2019__ghost
+2012.05954,A3-duplicate-id,sec:intro,dg_laguerre_1d_parabolic_jsc.xtex:144;dg_laguerre_1d_parabolic_jsc.xtex:143,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: sec:intro
+2012.05954,A4-wrong-class,,,no plant site,no plant site,,,,,,,,,
+2012.05954,A5-missing-figure,fig:planted_missing,dg_laguerre_1d_parabolic_jsc.xtex:144,,,True,True,XT1006,False,,True,12,,
+2012.05954,A6-invalid-unit,fig:planted_unit,dg_laguerre_1d_parabolic_jsc.xtex:144,,,True,True,XT1007,False,,True,12,,
+2012.05954,A7-wrong-word,sec:modeq,dg_laguerre_1d_parabolic_jsc.xtex:164,Section->Figure,,True,True,XT1020,True,prose word against class,False,0,,
+2012.02177,clean,,,,,,,,,,,0,True,
+2012.02177,A1-broken-ref,figure_teaser__ghost,tex/introduction.xtex:47,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: figure_teaser__ghost
+2012.02177,A2-missing-cite,Scaramuzza2020__ghost,tex/introduction.xtex:3,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: Scaramuzza2020__ghost
+2012.02177,A3-duplicate-id,figure_pair_network,tex/method.xtex:13;tex/method.xtex:1,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: figure_pair_network
+2012.02177,A4-wrong-class,fig:planted_wrongclass,tex/experiments.xtex:2,table float at lines 2-67 converted to a \table block; original id table_depth_prediction_quantitative; references renam,,False,True,XT2007,True,prefix against class,False,0,,
+2012.02177,A5-missing-figure,fig:planted_missing,tex/introduction.xtex:2,,,True,True,XT1006,False,,True,12,,
+2012.02177,A6-invalid-unit,fig:planted_unit,tex/introduction.xtex:2,,,True,True,XT1007,False,,True,12,,
+2012.02177,A7-wrong-word,table_depth_prediction_quantitative,tex/introduction.xtex:49,Tab.->Fig.,,True,True,XT1020,True,prose word against class,False,0,,
+2101.05022,clean,,,,,,,,,,,0,True,
+2101.05022,A1-broken-ref,fig:teaser__ghost,main/1.introduction.xtex:28,,,False,False,,True,declared nowhere,True,12,,undefined reference: fig:teaser__ghost
+2101.05022,A2-missing-cite,nsml__ghost,Main_arxiv.xtex:83,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: nsml__ghost
+2101.05022,A3-duplicate-id,fig:teaser,main/1.introduction.xtex:16;main/1.introduction.xtex:1,,,True,True,XT1001;XT1020;XT2007,True,declared twice;prefix against class;prose word against class,True,12,,duplicate label: fig:teaser
+2101.05022,A4-wrong-class,fig:planted_wrongclass,supplement/3.ImageNetV2.xtex:4,table float at lines 4-23 converted to a \table block; original id table:supp_imagenetv2; references renamed: 1,,False,True,XT2007,True,prefix against class,False,0,,
+2101.05022,A5-missing-figure,fig:planted_missing,Main_arxiv.xtex:102,,,True,True,XT1006,False,,True,12,,
+2101.05022,A6-invalid-unit,fig:planted_unit,Main_arxiv.xtex:102,,,True,True,XT1007,False,,True,12,,
+2101.05022,A7-wrong-word,fig:teaser,main/1.introduction.xtex:28,Figure->Table,,True,True,XT1020,True,prose word against class,False,0,,
+1401.8008,clean,,,,,,,,,,,12,True,
+1401.8008,A1-broken-ref,fig:norm-data__ghost,main.xtex:259,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: fig:norm-data__ghost
+1401.8008,A2-missing-cite,learning-to-rank__ghost,main.xtex:205,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: learning-to-rank__ghost
+1401.8008,A3-duplicate-id,eq:z,main.xtex:246;main.xtex:203,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: eq:z
+1401.8008,A4-wrong-class,fig:planted_wrongclass,main.xtex:924,table float at lines 924-941 converted to a \table block; original id tab:evaluation; references renamed: 1,,False,True,XT2007,True,prefix against class,False,12,,
+1401.8008,A5-missing-figure,fig:planted_missing,main.xtex:204,,,True,True,XT1006,False,,True,12,,
+1401.8008,A6-invalid-unit,fig:planted_unit,main.xtex:204,,,True,True,XT1007,False,,True,12,,
+1401.8008,A7-wrong-word,fig:norm-data,main.xtex:259,Figure->Table,,True,True,XT1020,True,prose word against class,False,12,,
+2102.00753,clean,,,,,,,,,,,0,True,
+2102.00753,A1-broken-ref,eqn:postmeasurementstate__ghost,QFML.xtex:372,,,True,True,XT1003,True,declared nowhere,False,0,,undefined reference: eqn:postmeasurementstate__ghost
+2102.00753,A2-missing-cite,boixo_characterizing_2018__ghost,QFML.xtex:257,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: boixo_characterizing_2018__ghost
+2102.00753,A3-duplicate-id,fig:grover,QFML.xtex:623;QFML.xtex:253,,,True,True,XT1001;XT1020;XT2007,True,declared twice;prefix against class;prose word against class,True,12,,duplicate label: fig:grover
+2102.00753,A4-wrong-class,,,no plant site,no plant site,,,,,,,,,
+2102.00753,A5-missing-figure,fig:planted_missing,QFML.xtex:254,graphicx not loaded explicitly in the root,,True,True,XT1006,False,,True,12,,
+2102.00753,A6-invalid-unit,fig:planted_unit,QFML.xtex:254,graphicx not loaded explicitly in the root,,True,True,XT1007,False,,True,12,,
+2102.00753,A7-wrong-word,fig:grover,QFML.xtex:678,Figure->Table,,True,True,XT1020,True,prose word against class,False,0,,
+2104.08415,clean,,,,,,,,,,,12,False,
+2104.08415,A1-broken-ref,,,no plant site,no plant site,,,,,,,,,
+2104.08415,A2-missing-cite,Ferretti2020__ghost,intro.xtex:7,,,True,True,XT1005,True,key in no bibliography,,,,
+2104.08415,A3-duplicate-id,sec:infModel,simulator.xtex:2;simulator.xtex:1,,,True,True,XT1001,True,declared twice,,,,
+2104.08415,A4-wrong-class,,,no plant site,no plant site,,,,,,,,,
+2104.08415,A5-missing-figure,fig:planted_missing,intro.xtex:2,,,True,True,XT1006,False,,,,,
+2104.08415,A6-invalid-unit,fig:planted_unit,intro.xtex:2,,,True,True,XT1007,False,,,,,
+2104.08415,A7-wrong-word,,,no plant site,no plant site,,,,,,,,,
+2101.02047,clean,,,,,,,,,,,0,True,
+2101.02047,A1-broken-ref,sec:prop_method__ghost,Manuscript.xtex:122,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: sec:prop_method__ghost
+2101.02047,A2-missing-cite,b43__ghost,Manuscript.xtex:73,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: b43__ghost
+2101.02047,A3-duplicate-id,sec:prop_method,Manuscript.xtex:125;Manuscript.xtex:72,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: sec:prop_method
+2101.02047,A4-wrong-class,fig:planted_wrongclass,Manuscript.xtex:275,table float at lines 275-294 converted to a \table block; original id dataset; references renamed: 1,,False,True,XT2007,True,prefix against class,False,0,,
+2101.02047,A5-missing-figure,fig:planted_missing,Manuscript.xtex:73,,,True,True,XT1006,False,,True,12,,
+2101.02047,A6-invalid-unit,fig:planted_unit,Manuscript.xtex:73,,,True,True,XT1007,False,,True,12,,
+2101.02047,A7-wrong-word,sec:prop_method,Manuscript.xtex:122,Section->Figure,,True,True,XT1020,True,prose word against class,False,0,,
+2103.05368,clean,,,,,,,,,,,12,True,
+2103.05368,A1-broken-ref,fig:main__ghost,0_Intro.xtex:99,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: fig:main__ghost
+2103.05368,A2-missing-cite,alcantarilla2018street__ghost,0_Intro.xtex:29,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: alcantarilla2018street__ghost
+2103.05368,A3-duplicate-id,sec:introduction,0_Intro.xtex:5;0_Intro.xtex:4,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: sec:introduction
+2103.05368,A4-wrong-class,fig:planted_wrongclass,0_Intro.xtex:18,table float at lines 18-57 converted to a \table block; original id table:dataset_comparison; references renamed: 1,,False,True,XT2007,True,prefix against class,False,12,,
+2103.05368,A5-missing-figure,fig:planted_missing,root.xtex:149,,,True,True,XT1006,False,,True,12,,
+2103.05368,A6-invalid-unit,fig:planted_unit,root.xtex:149,,,True,True,XT1007,False,,True,12,,
+2103.05368,A7-wrong-word,fig:main,0_Intro.xtex:99,Figure->Table,,True,True,XT1020,True,prose word against class,False,12,,
+2105.02274,clean,,,,,,,,,,,0,True,
+2105.02274,A1-broken-ref,fig:paradigms__ghost,main.xtex:153,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: fig:paradigms__ghost
+2105.02274,A2-missing-cite,broderSF02__ghost,main.xtex:76,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: broderSF02__ghost
+2105.02274,A3-duplicate-id,sect:kb,main.xtex:124;main.xtex:75,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: sect:kb
+2105.02274,A4-wrong-class,,,no plant site,no plant site,,,,,,,,,
+2105.02274,A5-missing-figure,fig:planted_missing,main.xtex:76,graphicx not loaded explicitly in the root,,True,True,XT1006,False,,True,12,,
+2105.02274,A6-invalid-unit,fig:planted_unit,main.xtex:76,graphicx not loaded explicitly in the root,,True,True,XT1007,False,,True,12,,
+2105.02274,A7-wrong-word,fig:paradigms,main.xtex:153,Figure->Table,,True,True,XT1020,True,prose word against class,False,0,,
+2105.01951,clean,,,,,,,,,,,0,True,
+2105.01951,A1-broken-ref,fig:decomp__ghost,icvr_2021_v1.xtex:77,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: fig:decomp__ghost
+2105.01951,A2-missing-cite,farbman2008edge__ghost,icvr_2021_v1.xtex:70,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: farbman2008edge__ghost
+2105.01951,A3-duplicate-id,fig:decomp,icvr_2021_v1.xtex:82;icvr_2021_v1.xtex:68,,,True,True,XT1001;XT1020;XT2007,True,declared twice;prefix against class;prose word against class,True,12,,duplicate label: fig:decomp
+2105.01951,A4-wrong-class,,,no plant site,no plant site,,,,,,,,,
+2105.01951,A5-missing-figure,fig:planted_missing,icvr_2021_v1.xtex:69,,,True,True,XT1006,False,,True,12,,
+2105.01951,A6-invalid-unit,fig:planted_unit,icvr_2021_v1.xtex:69,,,True,True,XT1007,False,,True,12,,
+2105.01951,A7-wrong-word,fig:decomp,icvr_2021_v1.xtex:77,Fig.->Tab.,,True,True,XT1020,True,prose word against class,False,0,,
+2103.06195,clean,,,,,,,,,,,12,True,
+2103.06195,A1-broken-ref,,,no plant site,no plant site,,,,,,,,,
+2103.06195,A2-missing-cite,bernardy_linear_2018__ghost,suppl.xtex:320,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: bernardy_linear_2018__ghost
+2103.06195,A3-duplicate-id,,,no plant site,no plant site,,,,,,,,,
+2103.06195,A4-wrong-class,,,no plant site,no plant site,,,,,,,,,
+2103.06195,A5-missing-figure,fig:planted_missing,suppl.xtex:49,graphicx not loaded explicitly in the root,,True,True,XT1006,False,,True,12,,
+2103.06195,A6-invalid-unit,,,no image file in the paper,no image file in the paper,,,,,,,,,
+2103.06195,A7-wrong-word,,,no plant site,no plant site,,,,,,,,,
+2106.10148,clean,,,,,,,,,,,0,True,
+2106.10148,A1-broken-ref,,,no plant site,no plant site,,,,,,,,,
+2106.10148,A2-missing-cite,ryan2006motivational__ghost,sample-2col.xtex:91,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: ryan2006motivational__ghost
+2106.10148,A3-duplicate-id,introduction,sample-2col.xtex:89;sample-2col.xtex:88,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: introduction
+2106.10148,A4-wrong-class,fig:planted_wrongclass,sample-2col.xtex:129,table float at lines 129-146 converted to a \table block; original id tab:related-works; references renamed: 1,,False,True,XT2007,True,prefix against class,False,0,,
+2106.10148,A5-missing-figure,fig:planted_missing,sample-2col.xtex:89,,,True,True,XT1006,False,,True,12,,
+2106.10148,A6-invalid-unit,fig:planted_unit,sample-2col.xtex:89,,,True,True,XT1007,False,,True,12,,
+2106.10148,A7-wrong-word,,,no plant site,no plant site,,,,,,,,,
+2106.09942,clean,,,,,,,,,,,0,True,
+2106.09942,A1-broken-ref,sec:discussions__ghost,sample-1col.xtex:120,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: sec:discussions__ghost
+2106.09942,A2-missing-cite,deterding2011game__ghost,sample-1col.xtex:114,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: deterding2011game__ghost
+2106.09942,A3-duplicate-id,sec:introduction,sample-1col.xtex:112;sample-1col.xtex:111,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: sec:introduction
+2106.09942,A4-wrong-class,fig:planted_wrongclass,sample-1col.xtex:182,table float at lines 182-208 converted to a \table block; original id tab:list-of-selected-studies; references renamed: ,,False,True,XT2007,True,prefix against class,False,0,,
+2106.09942,A5-missing-figure,fig:planted_missing,sample-1col.xtex:112,graphicx not loaded explicitly in the root,,True,True,XT1006,False,,True,12,,
+2106.09942,A6-invalid-unit,fig:planted_unit,sample-1col.xtex:112,graphicx not loaded explicitly in the root,,True,True,XT1007,False,,True,12,,
+2106.09942,A7-wrong-word,sec:discussions,sample-1col.xtex:120,Section->Figure,,True,True,XT1020,True,prose word against class,False,0,,
+2007.00166,clean,,,,,,,,,,,0,True,
+2007.00166,A1-broken-ref,fig:retrieved__ghost,camera_ready.xtex:103,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: fig:retrieved__ghost
+2007.00166,A2-missing-cite,guten__ghost,camera_ready.xtex:64,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: guten__ghost
+2007.00166,A3-duplicate-id,fig:retrieved,camera_ready.xtex:76;camera_ready.xtex:62,,,True,True,XT1001;XT1020;XT2007,True,declared twice;prefix against class;prose word against class,True,12,,duplicate label: fig:retrieved
+2007.00166,A4-wrong-class,,,no plant site,no plant site,,,,,,,,,
+2007.00166,A5-missing-figure,fig:planted_missing,camera_ready.xtex:63,,,True,True,XT1006,False,,True,12,,
+2007.00166,A6-invalid-unit,fig:planted_unit,camera_ready.xtex:63,,,True,True,XT1007,False,,True,12,,
+2007.00166,A7-wrong-word,fig:retrieved,camera_ready.xtex:103,Figure->Table,,True,True,XT1020,True,prose word against class,False,0,,
+2008.07898,clean,,,,,,,,,,,0,True,
+2008.07898,A1-broken-ref,,,no plant site,no plant site,,,,,,,,,
+2008.07898,A2-missing-cite,DraganL15__ghost,main.xtex:157,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: DraganL15__ghost
+2008.07898,A3-duplicate-id,fig:overview,main.xtex:195;main.xtex:153,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: fig:overview
+2008.07898,A4-wrong-class,,,no plant site,no plant site,,,,,,,,,
+2008.07898,A5-missing-figure,fig:planted_missing,main.xtex:154,graphicx not loaded explicitly in the root,,True,True,XT1006,False,,True,12,,
+2008.07898,A6-invalid-unit,,,no image file in the paper,no image file in the paper,,,,,,,,,
+2008.07898,A7-wrong-word,,,no plant site,no plant site,,,,,,,,,
+2105.14455,clean,,,,,,,,,,,0,True,
+2105.14455,A1-broken-ref,fig:1__ghost,SoftBOTS2021-Review.xtex:143,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: fig:1__ghost
+2105.14455,A2-missing-cite,oregan_why_2011__ghost,SoftBOTS2021-Review.xtex:63,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: oregan_why_2011__ghost
+2105.14455,A3-duplicate-id,sec:1,SoftBOTS2021-Review.xtex:61;SoftBOTS2021-Review.xtex:60,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: sec:1
+2105.14455,A4-wrong-class,,,no plant site,no plant site,,,,,,,,,
+2105.14455,A5-missing-figure,fig:planted_missing,SoftBOTS2021-Review.xtex:61,,,True,True,XT1006,False,,True,12,,
+2105.14455,A6-invalid-unit,fig:planted_unit,SoftBOTS2021-Review.xtex:61,,,True,True,XT1007,False,,True,12,,
+2105.14455,A7-wrong-word,fig:1,SoftBOTS2021-Review.xtex:143,Figure->Table,,False,False,,True,prose word against class,False,0,,
+2011.09290,clean,,,,,,,,,,,0,True,
+2011.09290,A1-broken-ref,fig:federated_learning__ghost,main.xtex:87,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: fig:federated_learning__ghost
+2011.09290,A2-missing-cite,mohassel2017sp__ghost,main.xtex:85,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: mohassel2017sp__ghost
+2011.09290,A3-duplicate-id,sec:intro,main.xtex:83;main.xtex:82,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: sec:intro
+2011.09290,A4-wrong-class,fig:planted_wrongclass,main.xtex:205,table float at lines 205-223 converted to a \table block; original id table:logistic_regression; references renamed: 2,,False,True,XT2007,True,prefix against class,False,0,,
+2011.09290,A5-missing-figure,fig:planted_missing,main.xtex:83,,,True,True,XT1006,False,,True,12,,
+2011.09290,A6-invalid-unit,fig:planted_unit,main.xtex:83,,,True,True,XT1007,False,,True,12,,
+2011.09290,A7-wrong-word,fig:federated_learning,main.xtex:87,Figure->Table,,True,True,XT1020,True,prose word against class,False,0,,
+2106.13900,clean,,,,,,,,,,,12,True,
+2106.13900,A1-broken-ref,Table:RelatedWorkSLR__ghost,Sections/RelatedWork.xtex:12,,,False,False,,True,declared nowhere,True,12,,undefined reference: Table:RelatedWorkSLR__ghost
+2106.13900,A2-missing-cite,kim2014empirical__ghost,Sections/Introduction.xtex:5,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: kim2014empirical__ghost
+2106.13900,A3-duplicate-id,sec:Introduction,Sections/Introduction.xtex:2;Sections/Introduction.xtex:1,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: sec:Introduction
+2106.13900,A4-wrong-class,,,no plant site,no plant site,,,,,,,,,
+2106.13900,A5-missing-figure,fig:planted_missing,Sections/Introduction.xtex:2,,,True,True,XT1006,False,,True,12,,
+2106.13900,A6-invalid-unit,fig:planted_unit,Sections/Introduction.xtex:2,,,True,True,XT1007,False,,True,12,,
+2106.13900,A7-wrong-word,Table:RelatedWorkSLR,Sections/RelatedWork.xtex:12,Table->Figure,,False,False,,False,,False,12,,
+2109.10077,clean,,,,,,,,,,,0,True,
+2109.10077,A1-broken-ref,fig:system_overview__ghost,main.xtex:150,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: fig:system_overview__ghost
+2109.10077,A2-missing-cite,mur2015orb__ghost,main.xtex:108,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: mur2015orb__ghost
+2109.10077,A3-duplicate-id,subfig:KITTI0_pointcloud,main.xtex:117;main.xtex:105,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: subfig:KITTI0_pointcloud
+2109.10077,A4-wrong-class,fig:planted_wrongclass,main.xtex:403,table float at lines 403-433 converted to a \table block; original id tab:deepSLAM_comprative; references renamed: 1,,False,True,XT2007,True,prefix against class,False,0,,
+2109.10077,A5-missing-figure,fig:planted_missing,main.xtex:106,,,True,True,XT1006,False,,False,0,,
+2109.10077,A6-invalid-unit,fig:planted_unit,main.xtex:106,,,True,True,XT1007,False,,False,0,,
+2109.10077,A7-wrong-word,subfig:photo_pred_cost_convexity,main.xtex:274,Fig.->Tab.,,True,True,XT1020,True,prose word against class,False,0,,
+2202.09269,*,,,,the check refuses the adopted paper,,,,,,,,,
+2103.06127,clean,,,,,,,,,,,12,True,
+2103.06127,A1-broken-ref,sec:appendix:proofs-lemmas__ghost,linear-constraints.xtex:2088,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: sec:appendix:proofs-lemmas__ghost
+2103.06127,A2-missing-cite,girard-linear-logic__ghost,linear-constraints.xtex:643,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: girard-linear-logic__ghost
+2103.06127,A3-duplicate-id,sec:introduction,linear-constraints.xtex:578;linear-constraints.xtex:577,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: sec:introduction
+2103.06127,A4-wrong-class,,,no plant site,no plant site,,,,,,,,,
+2103.06127,A5-missing-figure,fig:planted_missing,linear-constraints.xtex:578,graphicx not loaded explicitly in the root,,True,True,XT1006,False,,True,12,,
+2103.06127,A6-invalid-unit,,,no image file in the paper,no image file in the paper,,,,,,,,,
+2103.06127,A7-wrong-word,sec:appendix:proofs-lemmas,linear-constraints.xtex:2088,Appendix->Figure,,True,True,XT1020,True,prose word against class,False,12,,
+2201.12532,clean,,,,,,,,,,,12,True,
+2201.12532,A1-broken-ref,fig1__ghost,RI-GNN.xtex:208,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: fig1__ghost
+2201.12532,A2-missing-cite,HidasiKBT16__ghost,RI-GNN.xtex:203,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: HidasiKBT16__ghost
+2201.12532,A3-duplicate-id,fig1,RI-GNN.xtex:214;RI-GNN.xtex:202,,,True,True,XT1001;XT1020,True,declared twice;prose word against class,True,12,,duplicate label: fig1
+2201.12532,A4-wrong-class,fig:planted_wrongclass,RI-GNN.xtex:399,table float at lines 399-414 converted to a \table block; original id tab:statistic; references renamed: 1,,False,True,XT2007,True,prefix against class,False,12,,
+2201.12532,A5-missing-figure,fig:planted_missing,RI-GNN.xtex:203,,,True,True,XT1006,False,,True,12,,
+2201.12532,A6-invalid-unit,fig:planted_unit,RI-GNN.xtex:203,,,True,True,XT1007,False,,True,12,,
+2201.12532,A7-wrong-word,fig1,RI-GNN.xtex:208,Fig.->Tab.,,True,True,XT1020,True,prose word against class,False,12,,
+2110.00072,clean,,,,,,,,,,,0,True,
+2110.00072,A1-broken-ref,fig:interpretation__ghost,_main.xtex:240,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: fig:interpretation__ghost
+2110.00072,A2-missing-cite,espin2021explaining__ghost,_main.xtex:69,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: espin2021explaining__ghost
+2110.00072,A3-duplicate-id,fig:example,_main.xtex:101;_main.xtex:66,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: fig:example
+2110.00072,A4-wrong-class,fig:planted_wrongclass,_main.xtex:290,table float at lines 290-303 converted to a \table block; original id tbl:crossval_pagerank; references renamed: 1,,False,True,XT2007,True,prefix against class,False,0,,
+2110.00072,A5-missing-figure,fig:planted_missing,_main.xtex:67,graphicx not loaded explicitly in the root,,True,True,XT1006,False,,True,12,,
+2110.00072,A6-invalid-unit,fig:planted_unit,_main.xtex:67,graphicx not loaded explicitly in the root,,True,True,XT1007,False,,True,12,,
+2110.00072,A7-wrong-word,fig:interpretation,_main.xtex:240,Figure->Table,,True,True,XT1020,True,prose word against class,False,0,,
+2209.11489,clean,,,,,,,,,,,0,True,
+2209.11489,A1-broken-ref,,,no plant site,no plant site,,,,,,,,,
+2209.11489,A2-missing-cite,belpaeme2018social__ghost,main.xtex:79,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: belpaeme2018social__ghost
+2209.11489,A3-duplicate-id,,,no plant site,no plant site,,,,,,,,,
+2209.11489,A4-wrong-class,,,no plant site,no plant site,,,,,,,,,
+2209.11489,A5-missing-figure,fig:planted_missing,main.xtex:78,,,True,True,XT1006,False,,True,12,,
+2209.11489,A6-invalid-unit,fig:planted_unit,main.xtex:78,,,True,True,XT1007,False,,True,12,,
+2209.11489,A7-wrong-word,,,no plant site,no plant site,,,,,,,,,
+2302.04031,*,,,,the check refuses the adopted paper,,,,,,,,,
+2212.10143,clean,,,,,,,,,,,0,True,
+2212.10143,A1-broken-ref,fig:opinionstructure__ghost,revision4arxiv.xtex:310,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: fig:opinionstructure__ghost
+2212.10143,A2-missing-cite,Banisch2021biased__ghost,revision4arxiv.xtex:116,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: Banisch2021biased__ghost
+2212.10143,A3-duplicate-id,sec:model,revision4arxiv.xtex:293;revision4arxiv.xtex:132,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: sec:model
+2212.10143,A4-wrong-class,,,no plant site,no plant site,,,,,,,,,
+2212.10143,A5-missing-figure,fig:planted_missing,revision4arxiv.xtex:133,graphicx not loaded explicitly in the root,,True,True,XT1006,False,,True,12,,
+2212.10143,A6-invalid-unit,fig:planted_unit,revision4arxiv.xtex:133,graphicx not loaded explicitly in the root,,True,True,XT1007,False,,True,12,,
+2212.10143,A7-wrong-word,fig:opinionstructure,revision4arxiv.xtex:310,Figure->Table,,True,True,XT1020,True,prose word against class,False,0,,
+2212.01454,clean,,,,,,,,,,,0,True,
+2212.01454,A1-broken-ref,,,no plant site,no plant site,,,,,,,,,
+2212.01454,A2-missing-cite,Aalst2016__ghost,main.xtex:511,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: Aalst2016__ghost
+2212.01454,A3-duplicate-id,sec:introduction,main.xtex:495;main.xtex:494,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: sec:introduction
+2212.01454,A4-wrong-class,fig:planted_wrongclass,main.xtex:1532,table float at lines 1532-1555 converted to a \table block; original id fig:bpic_eval_results; references renamed: 1,,False,True,XT2007,True,prefix against class,False,0,,
+2212.01454,A5-missing-figure,fig:planted_missing,main.xtex:495,,,True,True,XT1006,False,,True,12,,
+2212.01454,A6-invalid-unit,fig:planted_unit,main.xtex:495,,,True,True,XT1007,False,,True,12,,
+2212.01454,A7-wrong-word,,,no plant site,no plant site,,,,,,,,,
+2303.17555,clean,,,,,,,,,,,12,True,
+2303.17555,A1-broken-ref,sec:intersect-overview__ghost,main.xtex:122,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: sec:intersect-overview__ghost
+2303.17555,A2-missing-cite,Binns2019OnTA__ghost,main.xtex:103,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: Binns2019OnTA__ghost
+2303.17555,A3-duplicate-id,sec:intro,main.xtex:102;main.xtex:101,,,True,True,XT1001,True,declared twice,True,12,,duplicate label: sec:intro
+2303.17555,A4-wrong-class,fig:planted_wrongclass,main.xtex:222,table float at lines 222-254 converted to a \table block; original id tbl:review_stats; references renamed: 1,,False,True,XT2007,True,prefix against class,False,12,,
+2303.17555,A5-missing-figure,fig:planted_missing,main.xtex:102,,,True,True,XT1006,False,,True,12,,
+2303.17555,A6-invalid-unit,fig:planted_unit,main.xtex:102,,,True,True,XT1007,False,,True,12,,
+2303.17555,A7-wrong-word,tbl:guiding_questions,main.xtex:123,Table->Figure,,True,True,XT1020,True,prose word against class,False,12,,
+2205.13355,clean,,,,,,,,,,,0,True,
+2205.13355,A1-broken-ref,tab:ieee_param__ghost,main_arxiv.xtex:109,,,True,True,XT1003,True,declared nowhere,True,12,,undefined reference: tab:ieee_param__ghost
+2205.13355,A2-missing-cite,GittensMahoney2016__ghost,main_arxiv.xtex:104,,,True,True,XT1005,True,key in no bibliography,True,12,,undefined citation: GittensMahoney2016__ghost
+2205.13355,A3-duplicate-id,tab:ieee_param,main_arxiv.xtex:125;main_arxiv.xtex:96,,,True,True,XT1001;XT1020;XT2007,True,declared twice;prefix against class;prose word against class,True,12,,duplicate label: tab:ieee_param
+2205.13355,A4-wrong-class,fig:planted_wrongclass,main_arxiv.xtex:111,table float at lines 111-126 converted to a \table block; original id tab:ieee_param; references renamed: 2,,False,True,XT2007,True,prefix against class,False,0,,
+2205.13355,A5-missing-figure,fig:planted_missing,main_arxiv.xtex:97,,,True,True,XT1006,False,,True,12,,
+2205.13355,A6-invalid-unit,fig:planted_unit,main_arxiv.xtex:97,,,True,True,XT1007,False,,True,12,,
+2205.13355,A7-wrong-word,tab:ieee_param,main_arxiv.xtex:109,Table->Figure,,True,True,XT1020,True,prose word against class,False,0,,

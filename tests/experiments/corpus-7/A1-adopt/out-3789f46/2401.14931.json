@@ -1,0 +1,36 @@
+{
+ "paper": "2401.14931",
+ "main": "00_main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "00_main.tex",
+   "converted": true,
+   "citations": 29,
+   "citation_keys": 31,
+   "ids": 49,
+   "refs": 70,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a star or an optional argument keeps the citation as written": 1,
+  "a key is outside the grammar's bibkey, or the list carries spaces": 1
+ },
+ "check_exit": 0,
+ "coverage": 0.02188,
+ "bibliography": {
+  "state": "complete",
+  "entries": 53
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "00_main.tex": "identical"
+ }
+}

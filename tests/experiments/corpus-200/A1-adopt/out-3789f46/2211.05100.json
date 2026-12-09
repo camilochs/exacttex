@@ -1,0 +1,108 @@
+{
+ "paper": "2211.05100",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 224,
+   "citation_keys": 270,
+   "ids": 46,
+   "refs": 29,
+   "imports": 6,
+   "left": 8,
+   "reason": ""
+  },
+  {
+   "file": "tables/linguistic_makeup_table.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tables/MT-WMT-current.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tables/MT-diabla-current.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tables/MT-flores-current.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 5,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tables/embeddings.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "tables/probing_results.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 6,
+  "a star or an optional argument keeps the citation as written": 2
+ },
+ "check_exit": 0,
+ "coverage": 0.044382,
+ "bibliography": {
+  "state": "complete",
+  "entries": 188
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "tables/linguistic_makeup_table.tex": "identical",
+  "tables/MT-WMT-current.tex": "identical",
+  "tables/MT-diabla-current.tex": "identical",
+  "tables/MT-flores-current.tex": "identical",
+  "tables/embeddings.tex": "identical",
+  "tables/probing_results.tex": "identical"
+ }
+}

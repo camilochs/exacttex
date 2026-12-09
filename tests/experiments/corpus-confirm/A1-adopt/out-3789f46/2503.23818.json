@@ -1,0 +1,66 @@
+{
+ "paper": "2503.23818",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 28,
+   "citation_keys": 28,
+   "ids": 29,
+   "refs": 32,
+   "imports": 0,
+   "left": 5,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 5
+ },
+ "check_exit": 0,
+ "coverage": 0.023904,
+ "bibliography": {
+  "state": "complete",
+  "entries": 30
+ },
+ "errors": [],
+ "advisories": {
+  "XT2004": 4
+ },
+ "advisory_items": [
+  {
+   "code": "XT2004",
+   "name": "box",
+   "file": "main.xtex",
+   "line": 366,
+   "message": "identifier `box` is declared by no `\\label`; `\\begin{box}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "box3",
+   "file": "main.xtex",
+   "line": 449,
+   "message": "identifier `box3` is declared by no `\\label`; `\\begin{box3}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "box3",
+   "file": "main.xtex",
+   "line": 471,
+   "message": "identifier `box3` is declared by no `\\label`; `\\begin{box3}` may declare it, and the check cannot tell"
+  },
+  {
+   "code": "XT2004",
+   "name": "box2",
+   "file": "main.xtex",
+   "line": 519,
+   "message": "identifier `box2` is declared by no `\\label`; `\\begin{box2}` may declare it, and the check cannot tell"
+  }
+ ],
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical"
+ }
+}

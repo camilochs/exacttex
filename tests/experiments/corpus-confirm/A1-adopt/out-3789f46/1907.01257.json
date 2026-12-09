@@ -1,0 +1,41 @@
+{
+ "paper": "1907.01257",
+ "main": "lmcs24.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "lmcs24.tex",
+   "converted": true,
+   "citations": 54,
+   "citation_keys": 71,
+   "ids": 187,
+   "refs": 134,
+   "imports": 0,
+   "left": 5,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "\\include is never converted": 1,
+  "a star or an optional argument keeps the citation as written": 3,
+  "a key is outside the grammar's bibkey, or the list carries spaces": 1
+ },
+ "check_exit": 1,
+ "coverage": 0.023498,
+ "bibliography": {
+  "state": "complete",
+  "entries": 221
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "def:binding-free-ctxt",
+   "file": "lmcs24.xtex",
+   "line": 2608,
+   "message": "identifier `def:binding-free-ctxt` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

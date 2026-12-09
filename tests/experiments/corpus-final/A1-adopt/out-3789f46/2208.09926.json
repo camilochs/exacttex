@@ -1,0 +1,36 @@
+{
+ "paper": "2208.09926",
+ "main": "interactcsesample.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "interactcsesample.tex",
+   "converted": true,
+   "citations": 56,
+   "citation_keys": 62,
+   "ids": 9,
+   "refs": 10,
+   "imports": 0,
+   "left": 28,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 2,
+  "the identifier is outside the grammar's ident": 26
+ },
+ "check_exit": 0,
+ "coverage": 0.021678,
+ "bibliography": {
+  "state": "complete",
+  "entries": 53
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "interactcsesample.tex": "identical"
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "paper": "1601.00996",
+ "main": "transport.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "transport.tex",
+   "converted": true,
+   "citations": 18,
+   "citation_keys": 32,
+   "ids": 8,
+   "refs": 35,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 1
+ },
+ "check_exit": 0,
+ "coverage": 0.018735,
+ "bibliography": {
+  "state": "complete",
+  "entries": 32
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "transport.tex": "identical"
+ }
+}

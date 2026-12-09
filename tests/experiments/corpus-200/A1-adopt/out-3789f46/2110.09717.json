@@ -1,0 +1,35 @@
+{
+ "paper": "2110.09717",
+ "main": "ms.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "ms.tex",
+   "converted": true,
+   "citations": 63,
+   "citation_keys": 63,
+   "ids": 37,
+   "refs": 66,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 0,
+ "coverage": 0.037137,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "`AOAS1605_bib.bib` did not parse \u2014 two fields at line 239 have no comma between them"
+ },
+ "errors": [],
+ "advisories": {
+  "XT2001": 1
+ },
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "ms.tex": "identical"
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "paper": "2412.01114",
+ "main": "l4dc2025_main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "l4dc2025_main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 5,
+   "refs": 0,
+   "imports": 8,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "preamble.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "abstract.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "intro.tex",
+   "converted": true,
+   "citations": 13,
+   "citation_keys": 14,
+   "ids": 0,
+   "refs": 1,
+   "imports": 0,
+   "left": 7,
+   "reason": ""
+  },
+  {
+   "file": "prelim.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "method.tex",
+   "converted": true,
+   "citations": 4,
+   "citation_keys": 4,
+   "ids": 9,
+   "refs": 4,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "expirements.tex",
+   "converted": true,
+   "citations": 8,
+   "citation_keys": 8,
+   "ids": 1,
+   "refs": 12,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "discussion.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "appendix.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 2,
+   "refs": 5,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "\\input is converted in the root file only": 5,
+  "a key is outside the grammar's bibkey, or the list carries spaces": 11
+ },
+ "check_exit": 0,
+ "coverage": 0.024326,
+ "bibliography": {
+  "state": "complete",
+  "entries": 46
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "l4dc2025_main.tex": "identical but for the extension an import writes",
+  "preamble.tex": "identical",
+  "abstract.tex": "identical",
+  "intro.tex": "identical",
+  "prelim.tex": "identical",
+  "method.tex": "identical",
+  "expirements.tex": "identical",
+  "discussion.tex": "identical",
+  "appendix.tex": "identical"
+ }
+}

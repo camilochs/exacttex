@@ -1,0 +1,40 @@
+{
+ "paper": "1901.05116",
+ "main": "Paper1 arXiv/ARPS_methodology.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "ARPS_methodology.tex",
+   "converted": true,
+   "citations": 121,
+   "citation_keys": 127,
+   "ids": 54,
+   "refs": 73,
+   "imports": 0,
+   "left": 27,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 18,
+  "a star or an optional argument keeps the citation as written": 9
+ },
+ "check_exit": 1,
+ "coverage": 0.031657,
+ "bibliography": {
+  "state": "complete",
+  "entries": 124
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "sec:arima",
+   "file": "ARPS_methodology.xtex",
+   "line": 615,
+   "message": "identifier `sec:arima` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

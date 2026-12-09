@@ -1,0 +1,84 @@
+{
+ "paper": "1712.02161",
+ "main": "Article_file.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "Article_file.tex",
+   "converted": true,
+   "citations": 61,
+   "citation_keys": 101,
+   "ids": 23,
+   "refs": 41,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 1
+ },
+ "check_exit": 1,
+ "coverage": 0.025993,
+ "bibliography": {
+  "state": "unavailable",
+  "reason": "the document declares no bibliography"
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "sec:level1",
+   "file": "Article_file.xtex",
+   "line": 115,
+   "message": "identifier `sec:level1` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "sec:level2",
+   "file": "Article_file.xtex",
+   "line": 131,
+   "message": "identifier `sec:level2` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "sec:level3",
+   "file": "Article_file.xtex",
+   "line": 140,
+   "message": "identifier `sec:level3` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "sec:level2",
+   "file": "Article_file.xtex",
+   "line": 231,
+   "message": "identifier `sec:level2` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "sec:level2",
+   "file": "Article_file.xtex",
+   "line": 245,
+   "message": "identifier `sec:level2` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "sec:level1",
+   "file": "Article_file.xtex",
+   "line": 291,
+   "message": "identifier `sec:level1` is already declared"
+  },
+  {
+   "code": "XT1001",
+   "name": "sec:level1",
+   "file": "Article_file.xtex",
+   "line": 422,
+   "message": "identifier `sec:level1` is already declared"
+  }
+ ],
+ "advisories": {
+  "XT2001": 1,
+  "XT2008": 1
+ },
+ "advisory_items": []
+}

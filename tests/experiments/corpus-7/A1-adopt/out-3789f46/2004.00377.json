@@ -1,0 +1,50 @@
+{
+ "paper": "2004.00377",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 51,
+   "citation_keys": 62,
+   "ids": 26,
+   "refs": 30,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 0,
+ "coverage": 0.051598,
+ "bibliography": {
+  "state": "complete",
+  "entries": 125
+ },
+ "errors": [],
+ "advisories": {
+  "XT2007": 2
+ },
+ "advisory_items": [
+  {
+   "code": "XT2007",
+   "name": "fig:firstwin",
+   "file": "main.xtex",
+   "line": 172,
+   "message": "reference `fig:firstwin` requires figure, but its target is table"
+  },
+  {
+   "code": "XT2007",
+   "name": "fig:res-reward",
+   "file": "main.xtex",
+   "line": 234,
+   "message": "reference `fig:res-reward` requires figure, but its target is table"
+  }
+ ],
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical"
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "paper": "2011.14570",
+ "main": "lipics-v2019-sample-article.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "lipics-v2019-sample-article.tex",
+   "converted": true,
+   "citations": 26,
+   "citation_keys": 48,
+   "ids": 5,
+   "refs": 6,
+   "imports": 0,
+   "left": 80,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 4,
+  "the identifier is outside the grammar's ident": 76
+ },
+ "check_exit": 0,
+ "coverage": 0.008559,
+ "bibliography": {
+  "state": "complete",
+  "entries": 476
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "lipics-v2019-sample-article.tex": "identical"
+ }
+}

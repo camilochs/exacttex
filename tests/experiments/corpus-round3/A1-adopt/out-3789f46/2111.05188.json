@@ -1,0 +1,107 @@
+{
+ "paper": "2111.05188",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 1,
+   "refs": 0,
+   "imports": 6,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sections/Introduction.tex",
+   "converted": true,
+   "citations": 13,
+   "citation_keys": 13,
+   "ids": 2,
+   "refs": 4,
+   "imports": 0,
+   "left": 8,
+   "reason": ""
+  },
+  {
+   "file": "sections/RelatedWorks.tex",
+   "converted": true,
+   "citations": 6,
+   "citation_keys": 6,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "sections/Problem_Formulation.tex",
+   "converted": true,
+   "citations": 4,
+   "citation_keys": 4,
+   "ids": 5,
+   "refs": 2,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "sections/ElegantFinRL.tex",
+   "converted": true,
+   "citations": 6,
+   "citation_keys": 6,
+   "ids": 4,
+   "refs": 12,
+   "imports": 0,
+   "left": 4,
+   "reason": ""
+  },
+  {
+   "file": "sections/Performance_Evaluation.tex",
+   "converted": true,
+   "citations": 16,
+   "citation_keys": 16,
+   "ids": 7,
+   "refs": 16,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "sections/Conclusions.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 18
+ },
+ "check_exit": 0,
+ "coverage": 0.033427,
+ "bibliography": {
+  "state": "complete",
+  "entries": 63
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "sections/Introduction.tex": "identical",
+  "sections/RelatedWorks.tex": "identical",
+  "sections/Problem_Formulation.tex": "identical",
+  "sections/ElegantFinRL.tex": "identical",
+  "sections/Performance_Evaluation.tex": "identical",
+  "sections/Conclusions.tex": "identical"
+ }
+}

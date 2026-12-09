@@ -1,0 +1,66 @@
+{
+ "paper": "2112.11131",
+ "main": "omnisolver.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "omnisolver.tex",
+   "converted": true,
+   "citations": 12,
+   "citation_keys": 15,
+   "ids": 4,
+   "refs": 13,
+   "imports": 0,
+   "left": 8,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "the identifier is outside the grammar's ident": 8
+ },
+ "check_exit": 0,
+ "coverage": 0.027462,
+ "bibliography": {
+  "state": "complete",
+  "entries": 15
+ },
+ "errors": [],
+ "advisories": {
+  "XT2004": 4
+ },
+ "advisory_items": [
+  {
+   "code": "XT2004",
+   "name": "lst:solver",
+   "file": "omnisolver.xtex",
+   "line": 312,
+   "message": "identifier `lst:solver` is declared by no `\\label` the check reads; the name is written elsewhere in the source, where something the check does not read may declare it"
+  },
+  {
+   "code": "XT2004",
+   "name": "lst:yaml",
+   "file": "omnisolver.xtex",
+   "line": 329,
+   "message": "identifier `lst:yaml` is declared by no `\\label` the check reads; the name is written elsewhere in the source, where something the check does not read may declare it"
+  },
+  {
+   "code": "XT2004",
+   "name": "lst:init",
+   "file": "omnisolver.xtex",
+   "line": 347,
+   "message": "identifier `lst:init` is declared by no `\\label` the check reads; the name is written elsewhere in the source, where something the check does not read may declare it"
+  },
+  {
+   "code": "XT2004",
+   "name": "lst:setup",
+   "file": "omnisolver.xtex",
+   "line": 350,
+   "message": "identifier `lst:setup` is declared by no `\\label` the check reads; the name is written elsewhere in the source, where something the check does not read may declare it"
+  }
+ ],
+ "build_exit": 0,
+ "identity": {
+  "omnisolver.tex": "identical"
+ }
+}

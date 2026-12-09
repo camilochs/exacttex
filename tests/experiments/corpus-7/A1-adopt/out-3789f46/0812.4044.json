@@ -1,0 +1,35 @@
+{
+ "paper": "0812.4044",
+ "main": "offset.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "offset.tex",
+   "converted": true,
+   "citations": 28,
+   "citation_keys": 33,
+   "ids": 24,
+   "refs": 38,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 1
+ },
+ "check_exit": 0,
+ "coverage": 0.023797,
+ "bibliography": {
+  "state": "complete",
+  "entries": 26
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "offset.tex": "identical"
+ }
+}

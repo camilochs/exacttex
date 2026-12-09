@@ -1,0 +1,53 @@
+{
+ "paper": "2212.04008",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 88,
+   "citation_keys": 88,
+   "ids": 28,
+   "refs": 32,
+   "imports": 0,
+   "left": 22,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 16,
+  "a star or an optional argument keeps the citation as written": 6
+ },
+ "check_exit": 0,
+ "coverage": 0.024383,
+ "bibliography": {
+  "state": "complete",
+  "entries": 147
+ },
+ "errors": [],
+ "advisories": {
+  "XT2004": 2
+ },
+ "advisory_items": [
+  {
+   "code": "XT2004",
+   "name": "tab:obf-sum",
+   "file": "main.xtex",
+   "line": 833,
+   "message": "identifier `tab:obf-sum` is declared by no `\\label` the check reads; the name is written elsewhere in the source, where something the check does not read may declare it"
+  },
+  {
+   "code": "XT2004",
+   "name": "tab:obf-sum",
+   "file": "main.xtex",
+   "line": 1065,
+   "message": "identifier `tab:obf-sum` is declared by no `\\label` the check reads; the name is written elsewhere in the source, where something the check does not read may declare it"
+  }
+ ],
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical"
+ }
+}

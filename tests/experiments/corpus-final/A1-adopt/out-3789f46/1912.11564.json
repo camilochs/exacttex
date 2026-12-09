@@ -1,0 +1,45 @@
+{
+ "paper": "1912.11564",
+ "main": "output.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "output.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 1,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "maintext.tex",
+   "converted": true,
+   "citations": 18,
+   "citation_keys": 22,
+   "ids": 15,
+   "refs": 14,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 0,
+ "coverage": 0.019289,
+ "bibliography": {
+  "state": "complete",
+  "entries": 18
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "output.tex": "identical but for the extension an import writes",
+  "maintext.tex": "identical"
+ }
+}

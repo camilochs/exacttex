@@ -1,0 +1,118 @@
+{
+ "paper": "1710.09599",
+ "main": "neuralwalk.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "neuralwalk.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 0,
+   "refs": 1,
+   "imports": 7,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "abstract.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "introduction.tex",
+   "converted": true,
+   "citations": 14,
+   "citation_keys": 15,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "background.tex",
+   "converted": true,
+   "citations": 6,
+   "citation_keys": 6,
+   "ids": 4,
+   "refs": 1,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "model.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 6,
+   "refs": 5,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "experiments.tex",
+   "converted": true,
+   "citations": 9,
+   "citation_keys": 9,
+   "ids": 5,
+   "refs": 16,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "related.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 4,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 6,
+   "reason": ""
+  },
+  {
+   "file": "appendix.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 2,
+   "refs": 3,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a star or an optional argument keeps the citation as written": 8,
+  "a key is outside the grammar's bibkey, or the list carries spaces": 7,
+  "\\input is converted in the root file only": 2
+ },
+ "check_exit": 1,
+ "coverage": 0.021798,
+ "bibliography": {
+  "state": "complete",
+  "entries": 36
+ },
+ "errors": [
+  {
+   "code": "XT1020",
+   "name": "table:classification",
+   "file": "experiments.xtex",
+   "line": 164,
+   "message": "prose says `Table` but `table:classification` is a figure"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

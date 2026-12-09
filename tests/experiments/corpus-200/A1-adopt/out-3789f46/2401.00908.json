@@ -1,0 +1,107 @@
+{
+ "paper": "2401.00908",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 13,
+   "citation_keys": 25,
+   "ids": 6,
+   "refs": 8,
+   "imports": 6,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "sec_abstract.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sec_intro.tex",
+   "converted": true,
+   "citations": 12,
+   "citation_keys": 13,
+   "ids": 1,
+   "refs": 1,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "sec_relatedwork.tex",
+   "converted": true,
+   "citations": 27,
+   "citation_keys": 39,
+   "ids": 2,
+   "refs": 1,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "sec_pretrain.tex",
+   "converted": true,
+   "citations": 7,
+   "citation_keys": 7,
+   "ids": 2,
+   "refs": 4,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sec_instructtune.tex",
+   "converted": true,
+   "citations": 18,
+   "citation_keys": 25,
+   "ids": 2,
+   "refs": 5,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "sec_ablation.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 7,
+   "refs": 8,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 3
+ },
+ "check_exit": 0,
+ "coverage": 0.032174,
+ "bibliography": {
+  "state": "complete",
+  "entries": 76
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical but for the extension an import writes",
+  "sec_abstract.tex": "identical",
+  "sec_intro.tex": "identical",
+  "sec_relatedwork.tex": "identical",
+  "sec_pretrain.tex": "identical",
+  "sec_instructtune.tex": "identical",
+  "sec_ablation.tex": "identical"
+ }
+}

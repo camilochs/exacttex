@@ -1,0 +1,132 @@
+{
+ "paper": "2307.08326",
+ "main": "00_root.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "00_root.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 8,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "00_commands.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "01_introduction.tex",
+   "converted": true,
+   "citations": 17,
+   "citation_keys": 32,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "03_metrics.tex",
+   "converted": true,
+   "citations": 46,
+   "citation_keys": 53,
+   "ids": 10,
+   "refs": 3,
+   "imports": 0,
+   "left": 5,
+   "reason": ""
+  },
+  {
+   "file": "02_methodology.tex",
+   "converted": true,
+   "citations": 8,
+   "citation_keys": 8,
+   "ids": 4,
+   "refs": 5,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "04_results.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 3,
+   "refs": 5,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "05_discussion.tex",
+   "converted": true,
+   "citations": 14,
+   "citation_keys": 17,
+   "ids": 0,
+   "refs": 1,
+   "imports": 0,
+   "left": 5,
+   "reason": ""
+  },
+  {
+   "file": "06_limitations.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "07_future.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 13,
+  "\\input is converted in the root file only": 3
+ },
+ "check_exit": 0,
+ "coverage": 0.046408,
+ "bibliography": {
+  "state": "complete",
+  "entries": 106
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "00_root.tex": "identical but for the extension an import writes",
+  "00_commands.tex": "identical",
+  "01_introduction.tex": "identical",
+  "03_metrics.tex": "identical",
+  "02_methodology.tex": "identical",
+  "04_results.tex": "identical",
+  "05_discussion.tex": "identical",
+  "06_limitations.tex": "identical",
+  "07_future.tex": "identical"
+ }
+}

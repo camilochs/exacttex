@@ -1,0 +1,43 @@
+{
+ "paper": "2406.18531",
+ "main": "SBM.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "SBM.tex",
+   "converted": true,
+   "citations": 65,
+   "citation_keys": 99,
+   "ids": 6,
+   "refs": 13,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 0,
+ "coverage": 0.040071,
+ "bibliography": {
+  "state": "complete",
+  "entries": 224
+ },
+ "errors": [],
+ "advisories": {
+  "XT2007": 1
+ },
+ "advisory_items": [
+  {
+   "code": "XT2007",
+   "name": "alg:NGSC",
+   "file": "SBM.xtex",
+   "line": 281,
+   "message": "reference `alg:NGSC` requires algorithm, but its target is figure"
+  }
+ ],
+ "build_exit": 0,
+ "identity": {
+  "SBM.tex": "identical"
+ }
+}

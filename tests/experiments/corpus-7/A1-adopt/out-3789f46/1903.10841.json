@@ -1,0 +1,156 @@
+{
+ "paper": "1903.10841",
+ "main": "mca_jl_ff_SI2019.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "mca_jl_ff_SI2019.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 10,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "text/emma_gen_latex.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "text/intro.tex",
+   "converted": true,
+   "citations": 14,
+   "citation_keys": 24,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "text/micro_class.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 7,
+   "ids": 3,
+   "refs": 0,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "text/pod.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 5,
+   "ids": 3,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "text/incr_rb.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 3,
+   "ids": 10,
+   "refs": 1,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "text/nn.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 9,
+   "ids": 2,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "text/gen_micro.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 2,
+   "refs": 2,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "text/result_rb.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 6,
+   "refs": 2,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "text/result_nn.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 4,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "text/conclusion.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 6,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a star or an optional argument keeps the citation as written": 1,
+  "\\input is converted in the root file only": 1
+ },
+ "check_exit": 0,
+ "coverage": 0.014348,
+ "bibliography": {
+  "state": "complete",
+  "entries": 44
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "mca_jl_ff_SI2019.tex": "identical but for the extension an import writes",
+  "text/emma_gen_latex.tex": "identical",
+  "text/intro.tex": "identical",
+  "text/micro_class.tex": "identical",
+  "text/pod.tex": "identical",
+  "text/incr_rb.tex": "identical",
+  "text/nn.tex": "identical",
+  "text/gen_micro.tex": "identical",
+  "text/result_rb.tex": "identical",
+  "text/result_nn.tex": "identical",
+  "text/conclusion.tex": "identical"
+ }
+}

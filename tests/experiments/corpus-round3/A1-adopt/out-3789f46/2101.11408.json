@@ -1,0 +1,37 @@
+{
+ "paper": "2101.11408",
+ "main": "fastfloat.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "fastfloat.tex",
+   "converted": true,
+   "citations": 28,
+   "citation_keys": 39,
+   "ids": 54,
+   "refs": 89,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {},
+ "check_exit": 1,
+ "coverage": 0.024988,
+ "bibliography": {
+  "state": "complete",
+  "entries": 32
+ },
+ "errors": [
+  {
+   "code": "XT1005",
+   "name": "seznec2011new",
+   "file": "fastfloat.xtex",
+   "line": 1293,
+   "message": "citation key `seznec2011new` is not in the bibliography"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

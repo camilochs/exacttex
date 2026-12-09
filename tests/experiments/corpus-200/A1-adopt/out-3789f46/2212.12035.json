@@ -1,0 +1,204 @@
+{
+ "paper": "2212.12035",
+ "main": "main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 6,
+   "refs": 0,
+   "imports": 14,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "listings.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "macros.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "abstract.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "acknowledgements.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "declaration.tex",
+   "converted": true,
+   "citations": 5,
+   "citation_keys": 5,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "1-Introduction.tex",
+   "converted": true,
+   "citations": 16,
+   "citation_keys": 16,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 5,
+   "reason": ""
+  },
+  {
+   "file": "2-Background.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 3,
+   "refs": 0,
+   "imports": 0,
+   "left": 3,
+   "reason": ""
+  },
+  {
+   "file": "3-ImperativeCode.tex",
+   "converted": true,
+   "citations": 4,
+   "citation_keys": 4,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 7,
+   "reason": ""
+  },
+  {
+   "file": "4-ImageProcessing.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 6,
+   "reason": ""
+  },
+  {
+   "file": "5-GuidedEqualitySaturation.tex",
+   "converted": true,
+   "citations": 3,
+   "citation_keys": 3,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 7,
+   "reason": ""
+  },
+  {
+   "file": "6-Discussion.tex",
+   "converted": true,
+   "citations": 28,
+   "citation_keys": 28,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 4,
+   "reason": ""
+  },
+  {
+   "file": "A-HarrisPrograms.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "B-MatMulPrograms.tex",
+   "converted": true,
+   "citations": 1,
+   "citation_keys": 1,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "C-Sketches.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 3,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 14,
+  "\\input is converted in the root file only": 18
+ },
+ "check_exit": 0,
+ "coverage": 0.004734,
+ "bibliography": {
+  "state": "complete",
+  "entries": 272
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "main.tex": "identical",
+  "listings.tex": "identical",
+  "macros.tex": "identical",
+  "abstract.tex": "identical",
+  "acknowledgements.tex": "identical",
+  "declaration.tex": "identical",
+  "1-Introduction.tex": "identical",
+  "2-Background.tex": "identical",
+  "3-ImperativeCode.tex": "identical",
+  "4-ImageProcessing.tex": "identical",
+  "5-GuidedEqualitySaturation.tex": "identical",
+  "6-Discussion.tex": "identical",
+  "A-HarrisPrograms.tex": "identical",
+  "B-MatMulPrograms.tex": "identical",
+  "C-Sketches.tex": "identical"
+ }
+}

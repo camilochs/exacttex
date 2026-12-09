@@ -1,0 +1,39 @@
+{
+ "paper": "1804.11247",
+ "main": "ReHabGame.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "ReHabGame.tex",
+   "converted": true,
+   "citations": 41,
+   "citation_keys": 41,
+   "ids": 20,
+   "refs": 29,
+   "imports": 0,
+   "left": 13,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "a key is outside the grammar's bibkey, or the list carries spaces": 13
+ },
+ "check_exit": 1,
+ "coverage": 0.031743,
+ "bibliography": {
+  "state": "complete",
+  "entries": 55
+ },
+ "errors": [
+  {
+   "code": "XT1001",
+   "name": "Fig.histogram",
+   "file": "ReHabGame.xtex",
+   "line": 352,
+   "message": "identifier `Fig.histogram` is already declared"
+  }
+ ],
+ "advisories": {},
+ "advisory_items": []
+}

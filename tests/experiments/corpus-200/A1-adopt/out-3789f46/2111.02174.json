@@ -1,0 +1,156 @@
+{
+ "paper": "2111.02174",
+ "main": "00_main.tex",
+ "adopt_exit": 0,
+ "adopt_stderr": "",
+ "files": [
+  {
+   "file": "00_main.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 10,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "packages.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 1,
+   "reason": ""
+  },
+  {
+   "file": "titlepage.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "01_Introduction.tex",
+   "converted": true,
+   "citations": 24,
+   "citation_keys": 34,
+   "ids": 2,
+   "refs": 6,
+   "imports": 0,
+   "left": 4,
+   "reason": ""
+  },
+  {
+   "file": "02_Requirements_analysis.tex",
+   "converted": true,
+   "citations": 7,
+   "citation_keys": 7,
+   "ids": 2,
+   "refs": 3,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "03_Model_description.tex",
+   "converted": true,
+   "citations": 15,
+   "citation_keys": 15,
+   "ids": 8,
+   "refs": 14,
+   "imports": 0,
+   "left": 4,
+   "reason": ""
+  },
+  {
+   "file": "04_Experimental_setup.tex",
+   "converted": true,
+   "citations": 2,
+   "citation_keys": 2,
+   "ids": 8,
+   "refs": 11,
+   "imports": 0,
+   "left": 2,
+   "reason": ""
+  },
+  {
+   "file": "05_Results.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 8,
+   "refs": 24,
+   "imports": 0,
+   "left": 6,
+   "reason": ""
+  },
+  {
+   "file": "06_Conclusion.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 1,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "07_acknowledgement.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 0,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  },
+  {
+   "file": "08_appendix.tex",
+   "converted": true,
+   "citations": 0,
+   "citation_keys": 0,
+   "ids": 2,
+   "refs": 0,
+   "imports": 0,
+   "left": 0,
+   "reason": ""
+  }
+ ],
+ "left": {
+  "\\input is converted in the root file only": 14,
+  "a key is outside the grammar's bibkey, or the list carries spaces": 3
+ },
+ "check_exit": 0,
+ "coverage": 0.014714,
+ "bibliography": {
+  "state": "complete",
+  "entries": 50
+ },
+ "errors": [],
+ "advisories": {},
+ "advisory_items": [],
+ "build_exit": 0,
+ "identity": {
+  "00_main.tex": "identical but for the extension an import writes",
+  "packages.tex": "identical",
+  "titlepage.tex": "identical",
+  "01_Introduction.tex": "identical",
+  "02_Requirements_analysis.tex": "identical",
+  "03_Model_description.tex": "identical",
+  "04_Experimental_setup.tex": "identical",
+  "05_Results.tex": "identical",
+  "06_Conclusion.tex": "identical",
+  "07_acknowledgement.tex": "identical",
+  "08_appendix.tex": "identical"
+ }
+}
