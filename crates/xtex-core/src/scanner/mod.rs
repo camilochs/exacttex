@@ -45,7 +45,9 @@ use regions::{
     Extent, Region, command_extent, display_math_environment_opening, environment_end,
     region_opening_at, text_argument_interior,
 };
-pub(crate) use regions::{control_word_at, entry_token_at};
+pub(crate) use regions::{
+    control_word_at, entry_token_at, is_verbatim_environment, verbatim_command_end,
+};
 use tables::{closes_a_conditional, if_name_is_not_a_conditional};
 pub(crate) use unread::{Hiding, Opener, recognition_stop, unread_constructs};
 
@@ -692,6 +694,26 @@ pub(crate) fn scan_recording(bytes: &[u8], openings: &mut Vec<Opening>) -> Vec<P
     pieces
 }
 
+/// Where TeX first obeys `command`: templates name `\documentclass` in the
+/// comments above it, and a `filecontents` block may hold a whole document.
+pub(crate) fn command_in_force(bytes: &[u8], command: &[u8]) -> Option<usize> {
+    (0..bytes.len()).find(|&at| {
+        bytes[at..].starts_with(command)
+            && !crate::table_rows::commented(bytes, at)
+            && !in_a_written_file(bytes, at)
+    })
+}
+
+/// Whether `at` stands in the body of a `filecontents` block, which is the
+/// text of another file (#342).
+fn in_a_written_file(bytes: &[u8], at: usize) -> bool {
+    let last = |mark: &[u8]| (0..at).rev().find(|&from| bytes[from..].starts_with(mark));
+    let open = last(b"\\begin{filecontents");
+    open.is_some_and(|open| {
+        !crate::table_rows::commented(bytes, open) && last(b"\\end{filecontents") < Some(open)
+    })
+}
+
 /// Makes everything after `\end{document}` one excluded region.
 ///
 /// LaTeX stops reading there, and authors keep old drafts below it. Read as
@@ -704,7 +726,8 @@ pub(crate) fn scan_recording(bytes: &[u8], openings: &mut Vec<Opening>) -> Vec<P
 fn exclude_after_document(bytes: &[u8], pieces: &mut Vec<Piece>, openings: &mut Vec<Opening>) {
     const END: &[u8] = b"\\end{document}";
     let Some(index) = pieces.iter().position(|piece| {
-        matches!(piece, Piece::Arguments(span) if bytes[span.start()..span.end()].starts_with(END))
+        matches!(piece, Piece::Arguments(span) if bytes[span.start()..span.end()].starts_with(END)
+            && !in_a_written_file(bytes, span.start()))
     }) else {
         return;
     };
