@@ -35,7 +35,9 @@ gone; the second is handled by the bounds below.
 2. **The normal build is byte-identical whether or not `--marked` was ever run.** Testable directly, and it
    is the test that keeps this decision from leaking.
 3. **The injected set is fixed and listed here**, not open to growth by whoever next needs something:
-   `\usepackage{xcolor}` and `\usepackage[normalem]{ulem}`, plus `\textcolor` and `\sout` at each revision.
+   `\usepackage{xcolor}` and `\usepackage[normalem]{ulem}`, with the options that the document itself gives
+   to them (and `color` first, where it gives options to `color`); plus `\textcolor`, `\sout`, `\color` and an
+   `\mbox` around a struck citation or reference at each revision.
    Adding to that list is a change to this record.
 4. **A collision is the author's to resolve, and it is visible.** If the document already loads `ulem`
    without `normalem`, `--marked` may alter emphasis rendering. That is a defect in a review artefact, not

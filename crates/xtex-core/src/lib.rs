@@ -61,6 +61,7 @@ pub mod scanner;
 pub mod signatures;
 pub mod source;
 pub mod sourcemap;
+mod strike;
 pub mod symbols;
 mod table_rows;
 pub mod texlog;
@@ -251,7 +252,7 @@ pub fn emit_view(
             return Ok(());
         };
         out.extend_from_slice(&body[..insertion]);
-        out.extend_from_slice(b"\\usepackage{xcolor}\n\\usepackage[normalem]{ulem}\n");
+        out.extend_from_slice(&marked_packages(&body[insertion..]));
         out.extend_from_slice(&body[insertion..]);
         return Ok(());
     }
@@ -309,6 +310,97 @@ fn emit_nodes(
     Ok(())
 }
 
+/// What the marked view loads, with the options that the document gives to the
+/// same packages further down: LaTeX stops when a package is loaded again with
+/// an option it did not have (#336). `color` is loaded only where the document
+/// names options for it, because `xcolor` takes its place.
+fn marked_packages(rest: &[u8]) -> Vec<u8> {
+    const BEGIN: &[u8] = b"\\begin{document}";
+    // The last one: a `filecontents` block may hold another above it.
+    let end = (0..rest.len())
+        .rev()
+        .find(|&at| rest[at..].starts_with(BEGIN) && !table_rows::commented(rest, at));
+    let preamble = &rest[..end.unwrap_or(rest.len())];
+    let mut out = Vec::new();
+    for (package, own) in [
+        (&b"color"[..], None),
+        (b"xcolor", None),
+        (b"ulem", Some(b"normalem".to_vec())),
+    ] {
+        let mut options: Vec<Vec<u8>> = own.into_iter().collect();
+        for option in package_options(preamble, package) {
+            if !options.contains(&option) {
+                options.push(option);
+            }
+        }
+        if options.is_empty() && package == b"color" {
+            continue;
+        }
+        out.extend_from_slice(b"\\usepackage");
+        if !options.is_empty() {
+            out.extend_from_slice(&[b"[", options.join(&b","[..]).as_slice(), b"]"].concat());
+        }
+        out.extend_from_slice(&[b"{", package, b"}\n"].concat());
+    }
+    out
+}
+
+/// The options that `preamble` gives to `package`, wherever it loads it. Two
+/// kinds are left out: one that holds a command, because what it says is not
+/// known here, and one that takes the colours away, because the marks are
+/// colours and the line may stand in a branch that TeX does not read.
+fn package_options(preamble: &[u8], package: &[u8]) -> Vec<Vec<u8>> {
+    let blank = |mut at: usize| {
+        while preamble.get(at).is_some_and(|byte| b" \t".contains(byte)) {
+            at += 1;
+        }
+        at
+    };
+    let mut found = Vec::new();
+    for at in 0..preamble.len() {
+        let Some((name, after)) = scanner::control_word_at(preamble, at) else {
+            continue;
+        };
+        let first = blank(after);
+        let options_end = match name {
+            b"usepackage" | b"RequirePackage" => scanner::optional_argument_end(preamble, first),
+            b"PassOptionsToPackage" => scanner::balanced_end(preamble, first),
+            _ => None,
+        };
+        let Some(options_end) = options_end else {
+            continue;
+        };
+        let second = blank(options_end);
+        let Some(end) = scanner::balanced_end(preamble, second) else {
+            continue;
+        };
+        let packages = comma_list(&preamble[second + 1..end - 1]);
+        if table_rows::commented(preamble, at) || !packages.iter().any(|name| name == package) {
+            continue;
+        }
+        let options = comma_list(&preamble[first + 1..options_end - 1]);
+        found.extend(options.into_iter().filter(|option| {
+            ![&b"gray"[..], b"monochrome"].contains(&option.as_slice())
+                && option
+                    .iter()
+                    .all(|byte| byte.is_ascii_graphic() && !b"\\{}".contains(byte))
+        }));
+    }
+    found
+}
+
+/// The entries of a list, without its comments and the spaces around each.
+fn comma_list(list: &[u8]) -> Vec<Vec<u8>> {
+    let read: Vec<u8> = (0..list.len())
+        .filter(|&at| list[at] != b'%' && !table_rows::commented(list, at))
+        .map(|at| list[at])
+        .collect();
+    read.split(|byte| *byte == b',')
+        .map(|entry| trim_start(trim_end(entry)).to_vec())
+        .filter(|entry| !entry.is_empty())
+        .collect()
+}
+
 /// The directory part of a source name, with its trailing `/`, or nothing
 /// for a name at the root.
 ///
@@ -332,9 +424,10 @@ fn begin_document_at(bytes: &[u8]) -> Option<usize> {
 }
 
 fn documentclass_end(bytes: &[u8]) -> Option<usize> {
-    let start = bytes
-        .windows(b"\\documentclass".len())
-        .position(|window| window == b"\\documentclass")?;
+    // Templates name the command in the comments above it.
+    let start = (0..bytes.len()).find(|&at| {
+        bytes[at..].starts_with(b"\\documentclass") && !table_rows::commented(bytes, at)
+    })?;
     let mut at = start + b"\\documentclass".len();
     while bytes.get(at).is_some_and(u8::is_ascii_whitespace) {
         at += 1;
@@ -572,6 +665,11 @@ fn emit_cell(texts: &[(&[u8], Mark)], shape: &[u8], base: &[u8], out: &mut Vec<u
             mark.emit(rest, base, &mut after);
         }
     }
+    // A colour at the start of a `p` cell comes before its paragraph, and would
+    // take a line of its own.
+    if inside.starts_with(b"\\begingroup") {
+        inside.splice(..0, *b"\\leavevmode");
+    }
     if let Some(printed) = table_rows::spanning(shape) {
         out.extend_from_slice(&shape[..printed.start]);
         out.extend_from_slice(&inside);
@@ -694,17 +792,25 @@ fn sole_titling_command(bytes: &[u8]) -> Option<(&'static [u8], &[u8])> {
 /// with structure takes the block route instead: a red group, sectioning
 /// commands starred and labels dropped, so the deleted copy neither
 /// numbers nor defines what the kept text defines (#181).
+///
+/// What `\sout` cannot read is [`strike::struck`]'s to arrange; where it says
+/// that no strike is possible, the text takes the block route too (#337).
 fn emit_deleted(bytes: &[u8], base: &[u8], struck: bool, out: &mut Vec<u8>) {
-    if structural(bytes) {
+    let mut text = Vec::new();
+    if struck && !structural(bytes) {
+        emit_content(bytes, base, RevisionView::Marked, Place::Body, &mut text);
+    }
+    let strike = strike::struck(&text);
+    if structural(bytes) || (struck && strike.is_none()) {
         let quiet = quiet_deleted(bytes);
         let (open, close) = colour_block(bytes, b"red");
         out.extend_from_slice(&open);
         emit_content(&quiet, base, RevisionView::Marked, Place::Body, out);
         out.extend_from_slice(&close);
-    } else if struck {
-        out.extend_from_slice(b"\\textcolor{red}{\\sout{");
-        emit_content(bytes, base, RevisionView::Marked, Place::Body, out);
-        out.extend_from_slice(b"}}");
+    } else if let (true, Some(strike)) = (struck, strike) {
+        out.extend_from_slice(b"\\textcolor{red}{");
+        out.extend_from_slice(&strike);
+        out.extend_from_slice(b"}");
     } else {
         out.extend_from_slice(b"\\textcolor{red}{");
         emit_content(bytes, base, RevisionView::Marked, Place::Body, out);
@@ -713,7 +819,7 @@ fn emit_deleted(bytes: &[u8], base: &[u8], struck: bool, out: &mut Vec<u8>) {
 }
 
 /// Material `\sout` and `\textcolor` cannot hold: a paragraph break, `\par`,
-/// a sectioning command, an item, or an environment (a tabular inside
+/// a sectioning command, an item, `\verb`, or an environment (a tabular inside
 /// `\sout` does compile, but the block route is safe for it as well).
 fn colour_block(bytes: &[u8], colour: &[u8]) -> (Vec<u8>, Vec<u8>) {
     // A group when the half's environments balance; a group-free switch
@@ -727,7 +833,13 @@ fn colour_block(bytes: &[u8], colour: &[u8]) -> (Vec<u8>, Vec<u8>) {
     if opens == closes {
         (
             [b"\\begingroup\\color{", colour, b"}"].concat(),
-            b"\\endgroup".to_vec(),
+            // The braces keep the space after the half, which a command's name
+            // eats, except where LaTeX itself drops it.
+            if drops_the_next_space(bytes) {
+                b"\\endgroup".to_vec()
+            } else {
+                b"\\endgroup{}".to_vec()
+            },
         )
     } else {
         (
@@ -735,6 +847,27 @@ fn colour_block(bytes: &[u8], colour: &[u8]) -> (Vec<u8>, Vec<u8>) {
             b"\\color{xtexprev}".to_vec(),
         )
     }
+}
+
+/// Whether LaTeX prints no space after this half: it ends in an environment, a
+/// displayed formula, or a command that prints nothing.
+fn drops_the_next_space(bytes: &[u8]) -> bool {
+    let mut half = trim_end(bytes);
+    while let Some(comment) = (0..half.len())
+        .rev()
+        .take_while(|&at| half[at] != b'\n')
+        .filter(|&at| half[at] == b'%' && !scanner::is_escaped(half, at))
+        .last()
+    {
+        half = trim_end(&half[..comment]);
+    }
+    let last = half.iter().rposition(|byte| *byte == b'\\').unwrap_or(0);
+    half.ends_with(b"\\]")
+        || half.ends_with(b"$$")
+        || (half.ends_with(b"}")
+            && [&b"\\end{"[..], b"\\label{", b"\\index{"]
+                .iter()
+                .any(|command| half[last..].starts_with(command)))
 }
 
 /// A half `\\sout` would set in one unbreakable box: long, or carrying a
@@ -768,7 +901,7 @@ fn unbreakable(bytes: &[u8]) -> bool {
 }
 
 fn structural(bytes: &[u8]) -> bool {
-    const MARKS: [&[u8]; 9] = [
+    const MARKS: [&[u8]; 10] = [
         b"\n\n",
         b"\r\n\r\n",
         b"\\par",
@@ -778,6 +911,7 @@ fn structural(bytes: &[u8]) -> bool {
         b"\\subsubsection",
         b"\\paragraph",
         b"\\item",
+        b"\\verb",
     ];
     unbreakable(bytes)
         || MARKS.iter().any(|mark| contains(bytes, mark))
