@@ -62,6 +62,7 @@ pub mod signatures;
 pub mod source;
 pub mod sourcemap;
 pub mod symbols;
+mod table_rows;
 pub mod texlog;
 pub mod verification;
 
@@ -73,6 +74,7 @@ use document::{Document, Node, ParseConfidence};
 use io::{IoError, OutputSink, SourceLoader};
 use scanner::{EntryToken, Piece};
 use source::{SourceId, Sources};
+use table_rows::Part;
 
 /// A node referred to a source range that is not there.
 ///
@@ -291,8 +293,15 @@ fn emit_nodes(
                         start
                     }
                 };
-                let preamble = body_start.is_some_and(|start| span.start() < start);
-                emit_construct(*kind, bytes, base, view, preamble, out);
+                let place = if body_start.is_some_and(|start| span.start() < start) {
+                    Place::Preamble
+                } else if view == RevisionView::Marked && is_revision(*kind) {
+                    let source = sources.get(node.source()).map_or(&[][..], |s| s.bytes());
+                    Place::Body.after(&source[..span.start()])
+                } else {
+                    Place::Body
+                };
+                emit_construct(*kind, bytes, base, view, place, out);
             }
             Node::Opaque { .. } | Node::Malformed { .. } => out.extend_from_slice(bytes),
         }
@@ -362,7 +371,7 @@ fn emit_construct(
     bytes: &[u8],
     base: &[u8],
     view: RevisionView,
-    preamble: bool,
+    place: Place,
     out: &mut Vec<u8>,
 ) {
     match kind {
@@ -387,7 +396,7 @@ fn emit_construct(
         }
         EntryToken::Import => emit_import(bytes, base, view, out),
         EntryToken::Add | EntryToken::Del | EntryToken::Sub | EntryToken::Note => {
-            emit_revision(kind, bytes, base, view, preamble, out);
+            emit_revision(kind, bytes, base, view, place, out);
         }
         EntryToken::Raw => {
             let open = bytes.iter().position(|byte| *byte == b'{').unwrap_or(0);
@@ -397,12 +406,19 @@ fn emit_construct(
     }
 }
 
+fn is_revision(kind: EntryToken) -> bool {
+    matches!(
+        kind,
+        EntryToken::Add | EntryToken::Del | EntryToken::Sub | EntryToken::Note
+    )
+}
+
 fn emit_revision(
     kind: EntryToken,
     bytes: &[u8],
     base: &[u8],
     view: RevisionView,
-    preamble: bool,
+    place: Place,
     out: &mut Vec<u8>,
 ) {
     let Some(open) = bytes.iter().position(|byte| *byte == b'{') else {
@@ -425,7 +441,7 @@ fn emit_revision(
     // wrapped — which is what #180 forbade. Both halves must be the same
     // command and nothing else; anything less regular takes the rule (#195).
     if view == RevisionView::Marked
-        && preamble
+        && place == Place::Preamble
         && kind == EntryToken::Sub
         && let Some((name, was)) = sole_titling_command(left)
         && let Some((other, now)) = sole_titling_command(right)
@@ -443,7 +459,7 @@ fn emit_revision(
     // made LaTeX insert \begin{document} in the preamble and typeset the
     // rest of it as text (#180). A preamble revision shows in the marked
     // view as its final text; the editor's margin is where it is read.
-    let view = if view == RevisionView::Marked && preamble {
+    let view = if view == RevisionView::Marked && place == Place::Preamble {
         RevisionView::Final
     } else {
         view
@@ -451,17 +467,172 @@ fn emit_revision(
     match (kind, view) {
         (EntryToken::Add, RevisionView::Final)
         | (EntryToken::Del | EntryToken::Sub, RevisionView::Original) => {
-            emit_content(left, base, view, preamble, out);
+            emit_content(left, base, view, place, out);
         }
-        (EntryToken::Sub, RevisionView::Final) => emit_content(right, base, view, preamble, out),
-        (EntryToken::Add, RevisionView::Marked) => emit_added(left, base, out),
-        (EntryToken::Del, RevisionView::Marked) => emit_deleted(left, base, true, out),
-        (EntryToken::Sub, RevisionView::Marked) => {
-            emit_deleted(left, base, false, out);
-            emit_added(right, base, out);
-        }
+        (EntryToken::Sub, RevisionView::Final) => emit_content(right, base, view, place, out),
+        (EntryToken::Add, RevisionView::Marked) => emit_half(left, base, Mark::Added, place, out),
+        (EntryToken::Del, RevisionView::Marked) => emit_half(left, base, Mark::Struck, place, out),
+        (EntryToken::Sub, RevisionView::Marked) => emit_substituted(left, right, base, place, out),
         _ => {}
     }
+}
+
+/// Where a construct stands, for the marked view.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+enum Place {
+    /// Before `\begin{document}`.
+    Preamble,
+    /// In a table's body, outside any environment inside it.
+    Table,
+    Body,
+}
+
+impl Place {
+    /// The place of a construct that `before` leads to, inside a text that
+    /// itself stands at `self`.
+    fn after(self, before: &[u8]) -> Self {
+        match table_rows::in_table(before) {
+            _ if self == Self::Preamble => self,
+            Some(true) => Self::Table,
+            Some(false) => Self::Body,
+            None => self,
+        }
+    }
+}
+
+/// How the marked view shows a half.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+enum Mark {
+    Added,
+    /// The text of a deletion.
+    Struck,
+    /// The old text of a substitution.
+    Replaced,
+}
+
+impl Mark {
+    fn emit(self, bytes: &[u8], base: &[u8], out: &mut Vec<u8>) {
+        match self {
+            Self::Added => emit_added(bytes, base, out),
+            Self::Struck => emit_deleted(bytes, base, true, out),
+            Self::Replaced => emit_deleted(bytes, base, false, out),
+        }
+    }
+}
+
+/// A half in the marked view. Table rows are marked cell by cell, because a
+/// group around a row hides its `&` and `\\` from the table (#335).
+fn emit_half(bytes: &[u8], base: &[u8], mark: Mark, place: Place, out: &mut Vec<u8>) {
+    match table_rows::rows(bytes, place == Place::Table) {
+        Some(parts) => emit_parts(bytes, &parts, base, mark, out),
+        None => mark.emit(bytes, base, out),
+    }
+}
+
+fn emit_parts(bytes: &[u8], parts: &[Part], base: &[u8], mark: Mark, out: &mut Vec<u8>) {
+    for part in parts {
+        let text = &bytes[part.range()];
+        match part {
+            Part::Cell(_) => emit_cell(&[(text, mark)], text, base, out),
+            Part::Nested(..) | Part::Blank(_) => {
+                emit_content(text, base, RevisionView::Marked, Place::Table, out);
+            }
+            Part::Separator(_) | Part::Rule(_) => out.extend_from_slice(text),
+        }
+    }
+}
+
+/// One cell that shows `texts`, each with its mark, in the columns of `shape`.
+/// What a cell prints is the argument of its `\multicolumn`, if it has one, and
+/// what follows it.
+fn emit_cell(texts: &[(&[u8], Mark)], shape: &[u8], base: &[u8], out: &mut Vec<u8>) {
+    let mut inside = Vec::new();
+    let mut after = Vec::new();
+    for (text, mark) in texts {
+        // `\sout` gives `\\` a meaning of its own, and `\makecell` inside it
+        // stops the run. A cell of several lines is red without the strike.
+        let mark = if *mark == Mark::Struck && contains(text, b"\\\\") {
+            Mark::Replaced
+        } else {
+            *mark
+        };
+        // The deleted copy of a row defines nothing, as any deleted structure.
+        let text = if mark == Mark::Added {
+            text.to_vec()
+        } else {
+            quiet_deleted(text)
+        };
+        let printed = table_rows::spanning(&text).unwrap_or(0..text.len());
+        if mark != Mark::Added && !inside.is_empty() {
+            inside.push(b' '); // two old cells in one are still two values
+        }
+        mark.emit(&text[printed.clone()], base, &mut inside);
+        let rest = trim_start(text.get(printed.end + 1..).unwrap_or_default());
+        if !rest.is_empty() {
+            mark.emit(rest, base, &mut after);
+        }
+    }
+    if let Some(printed) = table_rows::spanning(shape) {
+        out.extend_from_slice(&shape[..printed.start]);
+        out.extend_from_slice(&inside);
+        out.push(b'}');
+    } else {
+        out.extend_from_slice(&inside);
+    }
+    out.extend_from_slice(&after);
+}
+
+/// A substitution in the marked view: the old half, then the new one. Whole
+/// rows stand above the new ones. Part of a row, `a & 1 -> a & 2`, is compared
+/// cell by cell; when its cells changed too, the table takes the new ones and
+/// the old text stands in the first.
+fn emit_substituted(old: &[u8], new: &[u8], base: &[u8], place: Place, out: &mut Vec<u8>) {
+    let in_table = place == Place::Table;
+    if let Some(cells) = table_rows::paired_cells(old, new, in_table) {
+        for (was, now, separator) in cells {
+            if was == now {
+                emit_content(was, base, RevisionView::Marked, Place::Table, out);
+            } else {
+                emit_cell(&[(was, Mark::Replaced), (now, Mark::Added)], now, base, out);
+            }
+            if !separator.is_empty() {
+                out.extend_from_slice(&[b" ", separator, b" "].concat());
+            }
+        }
+        return;
+    }
+    let holds_rows = [old, new].map(|half| table_rows::rows(half, in_table).is_some());
+    let (true, Some(was), Some(now)) = (
+        holds_rows.contains(&true) && !old.is_empty() && !new.is_empty(),
+        table_rows::parts(old),
+        table_rows::parts(new),
+    ) else {
+        emit_half(old, base, Mark::Replaced, place, out);
+        emit_half(new, base, Mark::Added, place, out);
+        return;
+    };
+    if table_rows::ends_a_row(old, &was) {
+        emit_parts(old, &was, base, Mark::Replaced, out);
+        out.push(b'\n');
+        emit_parts(new, &now, base, Mark::Added, out);
+        return;
+    }
+    let mut texts: Vec<_> = table_rows::cell_texts(old, &was)
+        .into_iter()
+        .map(|text| (text, Mark::Replaced))
+        .collect();
+    // The first new cell, or the empty one before a new half that has none.
+    let first = now.iter().position(|part| matches!(part, Part::Cell(_)));
+    let (before, shape, after) = match first {
+        Some(at) => (&now[..at], &new[now[at].range()], &now[at + 1..]),
+        None => (&now[..0], &new[..0], &now[..]),
+    };
+    if first.is_some() {
+        texts.push((shape, Mark::Added));
+    }
+    emit_parts(new, before, base, Mark::Added, out);
+    emit_cell(&texts, shape, base, out);
+    emit_parts(new, after, base, Mark::Added, out);
 }
 
 /// An added half in the marked view: blue. Inline material takes
@@ -472,11 +643,11 @@ fn emit_added(bytes: &[u8], base: &[u8], out: &mut Vec<u8>) {
     if structural(bytes) {
         let (open, close) = colour_block(bytes, b"blue");
         out.extend_from_slice(&open);
-        emit_content(bytes, base, RevisionView::Marked, false, out);
+        emit_content(bytes, base, RevisionView::Marked, Place::Body, out);
         out.extend_from_slice(&close);
     } else {
         out.extend_from_slice(b"\\textcolor{blue}{");
-        emit_content(bytes, base, RevisionView::Marked, false, out);
+        emit_content(bytes, base, RevisionView::Marked, Place::Body, out);
         out.push(b'}');
     }
 }
@@ -528,15 +699,15 @@ fn emit_deleted(bytes: &[u8], base: &[u8], struck: bool, out: &mut Vec<u8>) {
         let quiet = quiet_deleted(bytes);
         let (open, close) = colour_block(bytes, b"red");
         out.extend_from_slice(&open);
-        emit_content(&quiet, base, RevisionView::Marked, false, out);
+        emit_content(&quiet, base, RevisionView::Marked, Place::Body, out);
         out.extend_from_slice(&close);
     } else if struck {
         out.extend_from_slice(b"\\textcolor{red}{\\sout{");
-        emit_content(bytes, base, RevisionView::Marked, false, out);
+        emit_content(bytes, base, RevisionView::Marked, Place::Body, out);
         out.extend_from_slice(b"}}");
     } else {
         out.extend_from_slice(b"\\textcolor{red}{");
-        emit_content(bytes, base, RevisionView::Marked, false, out);
+        emit_content(bytes, base, RevisionView::Marked, Place::Body, out);
         out.extend_from_slice(b"}");
     }
 }
@@ -676,7 +847,7 @@ fn trim_end(mut bytes: &[u8]) -> &[u8] {
     bytes
 }
 
-fn emit_content(bytes: &[u8], base: &[u8], view: RevisionView, preamble: bool, out: &mut Vec<u8>) {
+fn emit_content(bytes: &[u8], base: &[u8], view: RevisionView, place: Place, out: &mut Vec<u8>) {
     let mut covered_until = 0usize;
     for piece in scanner::scan(bytes) {
         let piece_span = match piece {
@@ -694,7 +865,12 @@ fn emit_content(bytes: &[u8], base: &[u8], view: RevisionView, preamble: bool, o
         let fragment = &bytes[piece_span.start()..piece_span.end()];
         match piece {
             Piece::Construct { kind, .. } => {
-                emit_construct(kind, fragment, base, view, preamble, out);
+                let place = if view == RevisionView::Marked && is_revision(kind) {
+                    place.after(&bytes[..piece_span.start()])
+                } else {
+                    place
+                };
+                emit_construct(kind, fragment, base, view, place, out);
             }
             // A quarantined region is transported like any other opaque one.
             // Giving up on recognising it never changes a byte of it.
@@ -856,7 +1032,7 @@ fn emit_braced_content(
         &bytes[span.start() + 1..span.end() - 1],
         base,
         view,
-        false,
+        Place::Body,
         out,
     );
 }
