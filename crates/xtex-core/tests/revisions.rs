@@ -307,6 +307,11 @@ fn an_environment_that_a_half_leaves_open_stands_between_its_colours() {
             r"@sub(a) {\caption{Old} -> \caption{New}}",
             r"\begingroup\color{red}\xtexcount\caption{\color{red}Old}\xtexuncount{}\endgroup{}\xtexon{blue}\caption{\color{blue}New}\xtexoff{}",
         ),
+        // `\\color` drops the space after it.
+        (
+            r"a@add(a) { b \verb|x|}",
+            r"a \xtexon{blue}b \verb|x|\xtexoff{}",
+        ),
         // A figure does not take the colour around it.
         (
             r"@add(a) {\begin{figure*}[t]\caption{N}\end{figure*}}",

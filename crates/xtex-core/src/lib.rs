@@ -320,21 +320,29 @@ fn emit_nodes(
 /// Two lines, as many as before: the lines of an error are counted from here.
 const MARKED_PACKAGES: &[u8] = concat!(
     r"\makeatletter\protected\def\xtextextcolor{\textcolor}\protected\def\xtexcolor{\color}",
-    // The old caption of a figure takes no number.
-    r"\protected\def\xtexcount{\gdef\xtex@n{}\let\xtex@step\stepcounter\@ifundefined{@captype}{}{\edef\xtex@s{sub\@captype}",
-    r"\def\stepcounter##1{\ifx\xtex@n\@empty\edef\xtex@t{##1}\ifx\xtex@t\@captype\global\let\xtex@n\xtex@t\fi",
-    r"\ifx\xtex@t\xtex@s\global\let\xtex@n\xtex@t\fi\fi\xtex@step{##1}}}}",
-    r"\protected\def\xtexuncount{\let\stepcounter\xtex@step\ifx\xtex@n\@empty\else\addtocounter\xtex@n\m@ne\fi}",
+    // The old caption of a figure takes no number; the package `caption` keeps a state of its own.
+    r"\protected\def\xtexcount{\gdef\xtex@n{}\let\xtex@step\stepcounter\let\xtex@cap\caption",
+    r"\ifdefined\c@caption@flags\edef\xtex@f{\the\c@caption@flags}\fi",
+    r"\ifdefined\xtex@row\let\caption\xtex@row\fi\def\stepcounter##1{\ifx\xtex@n\@empty\ifdefined\@captype",
+    r"\edef\xtex@t{##1}\edef\xtex@s{sub\@captype}\ifx\xtex@t\@captype\global\let\xtex@n\xtex@t\fi",
+    r"\ifx\xtex@t\xtex@s\global\let\xtex@n\xtex@t\fi\fi\fi\xtex@step{##1}}}",
+    r"\protected\def\xtexuncount{\let\stepcounter\xtex@step\let\caption\xtex@cap",
+    r"\ifdefined\c@caption@flags\global\c@caption@flags\xtex@f\relax\fi",
+    r"\ifx\xtex@n\@empty\else\addtocounter\xtex@n\m@ne\fi}",
     // A colour with no group around it: it may end in another cell of the same table.
-    r"\protected\def\xtexon#1{\let\xtex@was\current@color\let\xtex@after\aftergroup\let\aftergroup\@gobble\color{#1}\let\aftergroup\xtex@after\ignorespaces}",
-    r"\protected\def\xtexoff{\@ifundefined{xtex@was}{}{\let\current@color\xtex@was\let\xtex@was\relax}\reset@color\ignorespaces}",
+    r"\def\xtex@l{{-1}{}{}{}{}}\protected\def\xtexon#1{\let\xtex@t\current@color\let\xtex@after\aftergroup",
+    r"\expandafter\let\expandafter\xtex@d\csname\string\color@.\endcsname",
+    r"\let\aftergroup\@gobble\color{#1}\let\aftergroup\xtex@after",
+    r"\edef\xtex@l{{\the\currentgrouplevel}{\xtex@t}{\current@color}{\unexpanded\expandafter{\xtex@d}}{\unexpanded\expandafter{\xtex@l}}}\ignorespaces}",
+    r"\protected\def\xtexoff{\expandafter\xtex@off\xtex@l\ignorespaces}",
+    r"\def\xtex@off#1#2#3#4#5{\ifnum#1=\currentgrouplevel\edef\xtex@t{\current@color}\def\xtex@s{#3}",
+    r"\def\xtex@l{#5}\def\current@color{#2}\@namedef{\string\color@.}{#4}\ifx\xtex@t\xtex@s\reset@color",
+    r"\else\aftergroup\reset@color\set@color\fi\else\reset@color\fi}",
     r"\def\xtex@marks{",
     // A colour package, with the output driver that the figures already use.
     r"\@ifpackageloaded{xcolor}{}{\@ifpackageloaded{color}{}{\@ifundefined{Gin@driver}{}",
     r"{\def\xtex@c##1.def{##1}\edef\xtex@c{\expandafter\xtex@c\Gin@driver}\PassOptionsToPackage\xtex@c{xcolor}}",
     r"\RequirePackage{xcolor}}}",
-    // `color` alone is enough for the marks, but has no `\colorlet`.
-    r"\providecommand\colorlet[2]{\expandafter\let\csname\string\color@##1\endcsname\current@color}",
     // `[dvips]{graphicx}` leaves colours written for dvips, which pdfTeX drops.
     r"\def\xtex@c{dvips.def}\ifx\Gin@driver\xtex@c\@ifundefined{pdfcolorstack}{}{\ifnum\pdfoutput>\z@",
     r"\def\xtex@rgb##1 ##2 ##3 ##4\@nil{##1 ##2 ##3 rg ##1 ##2 ##3 RG}",
@@ -348,6 +356,8 @@ const MARKED_PACKAGES: &[u8] = concat!(
     r"\uppercase\expandafter{\expandafter\def\expandafter\xtex@C\expandafter{\xtex@c}}",
     r"\@ifundefined{\string\color@\xtex@C}{\expandafter\let\csname\string\color@\xtex@C\expandafter\endcsname",
     r"\csname\string\color@\xtex@c\endcsname}{}}",
+    // `floatrow` takes one caption for each float, so the old one is a line of text.
+    r"\@ifpackageloaded{floatrow}{\def\xtex@row{\@dblarg\xtex@@row}\long\def\xtex@@row[##1]##2{\par##2\par}}{}",
     // `ulem` writes over its seven commands; the author's are put back.
     r"\@ifpackageloaded{ulem}{\let\xtexsout\sout}{",
     r"\@for\xtex@c:=uline,uuline,uwave,sout,xout,dotuline,dashuline\do{",
@@ -663,8 +673,9 @@ fn emit_side(bytes: &[u8], base: &[u8], mark: Mark, place: Place, out: &mut Vec<
 fn emit_ungrouped(bytes: &[u8], half: &[u8], base: &[u8], colour: &[u8], out: &mut Vec<u8>) {
     let mut text = Vec::new();
     emit_content(bytes, base, RevisionView::Marked, Place::Body, &mut text);
+    let text = after_its_space(&text, out);
     out.extend_from_slice(&[b"\\xtexon{", colour, b"}"].concat());
-    out.extend_from_slice(&strike::coloured_apart(&text, colour));
+    out.extend_from_slice(&strike::coloured_apart(text, colour));
     strike::close_citation(out);
     out.extend_from_slice(
         if drops_the_next_space(half) || trim_end(half).ends_with(b"\\\\") {
@@ -886,6 +897,14 @@ fn emit_inline_half(bytes: &[u8], base: &[u8], colour: &[u8], out: &mut Vec<u8>)
     out.push(b'}');
 }
 
+/// `text` without the space it opens with, which goes to `out`: `\color` drops
+/// the space after it.
+fn after_its_space<'a>(text: &'a [u8], out: &mut Vec<u8>) -> &'a [u8] {
+    let rest = trim_start(text);
+    out.extend_from_slice(&text[..text.len() - rest.len()]);
+    rest
+}
+
 /// The preamble commands whose argument `\maketitle` typesets later, and so
 /// the only ones whose revision can be shown on the page (#195).
 const TYPESET_BY_MAKETITLE: [&[u8]; 3] = [b"\\title", b"\\author", b"\\date"];
@@ -941,8 +960,9 @@ fn emit_deleted(bytes: &[u8], base: &[u8], struck: bool, out: &mut Vec<u8>) {
         let mut text = Vec::new();
         let quiet = uncounted(&quiet_deleted(bytes));
         emit_content(&quiet, base, RevisionView::Marked, Place::Body, &mut text);
+        let text = after_its_space(&text, out);
         out.extend_from_slice(b"\\begingroup\\color{red}");
-        out.extend_from_slice(&strike::coloured_apart(&text, b"red"));
+        out.extend_from_slice(&strike::coloured_apart(text, b"red"));
         strike::close_citation(out);
         // The braces keep the space after the half, which a command's name
         // eats, except where LaTeX itself drops it.
@@ -1089,7 +1109,9 @@ fn uncounted(bytes: &[u8]) -> Vec<u8> {
     let mut at = 0usize;
     while at < bytes.len() {
         let caption = match scanner::control_word_at(bytes, at) {
-            Some((b"caption", after)) if matches!(bytes.get(after), Some(b'{' | b'[')) => {
+            Some((b"caption" | b"captionof" | b"captionabove" | b"captionbelow", after))
+                if matches!(bytes.get(after), Some(b'{' | b'[')) =>
+            {
                 Some(strike::arguments_end(bytes, after, false))
             }
             _ => None,

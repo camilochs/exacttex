@@ -216,7 +216,7 @@ pub(crate) fn coloured_apart(latex: &[u8], colour: &[u8]) -> Vec<u8> {
                 .map(|end| begin_end(latex, end, &latex[after + 1..end - 1]))
         } else if matches!(place(name, &[]), Place::Note) {
             note_opens(latex, after).map(|open| open + 1)
-        } else if name == b"caption" {
+        } else if matches!(name, b"caption" | b"captionabove" | b"captionbelow") {
             // The package `caption` sets it in the normal colour.
             let star = usize::from(latex.get(after) == Some(&b'*'));
             note_opens(latex, after + star).map(|open| open + 1)
