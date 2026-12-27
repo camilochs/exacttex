@@ -100,6 +100,132 @@ fn marked_packages_follow_the_document_class() {
 }
 
 #[test]
+fn marked_packages_take_the_options_the_document_gives_them() {
+    // #336: loaded without them, LaTeX stopped at the author's own line.
+    for (preamble, packages) in [
+        ("", "\\usepackage{xcolor}\n\\usepackage[normalem]{ulem}\n"),
+        (
+            "\\usepackage[table, dvipsnames]{xcolor}\n\\usepackage[table]{xcolor}\n",
+            "\\usepackage[table,dvipsnames]{xcolor}\n\\usepackage[normalem]{ulem}\n",
+        ),
+        (
+            "\\PassOptionsToPackage{svgnames}{xcolor}\n\\usepackage[normalbf]{soul,ulem}\n",
+            "\\usepackage[svgnames]{xcolor}\n\\usepackage[normalem,normalbf]{ulem}\n",
+        ),
+        (
+            "\\usepackage[usenames]{color}\n",
+            "\\usepackage[usenames]{color}\n\\usepackage{xcolor}\n\\usepackage[normalem]{ulem}\n",
+        ),
+        (
+            "% \\usepackage[table]{xcolor}\n\\usepackage[\\mine]{xcolor}\n\\usepackage[x]{y}\n",
+            "\\usepackage{xcolor}\n\\usepackage[normalem]{ulem}\n",
+        ),
+        (
+            "% \\begin{document}\n\\usepackage [table, % rows, not cells\n svgnames] {xcolor}\n",
+            "\\usepackage[table,svgnames]{xcolor}\n\\usepackage[normalem]{ulem}\n",
+        ),
+        // The marks are colours.
+        (
+            "\\ifprint\\usepackage[gray]{xcolor}\\else\\usepackage{xcolor}\\fi\n",
+            "\\usepackage{xcolor}\n\\usepackage[normalem]{ulem}\n",
+        ),
+    ] {
+        let body = "\\begin{document}\n\\usepackage[no]{xcolor}\n\\end{document}\n";
+        assert_eq!(
+            marked(&format!("\\documentclass{{a}}\n{preamble}{body}")),
+            format!("\\documentclass{{a}}\n{packages}{preamble}{body}")
+        );
+    }
+}
+
+#[test]
+fn marked_packages_pass_over_a_commented_document_class() {
+    let text = marked(
+        "% options go on the \\documentclass line\n\\documentclass{a} % \\documentclass{b}\n\\begin{document}\n",
+    );
+    assert!(
+        text.starts_with(
+            "% options go on the \\documentclass line\n\\documentclass{a}\\usepackage"
+        ),
+        "{text}"
+    );
+}
+
+#[test]
+fn a_struck_deletion_stops_at_a_note_and_boxes_a_citation() {
+    // #337: \\sout reads its argument word by word and holds neither.
+    for (deleted, expected) in [
+        (
+            "see\\footnote{n} it",
+            r"\textcolor{red}{\sout{see}\footnote{\textcolor{red}{\sout{n}}}\sout{ it}}",
+        ),
+        (
+            r"a\footnote[3]{b}\footnotemark[4] c",
+            r"\textcolor{red}{\sout{a}\footnote[3]{\textcolor{red}{\sout{b}}}\footnotemark[4]\sout{ c}}",
+        ),
+        (
+            r"see \citep[see][p.~3]{q} and @cref(s)",
+            r"\textcolor{red}{\sout{see \mbox{\citep[see][p.~3]{q}} and \mbox{\cref{s}}}}",
+        ),
+        (
+            r"\emph{as \citet*{q}} in \ref{s}",
+            r"\textcolor{red}{\sout{\emph{as \mbox{\citet*{q}}} in \ref{s}}}",
+        ),
+        (
+            "a % \\footnote{no\nb",
+            "\\textcolor{red}{\\sout{a % \\footnote{no\nb}}",
+        ),
+        // Three entries break their line, so they stand between two strikes.
+        (
+            r"see \citep{a,b,c} now",
+            r"\textcolor{red}{\sout{see} \citep{a,b,c}\sout{ now}}",
+        ),
+        (
+            r"a\footnotemark and \autocite{q}",
+            r"\textcolor{red}{\sout{a}\footnotemark\sout{and} \autocite{q}}",
+        ),
+        // A box has no place in a formula, whatever the command's name.
+        (
+            r"with $\xref{k}$ in \SI{3}{m}",
+            r"\textcolor{red}{\sout{with $\xref{k}$ in \mbox{\SI{3}{m}}}}",
+        ),
+        // The strike cannot stop inside a group or a formula.
+        (
+            r"\emph{see\footnote{n}}",
+            r"\begingroup\color{red}\emph{see\footnote{n}}\endgroup{}",
+        ),
+        (
+            r"$x\footnotemark$",
+            r"\begingroup\color{red}$x\footnotemark$\endgroup{}",
+        ),
+        (
+            r"so \[x\] it",
+            r"\begingroup\color{red}so \[x\] it\endgroup{}",
+        ),
+        (
+            "a % why\n\\footnote{n}",
+            "\\textcolor{red}{\\sout{a % why\n}\\footnote{\\textcolor{red}{\\sout{n}}}}",
+        ),
+        // LaTeX drops the space after an environment, and after a group too.
+        (
+            "so\n\\begin{equation}x\\end{equation}% 5\\% more\n",
+            "\\begingroup\\color{red}so\n\\begin{equation}x\\end{equation}% 5\\% more\n\\endgroup",
+        ),
+        (
+            "so\n\\begin{equation}x\\end{equation}",
+            "\\begingroup\\color{red}so\n\\begin{equation}x\\end{equation}\\endgroup",
+        ),
+        // No argument holds \verb.
+        (
+            r"see \verb|x|",
+            r"\begingroup\color{red}see \verb|x|\endgroup{}",
+        ),
+    ] {
+        assert_eq!(marked(&format!("@del(a) {{{deleted}}}")), expected);
+    }
+}
+
+#[test]
 fn pruning_moves_only_orphan_records_to_history() {
     let sidecar = b"version=1\ndocument=\"paper.xtex\"\n[[revision]]\nid=\"gone\"\nkind=\"add\"\nauthor=\"r\"\nat=\"2026-08-28T00:00:00Z\"\n";
     let output = prune_sidecar(sidecar, b"plain", "editor", "2026-08-29T00:00:00Z").unwrap();
@@ -268,7 +394,7 @@ fn the_marked_view_colours_a_table_row_cell_by_cell() {
         ),
         (
             r"@add(r) {\begin{tabular}{l}x & y\end{tabular} & 3 \\}",
-            r"\begingroup\color{blue}\begin{tabular}{l}x & y\end{tabular}\endgroup & \textcolor{blue}{3} \\",
+            r"\leavevmode\begingroup\color{blue}\begin{tabular}{l}x & y\end{tabular}\endgroup & \textcolor{blue}{3} \\",
         ),
         // `\sout` cannot hold a cell of several lines.
         (
