@@ -312,3 +312,176 @@ fn recognition_and_emission_agree_about_where_a_document_carries_text() {
         assert_eq!(out, source, "{what}: los bytes se transportan intactos");
     }
 }
+
+#[test]
+fn the_marked_view_colours_a_table_row_cell_by_cell() {
+    // A group around a row hides its `&` and `\\` from TeX: the rows after it
+    // printed on one line, or the run stopped (#335).
+    for (source, expected) in [
+        (
+            r"@add(r) {c & 3 \\}",
+            r"\textcolor{blue}{c} & \textcolor{blue}{3} \\",
+        ),
+        (
+            r"@del(r) {c & 3 \\[2pt]}",
+            r"\textcolor{red}{\sout{c}} & \textcolor{red}{\sout{3}} \\[2pt]",
+        ),
+        // One column, and a row written after the end of the last one.
+        (r"@add(r) {c \\}", r"\textcolor{blue}{c} \\"),
+        (r"g @add(r) {\\ c}", r"g \\ \textcolor{blue}{c}"),
+        // An empty cell stays empty, and `\&` is a character.
+        (r"@add(r) { & R\&D \\}", r" & \textcolor{blue}{R\&D} \\"),
+        // What stands between rows, and a cell that spans columns, come first.
+        (
+            r"@add(r) {\cmidrule(lr){1-2} \multicolumn{2}{c}{Head}$^*$ \\ \midrule}",
+            r"\cmidrule(lr){1-2} \multicolumn{2}{c}{\textcolor{blue}{Head}}\textcolor{blue}{$^*$} \\ \midrule",
+        ),
+        (
+            r"@add(r) {\caption[S]{Long} \\ \arrayrulecolor{gray}\hline}",
+            r"\caption[S]{\textcolor{blue}{Long}} \\ \arrayrulecolor{gray}\hline",
+        ),
+        // A separator in a comment, a group or an inner table is not the row's.
+        (
+            "@add(r) {c % a & b \\\\\n & \\makecell{y\\\\z} \\\\}",
+            "\\textcolor{blue}{c} % a & b \\\\\n & \\textcolor{blue}{\\makecell{y\\\\z}} \\\\",
+        ),
+        (
+            r"@add(r) {\begin{tabular}{l}x & y\end{tabular} & 3 \\}",
+            r"\begingroup\color{blue}\begin{tabular}{l}x & y\end{tabular}\endgroup & \textcolor{blue}{3} \\",
+        ),
+        // `\sout` cannot hold a cell of several lines.
+        (
+            r"@del(r) {c & \makecell{y\\z} \\}",
+            r"\textcolor{red}{\sout{c}} & \textcolor{red}{\makecell{y\\z}} \\",
+        ),
+        // The deleted copy defines nothing.
+        (
+            r"@del(r) {c\label{a} & 3 \\}",
+            r"\textcolor{red}{\sout{c}} & \textcolor{red}{\sout{3}} \\",
+        ),
+        // Constructs in a cell are still read, and a proposal that divides the
+        // row takes its own colour.
+        (
+            r"@add(r) {@cite(k) & @ref(x) \\}",
+            r"\textcolor{blue}{\cite{k}} & \textcolor{blue}{\ref{x}} \\",
+        ),
+        (
+            r"@add(r) {a & @del(q) {b & c} \\}",
+            r"\textcolor{blue}{a} & \textcolor{red}{\sout{b}} & \textcolor{red}{\sout{c}} \\",
+        ),
+        // A note prints nothing, so it cannot begin a row.
+        (
+            r"@add(r) {a & b \\ @note(n, on = r) {why}\midrule}",
+            r"\textcolor{blue}{a} & \textcolor{blue}{b} \\ \midrule",
+        ),
+    ] {
+        assert_eq!(marked_in_table(source), expected, "{source}");
+    }
+    // The rows of a file that a table reads in.
+    assert_eq!(
+        marked(r"@add(r) {c & 3 \\}"),
+        r"\textcolor{blue}{c} & \textcolor{blue}{3} \\"
+    );
+}
+
+#[test]
+fn a_substitution_in_a_table_keeps_the_columns_of_the_new_text() {
+    for (source, expected) in [
+        // Whole rows: the old one stands above the new one.
+        (
+            r"@sub(r) {c & 3 \\ -> c & 4 \\}",
+            "\\textcolor{red}{c} & \\textcolor{red}{3} \\\\\n\\textcolor{blue}{c} & \\textcolor{blue}{4} \\\\",
+        ),
+        (r"@sub(r) {\hline -> \midrule}", "\\hline\n\\midrule"),
+        // Part of a row, compared by cell.
+        (
+            r"@sub(r) {c & 3 -> c & 4} \\",
+            r"c & \textcolor{red}{3}\textcolor{blue}{4} \\",
+        ),
+        (
+            r"@sub(r) {\multicolumn{2}{c}{A}$^*$ -> \multicolumn{2}{c}{B}} & 1 \\",
+            r"\multicolumn{2}{c}{\textcolor{red}{A}\textcolor{blue}{B}}\textcolor{red}{$^*$} & 1 \\",
+        ),
+        // The cells changed: the old text stands in the first new one.
+        (
+            r"a & @sub(r) {5 -> \multicolumn{1}{r}{7}} & t \\",
+            r"a & \multicolumn{1}{r}{\textcolor{red}{5}\textcolor{blue}{7}} & t \\",
+        ),
+        (
+            r"a & @sub(r) {\multicolumn{2}{c}{n} -> 5 & 6} \\",
+            r"a & \textcolor{red}{n}\textcolor{blue}{5} & \textcolor{blue}{6} \\",
+        ),
+        (
+            r"@sub(r) {c & 3 -> c \\ d & 4} \\",
+            r"\textcolor{red}{c} \textcolor{red}{3}\textcolor{blue}{c} \\ \textcolor{blue}{d} & \textcolor{blue}{4} \\",
+        ),
+        (
+            r"k & @sub(r) {5 & 1 \\ m & 2 -> 7} & 3 \\",
+            r"k & \textcolor{red}{5} \textcolor{red}{1} \textcolor{red}{m} \textcolor{red}{2}\textcolor{blue}{7} & 3 \\",
+        ),
+        // A comment does not reach the brace that closes the colour, and a
+        // proposal inside the old text is part of it.
+        (
+            "k & @sub(r) {5 % old\n -> 7 & 8} \\\\",
+            "k & \\textcolor{red}{5}\\textcolor{blue}{7} & \\textcolor{blue}{8} \\\\",
+        ),
+        (
+            r"@sub(r) {p & @add(q) {q & r} -> s & t} \\",
+            r"\textcolor{red}{p} \textcolor{red}{q} \textcolor{red}{r}\textcolor{blue}{s} & \textcolor{blue}{t} \\",
+        ),
+    ] {
+        assert_eq!(marked_in_table(source), expected, "{source}");
+    }
+}
+
+#[test]
+fn text_that_is_not_a_table_row_is_marked_whole() {
+    for (source, expected) in [
+        // Prose breaks lines too, and a declaration reaches the next one.
+        (
+            r"@add(r) {\Large one \\ two \\}",
+            r"\textcolor{blue}{\Large one \\ two \\}",
+        ),
+        (
+            r"@sub(r) {here -> there \\} on",
+            r"\textcolor{red}{here}\textcolor{blue}{there \\} on",
+        ),
+        (r"@del(r) {R\&D}", r"\textcolor{red}{\sout{R\&D}}"),
+        // A whole table is one group.
+        (
+            r"@add(r) {\begin{tabular}{l}x & y \\\end{tabular}}",
+            r"\begingroup\color{blue}\begin{tabular}{l}x & y \\\end{tabular}\endgroup",
+        ),
+        // Half of an environment keeps the switch that needs no group.
+        (
+            r"@add(r) {\begin{tabular}{l}x & y \\}",
+            r"\colorlet{xtexprev}{.}\color{blue}\begin{tabular}{l}x & y \\\color{xtexprev}",
+        ),
+        // A list inside a cell, and a table that a comment opens.
+        (
+            r"\begin{tabular}{l}\begin{itemize}\item @add(r) {a \\ b}",
+            r"\begin{tabular}{l}\begin{itemize}\item \textcolor{blue}{a \\ b}",
+        ),
+        (
+            "% \\begin{tabular}{l}\n@add(r) {a \\\\ b}",
+            "% \\begin{tabular}{l}\n\\textcolor{blue}{a \\\\ b}",
+        ),
+    ] {
+        assert_eq!(marked(source), expected, "{source}");
+    }
+}
+
+fn marked_in_table(source: &str) -> String {
+    let open = "\\begin{tabular}{lr}\n";
+    let table = marked(&format!("{open}{source}"));
+    table.strip_prefix(open).unwrap().to_owned()
+}
+
+fn marked(source: &str) -> String {
+    let mut sources = Sources::new();
+    let id = sources.add("t.xtex", source.as_bytes());
+    let document = parse(&sources, id);
+    let mut out = Vec::new();
+    emit_view(&sources, &document, RevisionView::Marked, &mut out).expect("emits");
+    String::from_utf8(out).unwrap()
+}

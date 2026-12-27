@@ -42,9 +42,10 @@ pub use tables::{
 use boundaries::{close_import, close_paren, ident_end, span, span_at};
 pub(crate) use queries::{block_fields, substitution_arrows};
 use regions::{
-    Extent, Region, command_extent, display_math_environment_opening, entry_token_at,
-    environment_end, region_opening_at, text_argument_interior,
+    Extent, Region, command_extent, display_math_environment_opening, environment_end,
+    region_opening_at, text_argument_interior,
 };
+pub(crate) use regions::{control_word_at, entry_token_at};
 use tables::{closes_a_conditional, if_name_is_not_a_conditional};
 pub(crate) use unread::{Hiding, Opener, recognition_stop, unread_constructs};
 

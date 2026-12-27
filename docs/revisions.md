@@ -338,6 +338,18 @@ How the view colours a change, learned on a manuscript under review (#180, #181)
   the reader compares the two (#196). Anything else takes a block route: `\begingroup\color{red} … \endgroup` for a
   deleted half, with sectioning commands starred and `\label`/`@id` dropped so the deleted copy neither
   numbers nor defines; `\begingroup\color{blue} … \endgroup` for an added half.
+- **Table rows are marked cell by cell** (#335). TeX does not find `&` or `\\` inside a group, so a colour
+  around a whole row took the row out of its table. `@add(r) {c & 3 \\}` is emitted as
+  `\textcolor{blue}{c} & \textcolor{blue}{3} \\`; a rule stays as written, and `\multicolumn` takes the colour
+  inside its last argument. A cell of several lines (`\makecell{a\\b}`) is red without the strike.
+- **A substitution in a table keeps the columns of the new text.** Old rows that end in `\\` stand above the new ones.
+  Part of a row, `@sub(r) {c & 3 -> c & 4}`, is compared by cell: the new value goes beside the old one, and a
+  cell that does not change has no colour. Where the cells themselves changed, `@sub(r) {5 & 6 ->
+  \multicolumn{2}{c}{n/a}}`, the old text stands in the first new cell.
+- `&`, a rule and `\multicolumn` say that a text is table rows. `\\` alone says it only where the innermost
+  open environment of the same file is a table (`tabular`, `longtable`, `tabularx` and the like). In a file that
+  a table reads in, or in a table environment the document defines, a row of one cell is marked as prose, and
+  the marked view may not compile.
 - **A half whose environments do not balance** (a substitution inside a table that opens `\begin{table}`
   and leaves the `\end` to the kept text) cannot be a group: it takes a group-free switch,
   `\colorlet{xtexprev}{.}\color{c} … \color{xtexprev}`.
