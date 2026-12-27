@@ -94,61 +94,156 @@ fn marked_packages_follow_the_document_class() {
     let document = parse(&sources, id);
     let mut output = Vec::new();
     emit_view(&sources, &document, RevisionView::Marked, &mut output).unwrap();
-    assert!(output.starts_with(
-        b"\\documentclass{article}\n\\usepackage{xcolor}\n\\usepackage[normalem]{ulem}\n"
-    ));
+    assert!(
+        output.starts_with(
+            b"\\documentclass{article}\n\\makeatletter\\protected\\def\\xtextextcolor{"
+        )
+    );
+}
+
+/// `text` without the two lines that the marked view adds, and where they stood.
+fn without_marked_packages(text: &str) -> (String, usize) {
+    let at = text
+        .find("\\makeatletter\\protected\\def\\xtextextcolor")
+        .unwrap();
+    let end = at + text[at..].match_indices('\n').nth(1).unwrap().0 + 1;
+    assert!(text[at..end].ends_with("\\makeatother\n"), "{text}");
+    (format!("{}{}", &text[..at], &text[end..]), at)
 }
 
 #[test]
-fn marked_packages_take_the_options_the_document_gives_them() {
-    // #336: loaded without them, LaTeX stopped at the author's own line.
-    for (preamble, packages) in [
-        ("", "\\usepackage{xcolor}\n\\usepackage[normalem]{ulem}\n"),
+fn marked_packages_stand_after_the_class_that_tex_obeys() {
+    // The author's own lines stay as they are: what is missing is added when
+    // they have all been read (#336, #342).
+    for (before, class) in [
+        ("", "\\documentclass{a}\n"),
         (
-            "\\usepackage[table, dvipsnames]{xcolor}\n\\usepackage[table]{xcolor}\n",
-            "\\usepackage[table,dvipsnames]{xcolor}\n\\usepackage[normalem]{ulem}\n",
+            "% options go on the \\documentclass line\n",
+            "\\documentclass[x]{a}\n",
         ),
         (
-            "\\PassOptionsToPackage{svgnames}{xcolor}\n\\usepackage[normalbf]{soul,ulem}\n",
-            "\\usepackage[svgnames]{xcolor}\n\\usepackage[normalem,normalbf]{ulem}\n",
-        ),
-        (
-            "\\usepackage[usenames]{color}\n",
-            "\\usepackage[usenames]{color}\n\\usepackage{xcolor}\n\\usepackage[normalem]{ulem}\n",
-        ),
-        (
-            "% \\usepackage[table]{xcolor}\n\\usepackage[\\mine]{xcolor}\n\\usepackage[x]{y}\n",
-            "\\usepackage{xcolor}\n\\usepackage[normalem]{ulem}\n",
-        ),
-        (
-            "% \\begin{document}\n\\usepackage [table, % rows, not cells\n svgnames] {xcolor}\n",
-            "\\usepackage[table,svgnames]{xcolor}\n\\usepackage[normalem]{ulem}\n",
-        ),
-        // The marks are colours.
-        (
-            "\\ifprint\\usepackage[gray]{xcolor}\\else\\usepackage{xcolor}\\fi\n",
-            "\\usepackage{xcolor}\n\\usepackage[normalem]{ulem}\n",
+            "\\begin{filecontents}{b.tex}\n\\documentclass{b}\n\\begin{document}\n\\end{document}\n\\end{filecontents}\n",
+            "\\documentclass{a}\n",
         ),
     ] {
-        let body = "\\begin{document}\n\\usepackage[no]{xcolor}\n\\end{document}\n";
-        assert_eq!(
-            marked(&format!("\\documentclass{{a}}\n{preamble}{body}")),
-            format!("\\documentclass{{a}}\n{packages}{preamble}{body}")
-        );
+        let rest = "\\usepackage[table]{xcolor}\n\\begin{document}\n\\end{document}\n";
+        let (text, at) = without_marked_packages(&marked(&format!("{before}{class}{rest}")));
+        assert_eq!(text, format!("{before}{class}{rest}"));
+        assert_eq!(at, before.len() + class.len());
     }
 }
 
 #[test]
-fn marked_packages_pass_over_a_commented_document_class() {
-    let text = marked(
-        "% options go on the \\documentclass line\n\\documentclass{a} % \\documentclass{b}\n\\begin{document}\n",
+fn a_document_inside_a_written_file_ends_nothing() {
+    // #342: the first \\end{document} belongs to the file that LaTeX writes.
+    let written = "\\begin{filecontents*}{b.tex}\n\\begin{document}\nb\n\\end{document}\n\\end{filecontents*}\n\\documentclass{a}\n";
+    let (text, _) = without_marked_packages(&marked(&format!(
+        "{written}@add(p) {{\\usepackage{{c}}}}\n\\begin{{document}}\n@add(q) {{new}}\n\\end{{document}}\n"
+    )));
+    assert_eq!(
+        text,
+        format!(
+            "{written}\\usepackage{{c}}\n\\begin{{document}}\n\\textcolor{{blue}}{{new}}\n\\end{{document}}\n"
+        )
     );
-    assert!(
-        text.starts_with(
-            "% options go on the \\documentclass line\n\\documentclass{a}\\usepackage"
+}
+
+#[test]
+fn a_marked_half_closes_its_citation_and_colours_its_notes() {
+    for (source, expected) in [
+        // #343: `revtex4-1` looks past a citation for the full stop.
+        (
+            r"@add(a) {as \cite{q}.}",
+            r"\textcolor{blue}{as \cite{q}.{}}",
         ),
-        "{text}"
-    );
+        (r"@add(a) {as \cite{q} }", r"\textcolor{blue}{as \cite{q} }"),
+        (
+            r"@add(a) {as \cites{q}{r}}",
+            r"\textcolor{blue}{as \cites{q}{r}}",
+        ),
+        (
+            r"@add(a) {as \cite{q} in \ref{s}}",
+            r"\textcolor{blue}{as \cite{q} in \ref{s}}",
+        ),
+        (
+            r"@del(a) {as \cite<see>[p.~3]{q}}",
+            r"\textcolor{red}{\xtexsout{as \mbox{\cite<see>[p.~3]{q}{}}}}",
+        ),
+        (
+            "@add(a) {One.\n\nTwo @cite(q)}",
+            "\\xtexon{blue}One.\n\nTwo \\cite{q}{}\\xtexoff{}",
+        ),
+        // #344: a note does not take the colour of the text around it.
+        (
+            r"@add(a) {new\footnote[2]{n}}",
+            r"\textcolor{blue}{new\footnote[2]{\color{blue}n}}",
+        ),
+        (
+            "@add(a) {\\verb|\\footnote{n}| % \\footnote{n}\n\\footnotemark[2]}",
+            "\\xtexon{blue}\\verb|\\footnote{n}| % \\footnote{n}\n\\footnotemark[2]\\xtexoff{}",
+        ),
+    ] {
+        assert_eq!(marked(source), expected);
+    }
+}
+
+#[test]
+fn an_environment_that_a_half_leaves_open_stands_between_its_colours() {
+    // #345: the colour set before \\begin{table} went on after \\end{table}.
+    for (source, expected) in [
+        (
+            r"@add(a) {as \begin{table}[t]\caption{N}}",
+            r"\xtexon{blue}as \xtexoff{}\begin{table}[t]\xtexon{blue}\caption{\color{blue}N}\xtexoff{}",
+        ),
+        (
+            r"@del(a) {b\end{itemize} c}",
+            r"\textcolor{red}{\xtexsout{b}}\end{itemize} \textcolor{red}{\xtexsout{c}}",
+        ),
+        (
+            r"@add(a) {\begin{tabular}{ll}1 & 2 \\}",
+            r"\begin{tabular}{ll}\textcolor{blue}{1} & \textcolor{blue}{2} \\",
+        ),
+        // The kept text ends one table, so one of the two halves can be read.
+        (
+            r"@sub(a) {\begin{table}Old -> \begin{table}New}",
+            r"\begin{table}\xtexon{blue}New\xtexoff{}",
+        ),
+        // A comment before the first item, and `[t]` after a space.
+        (
+            "@add(a) {\\begin{itemize} % why\n\\item}",
+            "\\begin{itemize} % why\n\\xtexon{blue}\\item\\xtexoff{}",
+        ),
+        (
+            r"@add(a) {\begin{table} [t]\centering}",
+            r"\begin{table} [t]\xtexon{blue}\centering\xtexoff{}",
+        ),
+        // Code opens nothing.
+        (
+            r"@add(a) {a \verb|\begin{quote}| b}",
+            r"\xtexon{blue}a \verb|\begin{quote}| b\xtexoff{}",
+        ),
+        (
+            "@add(a) {\\begin{verbatim}\n\\end{quote}\n\\end{verbatim}}",
+            "\\xtexon{blue}\\begin{verbatim}\n\\end{quote}\n\\end{verbatim}\\xtexoff ",
+        ),
+        // The new caption has the number of the old one.
+        (
+            r"@sub(a) {\caption{Old} -> \caption{New}}",
+            r"\begingroup\color{red}\xtexcount\caption{\color{red}Old}\xtexuncount{}\endgroup{}\xtexon{blue}\caption{\color{blue}New}\xtexoff{}",
+        ),
+        // `\\color` drops the space after it.
+        (
+            r"a@add(a) { b \verb|x|}",
+            r"a \xtexon{blue}b \verb|x|\xtexoff{}",
+        ),
+        // A figure does not take the colour around it.
+        (
+            r"@add(a) {\begin{figure*}[t]\caption{N}\end{figure*}}",
+            r"\xtexon{blue}\begin{figure*}[t]\color{blue}\caption{\color{blue}N}\end{figure*}\xtexoff ",
+        ),
+    ] {
+        assert_eq!(marked(source), expected);
+    }
 }
 
 #[test]
@@ -157,42 +252,42 @@ fn a_struck_deletion_stops_at_a_note_and_boxes_a_citation() {
     for (deleted, expected) in [
         (
             "see\\footnote{n} it",
-            r"\textcolor{red}{\sout{see}\footnote{\textcolor{red}{\sout{n}}}\sout{ it}}",
+            r"\textcolor{red}{\xtexsout{see}\footnote{\textcolor{red}{\xtexsout{n}}}\xtexsout{ it}}",
         ),
         (
             r"a\footnote[3]{b}\footnotemark[4] c",
-            r"\textcolor{red}{\sout{a}\footnote[3]{\textcolor{red}{\sout{b}}}\footnotemark[4]\sout{ c}}",
+            r"\textcolor{red}{\xtexsout{a}\footnote[3]{\textcolor{red}{\xtexsout{b}}}\footnotemark[4]\xtexsout{ c}}",
         ),
         (
             r"see \citep[see][p.~3]{q} and @cref(s)",
-            r"\textcolor{red}{\sout{see \mbox{\citep[see][p.~3]{q}} and \mbox{\cref{s}}}}",
+            r"\textcolor{red}{\xtexsout{see \mbox{\citep[see][p.~3]{q}{}} and \mbox{\cref{s}}}}",
         ),
         (
             r"\emph{as \citet*{q}} in \ref{s}",
-            r"\textcolor{red}{\sout{\emph{as \mbox{\citet*{q}}} in \ref{s}}}",
+            r"\textcolor{red}{\xtexsout{\emph{as \mbox{\citet*{q}{}}} in \ref{s}}}",
         ),
         (
             "a % \\footnote{no\nb",
-            "\\textcolor{red}{\\sout{a % \\footnote{no\nb}}",
+            "\\textcolor{red}{\\xtexsout{a % \\footnote{no\nb}}",
         ),
         // Three entries break their line, so they stand between two strikes.
         (
             r"see \citep{a,b,c} now",
-            r"\textcolor{red}{\sout{see} \citep{a,b,c}\sout{ now}}",
+            r"\textcolor{red}{\xtexsout{see} \citep{a,b,c}\xtexsout{ now}}",
         ),
         (
             r"a\footnotemark and \autocite{q}",
-            r"\textcolor{red}{\sout{a}\footnotemark\sout{and} \autocite{q}}",
+            r"\textcolor{red}{\xtexsout{a}\footnotemark\xtexsout{and} \autocite{q}{}}",
         ),
         // A box has no place in a formula, whatever the command's name.
         (
             r"with $\xref{k}$ in \SI{3}{m}",
-            r"\textcolor{red}{\sout{with $\xref{k}$ in \mbox{\SI{3}{m}}}}",
+            r"\textcolor{red}{\xtexsout{with $\xref{k}$ in \mbox{\SI{3}{m}}}}",
         ),
         // The strike cannot stop inside a group or a formula.
         (
             r"\emph{see\footnote{n}}",
-            r"\begingroup\color{red}\emph{see\footnote{n}}\endgroup{}",
+            r"\begingroup\color{red}\emph{see\footnote{\color{red}n}}\endgroup{}",
         ),
         (
             r"$x\footnotemark$",
@@ -204,7 +299,7 @@ fn a_struck_deletion_stops_at_a_note_and_boxes_a_citation() {
         ),
         (
             "a % why\n\\footnote{n}",
-            "\\textcolor{red}{\\sout{a % why\n}\\footnote{\\textcolor{red}{\\sout{n}}}}",
+            "\\textcolor{red}{\\xtexsout{a % why\n}\\footnote{\\textcolor{red}{\\xtexsout{n}}}}",
         ),
         // LaTeX drops the space after an environment, and after a group too.
         (
@@ -371,7 +466,7 @@ fn the_marked_view_colours_a_table_row_cell_by_cell() {
         ),
         (
             r"@del(r) {c & 3 \\[2pt]}",
-            r"\textcolor{red}{\sout{c}} & \textcolor{red}{\sout{3}} \\[2pt]",
+            r"\textcolor{red}{\xtexsout{c}} & \textcolor{red}{\xtexsout{3}} \\[2pt]",
         ),
         // One column, and a row written after the end of the last one.
         (r"@add(r) {c \\}", r"\textcolor{blue}{c} \\"),
@@ -394,27 +489,27 @@ fn the_marked_view_colours_a_table_row_cell_by_cell() {
         ),
         (
             r"@add(r) {\begin{tabular}{l}x & y\end{tabular} & 3 \\}",
-            r"\leavevmode\begingroup\color{blue}\begin{tabular}{l}x & y\end{tabular}\endgroup & \textcolor{blue}{3} \\",
+            r"\leavevmode\xtexon{blue}\begin{tabular}{l}x & y\end{tabular}\xtexoff{} & \textcolor{blue}{3} \\",
         ),
         // `\sout` cannot hold a cell of several lines.
         (
             r"@del(r) {c & \makecell{y\\z} \\}",
-            r"\textcolor{red}{\sout{c}} & \textcolor{red}{\makecell{y\\z}} \\",
+            r"\textcolor{red}{\xtexsout{c}} & \textcolor{red}{\makecell{y\\z}} \\",
         ),
         // The deleted copy defines nothing.
         (
             r"@del(r) {c\label{a} & 3 \\}",
-            r"\textcolor{red}{\sout{c}} & \textcolor{red}{\sout{3}} \\",
+            r"\textcolor{red}{\xtexsout{c}} & \textcolor{red}{\xtexsout{3}} \\",
         ),
         // Constructs in a cell are still read, and a proposal that divides the
         // row takes its own colour.
         (
             r"@add(r) {@cite(k) & @ref(x) \\}",
-            r"\textcolor{blue}{\cite{k}} & \textcolor{blue}{\ref{x}} \\",
+            r"\textcolor{blue}{\cite{k}{}} & \textcolor{blue}{\ref{x}} \\",
         ),
         (
             r"@add(r) {a & @del(q) {b & c} \\}",
-            r"\textcolor{blue}{a} & \textcolor{red}{\sout{b}} & \textcolor{red}{\sout{c}} \\",
+            r"\textcolor{blue}{a} & \textcolor{red}{\xtexsout{b}} & \textcolor{red}{\xtexsout{c}} \\",
         ),
         // A note prints nothing, so it cannot begin a row.
         (
@@ -493,16 +588,11 @@ fn text_that_is_not_a_table_row_is_marked_whole() {
             r"@sub(r) {here -> there \\} on",
             r"\textcolor{red}{here}\textcolor{blue}{there \\} on",
         ),
-        (r"@del(r) {R\&D}", r"\textcolor{red}{\sout{R\&D}}"),
+        (r"@del(r) {R\&D}", r"\textcolor{red}{\xtexsout{R\&D}}"),
         // A whole table is one group.
         (
             r"@add(r) {\begin{tabular}{l}x & y \\\end{tabular}}",
-            r"\begingroup\color{blue}\begin{tabular}{l}x & y \\\end{tabular}\endgroup",
-        ),
-        // Half of an environment keeps the switch that needs no group.
-        (
-            r"@add(r) {\begin{tabular}{l}x & y \\}",
-            r"\colorlet{xtexprev}{.}\color{blue}\begin{tabular}{l}x & y \\\color{xtexprev}",
+            r"\xtexon{blue}\begin{tabular}{l}x & y \\\end{tabular}\xtexoff{}",
         ),
         // A list inside a cell, and a table that a comment opens.
         (

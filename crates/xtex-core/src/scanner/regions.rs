@@ -348,10 +348,7 @@ pub(crate) fn region_opening_at(bytes: &[u8], at: usize) -> Option<(Region, usiz
             if let Some(rest) = bytes[at..].strip_prefix(b"\\begin{") {
                 let close = rest.iter().position(|b| *b == b'}')?;
                 let name = &rest[..close];
-                if DEFAULT_VERBATIM_ENVIRONMENTS
-                    .iter()
-                    .any(|known| known.as_bytes() == name)
-                {
+                if is_verbatim_environment(name) {
                     let consumed = at + b"\\begin{".len() + close + 1;
                     return Some((
                         Region::Environment {
@@ -507,4 +504,31 @@ pub(crate) fn display_header_whitespace_end(bytes: &[u8], mut at: usize) -> usiz
         }
     }
     at
+}
+
+/// Whether the body of the environment `name` is code.
+pub(crate) fn is_verbatim_environment(name: &[u8]) -> bool {
+    DEFAULT_VERBATIM_ENVIRONMENTS
+        .iter()
+        .any(|known| known.as_bytes() == name)
+}
+
+/// Offset past `\verb|…|`, `\lstinline|…|` or `\lstinline{…}` at `at`, or the
+/// end of the text where its delimiter does not come back.
+pub(crate) fn verbatim_command_end(bytes: &[u8], at: usize) -> Option<usize> {
+    if let Some((Region::Verb { delimiter }, body)) = verbatim_command_opening(bytes, at) {
+        let close = bytes[body..].iter().position(|byte| *byte == delimiter);
+        return Some(close.map_or(bytes.len(), |close| body + close + 1));
+    }
+    match control_word_at(bytes, at)? {
+        (b"lstinline" | b"mintinline", mut end) => {
+            while let Some(next) =
+                optional_argument_end(bytes, end).or_else(|| balanced_end(bytes, end))
+            {
+                end = next;
+            }
+            Some(end)
+        }
+        _ => None,
+    }
 }

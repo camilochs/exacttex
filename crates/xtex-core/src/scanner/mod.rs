@@ -41,7 +41,9 @@ use regions::{
     Extent, Region, command_extent, display_math_environment_opening, environment_end,
     region_opening_at, text_argument_interior,
 };
-pub(crate) use regions::{control_word_at, entry_token_at};
+pub(crate) use regions::{
+    control_word_at, entry_token_at, is_verbatim_environment, verbatim_command_end,
+};
 use tables::if_name_is_not_a_conditional;
 
 /// A stretch of the source, classified.
@@ -607,6 +609,26 @@ pub fn scan(bytes: &[u8]) -> Vec<Piece> {
     }
 
     pieces
+}
+
+/// Where TeX first obeys `command`: templates name `\documentclass` in the
+/// comments above it, and a `filecontents` block may hold a whole document.
+pub(crate) fn command_in_force(bytes: &[u8], command: &[u8]) -> Option<usize> {
+    (0..bytes.len()).find(|&at| {
+        bytes[at..].starts_with(command)
+            && !crate::table_rows::commented(bytes, at)
+            && !in_a_written_file(bytes, at)
+    })
+}
+
+/// Whether `at` stands in the body of a `filecontents` block, which is the
+/// text of another file (#342).
+fn in_a_written_file(bytes: &[u8], at: usize) -> bool {
+    let last = |mark: &[u8]| (0..at).rev().find(|&from| bytes[from..].starts_with(mark));
+    let open = last(b"\\begin{filecontents");
+    open.is_some_and(|open| {
+        !crate::table_rows::commented(bytes, open) && last(b"\\end{filecontents") < Some(open)
+    })
 }
 
 /// An `@id(…)` inside a display-math body, if one starts at `at`.
