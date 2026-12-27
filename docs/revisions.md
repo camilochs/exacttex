@@ -331,13 +331,24 @@ How the view colours a change, learned on a manuscript under review (#180, #181)
 
 - **Nothing before `\begin{document}` wears a colour.** A preamble revision is emitted as its final
   text; a wrapped `\usepackage` made LaTeX insert `\begin{document}` in the preamble.
+- **The packages load with the author's options** (#336). They stand right after `\documentclass`, as in
+  `\usepackage[table]{xcolor}` when the document says so further down, because LaTeX stops when a package is
+  loaded again with an option it did not have. Only the options that the root file names are known: a clash
+  remains where another file, read with `\input`, names them. `gray` and `monochrome` are not taken, because
+  the marks are colours.
 - **`\sout` and `\textcolor` only for inline halves**: short, without a paragraph break, a sectioning
-  command, an item, an environment, or a long brace group (`\sout{\new{…}}` sets the argument in one
+  command, an item, `\verb`, an environment, or a long brace group (`\sout{\new{…}}` sets the argument in one
   unbreakable box). Only a deletion is struck; the old half of a substitution is red without the strike,
   because the blue half beside it already says it was replaced, and a struck box breaks the line where
   the reader compares the two (#196). Anything else takes a block route: `\begingroup\color{red} … \endgroup` for a
   deleted half, with sectioning commands starred and `\label`/`@id` dropped so the deleted copy neither
   numbers nor defines; `\begingroup\color{blue} … \endgroup` for an added half.
+- **The strike stops at a footnote and boxes a citation** (#337). `\sout` reads its argument word by word and
+  holds neither. `@del(a) {see\footnote{n} it}` is emitted as
+  `\textcolor{red}{\sout{see}\footnote{\textcolor{red}{\sout{n}}}\sout{ it}}`. A `\cite` of one or two entries, a
+  `\cref`, an `\autoref` or a `\qty` goes in an `\mbox`; a longer citation, which has to break its line, stands
+  between two strikes, red. A note inside a group or a formula, `\emph{see\footnote{n}}`, leaves no place to
+  stop: the whole deletion is red without the strike.
 - **Table rows are marked cell by cell** (#335). TeX does not find `&` or `\\` inside a group, so a colour
   around a whole row took the row out of its table. `@add(r) {c & 3 \\}` is emitted as
   `\textcolor{blue}{c} & \textcolor{blue}{3} \\`; a rule stays as written, and `\multicolumn` takes the colour

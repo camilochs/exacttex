@@ -100,9 +100,7 @@ pub(crate) fn in_table(before: &[u8]) -> Option<bool> {
             Some((b"end", end)) => (true, end),
             _ => continue,
         };
-        let line = before[..at].iter().rposition(|byte| *byte == b'\n');
-        let line = line.map_or(0, |newline| newline + 1);
-        if (line..at).any(|at| before[at] == b'%' && !is_escaped(before, at)) {
+        if commented(before, at) {
             continue;
         }
         if is_end {
@@ -115,6 +113,13 @@ pub(crate) fn in_table(before: &[u8]) -> Option<bool> {
         }
     }
     None
+}
+
+/// Whether a `%` earlier in the line makes `at` part of a comment.
+pub(crate) fn commented(bytes: &[u8], at: usize) -> bool {
+    let line = bytes[..at].iter().rposition(|byte| *byte == b'\n');
+    let line = line.map_or(0, |newline| newline + 1);
+    (line..at).any(|at| bytes[at] == b'%' && !is_escaped(bytes, at))
 }
 
 /// The parts of a half that holds table rows, in order and covering every
