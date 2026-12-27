@@ -357,7 +357,7 @@ const MARKED_PACKAGES: &[u8] = concat!(
     r"\@ifundefined{\string\color@\xtex@C}{\expandafter\let\csname\string\color@\xtex@C\expandafter\endcsname",
     r"\csname\string\color@\xtex@c\endcsname}{}}",
     // `floatrow` takes one caption for each float, so the old one is a line of text.
-    r"\@ifpackageloaded{floatrow}{\def\xtex@row{\@dblarg\xtex@@row}\long\def\xtex@@row[##1]##2{\par##2\par}}{}",
+    r"\@ifpackageloaded{floatrow}{\def\xtex@row{\@ifstar{\xtex@@row[]}{\@dblarg\xtex@@row}}\long\def\xtex@@row[##1]##2{\par##2\par}}{}",
     // `ulem` writes over its seven commands; the author's are put back.
     r"\@ifpackageloaded{ulem}{\let\xtexsout\sout}{",
     r"\@for\xtex@c:=uline,uuline,uwave,sout,xout,dotuline,dashuline\do{",
@@ -993,6 +993,16 @@ fn drops_the_next_space(bytes: &[u8]) -> bool {
         half = trim_end(&half[..comment]);
     }
     let last = half.iter().rposition(|byte| *byte == b'\\').unwrap_or(0);
+    // These stand in the line as a word does, and the space after them prints.
+    let in_line = [
+        &b"\\end{tabular"[..],
+        b"\\end{minipage}",
+        b"\\end{tikzpicture}",
+        b"\\end{picture}",
+    ];
+    if in_line.iter().any(|end| half[last..].starts_with(end)) {
+        return false;
+    }
     half.ends_with(b"\\]")
         || half.ends_with(b"$$")
         || (half.ends_with(b"}")
@@ -1110,7 +1120,7 @@ fn uncounted(bytes: &[u8]) -> Vec<u8> {
     while at < bytes.len() {
         let caption = match scanner::control_word_at(bytes, at) {
             Some((b"caption" | b"captionof" | b"captionabove" | b"captionbelow", after))
-                if matches!(bytes.get(after), Some(b'{' | b'[')) =>
+                if matches!(bytes.get(after), Some(b'{' | b'[' | b'*')) =>
             {
                 Some(strike::arguments_end(bytes, after, false))
             }

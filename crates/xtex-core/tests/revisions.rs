@@ -568,7 +568,7 @@ fn the_marked_view_colours_a_table_row_cell_by_cell() {
         ),
         (
             r"@add(r) {\begin{tabular}{l}x & y\end{tabular} & 3 \\}",
-            r"\leavevmode\xtexon{blue}\begin{tabular}{l}x & y\end{tabular}\xtexoff  & \textcolor{blue}{3} \\",
+            r"\leavevmode\xtexon{blue}\begin{tabular}{l}x & y\end{tabular}\xtexoff{} & \textcolor{blue}{3} \\",
         ),
         // `\sout` cannot hold a cell of several lines.
         (
@@ -671,7 +671,7 @@ fn text_that_is_not_a_table_row_is_marked_whole() {
         // A whole table is one group.
         (
             r"@add(r) {\begin{tabular}{l}x & y \\\end{tabular}}",
-            r"\xtexon{blue}\begin{tabular}{l}x & y \\\end{tabular}\xtexoff ",
+            r"\xtexon{blue}\begin{tabular}{l}x & y \\\end{tabular}\xtexoff{}",
         ),
         // A list inside a cell, and a table that a comment opens.
         (
