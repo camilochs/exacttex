@@ -20,7 +20,7 @@ mod rpc;
 
 use std::collections::BTreeMap;
 use std::fmt::Write as _;
-use std::io::{BufReader, Write};
+use std::io::Write;
 
 use xtex_core::bibliography::{Bibliography, Unavailable};
 use xtex_core::check::{Severity, check_documents, check_with_labels};
@@ -41,7 +41,7 @@ type Open = BTreeMap<String, String>;
 
 fn main() -> std::io::Result<()> {
     let stdin = std::io::stdin();
-    let mut input = BufReader::new(stdin.lock());
+    let mut input = stdin.lock();
     let mut output = std::io::stdout();
     let mut open = Open::new();
 
