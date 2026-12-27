@@ -252,7 +252,7 @@ pub fn emit_view(
             return Ok(());
         };
         out.extend_from_slice(&body[..insertion]);
-        out.extend_from_slice(&marked_packages(&body[insertion..]));
+        out.extend_from_slice(MARKED_PACKAGES);
         out.extend_from_slice(&body[insertion..]);
         return Ok(());
     }
@@ -310,96 +310,69 @@ fn emit_nodes(
     Ok(())
 }
 
-/// What the marked view loads, with the options that the document gives to the
-/// same packages further down: LaTeX stops when a package is loaded again with
-/// an option it did not have (#336). `color` is loaded only where the document
-/// names options for it, because `xcolor` takes its place.
-fn marked_packages(rest: &[u8]) -> Vec<u8> {
-    const BEGIN: &[u8] = b"\\begin{document}";
-    // The last one: a `filecontents` block may hold another above it.
-    let end = (0..rest.len())
-        .rev()
-        .find(|&at| rest[at..].starts_with(BEGIN) && !table_rows::commented(rest, at));
-    let preamble = &rest[..end.unwrap_or(rest.len())];
-    let mut out = Vec::new();
-    for (package, own) in [
-        (&b"color"[..], None),
-        (b"xcolor", None),
-        (b"ulem", Some(b"normalem".to_vec())),
-    ] {
-        let mut options: Vec<Vec<u8>> = own.into_iter().collect();
-        for option in package_options(preamble, package) {
-            if !options.contains(&option) {
-                options.push(option);
-            }
-        }
-        if options.is_empty() && package == b"color" {
-            continue;
-        }
-        out.extend_from_slice(b"\\usepackage");
-        if !options.is_empty() {
-            out.extend_from_slice(&[b"[", options.join(&b","[..]).as_slice(), b"]"].concat());
-        }
-        out.extend_from_slice(&[b"{", package, b"}\n"].concat());
-    }
-    out
-}
-
-/// The options that `preamble` gives to `package`, wherever it loads it. Two
-/// kinds are left out: one that holds a command, because what it says is not
-/// known here, and one that takes the colours away, because the marks are
-/// colours and the line may stand in a branch that TeX does not read.
-fn package_options(preamble: &[u8], package: &[u8]) -> Vec<Vec<u8>> {
-    let blank = |mut at: usize| {
-        while preamble.get(at).is_some_and(|byte| b" \t".contains(byte)) {
-            at += 1;
-        }
-        at
-    };
-    let mut found = Vec::new();
-    for at in 0..preamble.len() {
-        let Some((name, after)) = scanner::control_word_at(preamble, at) else {
-            continue;
-        };
-        let first = blank(after);
-        let options_end = match name {
-            b"usepackage" | b"RequirePackage" => scanner::optional_argument_end(preamble, first),
-            b"PassOptionsToPackage" => scanner::balanced_end(preamble, first),
-            _ => None,
-        };
-        let Some(options_end) = options_end else {
-            continue;
-        };
-        let second = blank(options_end);
-        let Some(end) = scanner::balanced_end(preamble, second) else {
-            continue;
-        };
-        let packages = comma_list(&preamble[second + 1..end - 1]);
-        if table_rows::commented(preamble, at) || !packages.iter().any(|name| name == package) {
-            continue;
-        }
-        let options = comma_list(&preamble[first + 1..options_end - 1]);
-        found.extend(options.into_iter().filter(|option| {
-            ![&b"gray"[..], b"monochrome"].contains(&option.as_slice())
-                && option
-                    .iter()
-                    .all(|byte| byte.is_ascii_graphic() && !b"\\{}".contains(byte))
-        }));
-    }
-    found
-}
-
-/// The entries of a list, without its comments and the spaces around each.
-fn comma_list(list: &[u8]) -> Vec<Vec<u8>> {
-    let read: Vec<u8> = (0..list.len())
-        .filter(|&at| list[at] != b'%' && !table_rows::commented(list, at))
-        .map(|at| list[at])
-        .collect();
-    read.split(|byte| *byte == b',')
-        .map(|entry| trim_start(trim_end(entry)).to_vec())
-        .filter(|entry| !entry.is_empty())
-        .collect()
-}
+/// What the marked view loads. It waits until the document has loaded its own
+/// packages, and adds only what is missing, so no option can clash and no name
+/// that the author defined changes its meaning (#336, #342). Its own names begin
+/// with `xtex`: `\xtexsout` is the `\sout` of `ulem`, whatever the author calls
+/// so, and `\xtextextcolor` can stand in a title that is expanded before any
+/// colour package is read.
+///
+/// Two lines, as many as before: the lines of an error are counted from here.
+const MARKED_PACKAGES: &[u8] = concat!(
+    r"\makeatletter\protected\def\xtextextcolor{\textcolor}\protected\def\xtexcolor{\color}",
+    // The old caption of a figure takes no number; the package `caption` keeps a state of its own.
+    r"\protected\def\xtexcount{\gdef\xtex@n{}\let\xtex@step\stepcounter\let\xtex@cap\caption",
+    r"\ifdefined\c@caption@flags\edef\xtex@f{\the\c@caption@flags}\fi",
+    r"\ifdefined\xtex@row\let\caption\xtex@row\fi\def\stepcounter##1{\ifx\xtex@n\@empty\ifdefined\@captype",
+    r"\edef\xtex@t{##1}\edef\xtex@s{sub\@captype}\ifx\xtex@t\@captype\global\let\xtex@n\xtex@t\fi",
+    r"\ifx\xtex@t\xtex@s\global\let\xtex@n\xtex@t\fi\fi\fi\xtex@step{##1}}}",
+    r"\protected\def\xtexuncount{\let\stepcounter\xtex@step\let\caption\xtex@cap",
+    r"\ifdefined\c@caption@flags\global\c@caption@flags\xtex@f\relax\fi",
+    r"\ifx\xtex@n\@empty\else\addtocounter\xtex@n\m@ne\fi}",
+    // A colour with no group around it: it may end in another cell of the same table.
+    r"\def\xtex@l{{-1}{}{}{}{}}\protected\def\xtexon#1{\let\xtex@t\current@color\let\xtex@after\aftergroup",
+    r"\expandafter\let\expandafter\xtex@d\csname\string\color@.\endcsname",
+    r"\let\aftergroup\@gobble\color{#1}\let\aftergroup\xtex@after",
+    r"\edef\xtex@l{{\the\currentgrouplevel}{\xtex@t}{\current@color}{\unexpanded\expandafter{\xtex@d}}{\unexpanded\expandafter{\xtex@l}}}\ignorespaces}",
+    r"\protected\def\xtexoff{\expandafter\xtex@off\xtex@l\ignorespaces}",
+    r"\def\xtex@off#1#2#3#4#5{\ifnum#1=\currentgrouplevel\edef\xtex@t{\current@color}\def\xtex@s{#3}",
+    r"\def\xtex@l{#5}\def\current@color{#2}\@namedef{\string\color@.}{#4}\ifx\xtex@t\xtex@s\reset@color",
+    r"\else\aftergroup\reset@color\set@color\fi\else\reset@color\fi}",
+    r"\def\xtex@marks{",
+    // A colour package, with the output driver that the figures already use.
+    r"\@ifpackageloaded{xcolor}{}{\@ifpackageloaded{color}{}{\@ifundefined{Gin@driver}{}",
+    r"{\def\xtex@c##1.def{##1}\edef\xtex@c{\expandafter\xtex@c\Gin@driver}\PassOptionsToPackage\xtex@c{xcolor}}",
+    r"\RequirePackage{xcolor}}}",
+    // `[dvips]{graphicx}` leaves colours written for dvips, which pdfTeX drops.
+    r"\def\xtex@c{dvips.def}\ifx\Gin@driver\xtex@c\@ifundefined{pdfcolorstack}{}{\ifnum\pdfoutput>\z@",
+    r"\def\xtex@rgb##1 ##2 ##3 ##4\@nil{##1 ##2 ##3 rg ##1 ##2 ##3 RG}",
+    r"\def\xtex@gray##1 ##2\@nil{##1 g ##1 G}",
+    r"\def\xtex@cmyk##1 ##2 ##3 ##4 ##5\@nil{##1 ##2 ##3 ##4 k ##1 ##2 ##3 ##4 K}",
+    r"\def\xtex@spec##1 ##2\@nil{\@ifundefined{xtex@##1}{\ifcat a\@car##1a\@nil 0 g 0 G\else##1 ##2\fi}{\csname xtex@##1\endcsname##2 \@nil}}",
+    r"\def\set@color{\edef\xtex@c{\current@color}\pdfcolorstack\z@ push{\expandafter\xtex@spec\xtex@c\space\@nil}\aftergroup\reset@color}",
+    r"\def\reset@color{\pdfcolorstack\z@ pop\relax}\fi}\fi",
+    // A class that sets a title in capitals asks for the colour `RED`.
+    r"\@for\xtex@c:=red,blue\do{",
+    r"\uppercase\expandafter{\expandafter\def\expandafter\xtex@C\expandafter{\xtex@c}}",
+    r"\@ifundefined{\string\color@\xtex@C}{\expandafter\let\csname\string\color@\xtex@C\expandafter\endcsname",
+    r"\csname\string\color@\xtex@c\endcsname}{}}",
+    // `floatrow` takes one caption for each float, so the old one is a line of text.
+    r"\@ifpackageloaded{floatrow}{\def\xtex@row{\@ifstar{\xtex@@row[]}{\@dblarg\xtex@@row}}\long\def\xtex@@row[##1]##2{\par##2\par}}{}",
+    // `ulem` writes over its seven commands; the author's are put back.
+    r"\@ifpackageloaded{ulem}{\let\xtexsout\sout}{",
+    r"\@for\xtex@c:=uline,uuline,uwave,sout,xout,dotuline,dashuline\do{",
+    r"\expandafter\let\csname xtex@\xtex@c\expandafter\endcsname\csname\xtex@c\endcsname}",
+    r"\RequirePackage[normalem]{ulem}\let\xtexsout\sout",
+    r"\@for\xtex@c:=uline,uuline,uwave,sout,xout,dotuline,dashuline\do{\@ifundefined{xtex@\xtex@c}{}{",
+    r"\expandafter\let\csname\xtex@c\expandafter\endcsname\csname xtex@\xtex@c\endcsname}}}",
+    // The outline of a PDF holds plain text.
+    r"\@ifundefined{pdfstringdefDisableCommands}{}{\pdfstringdefDisableCommands{",
+    r"\def\xtextextcolor##1##2{##2}\def\xtexcolor##1{}\def\xtexsout##1{##1}\def\xtexcount{}\def\xtexuncount{}\def\xtexon##1{}\def\xtexoff{}}}}",
+    "\n",
+    r"\@ifundefined{AddToHook}{\AtBeginDocument}{\AddToHook{begindocument/before}}{\xtex@marks}\makeatother",
+    "\n"
+)
+.as_bytes();
 
 /// The directory part of a source name, with its trailing `/`, or nothing
 /// for a name at the root.
@@ -418,16 +391,11 @@ fn directory_of(name: &[u8]) -> &[u8] {
 
 /// Where `\begin{document}` starts, or None for a fragment without one.
 fn begin_document_at(bytes: &[u8]) -> Option<usize> {
-    bytes
-        .windows(b"\\begin{document}".len())
-        .position(|window| window == b"\\begin{document}")
+    scanner::command_in_force(bytes, b"\\begin{document}")
 }
 
 fn documentclass_end(bytes: &[u8]) -> Option<usize> {
-    // Templates name the command in the comments above it.
-    let start = (0..bytes.len()).find(|&at| {
-        bytes[at..].starts_with(b"\\documentclass") && !table_rows::commented(bytes, at)
-    })?;
+    let start = scanner::command_in_force(bytes, b"\\documentclass")?;
     let mut at = start + b"\\documentclass".len();
     while bytes.get(at).is_some_and(u8::is_ascii_whitespace) {
         at += 1;
@@ -540,11 +508,13 @@ fn emit_revision(
         && let Some((other, now)) = sole_titling_command(right)
         && name == other
     {
+        let mut title = Vec::new();
+        emit_deleted(was, base, false, &mut title);
+        title.push(b' ');
+        emit_added(now, base, &mut title);
         out.extend_from_slice(name);
         out.push(b'{');
-        emit_deleted(was, base, false, out);
-        out.push(b' ');
-        emit_added(now, base, out);
+        out.extend_from_slice(&before_the_packages(&title));
         out.push(b'}');
         return;
     }
@@ -568,6 +538,22 @@ fn emit_revision(
         (EntryToken::Sub, RevisionView::Marked) => emit_substituted(left, right, base, place, out),
         _ => {}
     }
+}
+
+/// `title` with the names that hold their place where no colour package has
+/// been read yet: `authblk` and `memoir` expand a title where it stands.
+fn before_the_packages(title: &[u8]) -> Vec<u8> {
+    let mut out = Vec::with_capacity(title.len());
+    let mut at = 0usize;
+    while at < title.len() {
+        if let Some((b"textcolor" | b"color", _)) = scanner::control_word_at(title, at) {
+            out.extend_from_slice(b"\\xtex");
+            at += 1;
+        }
+        out.push(title[at]);
+        at += 1;
+    }
+    out
 }
 
 /// Where a construct stands, for the marked view.
@@ -615,11 +601,159 @@ impl Mark {
 
 /// A half in the marked view. Table rows are marked cell by cell, because a
 /// group around a row hides its `&` and `\\` from the table (#335).
+///
+/// A half may open an environment and leave its end to the kept text, or end
+/// one that it did not open. The text on each side takes its own colour and the
+/// `\begin` or `\end` stands between (#345).
 fn emit_half(bytes: &[u8], base: &[u8], mark: Mark, place: Place, out: &mut Vec<u8>) {
-    match table_rows::rows(bytes, place == Place::Table) {
-        Some(parts) => emit_parts(bytes, &parts, base, mark, out),
-        None => mark.emit(bytes, base, out),
+    let alone = lone_environments(bytes);
+    if alone.is_empty() {
+        match table_rows::rows(bytes, place == Place::Table) {
+            Some(parts) => emit_parts(bytes, &parts, base, mark, out),
+            None => mark.emit(bytes, base, out),
+        }
+        return;
     }
+    let mut at = 0usize;
+    let mut code = false;
+    for (range, begins) in alone {
+        let holds_code = scanner::is_verbatim_environment(environment_name(&bytes[range.clone()]));
+        // Text that a `\end{verbatim}` ends is code, and so is the text after
+        // its `\begin`: a colour there would be printed.
+        if code || (holds_code && !begins) {
+            out.extend_from_slice(&bytes[at..range.start]);
+        } else {
+            emit_side(
+                &bytes[at..range.start],
+                base,
+                mark,
+                place.after(&bytes[..at]),
+                out,
+            );
+        }
+        out.extend_from_slice(&bytes[range.clone()]);
+        code = holds_code && begins;
+        at = range.end;
+    }
+    if code {
+        out.extend_from_slice(&bytes[at..]);
+    } else {
+        emit_side(&bytes[at..], base, mark, place.after(&bytes[..at]), out);
+    }
+}
+
+/// The text on one side of a lone `\begin` or `\end`. It has no group, because
+/// what it declares, a `\centering` or the number that a `\label` names, holds
+/// for the kept text too: the colour is set, and the one before it set again.
+fn emit_side(bytes: &[u8], base: &[u8], mark: Mark, place: Place, out: &mut Vec<u8>) {
+    if place == Place::Table
+        && let Some(parts) = table_rows::rows(bytes, true)
+    {
+        emit_parts(bytes, &parts, base, mark, out);
+        return;
+    }
+    let first = blank_and_comments_end(bytes);
+    out.extend_from_slice(&bytes[..first]);
+    let bytes = &bytes[first..];
+    if bytes.is_empty() {
+        return;
+    }
+    match mark {
+        Mark::Struck if !structural(bytes) => mark.emit(bytes, base, out),
+        Mark::Added => emit_ungrouped(bytes, bytes, base, b"blue", out),
+        Mark::Struck | Mark::Replaced => {
+            emit_ungrouped(&uncounted(&quiet_deleted(bytes)), bytes, base, b"red", out);
+        }
+    }
+}
+
+/// `bytes` between a colour and the one before it, with no group: the number
+/// that a `\section` or a `\caption` sets, and a kept `\label` names, has to
+/// outlive the half (#345). `half` is the text that `bytes` come from.
+fn emit_ungrouped(bytes: &[u8], half: &[u8], base: &[u8], colour: &[u8], out: &mut Vec<u8>) {
+    let mut text = Vec::new();
+    emit_content(bytes, base, RevisionView::Marked, Place::Body, &mut text);
+    let text = after_its_space(&text, out);
+    out.extend_from_slice(&[b"\\xtexon{", colour, b"}"].concat());
+    out.extend_from_slice(&strike::coloured_apart(text, colour));
+    strike::close_citation(out);
+    out.extend_from_slice(
+        if drops_the_next_space(half) || trim_end(half).ends_with(b"\\\\") {
+            b"\\xtexoff "
+        } else {
+            b"\\xtexoff{}"
+        },
+    );
+}
+
+/// Offset of the first byte that is neither a space nor part of a comment.
+fn blank_and_comments_end(bytes: &[u8]) -> usize {
+    (0..bytes.len())
+        .find(|&at| {
+            !bytes[at].is_ascii_whitespace()
+                && bytes[at] != b'%'
+                && !table_rows::commented(bytes, at)
+        })
+        .unwrap_or(bytes.len())
+}
+
+/// The name in `\begin{name}…` or `\end{name}`.
+fn environment_name(bytes: &[u8]) -> &[u8] {
+    let open = bytes.iter().position(|byte| *byte == b'{').unwrap_or(0) + 1;
+    let close = bytes.iter().position(|byte| *byte == b'}');
+    bytes.get(open..close.unwrap_or(open)).unwrap_or_default()
+}
+
+/// Every `\begin{…}` with its arguments, and every `\end{…}`, whose other half
+/// is not in `bytes`, with whether it is a `\begin`.
+fn lone_environments(bytes: &[u8]) -> Vec<(std::ops::Range<usize>, bool)> {
+    let mut open: Vec<(std::ops::Range<usize>, bool)> = Vec::new();
+    let mut alone = Vec::new();
+    let mut at = 0usize;
+    while at < bytes.len() {
+        if let Some(end) = scanner::verbatim_command_end(bytes, at) {
+            at = end;
+            continue;
+        }
+        if table_rows::commented(bytes, at) {
+            at += 1;
+            continue;
+        }
+        let found = match scanner::control_word_at(bytes, at) {
+            Some((name @ (b"begin" | b"end"), after)) => {
+                scanner::balanced_end(bytes, after).map(|end| (name == b"begin", end))
+            }
+            _ => None,
+        };
+        let Some((begins, end)) = found else {
+            at += 1;
+            continue;
+        };
+        if begins {
+            let name = environment_name(&bytes[at..end]);
+            if scanner::is_verbatim_environment(name) {
+                // Its body is code, to its own `\end`.
+                let close = [b"\\end{", name, b"}"].concat();
+                let Some(body) = bytes[end..].windows(close.len()).position(|w| w == close) else {
+                    alone.push((at..strike::begin_end(bytes, end, name), true));
+                    break;
+                };
+                at = end + body + close.len();
+                continue;
+            }
+            let start = at;
+            at = strike::begin_end(bytes, end, name);
+            open.push((start..at, true));
+        } else {
+            if open.pop().is_none() {
+                alone.push((at..end, false));
+            }
+            at = end;
+        }
+    }
+    alone.append(&mut open);
+    alone.sort_by_key(|(range, _)| range.start);
+    alone
 }
 
 fn emit_parts(bytes: &[u8], parts: &[Part], base: &[u8], mark: Mark, out: &mut Vec<u8>) {
@@ -667,7 +801,7 @@ fn emit_cell(texts: &[(&[u8], Mark)], shape: &[u8], base: &[u8], out: &mut Vec<u
     }
     // A colour at the start of a `p` cell comes before its paragraph, and would
     // take a line of its own.
-    if inside.starts_with(b"\\begingroup") {
+    if inside.starts_with(b"\\begingroup") || inside.starts_with(b"\\xtexon") {
         inside.splice(..0, *b"\\leavevmode");
     }
     if let Some(printed) = table_rows::spanning(shape) {
@@ -685,6 +819,14 @@ fn emit_cell(texts: &[(&[u8], Mark)], shape: &[u8], base: &[u8], out: &mut Vec<u
 /// cell by cell; when its cells changed too, the table takes the new ones and
 /// the old text stands in the first.
 fn emit_substituted(old: &[u8], new: &[u8], base: &[u8], place: Place, out: &mut Vec<u8>) {
+    // Both halves open an environment that the kept text ends once, or end one
+    // that it opens: LaTeX can read only one of them.
+    let count = |half: &[u8], mark: &[u8]| half.windows(mark.len()).filter(|w| *w == mark).count();
+    let order = |half: &[u8]| count(half, b"\\begin{").cmp(&count(half, b"\\end{"));
+    if order(old).is_ne() && order(old) == order(new) {
+        emit_half(new, base, Mark::Added, place, out);
+        return;
+    }
     let in_table = place == Place::Table;
     if let Some(cells) = table_rows::paired_cells(old, new, in_table) {
         for (was, now, separator) in cells {
@@ -739,15 +881,28 @@ fn emit_substituted(old: &[u8], new: &[u8], base: &[u8], place: Place, out: &mut
 /// survives `\par` where `\textcolor` does not (#181).
 fn emit_added(bytes: &[u8], base: &[u8], out: &mut Vec<u8>) {
     if structural(bytes) {
-        let (open, close) = colour_block(bytes, b"blue");
-        out.extend_from_slice(&open);
-        emit_content(bytes, base, RevisionView::Marked, Place::Body, out);
-        out.extend_from_slice(&close);
+        emit_ungrouped(bytes, bytes, base, b"blue", out);
     } else {
-        out.extend_from_slice(b"\\textcolor{blue}{");
-        emit_content(bytes, base, RevisionView::Marked, Place::Body, out);
-        out.push(b'}');
+        emit_inline_half(bytes, base, b"blue", out);
     }
+}
+
+/// `bytes` in `\textcolor`.
+fn emit_inline_half(bytes: &[u8], base: &[u8], colour: &[u8], out: &mut Vec<u8>) {
+    let mut text = Vec::new();
+    emit_content(bytes, base, RevisionView::Marked, Place::Body, &mut text);
+    out.extend_from_slice(&[b"\\textcolor{", colour, b"}{"].concat());
+    out.extend_from_slice(&strike::coloured_apart(&text, colour));
+    strike::close_citation(out);
+    out.push(b'}');
+}
+
+/// `text` without the space it opens with, which goes to `out`: `\color` drops
+/// the space after it.
+fn after_its_space<'a>(text: &'a [u8], out: &mut Vec<u8>) -> &'a [u8] {
+    let rest = trim_start(text);
+    out.extend_from_slice(&text[..text.len() - rest.len()]);
+    rest
 }
 
 /// The preamble commands whose argument `\maketitle` typesets later, and so
@@ -802,50 +957,26 @@ fn emit_deleted(bytes: &[u8], base: &[u8], struck: bool, out: &mut Vec<u8>) {
     }
     let strike = strike::struck(&text);
     if structural(bytes) || (struck && strike.is_none()) {
-        let quiet = quiet_deleted(bytes);
-        let (open, close) = colour_block(bytes, b"red");
-        out.extend_from_slice(&open);
-        emit_content(&quiet, base, RevisionView::Marked, Place::Body, out);
-        out.extend_from_slice(&close);
+        let mut text = Vec::new();
+        let quiet = uncounted(&quiet_deleted(bytes));
+        emit_content(&quiet, base, RevisionView::Marked, Place::Body, &mut text);
+        let text = after_its_space(&text, out);
+        out.extend_from_slice(b"\\begingroup\\color{red}");
+        out.extend_from_slice(&strike::coloured_apart(text, b"red"));
+        strike::close_citation(out);
+        // The braces keep the space after the half, which a command's name
+        // eats, except where LaTeX itself drops it.
+        out.extend_from_slice(if drops_the_next_space(bytes) {
+            b"\\endgroup"
+        } else {
+            b"\\endgroup{}"
+        });
     } else if let (true, Some(strike)) = (struck, strike) {
         out.extend_from_slice(b"\\textcolor{red}{");
         out.extend_from_slice(&strike);
-        out.extend_from_slice(b"}");
+        out.push(b'}');
     } else {
-        out.extend_from_slice(b"\\textcolor{red}{");
-        emit_content(bytes, base, RevisionView::Marked, Place::Body, out);
-        out.extend_from_slice(b"}");
-    }
-}
-
-/// Material `\sout` and `\textcolor` cannot hold: a paragraph break, `\par`,
-/// a sectioning command, an item, `\verb`, or an environment (a tabular inside
-/// `\sout` does compile, but the block route is safe for it as well).
-fn colour_block(bytes: &[u8], colour: &[u8]) -> (Vec<u8>, Vec<u8>) {
-    // A group when the half's environments balance; a group-free switch
-    // when they do not (a half that opens \begin{table} and leaves its \end
-    // to the kept text, as a substitution inside a table does): a group
-    // cannot close before the environment ends, and LaTeX inserts the
-    // \endgroup itself. The switch keeps the current colour under a name,
-    // sets the new one, and restores by name.
-    let opens = bytes.windows(7).filter(|w| *w == b"\\begin{").count();
-    let closes = bytes.windows(5).filter(|w| *w == b"\\end{").count();
-    if opens == closes {
-        (
-            [b"\\begingroup\\color{", colour, b"}"].concat(),
-            // The braces keep the space after the half, which a command's name
-            // eats, except where LaTeX itself drops it.
-            if drops_the_next_space(bytes) {
-                b"\\endgroup".to_vec()
-            } else {
-                b"\\endgroup{}".to_vec()
-            },
-        )
-    } else {
-        (
-            [b"\\colorlet{xtexprev}{.}\\color{", colour, b"}"].concat(),
-            b"\\color{xtexprev}".to_vec(),
-        )
+        emit_inline_half(bytes, base, b"red", out);
     }
 }
 
@@ -862,6 +993,16 @@ fn drops_the_next_space(bytes: &[u8]) -> bool {
         half = trim_end(&half[..comment]);
     }
     let last = half.iter().rposition(|byte| *byte == b'\\').unwrap_or(0);
+    // These stand in the line as a word does, and the space after them prints.
+    let in_line = [
+        &b"\\end{tabular"[..],
+        b"\\end{minipage}",
+        b"\\end{tikzpicture}",
+        b"\\end{picture}",
+    ];
+    if in_line.iter().any(|end| half[last..].starts_with(end)) {
+        return false;
+    }
     half.ends_with(b"\\]")
         || half.ends_with(b"$$")
         || (half.ends_with(b"}")
@@ -900,8 +1041,11 @@ fn unbreakable(bytes: &[u8]) -> bool {
     false
 }
 
+/// Material `\sout` and `\textcolor` cannot hold: a paragraph break, `\par`,
+/// a sectioning command, an item, `\verb`, a caption, or an environment (a tabular inside
+/// `\sout` does compile, but the block route is safe for it as well).
 fn structural(bytes: &[u8]) -> bool {
-    const MARKS: [&[u8]; 10] = [
+    const MARKS: [&[u8]; 11] = [
         b"\n\n",
         b"\r\n\r\n",
         b"\\par",
@@ -912,6 +1056,7 @@ fn structural(bytes: &[u8]) -> bool {
         b"\\paragraph",
         b"\\item",
         b"\\verb",
+        b"\\caption",
     ];
     unbreakable(bytes)
         || MARKS.iter().any(|mark| contains(bytes, mark))
@@ -963,6 +1108,34 @@ fn quiet_deleted(bytes: &[u8]) -> Vec<u8> {
         }
         out.push(bytes[at]);
         at += 1;
+    }
+    out
+}
+
+/// Deleted text whose captions give back the number they take, for the caption
+/// that takes their place (#345).
+fn uncounted(bytes: &[u8]) -> Vec<u8> {
+    let mut out = Vec::with_capacity(bytes.len());
+    let mut at = 0usize;
+    while at < bytes.len() {
+        let caption = match scanner::control_word_at(bytes, at) {
+            Some((b"caption" | b"captionof" | b"captionabove" | b"captionbelow", after))
+                if matches!(bytes.get(after), Some(b'{' | b'[' | b'*')) =>
+            {
+                Some(strike::arguments_end(bytes, after, false))
+            }
+            _ => None,
+        };
+        // That of a `longtable` is a row, `\caption{…}\\`.
+        if let Some(end) = caption.filter(|end| !trim_start(&bytes[*end..]).starts_with(b"\\\\")) {
+            out.extend_from_slice(b"\\xtexcount");
+            out.extend_from_slice(&bytes[at..end]);
+            out.extend_from_slice(b"\\xtexuncount{}");
+            at = end;
+        } else {
+            out.push(bytes[at]);
+            at += 1;
+        }
     }
     out
 }
@@ -1322,7 +1495,7 @@ mod tests {
         let body = text.find("\\begin{document}").unwrap();
         let preamble = &text[..body];
         assert!(
-            !preamble.contains("textcolor") && !preamble.contains("\\color"),
+            !preamble.contains("\\textcolor{blue}") && !preamble.contains("\\color{blue}"),
             "{preamble}"
         );
         assert!(preamble.contains("\\usepackage{longtable}"), "{preamble}");
@@ -1354,11 +1527,11 @@ mod tests {
             "{preamble}"
         );
         assert!(
-            preamble.contains("\\title{\\textcolor{red}{Old} "),
+            preamble.contains("\\title{\\xtextextcolor{red}{Old} "),
             "the marking must open inside the argument, red without a strike: {preamble}"
         );
         assert!(
-            preamble.contains("\\textcolor{blue}{New}}"),
+            preamble.contains("\\xtextextcolor{blue}{New}}"),
             "the added half closes the argument: {preamble}"
         );
     }
@@ -1377,7 +1550,8 @@ mod tests {
         emit_view(&sources, &document, RevisionView::Marked, &mut out).unwrap();
         let text = String::from_utf8(out).unwrap();
         let preamble = &text[..text.find("\\begin{document}").unwrap()];
-        assert!(!preamble.contains("textcolor"), "{preamble}");
+        assert!(!preamble.contains("\\textcolor{red}"), "{preamble}");
+        assert!(!preamble.contains("\\textcolor{blue}"), "{preamble}");
         assert!(
             preamble.contains("\\title{New}") && !preamble.contains("Old"),
             "{preamble}"
@@ -1398,7 +1572,7 @@ mod tests {
         let mut out = Vec::new();
         emit_view(&sources, &document, RevisionView::Marked, &mut out).unwrap();
         let text = String::from_utf8(out).unwrap();
-        assert!(!text.contains("sout"), "{text}");
+        assert!(!text.contains("\\xtexsout{"), "{text}");
         assert!(
             text.contains("\\begingroup\\color{red}\\subsection*{Objectives}"),
             "{text}"
@@ -1407,10 +1581,10 @@ mod tests {
         assert!(text.contains("Gone for good.\\endgroup"), "{text}");
     }
 
-    /// An added half with a paragraph break takes a blue group, since
+    /// An added half with a paragraph break stands between two switches, since
     /// \textcolor cannot cross \par; an inline one keeps \textcolor.
     #[test]
-    fn a_structural_addition_in_the_marked_view_is_a_group() {
+    fn a_structural_addition_in_the_marked_view_stands_between_switches() {
         let mut sources = source::Sources::new();
         let id = sources.add(
             "paper.xtex",
@@ -1421,37 +1595,10 @@ mod tests {
         emit_view(&sources, &document, RevisionView::Marked, &mut out).unwrap();
         let text = String::from_utf8(out).unwrap();
         assert!(
-            text.contains("\\begingroup\\color{blue}First.\n\nSecond.\\endgroup"),
+            text.contains("\\xtexon{blue}First.\n\nSecond.\\xtexoff{}"),
             "{text}"
         );
         assert!(text.contains("\\textcolor{blue}{inline}"), "{text}");
-    }
-
-    /// A half that opens an environment and leaves its end to the kept text
-    /// cannot be a group: LaTeX would insert the \endgroup itself. It takes
-    /// the group-free switch, colour kept by name and restored by name.
-    #[test]
-    fn a_half_with_unbalanced_environments_switches_colour_without_a_group() {
-        let mut sources = source::Sources::new();
-        let id = sources.add(
-            "paper.xtex",
-            b"\\documentclass{article}\n\\begin{document}\n@sub(c) {\\begin{table}\\caption{Old}\n\n -> \\begin{table}\\caption{New}\n\n}\\end{table}\n\\end{document}\n".to_vec(),
-        );
-        let document = parse(&sources, id);
-        let mut out = Vec::new();
-        emit_view(&sources, &document, RevisionView::Marked, &mut out).unwrap();
-        let text = String::from_utf8(out).unwrap();
-        assert!(!text.contains("begingroup"), "{text}");
-        assert!(
-            text.contains("\\colorlet{xtexprev}{.}\\color{red}\\begin{table}\\caption{Old}"),
-            "{text}"
-        );
-        assert!(
-            text.contains(
-                "\\color{xtexprev}\\colorlet{xtexprev}{.}\\color{blue}\\begin{table}\\caption{New}"
-            ),
-            "{text}"
-        );
     }
 
     /// A deleted half wrapped in a macro argument cannot be struck: \sout
@@ -1470,7 +1617,7 @@ mod tests {
         let text = String::from_utf8(out).unwrap();
         assert!(text.contains("\\begingroup\\color{red}\\new{"), "{text}");
         assert!(
-            text.contains("\\textcolor{red}{\\sout{\\emph{short}}}"),
+            text.contains("\\textcolor{red}{\\xtexsout{\\emph{short}}}"),
             "{text}"
         );
     }
@@ -1490,7 +1637,7 @@ mod tests {
         emit_view(&sources, &document, RevisionView::Marked, &mut out).unwrap();
         let text = String::from_utf8(out).unwrap();
         assert!(
-            text.contains("Removed: \\textcolor{red}{\\sout{this goes away}}."),
+            text.contains("Removed: \\textcolor{red}{\\xtexsout{this goes away}}."),
             "{text}"
         );
         assert!(
@@ -1511,7 +1658,7 @@ mod tests {
         emit_view(&sources, &document, RevisionView::Marked, &mut out).unwrap();
         let text = String::from_utf8(out).unwrap();
         let class = text.find("documentclass").unwrap();
-        let package = text.find("usepackage{xcolor}").unwrap();
+        let package = text.find("RequirePackage{xcolor}").unwrap();
         assert!(package > class, "{text}");
     }
     use super::*;

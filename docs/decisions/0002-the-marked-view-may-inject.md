@@ -35,13 +35,15 @@ gone; the second is handled by the bounds below.
 2. **The normal build is byte-identical whether or not `--marked` was ever run.** Testable directly, and it
    is the test that keeps this decision from leaking.
 3. **The injected set is fixed and listed here**, not open to growth by whoever next needs something:
-   `\usepackage{xcolor}` and `\usepackage[normalem]{ulem}`, with the options that the document itself gives
-   to them (and `color` first, where it gives options to `color`); plus `\textcolor`, `\sout`, `\color` and an
-   `\mbox` around a struck citation or reference at each revision.
+   the two lines after `\documentclass` that `MARKED_PACKAGES` holds, which load `xcolor` and
+   `[normalem]{ulem}` before `\begin{document}` where the document has not loaded a package that does the same;
+   plus `\textcolor`, `\color`, the commands those two lines define (`\xtexsout`, `\xtexon`, `\xtexoff`,
+   `\xtexcount`, `\xtexuncount`, and `\xtextextcolor` and `\xtexcolor` in a title), an `\mbox` around a struck citation or reference, and an empty group
+   after a citation, at each revision.
    Adding to that list is a change to this record.
-4. **A collision is the author's to resolve, and it is visible.** If the document already loads `ulem`
-   without `normalem`, `--marked` may alter emphasis rendering. That is a defect in a review artefact, not
-   in a submission, and it is why bound 1 exists.
+4. **The author's names keep their meaning.** A command that the document defines is not replaced by one of
+   `ulem`, and a package that it loads is not loaded again with other options. What can still collide is a
+   package loaded by the document itself inside `\AtBeginDocument`.
 
 ## What was rejected
 
